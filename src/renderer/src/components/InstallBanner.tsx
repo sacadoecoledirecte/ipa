@@ -10,8 +10,11 @@ export const DOWNLOADS = {
     'https://www.dropbox.com/scl/fi/y9ho9y1tgwr13hauw5h75/Sacado-Setup-0.9.0.exe?rlkey=9i5sf67nxifq8a9629rgzpzxh&st=jdtonztw&dl=1',
   android:
     'https://www.dropbox.com/scl/fi/spkrj6slr74opbwy4c3s6/Sacado-0.9.0.apk?rlkey=yma8sy1ccjf91gqn8oot1ygke&st=et06a58y&dl=1',
-  /** Appli iPhone (.ipa, à installer avec AltStore ou SideStore). Vide tant qu'elle n'est pas publiée. */
-  ios: '',
+  /**
+   * Appli iPhone (.ipa non signé, à installer avec AltStore ou SideStore) : dernière Release du dépôt GitHub,
+   * publiée par .github/workflows/ios.yml. Lien fixe, toujours la dernière version.
+   */
+  ios: 'https://github.com/sacadoecoledirecte/ipa/releases/latest/download/Sacado.ipa',
   /** Extension pour navigateur (copiée dans le site par « npm run extension »). */
   extension: '/telechargements/Sacado-extension.zip'
 }
