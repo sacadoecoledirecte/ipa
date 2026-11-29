@@ -2,7 +2,8 @@
 #
 # Lancement : tout seul à chaque envoi sur « main », ou onglet « Actions » du dépôt → « Appli iPhone »
 # → « Run workflow ».
-# Résultat : en bas de la page de l'exécution, « Artifacts » → Sacado-ipa (un .zip qui contient le .ipa).
+# Résultat : une Release « v<version> » avec Sacado.ipa (lien fixe pour tout le monde, voir la dernière
+# étape), et aussi, en bas de la page de l'exécution, « Artifacts » → Sacado-ipa.
 #
 # Le .ipa n'est pas signé : AltStore ou SideStore le signent sur l'iPhone avec l'identifiant Apple
 # (gratuit) de l'élève. Aucun compte développeur Apple ni secret n'est nécessaire ici.
@@ -29,8 +30,9 @@ concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
 
+# « write » : pour publier le .ipa dans une Release (avec le jeton automatique de GitHub, aucun secret à créer).
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   ipa:
@@ -89,3 +91,24 @@ jobs:
           path: Sacado-*.ipa
           if-no-files-found: error
           retention-days: 30
+
+      # Release « v<version> » avec Sacado.ipa : lien fixe, téléchargeable sans compte GitHub,
+      #   https://github.com/<dépôt>/releases/latest/download/Sacado.ipa
+      # (même version refabriquée : le fichier est remplacé dans la Release existante).
+      - name: Release GitHub (lien fixe)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          TAG="v$VERSION"
+          cp "Sacado-$VERSION.ipa" Sacado.ipa
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Sacado.ipa "Sacado-$VERSION.ipa" --clobber
+          else
+            gh release create "$TAG" Sacado.ipa "Sacado-$VERSION.ipa" \
+              --target "$GITHUB_SHA" \
+              --title "Sacado $VERSION" \
+              --latest \
+              --notes "Appli iPhone de Sacado $VERSION, non signée : à installer avec AltStore ou SideStore (identifiant Apple gratuit). Mode d'emploi : https://ed-sacado.com/installer#iphone"
+          fi
+          echo "::notice title=Lien du .ipa::https://github.com/$GH_REPO/releases/latest/download/Sacado.ipa"
