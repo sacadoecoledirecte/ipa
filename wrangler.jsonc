@@ -1,0 +1,43 @@
+// Sacado en ligne sur Cloudflare Workers (gratuit) : npm run web:deploy
+// La première fois : « npx wrangler@4 login » pour relier ton compte Cloudflare.
+{
+  "name": "sacado",
+  "main": "server/worker.mjs",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./dist-web",
+    "binding": "ASSETS",
+    // Chaque page a son adresse (/notes, /devoirs…) : toute adresse inconnue renvoie l'appli (index.html).
+    "not_found_handling": "single-page-application",
+    // Les pages passent par le Worker (redirection www → sans www, relais, API) ; les fichiers de l'appli
+    // sont servis directement, sans compter dans le quota de requêtes.
+    "run_worker_first": ["/*", "!/assets/*", "!/icons/*", "!/telechargements/*", "!/sw.js", "!/manifest.webmanifest"]
+  },
+  // Adresse du site : le domaine ed-sacado.com (acheté sur le même compte Cloudflare). Cloudflare crée
+  // tout seul les DNS et le certificat HTTPS. Pas d'adresse *.workers.dev en plus.
+  "routes": [
+    { "pattern": "ed-sacado.com", "custom_domain": true },
+    { "pattern": "www.ed-sacado.com", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  // Partage des révisions entre élèves (base D1 gratuite, créée le 12/11/2026, Europe de l'Ouest).
+  // Nouvelles tables : fichier dans migrations/, puis npx wrangler@4 d1 migrations apply sacado-partage --remote
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sacado-partage",
+      "database_id": "d3e56b18-6f6d-4d25-84ee-c630745677dc",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Fichiers de l'onglet Cloud. Sans R2, ils sont rangés dans la base D1 (20 Mo par élève, 350 Mo en tout).
+  // Pour passer à 100 Mo par élève (9 Go en tout, gratuit jusqu'à 10 Go) : activer R2 dans le tableau de
+  // bord Cloudflare (moyen de paiement demandé, rien n'est facturé sous 10 Go), créer le compartiment
+  // « npx wrangler@4 r2 bucket create sacado-fichiers », puis enlever les // ci-dessous et republier.
+  // "r2_buckets": [{ "binding": "FILES", "bucket_name": "sacado-fichiers" }],
+  // Ménage toutes les heures : révisions expirées, dossiers abandonnés.
+  "triggers": { "crons": ["17 * * * *"] },
+  // Aucun journal des requêtes : le relais ne garde rien.
+  "observability": { "enabled": false }
+}

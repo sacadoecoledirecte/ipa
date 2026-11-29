@@ -1,0 +1,34 @@
+appId: fr.sacado.app
+productName: Sacado
+directories:
+  # « build » : fichiers servant uniquement à fabriquer l'installateur.
+  # « resources » : fichiers utilisés par l'appli à l'exécution (icône de la zone de notification…).
+  buildResources: build
+  output: release
+files:
+  - '!**/.vscode/*'
+  - '!**/.claude/*'
+  - '!src/*'
+  - '!scripts/*'
+  - '!build/*'
+  - '!{dist,release}/**'
+  # Version web et appli Android : rien à voir avec l'appli Windows.
+  - '!{dist-web,android,android-signing,server,web-public,.wrangler}/**'
+  - '!{electron.vite.config,vite.ui.config,vite.web.config,capacitor.config}.{js,ts,mjs,cjs}'
+  - '!wrangler.jsonc'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json,*.tsbuildinfo}'
+  - '!{README.md,CHANGELOG.md}'
+asarUnpack:
+  - resources/**
+win:
+  target: nsis
+  icon: build/icon.png
+  executableName: Sacado
+nsis:
+  oneClick: true
+  perMachine: false
+  artifactName: Sacado-Setup-${version}.${ext}
+  shortcutName: Sacado
+  uninstallDisplayName: Sacado
+  createDesktopShortcut: true
+npmRebuild: false

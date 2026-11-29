@@ -1,0 +1,98 @@
+// Site web : propose l'appli qui correspond à l'appareil (Windows, Android) ou, sur iPhone, l'ajout à
+// l'écran d'accueil. Fermé avec la croix, il revient à la prochaine ouverture du site.
+
+import { useState, type ReactNode } from 'react'
+import { Download, Monitor, PlusSquare, Share, Smartphone, X } from 'lucide-react'
+
+/** Liens de téléchargement (Dropbox). À mettre à jour quand une nouvelle version est publiée. */
+export const DOWNLOADS = {
+  windows:
+    'https://www.dropbox.com/scl/fi/y9ho9y1tgwr13hauw5h75/Sacado-Setup-0.9.0.exe?rlkey=9i5sf67nxifq8a9629rgzpzxh&st=jdtonztw&dl=1',
+  android:
+    'https://www.dropbox.com/scl/fi/spkrj6slr74opbwy4c3s6/Sacado-0.9.0.apk?rlkey=yma8sy1ccjf91gqn8oot1ygke&st=et06a58y&dl=1',
+  /** Appli iPhone (.ipa, à installer avec AltStore ou SideStore). Vide tant qu'elle n'est pas publiée. */
+  ios: '',
+  /** Extension pour navigateur (copiée dans le site par « npm run extension »). */
+  extension: '/telechargements/Sacado-extension.zip'
+}
+
+/** Page d'aide : installer l'extension (ordinateur) ou l'appli (Android, iPhone). */
+export const INSTALL_PAGE = '/installer'
+
+export type Device = 'windows' | 'android' | 'ios' | null
+
+export function detectDevice(): Device {
+  // En développement : ?appareil=ios pour voir le bandeau d'un autre appareil.
+  const forced = import.meta.env.DEV ? new URLSearchParams(location.search).get('appareil') : null
+  if (forced === 'windows' || forced === 'android' || forced === 'ios') return forced
+  const ua = navigator.userAgent
+  // iPad récent : se présente comme un Mac, mais avec un écran tactile.
+  if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) return 'ios'
+  if (/Android/i.test(ua)) return 'android'
+  if (/Windows/i.test(ua)) return 'windows'
+  return null
+}
+
+/** Déjà ajouté à l'écran d'accueil (ouvert comme une appli) : inutile de le reproposer sur iPhone. */
+function isStandalone(): boolean {
+  return matchMedia('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true
+}
+
+/**
+ * aboveTabs : fixé en bas de l'écran, au-dessus des onglets du téléphone.
+ * inline : dans le flux de la page (écran de connexion), pour ne jamais recouvrir un bouton.
+ */
+export function InstallBanner({ aboveTabs = false, inline = false }: { aboveTabs?: boolean; inline?: boolean }): ReactNode {
+  const [device] = useState(detectDevice)
+  const [closed, setClosed] = useState(false)
+  if (closed || !device || (device === 'ios' && isStandalone())) return null
+
+  return (
+    <aside
+      className={`install-banner ${aboveTabs ? 'above-tabs' : ''} ${inline ? 'inline' : ''}`}
+      role={inline ? 'complementary' : 'dialog'}
+      aria-label="Installer Sacado"
+    >
+      <button className="icon-btn install-close" onClick={() => setClosed(true)} aria-label="Fermer">
+        <X size={17} />
+      </button>
+      <div className="install-icon">{device === 'windows' ? <Monitor size={20} /> : <Smartphone size={20} />}</div>
+      <div className="install-body">
+        {device === 'windows' && (
+          <>
+            <strong>Sacado pour Windows</strong>
+            <p>Les alertes même navigateur fermé, l’IA gratuite sur ton PC et la mini-fenêtre « prochain cours ».</p>
+            <a className="btn btn-primary btn-small" href={DOWNLOADS.windows} rel="noopener">
+              <Download size={14} /> Télécharger pour Windows
+            </a>
+            <p className="install-note">
+              Si Windows affiche « Windows a protégé votre ordinateur » : Informations complémentaires → Exécuter quand même.
+            </p>
+          </>
+        )}
+        {device === 'android' && (
+          <>
+            <strong>L’appli Android</strong>
+            <p>Plus rapide, avec les alertes sur ton téléphone.</p>
+            <a className="btn btn-primary btn-small" href={DOWNLOADS.android} rel="noopener">
+              <Download size={14} /> Télécharger l’appli (APK)
+            </a>
+            <p className="install-note">Ouvre le fichier téléchargé et autorise « Installer des applis inconnues ».</p>
+          </>
+        )}
+        {device === 'ios' && (
+          <>
+            <strong>L’appli Sacado pour iPhone</strong>
+            <p>Gratuite, avec AltStore ou SideStore. Elle ouvre ton EcoleDirecte directement depuis ton téléphone.</p>
+            <a className="btn btn-primary btn-small" href={`${INSTALL_PAGE}#iphone`}>
+              <Smartphone size={14} /> Comment l’installer
+            </a>
+            <p className="install-note">
+              Pour Pronote seulement, tu peux aussi toucher <Share size={12} /> Partager → <PlusSquare size={12} /> Sur l’écran d’accueil.
+            </p>
+          </>
+        )}
+      </div>
+    </aside>
+  )
+}

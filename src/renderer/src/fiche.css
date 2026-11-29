@@ -1,0 +1,1465 @@
+/* Fiche de révision Sacado (components/FicheSheet.tsx) : mise en page « manuel scolaire » pour
+   les élèves dys, avec l'identité Bento de l'appli (logo, blocs arrondis, post-it).
+
+   Règles de lisibilité suivies (guides de l'association britannique de la dyslexie, manuels « dys ») :
+   - police sans empattement pensée pour la lecture (Lexend), grande, interlignage 1,6, lettres et mots espacés ;
+   - texte aligné à gauche, jamais justifié, pas de césure, pas d'italique ni de majuscules continues ;
+   - une seule colonne, une idée par ligne, lignes alternées pour ne pas sauter de ligne ;
+   - mots importants en gras surligné ; texte gris très foncé plutôt que noir pur ;
+   - le même code couleur sur toutes les fiches : jaune clair « à retenir », gris « cours », bleu
+     « définitions », vert « méthodes », post-it « attention », violet « exercices ».
+   La feuille reste claire même en thème sombre : c'est une page à imprimer. */
+
+.fsheet {
+  --ink: #1d2130;
+  --ink-2: #3b4051;
+  --ink-3: #646b7c;
+  --paper: #ffffff;
+  --line: #e2e5ec;
+  --accent: hsl(var(--h, 240) 58% 38%);
+  --accent-soft: hsl(var(--h, 240) 85% 95%);
+  --accent-mid: hsl(var(--h, 240) 70% 87%);
+  --mark: #ffe58f;
+  --key-bg: #fff8dc;
+  --key-ink: #7a5600;
+  --lesson-bg: #f3f5f9;
+  --zebra: #ffffff;
+  --def-bg: #e8f1ff;
+  --def-ink: #1d4e98;
+  --method-bg: #e6f5ec;
+  --method-ink: #17673f;
+  --train-bg: #f1ecff;
+  --train-ink: #5a39a8;
+  container-type: inline-size;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 28px 22px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--border, #e1e4ea);
+  border-radius: 28px;
+  font-family: 'Lexend Variable', 'Lexend', 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 350;
+  line-height: 1.65;
+  letter-spacing: 0.012em;
+  word-spacing: 0.06em;
+  text-align: left;
+  hyphens: none;
+  overflow-wrap: break-word;
+}
+.fsheet * {
+  text-align: left;
+}
+.fsheet strong {
+  font-weight: 650;
+  color: var(--ink);
+  background: linear-gradient(transparent 52%, var(--mark) 52%);
+  padding: 0 2px;
+  border-radius: 3px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+/* Pas d'italique : difficile à lire pour les dys. On met en valeur autrement. */
+.fsheet em,
+.fsheet i:not(.fs-write i) {
+  font-style: normal;
+  font-weight: 550;
+  color: var(--ink-2);
+}
+
+/* ------------------------------------------------------------ En-tête */
+
+.fs-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.fs-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+}
+.fs-brand {
+  font-weight: 700;
+  font-size: 16px;
+  margin-right: auto;
+}
+.fs-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.fs-subject {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.fs-date {
+  background: var(--ink);
+  color: #fff;
+}
+.fs-title-wrap {
+  margin: 18px 0 18px;
+  padding-bottom: 14px;
+  border-bottom: 4px solid var(--accent-mid);
+}
+.fs-doc-kicker {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.fs-title {
+  margin: 2px 0 0;
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+/* ------------------------------------------------- Encadrés (une colonne) */
+
+.fs-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.fs-block {
+  border-radius: 22px;
+  padding: 16px 20px 18px;
+  min-width: 0;
+}
+/* Impression : un encadré peut continuer sur la page suivante, mais jamais au milieu d'une ligne,
+   et jamais un titre seul en bas de page. */
+.fs-block-title,
+.fs-part-head,
+.fs-method-title {
+  break-after: avoid;
+}
+.fs-key,
+.fs-warn,
+.fs-example {
+  break-inside: avoid;
+}
+.fs-block-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 0;
+  border: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--tone-ink, var(--ink));
+}
+.fs-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--tone-ink, var(--accent));
+  flex: none;
+}
+
+.fs-key {
+  --tone-ink: var(--key-ink);
+  background: var(--key-bg);
+  border: 2px solid #f6e3a1;
+}
+.fs-key .fs-points li {
+  font-weight: 500;
+}
+.fs-def {
+  --tone-ink: var(--def-ink);
+  background: var(--def-bg);
+}
+.fs-method {
+  --tone-ink: var(--method-ink);
+  background: var(--method-bg);
+}
+.fs-memo {
+  --tone-ink: var(--accent);
+  background: var(--lesson-bg);
+}
+.fs-train {
+  --tone-ink: var(--train-ink);
+  background: var(--train-bg);
+}
+
+/* Le cours : une partie = un encadré numéroté */
+.fs-lesson {
+  background: var(--lesson-bg);
+}
+.fs-part-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.fs-part-num {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+.fs-part-titles {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.fs-kicker {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.3;
+}
+.fs-part-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+/* Une idée par ligne, lignes alternées (on suit plus facilement le texte) */
+.fs-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.fs-points li {
+  position: relative;
+  margin: 0;
+  padding: 6px 12px 6px 32px;
+  border-radius: 12px;
+  break-inside: avoid;
+}
+.fs-points li + li {
+  margin-top: 2px;
+}
+.fs-lesson .fs-points li:nth-child(even) {
+  background: var(--zebra);
+}
+.fs-points li::before {
+  content: '';
+  position: absolute;
+  left: 13px;
+  top: calc(6px + 0.82em - 4px);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--tone-ink, var(--accent));
+}
+
+/* Définitions : chaque mot dans sa petite carte */
+.fs-defs {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.fs-def-item {
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 10px 14px;
+  break-inside: avoid;
+}
+.fs-def-item dt {
+  font-weight: 700;
+  color: var(--def-ink);
+}
+.fs-def-item dd {
+  margin: 2px 0 0;
+}
+.fs-def-item strong,
+.fs-def-item dt strong {
+  background: none;
+  padding: 0;
+}
+
+/* Méthodes : étapes numérotées dans des pastilles */
+.fs-method-item + .fs-method-item {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 2px dashed #bfe3cd;
+}
+.fs-method-title {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--method-ink);
+}
+.fs-steps,
+.fs-questions,
+.fs-answers-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.fs-steps li,
+.fs-questions li,
+.fs-answers-list li {
+  position: relative;
+  padding: 5px 0 5px 40px;
+  break-inside: avoid;
+}
+/* Numéro écrit dans la page (pas de compteur CSS : il ne passe pas dans le PDF du site) */
+.fs-n {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  background: var(--tone-ink, var(--accent));
+}
+.fs-example {
+  margin-top: 8px;
+  padding: 10px 14px;
+  background: var(--paper);
+  border-radius: 14px;
+  border-left: 0;
+}
+.fs-example-label {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--method-bg);
+  color: var(--method-ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Tableau « à connaître par cœur » : lignes alternées */
+.fs-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--paper);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.fs-table th {
+  background: var(--accent-mid);
+  color: var(--ink);
+  font-weight: 700;
+}
+.fs-table th,
+.fs-table td {
+  padding: 8px 12px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.fs-table tbody tr:nth-child(even) td {
+  background: #f7f8fb;
+}
+.fs-table tr:last-child td {
+  border-bottom: 0;
+}
+.fs-table td:first-child {
+  font-weight: 600;
+}
+
+/* Post-it des pièges (comme sur l'accueil de l'appli), droit pour rester lisible */
+.fs-warn {
+  --tone-ink: #7a5d00;
+  --mark: transparent;
+  position: relative;
+  background: linear-gradient(170deg, #fff6a8, #ffee80);
+  border-radius: 8px 8px 26px 8px;
+  box-shadow: 0 10px 14px -12px rgba(70, 50, 10, 0.5);
+  color: #3a3410;
+}
+.fs-warn strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.fs-warn .fs-icon {
+  background: rgba(255, 255, 255, 0.65);
+}
+
+/* Exercices : lignes pour écrire sous chaque question (feuille imprimée) */
+.fs-write {
+  display: block;
+  margin-top: 4px;
+}
+.fs-write i {
+  display: block;
+  height: 1.75em;
+  border-bottom: 1.5px dotted #a99bd3;
+}
+
+/* Corrigé, à la fin */
+.fs-answers {
+  --tone-ink: var(--ink-2);
+  background: var(--paper);
+  border: 2px dashed var(--line);
+  color: var(--ink-2);
+}
+
+/* ------------------------------------------- Blocs choisis par l'IA (0.8)
+   Toutes les tailles en em : elles suivent la taille du texte (écran ou feuille A4). */
+
+.fsheet {
+  --analyse-bg: #fdeee8;
+  --analyse-ink: #9a3d1c;
+  --plan-bg: #e2f4f3;
+  --plan-ink: #0f6b66;
+  --tip-bg: #ffecf4;
+  --tip-ink: #a3215e;
+  --extrait-bg: #fbf7ee;
+  --extrait-ink: #6b5531;
+}
+.fs-block-names {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.fs-block-kicker {
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Grande partie : barre de la couleur de la matière, pas d'encadré */
+.fs-part {
+  margin: 0.6em 0 0;
+  padding: 0.1em 0 0.1em 0.85em;
+  border-left: 0.42em solid var(--accent);
+  break-after: avoid;
+}
+.fs-part-sub {
+  display: block;
+  font-size: 0.9em;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.3;
+}
+.fs-part .fs-part-title {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.fs-part strong,
+.fs-block-title strong {
+  background: none;
+  padding: 0;
+}
+
+/* Cours rédigé : des paragraphes, sans encadré */
+.fs-prose {
+  padding: 0 0.3em;
+}
+.fs-prose-title {
+  margin: 0 0 0.3em;
+  font-size: 1.14em;
+  font-weight: 650;
+  color: var(--accent);
+  break-after: avoid;
+}
+.fs-prose p {
+  margin: 0 0 0.6em;
+  line-height: 1.6;
+}
+.fs-prose p:last-child {
+  margin-bottom: 0;
+}
+
+/* Énoncé à connaître : barre à gauche, comme dans un manuel */
+.fs-prop {
+  padding: 0.75em 1.2em 0.8em;
+  background: var(--accent-soft);
+  border-left: 0.42em solid var(--accent);
+  border-radius: 0 0.9em 0.9em 0;
+  break-inside: avoid;
+}
+.fs-prop-head {
+  font-weight: 700;
+  font-size: 1.05em;
+  margin-bottom: 0.25em;
+}
+.fs-prop-label {
+  display: inline-block;
+  margin-right: 0.5em;
+  padding: 0 0.55em;
+  border-radius: 0.4em;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.88em;
+  font-weight: 600;
+}
+.fs-prop-text {
+  font-weight: 500;
+}
+.fs-prop .fs-example-label {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Formules : cartes blanches, deux par ligne quand elles sont courtes */
+.fs-formula {
+  --tone-ink: var(--accent);
+  background: var(--accent-soft);
+}
+.fs-formula-grid {
+  display: grid;
+  gap: 0.5em;
+}
+.fs-formula-grid.two {
+  grid-template-columns: 1fr 1fr;
+}
+.fs-formula-card {
+  display: grid;
+  gap: 0.15em;
+  padding: 0.55em 0.8em;
+  background: var(--paper);
+  border-radius: 0.9em;
+  break-inside: avoid;
+}
+.fsheet .fs-formula-card * {
+  text-align: center;
+}
+.fs-formula-main {
+  font-size: 1.3em;
+  font-weight: 600;
+}
+.fs-formula-legend {
+  font-size: 0.9em;
+  color: var(--ink-2);
+}
+.fs-formula-main strong {
+  background: none;
+  padding: 0;
+}
+@container (max-width: 560px) {
+  .fs-formula-grid.two {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Exemple résolu : cadre en pointillés */
+.fs-solved {
+  --tone-ink: var(--accent);
+  padding: 0.7em 1.2em 0.8em;
+  border: 2px dashed var(--accent-mid);
+  border-radius: 1.1em;
+}
+.fs-solved .fs-block-title {
+  font-size: 1.1em;
+  margin-bottom: 0.4em;
+}
+.fs-solved .fs-icon {
+  background: var(--accent-soft);
+}
+.fs-solved-q {
+  margin-bottom: 0.4em;
+}
+
+/* Frise chronologique : dates, trait vertical avec des points, événements */
+.fs-time {
+  --tone-ink: var(--accent);
+  background: var(--accent-soft);
+}
+/* Une seule grille pour toutes les lignes : les dates ont la même largeur, le trait est droit. */
+.fs-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(4.5em, max-content) 1fr;
+}
+.fs-timeline li {
+  display: contents;
+}
+.fs-time-date {
+  padding: 0.3em 0.8em 0.3em 0;
+  font-weight: 650;
+  color: var(--accent);
+  text-align: right !important;
+}
+.fs-time-event {
+  position: relative;
+  padding: 0.3em 0 0.3em 1.2em;
+  border-left: 2px solid var(--accent);
+}
+.fs-time-event::before {
+  content: '';
+  position: absolute;
+  left: -0.4em;
+  top: calc(0.3em + 0.82em - 0.34em);
+  width: 0.68em;
+  height: 0.68em;
+  margin-left: -1px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Analyse de texte : citation · procédé · interprétation */
+.fs-analyse {
+  --tone-ink: var(--analyse-ink);
+  background: var(--analyse-bg);
+}
+.fs-analysis {
+  background: var(--paper);
+  border-radius: 0.9em;
+  overflow: hidden;
+}
+.fs-analysis-head,
+.fs-analysis-row {
+  display: grid;
+  grid-template-columns: 34% 22% 1fr;
+}
+.fs-analysis-head > span,
+.fs-analysis-row > span {
+  padding: 0.45em 0.7em;
+  min-width: 0;
+}
+.fs-analysis-head {
+  background: #f9d9cb;
+  color: var(--analyse-ink);
+  font-weight: 650;
+  font-size: 0.9em;
+}
+.fs-analysis-row {
+  border-top: 1px solid #f3d6ca;
+  break-inside: avoid;
+}
+.fs-analysis-row:nth-child(odd) {
+  background: #fff8f5;
+}
+.fs-quote-text {
+  font-weight: 500;
+}
+.fs-device {
+  font-weight: 650;
+  color: var(--analyse-ink);
+  font-size: 0.95em;
+}
+@container (max-width: 560px) {
+  .fs-analysis-head {
+    display: none;
+  }
+  .fs-analysis-row {
+    grid-template-columns: 1fr;
+  }
+  .fs-analysis-row > span {
+    padding: 0.15em 0.8em;
+  }
+  .fs-analysis-row > span:first-child {
+    padding-top: 0.6em;
+  }
+  .fs-analysis-row > span:last-child {
+    padding-bottom: 0.6em;
+  }
+}
+
+/* Citation à connaître : grand guillemet, sans encadré */
+.fs-citation {
+  position: relative;
+  margin: 0.2em 0;
+  padding: 0 0.6em 0 2.6em;
+}
+.fs-citation::before {
+  content: '“';
+  position: absolute;
+  left: 0.15em;
+  top: -0.25em;
+  font-size: 3.6em;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-mid);
+}
+.fs-citation blockquote {
+  margin: 0;
+  font-size: 1.12em;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.fs-citation figcaption {
+  margin-top: 0.25em;
+  font-weight: 650;
+  color: var(--accent);
+  font-size: 0.95em;
+}
+.fs-citation-comment {
+  margin: 0.35em 0 0;
+  color: var(--ink-2);
+}
+
+/* Texte à apprendre : comme sur papier, numéros tous les 5 vers */
+.fs-extrait {
+  --tone-ink: var(--extrait-ink);
+  background: var(--extrait-bg);
+  border: 1px solid #efe5cf;
+}
+.fs-extrait-author {
+  margin: -0.2em 0 0.4em;
+  font-size: 0.92em;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+.fs-lines {
+  font-size: 1.05em;
+  line-height: 1.6;
+}
+.fs-line {
+  display: grid;
+  grid-template-columns: 1fr;
+  break-inside: avoid;
+}
+.fs-lines.counted .fs-line {
+  grid-template-columns: 1.6em 1fr;
+  gap: 0.9em;
+}
+.fs-line-n {
+  font-size: 0.7em;
+  color: #b3a07a;
+  text-align: right !important;
+  padding-top: 0.45em;
+}
+.fs-stanza {
+  height: 0.7em;
+}
+
+/* Enchaînement : cartes reliées par des flèches */
+.fs-chain {
+  --tone-ink: var(--accent);
+  background: var(--lesson-bg);
+}
+.fs-chain-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.fs-chain-list li {
+  padding: 0.45em 0.8em;
+  background: var(--paper);
+  border-radius: 0.8em;
+  break-inside: avoid;
+}
+.fs-chain-list li + li {
+  margin-top: 1.5em;
+  position: relative;
+}
+.fs-chain-list li + li::before {
+  content: '↓';
+  position: absolute;
+  left: 50%;
+  top: -1.45em;
+  transform: translateX(-50%);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.1em;
+}
+.fs-chain-list.inline {
+  flex-direction: row;
+  align-items: stretch;
+}
+.fs-chain-list.inline li {
+  flex: 1 1 0;
+  display: grid;
+  place-items: center;
+}
+.fsheet .fs-chain-list.inline li * {
+  text-align: center;
+}
+.fs-chain-list.inline li + li {
+  margin: 0 0 0 1.6em;
+}
+.fs-chain-list.inline li + li::before {
+  content: '→';
+  left: -0.8em;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.3em;
+}
+@container (max-width: 560px) {
+  .fs-chain-list.inline {
+    flex-direction: column;
+  }
+  .fs-chain-list.inline li + li {
+    margin: 1.5em 0 0;
+  }
+  .fs-chain-list.inline li + li::before {
+    content: '↓';
+    left: 50%;
+    top: -1.45em;
+    transform: translateX(-50%);
+    font-size: 1.1em;
+  }
+}
+
+/* Plan : I, II, III dans des pastilles, puis A, B, C */
+.fs-plan {
+  --tone-ink: var(--plan-ink);
+  background: var(--plan-bg);
+}
+.fs-plan-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.fs-plan-list > li + li {
+  margin-top: 0.5em;
+}
+.fs-plan-part {
+  position: relative;
+  padding: 0.22em 0 0.22em 3em;
+  font-weight: 650;
+}
+.fs-plan-part .fs-roman {
+  top: 0.22em;
+  width: 2.3em;
+}
+.fs-plan-points {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 3em;
+}
+.fs-plan-points li {
+  display: grid;
+  grid-template-columns: 1.5em 1fr;
+}
+.fs-plan-letter {
+  font-weight: 650;
+  color: var(--plan-ink);
+}
+
+/* Carte mentale : branches en cartes de couleur, deux par ligne */
+.fs-map {
+  --tone-ink: var(--accent);
+  background: var(--lesson-bg);
+}
+.fs-map-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6em;
+}
+.fs-branch {
+  --tone-ink: var(--b);
+  padding: 0.7em 0.7em 0.6em;
+  background: var(--paper);
+  border-radius: 0.9em;
+  border-top: 0.3em solid var(--b);
+  break-inside: avoid;
+}
+.fs-branch-title {
+  display: block;
+  font-weight: 650;
+  color: var(--b);
+  margin-bottom: 0.15em;
+}
+.fs-branch .fs-points li {
+  padding-top: 0.15em;
+  padding-bottom: 0.15em;
+}
+.fs-branch-0 { --b: var(--def-ink); }
+.fs-branch-1 { --b: var(--method-ink); }
+.fs-branch-2 { --b: var(--analyse-ink); }
+.fs-branch-3 { --b: var(--train-ink); }
+.fs-branch-4 { --b: var(--plan-ink); }
+.fs-branch-5 { --b: var(--key-ink); }
+.fs-branch-6 { --b: var(--tip-ink); }
+.fs-branch-7 { --b: var(--ink-2); }
+@container (max-width: 560px) {
+  .fs-map-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Programme */
+.fs-code {
+  --tone-ink: var(--ink);
+  background: var(--lesson-bg);
+}
+.fsheet .fs-code-pre {
+  margin: 0;
+}
+.fs-code-explain {
+  margin-top: 0.5em;
+}
+
+/* Astuces (rose), encadré nommé (couleur de la matière), plan (turquoise) */
+.fs-tip {
+  --tone-ink: var(--tip-ink);
+  background: var(--tip-bg);
+}
+.fs-tip .fs-points li {
+  font-weight: 500;
+}
+.fs-callout {
+  --tone-ink: var(--accent);
+  background: var(--accent-soft);
+}
+.fs-callout-text {
+  font-size: 1.05em;
+  font-weight: 500;
+}
+.fs-lesson {
+  --tone-ink: var(--accent);
+}
+
+/* Code (NSI) */
+.fsheet code {
+  font-family: 'Cascadia Mono', Consolas, 'Courier New', monospace;
+  font-size: 0.92em;
+  letter-spacing: 0;
+  word-spacing: 0;
+  background: rgba(17, 19, 24, 0.07);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+.fsheet pre {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  background: #1c1f27;
+  color: #f2f3f6;
+  border-radius: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+.fsheet pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+.fsheet .md-block p {
+  margin: 0 0 6px;
+}
+
+/* Anciennes fiches (Markdown) dans les encadrés */
+.fsheet ul,
+.fsheet ol {
+  margin: 0;
+}
+.fs-md ul,
+.fs-md ol {
+  padding-left: 1.3em;
+}
+.fs-md li {
+  margin: 4px 0;
+}
+.fs-md h3 {
+  font-size: 1.05em;
+  margin: 10px 0 4px;
+}
+.fs-md p {
+  margin: 0 0 8px;
+}
+.fsheet .fs-md table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 0;
+  background: var(--paper);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.fsheet .fs-md th {
+  background: var(--accent-mid);
+  color: var(--ink);
+}
+.fsheet .fs-md th,
+.fsheet .fs-md td {
+  padding: 8px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+}
+.fsheet .fs-md td {
+  background: var(--paper);
+}
+.fsheet .fs-md tr:last-child td {
+  border-bottom: 0;
+}
+
+.fs-note {
+  margin: 14px 4px 0;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+.fs-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-3);
+}
+
+/* Pendant que l'IA écrit : les encadrés apparaissent un à un */
+.fs-live .fs-block,
+.fs-live .fs-part,
+.fs-live .fs-prose,
+.fs-live .fs-prop,
+.fs-live .fs-solved,
+.fs-live .fs-citation {
+  animation: fs-in 0.35s ease-out both;
+}
+@keyframes fs-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@container (max-width: 560px) {
+  .fs-title {
+    font-size: 25px;
+  }
+  .fs-block {
+    padding: 14px 14px 16px;
+  }
+  .fs-points li {
+    padding-left: 28px;
+  }
+  .fs-points li::before {
+    left: 10px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .fsheet {
+    padding: 18px 14px 16px;
+    border-radius: 22px;
+  }
+}
+
+/* Version « feuille A4 » (.fs-compact) : sans cadre, mêmes règles de lisibilité. Utilisée pour
+   l'impression (Windows : PDF direct) et pour le PDF fabriqué dans la page (site, Android).
+   Toutes les tailles dépendent de --s (taille du texte) : on règle tout le PDF d'un seul coup. */
+.fsheet.fs-compact {
+  /* Taille « petite » (≈ 8 pt), choisie par l'utilisateur après comparaison de trois tailles. */
+  --s: var(--pdf-size, 11px);
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  font-size: var(--s);
+  line-height: 1.58;
+}
+.fs-compact .fs-logo {
+  width: calc(var(--s) * 2.2);
+  height: calc(var(--s) * 2.2);
+  border-radius: calc(var(--s) * 0.65);
+}
+.fs-compact .fs-brand {
+  font-size: calc(var(--s) * 1.15);
+}
+.fs-compact .fs-pill {
+  font-size: calc(var(--s) * 0.9);
+  padding: calc(var(--s) * 0.28) calc(var(--s) * 0.95);
+}
+.fs-compact .fs-title-wrap {
+  margin: calc(var(--s) * 0.9) 0;
+  padding-bottom: calc(var(--s) * 0.75);
+  border-bottom-width: 3px;
+}
+.fs-compact .fs-doc-kicker {
+  font-size: calc(var(--s) * 1);
+}
+.fs-compact .fs-title {
+  font-size: calc(var(--s) * 1.87);
+}
+.fs-compact .fs-grid {
+  gap: calc(var(--s) * 0.75);
+}
+.fs-compact .fs-block {
+  padding: calc(var(--s) * 0.9) calc(var(--s) * 1.2) calc(var(--s) * 0.97);
+  border-radius: calc(var(--s) * 1.35);
+}
+.fs-compact .fs-block-title {
+  font-size: calc(var(--s) * 1.16);
+  gap: calc(var(--s) * 0.6);
+  margin-bottom: calc(var(--s) * 0.52);
+}
+.fs-compact .fs-icon {
+  width: calc(var(--s) * 2);
+  height: calc(var(--s) * 2);
+  border-radius: calc(var(--s) * 0.6);
+}
+.fs-compact .fs-icon svg {
+  width: calc(var(--s) * 1.15);
+  height: calc(var(--s) * 1.15);
+}
+.fs-compact .fs-part-head {
+  gap: calc(var(--s) * 0.75);
+  margin-bottom: calc(var(--s) * 0.6);
+}
+.fs-compact .fs-part-num {
+  width: calc(var(--s) * 2.24);
+  height: calc(var(--s) * 2.24);
+  border-radius: calc(var(--s) * 0.7);
+  font-size: calc(var(--s) * 1.16);
+}
+.fs-compact .fs-part-title {
+  font-size: calc(var(--s) * 1.27);
+}
+.fs-compact .fs-kicker {
+  font-size: calc(var(--s) * 0.86);
+}
+.fs-compact .fs-points li {
+  padding: calc(var(--s) * 0.3) calc(var(--s) * 0.75) calc(var(--s) * 0.3) calc(var(--s) * 2.1);
+  border-radius: calc(var(--s) * 0.75);
+}
+.fs-compact .fs-points li::before {
+  left: calc(var(--s) * 0.82);
+  top: calc(var(--s) * 0.3 + 0.79em - var(--s) * 0.26);
+  width: calc(var(--s) * 0.52);
+  height: calc(var(--s) * 0.52);
+}
+.fs-compact .fs-steps li,
+.fs-compact .fs-questions li,
+.fs-compact .fs-answers-list li {
+  padding: calc(var(--s) * 0.22) 0 calc(var(--s) * 0.22) calc(var(--s) * 2.54);
+}
+.fs-compact .fs-n {
+  top: calc(var(--s) * 0.22);
+  width: calc(var(--s) * 1.8);
+  height: calc(var(--s) * 1.8);
+  border-radius: calc(var(--s) * 0.55);
+  font-size: calc(var(--s) * 0.93);
+}
+.fs-compact .fs-method-title {
+  font-size: calc(var(--s) * 1.2);
+}
+.fs-compact .fs-method-item + .fs-method-item {
+  margin-top: calc(var(--s) * 0.9);
+  padding-top: calc(var(--s) * 0.9);
+}
+.fs-compact .fs-example {
+  margin-top: calc(var(--s) * 0.5);
+  padding: calc(var(--s) * 0.6) calc(var(--s) * 0.9);
+  border-radius: calc(var(--s) * 0.9);
+}
+.fs-compact .fs-example-label {
+  font-size: calc(var(--s) * 0.88);
+}
+.fs-compact .fs-defs {
+  gap: calc(var(--s) * 0.5);
+}
+.fs-compact .fs-def-item {
+  padding: calc(var(--s) * 0.52) calc(var(--s) * 0.9);
+  border-radius: calc(var(--s) * 0.9);
+}
+.fs-compact .fs-table {
+  border-radius: calc(var(--s) * 0.9);
+}
+.fs-compact .fs-table th,
+.fs-compact .fs-table td {
+  padding: calc(var(--s) * 0.37) calc(var(--s) * 0.75);
+}
+.fs-compact .fs-note {
+  font-size: calc(var(--s) * 0.95);
+}
+.fs-compact .fs-foot {
+  margin-top: calc(var(--s) * 0.9);
+  padding-top: calc(var(--s) * 0.52);
+  font-size: calc(var(--s) * 0.78);
+  break-inside: avoid;
+}
+.fs-compact * {
+  animation: none !important;
+}
+
+/* Copie de la fiche réservée à l'impression */
+.print-root {
+  display: none;
+}
+
+/* Copie dessinée hors de l'écran pour fabriquer le PDF (lib/pdf.ts), à la largeur d'une page A4 */
+.pdf-root {
+  position: fixed;
+  left: -12000px;
+  top: 0;
+  width: 726px;
+  background: #fff;
+  pointer-events: none;
+}
+/* Dans le PDF du site, ces infos vont en bas de chaque page (avec le numéro de page). */
+.pdf-root .fs-foot {
+  display: none;
+}
+/* À l'impression : le pied de fiche reste avec la fin du contenu (pas seul sur une page). */
+.fs-foot {
+  break-before: avoid;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 9mm 9mm 10mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+  body > :not(.print-root) {
+    display: none !important;
+  }
+  .print-root {
+    display: block !important;
+  }
+  .print-root * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+/* ================================================= Lecteur de PDF (fiche) */
+
+.pdfv {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.pdfv-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 4px;
+}
+.pdfv-pages {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-3);
+}
+.pdfv-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+}
+.pdfv-percent {
+  min-width: 52px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+/* La zone des pages : toute la hauteur de la fiche (on fait défiler la page normalement) ; elle défile
+   de côté quand on zoome. Deux doigts = zoom de la fiche (pas celui du navigateur). */
+.pdfv-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  min-height: 320px;
+  padding: 12px;
+  border-radius: var(--radius);
+  background: var(--bg-sunken);
+  touch-action: pan-x pan-y;
+  /* Seulement de côté (pas de « page précédente » en glissant une fiche zoomée) : la molette, elle,
+     doit faire défiler la page même quand la souris est sur le PDF. */
+  overscroll-behavior-x: contain;
+}
+.pdfv-pages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 auto;
+}
+.pdfv-page {
+  position: relative;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(20, 24, 40, 0.12), 0 8px 24px -12px rgba(20, 24, 40, 0.25);
+  overflow: hidden;
+}
+.pdfv-page canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.pdfv-loading {
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+}
+@media (max-width: 760px) {
+  .pdfv-scroll {
+    padding: 8px;
+  }
+}
+
+/* ================================================= Partage des révisions */
+
+.share-modal {
+  width: min(560px, 100%);
+}
+.share-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm, 14px);
+  background: var(--bg-sunken);
+}
+.share-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 15px;
+}
+.share-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.share-row .text-input {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+.share-code-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.share-code {
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: 12px;
+  background: var(--bg-elev);
+  border: 1px dashed var(--border-strong);
+  user-select: all;
+}
+.share-code-input {
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.share-code-input::placeholder {
+  font-family: var(--font, inherit);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.share-hint {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+.share-code-box .share-hint {
+  flex-basis: 100%;
+}
+.share-invite {
+  margin: 0 0 16px;
+}
+.share-invite .share-hint {
+  flex-basis: auto;
+}
+.share-folders {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.share-folders li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--bg-elev);
+}
+.share-folder-name {
+  font-weight: 700;
+}
+.share-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-3);
+}
+.share-pseudo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rev-shared-badge {
+  margin-left: auto;
+  color: var(--text-3);
+  display: inline-flex;
+}
+.rev-share-note,
+.rev-shares li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--text-2);
+}
+.rev-share-note {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm, 14px);
+  background: var(--bg-sunken);
+}
+.rev-shares {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.rev-shares .link-btn {
+  margin-left: auto;
+}
+.page-revisions > .fsheet {
+  margin-bottom: 14px;
+}
+.rev-live .fsheet {
+  border: 0;
+  padding: 6px 2px 0;
+}

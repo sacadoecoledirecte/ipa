@@ -1,0 +1,569 @@
+/* =====================================================================
+   Onglet Cloud, visionneuse de fichiers, fenêtres du Cloud, et documents
+   de l'onglet Réviser (tuiles cochables avec aperçu).
+   ===================================================================== */
+
+.page-cloud {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.page-cloud .page-header {
+  margin-bottom: 0;
+}
+
+/* Fil d'Ariane : Cloud › Maths › Chapitre 4 */
+.crumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  font-size: 13.5px;
+  color: var(--text-3);
+}
+.crumbs .link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+}
+.crumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.crumb-here {
+  font-weight: 650;
+  color: var(--text-2);
+}
+
+/* Place utilisée */
+.usage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.usage-bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--bg-sunken, var(--bg-hover));
+  overflow: hidden;
+}
+.usage-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+  transition: width 0.3s;
+}
+.usage-bar span.full {
+  background: var(--danger);
+}
+.usage-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.cloud-off {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--bg-elev);
+  border: 1px dashed var(--border-strong);
+  font-weight: 600;
+}
+.cloud-off .btn {
+  margin-left: auto;
+}
+
+/* Liste des éléments d'un dossier */
+.drive-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.page-cloud .card > .drive-list + .share-row {
+  margin-top: 12px;
+}
+.drive-list > li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 12px;
+}
+.drive-list > li:hover {
+  background: var(--bg-hover);
+}
+.drive-list > li.drive-child {
+  margin-left: 22px;
+}
+.drive-list > li.drive-error {
+  padding: 10px 8px;
+  color: var(--danger);
+  font-size: 13.5px;
+}
+.drive-list > li.card-loading {
+  justify-content: center;
+  padding: 12px;
+}
+.drive-row {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 8px;
+  text-align: left;
+  border-radius: 12px;
+}
+.drive-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--bg-sunken, var(--bg-hover));
+  color: var(--text-2);
+}
+.drive-icon.folder {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent-text);
+}
+.drive-icon.rev {
+  background: var(--accent);
+  color: var(--on-accent, white);
+}
+.drive-icon.subject {
+  background: hsl(var(--h) 70% var(--sl) / var(--soft-a));
+  color: hsl(var(--h) 60% var(--st));
+}
+.drive-icon.small {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+.drive-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.drive-name {
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.drive-sub {
+  font-size: 12.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.drive-sub:empty {
+  display: none;
+}
+.drive-go {
+  margin-left: auto;
+  color: var(--text-3);
+  flex-shrink: 0;
+}
+.drive-list .icon-btn {
+  flex-shrink: 0;
+  margin-right: 4px;
+}
+
+/* Petite fenêtre (nom d'un dossier) */
+.modal-small {
+  width: min(420px, 100%);
+}
+
+/* Choix d'un dossier, ou d'une révision */
+.picker {
+  width: min(500px, 100%);
+}
+.picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: min(50vh, 420px);
+  overflow-y: auto;
+  margin: 0 -8px;
+}
+.picker-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px;
+  border-radius: 10px;
+  text-align: left;
+  font-weight: 600;
+}
+.picker-item:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+.picker-item > span:not(.drive-icon):not(.subject-dot):first-of-type,
+.picker-item > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.picker-item .muted {
+  flex: 0 0 auto !important;
+  font-weight: 500;
+  font-size: 12.5px;
+}
+.picker-go {
+  color: var(--text-3);
+  flex-shrink: 0;
+}
+
+/* Menu d'actions (⋮) : un panneau qui monte du bas sur téléphone, une petite fenêtre ailleurs. */
+.sheet {
+  width: min(360px, 100%);
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-lg);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  animation: sheet-in 0.16s ease-out;
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
+.sheet-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 8px 12px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+  min-width: 0;
+}
+.sheet-title strong {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sheet-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: left;
+}
+.sheet-item:hover {
+  background: var(--bg-hover);
+}
+.sheet-item.danger {
+  color: var(--danger);
+}
+
+/* Visionneuse */
+.fv-backdrop {
+  padding: 16px;
+}
+.fv {
+  width: min(980px, 100%);
+  height: min(92vh, 100%);
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.fv-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px 10px 18px;
+  border-bottom: 1px solid var(--border);
+}
+.fv-name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fv-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+.fv-body > .pdfv {
+  flex: 1;
+  min-height: 0;
+  margin-bottom: 0;
+}
+/* Dans la fenêtre d'aperçu, ce sont les pages du PDF qui défilent (la fenêtre, elle, ne bouge pas). */
+.fv-body > .pdfv > .pdfv-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 0;
+}
+.fv-loading,
+.fv-none {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--text-3);
+  padding: 30px;
+  text-align: center;
+}
+.fv-image {
+  max-width: 100%;
+  margin: auto;
+  padding: 16px;
+  object-fit: contain;
+}
+.fv-text {
+  margin: 0;
+  padding: 18px 20px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 13.5px;
+  line-height: 1.55;
+  user-select: text;
+}
+.fv-body > .form-error {
+  margin: 20px;
+}
+
+/* ------------------------------------------------------- Onglet Réviser */
+
+.test-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+.rev-tests li .test-main {
+  flex: 1;
+  min-width: 0;
+}
+.page-revisions > .card + .card {
+  margin-top: 18px;
+}
+.free-actions {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.free-actions .rev-action {
+  align-items: center;
+  text-align: center;
+  padding: 16px 10px;
+}
+.free-actions .rev-action-icon {
+  margin-bottom: 2px;
+}
+.rev-action.on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+@media (max-width: 640px) {
+  .free-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Documents lus par l'IA : des tuiles qu'on coche, avec « Voir » */
+.src-count {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--accent-text);
+}
+.src-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 10px;
+}
+.src-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 12px;
+  min-height: 150px;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.12s, background 0.12s;
+  outline: none;
+}
+.src-tile:hover {
+  border-color: var(--border-strong);
+}
+.src-tile:focus-visible {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+.src-tile.on {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, var(--bg));
+}
+.src-check {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  border: 2px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  color: transparent;
+  background: var(--bg-elev);
+}
+.src-tile.on .src-check {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent, white);
+}
+.src-thumb {
+  width: 44px;
+  height: 52px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+}
+.src-thumb.pdf {
+  color: #d64545;
+}
+.src-thumb.image {
+  color: #3a7bd5;
+}
+.src-name {
+  font-weight: 650;
+  font-size: 14px;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+.src-from {
+  font-size: 12px;
+  color: var(--text-3);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.src-view {
+  margin-top: auto;
+}
+.src-add {
+  align-items: center;
+  justify-content: center;
+  border-style: dashed;
+  color: var(--text-2);
+  font-weight: 650;
+  text-align: center;
+}
+.src-add:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+@media (max-width: 480px) {
+  .src-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .src-tile {
+    min-height: 140px;
+  }
+}
+
+/* Bouton « Créer la fiche » */
+.rev-go {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+.btn-big {
+  height: 52px;
+  padding: 0 28px;
+  font-size: 16px;
+  border-radius: 26px;
+}
+.btn-big svg {
+  width: 18px;
+  height: 18px;
+}
+@media (max-width: 760px) {
+  /* Au-dessus des onglets du bas, toujours à portée du pouce. */
+  .rev-go {
+    position: sticky;
+    bottom: calc(84px + var(--sab, 0px));
+    z-index: 5;
+  }
+  .rev-go .btn-big {
+    width: 100%;
+    box-shadow: var(--shadow-lg);
+  }
+  .rev-go .setting-note {
+    display: none;
+  }
+  .sheet-backdrop {
+    align-items: end;
+    padding: 0;
+  }
+  .sheet {
+    width: 100%;
+    border-radius: 22px 22px 0 0;
+    padding-bottom: calc(10px + var(--sab, 0px));
+  }
+  .fv-backdrop {
+    padding: 0;
+  }
+  .fv {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    border: 0;
+    padding-top: var(--sat, 0px);
+  }
+  .test-actions .btn {
+    padding: 0 10px;
+  }
+}

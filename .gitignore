@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+release/
+*.log
+*.tsbuildinfo
+.DS_Store
+dist-web/
+android-signing/
+.wrangler/
+# Copie de l'extension fabriquée par « npm run extension » (publiée avec le site).
+web-public/telechargements/
+# Réglages personnels de Claude Code.
+.claude/settings.local.json

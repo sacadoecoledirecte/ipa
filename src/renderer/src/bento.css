@@ -1,0 +1,939 @@
+/* =====================================================================
+   Style « Bento + post-it » (html[data-style='nouveau'], style par défaut)
+
+   - Couleurs de Sacado (comme le logo) : fond « papier » chaud, encre, et l'orange du sac pour ce qui
+     est actif (onglet, bouton principal), texte noir dessus, avec une ombre nette « sticker » dessous.
+   - Tuiles arrondies (28 px) : blanches pour les blocs, pastel aux couleurs de la matière pour les
+     devoirs.
+   - Post-it (un peu penché, bout de scotch, coin plié) pour ce qu'il ne faut pas oublier :
+     les interros et contrôles, les remarques du prof sur un devoir du site, les tâches perso.
+   - Police : Plus Jakarta Sans, incluse dans l'appli.
+   ===================================================================== */
+
+:root[data-style='nouveau'] {
+  --font: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font);
+  --bg: #f3eee7;
+  --bg-elev: #ffffff;
+  --bg-sunken: #e9e2d8;
+  --bg-hover: #ece5db;
+  --sidebar: #fbf8f3;
+  --border: #e6ded2;
+  --border-strong: #d2c7b7;
+  --text: #1a1712;
+  --text-2: #48423a;
+  --text-3: #6e675d;
+  --accent: #ff6b2c;
+  --accent-hover: #ff7d45;
+  --accent-soft: #ffe2d2;
+  --accent-text: #b5400d;
+  --accent-shadow: #c9400c;
+  --on-accent: #1a1712;
+  --badge: #1a1712;
+  --on-badge: #ffffff;
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-lg: 0 24px 60px rgba(60, 35, 10, 0.22);
+  --radius: 28px;
+  --radius-sm: 16px;
+  --tabbar-h: 72px;
+  /* Tuile d'une matière : hsl(teinte de la matière, --tile-s, --tile-l). */
+  --tile-s: 85%;
+  --tile-l: 91%;
+  --tile-ink: 27%;
+  --on-tile: rgba(255, 255, 255, 0.86);
+  /* Tuiles de l'accueil */
+  --t-mint: #c9f2dd;
+  --t-peach: #ffdcc8;
+  --t-sky: #d3e7ff;
+  --t-lilac: #ddd6ff;
+  /* Post-it */
+  --postit-y1: #fff6a8;
+  --postit-y2: #ffee80;
+  --postit-y-fold: #e3cf55;
+  --postit-p1: #ffdbe7;
+  --postit-p2: #ffcddf;
+  --postit-p-fold: #f0afc6;
+  --postit-shadow: 0 14px 16px -12px rgba(70, 50, 10, 0.45), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --tape: rgba(255, 255, 255, 0.72);
+  /* Fond de la page, pour le coin plié des post-it (qui redéfinissent --bg pour leur contenu). */
+  --page-bg: var(--bg);
+}
+
+:root[data-style='nouveau'][data-theme='dark'] {
+  --bg: #14120f;
+  --bg-elev: #201d19;
+  --bg-sunken: #0d0c0a;
+  --bg-hover: #2b2722;
+  --sidebar: #1a1714;
+  --border: #312c25;
+  --border-strong: #463f35;
+  --text: #f7f2ea;
+  --text-2: #c9bfb2;
+  --text-3: #9a9083;
+  --accent: #ff7a3d;
+  --accent-hover: #ff8f5c;
+  --accent-soft: #3d2517;
+  --accent-text: #ff9d6b;
+  --accent-shadow: #9a3208;
+  --on-accent: #1a1712;
+  --badge: #ff7a3d;
+  --on-badge: #1a1712;
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+  --tile-s: 28%;
+  --tile-l: 19%;
+  --tile-ink: 80%;
+  --on-tile: rgba(255, 255, 255, 0.1);
+  --t-mint: #1c3a2c;
+  --t-peach: #3e2a1e;
+  --t-sky: #1c2c43;
+  --t-lilac: #2a2548;
+  --postit-y1: #e4d87f;
+  --postit-y2: #d9cb6b;
+  --postit-y-fold: #a99c45;
+  --postit-p1: #e6b0c3;
+  --postit-p2: #dca1b6;
+  --postit-p-fold: #a86f84;
+  --postit-shadow: 0 14px 18px -12px rgba(0, 0, 0, 0.85);
+  --tape: rgba(255, 255, 255, 0.35);
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-style='nouveau']:not([data-theme='light']) {
+    --bg: #14120f;
+    --bg-elev: #201d19;
+    --bg-sunken: #0d0c0a;
+    --bg-hover: #2b2722;
+    --sidebar: #1a1714;
+    --border: #312c25;
+    --border-strong: #463f35;
+    --text: #f7f2ea;
+    --text-2: #c9bfb2;
+    --text-3: #9a9083;
+    --accent: #ff7a3d;
+    --accent-hover: #ff8f5c;
+    --accent-soft: #3d2517;
+    --accent-text: #ff9d6b;
+    --accent-shadow: #9a3208;
+    --on-accent: #1a1712;
+    --badge: #ff7a3d;
+    --on-badge: #1a1712;
+    --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+    --tile-s: 28%;
+    --tile-l: 19%;
+    --tile-ink: 80%;
+    --on-tile: rgba(255, 255, 255, 0.1);
+    --t-mint: #1c3a2c;
+    --t-peach: #3e2a1e;
+    --t-sky: #1c2c43;
+    --t-lilac: #2a2548;
+    --postit-y1: #e4d87f;
+    --postit-y2: #d9cb6b;
+    --postit-y-fold: #a99c45;
+    --postit-p1: #e6b0c3;
+    --postit-p2: #dca1b6;
+    --postit-p-fold: #a86f84;
+    --postit-shadow: 0 14px 18px -12px rgba(0, 0, 0, 0.85);
+    --tape: rgba(255, 255, 255, 0.35);
+  }
+}
+
+/* Texte posé sur la couleur principale (l'orange de Sacado) : l'encre. */
+[data-style='nouveau'] :is(
+    .btn-primary,
+    .edt-dayhead.today .edt-daynum,
+    .bubble.user,
+    .rev-action-icon,
+    .ai-setup-icon,
+    .edt-daytab.active,
+    .edt-daytab.active strong,
+    .edt-daytab.active i
+  ) {
+  color: var(--on-accent);
+}
+
+[data-style='nouveau'] body {
+  font-size: 15px;
+  letter-spacing: -0.005em;
+}
+[data-style='nouveau'] h1,
+[data-style='nouveau'] h2,
+[data-style='nouveau'] h3 {
+  letter-spacing: -0.025em;
+}
+
+/* ------------------------------------------------ Barre latérale */
+
+[data-style='nouveau'] .app {
+  grid-template-columns: 256px minmax(0, 1fr);
+}
+[data-style='nouveau'] .sidebar {
+  border-right: 0;
+  padding: 0 14px 14px;
+}
+[data-style='nouveau'] .brand {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+[data-style='nouveau'] .search-trigger {
+  height: 44px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--bg);
+}
+[data-style='nouveau'] .nav {
+  gap: 4px;
+  margin-top: 14px;
+}
+[data-style='nouveau'] .nav-item {
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 650;
+  gap: 12px;
+}
+[data-style='nouveau'] .nav-item.active {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 750;
+  box-shadow: 0 3px 0 var(--accent-shadow);
+}
+[data-style='nouveau'] .nav-item.active svg {
+  color: var(--on-accent);
+}
+[data-style='nouveau'] .nav-badge,
+[data-style='nouveau'] .nav-badge.accent {
+  min-width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--badge);
+  color: var(--on-badge);
+  font-weight: 800;
+}
+[data-style='nouveau'] .nav-item.active .nav-badge {
+  background: var(--on-accent);
+  color: var(--accent);
+}
+[data-style='nouveau'] .account-btn {
+  border-radius: 22px;
+  border-top: 0;
+  background: var(--bg-elev);
+}
+[data-style='nouveau'] .sync-status {
+  border-radius: 999px;
+}
+
+/* ------------------------------------------------ Éléments communs */
+
+[data-style='nouveau'] .page-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+[data-style='nouveau'] .page-subtitle {
+  font-size: 14.5px;
+  font-weight: 500;
+}
+[data-style='nouveau'] .dash-date {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+[data-style='nouveau'] .dash-hello h1 {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+[data-style='nouveau'] .dash-summary {
+  font-size: 15.5px;
+}
+
+[data-style='nouveau'] .card {
+  border: 0;
+  border-radius: 28px;
+  padding: 20px 22px;
+  box-shadow: none;
+}
+[data-style='nouveau'] .card-head h2 {
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--text-2);
+  letter-spacing: -0.01em;
+}
+[data-style='nouveau'] .card-head h2 svg {
+  color: var(--text-2);
+}
+
+[data-style='nouveau'] .btn {
+  height: 42px;
+  padding: 0 17px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--bg-elev);
+  font-weight: 700;
+  box-shadow: none;
+}
+[data-style='nouveau'] .btn:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+[data-style='nouveau'] .card .btn:not(.btn-primary):not(.btn-ghost) {
+  background: var(--bg);
+}
+[data-style='nouveau'] .btn-icon {
+  width: 42px;
+  padding: 0;
+}
+[data-style='nouveau'] .btn-small {
+  height: 34px;
+  padding: 0 13px;
+  font-size: 13px;
+}
+[data-style='nouveau'] .btn-block {
+  height: 50px;
+  font-size: 15.5px;
+}
+[data-style='nouveau'] .btn-primary,
+[data-style='nouveau'] .card .btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+/* « Sticker » : ombre nette sous ce qui est orange, comme le sac du logo ; le bouton s'enfonce au clic. */
+[data-style='nouveau'] .btn-primary:not(:disabled) {
+  box-shadow: 0 3px 0 var(--accent-shadow);
+  transition: background 0.12s, transform 0.08s, box-shadow 0.08s;
+}
+[data-style='nouveau'] .btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+[data-style='nouveau'] .btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--accent-shadow);
+}
+[data-style='nouveau'] .btn-ghost {
+  background: transparent;
+}
+[data-style='nouveau'] .icon-btn {
+  border-radius: 999px;
+}
+[data-style='nouveau'] .link-btn {
+  color: var(--text);
+  font-weight: 700;
+}
+
+[data-style='nouveau'] .segmented {
+  background: var(--bg-elev);
+  border: 0;
+  border-radius: 24px;
+  padding: 4px;
+  gap: 2px;
+}
+[data-style='nouveau'] .card .segmented {
+  background: var(--bg);
+}
+[data-style='nouveau'] .segmented button {
+  height: 38px;
+  border-radius: 20px;
+  padding: 0 16px;
+  font-weight: 700;
+  font-size: 13.5px;
+}
+[data-style='nouveau'] .segmented button.active {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 2px 0 var(--accent-shadow);
+}
+
+[data-style='nouveau'] .select {
+  height: 42px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 34px 0 16px;
+  background-color: var(--bg-elev);
+  box-shadow: none;
+  font-weight: 600;
+}
+[data-style='nouveau'] .card .select {
+  background-color: var(--bg);
+}
+[data-style='nouveau'] .field input {
+  height: 50px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  background: var(--bg);
+  font-size: 15.5px;
+}
+[data-style='nouveau'] .field input:focus,
+[data-style='nouveau'] .totp-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+[data-style='nouveau'] .date-input,
+[data-style='nouveau'] .text-input,
+[data-style='nouveau'] .num-input {
+  border-radius: 12px;
+}
+
+[data-style='nouveau'] .pill {
+  height: 26px;
+  padding: 0 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+[data-style='nouveau'] .pill-small {
+  height: 22px;
+  padding: 0 9px;
+  font-size: 11.5px;
+}
+[data-style='nouveau'] .done-check {
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--text);
+  background: var(--bg-elev);
+}
+[data-style='nouveau'] .done-check.is-done {
+  border-color: var(--ok);
+}
+[data-style='nouveau'] .attachment {
+  height: 42px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bg);
+  font-weight: 650;
+}
+[data-style='nouveau'] .attachment:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+
+/* Onglets d'un espace : une barre blanche, l'onglet actif en noir. */
+[data-style='nouveau'] .section-tabs-inner {
+  display: inline-flex;
+  max-width: 100%;
+  box-sizing: border-box;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 18px;
+  background: var(--bg-elev);
+  border-radius: 24px;
+}
+[data-style='nouveau'] .section-tab {
+  height: 42px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 20px;
+  background: transparent;
+  color: var(--text-2);
+  font-weight: 700;
+  font-size: 14px;
+}
+[data-style='nouveau'] .section-tab:hover {
+  color: var(--text);
+}
+[data-style='nouveau'] .section-tab.active {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 3px 0 var(--accent-shadow);
+}
+[data-style='nouveau'] .section-tab-badge {
+  background: var(--badge);
+  color: var(--on-badge);
+}
+[data-style='nouveau'] .section-tab.active .section-tab-badge {
+  background: var(--on-accent);
+  color: var(--accent);
+}
+
+/* ------------------------------------------------ Devoirs : une tuile pastel par matière */
+
+[data-style='nouveau'] .hw-days {
+  gap: 30px;
+}
+[data-style='nouveau'] .hw-day-title {
+  align-items: center;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  margin-bottom: 12px;
+}
+[data-style='nouveau'] .hw-day-date {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-2);
+  background: var(--bg-elev);
+  border-radius: 999px;
+  padding: 4px 11px;
+  letter-spacing: 0;
+}
+[data-style='nouveau'] .hw-day-count {
+  font-weight: 700;
+  letter-spacing: 0;
+}
+[data-style='nouveau'] .hw-list {
+  gap: 14px;
+}
+[data-style='nouveau'] .hw-card {
+  --tile-bg: hsl(var(--h) var(--tile-s) var(--tile-l));
+  --postit-under: var(--tile-bg);
+  position: relative;
+  background: var(--tile-bg);
+  border: 0;
+  border-radius: 28px;
+  box-shadow: none;
+  overflow: visible;
+}
+[data-style='nouveau'] .hw-card-bar {
+  display: none;
+}
+[data-style='nouveau'] .hw-card-body {
+  padding: 18px 20px 20px;
+}
+[data-style='nouveau'] .hw-card-head {
+  column-gap: 12px;
+}
+[data-style='nouveau'] .hw-subject {
+  font-size: 13.5px;
+  font-weight: 800;
+  background: var(--on-tile);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+[data-style='nouveau'] .hw-card.done .hw-subject {
+  text-decoration: none;
+}
+[data-style='nouveau'] .hw-card-meta {
+  color: hsl(var(--h) 35% var(--tile-ink));
+  font-weight: 600;
+  margin-top: 4px;
+}
+[data-style='nouveau'] .hw-content {
+  color: var(--text);
+  margin: 12px 0 0 42px;
+}
+[data-style='nouveau'] .hw-card .attachments,
+[data-style='nouveau'] .hw-card .skeleton-lines,
+[data-style='nouveau'] .hw-session,
+[data-style='nouveau'] .hw-card .site-files,
+[data-style='nouveau'] .site-card-foot {
+  margin-left: 42px;
+}
+[data-style='nouveau'] .hw-card .site-files .attachments {
+  margin-left: 0;
+}
+/* Cartes sans case à cocher (interros, jour par jour) : pas de retrait. */
+[data-style='nouveau'] .hw-card:has(.hw-card-head.no-check) :is(.hw-content, .attachments, .site-files, .hw-session) {
+  margin-left: 0;
+}
+[data-style='nouveau'] .hw-card .attachment {
+  background: var(--on-tile);
+}
+[data-style='nouveau'] .hw-card .skeleton-lines span {
+  background: var(--on-tile);
+}
+[data-style='nouveau'] .hw-session {
+  border-top-color: color-mix(in srgb, var(--text) 10%, transparent);
+}
+[data-style='nouveau'] .hw-session-body {
+  background: var(--on-tile);
+  border-radius: 16px;
+}
+[data-style='nouveau'] .hw-card .site-source {
+  color: hsl(var(--h) 35% var(--tile-ink));
+}
+[data-style='nouveau'] .hw-card .site-original,
+[data-style='nouveau'] .hw-card .site-files-title,
+[data-style='nouveau'] .hw-card .site-card-foot .link-btn {
+  color: hsl(var(--h) 25% var(--tile-ink));
+}
+[data-style='nouveau'] .hw-card.done {
+  opacity: 0.55;
+}
+[data-style='nouveau'] .kind-pill {
+  background: var(--on-tile);
+  color: var(--text);
+}
+[data-style='nouveau'] .kind-pill.kind-devoir,
+[data-style='nouveau'] .kind-pill.kind-afinir {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+[data-style='nouveau'] .site-clear-title {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+[data-style='nouveau'] .site-clear-line svg {
+  color: hsl(var(--h) 35% var(--tile-ink));
+}
+
+[data-style='nouveau'] .task-composer {
+  border: 0;
+  border-radius: 26px;
+  padding: 6px 6px 6px 18px;
+  min-height: 56px;
+}
+
+/* ------------------------------------------------ Post-it */
+
+/* Les interros (contrôles, interros du site, carte « Contrôles à venir », tuile de l'accueil). */
+[data-style='nouveau'] :is(.hw-card.test, .card-tests, .dash-tile.tile-test) {
+  --postit-fold: var(--postit-p-fold);
+  --text: #1f1218;
+  --text-2: #57303f;
+  --text-3: #66404e;
+  background: linear-gradient(180deg, var(--postit-p1), var(--postit-p2));
+}
+/* Les tâches perso et la remarque du prof sur un exercice. */
+[data-style='nouveau'] :is(.task-row, .site-clear-note) {
+  --postit-fold: var(--postit-y-fold);
+  --text: #1d1a0c;
+  --text-2: #4a4330;
+  --text-3: #5c5440;
+  background: linear-gradient(180deg, var(--postit-y1), var(--postit-y2));
+}
+[data-style='nouveau'] :is(.hw-card.test, .card-tests, .dash-tile.tile-test, .task-row, .site-clear-note) {
+  --bg: rgba(255, 255, 255, 0.55);
+  --bg-elev: rgba(255, 255, 255, 0.8);
+  --bg-hover: rgba(255, 255, 255, 0.4);
+  --bg-sunken: rgba(0, 0, 0, 0.07);
+  --on-tile: rgba(255, 255, 255, 0.7);
+  --accent: #111318;
+  --accent-hover: #2b2e38;
+  --on-accent: #ffffff;
+  position: relative;
+  color: var(--text);
+  border: 0;
+  border-radius: 4px;
+  box-shadow: var(--postit-shadow);
+  transform: rotate(-0.8deg);
+}
+/* Le bout de scotch… */
+[data-style='nouveau'] :is(.hw-card.test, .card-tests, .dash-tile.tile-test, .site-clear-note)::before {
+  content: '';
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  width: 64px;
+  height: 18px;
+  margin-left: -32px;
+  background: var(--tape);
+  transform: rotate(3deg);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  pointer-events: none;
+}
+/* … et le coin plié. */
+[data-style='nouveau'] :is(.hw-card.test, .card-tests, .dash-tile.tile-test, .task-row, .site-clear-note)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(to top left, var(--postit-under, var(--page-bg)) 50%, var(--postit-fold) 50%);
+  pointer-events: none;
+}
+[data-style='nouveau'] :is(.hw-card.test, .card-tests, .task-row) {
+  --postit-under: var(--page-bg);
+}
+[data-style='nouveau'] .hw-list > :nth-child(even):is(.hw-card.test, .task-row) {
+  transform: rotate(0.7deg);
+}
+[data-style='nouveau'] .hw-card.test .done-check,
+[data-style='nouveau'] .task-row .done-check {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: #1d1a0c;
+}
+[data-style='nouveau'] .card-tests .test-list li:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+[data-style='nouveau'] .card-tests .card-head h2,
+[data-style='nouveau'] .card-tests .card-head h2 svg {
+  color: #57303f;
+}
+[data-style='nouveau'] .card-tests .pill:not(.pill-danger):not(.pill-warn) {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+[data-style='nouveau'] .site-clear-note {
+  align-self: flex-start;
+  max-width: 94%;
+  margin: 8px 0 6px 2px;
+  padding: 14px 16px 12px;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  transform: rotate(-1.4deg);
+}
+[data-style='nouveau'] .site-clear-note svg {
+  color: var(--text-2);
+}
+
+[data-style='nouveau'] .task-row {
+  min-height: 60px;
+  padding: 14px 18px;
+  transform: rotate(0.6deg);
+}
+[data-style='nouveau'] .task-row .task-title {
+  font-weight: 700;
+}
+[data-style='nouveau'] .task-row .pill {
+  background: transparent;
+  color: var(--text-2);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ------------------------------------------------ Accueil : tuiles */
+
+[data-style='nouveau'] .dash-tile {
+  border: 0;
+  border-radius: 28px;
+}
+[data-style='nouveau'] .dash-tile.tile-todo {
+  background: var(--t-mint);
+}
+[data-style='nouveau'] .dash-tile.tile-msg {
+  background: var(--t-peach);
+}
+[data-style='nouveau'] .dash-tile.tile-grade {
+  background: var(--t-sky);
+}
+[data-style='nouveau'] .dash-tile.tile-test {
+  border-radius: 4px;
+  transform: rotate(-1.8deg);
+}
+[data-style='nouveau'] .dash-tile.tile-test:hover {
+  transform: rotate(-0.8deg) translateY(-2px);
+}
+
+/* ------------------------------------------------ Connexion et question de sécurité */
+
+[data-style='nouveau'] .login-screen {
+  background:
+    radial-gradient(620px 420px at 0% 0%, color-mix(in srgb, var(--t-peach) 90%, transparent), transparent 70%),
+    radial-gradient(560px 460px at 100% 100%, color-mix(in srgb, var(--postit-y1) 70%, transparent), transparent 70%), var(--bg);
+}
+[data-style='nouveau'] .login-card {
+  border: 0;
+  border-radius: 32px;
+}
+[data-style='nouveau'] .login-title {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+[data-style='nouveau'] .qcm-modal {
+  border: 0;
+  border-radius: 28px;
+}
+[data-style='nouveau'] .qcm-head,
+[data-style='nouveau'] .qcm-foot {
+  border-color: transparent;
+}
+[data-style='nouveau'] .qcm-head-icon {
+  border-radius: 16px;
+  background: var(--t-lilac);
+  color: var(--text);
+}
+[data-style='nouveau'] .qcm-choice {
+  min-height: 52px;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: var(--bg);
+  font-weight: 650;
+}
+[data-style='nouveau'] .qcm-choice.selected {
+  border-color: var(--accent);
+  background: var(--bg-elev);
+}
+[data-style='nouveau'] .qcm-foot .btn {
+  height: 50px;
+}
+
+/* ------------------------------------------------ Téléphone */
+
+@media (max-width: 760px) {
+  [data-style='nouveau'] body {
+    font-size: 15.5px;
+  }
+  [data-style='nouveau'] .page,
+  [data-style='nouveau'] .section-tabs {
+    padding-left: calc(16px + var(--sal));
+    padding-right: calc(16px + var(--sar));
+  }
+  [data-style='nouveau'] .m-topbar {
+    padding-top: calc(var(--sat) + 8px);
+    padding-bottom: 8px;
+  }
+  [data-style='nouveau'] .m-brand {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  [data-style='nouveau'] .m-top-actions {
+    gap: 6px;
+  }
+  [data-style='nouveau'] .m-icon-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 22px;
+    background: var(--bg-elev);
+    color: var(--text);
+  }
+  [data-style='nouveau'] .m-avatar-btn {
+    padding: 0;
+    margin-left: 0;
+  }
+  [data-style='nouveau'] .m-avatar-btn .avatar {
+    width: 44px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 800;
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+  [data-style='nouveau'] .m-avatar-btn.active .avatar {
+    box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+  }
+
+  /* Onglets du bas : des icônes, et l'onglet actif en pastille orange avec son nom. */
+  [data-style='nouveau'] .m-tabbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px calc(14px + var(--sar)) calc(10px + var(--sab)) calc(14px + var(--sal));
+    background: var(--bg-elev);
+    border-top: 0;
+    border-radius: 28px 28px 0 0;
+    box-shadow: 0 -10px 30px rgba(17, 19, 24, 0.07);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  [data-style='nouveau'] .m-tab {
+    flex: 0 0 auto;
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    height: 50px;
+    min-width: 50px;
+    padding: 0 13px;
+    border-radius: 25px;
+    color: var(--text-2);
+    font-size: 14px;
+    font-weight: 750;
+  }
+  [data-style='nouveau'] .m-tab-icon,
+  [data-style='nouveau'] .m-tab.active .m-tab-icon {
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    background: none;
+    color: inherit;
+  }
+  [data-style='nouveau'] .m-tab-label {
+    display: none;
+  }
+  [data-style='nouveau'] .m-tab.active {
+    background: var(--accent);
+    color: var(--on-accent);
+    padding: 0 18px;
+    box-shadow: 0 3px 0 var(--accent-shadow);
+  }
+  [data-style='nouveau'] .m-tab.active .m-tab-label {
+    display: inline;
+  }
+  [data-style='nouveau'] .m-tab svg {
+    width: 23px;
+    height: 23px;
+  }
+  [data-style='nouveau'] .m-badge {
+    top: -13px;
+    left: auto;
+    right: -19px;
+    background: var(--badge);
+    color: var(--on-badge);
+    border-color: var(--bg-elev);
+  }
+  /* Onglet actif : le nombre se met au coin de la pastille, sans cacher le nom. */
+  [data-style='nouveau'] .m-tab.active {
+    position: relative;
+  }
+  [data-style='nouveau'] .m-tab.active .m-tab-icon {
+    position: static;
+  }
+  [data-style='nouveau'] .m-tab.active .m-badge {
+    top: -7px;
+    right: -5px;
+    border-color: var(--bg-elev);
+  }
+  /* 6 onglets (avec Cloud) : un peu plus serrés pour tenir sur un téléphone de 360 px. */
+  [data-style='nouveau'] .m-tabbar.many {
+    padding-left: calc(8px + var(--sal));
+    padding-right: calc(8px + var(--sar));
+  }
+  [data-style='nouveau'] .m-tabbar.many .m-tab {
+    min-width: 44px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  [data-style='nouveau'] .m-tabbar.many .m-tab.active {
+    padding: 0 14px;
+  }
+  @media (max-width: 350px) {
+    [data-style='nouveau'] .m-tabbar.many .m-tab.active .m-tab-label {
+      display: none;
+    }
+  }
+
+  /* Onglets d'un espace : toute la largeur, parts égales. */
+  [data-style='nouveau'] .section-tabs-inner {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    width: 100%;
+    padding: 4px;
+    margin-bottom: 10px;
+  }
+  [data-style='nouveau'] .section-tab {
+    justify-content: center;
+    height: 44px;
+    padding: 0 10px;
+  }
+
+  [data-style='nouveau'] .page-header h1 {
+    font-size: 30px;
+  }
+  [data-style='nouveau'] .dash-hello h1 {
+    font-size: 32px;
+  }
+  [data-style='nouveau'] .card {
+    padding: 18px;
+  }
+  [data-style='nouveau'] .hw-card-body {
+    padding: 16px 16px 18px;
+  }
+  /* Sur téléphone, le texte d'un devoir prend toute la largeur de la tuile. */
+  [data-style='nouveau'] .hw-content,
+  [data-style='nouveau'] .hw-card .attachments,
+  [data-style='nouveau'] .hw-card .skeleton-lines,
+  [data-style='nouveau'] .hw-session,
+  [data-style='nouveau'] .hw-card .site-files,
+  [data-style='nouveau'] .site-card-foot {
+    margin-left: 0;
+  }
+  [data-style='nouveau'] .hw-card-meta {
+    grid-column: 1 / -1;
+  }
+  [data-style='nouveau'] .attachment-name {
+    max-width: 200px;
+  }
+  [data-style='nouveau'] .toolbar .select {
+    flex: 1 1 140px;
+  }
+}

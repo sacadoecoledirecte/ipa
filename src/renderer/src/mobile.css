@@ -1,0 +1,693 @@
+/* =====================================================================
+   Version téléphone et site web
+   - écrans étroits (≤ 760 px) : barre du haut, onglets en bas, pages sur une colonne ;
+   - marges de sécurité (encoche de l'iPhone, barres d'Android) ;
+   - hors de l'appli Windows : pas de barre de titre à dégager.
+   ===================================================================== */
+
+:root {
+  /* Capacitor (Android) injecte --safe-area-inset-* ; sinon, les valeurs du navigateur. */
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+  --tabbar-h: 62px;
+}
+
+.m-topbar,
+.m-tabbar {
+  display: none;
+}
+
+html:not([data-platform='desktop']) .titlebar {
+  height: 24px;
+  -webkit-app-region: no-drag;
+}
+
+/* Écrans tactiles : pas de raccourcis clavier affichés, pas de surbrillance grise au toucher. */
+@media (hover: none) {
+  .search-trigger kbd,
+  .compose-hint,
+  .palette-foot {
+    display: none;
+  }
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Site du prof */
+.hide-narrow {
+  display: inline;
+}
+
+/* ============================================================ Téléphone */
+
+@media (max-width: 760px) {
+  body {
+    font-size: 15px;
+    overscroll-behavior: none;
+  }
+
+  .app {
+    display: block;
+    height: 100vh;
+    height: 100dvh;
+  }
+
+  .sidebar,
+  .titlebar,
+  .hide-narrow {
+    display: none !important;
+  }
+
+  .main {
+    height: 100vh;
+    height: 100dvh;
+    padding-bottom: calc(var(--tabbar-h) + var(--sab) + 12px);
+    scroll-behavior: auto;
+    overscroll-behavior-y: contain;
+  }
+
+  .page {
+    padding: 4px calc(14px + var(--sar)) 24px calc(14px + var(--sal));
+  }
+
+  /* ------------------------------------------------------- Barre du haut */
+
+  .m-topbar {
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: calc(var(--sat) + 6px) calc(8px + var(--sar)) 6px calc(14px + var(--sal));
+    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    -webkit-backdrop-filter: saturate(1.5) blur(16px);
+    backdrop-filter: saturate(1.5) blur(16px);
+  }
+  .m-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .m-brand img {
+    border-radius: 7px;
+  }
+  .m-top-actions {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+  }
+  .m-icon-btn {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: var(--text-2);
+  }
+  .m-icon-btn:active:not(:disabled) {
+    background: var(--bg-hover);
+  }
+  .m-dot-warn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--warn);
+  }
+  .m-avatar-btn {
+    padding: 4px;
+    margin-left: 2px;
+  }
+  .m-avatar-btn .avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  /* --------------------------------------------------- Onglets du bas */
+
+  .m-tabbar {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    padding: 6px calc(4px + var(--sar)) calc(6px + var(--sab)) calc(4px + var(--sal));
+    background: color-mix(in srgb, var(--bg-elev) 90%, transparent);
+    -webkit-backdrop-filter: saturate(1.5) blur(18px);
+    backdrop-filter: saturate(1.5) blur(18px);
+    border-top: 1px solid var(--border);
+  }
+  .m-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 2px 0;
+    color: var(--text-3);
+    font-size: 11px;
+    font-weight: 600;
+    min-width: 0;
+  }
+  .m-tab-icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 30px;
+    border-radius: 15px;
+    transition: background 0.15s, color 0.15s;
+  }
+  .m-tab-label {
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .m-tab.active {
+    color: var(--text);
+  }
+  .m-tab.active .m-tab-icon {
+    background: var(--accent-soft);
+    color: var(--accent-text);
+  }
+  .m-badge {
+    position: absolute;
+    top: -4px;
+    left: calc(50% + 6px);
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: var(--danger);
+    color: white;
+    font-size: 10.5px;
+    font-weight: 700;
+    line-height: 1;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--bg-elev);
+    box-sizing: content-box;
+  }
+  .m-badge.accent {
+    background: var(--accent);
+  }
+
+  /* ------------------------------------------------- Menu « Plus » */
+
+  .m-sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: rgba(10, 12, 20, 0.42);
+    display: flex;
+    align-items: flex-end;
+    animation: fade-in 0.15s ease-out;
+  }
+  .m-sheet {
+    width: 100%;
+    background: var(--bg-elev);
+    border-radius: 22px 22px 0 0;
+    padding: 8px calc(16px + var(--sar)) calc(16px + var(--sab)) calc(16px + var(--sal));
+    box-shadow: var(--shadow-lg);
+    animation: sheet-up 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+    max-height: 85dvh;
+    overflow-y: auto;
+  }
+  .m-sheet-grip {
+    width: 40px;
+    height: 5px;
+    border-radius: 3px;
+    background: var(--border-strong);
+    margin: 0 auto 10px;
+  }
+  .m-sheet-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .m-sheet-head .account {
+    border: none;
+    margin: 0;
+    padding: 0;
+  }
+  .m-sheet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .m-sheet-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 6px 12px;
+    border-radius: 16px;
+    background: var(--bg-sunken);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.2;
+  }
+  .m-sheet-item.active {
+    background: var(--accent-soft);
+    color: var(--accent-text);
+  }
+  .m-sheet-icon {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: var(--bg-elev);
+    color: var(--accent);
+    box-shadow: var(--shadow-sm);
+  }
+  .m-sheet-icon .m-badge {
+    top: -6px;
+    left: auto;
+    right: -8px;
+  }
+  .m-sheet-sync {
+    width: 100%;
+    justify-content: center;
+    margin-top: 14px;
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(40%);
+    opacity: 0.4;
+  }
+}
+
+/* ============================================ Pages, version téléphone */
+
+@media (hover: none) {
+  .main::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-header {
+    align-items: flex-start;
+    gap: 12px;
+    margin: 6px 0 16px;
+  }
+  .page-header h1 {
+    font-size: 26px;
+  }
+  .page-actions {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+  .btn {
+    min-height: 36px;
+  }
+
+  /* Ajout d'une tâche : le titre sur une ligne, le reste dessous. */
+  .task-composer {
+    flex-wrap: wrap;
+    padding: 8px 8px 8px 12px;
+  }
+  .task-composer > input:first-of-type {
+    flex: 1 1 calc(100% - 32px);
+  }
+  .task-composer .date-input,
+  .task-composer .select {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  /* Emploi du temps : un jour à la fois. */
+  .edt-daytabs {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 6px;
+    margin: -4px 0 12px;
+  }
+  .edt-daytab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    padding: 7px 2px 6px;
+    border-radius: 14px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    color: var(--text-2);
+    min-width: 0;
+  }
+  .edt-daytab span {
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+  .edt-daytab strong {
+    font-family: var(--font-display);
+    font-size: 19px;
+    line-height: 1.2;
+    color: var(--text);
+  }
+  .edt-daytab i {
+    font-style: normal;
+    font-size: 10.5px;
+    color: var(--text-3);
+    white-space: nowrap;
+  }
+  .edt-daytab.today strong {
+    color: var(--accent-text);
+  }
+  .edt-daytab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: rgba(255, 255, 255, 0.85);
+  }
+  .edt-daytab.active strong,
+  .edt-daytab.active i {
+    color: white;
+  }
+  .edt-oneday .edt-dayname,
+  .edt-oneday .edt-daynum {
+    display: none;
+  }
+  .edt-oneday .edt-corner,
+  .edt-oneday .edt-dayhead:not(:has(.edt-allday)) {
+    display: none;
+  }
+  .edt-oneday .edt-lesson {
+    padding: 6px 10px 6px 12px;
+  }
+  .edt-oneday .edt-lesson-subject {
+    font-size: 14px;
+  }
+  .week-nav .btn:not(.btn-icon) {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Notes : moyenne générale en grand, les deux autres chiffres côte à côte. */
+  .stats {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .stat {
+    padding: 13px 14px;
+  }
+  .stat-main {
+    grid-column: 1 / -1;
+  }
+  .stat-text {
+    font-size: 19px;
+  }
+
+  /* Une matière : nom et moyenne en haut, notes en dessous. */
+  .subject-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'info avg'
+      'grades grades';
+    gap: 10px 12px;
+    padding: 13px 14px;
+  }
+  .subject-info {
+    grid-area: info;
+    min-width: 0;
+  }
+  .subject-grades {
+    grid-area: grades;
+  }
+  .subject-avg {
+    grid-area: avg;
+  }
+}
+
+.mail-back {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  /* Messagerie : la liste, puis le message seul. */
+  .page:has(.page-messages) {
+    padding: 4px calc(14px + var(--sar)) 24px calc(14px + var(--sal));
+  }
+  .page-messages {
+    height: auto;
+  }
+  .mail {
+    display: block;
+    height: auto;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+  .mail-list-pane {
+    border-right: none;
+  }
+  .mail-list-head {
+    padding: 4px 0 10px;
+  }
+  .mail-list {
+    overflow: visible;
+    padding: 6px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+  }
+  .page-messages:not(.reading) .mail-reader,
+  .page-messages.reading .mail-list-pane {
+    display: none;
+  }
+  .page-messages.reading .mail-reader {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: visible;
+  }
+  .mail-article {
+    padding: 14px 16px 22px;
+  }
+  .mail-article h2 {
+    font-size: 19px;
+  }
+  .mail-back {
+    display: inline-flex;
+    margin-bottom: 14px;
+  }
+  .mail-article-head {
+    flex-wrap: wrap;
+  }
+  .mail-body {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Couleurs des matières : le nom au-dessus des pastilles. */
+  .color-row {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 7px 0;
+  }
+  .color-name {
+    flex: 1 1 100%;
+  }
+  .swatches {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .swatch {
+    width: 22px;
+    height: 22px;
+  }
+  .toggle-row,
+  .setting-row {
+    padding: 11px 0;
+  }
+  .setting-row {
+    flex-wrap: wrap;
+  }
+  .about {
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Recherche : en haut de l'écran, toute la largeur. */
+  .palette-backdrop {
+    padding: calc(var(--sat) + 10px) 10px 0;
+    background: rgba(10, 12, 20, 0.5);
+  }
+  .palette {
+    width: 100%;
+    max-height: 72dvh;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Tiroirs (détail d'une note, d'un cours) : feuille qui monte du bas. */
+  .drawer-backdrop {
+    align-items: flex-end;
+    justify-content: stretch;
+    background: rgba(10, 12, 20, 0.45);
+  }
+  .drawer {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    max-height: 86dvh;
+    border-left: none;
+    border-radius: 22px 22px 0 0;
+    padding: 22px calc(20px + var(--sar)) calc(24px + var(--sab)) calc(20px + var(--sal));
+    animation: sheet-up 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+  }
+  .drawer-close {
+    top: 14px;
+    right: 14px;
+  }
+
+  /* Fenêtres (écrire un message, exporter l'agenda) : presque plein écran. */
+  .modal-backdrop {
+    padding: calc(var(--sat) + 8px) 8px calc(var(--sab) + 8px);
+    background: rgba(10, 12, 20, 0.5);
+  }
+  .modal {
+    max-height: 100%;
+    padding: 18px 16px;
+    border-radius: 18px;
+  }
+  .modal-actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Connexion : moins de marges, choix de la question de sécurité sur toute la largeur. */
+  .login-screen {
+    padding: calc(20px + var(--sat)) 14px calc(20px + var(--sab));
+  }
+  .login-card {
+    padding: 22px 18px;
+  }
+  .login-brand {
+    margin-bottom: 20px;
+  }
+  .qcm-choice {
+    padding: 13px 12px;
+  }
+}
+
+/* Connexion sur téléphone : le contenu qui défile ne passe pas sous l'heure et la batterie. */
+html:not([data-platform='desktop']) .login-drag {
+  height: var(--sat);
+  background: var(--bg);
+  z-index: 5;
+}
+
+/* =================================== Site : proposer l'appli (Windows, Android, iPhone) */
+
+.install-banner {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 45;
+  width: min(380px, calc(100vw - 24px));
+  display: flex;
+  gap: 12px;
+  padding: 16px 40px 16px 16px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-lg);
+  animation: sheet-up 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+.install-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.install-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.install-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+.install-body p {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 13px;
+}
+.install-body .btn {
+  margin-top: 4px;
+  text-decoration: none;
+}
+.install-body .install-note {
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+.install-steps {
+  margin: 2px 0 0;
+  padding-left: 18px;
+  color: var(--text-2);
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.install-steps svg {
+  vertical-align: -2px;
+  color: var(--accent-text);
+}
+
+@media (max-width: 760px) {
+  .install-banner {
+    left: 12px;
+    right: 12px;
+    width: auto;
+    bottom: calc(12px + var(--sab));
+  }
+  .install-banner.above-tabs {
+    bottom: calc(var(--tabbar-h) + var(--sab) + 10px);
+  }
+}

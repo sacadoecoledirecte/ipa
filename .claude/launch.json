@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ui-demo",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev:ui"],
+      "port": 5173
+    },
+    {
+      "name": "web-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev:web"],
+      "port": 5174
+    },
+    {
+      "name": "ui-demo-alt",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--config", "vite.ui.config.ts", "--port", "5175"],
+      "port": 5175
+    },
+    {
+      "name": "web-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "preview", "--config", "vite.web.config.ts", "--port", "4180", "--strictPort"],
+      "port": 4180
+    }
+  ]
+}

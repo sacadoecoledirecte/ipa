@@ -1,0 +1,91 @@
+# Fabrique l'appli iPhone de Sacado (Sacado-<version>.ipa, NON signée) sur un Mac de GitHub.
+#
+# Lancement : tout seul à chaque envoi sur « main », ou onglet « Actions » du dépôt → « Appli iPhone »
+# → « Run workflow ».
+# Résultat : en bas de la page de l'exécution, « Artifacts » → Sacado-ipa (un .zip qui contient le .ipa).
+#
+# Le .ipa n'est pas signé : AltStore ou SideStore le signent sur l'iPhone avec l'identifiant Apple
+# (gratuit) de l'élève. Aucun compte développeur Apple ni secret n'est nécessaire ici.
+
+name: Appli iPhone
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+    # Pas besoin de refaire l'appli pour un changement qui ne la concerne pas.
+    paths-ignore:
+      - 'README.md'
+      - 'extension/**'
+      - 'server/**'
+      - 'migrations/**'
+      - 'src/main/**'
+      - 'src/preload/**'
+      - 'wrangler.jsonc'
+
+# Un seul build à la fois : un nouvel envoi annule celui en cours.
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # Pas de scripts d'installation : inutile de télécharger Electron (appli Windows) sur ce Mac.
+      - name: Dépendances
+        run: npm ci --ignore-scripts
+
+      - name: Version web (contenu de l'appli)
+        run: npm run build:web
+
+      - name: Projet Xcode à jour
+        run: npx cap sync ios
+
+      - name: Compilation (sans signature)
+        run: |
+          xcodebuild -version
+          VERSION=$(node -p "require('./package.json').version")
+          BUILD=$(node -p "const [a,b,c]=require('./package.json').version.split('.').map(Number); a*10000+b*100+c")
+          xcodebuild \
+            -project ios/App/App.xcodeproj \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/dd" \
+            MARKETING_VERSION="$VERSION" \
+            CURRENT_PROJECT_VERSION="$BUILD" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - name: Paquet .ipa
+        run: |
+          APP="$RUNNER_TEMP/dd/Build/Products/Release-iphoneos/App.app"
+          test -d "$APP"
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$APP" "$RUNNER_TEMP/ipa/Payload/"
+          (cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/Sacado-$VERSION.ipa" Payload)
+          ls -la "Sacado-$VERSION.ipa"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Sacado-ipa
+          path: Sacado-*.ipa
+          if-no-files-found: error
+          retention-days: 30
