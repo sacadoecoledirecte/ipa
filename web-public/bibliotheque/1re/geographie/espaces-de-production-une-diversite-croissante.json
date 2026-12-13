@@ -1,0 +1,247 @@
+{
+  "format": 1,
+  "id": "geographie/espaces-de-production-une-diversite-croissante",
+  "titre": "Les espaces de production dans le monde : une diversité croissante",
+  "theme": "Thème 2 : Une diversification des espaces et des acteurs de la production",
+  "resume": "Des espaces productifs plus nombreux, variés et interconnectés : chaînes de valeur mondiales, essor des pays émergents, rôle des firmes multinationales, des États et du numérique, avec les études de cas d'Airbus et de la Silicon Valley.",
+  "dureeMin": 45,
+  "motsCles": ["espace productif", "système productif", "chaîne de valeur ajoutée", "firme multinationale", "division internationale du travail", "Airbus", "Silicon Valley", "délocalisation", "économie numérique", "production"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Un **espace productif** est un espace où l'on crée des richesses : champs, usines, ports, quartiers d'affaires, technopôles, stations touristiques, centres de données. Les **services** en font pleinement partie.",
+          "Les espaces productifs sont **de plus en plus nombreux, variés et interconnectés**. Ils se concentrent surtout dans les **métropoles** et sur les **littoraux**.",
+          "La production s'organise en **chaînes de valeur ajoutée** mondiales : conception, fabrication des composants, assemblage et vente se font dans des pays différents.",
+          "La carte de la production a changé : aux vieux pôles de la **Triade** (Amérique du Nord, Europe, Japon) s'ajoutent les pays émergents. La **Chine** réalise environ **28 à 29 %** de la production manufacturière mondiale en 2023.",
+          "Les **firmes multinationales** organisent la plupart des chaînes de production, mais d'autres **acteurs** comptent : États, collectivités, PME, centres de recherche. Les territoires sont **mis en concurrence**.",
+          "L'**économie numérique** élargit encore la diversité des espaces et des acteurs de la production."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment et pourquoi les espaces et les acteurs de la production se diversifient-ils et se recomposent-ils à l'échelle mondiale ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Production", "definition": "Création de biens (agricoles, industriels) ou de services qui ont une valeur économique." },
+          { "term": "Espace productif", "definition": "Espace aménagé et organisé par des acteurs pour produire des richesses : agricole, industriel, tertiaire, touristique, d'innovation." },
+          { "term": "Système productif", "definition": "Ensemble des activités productives d'un territoire, des acteurs qui les mènent et des liens (flux, réseaux) qui les relient entre elles et avec le reste du monde." },
+          { "term": "Chaîne de la valeur ajoutée", "definition": "Suite des étapes de fabrication d'un produit (recherche, conception, composants, assemblage, transport, vente, service après-vente) ; chaque étape ajoute de la valeur et peut être placée dans un pays différent." },
+          { "term": "Firme (ou entreprise) multinationale", "definition": "Entreprise qui a des filiales et des activités de production dans plusieurs pays, et qui organise ses chaînes de valeur à l'échelle mondiale." },
+          { "term": "Flux", "definition": "Déplacement de biens, de personnes, de capitaux ou d'informations entre des lieux." },
+          { "term": "Délocalisation", "definition": "Transfert d'une activité de production d'un pays vers un autre, souvent pour réduire les coûts. L'inverse est la **relocalisation**." },
+          { "term": "Technopôle", "definition": "Espace qui rassemble entreprises innovantes, universités et laboratoires pour favoriser la recherche et l'innovation (Silicon Valley, Sophia Antipolis)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces productifs de plus en plus divers",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "tableau",
+        "title": "Les grands types d'espaces productifs",
+        "columns": ["Type", "Exemples", "Caractéristiques"],
+        "rows": [
+          ["Agricole", "Corn Belt (États-Unis), Mato Grosso (Brésil)", "Grandes exploitations mécanisées, tournées vers l'exportation ; ailleurs, petites exploitations familiales."],
+          ["Industriel", "Delta de la rivière des Perles (Chine), Nord du Mexique", "Usines d'assemblage, main-d'œuvre nombreuse, liens avec les ports."],
+          ["Tertiaire et financier", "La City de Londres, Manhattan, Singapour", "Banques, sièges sociaux, services aux entreprises, dans les métropoles."],
+          ["D'innovation", "Silicon Valley, Bangalore (Inde)", "Universités, laboratoires, start-ups, capitaux à risque."],
+          ["Touristique", "Littoraux méditerranéens, Caraïbes, Alpes", "Hôtels, stations, parcs de loisirs ; production de services."],
+          ["Minier et énergétique", "Pilbara (Australie, fer), golfe Persique (pétrole)", "Extraction de matières premières exportées par de grands ports."]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un monde de la production devenu multipolaire",
+        "text": "Jusqu'aux années 1970, l'essentiel de la production industrielle et des services se concentrait dans la **Triade** (Amérique du Nord, Europe de l'Ouest, Japon). Depuis, la mondialisation a fait émerger de nouveaux pôles.\n\nLa **Chine** est devenue l'« atelier du monde » : elle réalise environ 28 à 29 % de la valeur ajoutée manufacturière mondiale en 2023 (selon les données de l'ONU et de la Banque mondiale). L'**Inde** s'est spécialisée dans les services informatiques (Bangalore) et devient aussi un lieu d'assemblage de smartphones. L'**Asie du Sud-Est** (Vietnam, Thaïlande, Malaisie), le **Mexique** ou l'**Europe centrale** attirent des usines grâce à leurs coûts plus bas et à leur proximité avec de grands marchés.\n\nLes pays anciennement industrialisés ont perdu des usines (**désindustrialisation**) mais gardent les activités qui créent le plus de valeur : recherche, conception, marketing, finance. Ils cherchent aujourd'hui à **relocaliser** certaines productions jugées stratégiques (médicaments, semi-conducteurs, batteries)."
+      },
+      {
+        "type": "partie",
+        "title": "Des chaînes de valeur mondiales",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "etapes",
+        "title": "La chaîne de valeur d'un smartphone (exemple simplifié)",
+        "steps": [
+          "Recherche et conception dans le pays du siège de la firme (par exemple en Californie).",
+          "Fabrication des composants dans plusieurs pays : puces à Taïwan ou en Corée du Sud, écrans en Corée ou au Japon.",
+          "Assemblage par un sous-traitant dans un pays à coûts de main-d'œuvre plus faibles (Chine, Inde, Vietnam).",
+          "Transport par conteneurs vers les marchés du monde entier.",
+          "Vente, publicité et services (applications, stockage en ligne) : une grande partie de la valeur revient à la firme qui a conçu le produit."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Qui crée la valeur ?",
+        "text": "Dans une chaîne de valeur, les étapes ne rapportent pas toutes autant. La **conception** (au début) et la **commercialisation** (à la fin) créent beaucoup de valeur ; l'**assemblage**, au milieu, en crée peu. Cette idée est souvent représentée par la « courbe du sourire », proposée au début des années 1990 par Stan Shih, fondateur de l'entreprise taïwanaise Acer.\n\nC'est ce qui explique la **division internationale du travail** actuelle : les activités de conception restent dans les métropoles des pays riches, tandis que l'assemblage se fait là où la main-d'œuvre est moins chère. Mais cette organisation change : la Chine, Taïwan ou la Corée du Sud conçoivent eux aussi des produits de haute technologie.\n\nSelon la CNUCED (rapport sur l'investissement dans le monde, 2013), environ **80 % du commerce mondial** passait par des chaînes de valeur liées aux firmes multinationales."
+      },
+      {
+        "type": "partie",
+        "title": "Des acteurs de plus en plus nombreux",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "Les acteurs de la production",
+        "items": [
+          "**Les firmes multinationales** organisent les chaînes de valeur et choisissent où produire.",
+          "**Les États** attirent ou retiennent les entreprises : zones économiques spéciales, baisses d'impôts, subventions, infrastructures, plans industriels (par exemple « Made in China 2025 », lancé en 2015).",
+          "**Les collectivités locales** (régions, villes) aménagent des zones d'activités, des technopôles, des ports.",
+          "**Les PME et les start-ups**, souvent sous-traitantes ou innovantes, sont intégrées aux réseaux des grandes firmes.",
+          "**Les universités et les centres de recherche** fournissent l'innovation et la main-d'œuvre qualifiée.",
+          "**Les acteurs du numérique** (grandes plateformes, centres de données, travailleurs indépendants en ligne) créent de nouveaux espaces productifs, parfois loin des métropoles.",
+          "**Les territoires sont mis en concurrence** : coûts de main-d'œuvre, savoir-faire, fiscalité, qualité des réseaux, stabilité politique comptent dans le choix d'implantation."
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : les espaces de l'industrie aéronautique européenne, une production en réseau",
+        "statement": "Montrer qu'Airbus organise une production en réseau, de l'échelle européenne à l'échelle mondiale.",
+        "solution": "**Une entreprise européenne** : Airbus est née d'une coopération entre industriels français, allemands, britanniques et espagnols. Son siège juridique est aux Pays-Bas, ses principaux sites sont à **Toulouse** et à **Hambourg**.\n\n**Une production éclatée** : les grandes pièces sont fabriquées dans plusieurs pays (tronçons de fuselage à Saint-Nazaire et Hambourg, ailes à Broughton au Royaume-Uni, empennages horizontaux à Getafe en Espagne), puis acheminées vers les chaînes d'assemblage final, notamment par les avions-cargos **Beluga**.\n\n**Des chaînes d'assemblage sur plusieurs continents** : les avions de la famille A320 sont assemblés à Toulouse, à Hambourg, mais aussi à **Tianjin** (Chine) et à **Mobile** (États-Unis), au plus près de grands marchés.\n\n**Un réseau de sous-traitants** : des milliers de fournisseurs (moteurs, équipements, électronique) participent à la production, par exemple autour de Toulouse et de Bordeaux.\n\n**Une production mondiale** : en 2024, Airbus a livré **766 avions** commerciaux à 86 clients dans le monde.\n\n**Bilan** : l'aéronautique européenne montre une chaîne de valeur organisée en réseau, qui relie des espaces productifs spécialisés de plusieurs pays."
+      },
+      {
+        "type": "texte",
+        "title": "Étude de cas : la Silicon Valley, un espace productif intégré de l'échelle locale à l'échelle mondiale",
+        "text": "Au sud de San Francisco, en Californie, la **Silicon Valley** est le premier pôle mondial d'innovation numérique. À l'échelle **locale**, elle rassemble l'université de **Stanford**, des laboratoires, des investisseurs en capital-risque et des milliers de start-ups, autour des sièges d'Apple (Cupertino), de Google (Mountain View), de Meta (Menlo Park) ou de Nvidia (Santa Clara).\n\nÀ l'échelle **mondiale**, ces firmes conçoivent des produits fabriqués en Asie, vendus dans le monde entier, et attirent des ingénieurs de tous les pays.\n\nCet espace a aussi des **limites** : prix du logement très élevés, embouteillages, inégalités sociales fortes, concurrence d'autres pôles (Seattle, Austin, Shenzhen, Bangalore)."
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : les grands espaces productifs mondiaux (légende organisée)",
+        "parts": [
+          {
+            "title": "Les pôles majeurs de la production",
+            "points": [
+              "Plages rouges : les trois grands pôles (Amérique du Nord, Europe de l'Ouest, Asie orientale avec la Chine, le Japon et la Corée du Sud).",
+              "Carrés noirs : les grands centres de commandement et de conception (New York, Londres, Paris, Tokyo, Shanghai, Silicon Valley)."
+            ]
+          },
+          {
+            "title": "Des espaces productifs plus nombreux",
+            "points": [
+              "Plages orange : les nouveaux espaces industriels (Asie du Sud-Est, Inde, Nord du Mexique, Europe centrale).",
+              "Triangles verts : grands espaces agricoles exportateurs (Corn Belt, Brésil, Argentine).",
+              "Triangles marron : espaces miniers et pétroliers (Australie, golfe Persique)."
+            ]
+          },
+          {
+            "title": "Des espaces interconnectés",
+            "points": [
+              "Flèches : les principaux flux de marchandises entre l'Asie orientale, l'Europe et l'Amérique du Nord.",
+              "Ronds bleus : les grands ports et hubs (Shanghai, Singapour, Rotterdam)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une carte",
+        "steps": [
+          "Présenter la carte : titre, auteur, date, source, échelle, espace représenté.",
+          "Lire la légende : repérer comment elle est organisée et ce que représente chaque figuré.",
+          "Décrire : relever les grands ensembles, les concentrations, les contrastes, les flux, avec des lieux précis.",
+          "Expliquer : utiliser ses connaissances pour donner les causes de la répartition (coûts, marchés, littoraux, métropoles, politiques publiques).",
+          "Critiquer : la carte simplifie, elle date, elle peut oublier des informations (par exemple les services, difficiles à cartographier)."
+        ],
+        "example": "Carte des chaînes d'assemblage d'Airbus. Description : sites en France, en Allemagne, en Espagne, au Royaume-Uni, plus Tianjin et Mobile. Explication : Airbus produit en réseau et assemble près de ses grands marchés (Chine, États-Unis). Critique : la carte ne montre pas les milliers de sous-traitants ni les flux de pièces."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Oublier les **services** : un quartier d'affaires ou une station touristique sont aussi des espaces productifs.",
+          "Croire que tout est délocalisé vers les pays pauvres : les activités de conception et de commandement restent surtout dans les métropoles des pays riches, et certaines productions sont relocalisées.",
+          "Réduire les acteurs aux seules firmes multinationales : le programme insiste sur le rôle des États et des autres acteurs publics.",
+          "Confondre la **valeur** produite et le **lieu** où l'objet est assemblé : un objet assemblé en Chine peut rapporter surtout à une firme américaine."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Une diversité croissante des espaces de production",
+        "branches": [
+          { "title": "Espaces", "items": ["Agricoles, industriels, tertiaires", "Technopôles, tourisme, mines", "Métropoles et littoraux"] },
+          { "title": "Recomposition", "items": ["De la Triade au monde multipolaire", "Chine : environ 28-29 % (2023)", "Désindustrialisation et relocalisations"] },
+          { "title": "Chaînes de valeur", "items": ["Conception, assemblage, vente", "Courbe du sourire", "Division internationale du travail"] },
+          { "title": "Acteurs", "items": ["Firmes multinationales", "États et collectivités", "PME, start-ups, universités", "Numérique"] },
+          { "title": "Études de cas", "items": ["Airbus : 766 avions livrés en 2024", "Silicon Valley"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Définir chaîne de la valeur ajoutée et donner un exemple.",
+            "answer": "C'est la suite des étapes de fabrication d'un produit (conception, composants, assemblage, transport, vente), chaque étape ajoutant de la valeur et pouvant se faire dans un pays différent. Exemple : un smartphone conçu en Californie, avec des puces fabriquées à Taïwan, assemblé en Chine ou en Inde, puis vendu dans le monde entier."
+          },
+          {
+            "question": "Pourquoi l'assemblage est-il souvent réalisé dans les pays émergents ?",
+            "answer": "Parce que l'assemblage demande beaucoup de main-d'œuvre et crée peu de valeur : les firmes le placent là où les salaires sont plus bas, où il existe des sous-traitants nombreux, de bons ports et des États qui offrent des avantages (zones économiques spéciales). C'est le cas en Chine, en Inde ou au Vietnam."
+          },
+          {
+            "question": "Montrer que l'État est un acteur de la production. Deux exemples.",
+            "answer": "L'État attire les entreprises en créant des zones économiques spéciales (comme Shenzhen en Chine), en finançant des infrastructures (ports, autoroutes, réseaux numériques) ou en lançant des plans industriels (« Made in China 2025 » en 2015). Il peut aussi participer directement : Airbus est né d'une coopération voulue par plusieurs États européens."
+          },
+          {
+            "question": "En quoi la Silicon Valley est-elle un espace productif intégré de l'échelle locale à l'échelle mondiale ?",
+            "answer": "À l'échelle locale, elle rassemble l'université de Stanford, des laboratoires, des investisseurs et des milliers d'entreprises qui coopèrent. À l'échelle mondiale, ses firmes (Apple, Google, Meta, Nvidia) conçoivent des produits fabriqués en Asie et vendus partout, et attirent des talents du monde entier. Elle relie donc un territoire local très spécialisé aux réseaux mondiaux."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Lequel de ces lieux N'EST PAS un espace productif ?",
+      "choix": ["Une station de ski", "Un quartier d'affaires", "Un centre de données", "Aucun : tous sont des espaces productifs"],
+      "reponse": 3,
+      "explication": "Les services (tourisme, finance, numérique) produisent aussi des richesses : ce sont des espaces productifs."
+    },
+    {
+      "question": "Quelle part environ de la production manufacturière mondiale la Chine réalisait-elle en 2023 ?",
+      "choix": ["Environ 5 %", "Environ 28 à 29 %", "Environ 60 %", "Environ 90 %"],
+      "reponse": 1,
+      "explication": "La Chine réalise environ 28 à 29 % de la valeur ajoutée manufacturière mondiale en 2023 : c'est le premier pays industriel du monde."
+    },
+    {
+      "question": "Dans la « courbe du sourire », quelles étapes créent le plus de valeur ?",
+      "choix": ["La conception et la commercialisation", "L'assemblage", "Le transport", "L'extraction des matières premières"],
+      "reponse": 0,
+      "explication": "La conception (au début) et la vente et les services (à la fin) rapportent le plus ; l'assemblage, au milieu, rapporte peu."
+    },
+    {
+      "question": "Combien d'avions commerciaux Airbus a-t-il livrés en 2024 ?",
+      "choix": ["76", "266", "1 766", "766"],
+      "reponse": 3,
+      "explication": "Airbus a livré 766 avions commerciaux à 86 clients en 2024."
+    },
+    {
+      "question": "Où se trouvent des chaînes d'assemblage d'Airbus hors d'Europe ?",
+      "choix": ["Shenzhen et São Paulo", "Tianjin et Mobile", "Mumbai et Sydney", "Dubaï et Tokyo"],
+      "reponse": 1,
+      "explication": "Airbus assemble des A320 à Tianjin (Chine) et à Mobile (États-Unis), près de ces grands marchés."
+    },
+    {
+      "question": "Qu'est-ce qu'une délocalisation ?",
+      "choix": ["La fermeture définitive d'une entreprise", "La création d'une entreprise dans une ville nouvelle", "Le transfert d'une production d'un pays vers un autre", "Le passage d'une entreprise au numérique"],
+      "reponse": 2,
+      "explication": "Délocaliser, c'est déplacer une activité vers un autre pays, souvent pour réduire les coûts."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Géoconfluences, glossaire : Système productif", "url": "https://geoconfluences.ens-lyon.fr/glossaire/systeme-productif" },
+    { "titre": "Airbus : 766 avions commerciaux livrés en 2024 (communiqué de janvier 2025)", "url": "https://www.airbus.com/en/newsroom/press-releases/2025-01-airbus-reports-766-commercial-aircraft-deliveries-in-2024" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

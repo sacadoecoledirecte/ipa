@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-connecteurs-et-mise-en-relief",
+  "titre": "Grammaire : connecteurs logiques, subordonnées et mise en relief",
+  "theme": "Grammaire",
+  "resume": "Articuler ses idées (cause, conséquence, but, opposition, concession, temps) avec la bonne construction (although, despite, however, whereas…), et mettre en relief (do emphatique, It is… that, What… is, so et such, exclamatives, adverbes de degré) : règles, pièges, exercices.",
+  "dureeMin": 35,
+  "motsCles": ["connecteurs logiques", "linking words", "although", "despite", "however", "whereas", "because of", "so that", "subordonnées", "mise en relief", "emphase", "so", "such", "exclamatives", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un connecteur se choisit pour son **sens** (cause, conséquence, opposition…) mais aussi pour sa **construction** : suivi d'une **proposition** (sujet + verbe) ou d'un **nom / V-ing**.",
+          "**Although / even though** + sujet + verbe ; **despite / in spite of** + nom ou V-ing ; **however** se place entre deux phrases, suivi d'une virgule.",
+          "**Because** + sujet + verbe ; **because of / due to** + nom. **So** = donc ; **so that** = pour que.",
+          "Pour insister : **do / does / did** + base verbale (I do agree), **It is… that** (It was in 1948 that…), **What… is** (What we need is…).",
+          "**So** + adjectif (so cold), **such (a)** + adjectif + nom (such a cold day). Exclamatives : **How** + adjectif ! **What (a)** + nom !"
+        ]
+      },
+      { "type": "partie", "title": "Articuler ses idées", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Connecteurs et construction",
+        "columns": ["Sens", "+ sujet + verbe", "+ nom ou V-ing / entre deux phrases"],
+        "rows": [
+          ["Cause", "because, as, since", "because of, due to, owing to + nom"],
+          ["Conséquence", "so, so… that", "therefore, consequently, as a result, thus (en tête ou après une virgule)"],
+          ["But", "so that, in order that", "to, in order to, so as to + base verbale"],
+          ["Concession", "although, even though, though, even if", "despite, in spite of + nom ou V-ing ; however, nevertheless, yet"],
+          ["Opposition, contraste", "whereas, while", "on the other hand, on the contrary, unlike + nom"],
+          ["Addition", "not only… but also", "moreover, furthermore, besides, in addition (to + nom ou V-ing)"],
+          ["Temps", "when, while, as, as soon as, until, before, after, once, by the time", "meanwhile, afterwards, then, eventually"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Exprimer la concession sans se tromper",
+        "text": "La concession reconnaît un fait qui pourrait s'opposer à l'idée principale. **Although / even though** sont suivis d'une proposition complète (even though insiste davantage). **Despite / in spite of** sont suivis d'un **nom** ou d'un **V-ing**, jamais d'une proposition (sauf avec despite the fact that). **However** et **nevertheless** relient deux phrases indépendantes. **Yet** (pourtant) peut relier deux propositions.",
+        "example": "Although they were British citizens, they faced discrimination.\nDespite being British citizens, they faced discrimination.\nThey were British citizens. However, they faced discrimination.\nThey were British citizens, yet they faced discrimination."
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Whereas, while, on the contrary",
+        "text": "**Whereas** et **while** opposent deux faits **comparés** (alors que, tandis que). **On the other hand** introduit l'autre face d'un même sujet. **On the contrary** corrige une idée fausse (au contraire) : il ne sert pas à comparer deux choses.",
+        "example": "Canada has public healthcare, whereas most Americans rely on private insurance.\nSocial networks connect people. On the other hand, they can spread fake news.\n« Is the city dangerous? » « On the contrary, it's one of the safest in the country. »"
+      },
+      { "type": "partie", "title": "Mettre en relief", "subtitle": "Insister, nuancer, s'exclamer" },
+      {
+        "type": "tableau",
+        "title": "Les procédés d'insistance",
+        "columns": ["Procédé", "Construction", "Exemple"],
+        "rows": [
+          ["Auxiliaire emphatique", "do / does / did + base verbale (accentué à l'oral)", "I do like this poem. / They did visit the museum, I promise."],
+          ["Phrase clivée en It", "It is / was + élément + that (ou who) + reste", "It was in 1998 that the agreement was signed. / It's the young who suffer most."],
+          ["Phrase clivée en What", "What + sujet + verbe + is / was + élément", "What worries me is the lack of housing."],
+          ["So / such", "so + adjectif ou adverbe ; such (a) + adjectif + nom", "The storm was so violent that the levees broke. / It was such a violent storm that…"],
+          ["Exclamative", "How + adjectif ou adverbe + sujet + verbe ! What (a) + nom !", "How courageous they were! / What an ordeal it must have been! / What beautiful landscapes!"],
+          ["Adverbes de degré", "extremely, highly, deeply, barely, hardly, absolutely, undoubtedly", "It is undoubtedly a turning point. / We could barely see."]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Nuancer avec les adverbes",
+        "items": [
+          "Avec un adjectif **gradable** (good, tired, cold) : very, extremely, quite, rather, a bit. Avec un adjectif **extrême** (amazing, exhausted, freezing) : **absolutely**, totally, really (pas *very exhausted*).",
+          "**Hardly** et **barely** ont un sens négatif (à peine) : pas de not en plus. I could hardly breathe.",
+          "Pour nuancer une opinion : to some extent (dans une certaine mesure), arguably (on peut soutenir que), admittedly (certes), apparently (apparemment).",
+          "Niveau soutenu : après un adverbe négatif en tête de phrase, on inverse l'auxiliaire et le sujet : Never have I seen such a crowd. / Not only did they win, but they also broke the record."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*Despite it was raining* est faux → **Although** it was raining / **Despite** the rain.",
+          "*In spite the rain* est faux → **in spite of** the rain (despite s'emploie sans of).",
+          "*Because the rain* est faux → **because of** the rain.",
+          "*Such cold* / *so a cold day* sont faux → **so** cold / **such a** cold day.",
+          "*What a beautiful weather!* est faux : weather est indénombrable → **What beautiful weather!**"
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Choisis le bon connecteur : a) (Although / Despite) the cost, the project was approved. b) The roads were closed (because / because of) the snow. c) She saved money (so that / so) she could travel. d) It rains a lot in Seattle, (whereas / despite) Los Angeles is dry.", "answer": "a) Despite (+ nom) ; b) because of (+ nom) ; c) so that (but) ; d) whereas (contraste)." },
+          { "question": "Réécris sans changer le sens : « Although he was tired, he finished his essay. » a) avec despite ; b) avec however.", "answer": "a) Despite being tired (ou Despite his tiredness), he finished his essay. b) He was tired. However, he finished his essay." },
+          { "question": "Mets en relief l'élément entre parenthèses avec It is / was… that : « The Windrush arrived (in 1948). »", "answer": "It was in 1948 that the Windrush arrived." },
+          { "question": "Complète avec so, such ou such a : a) It was … moving speech. b) The audience was … moved that some people cried. c) They are … talented artists!", "answer": "a) such a ; b) so ; c) such (pluriel : pas de a)." },
+          { "question": "Transforme en exclamatives : a) They were very brave. b) It was a terrible ordeal. c) The views are beautiful.", "answer": "a) How brave they were! b) What a terrible ordeal (it was)! c) What beautiful views! (ou How beautiful the views are!)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « … the bad weather, the concert took place. »", "choix": ["Although", "Despite", "Even though", "However"], "reponse": 1, "explication": "Despite + nom ; although et even though sont suivis d'une proposition." },
+    { "question": "Complète : « The flight was cancelled … the storm. »", "choix": ["because", "because of", "so", "so that"], "reponse": 1, "explication": "Because of + nom." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["It was so a long trip.", "It was such long trip.", "It was such a long trip.", "It was a such long trip."], "reponse": 2, "explication": "Such a + adjectif + nom singulier dénombrable." },
+    { "question": "« I do understand your point » exprime :", "choix": ["Une question", "Une négation", "Un ordre", "Une insistance"], "reponse": 3, "explication": "Do emphatique : je comprends vraiment, je vous assure." },
+    { "question": "Quel connecteur exprime un contraste entre deux faits comparés ?", "choix": ["whereas", "therefore", "moreover", "as soon as"], "reponse": 0, "explication": "Whereas = alors que, tandis que." },
+    { "question": "Complète : « … weather! » (Quel temps magnifique !)", "choix": ["What a beautiful", "How a beautiful", "What beautiful", "Such a beautiful"], "reponse": 2, "explication": "Weather est indénombrable : What beautiful weather!" }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : contrasting ideas (although, despite and others)", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others" },
+    { "titre": "British Council LearnEnglish : intensifiers (so and such)", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/intensifiers-so-such" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,160 @@
+{
+  "format": 1,
+  "id": "francais-bac/subordonnees-relatives",
+  "titre": "Les propositions subordonnées relatives",
+  "theme": "Grammaire",
+  "resume": "Reconnaître une subordonnée relative, son antécédent et la fonction du pronom relatif (qui, que, dont, où, lequel…), distinguer relatives déterminatives et explicatives, relatives sans antécédent, et ne pas confondre relative et complétive.",
+  "dureeMin": 30,
+  "motsCles": ["subordonnée relative", "pronom relatif", "antécédent", "qui", "que", "dont", "lequel", "relative déterminative", "relative explicative", "complétive"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **relative** est introduite par un **pronom relatif** : qui, que, quoi, dont, où, et les formes composées lequel, auquel, duquel…",
+          "Le pronom relatif **reprend un antécédent** (nom ou pronom placé avant) et a **une fonction dans la relative**.",
+          "La relative avec antécédent complète ce nom, comme le ferait un adjectif : elle est **complément de l'antécédent**.",
+          "**Déterminative** : elle est indispensable au sens ; **explicative** : elle ajoute une précision, souvent entre virgules, et peut être supprimée.",
+          "Le **« que » relatif** a un antécédent et une fonction ; le **« que » conjonction** (complétive) n'en a pas."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les pronoms relatifs et leur fonction",
+        "columns": ["Pronom", "Fonction habituelle dans la relative", "Exemple"],
+        "rows": [
+          ["qui", "Sujet (ou complément après une préposition : à qui, pour qui)", "« le prince des nuées / Qui hante la tempête » (Baudelaire) : « qui » est sujet de « hante »."],
+          ["que", "Complément d'objet direct (parfois attribut)", "le livre que je lis : « que » est COD de « lis »."],
+          ["quoi", "Complément après une préposition, avec un antécédent vague", "C'est ce à quoi je pense."],
+          ["dont", "Complément introduit par « de » : du nom, du verbe ou de l'adjectif", "l'homme dont je parle (parler de) ; l'oiseau dont les ailes traînent (les ailes de l'oiseau)"],
+          ["où", "Complément de lieu ou de temps", "« à l'heure où blanchit la campagne » (Hugo)"],
+          ["lequel, auquel, duquel…", "Complément après une préposition ; s'accorde avec l'antécédent", "la table sur laquelle il écrit ; le projet auquel je pense"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une relative",
+        "steps": [
+          "Repère le pronom relatif et délimite la relative.",
+          "Trouve l'antécédent : le nom ou le pronom que le relatif reprend.",
+          "Remplace le pronom par son antécédent pour reconstituer une phrase simple : tu trouves ainsi la fonction du pronom.",
+          "Donne la fonction de la relative : complément de l'antécédent.",
+          "Précise si elle est déterminative ou explicative."
+        ],
+        "example": "« à l'heure où blanchit la campagne » (Hugo) : relative introduite par « où », antécédent « l'heure ». Phrase reconstituée : la campagne blanchit à cette heure-là ; « où » est donc complément de temps de « blanchit ». Le sujet « la campagne » est inversé. La relative complète l'antécédent « heure » ; elle est déterminative, car elle précise de quelle heure il s'agit."
+      },
+      {
+        "type": "propriete",
+        "label": "À savoir",
+        "title": "Déterminative ou explicative ?",
+        "text": "La relative déterminative restreint le sens de l'antécédent : on ne peut pas la supprimer sans changer le sens de la phrase. La relative explicative (ou appositive) ajoute une information sur un antécédent déjà identifié ; elle est souvent encadrée de virgules.",
+        "example": "Les élèves qui ont fini peuvent sortir : seulement ceux qui ont fini (déterminative). Les élèves, qui ont fini, peuvent sortir : tous ont fini (explicative)."
+      },
+      {
+        "type": "propriete",
+        "label": "À savoir",
+        "title": "La relative sans antécédent",
+        "text": "Certaines relatives n'ont pas d'antécédent : introduites par « qui », « quiconque » ou « où », elles fonctionnent comme un groupe nominal (sujet, complément…). On les appelle relatives sans antécédent, ou substantives.",
+        "example": "« Qui dort dîne » (proverbe) : « qui dort » est sujet de « dîne ». « Rira bien qui rira le dernier » : « qui rira le dernier » est le sujet, inversé, de « rira »."
+      },
+      {
+        "type": "tableau",
+        "title": "Relative ou complétive ?",
+        "columns": ["Critère", "« que » pronom relatif", "« que » conjonction"],
+        "rows": [
+          ["Antécédent", "Oui : un nom ou un pronom placé avant", "Non"],
+          ["Fonction de « que »", "Il a une fonction dans la relative (souvent COD)", "Aucune : il sert seulement à introduire la subordonnée"],
+          ["Test", "On peut reconstituer une phrase : tu proposes cette idée", "On peut remplacer toute la subordonnée par « cela »"],
+          ["Exemple", "L'idée que tu proposes me plaît.", "L'idée que tu viennes me plaît."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Confondre « dont » et « que » : le livre dont je parle (parler de), le livre que j'aime (aimer quelque chose).",
+          "Écrire « ce que » après un verbe construit avec « de » : on dit « ce dont j'ai besoin » (avoir besoin de), pas « ce que j'ai besoin ».",
+          "Oublier l'accord du verbe avec l'antécédent de « qui » : c'est moi qui suis, c'est nous qui sommes.",
+          "Prendre un interrogatif pour un relatif : dans « Je me demande qui viendra », « qui » n'a pas d'antécédent ; c'est une interrogative indirecte."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pour trouver la fonction du pronom relatif, remplace-le par son antécédent : « le livre dont je parle » donne « je parle du livre », donc « dont » est complément d'objet indirect de « parle ».",
+          "Une relative encadrée de virgules est en général explicative."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Analyse la relative : « Prennent des albatros, vastes oiseaux des mers, / Qui suivent, indolents compagnons de voyage, / Le navire » (Baudelaire).",
+            "answer": "Relative introduite par « Qui », dont l'antécédent est « albatros » (repris par l'apposition « vastes oiseaux des mers ») ; « qui » est sujet de « suivent », qui a pour COD « Le navire ». La relative complète l'antécédent ; elle est explicative, car elle ajoute une précision sur des oiseaux déjà nommés."
+          },
+          {
+            "question": "Relie avec un pronom relatif : « C'est un poème. Je me souviens de ce poème. »",
+            "answer": "« C'est un poème dont je me souviens. » « Dont » reprend « poème » et correspond au complément introduit par « de » (se souvenir de)."
+          },
+          {
+            "question": "Relative ou complétive ? « Je crois que tu as raison. » / « La raison que tu donnes est mauvaise. »",
+            "answer": "Première phrase : complétive (pas d'antécédent ; « que » n'a pas de fonction ; la subordonnée est COD de « crois »). Seconde phrase : relative (antécédent « raison » ; « que » est COD de « donnes »)."
+          },
+          {
+            "question": "Complète avec la bonne forme de « lequel » : « Le stylo avec … j'écris est cassé. »",
+            "answer": "« avec lequel » : la forme s'accorde avec l'antécédent « stylo », masculin singulier."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Qu'est-ce que l'antécédent d'un pronom relatif ?",
+      "choix": ["Le verbe de la relative", "Le nom ou pronom que le relatif reprend", "Le sujet de la principale", "La conjonction qui introduit la relative"],
+      "reponse": 1,
+      "explication": "L'antécédent, placé avant, est le mot que le pronom relatif représente."
+    },
+    {
+      "question": "Dans « le livre dont je parle », quelle est la fonction de « dont » ?",
+      "choix": ["Sujet", "COD", "Complément d'objet indirect de « parle »", "Complément de lieu"],
+      "reponse": 2,
+      "explication": "« Je parle du livre » : « dont » remplace le complément introduit par « de »."
+    },
+    {
+      "question": "Quelle phrase contient une relative explicative ?",
+      "choix": ["Les élèves qui ont fini sortent.", "Mon frère, qui vit à Lyon, arrive demain.", "Je lis le livre que tu m'as prêté.", "C'est l'endroit où je suis né."],
+      "reponse": 1,
+      "explication": "Encadrée de virgules, la relative ajoute une précision sur un antécédent déjà identifié."
+    },
+    {
+      "question": "Dans « L'idée que tu viennes me plaît », « que » est…",
+      "choix": ["un pronom relatif COD", "un pronom interrogatif", "un adverbe", "une conjonction de subordination"],
+      "reponse": 3,
+      "explication": "« Que » n'a pas de fonction dans la subordonnée : il introduit une complétive, complément du nom « idée »."
+    },
+    {
+      "question": "Quelle forme est correcte ?",
+      "choix": ["C'est ce dont j'ai besoin.", "C'est ce que j'ai besoin.", "C'est ce qui j'ai besoin.", "C'est ce où j'ai besoin."],
+      "reponse": 0,
+      "explication": "On dit « avoir besoin de », donc « ce dont j'ai besoin »."
+    },
+    {
+      "question": "Dans « Qui dort dîne », la relative…",
+      "choix": ["a pour antécédent « dîne »", "est complément du nom", "n'a pas d'antécédent et est sujet de « dîne »", "est une interrogative indirecte"],
+      "reponse": 2,
+      "explication": "C'est une relative sans antécédent (substantive), qui fonctionne comme un groupe nominal sujet."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

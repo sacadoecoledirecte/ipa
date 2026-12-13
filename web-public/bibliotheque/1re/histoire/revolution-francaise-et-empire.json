@@ -1,0 +1,228 @@
+{
+  "format": 1,
+  "id": "histoire/revolution-francaise-et-empire",
+  "titre": "La Révolution française et l'Empire : une nouvelle conception de la nation",
+  "theme": "Thème 1 : L'Europe face aux révolutions",
+  "resume": "De 1789 à 1815 : la rupture avec l'« Ancien Régime », la nation souveraine, les conflits de la Révolution, l'ordre autoritaire de Napoléon et la diffusion des principes révolutionnaires en Europe.",
+  "dureeMin": 50,
+  "motsCles": ["Révolution française", "nation", "souveraineté nationale", "DDHC", "Louis XVI", "Madame Roland", "Terreur", "Napoléon Bonaparte", "Code civil", "Grande Armée", "Ancien Régime", "Empire"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En 1789, la Révolution rompt avec l'**« Ancien Régime »** : la **souveraineté** passe du roi à la **nation**, formée de citoyens égaux en droits.",
+          "La **Déclaration des droits de l'homme et du citoyen** (26 août 1789) résume les principes de la modernité politique : liberté, égalité devant la loi, souveraineté nationale, séparation des pouvoirs.",
+          "La Révolution est une période de **conflits** : roi contre Assemblée, Révolution contre Église, France contre monarchies européennes, Girondins contre Montagnards, représentants de la nation contre sans-culottes.",
+          "Le **procès et l'exécution de Louis XVI** (décembre 1792 - janvier 1793) montrent que la nation est désormais au-dessus du roi.",
+          "**Napoléon Bonaparte** (1799-1815) établit un **ordre autoritaire** mais conserve des acquis de 1789, surtout l'**égalité civile** inscrite dans le **Code civil** (1804).",
+          "Les conquêtes diffusent ces principes en Europe, mais la domination française y réveille des **sentiments nationaux** qui contribuent à la chute de l'Empire (1814-1815)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la Révolution française et l'Empire font-ils naître une nouvelle conception de la nation, et pourquoi la France peine-t-elle à trouver un régime politique stable entre 1789 et 1815 ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "5 mai 1789", "event": "Ouverture des **États généraux** à Versailles." },
+          { "date": "17 et 20 juin 1789", "event": "Les députés du tiers état se proclament **Assemblée nationale**, puis prêtent le **serment du Jeu de paume**." },
+          { "date": "14 juillet 1789", "event": "Prise de la **Bastille** par le peuple parisien." },
+          { "date": "Nuit du 4 août 1789", "event": "**Abolition des privilèges** et des droits féodaux." },
+          { "date": "26 août 1789", "event": "Adoption de la **Déclaration des droits de l'homme et du citoyen**." },
+          { "date": "Juillet 1790", "event": "**Constitution civile du clergé** (12 juillet) ; **fête de la Fédération** (14 juillet)." },
+          { "date": "20-21 juin 1791", "event": "**Fuite du roi**, arrêté à Varennes : la confiance entre Louis XVI et la nation est brisée." },
+          { "date": "Septembre 1791", "event": "Première Constitution : une **monarchie constitutionnelle**." },
+          { "date": "20 avril 1792", "event": "La France déclare la **guerre** au roi de Bohême et de Hongrie (l'Autriche)." },
+          { "date": "10 août 1792", "event": "Prise des Tuileries : **chute de la monarchie**." },
+          { "date": "20-22 septembre 1792", "event": "Victoire de **Valmy** ; la Convention abolit la royauté ; début de l'an I de la **République**." },
+          { "date": "21 janvier 1793", "event": "**Exécution de Louis XVI**, après son procès devant la Convention." },
+          { "date": "1793-1794", "event": "Guerre de Vendée, **levée en masse** (août 1793), **Terreur** ; Madame Roland est guillotinée le 8 novembre 1793." },
+          { "date": "27-28 juillet 1794", "event": "Chute puis exécution de **Robespierre** (9-10 thermidor an II)." },
+          { "date": "1795-1799", "event": "Le **Directoire**, régime instable." },
+          { "date": "9-10 novembre 1799", "event": "**Coup d'État de Bonaparte** (18-19 brumaire an VIII) : début du Consulat." },
+          { "date": "1801", "event": "**Concordat** avec le pape." },
+          { "date": "21 mars 1804", "event": "Promulgation du **Code civil**." },
+          { "date": "2 décembre 1804", "event": "**Sacre** de Napoléon Ier à Notre-Dame de Paris." },
+          { "date": "2 décembre 1805", "event": "Victoire d'**Austerlitz**." },
+          { "date": "1808", "event": "Soulèvement de **l'Espagne** contre l'occupation française." },
+          { "date": "1812", "event": "Désastreuse **campagne de Russie**." },
+          { "date": "Avril 1814", "event": "Première **abdication** de Napoléon." },
+          { "date": "18 juin 1815", "event": "Défaite de **Waterloo** après les Cent-Jours ; exil à Sainte-Hélène." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "« Ancien Régime »", "definition": "Nom donné par les révolutionnaires au système d'avant 1789 : **monarchie absolue de droit divin** et société d'**ordres** (clergé, noblesse, tiers état) inégaux en droits." },
+          { "term": "Nation", "definition": "Communauté de citoyens qui se reconnaissent des valeurs, une histoire et un avenir communs. Depuis 1789, en France, la nation est fondée sur la **citoyenneté** et l'adhésion à des principes, pas sur l'appartenance au roi." },
+          { "term": "Souveraineté nationale", "definition": "Principe selon lequel le pouvoir appartient à la **nation**, qui l'exerce par ses représentants élus (article 3 de la DDHC). Il remplace la souveraineté royale de droit divin." },
+          { "term": "Citoyen", "definition": "Membre de la nation qui a des droits civils et politiques. En 1791, seuls les **citoyens actifs** (hommes payant un certain impôt) votent : les femmes sont exclues de la citoyenneté politique." },
+          { "term": "Monarchie constitutionnelle", "definition": "Régime où le roi garde le pouvoir exécutif mais doit respecter une **constitution** et partager le pouvoir avec une assemblée élue (France, 1791-1792)." },
+          { "term": "République", "definition": "Régime sans roi, où le pouvoir vient du peuple. La Première République est proclamée en septembre 1792." },
+          { "term": "Journée révolutionnaire", "definition": "Intervention violente du peuple parisien qui fait basculer la Révolution (14 juillet 1789, 10 août 1792, 31 mai - 2 juin 1793…)." },
+          { "term": "Sans-culottes", "definition": "Militants révolutionnaires des quartiers populaires de Paris (artisans, boutiquiers) qui portent le pantalon et non la culotte des nobles ; ils réclament une démocratie directe et des mesures contre la vie chère." },
+          { "term": "Girondins et Montagnards", "definition": "Deux groupes de députés républicains de la Convention. Les **Girondins** (Brissot, les Roland) se méfient de Paris et des sans-culottes ; les **Montagnards** (Robespierre, Danton) s'appuient sur eux. Les Girondins sont éliminés en juin 1793." },
+          { "term": "Terreur", "definition": "Politique d'exception (1793-1794) menée au nom du salut de la République en guerre : Comité de salut public, Tribunal révolutionnaire, loi des suspects (septembre 1793), exécutions." },
+          { "term": "Concordat", "definition": "Accord de 1801 entre Bonaparte et le pape : le catholicisme est reconnu comme la religion de la majorité des Français, l'État nomme les évêques et paie les prêtres." },
+          { "term": "Code civil", "definition": "Recueil de lois promulgué en 1804, qui fixe le droit des personnes, de la famille et de la propriété : **égalité devant la loi**, propriété, mariage civil, mais **autorité du mari et du père**." },
+          { "term": "Nation en armes", "definition": "Idée que tous les citoyens doivent défendre la patrie. Elle s'incarne dans la **levée en masse** de 1793, puis dans la **conscription** (loi Jourdan, 1798)." },
+          { "term": "Grande Armée", "definition": "Armée de Napoléon à partir de 1805 : une armée de conquête, de plus en plus multinationale (soldats des pays alliés ou soumis)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Louis XVI (1754-1793)", "definition": "Roi de France de 1774 à 1792. Il accepte mal la Révolution, tente de fuir en 1791, est renversé le 10 août 1792, jugé par la Convention et guillotiné le 21 janvier 1793." },
+          { "term": "Emmanuel-Joseph Sieyès (1748-1836)", "definition": "Prêtre et député, auteur de la brochure **Qu'est-ce que le tiers état ?** (1789), qui affirme que le tiers état est la nation. Il participe au coup d'État de brumaire." },
+          { "term": "Madame Roland (1754-1793)", "definition": "Manon Roland, née Jeanne-Marie Phlipon. Femme cultivée, elle tient un **salon** où se réunissent les **Girondins** et inspire la politique de son mari, ministre de l'Intérieur. Arrêtée le 1er juin 1793, elle écrit ses **Mémoires** en prison et est guillotinée le 8 novembre 1793." },
+          { "term": "Maximilien de Robespierre (1758-1794)", "definition": "Avocat, député montagnard, figure du Comité de salut public pendant la Terreur. Il est renversé et exécuté en juillet 1794." },
+          { "term": "Napoléon Bonaparte (1769-1821)", "definition": "Général victorieux, Premier consul après le coup d'État de 1799, puis empereur des Français (Napoléon Ier) de 1804 à 1814 et pendant les Cent-Jours (1815)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "1789-1791 : la nation devient souveraine",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "La rupture avec l'« Ancien Régime »",
+        "text": "En 1789, la France est une **monarchie absolue de droit divin** : le roi tient son pouvoir de Dieu et concentre tous les pouvoirs. La société est divisée en trois **ordres** : le clergé et la noblesse ont des **privilèges** (fiscaux, honorifiques), tandis que le tiers état (plus de 95 % de la population) paie l'essentiel des impôts. Pour sortir d'une grave crise financière, Louis XVI convoque les **États généraux**, qui s'ouvrent à Versailles le 5 mai 1789.\n\nLes députés du tiers état refusent le vote par ordre, qui les rendrait toujours minoritaires. Le 17 juin, ils se proclament **Assemblée nationale** : ils affirment représenter la nation tout entière. Le 20 juin, ils jurent de ne pas se séparer avant d'avoir donné une constitution à la France (**serment du Jeu de paume**). C'est le transfert de la souveraineté du roi à la nation.\n\nLe peuple intervient : le **14 juillet 1789**, les Parisiens prennent la Bastille, symbole de l'arbitraire royal. Dans la **nuit du 4 août**, l'Assemblée abolit les privilèges : tous les Français sont désormais soumis aux mêmes lois et aux mêmes impôts. Le **26 août**, la **Déclaration des droits de l'homme et du citoyen** pose les grands principes : liberté, égalité en droits, souveraineté nationale, loi expression de la volonté générale, séparation des pouvoirs, propriété.\n\nL'Assemblée veut **unir la nation** autour de ces principes : nouvelle organisation en **départements** (1790), **fête de la Fédération** le 14 juillet 1790, où des gardes nationaux de toute la France célèbrent l'unité nationale. La Constitution de 1791 établit une **monarchie constitutionnelle** : le roi devient « roi des Français » et partage le pouvoir avec une Assemblée élue au **suffrage censitaire**."
+      },
+      {
+        "type": "extrait",
+        "title": "Déclaration des droits de l'homme et du citoyen (26 août 1789), extraits",
+        "author": "Assemblée nationale constituante",
+        "lines": [
+          "Article 1. Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l'utilité commune.",
+          "Article 3. Le principe de toute Souveraineté réside essentiellement dans la Nation. Nul corps, nul individu ne peut exercer d'autorité qui n'en émane expressément.",
+          "Article 6. La Loi est l'expression de la volonté générale.",
+          "Article 16. Toute Société dans laquelle la garantie des Droits n'est pas assurée, ni la séparation des Pouvoirs déterminée, n'a point de Constitution."
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "Qu'est-ce que le Tiers-État ? Tout. Qu'a-t-il été jusqu'à présent dans l'ordre politique ? Rien. Que demande-t-il ? À y devenir quelque chose.",
+        "author": "Sieyès, Qu'est-ce que le tiers état ?, janvier 1789",
+        "comment": "Sieyès affirme que le tiers état, qui travaille et fait vivre le pays, forme à lui seul la nation : les privilégiés en sont exclus par leurs privilèges. C'est l'idée qui conduit à l'Assemblée nationale du 17 juin 1789."
+      },
+      {
+        "type": "partie",
+        "title": "1791-1799 : une République née dans la guerre et les conflits",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Des débats et des conflits",
+        "text": "La Révolution divise les Français. La **Constitution civile du clergé** (1790) fait élire les prêtres et les oblige à prêter serment à la Constitution : le clergé se coupe en deux (**jureurs** et **réfractaires**) et le pape condamne la réforme. Beaucoup de catholiques se détournent alors de la Révolution. La **fuite du roi**, arrêté à Varennes en juin 1791, montre que Louis XVI rejette le nouveau régime.\n\nEn avril 1792, la France entre en **guerre** contre l'Autriche, puis la Prusse : la Révolution veut se défendre et libérer les peuples de leurs « tyrans ». Les défaites et la menace d'invasion radicalisent la situation. Le **10 août 1792**, les sans-culottes et les fédérés prennent les Tuileries : le roi est suspendu. Une nouvelle assemblée élue au suffrage universel masculin, la **Convention**, abolit la royauté le 21 septembre 1792, au lendemain de la victoire de **Valmy** : c'est la **Première République**.\n\nLa République doit affronter la guerre extérieure et la guerre civile (soulèvement de la **Vendée** en mars 1793). Les **Montagnards**, appuyés par les **sans-culottes**, éliminent les **Girondins** (2 juin 1793) : Madame Roland est arrêtée puis guillotinée. Le Comité de salut public organise la **Terreur** : loi des suspects, Tribunal révolutionnaire, environ 17 000 condamnations à mort exécutées, et bien plus de morts sans jugement, notamment en Vendée. La **levée en masse** (août 1793) mobilise les citoyens : c'est la **nation en armes**. En février 1794, la Convention abolit aussi l'esclavage dans les colonies.\n\nAprès la chute de Robespierre (juillet 1794), le **Directoire** (1795-1799) revient au suffrage censitaire. Menacé à la fois par les royalistes et par les jacobins, il dépend de plus en plus de l'armée."
+      },
+      {
+        "type": "partie",
+        "title": "1799-1815 : Napoléon, un ordre autoritaire qui garde des principes de 1789",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Terminer la Révolution… en gardant ses acquis",
+        "text": "Le général **Bonaparte**, auréolé de ses victoires en Italie, prend le pouvoir par le **coup d'État du 18 brumaire** (9 novembre 1799). Sous le **Consulat**, il concentre le pouvoir comme Premier consul, puis devient consul à vie (1802) et enfin **empereur des Français** : il est sacré à Notre-Dame le **2 décembre 1804**. Il fait approuver ces changements par des **plébiscites** : il se réclame de la souveraineté du peuple tout en la vidant de son contenu.\n\nLe régime est **autoritaire** : censure de la presse, police puissante, assemblées sans vrai pouvoir, opposants surveillés. Bonaparte rétablit l'**esclavage** dans les colonies en 1802 et crée une **noblesse d'Empire** (1808).\n\nMais il conserve et consolide des acquis de la Révolution : **fin des privilèges**, **égalité devant la loi**, garantie des **biens nationaux** vendus pendant la Révolution, administration rationnelle et **centralisée** (préfets en 1800). Il réconcilie l'État et l'Église par le **Concordat** (1801). Le **Code civil** de 1804 fixe l'égalité civile, la propriété et la laïcité de l'état civil (mariage civil), mais il renforce l'autorité du père et du mari. Il crée aussi des institutions durables : Banque de France, lycées, Légion d'honneur."
+      },
+      {
+        "type": "texte",
+        "title": "La Révolution, l'Empire et l'Europe",
+        "text": "Les guerres révolutionnaires puis napoléoniennes répandent en Europe les principes de 1789. Au sommet de sa puissance (1811), le **Grand Empire** comprend la France agrandie, des **États vassaux** gouvernés par des proches de Napoléon et des alliés contraints. Dans plusieurs territoires, l'occupation française supprime les droits féodaux et introduit le **Code civil**.\n\nMais la domination française pèse lourd : impôts, réquisitions, conscription, **blocus continental** contre le Royaume-Uni (1806). Elle provoque l'**éveil des sentiments nationaux** : soulèvement de l'**Espagne** en 1808, réformes et appel à la nation allemande en Prusse (Fichte, Discours à la nation allemande, 1807-1808). Les monarchies européennes, soutenues par le Royaume-Uni, forment des coalitions successives.\n\nL'armée change de nature : de la **nation en armes** de 1793, formée de citoyens qui défendent la patrie, on passe à la **Grande Armée**, outil de conquête, où servent de plus en plus de soldats non français. La **campagne de Russie** (1812) tourne au désastre ; vaincu à Leipzig (1813), Napoléon abdique en avril 1814. Revenu au pouvoir pendant les **Cent-Jours**, il est définitivement battu à **Waterloo** le 18 juin 1815."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Causes : crise financière de la monarchie, inégalités de la société d'ordres, diffusion des idées des Lumières, refus du tiers état d'être minoritaire.",
+          "1789 : transfert de la souveraineté du roi à la nation, abolition des privilèges, DDHC.",
+          "Méfiance du roi (Varennes) et guerre extérieure (1792) : radicalisation et chute de la monarchie.",
+          "Guerre et guerre civile : la République se défend par la Terreur et la levée en masse.",
+          "Instabilité du Directoire : l'armée devient l'arbitre, Bonaparte prend le pouvoir (1799).",
+          "Conséquences en France : un État centralisé, l'égalité civile (Code civil), mais pas de liberté politique.",
+          "Conséquences en Europe : diffusion des principes révolutionnaires, mais éveil des nationalismes contre la domination française, qui contribue à la chute de l'Empire."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["Madame Roland, une femme en révolution", "Salonnière girondine, conseillère de son mari ministre de l'Intérieur (1792-1793), arrêtée après la chute des Girondins, guillotinée le 8 novembre 1793 ; ses Mémoires sont écrits en prison.", "Le rôle politique des femmes, réel mais indirect (elles n'ont pas le droit de vote), et la violence des conflits entre révolutionnaires."],
+          ["Décembre 1792 - janvier 1793 : procès et mort de Louis XVI", "Le roi comparaît devant la Convention à partir du 11 décembre 1792. Déclaré coupable, il est condamné à mort (387 voix contre 334) ; le sursis est rejeté (380 voix contre 310). Il est guillotiné le 21 janvier 1793.", "La nation souveraine juge l'ancien roi : rupture définitive avec la monarchie de droit divin. Le procès divise la Convention et choque l'Europe."],
+          ["1804 : le Code civil", "Promulgué le 21 mars 1804, il unifie le droit : égalité devant la loi, propriété, mariage civil et divorce, autorité du mari et du père. Il est appliqué dans les pays dominés (Belgique, Rhénanie, Italie…).", "Napoléon conserve l'égalité civile de 1789 ; le Code connaît un rayonnement européen durable, mais il maintient l'infériorité juridique des femmes."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La Révolution et l'Empire, une nouvelle conception de la nation (1789-1815) »",
+        "parts": [
+          { "title": "I. 1789-1791 : la nation souveraine remplace le roi", "points": ["A. Du tiers état à l'Assemblée nationale (juin 1789)", "B. Les principes de 1789 : abolition des privilèges, DDHC", "C. Unir la nation : départements, fête de la Fédération, monarchie constitutionnelle"] },
+          { "title": "II. 1791-1799 : une nation divisée par les conflits", "points": ["A. La Révolution contre le roi et contre une partie de l'Église (Varennes, Constitution civile du clergé)", "B. La guerre, la chute de la monarchie et la mort de Louis XVI", "C. La Terreur et la nation en armes, puis l'instabilité du Directoire"] },
+          { "title": "III. 1799-1815 : Napoléon, un ordre autoritaire qui diffuse en Europe certains principes de 1789", "points": ["A. Un pouvoir personnel et autoritaire (brumaire, sacre, censure)", "B. La consolidation des acquis : Code civil, Concordat, administration", "C. De la Grande Armée à la chute : diffusion des principes et réveil des nations européennes"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La Révolution ne proclame pas la République en 1789 : de 1789 à 1792, la France est une **monarchie constitutionnelle**. La République date de **septembre 1792**.",
+          "Ne confonds pas le **suffrage censitaire** (1791, Directoire) et le **suffrage universel masculin** (élection de la Convention en 1792).",
+          "Les femmes participent à la Révolution (journées, clubs, salons) mais **n'obtiennent pas le droit de vote**.",
+          "Napoléon n'est pas un simple héritier de la Révolution : il garde l'**égalité civile** mais supprime la **liberté politique** et rétablit l'esclavage en 1802.",
+          "Ne confonds pas la **nation en armes** (citoyens-soldats de 1793) et la **Grande Armée** (armée de conquête multinationale de l'Empire)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les trois régimes de la décennie révolutionnaire : **monarchie constitutionnelle** (1791-1792), **Convention** (1792-1795), **Directoire** (1795-1799). Puis **Consulat** (1799-1804) et **Empire** (1804-1815).",
+          "Le 2 décembre est une date napoléonienne : sacre (1804) et Austerlitz (1805).",
+          "Pour la composition, cite toujours les trois repères du programme : Madame Roland, le procès du roi, le Code civil."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Définis la souveraineté nationale et explique en quoi elle constitue une rupture en 1789.", "answer": "La souveraineté nationale est le principe selon lequel le pouvoir appartient à la nation, qui l'exerce par ses représentants (article 3 de la DDHC). C'est une rupture car, sous l'« Ancien Régime », le roi tenait son pouvoir de Dieu (monarchie de droit divin) et l'exerçait seul. En se proclamant Assemblée nationale le 17 juin 1789, les députés du tiers état transfèrent la souveraineté du roi à la nation." },
+          { "question": "Pourquoi le procès de Louis XVI est-il un moment décisif de la Révolution ?", "answer": "Pour la première fois, un roi de France est jugé comme un simple citoyen par les représentants de la nation (la Convention, à partir du 11 décembre 1792). Sa condamnation et son exécution le 21 janvier 1793 rendent impossible le retour à la monarchie de droit divin et affirment la souveraineté de la nation. Le procès révèle aussi les divisions entre Girondins (favorables à l'appel au peuple ou au sursis) et Montagnards (favorables à la mort), et il renforce l'hostilité des monarchies européennes." },
+          { "question": "Montre que Napoléon Bonaparte à la fois conserve et trahit l'héritage de la Révolution.", "answer": "Il conserve : l'abolition des privilèges, l'égalité devant la loi et la propriété (Code civil, 1804), la vente des biens nationaux, une administration rationnelle, et il se réclame de la souveraineté du peuple par les plébiscites. Il trahit : il prend le pouvoir par un coup d'État (1799), établit un régime autoritaire (censure, police), se fait sacrer empereur (1804), rétablit l'esclavage (1802) et crée une noblesse d'Empire (1808). Il garde donc l'égalité civile mais supprime la liberté politique." },
+          { "question": "En quoi Madame Roland est-elle « une femme en révolution » ?", "answer": "Manon Roland participe à la vie politique sans pouvoir voter ni être élue : elle tient un salon où se réunissent les Girondins, rédige des textes pour son mari, ministre de l'Intérieur, et influence ses choix. Son destin montre aussi la violence des luttes révolutionnaires : après la chute des Girondins, elle est arrêtée le 1er juin 1793, écrit ses Mémoires en prison et est guillotinée le 8 novembre 1793. Elle illustre la place à la fois réelle et limitée des femmes dans la Révolution." },
+          { "question": "Question problématisée : comment l'Empire napoléonien diffuse-t-il en Europe les principes révolutionnaires tout en suscitant des résistances nationales ?", "answer": "Introduction : de 1804 à 1815, Napoléon domine une grande partie de l'Europe. Une première partie montre la diffusion : conquêtes, États vassaux, suppression des droits féodaux, Code civil appliqué en Belgique, en Rhénanie, en Italie, idée de nation et d'égalité civile. Une seconde partie montre les résistances : poids de la domination (impôts, conscription, blocus continental), soulèvement espagnol de 1808, réveil du sentiment national allemand (Fichte), coalitions des monarchies. Conclusion : en exportant l'idée de nation, Napoléon provoque des nationalismes qui se retournent contre lui et contribuent à sa chute (1814-1815)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel texte affirme en 1789 que « le principe de toute Souveraineté réside essentiellement dans la Nation » ?", "choix": ["Le Code civil", "La Déclaration des droits de l'homme et du citoyen", "La Constitution civile du clergé", "Le Concordat"], "reponse": 1, "explication": "C'est l'article 3 de la DDHC, adoptée le 26 août 1789." },
+    { "question": "Quand la royauté est-elle abolie en France ?", "choix": ["14 juillet 1789", "4 août 1789", "21 septembre 1792", "21 janvier 1793"], "reponse": 2, "explication": "La Convention abolit la royauté le 21 septembre 1792, au lendemain de Valmy ; le roi est exécuté le 21 janvier 1793." },
+    { "question": "À quel groupe politique Madame Roland est-elle liée ?", "choix": ["Les Girondins", "Les Montagnards", "Les sans-culottes", "Les royalistes"], "reponse": 0, "explication": "Son salon réunit les Girondins ; elle est arrêtée après leur chute (juin 1793) et guillotinée le 8 novembre 1793." },
+    { "question": "Qu'est-ce que la « nation en armes » ?", "choix": ["L'armée de métier de Louis XVI", "Les mercenaires étrangers de la Grande Armée", "La garde impériale de Napoléon", "La mobilisation des citoyens pour défendre la patrie, comme la levée en masse de 1793"], "reponse": 3, "explication": "La levée en masse (août 1793) puis la conscription (1798) font de la défense de la patrie un devoir du citoyen." },
+    { "question": "Quelle mesure de Bonaparte va CONTRE les principes de la Révolution ?", "choix": ["Le Code civil", "Le rétablissement de l'esclavage en 1802", "La création des préfets", "La garantie des biens nationaux"], "reponse": 1, "explication": "L'esclavage, aboli en 1794, est rétabli en 1802 : c'est un recul par rapport aux principes d'égalité." },
+    { "question": "En quelle année est promulgué le Code civil ?", "choix": ["1799", "1801", "1804", "1815"], "reponse": 2, "explication": "Le Code civil est promulgué le 21 mars 1804 ; il est appliqué dans une grande partie de l'Europe dominée." },
+    { "question": "Quel événement de 1808 montre l'éveil d'un sentiment national contre la domination française ?", "choix": ["Le soulèvement de l'Espagne", "La bataille d'Austerlitz", "Le sacre de Napoléon", "Le Concordat"], "reponse": 0, "explication": "Le soulèvement espagnol de 1808 et la guérilla qui suit montrent le rejet de l'occupation française." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : L'Europe face aux révolutions", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegcom1histtheme1europerevolution1169455pdf-83031.pdf" },
+    { "titre": "Procès de Louis XVI (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Procès_de_Louis_XVI" }
+  ],
+  "videos": [
+    { "youtube": "Au7DPVUpc6A", "titre": "La Révolution française de 1789 à 1792", "chaine": "Nota Bene", "minutes": 18 },
+    { "youtube": "CE-cQGzL5a8", "titre": "La Révolution française en mode chronométré (1788-1802)", "chaine": "HerodoteVideos", "minutes": 12 }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

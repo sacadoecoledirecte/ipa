@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "id": "emc/memoire-et-patriotisme-constitutionnel",
+  "titre": "Mémoires, commémorations et patriotisme constitutionnel",
+  "theme": "La République et la Nation",
+  "resume": "Les questions mémorielles, entre ferment d'unité et affrontements politiques : histoire et mémoire, commémorations, lois mémorielles, débat sur le « devoir de mémoire », et l'idée de patriotisme constitutionnel, attachement aux principes de la République.",
+  "dureeMin": 35,
+  "motsCles": ["mémoire", "histoire", "devoir de mémoire", "commémoration", "lois mémorielles", "lieux de mémoire", "Panthéon", "patriotisme constitutionnel", "nation", "Renan", "identité nationale", "guerre d'Algérie"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **mémoire** est le souvenir qu'un groupe garde du passé ; elle est vivante, affective et plurielle. L'**histoire** est une connaissance critique du passé, construite par les historiens à partir de sources.",
+          "Les **questions mémorielles** nourrissent la réflexion sur l'**identité de la Nation** : elles peuvent être un **ferment d'unité** (commémorations du 14 Juillet, du 11 Novembre) ou un **champ d'affrontements** idéologiques et politiques (guerre d'Algérie, esclavage, colonisation).",
+          "L'État agit par des **commémorations**, des **lieux de mémoire** (Panthéon, monuments aux morts, mémoriaux) et des **lois mémorielles** (génocide arménien, traite et esclavage).",
+          "Le **« devoir de mémoire »** invite à se souvenir des victimes pour éviter que les crimes se répètent ; des historiens préfèrent parler de **travail de mémoire** ou de **devoir d'histoire**.",
+          "Le **patriotisme constitutionnel** désigne l'attachement des citoyens aux **principes fondateurs** de la République et de la démocratie (droits de l'homme, égalité, laïcité, souveraineté du peuple), et le souci de les voir respectés et mieux réalisés."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment les mémoires peuvent-elles à la fois unir et diviser la Nation, et sur quoi fonder l'attachement des citoyens à la communauté nationale ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Mémoire", "definition": "Souvenir du passé porté par des individus ou des groupes (anciens combattants, rapatriés, descendants de victimes). Elle est sélective et parfois concurrente d'une autre mémoire." },
+          { "term": "Histoire", "definition": "Discipline qui cherche à connaître et à expliquer le passé de manière critique et vérifiable, à partir de sources." },
+          { "term": "Commémoration", "definition": "Cérémonie publique qui rappelle un événement ou honore des personnes, pour transmettre un message à la communauté." },
+          { "term": "Lieu de mémoire", "definition": "Lieu, monument, objet ou date chargé d'une signification symbolique pour une communauté (notion de l'historien Pierre Nora)." },
+          { "term": "Loi mémorielle", "definition": "Loi par laquelle le Parlement reconnaît officiellement un fait historique ou qualifie un crime du passé." },
+          { "term": "Patriotisme constitutionnel", "definition": "Attachement des citoyens non à une origine ou à une culture commune, mais aux principes et institutions démocratiques de leur pays. Notion développée par le philosophe allemand Jürgen Habermas." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'État et les mémoires",
+        "subtitle": "Commémorations, lieux de mémoire, lois mémorielles"
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques commémorations nationales",
+        "columns": ["Date", "Ce que l'on commémore", "Message"],
+        "rows": [
+          ["14 juillet", "Fête nationale depuis 1880 (prise de la Bastille et fête de la Fédération)", "L'unité de la Nation autour des valeurs de la Révolution"],
+          ["11 novembre", "Armistice de 1918 ; depuis 2012, hommage à tous les morts pour la France", "Le sacrifice des combattants et la paix"],
+          ["8 mai", "Victoire des Alliés sur l'Allemagne nazie (1945)", "La victoire de la liberté sur le nazisme"],
+          ["10 mai", "Journée nationale des mémoires de la traite, de l'esclavage et de leurs abolitions", "Reconnaître un crime contre l'humanité et ses victimes"],
+          ["27 mai", "Journée nationale de la Résistance", "L'engagement des résistants"],
+          ["Dimanche le plus proche du 16 juillet", "Victimes des crimes racistes et antisémites de l'État français et hommage aux Justes de France", "Reconnaître la responsabilité de Vichy dans la persécution des Juifs"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Les lois mémorielles",
+        "items": [
+          "**Loi Gayssot (1990)** : punit la contestation des crimes contre l'humanité jugés à Nuremberg, notamment la Shoah.",
+          "**Loi du 29 janvier 2001** : son article unique dispose : « La France reconnaît publiquement le génocide arménien de 1915. »",
+          "**Loi Taubira (21 mai 2001)** : reconnaît la traite négrière et l'esclavage comme **crimes contre l'humanité** et demande que les programmes scolaires leur accordent la place qu'ils méritent.",
+          "**Loi du 23 février 2005** : un article demandant que les programmes scolaires reconnaissent le « rôle positif » de la présence française outre-mer provoque une vive polémique ; il est supprimé en 2006.",
+          "**Le débat** : en 2005, des historiens réunis dans l'association « Liberté pour l'histoire » estiment que ce n'est pas au Parlement d'écrire l'histoire ; d'autres jugent ces lois nécessaires pour reconnaître les victimes et lutter contre le négationnisme."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des mémoires qui unissent, des mémoires qui divisent",
+        "subtitle": "Exemples à différentes échelles"
+      },
+      {
+        "type": "texte",
+        "title": "Ferment d'unité ou champ d'affrontements",
+        "text": "**À l'échelle locale**, presque chaque commune de France possède un **monument aux morts** de la Première Guerre mondiale, où l'on se rassemble le 11 novembre : la mémoire de la Grande Guerre est aujourd'hui largement **consensuelle**. Le village martyr d'**Oradour-sur-Glane** (Haute-Vienne), où plus de 640 habitants ont été massacrés par une unité SS le 10 juin 1944, a été conservé en ruines par l'État pour témoigner.\n\n**À l'échelle nationale**, le **Panthéon** (« Aux grands hommes la patrie reconnaissante ») accueille des personnalités qui incarnent les valeurs de la République : Simone Veil (2018), Joséphine Baker (2021), Missak et Mélinée Manouchian (2024). Chaque entrée est un choix politique qui dit quelle nation on veut honorer. En **1995**, le président Jacques Chirac a reconnu la responsabilité de l'État français dans la déportation des Juifs sous l'Occupation, rompant avec la position de ses prédécesseurs.\n\nCertaines mémoires restent **conflictuelles**. La **guerre d'Algérie** a deux dates de commémoration concurrentes : le **5 décembre** (choisi en 2003) et le **19 mars**, date du cessez-le-feu de 1962 (loi de 2012), contestée par une partie des rapatriés et des harkis, car des violences ont continué après. Les mémoires de l'**esclavage** et de la **colonisation** suscitent des débats sur les statues et les noms de rues (comme la statue de Colbert, auteur du Code noir, devant l'Assemblée nationale)."
+      },
+      {
+        "type": "citation",
+        "text": "L'existence d'une nation est (pardonnez-moi cette métaphore) un plébiscite de tous les jours, comme l'existence de l'individu est une affirmation perpétuelle de vie.",
+        "author": "Ernest Renan, Qu'est-ce qu'une nation ?, conférence à la Sorbonne, 1882",
+        "comment": "Pour Renan, la nation repose sur deux éléments : un passé commun, « un riche legs de souvenirs », et le **consentement actuel**, « le désir de vivre ensemble ». La nation n'est pas définie par la race, la langue ou la religion, mais par la volonté renouvelée des citoyens : une idée proche du patriotisme constitutionnel."
+      },
+      {
+        "type": "partie",
+        "title": "Le patriotisme constitutionnel",
+        "subtitle": "S'attacher aux principes de la République"
+      },
+      {
+        "type": "liste",
+        "title": "Comprendre la notion",
+        "items": [
+          "**Un attachement à des principes** : les citoyens sont unis par leur adhésion aux droits de l'homme, à la démocratie, à l'égalité devant la loi, à la laïcité, plus que par une origine commune.",
+          "**Un patriotisme ouvert** : chacun, quelle que soit son origine, peut s'y reconnaître ; il s'oppose au **nationalisme** fondé sur l'exclusion de « l'autre ».",
+          "**Un patriotisme exigeant** : il ne s'agit pas d'admirer la République telle qu'elle est, mais de vouloir que ses principes soient **respectés et mieux réalisés** (égalité réelle, lutte contre les discriminations).",
+          "**Des limites discutées** : certains jugent ce lien trop abstrait et rappellent l'importance de l'histoire, de la langue et de la culture partagées pour faire nation."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une commémoration ou un lieu de mémoire",
+        "steps": [
+          "Je présente l'**événement ou le lieu** commémoré : date, faits historiques, acteurs.",
+          "Je repère **qui commémore** (État, commune, association, groupe de descendants) et **comment** (cérémonie, monument, plaque, musée).",
+          "Je dégage le **message** : quelles valeurs veut-on transmettre ?",
+          "Je cherche les **débats** : la mémoire est-elle partagée ou contestée ? Par qui et pourquoi ?",
+          "Je conclus sur le rôle de cette mémoire dans l'identité de la Nation : ferment d'unité ou champ d'affrontements ?"
+        ],
+        "example": "Le 10 mai. Événement : la traite et l'esclavage, abolis en 1848, reconnus comme crimes contre l'humanité par la loi Taubira (2001). Qui ? L'État, depuis 2006, avec une cérémonie nationale, et les associations de descendants. Message : reconnaître les victimes, transmettre l'histoire, lutter contre le racisme. Débats : choix des dates (le 10 mai national, mais d'autres dates d'abolition sont célébrées dans chaque territoire d'outre-mer) et place de cette histoire dans les programmes. Conclusion : une mémoire longtemps oubliée qui contribue à une nation plus juste en reconnaissant toutes ses composantes."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne confonds pas **histoire** (connaissance critique) et **mémoire** (souvenir porté par un groupe) : les deux dialoguent mais ne se confondent pas.",
+          "Le **devoir de mémoire** n'est pas une loi : c'est une expression morale, discutée par certains historiens.",
+          "Le **patriotisme constitutionnel** n'est pas le nationalisme : il repose sur des principes universels, pas sur l'exclusion."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Montrez que les questions mémorielles peuvent être à la fois un ferment d'unité et un champ d'affrontements.",
+            "answer": "Unité : les commémorations du 11 Novembre devant les monuments aux morts rassemblent toute la Nation autour du souvenir des combattants de 1914-1918 ; les entrées au Panthéon célèbrent des valeurs communes. Affrontements : la guerre d'Algérie a deux dates de commémoration concurrentes (5 décembre et 19 mars) ; la loi de 2005 sur le « rôle positif » de la colonisation a provoqué une polémique ; les statues et noms de rues liés à l'esclavage sont contestés."
+          },
+          {
+            "question": "Qu'est-ce que le patriotisme constitutionnel ? En quoi rejoint-il la pensée de Renan ?",
+            "answer": "C'est l'attachement des citoyens aux principes démocratiques et républicains (droits de l'homme, égalité, souveraineté du peuple), et le souci de les voir mieux réalisés. Il rejoint Renan, pour qui la nation est « un plébiscite de tous les jours », fondé sur le consentement et le désir de vivre ensemble, et non sur la race, la langue ou la religion."
+          },
+          {
+            "question": "Pourquoi certains historiens critiquent-ils les lois mémorielles ?",
+            "answer": "Ils estiment que ce n'est pas au Parlement de dire l'histoire : la recherche doit rester libre, et une loi peut figer une interprétation ou servir des intérêts politiques (comme l'article de 2005 sur le « rôle positif » de la colonisation). Leurs défenseurs répondent que ces lois reconnaissent les victimes et permettent de lutter contre le négationnisme."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle est la différence principale entre histoire et mémoire ?",
+      "choix": ["Il n'y en a aucune", "L'histoire est une connaissance critique, la mémoire un souvenir porté par des groupes", "La mémoire est toujours plus juste que l'histoire", "L'histoire concerne seulement l'Antiquité"],
+      "reponse": 1,
+      "explication": "L'histoire s'appuie sur des sources et la critique ; la mémoire est affective, sélective et plurielle."
+    },
+    {
+      "question": "Quelle loi de 2001 reconnaît la traite et l'esclavage comme crimes contre l'humanité ?",
+      "choix": ["La loi Gayssot", "La loi Pleven", "La loi Taubira", "La loi Veil"],
+      "reponse": 2,
+      "explication": "Loi du 21 mai 2001, portée par la députée de Guyane Christiane Taubira."
+    },
+    {
+      "question": "Selon Ernest Renan, l'existence d'une nation est...",
+      "choix": ["un plébiscite de tous les jours", "une affaire de race et de langue", "un héritage figé", "une décision des rois"],
+      "reponse": 0,
+      "explication": "Pour Renan (1882), la nation repose sur le consentement et le désir de continuer la vie commune."
+    },
+    {
+      "question": "Quel philosophe a développé la notion de patriotisme constitutionnel ?",
+      "choix": ["Jean-Jacques Rousseau", "Montesquieu", "Ernest Renan", "Jürgen Habermas"],
+      "reponse": 3,
+      "explication": "Le philosophe allemand Jürgen Habermas a développé cette idée dans les années 1980."
+    },
+    {
+      "question": "Pourquoi la guerre d'Algérie a-t-elle deux dates de commémoration ?",
+      "choix": ["Parce que la guerre a duré deux jours", "Parce que les mémoires de ce conflit restent divisées", "Parce que l'Algérie et la France ont choisi la même date", "Par erreur administrative"],
+      "reponse": 1,
+      "explication": "Le 5 décembre et le 19 mars coexistent ; la seconde date est contestée par une partie des rapatriés et des harkis."
+    },
+    {
+      "question": "Qui a reconnu en 1995 la responsabilité de l'État français dans la déportation des Juifs ?",
+      "choix": ["Charles de Gaulle", "François Mitterrand", "Jacques Chirac", "Emmanuel Macron"],
+      "reponse": 2,
+      "explication": "Lors de la commémoration de la rafle du Vél d'Hiv, le 16 juillet 1995."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Ernest Renan, Qu'est-ce qu'une nation ? (Wikisource)", "url": "https://fr.wikisource.org/wiki/Qu%E2%80%99est-ce_qu%E2%80%99une_nation_%3F" },
+    { "titre": "Vie-publique, Noms de personnes dans l'espace public : promouvoir la diversité", "url": "https://www.vie-publique.fr/en-bref/279102-noms-de-personnes-dans-lespace-public-promouvoir-la-diversite" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

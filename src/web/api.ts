@@ -26,6 +26,7 @@ import type {
   Settings,
   SyncStatus
 } from '../shared/types'
+import { pullSchoolLink, watchSchoolLink } from './schoolLink'
 import { createWebPlatform, handleNotificationClick, pickFiles, requestNotifications } from './platform'
 
 type Events = {
@@ -73,6 +74,10 @@ export async function createWebApi(): Promise<EdApi> {
   // Sacado Cloud : révisions ou tâches reçues d'un autre appareil → l'interface se met à jour.
   library.onChanged((what) => events.emit('data-changed', what))
   setAiEmitter((e) => events.emit('ai-stream', e))
+
+  // Site : la connexion à l'école suit le compte Sacado (reprise ici si un autre appareil l'a changée).
+  await pullSchoolLink().catch(() => undefined)
+  watchSchoolLink()
 
   // Connexion automatique en arrière-plan : l'interface affiche l'écran de chargement en attendant.
   void session

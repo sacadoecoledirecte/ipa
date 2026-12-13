@@ -29,6 +29,7 @@ import { platform, type PickedFile } from '../core/platform'
 import { checkInstance, nearbySchools, searchSchools } from '../core/pronote/search'
 import { session } from '../core/session'
 import { cache, settings, tasks } from '../core/store'
+import { setSchoolLinkKey } from './site'
 import { sync } from '../core/sync'
 
 const MIME: Record<string, string> = {
@@ -106,7 +107,7 @@ type Handler = (e: IpcMainInvokeEvent, ...args: unknown[]) => unknown
 
 function trusted(e: IpcMainInvokeEvent): boolean {
   const url = e.senderFrame?.url ?? ''
-  if (url.startsWith('file://')) return true
+  if (url.startsWith('file://') || url.startsWith('app://sacado/')) return true
   const dev = process.env.ELECTRON_RENDERER_URL
   return !app.isPackaged && !!dev && url.startsWith(dev)
 }
@@ -182,6 +183,15 @@ export function registerIpc(hooks: IpcHooks): void {
   handle('auth:answer', (_e, choice) => session.answer(str(choice, 'réponse', 200)))
   handle('auth:cancel', () => session.cancel())
   handle('auth:logout', () => session.logout())
+  // Compte Sacado connecté (ou déconnecté) dans la page : la clé qui chiffre l'école reliée au compte.
+  handle('link:setKey', async (_e, v) => {
+    const k = v && typeof v === 'object' && typeof (v as { k?: unknown }).k === 'string' ? (v as { k: string; at?: unknown }) : null
+    if (k && !/^[A-Za-z0-9_-]{43}$/.test(k.k)) throw new Error('Clé invalide.')
+    const pulled = await setSchoolLinkKey(k ? { k: k.k, at: typeof k.at === 'number' ? k.at : 0 } : null)
+    // Une école reliée depuis un autre appareil vient d'arriver : on s'y connecte.
+    if (pulled) await session.restore()
+    return session.status()
+  })
 
   handle('pronote:search', (_e, q) => searchSchools(str(q, 'recherche', 200)))
   handle('pronote:nearby', (_e, lat, lon) => {

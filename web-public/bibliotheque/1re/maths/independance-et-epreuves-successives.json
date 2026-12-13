@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "id": "maths/independance-et-epreuves-successives",
+  "titre": "Indépendance, épreuves successives et répétition d'épreuves de Bernoulli",
+  "theme": "Probabilités et statistiques",
+  "resume": "Évènements indépendants (définition, caractérisation, contraires), succession de deux épreuves indépendantes représentée par un arbre ou un tableau, répétition de n ≤ 4 épreuves de Bernoulli identiques et indépendantes, et méthode de Monte-Carlo.",
+  "dureeMin": 45,
+  "motsCles": ["indépendance", "évènements indépendants", "épreuves indépendantes", "épreuve de Bernoulli", "succès", "échec", "répétition d'épreuves", "arbre", "tableau à double entrée", "méthode de Monte-Carlo", "simulation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "A et B sont **indépendants** si **P(A ∩ B) = P(A) × P(B)**. Si P(B) ≠ 0, cela revient à **P_B(A) = P(A)** : savoir que B est réalisé ne change pas la probabilité de A.",
+        "Si A et B sont indépendants, alors Ā et B, A et B̄, Ā et B̄ le sont aussi.",
+        "**Indépendants ne veut pas dire incompatibles** : deux évènements incompatibles de probabilités non nulles ne sont jamais indépendants.",
+        "Pour deux **épreuves indépendantes** qui se succèdent, la probabilité d'un couple d'issues est le **produit** des probabilités : on le représente par un arbre (mêmes branches au second niveau) ou un tableau.",
+        "Une **épreuve de Bernoulli** a deux issues : succès (probabilité p) et échec (probabilité 1 − p). Pour n épreuves identiques et indépendantes, un chemin comportant k succès a pour probabilité **pᵏ(1 − p)ⁿ⁻ᵏ**.",
+        "« **Au moins un** succès » se calcule par le contraire : 1 − P(aucun succès) = 1 − (1 − p)ⁿ."
+      ] },
+      { "type": "partie", "title": "Évènements indépendants", "subtitle": "Quand une information ne change rien" },
+      { "type": "propriete", "label": "Définition", "title": "Indépendance de deux évènements", "text": "Deux évènements A et B sont indépendants si P(A ∩ B) = P(A) × P(B). Lorsque P(B) ≠ 0, cela équivaut à P_B(A) = P(A) ; lorsque P(A) ≠ 0, à P_A(B) = P(B).", "example": "On lance un dé équilibré. A = {2 ; 4 ; 6} (pair) et C = {1 ; 2} : P(A ∩ C) = P({2}) = 1/6 et P(A) × P(C) = 1/2 × 1/3 = 1/6 : A et C sont indépendants. Avec B = {4 ; 5 ; 6} : P(A ∩ B) = P({4 ; 6}) = 1/3, mais P(A) × P(B) = 1/4 : A et B ne sont pas indépendants." },
+      { "type": "propriete", "label": "Propriété", "title": "Indépendance et évènement contraire", "text": "Si A et B sont indépendants, alors Ā et B sont indépendants. Démonstration : B est la réunion des évènements incompatibles A ∩ B et Ā ∩ B, donc P(Ā ∩ B) = P(B) − P(A ∩ B) = P(B) − P(A)P(B) = P(B)(1 − P(A)) = P(Ā) × P(B). On en déduit de même que A et B̄, puis Ā et B̄, sont indépendants.", "example": "" },
+      { "type": "methode", "title": "Savoir si deux évènements sont indépendants", "steps": [
+        "Calculer P(A), P(B) et P(A ∩ B) (tableau croisé, arbre, dénombrement…).",
+        "Comparer P(A ∩ B) et P(A) × P(B) (ou P_B(A) et P(A)).",
+        "Conclure : égalité, indépendants ; sinon, pas indépendants.",
+        "Dans un énoncé de modélisation, l'indépendance est souvent une hypothèse : on l'utilise sans la démontrer (« on suppose les tirages indépendants »)."
+      ], "example": "Sur 200 personnes, 40 sont gauchères (G), 60 portent des lunettes (L) et 12 sont gauchères à lunettes. Pour une personne choisie au hasard, P(G) = 0,2, P(L) = 0,3 et P(G ∩ L) = 12/200 = 0,06 = 0,2 × 0,3 : G et L sont indépendants." },
+      { "type": "encadre", "label": "Modèle et réalité", "text": "L'indépendance est une propriété du modèle choisi. Pour deux lancers d'un vrai dé, on suppose les lancers indépendants parce que le premier n'a physiquement aucune influence sur le second. Pour deux tirages sans remise dans une urne, ce n'est plus le cas : la composition de l'urne change après le premier tirage." },
+      { "type": "partie", "title": "Succession de deux épreuves indépendantes", "subtitle": "Arbre ou tableau" },
+      { "type": "exemple", "title": "Deux tirages avec remise", "statement": "Une urne contient 3 boules rouges (R) et 2 bleues (B). On tire une boule, on note sa couleur, on la remet, puis on en tire une deuxième. Calculer la probabilité d'obtenir deux rouges, puis une boule de chaque couleur.", "solution": "Avec remise, les deux tirages sont indépendants et identiques : P(R) = 3/5 et P(B) = 2/5 à chaque tirage. Dans l'arbre, les branches du second niveau sont les mêmes que celles du premier. P(RR) = 3/5 × 3/5 = 9/25. Une boule de chaque couleur : chemins RB et BR, P = 3/5 × 2/5 + 2/5 × 3/5 = 12/25." },
+      { "type": "tableau", "title": "Tableau de deux épreuves indépendantes : somme de deux dés équilibrés", "columns": ["Dé 1", "Dé 2 = 1 ; 2 ; 3", "Dé 2 = 4 ; 5 ; 6"], "rows": [
+        ["1", "2 ; 3 ; 4", "5 ; 6 ; 7"],
+        ["2", "3 ; 4 ; 5", "6 ; 7 ; 8"],
+        ["3", "4 ; 5 ; 6", "7 ; 8 ; 9"],
+        ["4", "5 ; 6 ; 7", "8 ; 9 ; 10"],
+        ["5", "6 ; 7 ; 8", "9 ; 10 ; 11"],
+        ["6", "7 ; 8 ; 9", "10 ; 11 ; 12"]
+      ] },
+      { "type": "liste", "title": "Lire le tableau des deux dés", "items": [
+        "Les 36 couples (dé 1 ; dé 2) sont équiprobables, chacun de probabilité 1/6 × 1/6 = 1/36.",
+        "La somme 7 apparaît 6 fois : P(somme = 7) = 6/36 = 1/6 ; c'est la somme la plus probable.",
+        "La somme 2 n'apparaît qu'une fois : P(somme = 2) = 1/36."
+      ] },
+      { "type": "partie", "title": "Répétition d'épreuves de Bernoulli", "subtitle": "Pour n ≤ 4" },
+      { "type": "methode", "title": "Calculer une probabilité dans une répétition d'épreuves de Bernoulli", "steps": [
+        "Identifier l'épreuve, le succès S et sa probabilité p, puis vérifier que les n épreuves sont identiques et indépendantes.",
+        "Dessiner l'arbre à n niveaux (2ⁿ chemins), avec p sur chaque branche S et 1 − p sur chaque branche S̄.",
+        "Un chemin avec k succès et n − k échecs a pour probabilité pᵏ(1 − p)ⁿ⁻ᵏ.",
+        "Compter les chemins qui réalisent l'évènement (pour n = 3 : 1, 3, 3 et 1 chemins avec 0, 1, 2 et 3 succès ; pour n = 4 : 1, 4, 6, 4, 1) et additionner leurs probabilités."
+      ], "example": "n = 3 et p = 0,2. Aucun succès : 0,8³ = 0,512. Exactement un succès : 3 chemins, 3 × 0,2 × 0,8² = 0,384. Exactement deux : 3 × 0,2² × 0,8 = 0,096. Trois : 0,2³ = 0,008. Le total vaut bien 1. Au moins un succès : 1 − 0,512 = 0,488." },
+      { "type": "code", "title": "Méthode de Monte-Carlo", "language": "python", "code": "from random import random\n\ndef estimation_pi(N):\n    compteur = 0\n    for k in range(N):\n        x = random()          # point au hasard dans le carré [0 ; 1] x [0 ; 1]\n        y = random()\n        if x ** 2 + y ** 2 <= 1:   # dans le quart de disque de rayon 1\n            compteur = compteur + 1\n    return 4 * compteur / N\n\ndef aire_parabole(N):\n    compteur = 0\n    for k in range(N):\n        x = random()\n        y = random()\n        if y <= x ** 2:       # sous la parabole y = x²\n            compteur = compteur + 1\n    return compteur / N\n\nprint(estimation_pi(100000), aire_parabole(100000))   # par exemple 3.13784 0.33235", "explanation": "On tire N points au hasard dans un carré d'aire 1. La proportion de points tombés dans une région estime l'aire de cette région. Le quart de disque a pour aire π/4, d'où l'estimation 4 × proportion. L'aire sous la parabole entre 0 et 1 vaut 1/3. Les résultats changent à chaque exécution et deviennent plus précis quand N augmente." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne pas confondre incompatibles (A ∩ B = ∅) et indépendants (P(A ∩ B) = P(A) × P(B)).",
+        "On ne peut multiplier P(A) × P(B) pour obtenir P(A ∩ B) que si A et B sont indépendants.",
+        "Tirages sans remise : les épreuves ne sont pas indépendantes, les probabilités du second niveau changent.",
+        "« Exactement 2 succès » sur 3 épreuves correspond à 3 chemins (SSS̄, SS̄S, S̄SS), pas à un seul.",
+        "Pour « au moins un », passer par l'évènement contraire « aucun »."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "P(A) = 0,4, P(B) = 0,5 et P(A ∪ B) = 0,7. A et B sont-ils indépendants ?", "answer": "P(A ∩ B) = P(A) + P(B) − P(A ∪ B) = 0,4 + 0,5 − 0,7 = 0,2, et P(A) × P(B) = 0,2 : ils sont indépendants." },
+        { "question": "A et B sont indépendants, P(A) = 0,3 et P(B) = 0,6. Calculer P(A ∩ B), P(A ∪ B) et P(Ā ∩ B̄).", "answer": "P(A ∩ B) = 0,18. P(A ∪ B) = 0,3 + 0,6 − 0,18 = 0,72. Ā et B̄ sont indépendants : P(Ā ∩ B̄) = 0,7 × 0,4 = 0,28 (on vérifie que 1 − 0,72 = 0,28)." },
+        { "question": "Un joueur réussit un lancer franc avec une probabilité 0,7. Il tire trois fois, de façon indépendante. Probabilité de réussir les trois ? exactement deux ? au moins un ?", "answer": "Trois : 0,7³ = 0,343. Exactement deux : 3 chemins, 3 × 0,7² × 0,3 = 0,441. Au moins un : 1 − 0,3³ = 1 − 0,027 = 0,973." },
+        { "question": "Un QCM a 4 questions, chacune avec 4 réponses dont une seule juste. Un élève répond au hasard. Probabilité d'avoir tout faux, puis exactement une bonne réponse ?", "answer": "Succès : p = 1/4, 4 épreuves indépendantes. Tout faux : (3/4)⁴ = 81/256 ≈ 0,316. Exactement une : 4 chemins, 4 × 1/4 × (3/4)³ = 27/64 ≈ 0,422." },
+        { "question": "On lance deux dés équilibrés. A : « le premier dé donne 1 » ; S : « la somme vaut 7 ». A et S sont-ils indépendants ?", "answer": "P(A) = 1/6, P(S) = 6/36 = 1/6 et A ∩ S = {(1 ; 6)}, donc P(A ∩ S) = 1/36 = 1/6 × 1/6 : ils sont indépendants (ce qui n'avait rien d'évident)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "A et B sont indépendants avec P(A) = 0,5 et P(B) = 0,4. P(A ∩ B) vaut :", "choix": ["0,9", "0,1", "0,2", "0,45"], "reponse": 2, "explication": "Indépendants : P(A ∩ B) = 0,5 × 0,4 = 0,2." },
+    { "question": "Si P(B) ≠ 0, A et B sont indépendants si et seulement si :", "choix": ["P_B(A) = P(A)", "A ∩ B = ∅", "P(A) = P(B)", "P_B(A) = P(B)"], "reponse": 0, "explication": "Savoir que B est réalisé ne change pas la probabilité de A." },
+    { "question": "Deux évènements incompatibles de probabilités non nulles sont :", "choix": ["toujours indépendants", "jamais indépendants", "parfois indépendants", "contraires"], "reponse": 1, "explication": "P(A ∩ B) = 0 alors que P(A) × P(B) > 0." },
+    { "question": "On répète 3 fois une épreuve de Bernoulli de paramètre p = 0,5. Probabilité d'obtenir exactement 2 succès ?", "choix": ["1/8", "1/4", "1/2", "3/8"], "reponse": 3, "explication": "3 chemins de probabilité 0,5³ = 1/8 chacun : 3/8." },
+    { "question": "Probabilité d'au moins un 6 en lançant deux dés équilibrés ?", "choix": ["1/3", "11/36", "1/36", "25/36"], "reponse": 1, "explication": "1 − P(aucun 6) = 1 − (5/6)² = 1 − 25/36 = 11/36." },
+    { "question": "Pour estimer π par la méthode de Monte-Carlo, on multiplie par 4 :", "choix": ["la proportion de points dans le quart de disque", "le nombre de points tirés", "la proportion de points hors du disque", "le rayon du disque"], "reponse": 0, "explication": "L'aire du quart de disque de rayon 1 vaut π/4 et le carré a une aire 1." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Indépendance (probabilités) (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_(probabilit%C3%A9s)" },
+    { "titre": "Méthode de Monte-Carlo (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Monte-Carlo" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

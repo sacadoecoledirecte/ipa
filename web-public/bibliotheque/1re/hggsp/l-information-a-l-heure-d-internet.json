@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "id": "hggsp/l-information-a-l-heure-d-internet",
+  "titre": "L'information à l'heure d'Internet",
+  "theme": "Thème 4 : S'informer : un regard critique sur les sources",
+  "resume": "Objet de travail conclusif : une information fragmentée et horizontale, le rôle des témoins et des lanceurs d'alerte, et la nouvelle jeunesse des théories du complot sur Internet, avec les moyens de s'en protéger.",
+  "dureeMin": 45,
+  "motsCles": ["Internet", "réseaux sociaux", "algorithmes", "bulle de filtre", "fausses informations", "lanceurs d'alerte", "Snowden", "WikiLeaks", "théories du complot", "complotisme", "fact-checking", "esprit critique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Avec Internet et les réseaux sociaux, l'information devient **horizontale** : chacun peut la produire et la diffuser, sans passer par les journalistes. Elle devient aussi **fragmentée** : chacun reçoit un fil personnalisé par des **algorithmes**, ce qui peut enfermer dans des **bulles de filtre**.",
+          "Les **témoins** équipés d'un smartphone peuvent révéler des faits (vidéo de la mort de George Floyd en 2020) ; les **lanceurs d'alerte** dévoilent des secrets d'intérêt général (WikiLeaks en 2010, **Edward Snowden** en 2013), souvent avec l'aide de journalistes.",
+          "Les **théories du complot** sont anciennes (les Protocoles des Sages de Sion, faux de 1903), mais elles trouvent une **nouvelle jeunesse** sur Internet : diffusion rapide, algorithmes qui favorisent l'émotion, communautés qui se renforcent, affaiblissement de la confiance dans les médias.",
+          "En 2018, une enquête Ifop indiquait que 79 % des Français adhéraient à au moins une affirmation complotiste parmi celles proposées.",
+          "Pour y faire face : **vérification** des faits (fact-checking), régulation des plateformes (loi de 2018, DSA européen), lutte contre les ingérences étrangères (Viginum, 2021) et surtout **éducation aux médias et à l'information**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Internet rend-il l'information plus libre et plus démocratique, ou favorise-t-il la confusion entre le vrai et le faux ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1971", "event": "Daniel Ellsberg transmet les **Pentagon Papers** à la presse : une figure de lanceur d'alerte avant Internet." },
+          { "date": "2006", "event": "Création de **WikiLeaks** par Julian Assange." },
+          { "date": "2010", "event": "WikiLeaks publie des documents militaires américains sur l'Irak et l'Afghanistan et des câbles diplomatiques, transmis par Chelsea Manning, avec de grands journaux (Le Monde, The Guardian, The New York Times…)." },
+          { "date": "Décembre 2010 - 2011", "event": "**Printemps arabes** : les réseaux sociaux contribuent à diffuser les images des révoltes en Tunisie et en Égypte." },
+          { "date": "Juin 2013", "event": "**Edward Snowden** révèle la surveillance de masse pratiquée par l'agence américaine NSA." },
+          { "date": "2016", "event": "**Panama Papers** révélés par un consortium international de journalistes ; campagnes de désinformation pendant la présidentielle américaine et le référendum sur le Brexit." },
+          { "date": "9 décembre 2016", "event": "**Loi Sapin II** : première définition légale du lanceur d'alerte en France, renforcée en 2022." },
+          { "date": "2018", "event": "Scandale **Cambridge Analytica** ; loi du 22 décembre 2018 contre la manipulation de l'information en période électorale." },
+          { "date": "25 mai 2020", "event": "La vidéo de la mort de **George Floyd**, filmée par une passante, déclenche un mouvement mondial contre les violences policières." },
+          { "date": "2020-2021", "event": "Pandémie de Covid-19 : flot de fausses informations ; le **6 janvier 2021**, assaut du Capitole par des partisans de Donald Trump convaincus d'une élection « volée »." },
+          { "date": "2021", "event": "Création en France de **Viginum**, service de vigilance contre les ingérences numériques étrangères ; Frances Haugen révèle des documents internes de Facebook." },
+          { "date": "2022-2024", "event": "Adoption puis application du **règlement européen sur les services numériques** (DSA), qui oblige les grandes plateformes à lutter contre les contenus illicites et la désinformation." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Information horizontale", "definition": "Information qui circule directement entre les individus (publications, partages), sans passer par des médias professionnels qui la vérifient et la hiérarchisent (information verticale)." },
+          { "term": "Information fragmentée", "definition": "Information découpée en contenus courts, dispersée entre de multiples sources, et différente pour chaque utilisateur selon ses abonnements et les algorithmes." },
+          { "term": "Algorithme de recommandation", "definition": "Programme qui choisit les contenus montrés à chaque utilisateur en fonction de ses goûts et de ce qui retient l'attention (l'« engagement »)." },
+          { "term": "Bulle de filtre", "definition": "Expression d'Eli Pariser (2011) : enfermement d'un internaute dans des contenus qui confirment ses opinions, à cause des algorithmes et de ses propres choix." },
+          { "term": "Infox (fake news)", "definition": "Fausse information diffusée volontairement pour tromper, nuire ou gagner de l'argent ou de l'influence." },
+          { "term": "Lanceur d'alerte", "definition": "Personne qui signale ou divulgue, de bonne foi et sans contrepartie financière directe, des informations sur un crime, un délit ou une menace pour l'intérêt général. Elle est protégée en France par la loi Sapin II (2016), renforcée en 2022." },
+          { "term": "Théorie du complot", "definition": "Récit qui explique un événement par l'action secrète d'un groupe malveillant et tout-puissant, en rejetant les explications établies et en interprétant chaque preuve contraire comme une confirmation du complot." },
+          { "term": "Fact-checking", "definition": "Vérification des faits par des journalistes spécialisés (AFP Factuel, Les Décodeurs du Monde…)." },
+          { "term": "Ingérence numérique étrangère", "definition": "Campagne de manipulation de l'information menée depuis l'étranger, souvent par des États, pour influencer l'opinion d'un pays." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Vers une information fragmentée et horizontale",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "Tous émetteurs, chacun dans son fil",
+        "text": "Pendant des siècles, l'information était **verticale** : elle partait de quelques émetteurs (journaux, radios, télévisions) qui la sélectionnaient, la vérifiaient et la hiérarchisaient, vers un public récepteur. Avec Internet, puis les **réseaux sociaux** et le **smartphone**, elle devient **horizontale** : chacun peut publier, commenter, partager. Les journalistes perdent leur rôle de « gardiens » de l'information. Des citoyens, des militants, des influenceurs, des entreprises et des États produisent directement de l'information.\n\nL'information devient aussi **fragmentée**. Chacun la reçoit par morceaux (une vidéo courte, une capture d'écran, un titre), sans contexte, mélangée à des divertissements et des publicités. Surtout, chacun reçoit un **fil personnalisé** : les **algorithmes** des plateformes montrent ce qui retient l'attention, souvent ce qui suscite l'émotion, l'indignation ou la colère. Une étude publiée dans la revue Science en 2018 a montré que les fausses nouvelles se diffusaient plus vite et plus loin sur Twitter que les vraies. Le risque est la **bulle de filtre** : ne voir que ce qui confirme ses idées, ce qui accroît la **polarisation** de la société.\n\nCette révolution a des effets positifs : pluralité des voix, accès à des sources du monde entier, possibilité de contourner la censure, comme l'ont montré les **Printemps arabes** de 2010-2011. Mais elle fragilise les médias traditionnels, dont les revenus publicitaires sont captés par les plateformes, et elle facilite la diffusion des **infox**."
+      },
+      {
+        "type": "partie",
+        "title": "Témoignages et lanceurs d'alerte",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Des citoyens qui révèlent",
+        "text": "Avec un smartphone, n'importe quel **témoin** peut filmer un événement et le diffuser au monde entier. Le 25 mai 2020, à Minneapolis, une adolescente, Darnella Frazier, filme l'interpellation au cours de laquelle **George Floyd** meurt sous le genou d'un policier : la vidéo provoque un mouvement mondial contre le racisme et les violences policières et sert de preuve au procès. Les témoignages amateurs sont précieux, mais ils doivent être **vérifiés** et **contextualisés** : une image peut être ancienne, truquée ou sortie de son contexte.\n\nLes **lanceurs d'alerte** vont plus loin : ils révèlent des informations secrètes qu'ils jugent d'intérêt général, souvent au risque de leur carrière ou de leur liberté. **WikiLeaks**, fondé en 2006 par **Julian Assange**, publie en 2010 des centaines de milliers de documents militaires et diplomatiques américains fournis par la militaire **Chelsea Manning**. En 2013, **Edward Snowden**, employé d'un sous-traitant de l'agence de renseignement américaine NSA, révèle à des journalistes la **surveillance de masse** des communications dans le monde ; il se réfugie en Russie. En France, la pneumologue **Irène Frachon** dénonce les dangers du Mediator (2010) ; en 2021, **Frances Haugen**, ancienne employée de Facebook, révèle que l'entreprise connaissait les effets nocifs de ses réseaux.\n\nLes lanceurs d'alerte posent des questions difficiles : où s'arrête l'intérêt général, où commence la mise en danger de la sécurité nationale ou des personnes citées ? Les révélations les plus efficaces passent souvent par des **journalistes** qui trient, vérifient et anonymisent les documents (Panama Papers, 2016). La France protège les lanceurs d'alerte depuis la **loi Sapin II** (2016), renforcée en 2022 pour appliquer une directive européenne."
+      },
+      {
+        "type": "partie",
+        "title": "Les théories du complot : comment trouvent-elles une nouvelle jeunesse sur Internet ?",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Des récits anciens, des outils nouveaux",
+        "text": "Les **théories du complot** ne sont pas nées avec Internet. Les **Protocoles des Sages de Sion**, un faux antisémite fabriqué dans l'Empire russe et publié en 1903, ont été diffusés dans le monde entier et utilisés par la propagande nazie. En 1969, la « rumeur d'Orléans », étudiée par le sociologue Edgar Morin, accusait sans aucune preuve des commerçants juifs d'enlever des jeunes femmes. Ces récits ont des points communs : un **ennemi caché** et tout-puissant, le refus des explications officielles, l'idée que « rien n'arrive par hasard ».\n\nInternet leur donne une **nouvelle jeunesse**. Les contenus circulent **vite** et **sans filtre** ; les **algorithmes** favorisent les vidéos qui retiennent l'attention ; des **communautés** se forment et se renforcent mutuellement ; le « **millefeuille argumentatif** » (accumuler des dizaines d'arguments faibles qui semblent former une preuve) est facile à produire et long à réfuter. La défiance envers les médias, les experts et les institutions nourrit ces récits. Des États les utilisent aussi pour déstabiliser leurs adversaires.\n\nLes conséquences peuvent être graves : le mouvement **QAnon**, né en 2017 sur des forums, a contribué à l'**assaut du Capitole** le 6 janvier 2021 ; pendant la pandémie de Covid-19, des théories sur les vaccins ont freiné la vaccination. En France, une enquête Ifop pour la Fondation Jean-Jaurès et Conspiracy Watch (janvier 2018) indiquait que 79 % des personnes interrogées adhéraient à au moins une des affirmations complotistes proposées. Pour lutter contre ces dérives : **vérification** des faits par les journalistes, **régulation** des plateformes (loi de 2018 contre la manipulation de l'information, DSA européen), service **Viginum** contre les ingérences étrangères, et **éducation aux médias et à l'information** pour développer l'esprit critique."
+      },
+      {
+        "type": "tableau",
+        "title": "Reconnaître un récit complotiste",
+        "columns": ["Mécanisme", "Ce que cela donne", "Ce qu'il faut se demander"],
+        "rows": [
+          ["Rien n'est dû au hasard", "Chaque événement serait voulu par un groupe caché", "Une coïncidence peut-elle suffire à expliquer ?"],
+          ["L'ennemi tout-puissant", "Un groupe (élites, laboratoire, minorité) contrôlerait tout", "Comment un secret partagé par tant de personnes resterait-il caché ?"],
+          ["La preuve inversée", "L'absence de preuve prouverait le complot", "L'affirmation peut-elle être démontrée fausse ?"],
+          ["Le millefeuille argumentatif", "Une accumulation d'indices faibles", "Chaque argument tient-il seul, vérifié ?"],
+          ["Le rejet des experts", "Médias et scientifiques seraient tous complices", "Quelles sont les sources sérieuses et indépendantes ?"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Internet a-t-il rendu l'information plus démocratique ? »",
+        "parts": [
+          { "title": "I. Oui : une information plus libre et plus ouverte", "points": ["A. Chacun peut publier : une information horizontale", "B. Des témoins et des lanceurs d'alerte qui révèlent (George Floyd, Snowden)", "C. Des outils pour contourner la censure (Printemps arabes)"] },
+          { "title": "II. Mais : une information fragmentée et manipulée", "points": ["A. Algorithmes, bulles de filtre et polarisation", "B. La nouvelle jeunesse des théories du complot (QAnon, Covid-19)", "C. Des ingérences étrangères et des plateformes toutes-puissantes"] },
+          { "title": "III. Des réponses pour une information de qualité", "points": ["A. Le rôle renouvelé des journalistes (vérification, enquêtes collectives)", "B. La régulation (loi de 2018, DSA, protection des lanceurs d'alerte)", "C. L'éducation aux médias et l'esprit critique"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Vérifier une information trouvée en ligne",
+        "steps": [
+          "**D'où vient-elle ?** Je remonte à la source d'origine (média, institution, auteur identifiable) et je regarde la date.",
+          "**Qui d'autre en parle ?** Je recoupe avec plusieurs médias fiables et indépendants.",
+          "**L'image est-elle authentique ?** Je fais une recherche d'image inversée pour retrouver sa première publication.",
+          "**Fait ou opinion ?** Je distingue les faits vérifiables, les opinions, les rumeurs, la satire.",
+          "**Quelle émotion ?** Je me méfie d'un contenu fait pour indigner ou faire peur, et je ne partage pas avant d'avoir vérifié.",
+          "**Un site de vérification** a-t-il déjà traité le sujet (AFP Factuel, Les Décodeurs) ?"
+        ],
+        "example": "Un message viral affirme qu'un vaccin contient une puce électronique. La source est un compte anonyme ; aucun média sérieux ni aucune autorité sanitaire ne le confirme ; les services de vérification ont démontré que c'est faux : la composition des vaccins est publique, analysée et contrôlée par les autorités sanitaires de nombreux pays. C'est une infox au service d'un récit complotiste."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Esprit critique ne veut pas dire douter de tout : un complotiste doute des sources sérieuses mais croit des sources douteuses. Il faut **hiérarchiser** les sources.",
+          "Un lanceur d'alerte n'est pas un simple « fuiteur » : il agit de **bonne foi** pour l'**intérêt général**, sans contrepartie financière directe.",
+          "Une vidéo authentique peut être une fausse information si elle est **sortie de son contexte** (autre date, autre lieu).",
+          "Tous les complots ne sont pas imaginaires (le Watergate en était un), mais ils ont été démontrés par des **preuves** et des enquêtes, pas par des suppositions."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Horizontale = tout le monde publie ; fragmentée = chacun son fil.",
+          "Trois lanceurs d'alerte à citer : Daniel Ellsberg (1971), Chelsea Manning et WikiLeaks (2010), Edward Snowden (2013).",
+          "Avant de partager : source, date, recoupement."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Explique pourquoi on dit que l'information est devenue « horizontale » et « fragmentée ».", "answer": "Horizontale : avec Internet et les réseaux sociaux, chacun peut produire et diffuser de l'information, sans passer par les médias professionnels qui la sélectionnaient et la vérifiaient ; l'information circule de personne à personne. Fragmentée : elle arrive par petits morceaux (vidéos courtes, captures d'écran), souvent sans contexte, et chaque internaute reçoit un fil différent, choisi par les algorithmes selon ses goûts, ce qui peut l'enfermer dans une bulle de filtre." },
+          { "question": "Qu'est-ce qu'un lanceur d'alerte ? Donne deux exemples.", "answer": "C'est une personne qui révèle, de bonne foi et sans contrepartie financière directe, des informations sur un crime, un délit ou une menace pour l'intérêt général, souvent à ses risques et périls. Exemples : Edward Snowden, qui révèle en 2013 la surveillance de masse pratiquée par la NSA ; Irène Frachon, qui dénonce les dangers du Mediator ; Frances Haugen, qui révèle en 2021 des documents internes de Facebook. En France, ils sont protégés par la loi Sapin II (2016), renforcée en 2022." },
+          { "question": "Pourquoi les théories du complot trouvent-elles une nouvelle jeunesse sur Internet ?", "answer": "Parce qu'Internet permet une diffusion très rapide et sans vérification ; que les algorithmes des plateformes favorisent les contenus qui suscitent l'émotion et l'engagement ; que des communautés de croyants se forment et se renforcent ; que le millefeuille argumentatif est facile à produire et long à réfuter ; et que la défiance envers les médias et les institutions est forte. Des États utilisent aussi ces récits pour déstabiliser leurs adversaires. L'assaut du Capitole en 2021, lié au mouvement QAnon, montre leurs conséquences possibles." },
+          { "question": "Question problématisée : Internet rend-il les citoyens mieux informés ?", "answer": "Internet élargit l'accès à l'information : sources du monde entier, témoignages directs (vidéo de George Floyd), révélations de lanceurs d'alerte (Snowden), possibilité de contourner la censure (Printemps arabes). Mais il fragmente l'information, enferme dans des bulles de filtre, facilite les infox et la nouvelle jeunesse des théories du complot, et permet des ingérences étrangères. Les citoyens peuvent être mieux informés à condition que le travail des journalistes soit préservé, que les plateformes soient régulées (DSA) et que chacun développe son esprit critique grâce à l'éducation aux médias." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que désigne l'expression « bulle de filtre » ?", "choix": ["Un logiciel antivirus", "L'enfermement d'un internaute dans des contenus qui confirment ses opinions", "Une technique de cryptage", "Un réseau social chinois"], "reponse": 1, "explication": "L'expression d'Eli Pariser (2011) décrit l'effet des algorithmes de personnalisation." },
+    { "question": "Qu'a révélé Edward Snowden en 2013 ?", "choix": ["La surveillance de masse pratiquée par la NSA", "Les Pentagon Papers", "Le scandale Cambridge Analytica", "Les Panama Papers"], "reponse": 0, "explication": "Snowden, employé d'un sous-traitant de la NSA, transmet des documents à des journalistes ; les Pentagon Papers datent de 1971." },
+    { "question": "Quelle loi française définit et protège les lanceurs d'alerte depuis 2016 ?", "choix": ["La loi de 1881", "La loi Toubon", "La loi Sapin II", "La loi Gayssot"], "reponse": 2, "explication": "La loi Sapin II du 9 décembre 2016, renforcée en 2022." },
+    { "question": "Quel texte, faux antisémite publié en 1903, est un exemple ancien de théorie du complot ?", "choix": ["Mein Kampf", "Le Contrat social", "La rumeur d'Orléans", "Les Protocoles des Sages de Sion"], "reponse": 3, "explication": "Fabriqué dans l'Empire russe, ce faux a été diffusé dans le monde entier ; la rumeur d'Orléans date de 1969." },
+    { "question": "Que favorisent souvent les algorithmes des réseaux sociaux ?", "choix": ["Les contenus les plus anciens", "Les contenus vérifiés par des journalistes", "Les contenus qui suscitent émotion et engagement", "Les contenus publiés par l'État"], "reponse": 2, "explication": "Ils mettent en avant ce qui retient l'attention, ce qui avantage souvent l'indignation et les fausses nouvelles." },
+    { "question": "Quel est le rôle de Viginum, créé en France en 2021 ?", "choix": ["Censurer la presse", "Lutter contre les ingérences numériques étrangères", "Protéger les lanceurs d'alerte", "Gérer les noms de domaine"], "reponse": 1, "explication": "Ce service rattaché au secrétariat général de la défense et de la sécurité nationale détecte les campagnes de manipulation venues de l'étranger." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Fondation Jean-Jaurès, Le conspirationnisme dans l'opinion publique française (2018)", "url": "https://www.jean-jaures.org/publication/le-conspirationnisme-dans-lopinion-publique-francaise/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

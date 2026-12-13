@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "id": "allemand/expression-orale-et-mediation",
+  "titre": "Réussir l'oral : prise de parole, interaction et médiation",
+  "theme": "Méthode",
+  "resume": "Présenter un document ou un exposé, débattre et réagir, servir de médiateur (résumer, expliquer une référence culturelle, reformuler), soigner la prononciation et l'accent de mot. Phrases utiles, exemple de présentation, pièges et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["expression orale", "EO", "interaction", "médiation", "exposé", "présenter un document", "débat", "prononciation", "accentuation", "reformuler", "méthode"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'oral est évalué **en continu** (présenter un document, faire un exposé, défendre un point de vue) et **en interaction** (débat, jeu de rôle, échange avec le professeur).",
+        "La grille nationale regarde quatre critères : **expression en continu** (un point de vue développé et illustré), **interaction** (réagir, relancer, argumenter), **correction de la langue orale** (prononciation comprise) et **richesse** de la langue.",
+        "La **médiation** consiste à transmettre à quelqu'un ce qu'il ne comprend pas : résumer en français un document allemand, **expliquer une référence culturelle**, **reformuler** avec d'autres mots.",
+        "Parler en 1re, c'est **structurer** (zuerst, dann, zum Schluss), **illustrer** par des exemples culturels précis, et oser parler **sans lire** ses notes."
+      ] },
+      { "type": "methode", "title": "Présenter un document (2 à 3 minutes)", "steps": [
+        "**Je présente** : nature, auteur, date, source (Es handelt sich um ein Foto / einen Artikel / einen Auszug aus …; Das Dokument stammt aus dem Jahr …).",
+        "**Je décris ou je résume** l'essentiel : qui, quoi, où, quand (Man sieht … / Es geht um …).",
+        "**J'analyse** : le message, l'intention, le contexte historique ou culturel (Der Fotograf will zeigen, dass … / Das muss man im Kontext von … sehen).",
+        "**Je donne mon avis** et je le justifie (Ich finde dieses Dokument bewegend, weil …).",
+        "**Je relie** le document à l'axe étudié et je peux ouvrir sur une question pour le débat (Das Dokument passt gut zur Achse …, denn … Was meint ihr?)."
+      ], "example": "Es handelt sich um ein berühmtes Foto, das am 7. Dezember 1970 in Warschau aufgenommen wurde. Man sieht Bundeskanzler Willy Brandt, der vor dem Denkmal für die Helden des Warschauer Ghettos kniet. Um ihn herum stehen Politiker und Journalisten. Viele sehen in dieser Geste eine Bitte um Vergebung für die Verbrechen der Nazis. Das muss man im Kontext seiner Ostpolitik sehen: Er wollte die Beziehungen zu Polen verbessern. Ich finde dieses Bild sehr bewegend, weil ein Regierungschef Demut zeigt. Das Dokument passt gut zur Achse „Deutschland in der Welt“, denn es zeigt eine neue deutsche Außenpolitik. Was meint ihr: Kann eine Geste so viel verändern?" },
+      { "type": "tableau", "title": "Phrases utiles pour l'interaction", "columns": ["Je veux…", "Formules"], "rows": [
+        ["prendre la parole", "Darf ich etwas dazu sagen? / Ich möchte noch etwas hinzufügen."],
+        ["être d'accord", "Ich bin damit einverstanden. / Ich stimme völlig zu. / Da hast du recht."],
+        ["ne pas être d'accord (poliment)", "Ich bin nicht ganz einverstanden. / Ich fürchte, dass es so nicht geht. / Das sehe ich anders."],
+        ["concéder puis objecter", "Das kann ich schon nachvollziehen, aber … / Das mag sein, aber …"],
+        ["demander une précision", "Was meinst du damit? / Kannst du das deutlicher erklären? / Wieso?"],
+        ["relancer la discussion", "Und ihr, was meint ihr dazu? / Hat jemand noch andere Erklärungen?"],
+        ["gagner du temps", "Also … / Wie soll ich sagen … / Das ist eine gute Frage."]
+      ] },
+      { "type": "definitions", "title": "Médiation : expliquer et reformuler", "items": [
+        { "term": "Résumer en français", "definition": "« Dans ce texte, l'auteur explique que … ; il critique … » : on transmet l'essentiel et le point de vue, sans traduire mot à mot." },
+        { "term": "Expliquer une référence culturelle", "definition": "Der Schrebergarten ist **so etwas wie** ein Familiengarten am Stadtrand. / Der Kniefall war **eine Geste, mit der** Brandt um Vergebung bat." },
+        { "term": "Contourner un mot qu'on ne connaît pas", "definition": "**Das ist ein Ding, mit dem man …** / **eine Person, die …** / **das Gegenteil von …** / **ein anderes Wort für …** : Das ist eine Person, die Bücher schreibt (= ein Schriftsteller)." },
+        { "term": "Vérifier qu'on a compris", "definition": "**Wenn ich richtig verstanden habe, …** / **Das heißt also, dass …** / **Damit meinst du, dass …?**" }
+      ] },
+      { "type": "tableau", "title": "Prononciation et accent : les points du programme de 1re", "columns": ["Point", "Règle", "Exemples"], "rows": [
+        ["accent de mot", "en général sur la **1re syllabe** du radical ; jamais sur les préfixes inséparables", "**Ar**beit, ver**ste**hen, Ge**schich**te"],
+        ["noms composés et dérivés", "accent sur le **1er élément** du composé ; les suffixes ne changent pas l'accent", "**Na**turschutzgebiet, **Schiff**fahrtsgesellschaft, **Wis**senschaftlerin"],
+        ["mots d'origine étrangère", "accent souvent sur la **dernière** syllabe", "Kul**tur**, Universi**tät**, Demokra**tie**, Initia**ti**ve"],
+        ["le y", "souvent prononcé comme **ü**", "Symbol, Physik"],
+        ["le h", "prononcé (aspiré) en début de syllabe, **muet** quand il allonge la voyelle", "Be**h**örde, Frei**h**eit (h prononcé) / za**h**len, ge**h**en (h muet)"],
+        ["sz, z, w, v", "**z** = [ts] ; **w** = [v] ; **v** = [f] (mais [v] dans les mots étrangers) ; **sz** = s + ts", "Zeit, Szene, Wasser, Vater / Vase"]
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "Ne **lisez pas** un texte rédigé : notez seulement des mots-clés et un plan. Le jury valorise un discours vivant.",
+        "Même à l'oral, le verbe est **en 2e position** et **à la fin** des subordonnées : c'est ce qu'on entend le plus quand il est faux.",
+        "Prononcez bien **ü / u** (über / Uhr), **ö / o** (schön / Sohn) et **ich / ach** : ce sont des sons qui changent le sens (Bruder / Brüder).",
+        "Dans un débat, **écoutez** l'autre et **rebondissez** sur ce qu'il dit : réciter des arguments préparés sans réagir fait perdre des points en interaction."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Préparez pour chaque axe **trois exemples précis** (un nom, une date, une œuvre) que vous pouvez citer à l'oral.",
+        "**Enregistrez-vous** sur votre téléphone pendant 2 minutes, puis réécoutez : place du verbe, hésitations, prononciation.",
+        "Apprenez par cœur quelques **phrases de départ** : Es handelt sich um … / Auf den ersten Blick … / Meiner Meinung nach …, elles rassurent et lancent la parole."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Médiation : un camarade français ne comprend pas le mot « Kleingartenverein ». Expliquez-le en allemand simple.", "answer": "Exemple : **Das ist ein Verein, der kleine Gärten am Stadtrand an seine Mitglieder verpachtet. Die Mitglieder haben einen kleinen Garten, wo sie Gemüse anbauen und sich erholen können. Es ist so etwas wie ein Familiengarten.**" },
+        { "question": "Vous n'êtes pas d'accord avec un camarade qui dit : « Ohne Auto kann man nicht leben. » Réagissez poliment en deux phrases.", "answer": "Exemple : **Das kann ich schon nachvollziehen, aber ich sehe das anders. In Großstädten wie Berlin kann man mit dem Fahrrad und der U-Bahn sehr gut ohne Auto leben.**" },
+        { "question": "Où est l'accent dans : verstehen, Wissenschaft, Universität, Naturschutz ?", "answer": "ver**ste**hen (préfixe inséparable non accentué) ; **Wis**senschaft ; Universi**tät** (mot d'origine latine) ; **Na**turschutz (1er élément du composé)." },
+        { "question": "Préparez l'introduction orale d'une présentation sur Lise Meitner (2 phrases).", "answer": "Exemple : **Ich möchte euch heute Lise Meitner vorstellen, eine österreichische Physikerin, die lange in Berlin gearbeitet hat. Ich frage mich, warum sie für ihre Entdeckung nie den Nobelpreis bekommen hat.**" },
+        { "question": "Reformulez pour vérifier que vous avez compris : « Viele junge Leute verzichten heute auf ein eigenes Auto. »", "answer": "Exemple : **Wenn ich richtig verstanden habe, möchten viele Jugendliche kein Auto mehr kaufen, das heißt, sie nehmen lieber das Fahrrad oder den Bus.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie « Ich stimme völlig zu » ?", "choix": ["Je ne suis pas d'accord", "Je suis entièrement d'accord", "Je ne sais pas", "Je vote contre"], "reponse": 1, "explication": "Zustimmen = approuver, être d'accord." },
+    { "question": "Quelle phrase sert à demander une précision ?", "choix": ["Da hast du recht.", "Das mag sein.", "Was meinst du damit?", "Ich stimme zu."], "reponse": 2, "explication": "Was meinst du damit? = Que veux-tu dire par là ?" },
+    { "question": "Où porte l'accent dans « Demokratie » ?", "choix": ["De-", "-mo-", "-kra-", "-tie"], "reponse": 3, "explication": "Les mots d'origine étrangère sont souvent accentués sur la dernière syllabe : Demokra-tie." },
+    { "question": "Qu'est-ce que la médiation ?", "choix": ["Transmettre et expliquer à quelqu'un un contenu ou une référence qu'il ne comprend pas", "Traduire mot à mot un texte", "Apprendre un texte par cœur", "Corriger les fautes d'un camarade"], "reponse": 0, "explication": "On résume, on explique, on reformule pour rendre le message accessible." },
+    { "question": "Comment contourner un mot inconnu (« écrivain ») ?", "choix": ["Je me tais.", "Je dis le mot en français.", "Das ist eine Person, die Bücher schreibt.", "Ich weiß nicht."], "reponse": 2, "explication": "La périphrase avec une relative permet de continuer à parler." },
+    { "question": "Dans « verstehen », la syllabe accentuée est :", "choix": ["ver-", "-ste-", "-hen", "aucune"], "reponse": 1, "explication": "Les préfixes inséparables (ver-, be-, ent-…) ne sont jamais accentués." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : oral et médiation en 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Grilles d'évaluation pour l'attestation de langues vivantes, LVA et LVB (Eduscol)", "url": "https://eduscol.education.fr/document/46426/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

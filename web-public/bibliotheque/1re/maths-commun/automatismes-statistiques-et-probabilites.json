@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "maths-commun/automatismes-statistiques-et-probabilites",
+  "titre": "Automatismes : statistiques et probabilités",
+  "theme": "Automatismes",
+  "resume": "Lire un diagramme, calculer et interpréter moyenne, médiane, quartiles, boîte à moustaches ; calculer une probabilité, celle de l'événement contraire et une probabilité conditionnelle à partir d'un tableau ou d'un arbre.",
+  "dureeMin": 45,
+  "motsCles": ["automatismes", "moyenne", "médiane", "quartiles", "boîte à moustaches", "diagramme", "probabilité", "événement contraire", "équiprobabilité", "probabilité conditionnelle", "tableau croisé", "arbre pondéré"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **moyenne** est la somme des valeurs divisée par l'effectif total ; elle est **sensible** aux valeurs extrêmes.",
+        "La **médiane** partage la série ordonnée en deux moitiés ; elle n'est pas influencée par les valeurs extrêmes.",
+        "**Q1** est la plus petite valeur de la série telle qu'au moins 25 % des valeurs lui soient inférieures ou égales ; **Q3**, la même chose avec 75 %.",
+        "Une probabilité est un nombre **entre 0 et 1** ; P(Ā) = 1 − P(A).",
+        "En situation d'**équiprobabilité**, P(A) = Card(A) / Card(Ω) : nombre d'issues favorables divisé par nombre d'issues possibles.",
+        "**P(A ∩ B)** (A et B), **P_A(B)** (B sachant A) et **P_B(A)** (A sachant B) sont trois nombres différents : seul le **dénominateur** change."
+      ] },
+      { "type": "partie", "title": "Statistiques", "subtitle": "Lire, calculer, interpréter" },
+      { "type": "liste", "title": "Lire un diagramme", "items": [
+        "**Diagramme en barres** : la hauteur de chaque barre donne l'effectif ou la fréquence de la modalité.",
+        "**Diagramme circulaire** : l'angle est proportionnel à l'effectif ; 360° pour 100 %, donc 90° pour 25 % et 36° pour 10 %.",
+        "**Histogramme** : pour des classes de même largeur, la hauteur des rectangles est proportionnelle à l'effectif.",
+        "**Courbe ou nuage de points** : lire les grandeurs en abscisse et en ordonnée, avec leurs unités.",
+        "Toujours vérifier l'**origine** de l'axe vertical : un axe qui ne commence pas à 0 exagère les écarts."
+      ] },
+      { "type": "formules", "title": "Indicateurs statistiques", "items": [
+        { "formula": "x̄ = (n₁x₁ + n₂x₂ + … + nₚxₚ) / N", "legend": "Moyenne pondérée par les effectifs n₁, n₂…, N étant l'effectif total. On peut aussi pondérer par des coefficients." },
+        { "formula": "Médiane", "legend": "Série ordonnée de N valeurs : si N est impair, valeur de rang (N + 1)/2 ; si N est pair, moyenne des valeurs de rangs N/2 et N/2 + 1." },
+        { "formula": "Q1 et Q3", "legend": "Q1 : valeur de rang égal à N/4 arrondi à l'entier supérieur ; Q3 : rang 3N/4 arrondi à l'entier supérieur." },
+        { "formula": "Étendue = max − min", "legend": "Mesure de dispersion très sensible aux valeurs extrêmes." },
+        { "formula": "Écart interquartile = Q3 − Q1", "legend": "Largeur de l'intervalle qui contient environ la moitié centrale des valeurs." }
+      ] },
+      { "type": "exemple", "title": "Calculer les indicateurs d'une série", "statement": "On a relevé le nombre de frères et sœurs de 20 élèves : 0 (5 élèves), 1 (8 élèves), 2 (4 élèves), 3 (3 élèves). Calculer la moyenne, la médiane, Q1 et Q3.", "solution": "Moyenne : (0 × 5 + 1 × 8 + 2 × 4 + 3 × 3) / 20 = 25 / 20 = **1,25**. Effectifs cumulés : 5 ; 13 ; 17 ; 20. Médiane : N = 20 est pair, on prend les 10e et 11e valeurs, qui valent 1 : médiane **1**. Q1 : 20/4 = 5, la 5e valeur vaut **0**. Q3 : 3 × 20/4 = 15, la 15e valeur vaut **2**." },
+      { "type": "propriete", "label": "À retenir", "title": "Boîte à moustaches", "text": "Une boîte à moustaches résume une série par cinq valeurs : minimum, Q1, médiane, Q3, maximum. La boîte va de Q1 à Q3 et contient environ la moitié des valeurs ; chaque moustache contient environ un quart des valeurs. Pour comparer deux séries, on compare les médianes (position) et les écarts interquartiles (dispersion).", "example": "Salaires de 5 personnes : 1 500 ; 1 600 ; 1 700 ; 1 800 ; 9 400 €. Moyenne : 16 000 / 5 = 3 200 € ; médiane : 1 700 €. La valeur extrême tire la moyenne vers le haut, la médiane décrit mieux le salaire typique." },
+      { "type": "partie", "title": "Probabilités", "subtitle": "Modèle, contraire, conditionnelle" },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Univers Ω", "definition": "Ensemble de toutes les issues d'une expérience aléatoire." },
+        { "term": "Événement", "definition": "Partie de l'univers. Sa probabilité est la somme des probabilités des issues qui le composent." },
+        { "term": "Événement contraire Ā", "definition": "Ensemble des issues qui ne réalisent pas A. P(Ā) = 1 − P(A)." },
+        { "term": "A ∩ B", "definition": "« A et B » : issues qui réalisent les deux événements à la fois." },
+        { "term": "A ∪ B", "definition": "« A ou B » : issues qui réalisent au moins l'un des deux." },
+        { "term": "P_A(B)", "definition": "Probabilité de B **sachant** A (A de probabilité non nulle) : on se restreint aux issues de A." }
+      ] },
+      { "type": "methode", "title": "Probabilités à partir d'un tableau croisé", "steps": [
+        "On choisit un individu au hasard : la probabilité d'un événement est l'effectif correspondant divisé par l'effectif de la population **dans laquelle on choisit**.",
+        "P(A ∩ B) : effectif de la case A et B, divisé par l'effectif **total**.",
+        "P_A(B) : effectif de la case A et B, divisé par l'effectif **de A** (total de la ligne ou colonne A).",
+        "P_B(A) : même case, divisée par l'effectif **de B**."
+      ], "example": "Lycée de 200 élèves : 110 filles dont 70 demi-pensionnaires ; 90 garçons dont 60 demi-pensionnaires (130 demi-pensionnaires en tout). On note F « fille » et D « demi-pensionnaire ». P(F ∩ D) = 70/200 = 0,35 ; P_F(D) = 70/110 = 7/11 ≈ 0,64 ; P_D(F) = 70/130 = 7/13 ≈ 0,54." },
+      { "type": "methode", "title": "Probabilités à partir d'un arbre pondéré", "steps": [
+        "Sur chaque branche du premier niveau, lire P(A) et P(Ā) ; sur les branches suivantes, des probabilités **conditionnelles** P_A(B), P_A(B̄)…",
+        "Les branches issues d'un même nœud ont une somme égale à 1.",
+        "La probabilité d'un chemin est le **produit** des probabilités rencontrées : P(A ∩ B) = P(A) × P_A(B).",
+        "La probabilité d'un événement est la **somme** des probabilités des chemins qui y mènent."
+      ], "example": "P(A) = 0,4 ; P_A(B) = 0,3 ; P_Ā(B) = 0,6. Alors P(A ∩ B) = 0,4 × 0,3 = 0,12, P(Ā ∩ B) = 0,6 × 0,6 = 0,36 et P(B) = 0,12 + 0,36 = 0,48." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Une probabilité supérieure à 1 ou négative est forcément fausse : vérifier ses calculs.",
+        "« Parmi les filles, la proportion de demi-pensionnaires » (P_F(D)) n'est pas « parmi les demi-pensionnaires, la proportion de filles » (P_D(F)).",
+        "Sur un arbre, la probabilité écrite sur une branche du deuxième niveau est **conditionnelle** : ce n'est pas P(B).",
+        "La médiane d'une série se calcule sur la série **rangée** dans l'ordre croissant.",
+        "La moyenne de deux moyennes n'est pas la moyenne générale si les effectifs sont différents."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Notes d'un élève : 12 (coefficient 2), 8 (coefficient 1), 15 (coefficient 3). Calculer sa moyenne.", "answer": "(12 × 2 + 8 × 1 + 15 × 3) / (2 + 1 + 3) = (24 + 8 + 45) / 6 = 77 / 6 ≈ 12,83." },
+        { "question": "Série : 4 ; 7 ; 8 ; 10 ; 12 ; 15 ; 20. Donner la médiane, Q1, Q3 et l'écart interquartile.", "answer": "N = 7. Médiane : 4e valeur = 10. Q1 : 7/4 = 1,75, arrondi à 2 : 2e valeur = 7. Q3 : 21/4 = 5,25, arrondi à 6 : 6e valeur = 15. Écart interquartile : 15 − 7 = 8." },
+        { "question": "On lance un dé équilibré à 6 faces. Calculer la probabilité d'obtenir un nombre pair, puis celle d'obtenir au moins 5, puis celle d'obtenir moins de 5.", "answer": "Équiprobabilité. Pair : {2 ; 4 ; 6}, 3/6 = 1/2. Au moins 5 : {5 ; 6}, 2/6 = 1/3. Moins de 5 est l'événement contraire : 1 − 1/3 = 2/3." },
+        { "question": "Avec l'exemple du lycée (110 filles dont 70 demi-pensionnaires, 90 garçons dont 60 demi-pensionnaires), calculer la probabilité qu'un élève externe choisi au hasard soit un garçon.", "answer": "Externes : 200 − 130 = 70, dont 90 − 60 = 30 garçons. P (garçon sachant externe) = 30/70 = 3/7 ≈ 0,43." },
+        { "question": "Dans un arbre, P(A) = 0,7, P_A(B) = 0,2 et P_Ā(B) = 0,5. Calculer P(A ∩ B) puis P(B).", "answer": "P(A ∩ B) = 0,7 × 0,2 = 0,14. P(Ā) = 0,3 donc P(Ā ∩ B) = 0,3 × 0,5 = 0,15. P(B) = 0,14 + 0,15 = 0,29." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Série : 2 ; 3 ; 3 ; 8 ; 14. Quelle affirmation est vraie ?", "choix": ["Médiane 3 et moyenne 6", "Médiane 8 et moyenne 6", "Médiane 3 et moyenne 3", "Médiane 6 et moyenne 3"], "reponse": 0, "explication": "Médiane : 3e valeur = 3. Moyenne : 30 / 5 = 6." },
+    { "question": "Dans un diagramme circulaire, un secteur de 90° représente :", "choix": ["90 %", "9 %", "25 %", "50 %"], "reponse": 2, "explication": "90 / 360 = 1/4 = 25 %." },
+    { "question": "Si P(A) = 0,35, alors P(Ā) vaut :", "choix": ["0,35", "0,65", "1,35", "−0,35"], "reponse": 1, "explication": "P(Ā) = 1 − 0,35 = 0,65." },
+    { "question": "Dans un arbre, P(A) = 0,5 et P_A(B) = 0,4. Alors P(A ∩ B) vaut :", "choix": ["0,9", "0,1", "0,8", "0,2"], "reponse": 3, "explication": "On multiplie le long du chemin : 0,5 × 0,4 = 0,2." },
+    { "question": "Parmi 40 élèves, 25 font du sport, dont 10 filles. On choisit un sportif au hasard. La probabilité que ce soit une fille est :", "choix": ["10/25", "10/40", "25/40", "15/25"], "reponse": 0, "explication": "On se restreint aux 25 sportifs : 10/25 = 0,4." },
+    { "question": "Quel indicateur n'est pas influencé par une valeur extrême ?", "choix": ["La moyenne", "L'étendue", "La médiane", "Le maximum"], "reponse": 2, "explication": "La médiane dépend seulement du rang des valeurs centrales." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" },
+    { "titre": "Programme de mathématiques de seconde générale et technologique, automatismes (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

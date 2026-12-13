@@ -1,0 +1,178 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/la-forme-de-la-terre",
+  "titre": "La forme de la Terre",
+  "theme": "Thème 3 : La Terre, un astre singulier",
+  "resume": "Les preuves de la rotondité de la Terre, la mesure du méridien par Ératosthène puis par triangulation (Delambre et Méchain), le rayon terrestre, la distance à l'horizon, latitude, longitude et plus court chemin.",
+  "dureeMin": 50,
+  "motsCles": ["forme de la Terre", "Ératosthène", "méridien", "triangulation", "Delambre et Méchain", "rayon terrestre", "distance à l'horizon", "latitude", "longitude", "grand cercle"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Dès l'Antiquité, des observations variées ont permis de conclure que la Terre est **sphérique**, alors qu'elle paraît plane dans la plupart des expériences quotidiennes.",
+          "**Ératosthène** (vers 240 av. J.-C.) a calculé la longueur d'un méridien à partir d'une mesure d'angle et d'une distance : L = d × 360 / α.",
+          "**Delambre et Méchain** (1792-1798) ont mesuré l'arc de méridien de Dunkerque à Barcelone par **triangulation**, pour définir le **mètre**.",
+          "Rayon terrestre : R = L / (2π) ≈ 6 370 km. Distance à l'horizon : d = √((R + h)² − R²), environ √(2Rh).",
+          "Un point de la surface se repère par deux angles, sa **latitude** et sa **longitude**, et par son **altitude**. Le plus court chemin entre deux points d'une sphère est l'**arc du grand cercle** qui les relie."
+        ]
+      },
+      { "type": "partie", "title": "Les preuves de la rotondité", "subtitle": "De l'Antiquité à nos jours" },
+      {
+        "type": "liste",
+        "title": "",
+        "items": [
+          "**Éclipses de Lune** : l'ombre de la Terre sur la Lune est toujours un arc de cercle ; seule une sphère donne une ombre ronde dans toutes les positions. C'est un argument d'**Aristote** (IVe siècle av. J.-C.).",
+          "**Les étoiles visibles changent avec la latitude** : en allant vers le sud, de nouvelles étoiles apparaissent au-dessus de l'horizon et l'étoile Polaire est de plus en plus basse.",
+          "**Les navires à l'horizon** : un bateau qui s'éloigne disparaît par la coque d'abord, le haut du mât en dernier.",
+          "**Le tour du monde** : l'expédition de Magellan, achevée par Elcano (1519-1522), revient à son point de départ en naviguant toujours vers l'ouest.",
+          "**Les images et mesures depuis l'espace** (XXe siècle) : photographies, satellites, systèmes de localisation. Elles montrent une sphère légèrement aplatie aux pôles (rayon équatorial ≈ 6 378 km, rayon polaire ≈ 6 357 km)."
+        ]
+      },
+      { "type": "partie", "title": "La méthode d'Ératosthène", "subtitle": "Vers 240 av. J.-C." },
+      {
+        "type": "texte",
+        "title": "Une ombre, un angle, une distance",
+        "text": "Ératosthène, savant grec qui dirige la bibliothèque d'Alexandrie (Égypte), sait qu'à **Syène** (aujourd'hui Assouan), le jour du solstice d'été à midi, le Soleil est exactement à la verticale : il éclaire le fond des puits et les objets verticaux n'ont pas d'ombre.\n\nLe même jour, à la même heure, à **Alexandrie**, plus au nord, un bâton vertical (un gnomon) a une ombre : les rayons du Soleil font avec la verticale un angle d'environ 1/50 de tour, soit **7,2°**.\n\nIl fait trois hypothèses : la Terre est sphérique ; le Soleil est très loin, donc ses rayons arrivent parallèles ; les deux villes sont sur le même méridien. Alors, l'angle entre les verticales des deux villes, au centre de la Terre, vaut aussi 7,2° (angles alternes-internes). La distance Alexandrie-Syène, environ 5 000 stades, correspond donc à 1/50 du méridien : celui-ci mesure 50 × 5 000 = 250 000 stades.\n\nComme on ne connaît pas exactement la valeur du stade qu'il utilisait (entre environ 157 et 185 m), on obtient entre 39 000 et 46 000 km environ. La valeur actuelle est d'environ 40 000 km : la méthode est remarquablement juste."
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "L = d × 360 / α", "legend": "L : longueur du méridien (km) ; d : distance entre deux lieux du même méridien (km) ; α : écart angulaire entre les deux lieux, en degrés. C'est une situation de proportionnalité entre angle et longueur d'arc." },
+          { "formula": "R = L / (2π)", "legend": "Rayon de la Terre, dans la même unité que L." },
+          { "formula": "ℓ = (α / 360) × 2πR", "legend": "Longueur d'un arc de cercle de rayon R correspondant à un angle au centre α (en degrés)." },
+          { "formula": "tan α = longueur de l'ombre / hauteur du bâton", "legend": "Pour mesurer l'angle des rayons avec la verticale grâce à un gnomon (calculatrice en degrés)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer la longueur du méridien par la méthode d'Ératosthène",
+        "steps": [
+          "Je détermine l'angle α entre les rayons du Soleil et la verticale au lieu où il y a une ombre (tan α = ombre / hauteur), l'autre lieu n'ayant pas d'ombre.",
+          "J'écris la proportionnalité : l'angle α correspond à la distance d, l'angle 360° à la longueur L du méridien.",
+          "Je calcule L = d × 360 / α, puis R = L / (2π).",
+          "Je compare à la valeur actuelle (environ 40 000 km) et je discute les hypothèses."
+        ],
+        "example": "À Alexandrie, un bâton de 1,00 m a une ombre de 12,6 cm : tan α = 0,126, donc α ≈ 7,2°. Avec d = 800 km : L = 800 × 360 / 7,2 = 800 × 50 = 40 000 km. R = 40 000 / (2π) ≈ 6 366 km, soit environ 6 370 km."
+      },
+      {
+        "type": "encadre",
+        "label": "Ératosthène ou Anaxagore ?",
+        "text": "Le philosophe **Anaxagore** (Ve siècle av. J.-C.) pensait la Terre plate et le Soleil assez proche. Avec une Terre plate, la différence d'ombre entre Syène et Alexandrie s'explique aussi : il suffit que le Soleil soit à environ 800 / tan 7,2° ≈ 6 300 km au-dessus de Syène. La même mesure est donc compatible avec deux modèles ! Pour trancher, il faut d'autres observations (ombre ronde lors des éclipses, étoiles qui changent avec la latitude…). C'est l'ensemble des preuves qui établit le modèle de la Terre sphérique."
+      },
+      { "type": "partie", "title": "La triangulation de Delambre et Méchain", "subtitle": "1792-1798 : mesurer la Terre pour définir le mètre" },
+      {
+        "type": "texte",
+        "title": "Une mesure pour une unité universelle",
+        "text": "En 1791, sous la Révolution, on décide de définir une unité de longueur prise dans la nature : le **mètre**, égal à la dix-millionième partie du quart du méridien terrestre. Il faut donc mesurer très précisément un méridien.\n\nDe 1792 à 1798, Jean-Baptiste **Delambre** (de Dunkerque vers Rodez) et Pierre **Méchain** (de Barcelone vers Rodez) mesurent l'arc de méridien entre **Dunkerque** et **Barcelone**. Impossible de mesurer des centaines de kilomètres à la règle : ils utilisent la **triangulation**, une chaîne de 115 triangles dont les sommets sont des points bien visibles (clochers, sommets).\n\nSeules deux longueurs sont mesurées directement, avec des règles, sur des **bases** d'environ 12 km près de Melun et de Perpignan. Tous les angles des triangles sont mesurés avec un instrument de visée (le cercle répétiteur de Borda) ; les autres longueurs sont calculées. Les latitudes des extrémités, mesurées grâce aux étoiles, donnent l'angle de l'arc, d'où la longueur du méridien. Le mètre définitif est fixé en 1799."
+      },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "La loi des sinus, outil de la triangulation",
+        "text": "Dans un triangle ABC, avec a = BC, b = AC et c = AB : a / sin A = b / sin B = c / sin C. Si l'on connaît un côté et deux angles, on peut calculer les deux autres côtés (la formule est en général rappelée dans les énoncés).",
+        "example": "Base AB = 10,0 km, angles mesurés A = 60° et B = 70°, donc C = 180° − 60° − 70° = 50°. AC = AB × sin B / sin C = 10,0 × sin 70° / sin 50° ≈ 10,0 × 0,940 / 0,766 ≈ 12,3 km. BC = AB × sin A / sin C = 10,0 × 0,866 / 0,766 ≈ 11,3 km."
+      },
+      {
+        "type": "methode",
+        "title": "Expliquer la méthode de triangulation",
+        "steps": [
+          "On mesure très précisément la longueur d'un seul côté : la base.",
+          "On mesure, depuis les sommets, les angles de chaque triangle avec un instrument de visée (mesurer un angle à distance est beaucoup plus facile que mesurer une longueur).",
+          "Avec la loi des sinus, on calcule les autres côtés du premier triangle.",
+          "Un côté calculé sert de base au triangle voisin, et ainsi de suite le long de la chaîne de triangles.",
+          "On en déduit la distance entre les extrémités de la chaîne, puis, avec leurs latitudes, la longueur totale du méridien."
+        ],
+        "example": "Dans l'exemple ci-dessus, AC = 12,3 km a été calculé sans être mesuré. Il devient la base du triangle suivant ACD : on mesure les angles en A et en C, et on calcule AD et CD. En enchaînant 115 triangles, Delambre et Méchain ont relié Dunkerque à Barcelone."
+      },
+      { "type": "partie", "title": "Rayon, horizon et repérage", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "La distance à l'horizon",
+        "items": [
+          { "formula": "d = √((R + h)² − R²) = √(2Rh + h²)", "legend": "d : distance de l'observateur à l'horizon ; R : rayon de la Terre ; h : hauteur des yeux de l'observateur. Le regard vers l'horizon est tangent à la Terre : le triangle (centre de la Terre, observateur, point de l'horizon) est rectangle, on applique le théorème de Pythagore. R, h et d dans la même unité." },
+          { "formula": "d ≈ √(2Rh)", "legend": "Approximation valable quand h est très petit devant R (h² est alors négligeable)." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Jusqu'où voit-on ?",
+        "statement": "Calculer la distance à l'horizon pour une personne dont les yeux sont à 1,70 m au-dessus de la mer, puis pour un observateur à 300 m d'altitude (R = 6 370 km).",
+        "solution": "R = 6 370 km = 6,37 × 10⁶ m.\nPour h = 1,70 m : d ≈ √(2 × 6,37 × 10⁶ × 1,70) = √(2,17 × 10⁷) ≈ 4,65 × 10³ m, soit environ 4,7 km.\nPour h = 300 m : d ≈ √(2 × 6,37 × 10⁶ × 300) = √(3,82 × 10⁹) ≈ 6,18 × 10⁴ m, soit environ 62 km.\nMonter plus haut permet de voir plus loin, mais la distance ne croît que comme la racine carrée de la hauteur."
+      },
+      {
+        "type": "definitions",
+        "title": "Se repérer sur la Terre",
+        "items": [
+          { "term": "Latitude", "definition": "Angle entre le plan de l'équateur et la direction du point vue depuis le centre de la Terre : de 0° (équateur) à 90° Nord ou Sud (pôles). Paris : environ 48,9° N." },
+          { "term": "Longitude", "definition": "Angle entre le méridien de référence (Greenwich, 0°) et le méridien du point : de 0° à 180° Est ou Ouest. Paris : environ 2,3° E." },
+          { "term": "Altitude", "definition": "Hauteur du point par rapport à un niveau de référence, le niveau moyen de la mer." },
+          { "term": "Méridien", "definition": "Demi-cercle qui relie les deux pôles ; tous ses points ont la même longitude." },
+          { "term": "Parallèle", "definition": "Cercle formé des points de même latitude. Son rayon vaut R × cos(latitude) : il est d'autant plus petit qu'on s'approche d'un pôle." },
+          { "term": "Grand cercle", "definition": "Cercle tracé sur la sphère dont le centre est celui de la Terre : l'équateur, ou un méridien complété par le méridien opposé. Le plus court chemin entre deux points suit un arc de grand cercle." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Comparer deux chemins à la surface de la Terre",
+        "statement": "A et B sont tous deux à la latitude 60° N, l'un à la longitude 0°, l'autre à 180°. Comparer le trajet le long du parallèle et le trajet par le grand cercle (méridien de longueur 40 000 km).",
+        "solution": "Le long du parallèle : son rayon vaut R × cos 60° = R / 2, donc sa longueur vaut 40 000 / 2 = 20 000 km. A et B sont diamétralement opposés sur ce cercle : le trajet fait la moitié, 10 000 km.\nPar le grand cercle : il passe par le pôle Nord. De A au pôle, il y a 90° − 60° = 30° d'arc, et autant du pôle à B, soit 60° en tout : (60 / 360) × 40 000 ≈ 6 667 km.\nLe trajet par le grand cercle est environ un tiers plus court. C'est pourquoi les avions qui relient des villes lointaines de l'hémisphère Nord passent souvent près des régions polaires."
+      },
+      {
+        "type": "chronologie",
+        "title": "Histoire des sciences : mesurer la Terre",
+        "items": [
+          { "date": "Ve siècle av. J.-C.", "event": "**Anaxagore** pense que la Terre est plate ; d'autres penseurs grecs, comme les pythagoriciens, l'imaginent déjà sphérique." },
+          { "date": "IVe siècle av. J.-C.", "event": "**Aristote** donne des arguments d'observation : ombre ronde de la Terre sur la Lune, étoiles qui changent avec la latitude." },
+          { "date": "Vers 240 av. J.-C.", "event": "**Ératosthène** calcule la longueur du méridien à partir des ombres à Alexandrie et à Syène." },
+          { "date": "1519-1522", "event": "Premier tour du monde (expédition de Magellan, achevée par Elcano)." },
+          { "date": "Années 1730-1740", "event": "Des expéditions en Laponie et au Pérou mesurent des arcs de méridien et confirment que la Terre est aplatie aux pôles, comme l'avait prévu Newton." },
+          { "date": "1792-1798", "event": "**Delambre et Méchain** mesurent par triangulation l'arc de méridien de Dunkerque à Barcelone ; le mètre définitif est fixé en 1799." },
+          { "date": "1983", "event": "Le mètre est redéfini à partir de la vitesse de la lumière : c'est la distance parcourue par la lumière dans le vide en 1/299 792 458 de seconde." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "L'angle de 7,2° n'est pas la latitude d'Alexandrie : c'est l'**écart** angulaire entre Alexandrie et Syène.",
+          "Les hypothèses d'Ératosthène sont des approximations : Syène n'est pas exactement au sud d'Alexandrie, et la distance entre les villes était estimée.",
+          "Dans d = √(2Rh), R et h doivent être dans la **même unité** (par exemple en mètres).",
+          "Un parallèle n'est pas un grand cercle (sauf l'équateur) : le suivre n'est pas le plus court chemin.",
+          "Mets la calculatrice en mode **degrés** pour les calculs de sinus, cosinus et tangente."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Avec un stade de 185 m, les 5 000 stades entre Alexandrie et Syène valent 925 km. Calculer la longueur du méridien obtenue avec α = 7,2° et l'écart avec la valeur actuelle (40 000 km).", "answer": "L = 925 × 360 / 7,2 = 925 × 50 = 46 250 km. Écart relatif : (46 250 − 40 000) / 40 000 ≈ 0,156, soit environ 16 % de trop." },
+          { "question": "Le méridien terrestre mesure environ 40 008 km. En déduire le rayon de la Terre.", "answer": "R = L / (2π) = 40 008 / (2π) ≈ 6 367 km." },
+          { "question": "Du haut d'un phare, les yeux du gardien sont à 50 m au-dessus de la mer. À quelle distance est l'horizon (R = 6 370 km) ?", "answer": "d ≈ √(2 × 6,37 × 10⁶ × 50) = √(6,37 × 10⁸) ≈ 2,52 × 10⁴ m, soit environ 25 km." },
+          { "question": "Deux villes sont sur le même méridien, à 42,0° N et 51,0° N. Quelle distance les sépare (méridien de 40 000 km) ?", "answer": "L'écart de latitude vaut 51,0 − 42,0 = 9,0°. Distance : (9,0 / 360) × 40 000 = 1 000 km." },
+          { "question": "Triangulation : base AB = 8,00 km, angles A = 50° et B = 75°. Calculer AC.", "answer": "C = 180° − 50° − 75° = 55°. Loi des sinus : AC / sin B = AB / sin C, donc AC = 8,00 × sin 75° / sin 55° ≈ 8,00 × 0,966 / 0,819 ≈ 9,43 km." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel argument d'Aristote montre que la Terre est sphérique ?", "choix": ["Les marées", "L'ombre ronde de la Terre sur la Lune lors des éclipses de Lune", "La couleur bleue du ciel", "La durée des saisons"], "reponse": 1, "explication": "Seule une sphère projette une ombre circulaire dans toutes les positions." },
+    { "question": "Avec α = 7,2° et d = 800 km, la méthode d'Ératosthène donne pour le méridien :", "choix": ["5 760 km", "4 000 km", "40 000 km", "400 000 km"], "reponse": 2, "explication": "L = d × 360 / α = 800 × 50 = 40 000 km." },
+    { "question": "Quelle hypothèse Ératosthène fait-il sur les rayons du Soleil ?", "choix": ["Ils arrivent parallèles, car le Soleil est très loin", "Ils partent tous du centre de la Terre", "Ils sont courbés par l'atmosphère", "Ils sont verticaux partout"], "reponse": 0, "explication": "Soleil très éloigné : rayons parallèles, ce qui permet d'utiliser les angles alternes-internes." },
+    { "question": "Dans la triangulation de Delambre et Méchain, qu'a-t-on mesuré directement ?", "choix": ["Toutes les longueurs des triangles", "Uniquement la distance Dunkerque-Barcelone", "Uniquement les latitudes", "Une ou deux bases et tous les angles des triangles"], "reponse": 3, "explication": "Les longueurs des autres côtés sont calculées à partir des bases et des angles (loi des sinus)." },
+    { "question": "Pour quelle raison a-t-on mesuré le méridien entre 1792 et 1798 ?", "choix": ["Pour définir le mètre", "Pour prouver que la Terre est ronde", "Pour tracer la frontière avec l'Espagne", "Pour mesurer l'altitude des Pyrénées"], "reponse": 0, "explication": "Le mètre devait valoir la dix-millionième partie du quart du méridien terrestre." },
+    { "question": "Le plus court chemin entre deux points d'une sphère suit :", "choix": ["toujours un parallèle", "une ligne droite à travers la Terre", "l'arc du grand cercle qui les relie", "toujours l'équateur"], "reponse": 2, "explication": "Sur une sphère, les plus courts chemins sont des arcs de grands cercles (cercles centrés au centre de la Terre)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Ératosthène (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89ratosth%C3%A8ne" },
+    { "titre": "Mesure du méridien par Delambre et Méchain (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Mesure_de_la_longueur_du_m%C3%A9ridien_terrestre_par_Delambre_et_M%C3%A9chain" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

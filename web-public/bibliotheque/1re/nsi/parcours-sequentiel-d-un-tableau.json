@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "id": "nsi/parcours-sequentiel-d-un-tableau",
+  "titre": "Parcours séquentiel d'un tableau",
+  "theme": "Algorithmique",
+  "resume": "Les algorithmes qui examinent un tableau élément par élément : rechercher une occurrence, compter, trouver un minimum ou un maximum et sa position, calculer une moyenne ; et la notion de coût, linéaire pour ces algorithmes.",
+  "dureeMin": 40,
+  "motsCles": ["parcours séquentiel", "recherche d'une occurrence", "extremum", "minimum", "maximum", "moyenne", "coût", "complexité", "linéaire", "pire cas", "algorithme"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **parcours séquentiel** examine les éléments d'un tableau **un par un**, du premier au dernier.",
+        "**Rechercher une occurrence** : on compare chaque élément à la valeur cherchée et on s'arrête dès qu'on la trouve ; si on arrive au bout, elle est absente. Cela marche pour des valeurs de **type quelconque** (nombres, chaînes…).",
+        "**Extremum** : on garde le meilleur candidat rencontré (en commençant par le **premier élément**) et on le remplace dès qu'on trouve mieux.",
+        "**Moyenne** : on accumule la somme des éléments, puis on divise par leur nombre.",
+        "Le **coût** d'un algorithme est le nombre d'opérations élémentaires qu'il effectue en fonction de la taille n des données. Pour un parcours séquentiel, il est **linéaire** : proportionnel à n (on note O(n)).",
+        "Dans le **pire cas** (valeur absente ou en dernière position), la recherche fait **n comparaisons**."
+      ] },
+      { "type": "partie", "title": "Rechercher et compter", "subtitle": "Recherche d'une occurrence" },
+      { "type": "code", "title": "Recherche d'une occurrence et comptage", "language": "python", "code": "def recherche(t, x):\n    \"\"\"Renvoie l'indice de la première occurrence de x dans t,\n    ou None si x n'est pas dans t.\"\"\"\n    for i in range(len(t)):\n        if t[i] == x:\n            return i       # trouvé : on s'arrête tout de suite\n    return None            # tout le tableau a été parcouru\n\ndef compter(t, x):\n    \"\"\"Renvoie le nombre d'occurrences de x dans t.\"\"\"\n    n = 0\n    for e in t:\n        if e == x:\n            n = n + 1\n    return n\n\nprint(recherche([5, 8, 3, 8], 8))                # 1\nprint(recherche([5, 8, 3, 8], 4))                # None\nprint(recherche([\"lundi\", \"mardi\"], \"mardi\"))   # 1\nprint(compter([5, 8, 3, 8], 8))                  # 2", "explanation": "recherche parcourt les indices ; le return dans la boucle arrête la fonction dès la première occurrence. Le return None n'est atteint qu'après le dernier tour, quand aucune comparaison n'a réussi. La même fonction marche pour des chaînes, car elle n'utilise que le test ==. compter, au contraire, doit toujours parcourir tout le tableau." },
+      { "type": "exemple", "title": "Trace d'une recherche", "statement": "Combien de comparaisons fait recherche([5, 8, 3, 8], x) pour x = 8, puis pour x = 4 ?", "solution": "Pour x = 8 : i = 0, t[0] = 5 ≠ 8 ; i = 1, t[1] = 8 = 8, la fonction renvoie 1. Il y a eu 2 comparaisons. Pour x = 4 : 5, 8, 3 et 8 sont comparés à 4 sans succès, la boucle se termine et la fonction renvoie None après 4 comparaisons, soit n comparaisons pour un tableau de taille n : c'est le pire cas. Le meilleur cas est une valeur en première position : 1 seule comparaison." },
+      { "type": "partie", "title": "Extremum et moyenne", "subtitle": "Garder un candidat, accumuler une somme" },
+      { "type": "code", "title": "Minimum avec sa position, et moyenne", "language": "python", "code": "def minimum(t):\n    \"\"\"Précondition : t est non vide.\n    Renvoie la plus petite valeur de t et l'indice de sa première occurrence.\"\"\"\n    i_min = 0\n    for i in range(1, len(t)):\n        if t[i] < t[i_min]:\n            i_min = i\n    return t[i_min], i_min\n\ndef moyenne(t):\n    \"\"\"Précondition : t est non vide. Renvoie la moyenne des valeurs de t.\"\"\"\n    s = 0\n    for x in t:\n        s = s + x\n    return s / len(t)\n\nprint(minimum([12, 7, 15, 7, 9]))   # (7, 1)\nprint(moyenne([12, 7, 15, 7, 9]))   # 10.0", "explanation": "minimum mémorise l'indice du plus petit élément vu jusqu'ici, en partant du premier (indice 0). On compare chaque élément suivant au candidat ; avec un < strict, en cas d'égalité, on garde la première occurrence : le 7 d'indice 1. Pour le maximum, on remplace < par >. moyenne accumule la somme (12 + 7 + 15 + 7 + 9 = 50) puis divise par 5. Les deux fonctions supposent t non vide : sinon t[0] ou la division par len(t) provoqueraient une erreur." },
+      { "type": "methode", "title": "Écrire un algorithme de parcours", "steps": [
+        "Je choisis ce que je mémorise pendant le parcours : un compteur, une somme, un candidat (valeur ou indice).",
+        "Je l'initialise correctement : 0 pour un compteur ou une somme, le premier élément pour un extremum.",
+        "J'écris la boucle et ce que je fais à chaque élément.",
+        "Je renvoie le résultat après la boucle, ou dans la boucle si je peux m'arrêter plus tôt (recherche)."
+      ], "example": "Nombre de valeurs supérieures à un seuil : un compteur n initialisé à 0 ; pour chaque x de t, si x > seuil, n augmente de 1 ; on renvoie n après la boucle. Pour [12, 7, 15, 7, 9] et le seuil 8, on obtient 3." },
+      { "type": "partie", "title": "Le coût", "subtitle": "Un coût linéaire" },
+      { "type": "tableau", "title": "Coût des parcours pour un tableau de taille n", "columns": ["Algorithme", "Meilleur cas", "Pire cas", "Coût"], "rows": [
+        ["Recherche d'une occurrence", "1 comparaison (en tête)", "n comparaisons (absente ou en dernier)", "Linéaire"],
+        ["Comptage des occurrences", "n comparaisons", "n comparaisons", "Linéaire"],
+        ["Minimum ou maximum", "n − 1 comparaisons", "n − 1 comparaisons", "Linéaire"],
+        ["Moyenne", "n additions", "n additions", "Linéaire"]
+      ] },
+      { "type": "texte", "title": "Que veut dire « linéaire » ?", "text": "Le nombre d'opérations est proportionnel à la taille n du tableau : si le tableau est **deux fois plus grand**, l'algorithme fait environ **deux fois plus d'opérations** et met environ deux fois plus de temps. On écrit que le coût est en **O(n)**.\n\nCe coût n'est pas améliorable pour ces problèmes si le tableau n'a pas d'organisation particulière : pour être sûr qu'une valeur est absente, il faut bien regarder chaque case. En revanche, si le tableau est **trié**, la recherche dichotomique fait beaucoup mieux. L'étude du coût prend tout son sens avec de grandes quantités de données : un parcours d'un million d'éléments demande un million de comparaisons dans le pire cas." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Mettre `return None` dans un `else` à l'intérieur de la boucle arrête la recherche **dès le premier élément** : le `return None` se place **après** la boucle.",
+        "Initialiser un maximum à 0 donne un résultat faux si toutes les valeurs sont négatives : partir du **premier élément**.",
+        "Un tableau vide fait échouer `t[0]` et la division de la moyenne : c'est une **précondition** à vérifier.",
+        "`x in t`, `min(t)`, `max(t)` et `sum(t)` existent en Python, mais ils font eux aussi un parcours : leur coût est **linéaire**.",
+        "Recherche de la **première** occurrence : on s'arrête dès qu'on trouve. Recherche de la **dernière** : il faut parcourir tout le tableau (ou partir de la fin)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Écrire une fonction `indice_max(t)` qui renvoie l'indice de la première occurrence du maximum d'un tableau non vide. Que renvoie-t-elle pour [3, 9, 2, 9] ?", "answer": "def indice_max(t): i_max = 0 ; for i in range(1, len(t)): if t[i] > t[i_max]: i_max = i ; return i_max. Pour [3, 9, 2, 9], elle renvoie 1 (le second 9 n'est pas strictement plus grand)." },
+        { "question": "Que renvoie cette fonction pour ([5, 8, 3, 8], 8) ? for i in range(len(t)): if t[i] == x: return i, else: return None.", "answer": "Elle renvoie None : au premier tour, t[0] = 5 ≠ 8, donc le else exécute return None et la fonction s'arrête sans regarder la suite. Il faut placer return None après la boucle." },
+        { "question": "Écrire une fonction `derniere(t, x)` qui renvoie l'indice de la dernière occurrence de x, ou None.", "answer": "def derniere(t, x): r = None ; for i in range(len(t)): if t[i] == x: r = i ; return r. On met à jour r à chaque occurrence et on parcourt tout le tableau. derniere([5, 8, 3, 8], 8) renvoie 3." },
+        { "question": "Une recherche séquentielle dans un tableau d'un million d'éléments prend 25 ms dans le pire cas. Estimer le temps pour deux millions d'éléments.", "answer": "Le coût est linéaire : deux fois plus d'éléments, environ deux fois plus de comparaisons, donc environ 50 ms." },
+        { "question": "Écrire une fonction `ecart(t)` qui renvoie la différence entre la plus grande et la plus petite valeur d'un tableau non vide, en un seul parcours.", "answer": "def ecart(t): mini = t[0] ; maxi = t[0] ; for x in t: if x < mini: mini = x ; if x > maxi: maxi = x ; return maxi - mini. Pour [12, 7, 15, 7, 9], elle renvoie 15 − 7 = 8." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans le pire cas, combien de comparaisons fait une recherche séquentielle dans un tableau de 100 éléments ?", "choix": ["1", "10", "50", "100"], "reponse": 3, "explication": "Valeur absente : on compare avec chacun des 100 éléments." },
+    { "question": "Le coût d'un parcours séquentiel est :", "choix": ["constant", "linéaire", "quadratique", "logarithmique"], "reponse": 1, "explication": "Il est proportionnel à la taille du tableau." },
+    { "question": "Pour chercher le maximum, avec quelle valeur initialiser le candidat ?", "choix": ["0", "Le premier élément du tableau", "Le dernier indice", "None"], "reponse": 1, "explication": "Initialiser à 0 serait faux si toutes les valeurs sont négatives." },
+    { "question": "Si un tableau est deux fois plus grand, une recherche séquentielle met environ :", "choix": ["le même temps", "deux fois plus de temps", "quatre fois plus de temps", "la moitié du temps"], "reponse": 1, "explication": "Coût linéaire : le temps est proportionnel à n." },
+    { "question": "Que renvoie `recherche([4, 6, 4], 4)` (indice de la première occurrence) ?", "choix": ["0", "2", "[0, 2]", "4"], "reponse": 0, "explication": "La fonction s'arrête à la première occurrence, d'indice 0." },
+    { "question": "Quel algorithme doit toujours parcourir tout le tableau ?", "choix": ["La recherche de la première occurrence", "Le test d'appartenance", "Le calcul de la moyenne", "Aucun"], "reponse": 2, "explication": "Il faut additionner tous les éléments, alors qu'une recherche peut s'arrêter dès qu'elle trouve." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Analyse de la complexité des algorithmes (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Analyse_de_la_complexit%C3%A9_des_algorithmes" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

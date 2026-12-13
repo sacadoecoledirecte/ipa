@@ -251,8 +251,14 @@ export interface Secrets {
 }
 
 let secretsCache: Secrets | null = null
+const secretsListeners = new Set<(value: Secrets | null) => void>()
 
 export const secrets = {
+  /** Prévenu à chaque changement (site : la connexion suit le compte Sacado, web/schoolLink.ts). */
+  onChange(cb: (value: Secrets | null) => void): () => void {
+    secretsListeners.add(cb)
+    return () => secretsListeners.delete(cb)
+  },
   available(): boolean {
     return platform().secrets.available()
   },
@@ -264,12 +270,14 @@ export const secrets = {
     platform()
       .secrets.write('secrets', JSON.stringify(value))
       .catch((e) => log(`Identifiants non enregistrés : ${(e as Error).message}`))
+    for (const l of secretsListeners) l(value)
   },
   clear(): void {
     secretsCache = null
     platform()
       .secrets.remove('secrets')
       .catch(() => undefined)
+    for (const l of secretsListeners) l(null)
   }
 }
 

@@ -1,0 +1,266 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno/revolution-francaise-europe-1789-1815",
+  "titre": "L'Europe bouleversée par la Révolution française (1789-1815)",
+  "theme": "Histoire · Thème 1 : L'Europe bouleversée par la Révolution française",
+  "resume": "La rupture de 1789 (nation, souveraineté nationale, égalité devant la loi), la chute de la monarchie et la République en guerre, l'Europe de Napoléon et le congrès de Vienne. Sujets d'étude : le 10 août 1792 et Waterloo.",
+  "dureeMin": 45,
+  "motsCles": ["Révolution française", "DDHC", "souveraineté nationale", "10 août 1792", "République", "Napoléon", "Empire", "Waterloo", "congrès de Vienne", "nation", "1789-1815"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En **1789**, la Révolution remplace la société d'ordres par une **nation de citoyens égaux en droits** : la **souveraineté** passe du roi à la **nation** (Déclaration des droits de l'homme et du citoyen, 26 août 1789).",
+          "La guerre contre les monarchies européennes (à partir d'avril 1792) radicalise la Révolution : le **10 août 1792**, la monarchie tombe ; la **République** est proclamée en septembre 1792.",
+          "**Napoléon Bonaparte** prend le pouvoir en 1799 (coup d'État du 18 brumaire), devient empereur en 1804 et domine l'Europe : il **conserve et diffuse** certains principes de 1789 (Code civil, égalité devant la loi) mais gouverne de façon autoritaire.",
+          "Les monarchies européennes coalisées le battent : défaite de **Waterloo** (18 juin 1815). Le **congrès de Vienne** (1814-1815) veut restaurer l'ordre monarchique et organiser la paix en Europe.",
+          "Bilan : malgré la restauration des rois, les idées de **nation**, de **liberté** et d'**égalité** se sont diffusées en Europe et inspireront les révolutions du XIXe siècle."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "En quoi la Révolution française constitue-t-elle une rupture qui bouleverse la France et l'Europe des monarchies entre 1789 et 1815 ?"
+      },
+      {
+        "type": "partie",
+        "title": "1789 : la naissance d'une nation de citoyens",
+        "subtitle": "1789-1791"
+      },
+      {
+        "type": "texte",
+        "title": "De la crise du royaume à la Déclaration des droits",
+        "text": "En 1789, le royaume de France est en crise : l'État est endetté, le pain est cher et la société d'ordres (clergé, noblesse, tiers état) est critiquée par les philosophes des Lumières. Louis XVI convoque les **États généraux**, qui s'ouvrent à Versailles le **5 mai 1789**.\n\nLe **17 juin 1789**, les députés du tiers état se proclament **Assemblée nationale** : ils affirment représenter la nation tout entière. Le 20 juin, par le **serment du Jeu de paume**, ils jurent de ne pas se séparer avant d'avoir donné une constitution au royaume. Le **14 juillet 1789**, le peuple de Paris prend la **Bastille**, symbole de l'arbitraire royal.\n\nDans la **nuit du 4 août 1789**, l'Assemblée abolit les **privilèges** : la société d'ordres disparaît. Le **26 août 1789**, elle adopte la **Déclaration des droits de l'homme et du citoyen (DDHC)** : les hommes sont libres et égaux en droits, la souveraineté appartient à la nation, la loi est la même pour tous. La **Constitution de 1791** fait de la France une **monarchie constitutionnelle** : le roi doit partager le pouvoir avec une assemblée élue."
+      },
+      {
+        "type": "extrait",
+        "title": "Déclaration des droits de l'homme et du citoyen (26 août 1789), extraits",
+        "author": "Assemblée nationale constituante",
+        "lines": [
+          "Article 1er. Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l'utilité commune.",
+          "",
+          "Article 3. Le principe de toute souveraineté réside essentiellement dans la nation. Nul corps, nul individu ne peut exercer d'autorité qui n'en émane expressément.",
+          "",
+          "Article 6. La loi est l'expression de la volonté générale. Tous les citoyens ont droit de concourir personnellement, ou par leurs représentants, à sa formation. Elle doit être la même pour tous, soit qu'elle protège, soit qu'elle punisse."
+        ]
+      },
+      {
+        "type": "analyse",
+        "title": "Ce que montrent ces articles",
+        "items": [
+          {
+            "quote": "Les hommes naissent et demeurent libres et égaux en droits",
+            "device": "Principe d'égalité juridique",
+            "meaning": "Fin de la société d'ordres et des privilèges : tous les hommes ont les mêmes droits. C'est l'**égalité devant la loi** (mais pas encore l'égalité entre hommes et femmes, ni l'abolition de l'esclavage, qui n'aura lieu qu'en 1794, puis définitivement en 1848)."
+          },
+          {
+            "quote": "Le principe de toute souveraineté réside essentiellement dans la nation",
+            "device": "Souveraineté nationale",
+            "meaning": "Le pouvoir ne vient plus de Dieu ni du roi mais de la **nation** : c'est la rupture avec la monarchie absolue de droit divin."
+          },
+          {
+            "quote": "La loi est l'expression de la volonté générale",
+            "device": "Définition de la loi",
+            "meaning": "La loi est faite par les citoyens ou leurs représentants élus, et s'applique à tous de la même façon."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La chute de la monarchie et une République en guerre",
+        "subtitle": "1791-1799"
+      },
+      {
+        "type": "texte",
+        "title": "La guerre radicalise la Révolution",
+        "text": "Louis XVI accepte mal la Révolution. Sa **fuite**, arrêtée à **Varennes** en juin 1791, ruine la confiance des Français. En **avril 1792**, la France déclare la guerre au souverain autrichien : les monarchies européennes veulent arrêter la contagion révolutionnaire. Les premières défaites provoquent la peur d'une trahison du roi ; en juillet 1792, l'Assemblée proclame « la patrie en danger ».\n\nLe **10 août 1792**, les insurgés parisiens prennent le palais des Tuileries : le roi est **suspendu** puis emprisonné. Une nouvelle assemblée, la **Convention**, est élue pour la première fois au **suffrage universel masculin**. Le **20 septembre 1792**, l'armée française arrête les Prussiens à **Valmy** ; le **21 septembre**, la Convention **abolit la royauté** : c'est la **Première République**. Louis XVI est jugé et **exécuté le 21 janvier 1793**.\n\nAttaquée par presque toute l'Europe et déchirée par la guerre civile (Vendée), la République met en place la **Terreur** (1793-1794) : un gouvernement d'exception qui suspend les libertés et fait exécuter de nombreux suspects. Après la chute de **Robespierre** (juillet 1794), le **Directoire** (1795-1799) tente de stabiliser la République, mais il dépend de plus en plus de l'armée."
+      },
+      {
+        "type": "partie",
+        "title": "Napoléon : diffuser la Révolution et dominer l'Europe",
+        "subtitle": "1799-1815"
+      },
+      {
+        "type": "liste",
+        "title": "Un héritier autoritaire de la Révolution",
+        "items": [
+          "**Prise du pouvoir** : coup d'État du **18 brumaire an VIII (9 novembre 1799)** ; Bonaparte devient Premier consul, puis **empereur des Français** (sacre le 2 décembre 1804).",
+          "**Ce qu'il conserve de 1789** : l'égalité devant la loi, la fin des privilèges, la vente des biens du clergé ; le **Code civil (1804)** fixe ces principes dans le droit.",
+          "**Ce qu'il abandonne** : les libertés politiques (presse censurée, opposants surveillés, élections vidées de leur sens) ; il rétablit l'esclavage dans les colonies en 1802.",
+          "**Il réorganise l'État** : préfets dans les départements (1800), Banque de France (1800), Concordat avec le pape (1801), lycées (1802), Légion d'honneur (1802).",
+          "**Il domine l'Europe** : victoires (Austerlitz, 1805), fin du Saint-Empire (1806), création d'États vassaux confiés à sa famille. Le Code civil et l'abolition des droits féodaux sont exportés dans certains pays conquis.",
+          "**Les peuples résistent** : l'occupation française provoque des réactions nationales (Espagne à partir de 1808, États allemands). Après la désastreuse campagne de Russie (1812) et la défaite de Leipzig (1813), Napoléon abdique en avril 1814."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "1815 : restaurer l'ordre monarchique",
+        "subtitle": "Le congrès de Vienne"
+      },
+      {
+        "type": "texte",
+        "title": "Le congrès de Vienne",
+        "text": "Réunies à **Vienne** de 1814 à 1815, les grandes puissances victorieuses (Autriche, Royaume-Uni, Prusse, Russie) redessinent la carte de l'Europe. Leur but est double : **restaurer** les monarchies légitimes et **garantir la paix** par un équilibre entre puissances. L'Acte final est signé le **9 juin 1815**, quelques jours avant Waterloo.\n\nLa France retrouve un roi, **Louis XVIII**, frère de Louis XVI (Restauration). En septembre 1815, la Russie, l'Autriche et la Prusse forment la **Sainte-Alliance** pour défendre l'ordre monarchique et chrétien. Mais les frontières sont tracées sans tenir compte des aspirations des peuples (Italiens, Allemands, Polonais), ce qui prépare les mouvements nationaux du XIXe siècle."
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : 10 août 1792",
+        "subtitle": "La chute de la monarchie et le basculement vers une république révolutionnaire"
+      },
+      {
+        "type": "etapes",
+        "title": "Comprendre la journée du 10 août 1792",
+        "steps": [
+          "**Contexte de guerre** : depuis avril 1792, la France est en guerre contre l'Autriche, puis la Prusse ; les défaites et le veto du roi à des décrets révolutionnaires font croire à sa trahison.",
+          "**Menace extérieure** : le **manifeste de Brunswick** (juillet 1792), signé par le chef de l'armée prussienne, menace Paris de destruction s'il est fait du mal à la famille royale. Il enflamme les Parisiens.",
+          "**Insurrection** : dans la nuit du 9 au 10 août, une **Commune insurrectionnelle** prend le pouvoir à l'Hôtel de Ville. Le 10 août, les sections parisiennes et les **fédérés** venus des provinces (notamment de Marseille et de Brest) attaquent les **Tuileries**.",
+          "**Combats** : les gardes suisses défendent le palais ; on compte plusieurs centaines de morts. Louis XVI s'est réfugié auprès de l'Assemblée législative.",
+          "**Conséquences immédiates** : l'Assemblée **suspend le roi**, qui est enfermé avec sa famille à la prison du **Temple**, et décide l'élection d'une **Convention** au suffrage universel masculin.",
+          "**Basculement** : la Convention abolit la royauté le 21 septembre 1792. C'est une rupture avec l'Europe monarchique et le début d'une première expérience républicaine, marquée par la guerre extérieure et les affrontements intérieurs (massacres de Septembre, Terreur)."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : la bataille de Waterloo",
+        "subtitle": "Les puissances européennes contre Napoléon (18 juin 1815)"
+      },
+      {
+        "type": "texte",
+        "title": "Waterloo, la fin de l'aventure napoléonienne",
+        "text": "Exilé sur l'île d'Elbe, Napoléon débarque en France le **1er mars 1815** et reprend le pouvoir sans combat : ce sont les **Cent-Jours**. Les puissances réunies à Vienne le déclarent hors-la-loi (13 mars 1815) et forment une nouvelle **coalition** : elles refusent son retour, qui menace l'ordre monarchique et la paix.\n\nNapoléon attaque en Belgique avant que toutes les armées coalisées soient réunies. Le **16 juin**, il bat les Prussiens à **Ligny** et charge le maréchal **Grouchy** de les poursuivre. Le **18 juin 1815**, au sud de Bruxelles, il affronte l'armée du duc de **Wellington** (Britanniques, Néerlandais et Belges, contingents allemands). Les attaques françaises échouent contre la ferme d'Hougoumont et la Haye-Sainte ; l'arrivée des Prussiens du maréchal **Blücher** sur le flanc droit, puis l'échec de la Garde impériale, provoquent la déroute française.\n\nNapoléon abdique le **22 juin 1815** et est exilé à **Sainte-Hélène**, où il meurt en 1821. Waterloo montre l'ampleur de la coalition européenne monarchique et ferme la période révolutionnaire et impériale. La bataille, très meurtrière, est devenue un lieu de mémoire européen."
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères chronologiques",
+        "items": [
+          { "date": "5 mai 1789", "event": "Ouverture des États généraux à Versailles." },
+          { "date": "14 juillet 1789", "event": "Prise de la Bastille." },
+          { "date": "4 août 1789", "event": "Abolition des privilèges." },
+          { "date": "26 août 1789", "event": "Déclaration des droits de l'homme et du citoyen." },
+          { "date": "Septembre 1791", "event": "Constitution : monarchie constitutionnelle." },
+          { "date": "20 avril 1792", "event": "Début de la guerre contre l'Autriche." },
+          { "date": "10 août 1792", "event": "Prise des Tuileries, chute de la monarchie." },
+          { "date": "21 septembre 1792", "event": "Abolition de la royauté : Première République." },
+          { "date": "21 janvier 1793", "event": "Exécution de Louis XVI." },
+          { "date": "1793-1794", "event": "La Terreur." },
+          { "date": "9 novembre 1799", "event": "Coup d'État de Bonaparte (18 brumaire)." },
+          { "date": "1804", "event": "Code civil (mars) ; sacre de Napoléon Ier (2 décembre)." },
+          { "date": "1814-1815", "event": "Congrès de Vienne." },
+          { "date": "18 juin 1815", "event": "Bataille de Waterloo." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions du programme",
+        "items": [
+          { "term": "Révolution", "definition": "Changement brutal et profond du pouvoir politique et de la société. En France, la Révolution (1789-1799) met fin à la monarchie absolue et à la société d'ordres." },
+          { "term": "Souveraineté nationale", "definition": "Principe selon lequel le pouvoir appartient à la nation, c'est-à-dire à l'ensemble des citoyens, et non plus au roi." },
+          { "term": "Égalité devant la loi", "definition": "Tous les citoyens ont les mêmes droits et les mêmes devoirs ; la loi s'applique à tous de la même manière (fin des privilèges)." },
+          { "term": "Nation", "definition": "Communauté de citoyens qui ont la volonté de vivre ensemble, partagent une histoire et des valeurs, et sont détenteurs de la souveraineté." },
+          { "term": "République", "definition": "Régime politique sans roi, où le pouvoir est exercé par des représentants élus, au nom de l'intérêt général. Première République proclamée en septembre 1792." },
+          { "term": "Empire", "definition": "Régime dirigé par un empereur ; désigne aussi un vaste ensemble de territoires dominés par une puissance. Napoléon Ier fonde le Premier Empire en 1804." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Répondre à une question problématisée",
+        "steps": [
+          "Je lis la question et je repère les **mots-clés** et les **dates** (exemple : « bouleversée », « Europe », « 1789-1815 »).",
+          "Je formule la **problématique** : ce que la question demande de démontrer.",
+          "Je construis un plan en **2 ou 3 parties**, de préférence chronologique en histoire.",
+          "Dans chaque partie, j'écris une **idée principale** et je la justifie avec des **exemples précis** (dates, acteurs, lieux, notions du programme).",
+          "Je conclus en répondant clairement à la question posée."
+        ],
+        "example": "Question : « Montrez que la Révolution française bouleverse la France et l'Europe entre 1789 et 1815. » Plan possible : I. 1789, une rupture en France (Assemblée nationale, abolition des privilèges, DDHC, souveraineté nationale). II. La chute de la monarchie et la République en guerre contre l'Europe (10 août 1792, Valmy, abolition de la royauté, Terreur). III. Napoléon diffuse et limite l'héritage révolutionnaire, puis l'Europe monarchique réagit (Code civil, domination européenne, Waterloo, congrès de Vienne)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Le 14 juillet 1789 n'est pas la fin de la monarchie : le roi reste au pouvoir jusqu'au **10 août 1792** (monarchie constitutionnelle à partir de 1791).",
+          "La **République** est proclamée en **septembre 1792**, pas en 1789.",
+          "La DDHC proclame l'égalité « en droits » mais les femmes n'obtiennent pas les droits politiques, et le suffrage de 1791 est **censitaire** (réservé aux hommes qui paient un impôt).",
+          "Ne confonds pas le **congrès de Vienne** (1814-1815, réorganisation de l'Europe) et la **Sainte-Alliance** (septembre 1815, alliance de trois monarchies).",
+          "La bataille de Waterloo s'est déroulée en **Belgique** actuelle, au sud de Bruxelles, et non en France."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Pourquoi peut-on dire que la nuit du 4 août 1789 et la DDHC mettent fin à l'Ancien Régime ?",
+            "answer": "La nuit du 4 août abolit les privilèges du clergé et de la noblesse : la société d'ordres disparaît. La DDHC affirme que les hommes naissent libres et égaux en droits (art. 1er) et que la souveraineté réside dans la nation (art. 3). Le pouvoir ne vient donc plus du roi de droit divin, et tous sont égaux devant la loi."
+          },
+          {
+            "question": "Expliquez le lien entre la guerre et la chute de la monarchie en 1792.",
+            "answer": "La guerre commence en avril 1792 contre l'Autriche, puis la Prusse. Les défaites font craindre que le roi trahisse la Révolution au profit des monarchies étrangères ; le manifeste de Brunswick menace Paris. Les sans-culottes et les fédérés prennent les Tuileries le 10 août 1792 ; le roi est suspendu, une Convention est élue et abolit la royauté le 21 septembre 1792."
+          },
+          {
+            "question": "Napoléon est-il un héritier ou un fossoyeur de la Révolution ? Justifiez avec deux arguments pour chaque position.",
+            "answer": "Héritier : il conserve l'égalité devant la loi et la fin des privilèges, inscrites dans le Code civil (1804) ; il diffuse ces principes en Europe (abolition des droits féodaux dans des pays conquis). Fossoyeur : il supprime les libertés politiques (censure, police, plébiscites contrôlés) et rétablit un pouvoir personnel héréditaire (empire, sacre de 1804) ; il rétablit l'esclavage en 1802."
+          },
+          {
+            "question": "Quels sont les objectifs du congrès de Vienne ?",
+            "answer": "Les vainqueurs de Napoléon (Autriche, Royaume-Uni, Prusse, Russie) veulent restaurer les monarchies légitimes (retour des Bourbons en France avec Louis XVIII), effacer les conquêtes révolutionnaires et napoléoniennes, et assurer une paix durable par l'équilibre des puissances. Ils ignorent les aspirations nationales des peuples."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel texte affirme en 1789 que « le principe de toute souveraineté réside essentiellement dans la nation » ?",
+      "choix": ["La Constitution de 1791", "La Déclaration des droits de l'homme et du citoyen", "Le Code civil", "Le serment du Jeu de paume"],
+      "reponse": 1,
+      "explication": "C'est l'article 3 de la DDHC, adoptée le 26 août 1789."
+    },
+    {
+      "question": "Que se passe-t-il le 10 août 1792 ?",
+      "choix": ["La prise de la Bastille", "L'exécution de Louis XVI", "La prise des Tuileries et la chute de la monarchie", "La victoire de Valmy"],
+      "reponse": 2,
+      "explication": "Les insurgés parisiens et les fédérés prennent les Tuileries ; le roi est suspendu puis emprisonné."
+    },
+    {
+      "question": "Quand la royauté est-elle abolie en France ?",
+      "choix": ["21 septembre 1792", "14 juillet 1789", "4 août 1789", "21 janvier 1793"],
+      "reponse": 0,
+      "explication": "La Convention abolit la royauté le 21 septembre 1792, au lendemain de Valmy."
+    },
+    {
+      "question": "Quel texte de 1804 inscrit l'égalité devant la loi dans le droit français ?",
+      "choix": ["Le Concordat", "La Charte", "Le Code civil", "L'Acte final de Vienne"],
+      "reponse": 2,
+      "explication": "Le Code civil de 1804 conserve plusieurs acquis de la Révolution, comme l'égalité devant la loi."
+    },
+    {
+      "question": "Quels chefs militaires battent Napoléon à Waterloo ?",
+      "choix": ["Nelson et Koutouzov", "Wellington et Blücher", "Metternich et Talleyrand", "Brunswick et Grouchy"],
+      "reponse": 1,
+      "explication": "Le duc de Wellington tient le terrain et les Prussiens de Blücher attaquent le flanc droit français."
+    },
+    {
+      "question": "Quel est le but principal du congrès de Vienne ?",
+      "choix": ["Proclamer la république en Europe", "Créer l'unité allemande", "Restaurer l'ordre monarchique et garantir la paix", "Abolir l'esclavage"],
+      "reponse": 2,
+      "explication": "Les vainqueurs veulent restaurer les monarchies légitimes et équilibrer les puissances pour éviter une nouvelle guerre."
+    },
+    {
+      "question": "Comment s'appelle la période du retour de Napoléon au pouvoir en 1815 ?",
+      "choix": ["Les Cent-Jours", "Le Directoire", "La Restauration", "La Terreur"],
+      "reponse": 0,
+      "explication": "De son débarquement le 1er mars 1815 à son abdication du 22 juin 1815 : ce sont les Cent-Jours."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Déclaration des droits de l'homme et du citoyen de 1789 (Conseil constitutionnel)", "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789" },
+    { "titre": "Journée du 10 août 1792 (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_du_10_ao%C3%BBt_1792" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "svt/histoire-humaine-lue-dans-son-genome",
+  "titre": "L'histoire humaine lue dans son génome",
+  "theme": "Transmission, variation et expression du patrimoine génétique",
+  "resume": "Séquençage du génome humain, diversité allélique et identification des individus, nombre théorique d'ancêtres, génomes de Néandertaliens et de Dénisoviens, traces de la sélection naturelle (lactose, altitude, peste).",
+  "dureeMin": 40,
+  "motsCles": ["génome humain", "séquençage", "diversité allélique", "parenté", "Néandertal", "Dénisoviens", "ADN ancien", "tolérance au lactose", "sélection naturelle", "ancêtres", "empreinte génétique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Deux êtres humains ont des génomes **presque identiques** (environ 99,9 % pour les nucléotides isolés), mais les quelques millions de différences les rendent **tous uniques**, sauf les vrais jumeaux.",
+          "Cette **diversité allélique** permet d'**identifier** une personne et, en comparant les génomes, de reconstituer des **relations de parenté**.",
+          "On sait aujourd'hui lire l'ADN de **fossiles** d'humains disparus. Les génomes de **Néandertaliens** et de **Dénisoviens** montrent qu'ils se sont **croisés** avec Homo sapiens : leurs allèles sont encore présents chez les humains actuels.",
+          "Certains allèles ont été favorisés par la **sélection naturelle**, récente ou passée : tolérance au lactose à l'âge adulte, vie en haute altitude, résistance à la peste.",
+          "Nos génomes portent ainsi les **traces de l'histoire** de nos ancêtres, même si ces traces s'altèrent avec le temps."
+        ]
+      },
+      { "type": "partie", "title": "Lire et comparer les génomes", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Génome", "definition": "Ensemble de l'ADN d'un organisme. Le génome humain compte environ 3,2 milliards de paires de bases par lot de chromosomes (23 chromosomes) et environ 20 000 gènes codant des protéines." },
+          { "term": "Séquençage", "definition": "Technique qui détermine l'**ordre des nucléotides** (A, T, C, G) d'un fragment d'ADN." },
+          { "term": "Diversité allélique", "definition": "Existence, dans une population, de plusieurs versions (allèles) d'une même séquence d'ADN. Elle résulte des mutations accumulées au fil des générations." },
+          { "term": "Empreinte génétique", "definition": "Profil formé par les allèles d'une personne pour quelques régions de l'ADN très variables d'un individu à l'autre. Il permet d'identifier quelqu'un ou de tester une filiation." },
+          { "term": "ADN ancien", "definition": "ADN extrait de restes anciens (os, dents). Il est fragmenté et souvent contaminé, ce qui rend son étude difficile." }
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères dans la lecture des génomes",
+        "items": [
+          { "date": "1977", "event": "Frederick **Sanger** met au point une méthode de séquençage de l'ADN, utilisée pendant des décennies." },
+          { "date": "1990", "event": "Lancement du **Projet génome humain**, programme international de séquençage." },
+          { "date": "2001", "event": "Publication des premières versions de la séquence du génome humain, par le consortium public et par l'entreprise Celera." },
+          { "date": "2003", "event": "Le Projet génome humain annonce une séquence quasi complète." },
+          { "date": "2010", "event": "L'équipe de Svante **Pääbo** publie une première version du génome de **Néandertal**. La même année, l'ADN d'un os de doigt trouvé dans la grotte de Denisova (Sibérie) révèle un groupe humain inconnu : les **Dénisoviens**." },
+          { "date": "2022", "event": "Publication d'une séquence du génome humain complète, sans aucune lacune. Svante Pääbo reçoit le prix Nobel de physiologie ou médecine pour ses travaux sur les génomes des humains disparus." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Comment a-t-on lu le premier génome humain ?",
+        "text": "Le génome est trop long pour être lu d'un seul tenant. On l'a donc **découpé en fragments** qui se chevauchent, on a séquencé chaque fragment, puis des **ordinateurs** ont assemblé les morceaux en repérant leurs parties communes, comme un puzzle géant. Ce travail a mobilisé des laboratoires de nombreux pays pendant plus de dix ans.\n\nDepuis, les techniques ont fait d'énormes progrès : séquencer un génome humain prend aujourd'hui quelques jours et coûte beaucoup moins cher. On peut donc comparer les génomes de milliers de personnes, grâce à des **logiciels d'alignement** qui placent les séquences les unes sous les autres et repèrent les différences."
+      },
+      {
+        "type": "methode",
+        "title": "Établir une parenté en comparant des profils génétiques",
+        "steps": [
+          "Je repère, pour chaque région étudiée, les **deux allèles** de chaque personne (un hérité de la mère, un du père).",
+          "Pour l'enfant, je cherche quel allèle peut venir de la mère : l'autre doit alors venir du père.",
+          "Je vérifie si le père supposé possède cet allèle, pour **chaque** région étudiée.",
+          "Je conclus : une seule région incompatible suffit à exclure la paternité ; une compatibilité sur de nombreuses régions la rend très probable."
+        ],
+        "example": "Région 1 : mère 12/15, enfant 12/17, homme testé 17/19. L'enfant a reçu le 12 de sa mère, donc le 17 de son père : l'homme possède bien un 17. Région 2 : mère 8/9, enfant 9/11, homme 10/11 : le 11 vient du père, l'homme l'a. Les deux régions sont compatibles avec sa paternité."
+      },
+      {
+        "type": "methode",
+        "title": "Comparer des séquences pour reconstituer des parentés",
+        "steps": [
+          "J'aligne les séquences à comparer avec un logiciel (elles doivent correspondre au même gène ou à la même région).",
+          "Je compte les **différences** entre chaque paire de séquences et je les note dans un tableau (une matrice des distances).",
+          "Plus deux séquences diffèrent peu, plus les individus ou les populations sont **apparentés** (ils ont un ancêtre commun plus récent).",
+          "Je regroupe d'abord les plus proches et je construis un arbre de parenté."
+        ],
+        "example": "Sur 300 nucléotides, A et B diffèrent de 2 nucléotides, A et C de 12, B et C de 11. A et B sont les plus proches parents ; C est plus éloigné des deux."
+      },
+      { "type": "partie", "title": "Combien d'ancêtres avons-nous ?", "subtitle": "Un calcul qui surprend" },
+      {
+        "type": "exemple",
+        "title": "Le nombre théorique d'ancêtres",
+        "statement": "Chacun a 2 parents, 4 grands-parents, 8 arrière-grands-parents… On admet qu'une génération dure environ 25 ans. Calculer le nombre théorique d'ancêtres il y a 1 000 ans et 10 000 ans, puis conclure.",
+        "solution": "En 1 000 ans : 1 000 / 25 = 40 générations, soit 2⁴⁰ ≈ 1,1 × 10¹² ancêtres théoriques. Or la population mondiale vers l'an 1000 était de quelques centaines de millions de personnes, et le nombre total d'humains ayant jamais vécu est estimé à environ 10¹¹. En 10 000 ans : 400 générations, soit 2⁴⁰⁰ ≈ 10¹²⁰ ancêtres, un nombre absurde. Conclusion : nos ancêtres sont **les mêmes personnes, présentes de nombreuses fois** dans notre arbre généalogique. Tous les humains actuels partagent un très grand nombre d'ancêtres communs : nous sommes tous apparentés."
+      },
+      { "type": "partie", "title": "Des humains disparus dans nos génomes", "subtitle": "Néandertaliens et Dénisoviens" },
+      {
+        "type": "tableau",
+        "title": "Deux groupes humains disparus",
+        "columns": ["", "Néandertaliens", "Dénisoviens"],
+        "rows": [
+          ["Où ?", "Europe et Asie occidentale", "Asie (connus surtout par leur ADN, grâce à de rares fossiles)"],
+          ["Disparition", "Il y a environ 40 000 ans", "Date mal connue"],
+          ["Comment on les connaît", "Nombreux fossiles et génomes séquencés depuis 2010", "Découverts en 2010 grâce à l'ADN d'un os de doigt de la grotte de Denisova (Altaï, Sibérie)"],
+          ["Trace dans les génomes actuels", "Environ 2 % du génome des populations non africaines, beaucoup moins en Afrique subsaharienne", "Quelques pourcents du génome en Océanie (Papous, Aborigènes d'Australie), moins en Asie"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Ce que révèlent ces génomes",
+        "text": "Homo sapiens est apparu en **Afrique** il y a environ 300 000 ans, puis s'est répandu sur les autres continents, surtout à partir d'il y a plus de 50 000 ans. Les populations sorties d'Afrique ont rencontré les Néandertaliens, puis les Dénisoviens, et ont eu des **enfants avec eux** : c'est pourquoi des allèles de ces groupes disparus se retrouvent aujourd'hui dans nos génomes, surtout hors d'Afrique.\n\nCertains de ces allèles ont été utiles : par exemple, un allèle d'origine dénisovienne du gène **EPAS1**, fréquent chez les Tibétains, est associé à une meilleure adaptation à la haute altitude. D'autres influencent l'immunité ou la sensibilité à certaines maladies."
+      },
+      { "type": "partie", "title": "La sélection naturelle inscrite dans nos gènes", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Des allèles favorisés par la sélection",
+        "columns": ["Caractère", "Ce qui s'est passé", "Type de sélection"],
+        "rows": [
+          ["Tolérance au lactose à l'âge adulte", "Une mutation permet de continuer à produire la lactase (enzyme qui digère le sucre du lait) après l'enfance. Avec l'élevage laitier, cet allèle a été avantageux et est devenu fréquent dans certaines populations (nord de l'Europe, éleveurs d'Afrique de l'Est, par des mutations différentes).", "Sélection récente (quelques milliers d'années)"],
+          ["Vie en haute altitude", "Chez les Tibétains, des allèles (dont celui d'EPAS1) limitent les effets du manque de dioxygène.", "Sélection actuelle"],
+          ["Résistance à la peste", "L'ADN de squelettes d'avant et d'après la peste noire (milieu du XIVe siècle) montre que certains allèles de gènes de l'immunité sont devenus plus fréquents chez les survivants.", "Sélection passée"]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "« 99,9 % identiques » ne signifie pas que nos différences sont négligeables : sur 3,2 milliards de paires de bases, 0,1 % représente plusieurs millions de différences.",
+          "Les Néandertaliens ne sont pas nos ancêtres directs mais des **cousins** avec lesquels nos ancêtres se sont croisés.",
+          "Une mutation n'apparaît pas pour s'adapter au milieu : elle apparaît au hasard, puis la **sélection naturelle** augmente sa fréquence si elle donne un avantage.",
+          "Le nombre théorique d'ancêtres 2ⁿ n'est pas le nombre réel : beaucoup d'ancêtres apparaissent plusieurs fois dans l'arbre."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Combien de générations se sont succédé en 100 000 ans si une génération dure 25 ans ? Que peut-on dire du nombre théorique d'ancêtres ?", "answer": "100 000 / 25 = 4 000 générations. Le nombre théorique d'ancêtres serait 2⁴⁰⁰⁰, un nombre gigantesque (environ 10¹²⁰⁰), sans aucun rapport avec le nombre d'humains ayant vécu. Les mêmes ancêtres apparaissent donc un nombre immense de fois : tous les humains actuels descendent d'une même population ancestrale." },
+          { "question": "Profil d'un enfant pour trois régions : 6/9, 14/14, 20/22. Mère : 6/7, 14/16, 18/20. Homme testé : 9/10, 12/15, 22/23. L'homme peut-il être le père ?", "answer": "Région 1 : l'enfant a reçu 6 de sa mère, donc 9 du père ; l'homme a un 9 : compatible. Région 2 : l'enfant est 14/14, il a reçu un 14 de chaque parent ; l'homme n'a pas de 14 : incompatible. Région 3 : 20 de la mère, 22 du père ; l'homme a un 22 : compatible. Une seule région incompatible suffit : cet homme est exclu comme père (sauf mutation, très rare)." },
+          { "question": "Pourquoi trouve-t-on des allèles néandertaliens surtout chez les populations non africaines ?", "answer": "Les Néandertaliens vivaient en Europe et en Asie occidentale. Les croisements ont eu lieu après la sortie d'Afrique de certaines populations d'Homo sapiens. Leurs descendants, qui ont peuplé l'Europe, l'Asie, l'Océanie et l'Amérique, portent donc des allèles néandertaliens (environ 2 % du génome), alors que les populations restées en Afrique subsaharienne en portent beaucoup moins." },
+          { "question": "Expliquer comment la sélection naturelle a pu rendre fréquente la tolérance au lactose dans certaines populations.", "answer": "Une mutation, apparue au hasard, permettait de continuer à produire la lactase à l'âge adulte. Dans les populations qui pratiquaient l'élevage laitier, les porteurs de cet allèle pouvaient digérer le lait, une source de nourriture supplémentaire : ils survivaient mieux et avaient plus de descendants. Génération après génération, la fréquence de l'allèle a augmenté. Dans les populations sans élevage laitier, il n'était pas avantagé et est resté rare." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que permet la diversité allélique entre individus ?", "choix": ["D'identifier une personne et d'établir des parentés", "De prédire avec certitude toutes les maladies", "De connaître le sexe sans analyse", "D'éviter les mutations"], "reponse": 0, "explication": "Les différences entre génomes rendent chacun unique et permettent de comparer les individus." },
+    { "question": "Qu'ont montré les génomes de Néandertaliens ?", "choix": ["Qu'ils sont nos ancêtres directs uniques", "Qu'ils vivaient en Amérique", "Qu'ils se sont croisés avec Homo sapiens", "Qu'ils n'ont laissé aucune trace génétique"], "reponse": 2, "explication": "Environ 2 % du génome des populations non africaines vient des Néandertaliens." },
+    { "question": "Comment les Dénisoviens ont-ils été découverts ?", "choix": ["Grâce à un squelette complet", "Grâce à des peintures rupestres", "Grâce à des outils en pierre", "Grâce à l'ADN d'un os de doigt"], "reponse": 3, "explication": "En 2010, l'ADN d'une phalange trouvée dans la grotte de Denisova a révélé un groupe humain inconnu." },
+    { "question": "Avec des générations de 25 ans, combien de générations en 1 000 ans ?", "choix": ["25", "40", "250", "400"], "reponse": 1, "explication": "1 000 / 25 = 40 générations, soit 2⁴⁰ ancêtres théoriques." },
+    { "question": "La tolérance au lactose chez l'adulte est un exemple de :", "choix": ["sélection naturelle récente liée à l'élevage", "mutation provoquée par la consommation de lait", "caractère apporté par les Dénisoviens", "modification par génie génétique"], "reponse": 0, "explication": "La mutation est apparue au hasard ; l'élevage laitier l'a rendue avantageuse." },
+    { "question": "Quel scientifique a reçu le prix Nobel 2022 pour les génomes des humains disparus ?", "choix": ["Frederick Sanger", "James Watson", "Svante Pääbo", "Rosalind Franklin"], "reponse": 2, "explication": "Svante Pääbo a dirigé le séquençage du génome de Néandertal et la découverte des Dénisoviens." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Projet génome humain (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Projet_g%C3%A9nome_humain" },
+    { "titre": "Homme de Denisova (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Homme_de_Denisova" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "id": "maths/second-degre",
+  "titre": "Équations et fonctions polynômes du second degré",
+  "theme": "Algèbre",
+  "resume": "Forme développée, factorisée et canonique, somme et produit des racines, discriminant, résolution d'équations et d'inéquations du second degré, signe et variations, avec la démonstration au programme et des problèmes d'optimisation.",
+  "dureeMin": 55,
+  "motsCles": ["second degré", "trinôme", "polynôme du second degré", "discriminant", "racines", "forme canonique", "forme factorisée", "somme et produit des racines", "signe d'un trinôme", "équation du second degré", "parabole", "optimisation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **fonction polynôme du second degré** s'écrit f(x) = ax² + bx + c avec a ≠ 0 (forme **développée**). Sa courbe est une **parabole**.",
+        "**Forme factorisée** : f(x) = a(x − x₁)(x − x₂). Les **racines** x₁ et x₂ vérifient x₁ + x₂ = −b/a et x₁ × x₂ = c/a.",
+        "**Forme canonique** : f(x) = a(x − α)² + β avec α = −b/(2a) et β = f(α). Le sommet de la parabole est le point (α ; β).",
+        "**Discriminant** Δ = b² − 4ac. Si Δ > 0 : deux racines (−b − √Δ)/(2a) et (−b + √Δ)/(2a) ; si Δ = 0 : une racine −b/(2a) ; si Δ < 0 : aucune racine réelle.",
+        "**Signe** : f(x) est du signe de a, sauf entre les racines quand il y en a deux.",
+        "Avant d'utiliser Δ, chercher une **factorisation directe** : facteur commun, identité remarquable, racine évidente, somme et produit."
+      ] },
+      { "type": "partie", "title": "La forme factorisée", "subtitle": "Racines, signe, somme et produit" },
+      { "type": "propriete", "label": "Propriété", "title": "Fonction donnée sous forme factorisée", "text": "Si f(x) = a(x − x₁)(x − x₂), alors f s'annule exactement en x₁ et x₂ (équation produit nul). En développant, ax² − a(x₁ + x₂)x + a x₁x₂ = ax² + bx + c, donc x₁ + x₂ = −b/a et x₁x₂ = c/a. Les fonctions polynômes du second degré qui s'annulent en deux réels distincts x₁ et x₂ sont exactement les fonctions x ↦ a(x − x₁)(x − x₂) avec a ≠ 0.", "example": "f(x) = 2(x − 1)(x + 3) = 2x² + 4x − 6 : racines 1 et −3, de somme −2 = −4/2 et de produit −3 = −6/2." },
+      { "type": "propriete", "label": "Propriété", "title": "Signe de a(x − x₁)(x − x₂) avec x₁ < x₂", "text": "f(x) est du signe de a à l'extérieur de l'intervalle [x₁ ; x₂], du signe contraire à l'intérieur, et nulle en x₁ et x₂. On le retrouve avec un tableau de signes des deux facteurs.", "example": "f(x) = 2(x − 1)(x + 3) : a = 2 > 0, donc f(x) < 0 sur ]−3 ; 1[ et f(x) > 0 sur ]−∞ ; −3[ ∪ ]1 ; +∞[." },
+      { "type": "partie", "title": "Forme canonique et discriminant", "subtitle": "Le cas général" },
+      { "type": "methode", "title": "Obtenir la forme canonique dans un cas simple (complétion du carré)", "steps": [
+        "Si a ≠ 1, mettre a en facteur dans les termes en x² et en x.",
+        "Utiliser x² + 2kx = (x + k)² − k² : on reconnaît le début d'un carré et on retire ce qu'on a ajouté.",
+        "Réduire pour obtenir a(x − α)² + β, puis vérifier avec α = −b/(2a) et β = f(α)."
+      ], "example": "x² + 6x + 5 = (x + 3)² − 9 + 5 = (x + 3)² − 4. Et 2x² − 8x + 3 = 2(x² − 4x) + 3 = 2[(x − 2)² − 4] + 3 = 2(x − 2)² − 5 ; vérification : α = 8/4 = 2 et f(2) = 8 − 16 + 3 = −5." },
+      { "type": "propriete", "label": "Théorème", "title": "Résolution de ax² + bx + c = 0 (a ≠ 0)", "text": "On pose Δ = b² − 4ac. Si Δ > 0, l'équation a deux solutions x₁ = (−b − √Δ)/(2a) et x₂ = (−b + √Δ)/(2a), et f(x) = a(x − x₁)(x − x₂). Si Δ = 0, elle a une seule solution x₀ = −b/(2a), et f(x) = a(x − x₀)². Si Δ < 0, elle n'a aucune solution réelle et f(x) ne se factorise pas.", "example": "Démonstration (au programme) : comme a ≠ 0, ax² + bx + c = a[x² + (b/a)x + c/a] = a[(x + b/(2a))² − b²/(4a²) + c/a] = a[(x + b/(2a))² − Δ/(4a²)]. Si Δ < 0, le crochet est une somme d'un carré et d'un nombre strictement positif : il ne s'annule jamais. Si Δ = 0, il vaut (x + b/(2a))², nul seulement pour x = −b/(2a). Si Δ > 0, Δ/(4a²) = (√Δ/(2a))², et l'identité A² − B² = (A − B)(A + B) donne les deux racines." },
+      { "type": "tableau", "title": "Signe de f(x) = ax² + bx + c selon Δ", "columns": ["Discriminant", "Racines", "Signe de f(x)"], "rows": [
+        ["Δ > 0", "x₁ et x₂ (x₁ < x₂)", "signe de a à l'extérieur de [x₁ ; x₂], signe contraire entre x₁ et x₂"],
+        ["Δ = 0", "x₀ = −b/(2a)", "signe de a pour tout x ≠ x₀, nul en x₀"],
+        ["Δ < 0", "aucune", "signe de a pour tout réel x"]
+      ] },
+      { "type": "exemple", "title": "Résoudre une équation et une inéquation", "statement": "a) Résoudre 2x² − 3x − 2 = 0 et factoriser. b) Résoudre x² − 6x + 9 = 0 puis x² + x + 1 = 0. c) Résoudre −x² + 2x + 3 ≥ 0.", "solution": "a) Δ = 9 + 16 = 25 > 0 : x₁ = (3 − 5)/4 = −1/2 et x₂ = (3 + 5)/4 = 2. Donc 2x² − 3x − 2 = 2(x + 1/2)(x − 2) = (2x + 1)(x − 2). b) Δ = 36 − 36 = 0 : une seule solution, 3 (c'est (x − 3)² = 0). Pour x² + x + 1 : Δ = 1 − 4 = −3 < 0, aucune solution réelle. c) Δ = 4 + 12 = 16 : racines (−2 − 4)/(−2) = 3 et (−2 + 4)/(−2) = −1. Comme a = −1 < 0, le trinôme est positif entre les racines : S = [−1 ; 3]." },
+      { "type": "methode", "title": "Factoriser sans discriminant quand c'est possible", "steps": [
+        "Coefficient c nul : mettre x en facteur. 3x² − 7x = x(3x − 7).",
+        "Coefficient b nul : différence de deux carrés. x² − 5 = (x − √5)(x + √5) ; x² + 5 n'a pas de racine.",
+        "Identité remarquable : x² − 10x + 25 = (x − 5)² ; 4x² − 9 = (2x − 3)(2x + 3).",
+        "Racine évidente : essayer 1, −1, 2… Si x₁ est racine, l'autre vaut x₂ = c/(a x₁) (produit des racines).",
+        "Racines entières : chercher deux nombres de somme −b/a et de produit c/a par calcul mental."
+      ], "example": "3x² − 5x + 2 : 3 − 5 + 2 = 0, donc 1 est racine ; l'autre vaut 2/3 (produit c/a = 2/3). Donc 3x² − 5x + 2 = 3(x − 1)(x − 2/3) = (x − 1)(3x − 2). Et x² − 7x + 12 : deux nombres de somme 7 et de produit 12, ce sont 3 et 4, donc x² − 7x + 12 = (x − 3)(x − 4)." },
+      { "type": "partie", "title": "Choisir la bonne forme", "subtitle": "Variations, extremum, problèmes" },
+      { "type": "tableau", "title": "Quelle forme pour quelle question ?", "columns": ["Question", "Forme utile", "Exemple avec f(x) = 2x² − 8x + 6"], "rows": [
+        ["Image de 0, développement", "développée", "f(0) = 6"],
+        ["Extremum, variations, sommet", "canonique", "f(x) = 2(x − 2)² − 2 : minimum −2 atteint en x = 2"],
+        ["Racines, signe, équation f(x) = 0", "factorisée", "f(x) = 2(x − 1)(x − 3) : racines 1 et 3"]
+      ] },
+      { "type": "propriete", "label": "Propriété", "title": "Variations", "text": "Avec f(x) = a(x − α)² + β : si a > 0, f est décroissante sur ]−∞ ; α] puis croissante sur [α ; +∞[ et admet un minimum β en α ; si a < 0, f est croissante puis décroissante et admet un maximum β en α. La parabole a pour axe de symétrie la droite d'équation x = α. On retrouvera ce résultat avec la dérivée f'(x) = 2ax + b, qui s'annule en α.", "example": "La courbe de x ↦ a(x − α)² + β s'obtient à partir de celle de x ↦ ax² par un déplacement horizontal de α et vertical de β : plus généralement, la courbe de x ↦ f(x − m) est celle de f décalée de m horizontalement." },
+      { "type": "exemple", "title": "Problème d'optimisation", "statement": "On veut clôturer un enclos rectangulaire avec 20 m de grillage. Quelles dimensions donnent la plus grande aire ?", "solution": "Si un côté mesure x (0 < x < 10), l'autre mesure 10 − x (demi-périmètre 10). Aire : A(x) = x(10 − x) = −x² + 10x = −(x² − 10x) = −[(x − 5)² − 25] = −(x − 5)² + 25. Comme −(x − 5)² ≤ 0, A(x) ≤ 25 avec égalité pour x = 5. L'aire maximale est 25 m², obtenue pour un carré de 5 m de côté." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Bien lire a, b et c avec leurs signes : pour −x² + 2x + 3, a = −1, b = 2, c = 3.",
+        "Δ = b² − 4ac : si b est négatif, b² est positif ((−3)² = 9).",
+        "Factoriser avec le coefficient a : 2x² − 3x − 2 = 2(x − 2)(x + 1/2), pas (x − 2)(x + 1/2).",
+        "Le signe dépend de a et des racines, pas du signe de Δ seul.",
+        "Si Δ < 0, l'inéquation f(x) > 0 a pour solutions tous les réels (si a > 0) ou aucun (si a < 0) : ne pas répondre « pas de solution » sans réfléchir.",
+        "Dans un problème, garder seulement les solutions qui ont un sens (une longueur est positive)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Résoudre 2x² + x − 6 = 0.", "answer": "Δ = 1 + 48 = 49 = 7². x₁ = (−1 − 7)/4 = −2 et x₂ = (−1 + 7)/4 = 3/2. S = {−2 ; 3/2}." },
+        { "question": "Factoriser f(x) = −2x² + 4x + 6, puis étudier son signe.", "answer": "Δ = 16 + 48 = 64 : racines (−4 − 8)/(−4) = 3 et (−4 + 8)/(−4) = −1. f(x) = −2(x + 1)(x − 3). a = −2 < 0 : f(x) > 0 sur ]−1 ; 3[, f(x) < 0 sur ]−∞ ; −1[ ∪ ]3 ; +∞[, nulle en −1 et 3." },
+        { "question": "Écrire x² + 4x − 5 sous forme canonique, puis le factoriser sans discriminant.", "answer": "x² + 4x − 5 = (x + 2)² − 4 − 5 = (x + 2)² − 9 = (x + 2 − 3)(x + 2 + 3) = (x − 1)(x + 5)." },
+        { "question": "Déterminer la fonction polynôme du second degré f qui s'annule en −1 et 4 et telle que f(0) = −8.", "answer": "f(x) = a(x + 1)(x − 4). f(0) = −4a = −8, donc a = 2 : f(x) = 2(x + 1)(x − 4) = 2x² − 6x − 8." },
+        { "question": "Un rectangle a une longueur de 3 cm de plus que sa largeur x et une aire de 40 cm². Trouver x.", "answer": "x(x + 3) = 40 ⇔ x² + 3x − 40 = 0. Δ = 9 + 160 = 169 = 13² : x = (−3 − 13)/2 = −8 ou x = (−3 + 13)/2 = 5. Une largeur est positive : x = 5 cm (et la longueur 8 cm)." },
+        { "question": "Trouver deux nombres dont la somme vaut 10 et le produit 21.", "answer": "Ce sont les racines de x² − 10x + 21 (somme s = 10, produit p = 21 : x² − sx + p). Δ = 100 − 84 = 16 : (10 − 4)/2 = 3 et (10 + 4)/2 = 7. Les nombres sont 3 et 7." },
+        { "question": "Pour aller plus loin : P(x) = x³ − 2x² − 5x + 6. Vérifier que 1 est racine, montrer que P(x) = (x − 1)(x² − x − 6), puis résoudre P(x) = 0.", "answer": "P(1) = 1 − 2 − 5 + 6 = 0. En développant : (x − 1)(x² − x − 6) = x³ − x² − 6x − x² + x + 6 = x³ − 2x² − 5x + 6. Pour x² − x − 6 : Δ = 1 + 24 = 25, racines −2 et 3. Donc P(x) = 0 ⇔ x ∈ {−2 ; 1 ; 3}." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que vaut le discriminant de 3x² − 2x − 1 ?", "choix": ["−8", "16", "4", "−16"], "reponse": 1, "explication": "Δ = (−2)² − 4 × 3 × (−1) = 4 + 12 = 16." },
+    { "question": "Combien de solutions réelles a l'équation x² + 2x + 5 = 0 ?", "choix": ["0", "1", "2", "une infinité"], "reponse": 0, "explication": "Δ = 4 − 20 = −16 < 0 : aucune solution réelle." },
+    { "question": "Quelle est la forme canonique de x² − 6x + 11 ?", "choix": ["(x − 6)² + 11", "(x + 3)² + 2", "(x − 3)² − 2", "(x − 3)² + 2"], "reponse": 3, "explication": "x² − 6x = (x − 3)² − 9, donc x² − 6x + 11 = (x − 3)² + 2." },
+    { "question": "Les racines de 2x² − 10x + 12 ont pour somme et pour produit :", "choix": ["somme 5, produit 6", "somme −5, produit 6", "somme 10, produit 12", "somme 5, produit −6"], "reponse": 0, "explication": "Somme −b/a = 10/2 = 5, produit c/a = 12/2 = 6 (les racines sont 2 et 3)." },
+    { "question": "Sur quel ensemble −(x − 2)(x − 5) est-il strictement positif ?", "choix": ["]−∞ ; 2[ ∪ ]5 ; +∞[", "]2 ; 5[", "ℝ", "]−5 ; −2["], "reponse": 1, "explication": "a = −1 < 0 : le signe de a (négatif) à l'extérieur des racines, le signe contraire (positif) entre 2 et 5." },
+    { "question": "La fonction f(x) = −3(x + 1)² + 4 admet :", "choix": ["un minimum 4 en x = −1", "un maximum 4 en x = 1", "un maximum 4 en x = −1", "un minimum −1 en x = 4"], "reponse": 2, "explication": "Forme canonique avec a = −3 < 0, α = −1, β = 4 : maximum 4 atteint en −1." },
+    { "question": "1 est racine évidente de 5x² − 3x − 2. Quelle est l'autre racine ?", "choix": ["2/5", "−2/5", "−2", "3/5"], "reponse": 1, "explication": "Produit des racines c/a = −2/5, donc l'autre racine vaut −2/5." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Équation du second degré (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89quation_du_second_degr%C3%A9" }
+  ],
+  "videos": [
+    { "youtube": "WVYWdN13kPE", "titre": "Le cours : fonctions du second degré", "chaine": "Yvan Monka", "minutes": 14 },
+    { "youtube": "tc9wvbYuZts", "titre": "Le cours : équations du second degré", "chaine": "Yvan Monka", "minutes": 18 }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

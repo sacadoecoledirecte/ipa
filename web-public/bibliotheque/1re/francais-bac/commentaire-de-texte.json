@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "id": "francais-bac/commentaire-de-texte",
+  "titre": "Le commentaire de texte : méthode et exemple",
+  "theme": "L'écrit",
+  "resume": "Méthode du commentaire littéraire en voie générale et technologique : lire le texte, trouver une problématique, construire un plan, rédiger introduction, paragraphes et conclusion. Exemple sur « L'Albatros » de Baudelaire.",
+  "dureeMin": 50,
+  "motsCles": ["commentaire de texte", "commentaire littéraire", "problématique", "plan détaillé", "axes de lecture", "introduction", "Baudelaire", "L'Albatros", "Les Fleurs du mal"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le commentaire présente **de manière organisée** ta lecture d'un texte littéraire et **justifie ton interprétation** par des analyses précises.",
+          "Le texte est lié à un objet d'étude du programme, mais il n'est **jamais extrait d'une œuvre au programme**.",
+          "En voie technologique, le sujet te **guide** avec des axes de lecture, et le texte n'appartient jamais à l'objet d'étude « La littérature d'idées du XVIe au XVIIIe siècle ».",
+          "Structure : **introduction** (avec problématique et annonce du plan), **2 ou 3 parties** organisées en paragraphes, **conclusion**.",
+          "Chaque idée s'appuie sur des **citations courtes** analysées : citation, procédé, sens."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Préparer au brouillon",
+        "subtitle": "Environ 1 h 30"
+      },
+      {
+        "type": "methode",
+        "title": "Lire et analyser le texte",
+        "steps": [
+          "Lis le texte deux fois, lentement, et note ta **première impression** : émotion, surprise, ce qui t'intrigue.",
+          "Lis le **paratexte** : auteur, titre, date, œuvre, genre (poème, scène de théâtre, extrait de roman…).",
+          "Repère la **situation d'énonciation** : qui parle, à qui, dans quelle situation.",
+          "Dégage la **composition** : les grands moments du texte et ce qui change de l'un à l'autre.",
+          "Relève les **procédés** importants (images, champs lexicaux, rythme, temps verbaux, ponctuation, versification) et note pour chacun ce qu'il produit.",
+          "Regroupe tes remarques en 2 ou 3 **axes** : chaque axe est une idée sur le texte, pas une liste de procédés."
+        ],
+        "example": "« L'Albatros » : première impression, une scène cruelle de marins qui se moquent d'un oiseau, puis une comparaison soudaine avec le Poète. Composition : trois quatrains de récit, puis un quatrain qui donne la clé. Deux axes possibles : une scène cruelle racontée avec force ; une image du poète incompris."
+      },
+      {
+        "type": "extrait",
+        "title": "L'Albatros",
+        "author": "Charles Baudelaire, Les Fleurs du mal, 2e édition (1861), « Spleen et Idéal ». « Poëte » est l'orthographe de l'époque.",
+        "lines": [
+          "Souvent, pour s'amuser, les hommes d'équipage",
+          "Prennent des albatros, vastes oiseaux des mers,",
+          "Qui suivent, indolents compagnons de voyage,",
+          "Le navire glissant sur les gouffres amers.",
+          "",
+          "À peine les ont-ils déposés sur les planches,",
+          "Que ces rois de l'azur, maladroits et honteux,",
+          "Laissent piteusement leurs grandes ailes blanches",
+          "Comme des avirons traîner à côté d'eux.",
+          "",
+          "Ce voyageur ailé, comme il est gauche et veule !",
+          "Lui, naguère si beau, qu'il est comique et laid !",
+          "L'un agace son bec avec un brûle-gueule,",
+          "L'autre mime, en boitant, l'infirme qui volait !",
+          "",
+          "Le Poëte est semblable au prince des nuées",
+          "Qui hante la tempête et se rit de l'archer ;",
+          "Exilé sur le sol au milieu des huées,",
+          "Ses ailes de géant l'empêchent de marcher."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "La problématique est **la question** à laquelle ton commentaire répond. Elle naît de ce qui est singulier dans le texte. Pour « L'Albatros » : comment Baudelaire transforme-t-il une scène de cruauté ordinaire en une image de la condition du poète ?"
+      },
+      {
+        "type": "plan",
+        "title": "Plan détaillé possible",
+        "parts": [
+          {
+            "title": "I. Une scène cruelle racontée avec force",
+            "points": [
+              "A. Un divertissement d'équipage : « pour s'amuser » (v. 1) montre que la capture n'a aucune nécessité ; le présent (« Prennent ») et l'adverbe « Souvent » en font une habitude banale.",
+              "B. La chute d'un roi : l'oiseau, d'abord majestueux (« vastes oiseaux des mers », « rois de l'azur »), devient « maladroits et honteux » ; l'opposition marque sa déchéance.",
+              "C. L'humiliation : les exclamations des vers 9-10 et le parallélisme « L'un… / L'autre… » (v. 11-12) montrent une moquerie collective et cruelle."
+            ]
+          },
+          {
+            "title": "II. Une allégorie du poète",
+            "points": [
+              "A. La comparaison explicite « Le Poëte est semblable au prince des nuées » (v. 13) donne la clé : les trois premiers quatrains se relisent comme une image.",
+              "B. Deux mondes opposés : le ciel et la tempête (« Qui hante la tempête et se rit de l'archer ») contre le sol et les « huées » de la foule ; le poète est un « Exilé ».",
+              "C. Le paradoxe final « Ses ailes de géant l'empêchent de marcher » : ce qui fait la grandeur du poète le rend maladroit et ridicule parmi les hommes."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Rédiger",
+        "subtitle": "Environ 2 heures, puis relecture"
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger l'introduction",
+        "steps": [
+          "**Amorce** : une phrase qui situe le texte (auteur, mouvement, œuvre), sans formule creuse du type « depuis toujours ».",
+          "**Présentation du texte** : auteur, titre, date, sujet du passage en une ou deux phrases.",
+          "**Problématique**, formulée comme une question.",
+          "**Annonce du plan**, en une phrase claire."
+        ],
+        "example": "Dans Les Fleurs du mal, Baudelaire interroge sans cesse la place du poète dans un monde qui le méprise. « L'Albatros », poème de « Spleen et Idéal » publié dans l'édition de 1861, raconte en quatre quatrains d'alexandrins comment des marins capturent un albatros pour s'en moquer, avant de comparer l'oiseau au Poète. Comment Baudelaire transforme-t-il cette scène de cruauté ordinaire en une image de la condition du poète ? Nous verrons d'abord que le poème raconte avec force une scène cruelle, puis qu'il en fait une allégorie du poète incompris."
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger un paragraphe d'analyse",
+        "steps": [
+          "Annonce l'idée du paragraphe en une phrase.",
+          "Cite le texte : citation courte, entre guillemets, avec le numéro du vers ou de la ligne.",
+          "Nomme le procédé avec le mot juste.",
+          "Interprète : dis ce que le procédé montre ou produit, en lien avec ta problématique.",
+          "Termine par une phrase de bilan ou de transition."
+        ],
+        "example": "L'oiseau subit une véritable chute. Au vers 2, les marins capturent de « vastes oiseaux des mers » : l'adjectif et le pluriel soulignent l'ampleur et la liberté de ces animaux, que la périphrase « rois de l'azur » (v. 6) élève au rang de souverains du ciel. Or, dans le même vers, ces rois deviennent « maladroits et honteux » : l'opposition entre la majesté et la gêne fait sentir la brutalité du changement. L'adverbe « piteusement » et la comparaison « Comme des avirons » (v. 7-8) transforment les ailes, symbole du vol, en objets lourds que l'on traîne. En quelques vers, le poème fait ainsi passer l'albatros du sublime au pitoyable."
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger la conclusion",
+        "steps": [
+          "**Bilan** : réponds clairement à la problématique en reprenant les étapes de ton analyse.",
+          "**Ouverture** (facultative) : un rapprochement précis avec un autre texte ou une autre œuvre, pas une question vague."
+        ],
+        "example": "En racontant la capture de l'albatros, Baudelaire fait d'abord sentir la cruauté gratuite des hommes ; la comparaison finale transforme ce récit en allégorie : le poète, grand dans le ciel de l'idéal, devient ridicule parmi les hommes. D'autres poèmes de « Spleen et Idéal », comme « Bénédiction », montrent aussi un poète rejeté par ceux qui l'entourent."
+      },
+      {
+        "type": "tableau",
+        "title": "Voie générale et voie technologique",
+        "columns": ["Point", "Voie générale", "Voie technologique"],
+        "rows": [
+          ["Le sujet", "Le texte et ses références : tu construis toi-même ta problématique et ton plan.", "Le sujet propose des axes de lecture : tu peux les suivre et les nourrir, ou travailler avec des axes personnels pertinents."],
+          ["Les textes possibles", "Tous les objets d'étude du programme de 1re.", "Tous, sauf la littérature d'idées du XVIe au XVIIIe siècle."],
+          ["Ce qui est valorisé", "Une interprétation construite et une culture littéraire qui fait ressortir la singularité du texte.", "La compréhension globale, une analyse qui exploite les axes proposés, quelques connaissances pour situer le texte."]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "En voie technologique : utiliser les axes du sujet",
+        "statement": "Imagine un sujet ainsi formulé (consigne inventée pour l'exemple) : « Vous ferez le commentaire de ce poème. Vous pourriez montrer comment le poème raconte une scène cruelle, puis comment il devient une image du poète. »",
+        "solution": "Les deux pistes du sujet deviennent tes deux parties : I. Une scène cruelle (le divertissement des marins, la chute de l'oiseau, la moquerie) ; II. Une image du poète (la comparaison du vers 13, l'opposition entre le ciel et le sol, le paradoxe final). Ta problématique peut reprendre les axes : comment le poème passe-t-il d'une scène cruelle à une réflexion sur le poète ? Dans chaque partie, appuie-toi sur des citations précises : les axes te guident, mais l'analyse reste à faire."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "**Paraphraser** : répéter ce que dit le texte sans montrer comment il le dit.",
+          "Faire un **catalogue de procédés** (« il y a une métaphore, une allitération… ») sans les interpréter.",
+          "Plaquer une problématique toute faite qui ne vient pas du texte.",
+          "Citer de longs passages : une citation courte et précise vaut mieux.",
+          "Oublier la conclusion faute de temps : garde-toi 10 minutes à la fin."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pour chaque citation, pense à la formule **citation + procédé + sens**.",
+          "Varie les verbes d'analyse : souligne, met en valeur, suggère, oppose, dramatise.",
+          "Saute une ligne entre l'introduction, chaque partie et la conclusion, et commence chaque paragraphe par un alinéa."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quel est le rôle du dernier quatrain de « L'Albatros » ?",
+            "answer": "Il donne la clé du poème : la comparaison « Le Poëte est semblable au prince des nuées » montre que l'albatros est une image du poète. Le récit des trois premiers quatrains devient alors une allégorie de la condition du poète."
+          },
+          {
+            "question": "Analyse le vers « Ses ailes de géant l'empêchent de marcher ».",
+            "answer": "C'est un paradoxe : les ailes, qui font la grandeur de l'oiseau dans le ciel, deviennent un handicap sur le sol. Appliqué au poète, le vers signifie que son génie, sa capacité à s'élever vers l'idéal, le rend inadapté et ridicule dans la société. Le complément « de géant » accentue le contraste avec la petitesse des moqueurs."
+          },
+          {
+            "question": "Analyse les vers 11-12 : « L'un agace son bec avec un brûle-gueule, / L'autre mime, en boitant, l'infirme qui volait ! »",
+            "answer": "Le parallélisme « L'un… / L'autre… » montre que la moquerie est collective : chaque marin invente sa cruauté (un brûle-gueule est une pipe à tuyau très court). Le second vers est le plus cruel : le marin imite en boitant l'oiseau devenu « infirme », et l'imparfait « volait » rappelle la grandeur perdue. Le point d'exclamation traduit l'indignation du poète."
+          },
+          {
+            "question": "Propose une autre problématique pour ce poème.",
+            "answer": "Par exemple : en quoi ce poème est-il à la fois un récit et une réflexion sur le poète ? Ou : comment Baudelaire oppose-t-il la grandeur de l'idéal à la bassesse des hommes ?"
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Que doit faire un commentaire de texte ?",
+      "choix": ["Résumer le texte", "Présenter de façon organisée une lecture du texte et justifier son interprétation", "Donner son avis sur l'auteur", "Raconter la vie de l'auteur"],
+      "reponse": 1,
+      "explication": "La note de service définit le commentaire comme un devoir qui présente de manière organisée ce que le candidat a retenu de sa lecture et justifie son interprétation par des analyses précises."
+    },
+    {
+      "question": "Quelle est la particularité du commentaire en voie technologique ?",
+      "choix": ["Il est plus court", "Il porte sur une œuvre au programme", "Le sujet guide le candidat avec des axes de lecture", "Il n'a pas de conclusion"],
+      "reponse": 2,
+      "explication": "En voie technologique, le sujet est formulé de manière à guider le candidat."
+    },
+    {
+      "question": "Qu'est-ce qu'une problématique ?",
+      "choix": ["La question à laquelle le commentaire répond", "Le résumé du texte", "La liste des figures de style", "La biographie de l'auteur"],
+      "reponse": 0,
+      "explication": "La problématique est la question qui guide toute l'analyse ; elle naît de ce qui est singulier dans le texte."
+    },
+    {
+      "question": "Dans un paragraphe d'analyse, que faut-il faire après avoir nommé un procédé ?",
+      "choix": ["Passer à la citation suivante", "Compter les syllabes", "Interpréter son effet et son sens", "Recopier tout le vers"],
+      "reponse": 2,
+      "explication": "Nommer ne suffit pas : il faut toujours dire ce que le procédé montre ou produit."
+    },
+    {
+      "question": "Dans « L'Albatros », quelle figure trouve-t-on au vers 13 : « Le Poëte est semblable au prince des nuées » ?",
+      "choix": ["Une métaphore", "Une comparaison", "Une litote", "Une anaphore"],
+      "reponse": 1,
+      "explication": "L'outil « semblable à » fait de ce rapprochement une comparaison."
+    },
+    {
+      "question": "Quelle erreur faut-il éviter dans un commentaire ?",
+      "choix": ["Citer le texte", "Annoncer son plan", "Paraphraser le texte", "Faire une conclusion"],
+      "reponse": 2,
+      "explication": "La paraphrase répète le texte sans l'analyser ; c'est l'erreur principale à éviter."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "Baudelaire, « L'Albatros », Les Fleurs du mal, édition de 1861 (Wikisource)", "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L%E2%80%99Albatros" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

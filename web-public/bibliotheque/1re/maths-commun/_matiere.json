@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "maths-commun",
+  "nom": "Mathématiques (tronc commun)",
+  "court": "Ma",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": {
+    "titre": "Programme de mathématiques intégré à l'enseignement scientifique en classe de première générale (BO n° 14 du 2 avril 2026)",
+    "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A"
+  },
+  "chapitres": [
+    "automatismes-pourcentages-et-evolutions",
+    "automatismes-calcul-numerique-et-algebrique",
+    "automatismes-fonctions-et-graphiques",
+    "automatismes-statistiques-et-probabilites",
+    "tableau-croise-deux-caracteres-qualitatifs",
+    "nuage-de-points-et-ajustement-affine",
+    "probabilites-conditionnelles-et-independance",
+    "repetition-epreuves-de-bernoulli",
+    "variation-lineaire-suites-arithmetiques",
+    "modelisation-quadratique-polynomes-degre-2",
+    "variation-exponentielle-suites-geometriques",
+    "fonctions-exponentielles-et-taux-moyen",
+    "epreuve-anticipee-de-mathematiques"
+  ]
+}

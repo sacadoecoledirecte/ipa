@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "id": "francais/roman-et-recit-du-moyen-age-au-xxie-siecle",
+  "titre": "Le roman et le récit du Moyen Âge au XXIe siècle : repères",
+  "theme": "Le roman et le récit du Moyen Âge au XXIe siècle",
+  "resume": "Les grandes étapes du roman, du roman courtois au roman contemporain : mouvements, auteurs, dates, notions de narratologie, et les œuvres au programme 2026-2027 (voies générale et technologique).",
+  "dureeMin": 45,
+  "motsCles": ["roman", "récit", "roman courtois", "réalisme", "naturalisme", "Nouveau Roman", "narrateur", "focalisation", "personnage", "Chrétien de Troyes", "Zola", "Schwarz-Bart"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le mot **roman** désigne d'abord, au Moyen Âge, un récit écrit en **langue romane** (le français ancien) et non en latin : le roman naît avec les récits de chevalerie et d'amour du XIIe siècle.",
+        "Grandes étapes : **roman courtois** (XIIe-XIIIe s.), roman humaniste (Rabelais), **roman d'analyse** (La Princesse de Clèves, 1678), **roman épistolaire** et roman des Lumières (XVIIIe s.), **réalisme** et **naturalisme** (XIXe s.), remises en cause du XXe siècle (**Nouveau Roman**), voix francophones et récits contemporains.",
+        "Étudier un roman, c'est analyser le **narrateur**, le **point de vue** (focalisation), le **temps** du récit, les **personnages** et la façon dont le récit représente le monde.",
+        "Au programme 2026-2027, l'objet d'étude est **renouvelé** : **Chrétien de Troyes**, **Zola** et **Simone Schwarz-Bart**."
+      ] },
+      { "type": "tableau", "title": "Au programme en 2026-2027", "columns": ["Voie", "Œuvre", "Parcours"], "rows": [
+        ["Générale et technologique", "Chrétien de Troyes, **Le Chevalier de la charrette** (édition bilingue)", "Voie générale : **le roman et l'invention de l'amour** ; voie technologique : **héroïsme et amour**"],
+        ["Générale", "Zola, **Pot-Bouille**", "**Dévoiler les rouages de la société**"],
+        ["Technologique", "Zola, **Thérèse Raquin**", "**Anatomie des passions**"],
+        ["Générale et technologique", "Simone Schwarz-Bart, **Pluie et vent sur Télumée Miracle**", "**Tisser les mémoires, habiter le monde**"]
+      ] },
+      { "type": "partie", "title": "Neuf siècles de roman", "subtitle": "Repères chronologiques" },
+      { "type": "chronologie", "title": "Œuvres et dates clés", "items": [
+        { "date": "Vers 1100", "event": "**La Chanson de Roland** : chanson de geste, récit épique en vers." },
+        { "date": "Vers 1170-1190", "event": "**Chrétien de Troyes** : Érec et Énide, Le Chevalier de la charrette, Yvain, Perceval. Tristan et Iseut (Béroul, Thomas)." },
+        { "date": "1532-1534", "event": "**Rabelais**, Pantagruel et Gargantua : récits comiques et savants de géants." },
+        { "date": "1678", "event": "**Madame de La Fayette**, La Princesse de Clèves : roman d'analyse des passions." },
+        { "date": "1731", "event": "**Prévost**, Manon Lescaut ; 1761 : **Rousseau**, Julie ou la Nouvelle Héloïse ; 1782 : **Laclos**, Les Liaisons dangereuses." },
+        { "date": "1830", "event": "**Stendhal**, Le Rouge et le Noir : le roman comme « miroir » de la société." },
+        { "date": "1842", "event": "**Balzac** donne à son œuvre le titre de La Comédie humaine." },
+        { "date": "1857", "event": "**Flaubert**, Madame Bovary : sommet du réalisme." },
+        { "date": "1867", "event": "**Zola**, Thérèse Raquin." },
+        { "date": "1871-1893", "event": "**Zola**, Les Rougon-Macquart (20 romans) ; Pot-Bouille en 1882 ; Le Roman expérimental (1880) théorise le naturalisme." },
+        { "date": "1913-1927", "event": "**Proust**, À la recherche du temps perdu : mémoire et conscience." },
+        { "date": "1942", "event": "**Camus**, L'Étranger : un récit sobre et énigmatique." },
+        { "date": "Années 1950", "event": "**Nouveau Roman** : Robbe-Grillet, Nathalie Sarraute (L'Ère du soupçon, 1956), Butor (La Modification, 1957)." },
+        { "date": "1972", "event": "**Simone Schwarz-Bart**, Pluie et vent sur Télumée Miracle : roman antillais de la mémoire." },
+        { "date": "1992", "event": "**Patrick Chamoiseau**, Texaco, prix Goncourt : la créolité." }
+      ] },
+      { "type": "tableau", "title": "Les grands courants", "columns": ["Courant", "Caractéristiques", "Auteurs"], "rows": [
+        ["**Roman courtois** (XIIe-XIIIe s.)", "Chevaliers, aventures, merveilleux, amour courtois (le chevalier sert sa dame).", "Chrétien de Troyes ; Tristan et Iseut."],
+        ["**Roman d'analyse** (XVIIe s.)", "Étude précise des sentiments et des passions, dans un cadre aristocratique.", "Madame de La Fayette."],
+        ["**Roman des Lumières** (XVIIIe s.)", "Formes variées (lettres, mémoires, contes), réflexion morale et sociale, place du sentiment.", "Prévost, Marivaux, Rousseau, Diderot, Laclos."],
+        ["**Réalisme** (XIXe s.)", "Représenter fidèlement la société contemporaine, toutes classes, avec précision.", "Stendhal, Balzac, Flaubert, Maupassant."],
+        ["**Naturalisme** (fin XIXe s.)", "Méthode quasi scientifique : hérédité, milieu, corps ; enquêtes documentaires.", "Zola, Maupassant (en partie), les Goncourt."],
+        ["**XXe-XXIe siècles**", "Remise en cause du personnage et de l'intrigue (Nouveau Roman), récits de soi, littératures francophones, mémoire collective.", "Proust, Camus, Sarraute, Duras, Schwarz-Bart, Chamoiseau, Condé."]
+      ] },
+      { "type": "partie", "title": "Les outils pour analyser un récit", "subtitle": "Narratologie" },
+      { "type": "definitions", "title": "Vocabulaire du récit", "items": [
+        { "term": "Auteur / narrateur", "definition": "L'auteur est la personne réelle qui écrit ; le narrateur est la voix qui raconte dans le texte. Ils ne se confondent pas, même dans un récit à la première personne." },
+        { "term": "Narrateur interne / externe", "definition": "Interne : il participe à l'histoire (« je »), comme Télumée. Externe : il n'en fait pas partie et raconte à la troisième personne, comme chez Zola." },
+        { "term": "Focalisation", "definition": "Le point de vue : **zéro** ou omnisciente (le narrateur sait tout), **interne** (on voit par les yeux d'un personnage), **externe** (on voit de l'extérieur, sans accès aux pensées)." },
+        { "term": "Incipit / excipit", "definition": "Le début et la fin d'un roman ; l'incipit présente le cadre et donne envie de lire, l'excipit clôt ou laisse ouvert." },
+        { "term": "Ellipse, analepse, prolepse", "definition": "Ellipse : on saute une période. Analepse : retour en arrière. Prolepse : anticipation." },
+        { "term": "Discours rapporté", "definition": "Direct (guillemets, tirets), indirect (« il dit que… »), indirect libre (les paroles ou pensées fondues dans la narration, sans verbe introducteur)." },
+        { "term": "Type et personnage", "definition": "Un type représente une catégorie sociale ou morale (le bourgeois, l'ambitieux) ; le personnage peut aussi être un individu complexe qui évolue." }
+      ] },
+      { "type": "carte", "center": "Le roman du Moyen Âge au XXIe siècle", "branches": [
+        { "title": "Moyen Âge", "items": ["chanson de geste", "roman courtois", "Chrétien de Troyes"] },
+        { "title": "XVIIe-XVIIIe", "items": ["roman d'analyse", "roman épistolaire", "roman-mémoires"] },
+        { "title": "XIXe", "items": ["réalisme", "naturalisme", "Balzac, Flaubert, Zola"] },
+        { "title": "XXe-XXIe", "items": ["Nouveau Roman", "francophonie", "mémoire", "Schwarz-Bart"] },
+        { "title": "Outils", "items": ["narrateur", "focalisation", "temps du récit", "discours rapporté"] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne confonds pas **réalisme** (peindre la société telle qu'elle est) et **naturalisme** (y ajouter une méthode scientifique : hérédité, milieu, physiologie).",
+        "Un roman du Moyen Âge est écrit **en vers** (octosyllabes) : « roman » ne veut pas encore dire « récit en prose ».",
+        "Ne dis pas « l'auteur dit » quand c'est le **narrateur** ou un personnage qui parle.",
+        "Attention à la voie : Pot-Bouille est au programme de la voie **générale**, Thérèse Raquin de la voie **technologique**."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "D'où vient le mot « roman » ?", "answer": "Au Moyen Âge, « roman » désigne la **langue romane**, c'est-à-dire le français ancien parlé par le peuple, par opposition au latin des clercs. « Mettre en roman », c'est traduire ou écrire en langue vulgaire ; le mot finit par désigner le genre des récits écrits dans cette langue." },
+        { "question": "Quelle différence entre focalisation interne et focalisation zéro ?", "answer": "En **focalisation interne**, le récit adopte le point de vue d'un personnage : on ne sait que ce qu'il voit, pense et ressent. En **focalisation zéro** (omnisciente), le narrateur sait tout : il connaît les pensées de tous les personnages, le passé et l'avenir." },
+        { "question": "Cite trois romans réalistes ou naturalistes du XIXe siècle avec leur auteur et leur date.", "answer": "Stendhal, Le Rouge et le Noir (1830) ; Flaubert, Madame Bovary (1857) ; Zola, Thérèse Raquin (1867) ou Pot-Bouille (1882)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Au Moyen Âge, que signifie « roman » ?", "choix": ["Un récit en prose", "Un texte en langue romane (et non en latin)", "Une histoire d'amour", "Un livre imprimé"], "reponse": 1, "explication": "Le roman est d'abord un récit écrit dans la langue du peuple, le français ancien." },
+    { "question": "Qui a écrit La Princesse de Clèves (1678) ?", "choix": ["Madame de Sévigné", "Madame de Graffigny", "Madame de La Fayette", "Marguerite de Navarre"], "reponse": 2, "explication": "Madame de La Fayette : un modèle du roman d'analyse." },
+    { "question": "Quel courant étudie l'influence de l'hérédité et du milieu ?", "choix": ["Le naturalisme", "Le romantisme", "Le roman courtois", "Le Nouveau Roman"], "reponse": 0, "explication": "Zola théorise le naturalisme dans Le Roman expérimental (1880)." },
+    { "question": "Quelle œuvre de Zola est au programme de la voie technologique ?", "choix": ["Germinal", "Pot-Bouille", "L'Assommoir", "Thérèse Raquin"], "reponse": 3, "explication": "Thérèse Raquin (parcours : anatomie des passions) ; Pot-Bouille est pour la voie générale." },
+    { "question": "Un narrateur qui raconte sa propre histoire est…", "choix": ["Externe", "Interne", "Omniscient", "Absent"], "reponse": 1, "explication": "Il est personnage de l'histoire : c'est le cas de Télumée." },
+    { "question": "Quel est le parcours de Pluie et vent sur Télumée Miracle ?", "choix": ["Tisser les mémoires, habiter le monde", "Héroïsme et amour", "Dévoiler les rouages de la société", "Personnages en marge"], "reponse": 0, "explication": "« Tisser les mémoires, habiter le monde », dans les deux voies." }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Nouvelles œuvres du roman et du récit 2026-2027 (académie de Toulouse)", "url": "https://pedagogie.ac-toulouse.fr/lettres/node/700" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

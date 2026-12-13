@@ -1,0 +1,206 @@
+{
+  "format": 1,
+  "id": "histoire/metropole-et-colonies",
+  "titre": "Métropole et colonies",
+  "theme": "Thème 3 : La Troisième République avant 1914",
+  "resume": "La politique coloniale de la IIIe République : acteurs, motivations et territoires de l'expansion, débats (Ferry contre Clemenceau), rivalités entre puissances (Fachoda), cas de l'Algérie et fonctionnement des sociétés coloniales.",
+  "dureeMin": 45,
+  "motsCles": ["colonisation", "empire colonial", "Jules Ferry", "Clemenceau", "Algérie", "code de l'indigénat", "Fachoda", "Saigon", "Indochine", "mission civilisatrice", "impérialisme", "sociétés coloniales", "AOF"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **IIIe République** fait de la France la **deuxième puissance coloniale** du monde après le Royaume-Uni : Tunisie, Indochine, Afrique occidentale et équatoriale, Madagascar, Maroc s'ajoutent à l'**Algérie** et aux colonies plus anciennes.",
+          "Les **acteurs** sont nombreux (gouvernements, militaires, explorateurs, missionnaires, négociants, « parti colonial ») et les **motivations** variées : économiques, politiques et stratégiques, idéologiques (la prétendue « **mission civilisatrice** »).",
+          "Cette politique suscite des **débats** : Jules Ferry la justifie en 1885 par le « devoir de civiliser les races inférieures » ; Clemenceau la dénonce au nom des droits de l'homme et de la revanche contre l'Allemagne.",
+          "L'expansion provoque des **chocs entre puissances** : crise de **Fachoda** avec le Royaume-Uni (1898), crises marocaines avec l'Allemagne (1905, 1911).",
+          "L'**Algérie**, conquise de 1830 à 1847, est organisée en **départements français** en 1848 : c'est une colonie de peuplement où colons et « indigènes » n'ont pas les mêmes droits.",
+          "Les **sociétés coloniales** reposent sur l'**inégalité** (code de l'indigénat, généralisé à partir de 1887) et combinent affrontements, résistances, violences, négociations, contacts et échanges."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi et comment la IIIe République construit-elle un vaste empire colonial, et quelles sont les conséquences de cette politique en métropole, entre les puissances et dans les territoires colonisés ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "1830", "event": "Prise d'**Alger** : début de la conquête de l'Algérie." },
+          { "date": "1847", "event": "Reddition de l'émir **Abd el-Kader**, chef de la résistance algérienne." },
+          { "date": "1848", "event": "L'Algérie est organisée en **trois départements français** (Alger, Oran, Constantine)." },
+          { "date": "1859-1867", "event": "Conquête de la **Cochinchine** : prise de **Saigon** (1859)." },
+          { "date": "1881", "event": "**Protectorat** sur la Tunisie ; loi étendant le régime de l'**indigénat** à toute l'Algérie." },
+          { "date": "1883-1885", "event": "Conquête de l'Annam et du Tonkin ; Ferry, surnommé « le Tonkinois », est renversé en mars 1885." },
+          { "date": "1884-1885", "event": "**Conférence de Berlin** : les puissances européennes fixent des règles pour se partager l'Afrique." },
+          { "date": "28-31 juillet 1885", "event": "**Débat à la Chambre** entre Jules Ferry et Georges Clemenceau sur la colonisation." },
+          { "date": "1887", "event": "Création de l'**Union indochinoise** ; le régime de l'indigénat commence à être étendu aux autres colonies." },
+          { "date": "1895-1896", "event": "Création de l'**Afrique-Occidentale française** (AOF) ; conquête de **Madagascar**." },
+          { "date": "1898", "event": "Crise de **Fachoda** entre la France et le Royaume-Uni ; capture de Samory Touré." },
+          { "date": "8 avril 1904", "event": "**Entente cordiale** franco-britannique." },
+          { "date": "1905 et 1911", "event": "**Crises marocaines** avec l'Allemagne (Tanger, Agadir)." },
+          { "date": "1910", "event": "Création de l'**Afrique-Équatoriale française** (AEF)." },
+          { "date": "1912", "event": "**Protectorat** sur le Maroc." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Colonisation", "definition": "Domination d'un territoire et de sa population par un État étranger, qui en prend le contrôle politique, économique et culturel." },
+          { "term": "Impérialisme", "definition": "Volonté d'une puissance d'étendre sa domination sur d'autres territoires (par la conquête, l'influence économique ou politique)." },
+          { "term": "Métropole", "definition": "Le territoire de l'État colonisateur (ici la France d'Europe), par opposition aux colonies." },
+          { "term": "Colonie", "definition": "Territoire administré directement par la puissance colonisatrice (Sénégal, Cochinchine…)." },
+          { "term": "Protectorat", "definition": "Territoire qui garde son souverain et ses institutions, mais où la puissance protectrice contrôle en réalité la politique (Tunisie, 1881 ; Maroc, 1912)." },
+          { "term": "Colonie de peuplement", "definition": "Colonie où s'installent de nombreux Européens (les colons), comme l'Algérie." },
+          { "term": "Mission civilisatrice", "definition": "Justification idéologique de la colonisation : les Européens prétendent apporter la « civilisation » (écoles, médecine, christianisme, progrès) à des peuples jugés inférieurs. Elle repose sur des préjugés racistes." },
+          { "term": "Indigène", "definition": "Terme colonial désignant les populations colonisées. La plupart sont des **sujets** français, et non des citoyens : ils n'ont pas les mêmes droits." },
+          { "term": "Code de l'indigénat", "definition": "Régime répressif qui permet aux administrateurs de punir les « indigènes », sans jugement, pour des infractions spéciales (circuler sans permis, manquer de respect à un agent, refuser une corvée…). Né en Algérie, étendu aux autres colonies à partir de 1887, il est aboli en 1944-1946." },
+          { "term": "Travail forcé", "definition": "Travail obligatoire, peu ou pas payé, imposé aux colonisés (portage, construction de routes et de voies ferrées)." },
+          { "term": "Parti colonial", "definition": "Groupe de pression (députés, géographes, négociants, militaires) qui pousse à l'expansion coloniale à partir des années 1890." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Jules Ferry (1832-1893)", "definition": "Président du Conseil (1880-1881, 1883-1885), grand défenseur de l'expansion coloniale (Tunisie, Tonkin, Madagascar)." },
+          { "term": "Georges Clemenceau (1841-1929)", "definition": "Député radical, adversaire de la politique coloniale de Ferry dans les années 1880." },
+          { "term": "Abd el-Kader (1808-1883)", "definition": "Émir qui dirige la résistance algérienne à la conquête française de 1832 à 1847." },
+          { "term": "Jean-Baptiste Marchand (1863-1934)", "definition": "Officier qui conduit la mission Congo-Nil et occupe Fachoda en 1898." },
+          { "term": "Samory Touré (vers 1830-1900)", "definition": "Fondateur d'un empire en Afrique de l'Ouest, qui résiste longtemps aux troupes françaises avant d'être capturé en 1898." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'expansion coloniale française",
+        "subtitle": "Acteurs, motivations, territoires"
+      },
+      {
+        "type": "texte",
+        "title": "Construire un empire",
+        "text": "La France possède déjà quelques colonies héritées de l'époque moderne (Antilles, Guyane, La Réunion, comptoirs du Sénégal et de l'Inde). L'**Algérie** est conquise à partir de 1830 ; le **Second Empire** prend pied en Cochinchine (Saigon, 1859), au Sénégal et en Nouvelle-Calédonie. Mais c'est la **IIIe République** qui bâtit l'essentiel de l'empire : **Tunisie** (protectorat, 1881), **Annam et Tonkin** (1883-1885), réunis à la Cochinchine et au Cambodge dans l'**Union indochinoise** (1887), **Madagascar** (1895-1896), immenses territoires d'Afrique regroupés dans l'**AOF** (1895) et l'**AEF** (1910), **Maroc** (protectorat, 1912). En 1914, la France possède le **deuxième empire colonial du monde**, après celui du Royaume-Uni.\n\nLes **acteurs** de la colonisation sont variés : les gouvernements républicains (Jules Ferry), les **militaires** qui mènent les conquêtes (Gallieni, Lyautey), les **explorateurs** (Savorgnan de Brazza au Congo), les **missionnaires** catholiques et protestants, les négociants des ports (Marseille, Bordeaux), et à partir des années 1890 le **parti colonial**, groupe de pression qui réunit députés, géographes et hommes d'affaires.\n\nLes **motivations** sont de plusieurs ordres. **Économiques** : trouver des matières premières et des débouchés pour l'industrie, placer des capitaux. **Politiques et stratégiques** : après la défaite de 1870, montrer que la France reste une grande puissance, posséder des escales et des ports pour la marine. **Idéologiques** : la prétendue « mission civilisatrice », fondée sur la conviction raciste de la supériorité des Européens, et le désir des missionnaires de convertir."
+      },
+      {
+        "type": "partie",
+        "title": "Une politique débattue et source de rivalités",
+        "subtitle": "En métropole et entre les puissances"
+      },
+      {
+        "type": "texte",
+        "title": "Les débats en métropole",
+        "text": "La colonisation ne fait pas l'unanimité. En juillet 1885, à la Chambre des députés, **Jules Ferry** défend la politique coloniale par trois arguments : économique (des débouchés pour l'industrie), humanitaire et civilisateur (« le devoir de civiliser les races inférieures »), politique (la grandeur de la France et des points d'appui pour sa flotte). **Georges Clemenceau** lui répond que la théorie des « races supérieures » contredit les droits de l'homme et que la conquête n'est qu'un abus de la force ; il pense aussi que les forces de la France doivent être tournées vers l'Alsace-Moselle perdue en 1871.\n\nLes opposants viennent de bords différents : radicaux comme Clemenceau, nationalistes obsédés par la **revanche** contre l'Allemagne, puis une partie des socialistes au début du XXe siècle. Le coût humain et financier des expéditions est critiqué : l'échec d'une opération au Tonkin entraîne la chute du gouvernement Ferry en mars 1885. Peu à peu, pourtant, l'idée coloniale gagne l'opinion, notamment grâce à l'école et aux expositions."
+      },
+      {
+        "type": "citation",
+        "text": "Je répète qu'il y a pour les races supérieures un droit, parce qu'il y a un devoir pour elles. Elles ont le devoir de civiliser les races inférieures.",
+        "author": "Jules Ferry, discours à la Chambre des députés, 28 juillet 1885",
+        "comment": "Ferry justifie la colonisation par une hiérarchie des « races », idée raciste répandue à l'époque. Clemenceau lui répond quelques jours plus tard : « Races supérieures ? races inférieures, c'est bientôt dit ! »"
+      },
+      {
+        "type": "texte",
+        "title": "Les chocs entre puissances",
+        "text": "L'expansion coloniale est une compétition entre puissances européennes. À la **conférence de Berlin** (1884-1885), elles fixent des règles pour se partager l'Afrique : un territoire revient à celle qui l'occupe effectivement. La course aux territoires multiplie les tensions.\n\nLa France veut relier ses possessions d'Afrique de l'Ouest à la mer Rouge ; le Royaume-Uni veut contrôler le Nil, du Caire au Cap. En 1898, les deux projets se heurtent à **Fachoda**, sur le haut Nil : c'est le **choc des impérialismes**. La France recule. Les deux puissances se rapprochent ensuite face à l'Allemagne et signent l'**Entente cordiale** (1904) : le Royaume-Uni a les mains libres en Égypte, la France au Maroc.\n\nL'Allemagne conteste à son tour les ambitions françaises au **Maroc** : crises de Tanger (1905) et d'Agadir (1911). La France obtient finalement le Maroc (protectorat en 1912) en cédant à l'Allemagne une partie du Congo. Ces crises tendent les relations internationales à la veille de 1914."
+      },
+      {
+        "type": "partie",
+        "title": "Les sociétés coloniales",
+        "subtitle": "L'Algérie et les autres territoires"
+      },
+      {
+        "type": "texte",
+        "title": "Le cas particulier de l'Algérie",
+        "text": "Conquise de 1830 à 1847 au prix d'une guerre très violente (razzias, destructions, massacres de civils) face à la résistance de l'émir **Abd el-Kader**, l'Algérie est organisée en **trois départements français** en 1848 : elle est considérée comme une partie de la France. C'est une **colonie de peuplement** : des colons venus de France, d'Espagne, d'Italie ou de Malte s'installent sur les meilleures terres, souvent confisquées, notamment après la grande insurrection de 1871.\n\nLes droits y sont inégaux. Les **Européens** sont citoyens français ; les **Juifs** d'Algérie le deviennent en 1870 (décret Crémieux) ; les **musulmans** sont des **sujets** français, qui ne peuvent devenir citoyens qu'en renonçant à leur statut personnel (presque aucun ne le fait). Ils sont soumis au **régime de l'indigénat**, appliqué à toute l'Algérie par une loi de 1881, puis étendu aux autres colonies à partir de 1887."
+      },
+      {
+        "type": "texte",
+        "title": "Affrontements, violences, négociations et échanges",
+        "text": "Les **affrontements** sont nombreux : guerres de conquête, résistances armées (Samory Touré en Afrique de l'Ouest, capturé en 1898 ; Béhanzin au Dahomey ; insurrection de Madagascar), révoltes réprimées. La domination repose sur la **violence** : massacres lors des conquêtes, **travail forcé**, impôts payés par chaque habitant, sanctions de l'indigénat, expropriation de terres.\n\nMais la colonisation passe aussi par des **négociations** : traités signés avec des chefs locaux (Brazza au Congo), maintien des souverains dans les protectorats (bey de Tunis, empereur d'Annam, sultan du Maroc), recours à des intermédiaires (interprètes, chefs, notables, tirailleurs). Il existe des **contacts et des échanges** : écoles (pour une petite minorité), missions, hôpitaux et Instituts Pasteur, villes où se côtoient colonisateurs et colonisés, métissages. Dans les « quatre communes » du Sénégal, les habitants sont citoyens et élisent un député : en 1914, **Blaise Diagne** est le premier député africain noir.\n\nLes sociétés coloniales restent profondément **inégalitaires** : une minorité européenne domine une majorité de colonisés, séparés dans l'espace (quartiers européens et quartiers « indigènes ») et dans le droit (citoyens et sujets)."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Causes économiques : besoins de matières premières, de débouchés et de placements pour l'industrie.",
+          "Causes politiques : après 1870, retrouver la puissance et le prestige ; disposer de bases navales.",
+          "Causes idéologiques : « mission civilisatrice » fondée sur le racisme, zèle missionnaire.",
+          "Conquêtes militaires et traités : l'empire passe au deuxième rang mondial.",
+          "En métropole : débats à la Chambre (Ferry contre Clemenceau), puis adhésion croissante de l'opinion.",
+          "Entre puissances : rivalités (Fachoda, 1898 ; crises marocaines), puis alliances (Entente cordiale, 1904).",
+          "Dans les colonies : sociétés inégalitaires (sujets et citoyens, indigénat), violences et résistances, mais aussi contacts et échanges."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["1887 : le code de l'indigénat algérien est généralisé à toutes les colonies françaises", "Né en Algérie (années 1870, loi de 1881), ce régime permet aux administrateurs de punir les colonisés sans jugement (amendes, amendes collectives, prison, internement) pour des infractions qui n'existent pas pour les citoyens. À partir de 1887, il est étendu au Sénégal puis aux autres colonies (AOF, Madagascar, AEF…). Il est aboli en 1944-1946.", "L'inégalité juridique entre citoyens et sujets, au cœur du fonctionnement des sociétés coloniales, en contradiction avec les principes républicains."],
+          ["1898 : Fachoda, le choc des impérialismes", "Partie en 1896, la mission Marchand atteint Fachoda, sur le Nil, le 10 juillet 1898. Kitchener y arrive avec des troupes britanniques bien plus nombreuses en septembre. Après une grave crise diplomatique, la France cède : Marchand quitte Fachoda le 11 décembre 1898. Un accord de 1899 délimite les zones d'influence.", "La rivalité entre puissances coloniales ; le recul français conduit ensuite au rapprochement franco-britannique (Entente cordiale, 1904)."],
+          ["Saigon, ville coloniale", "Prise en 1859, capitale de la Cochinchine puis de l'Indochine jusqu'au début du XXe siècle. Ville neuve au plan géométrique, avec boulevards, rue Catinat, cathédrale Notre-Dame (1877-1880), poste centrale (1891), théâtre. À côté, la ville chinoise de Cholon. On la surnomme « la Perle de l'Extrême-Orient ».", "Une ville qui affiche la domination et le modèle urbain français, organisée de manière inégalitaire entre quartiers européens et quartiers asiatiques, mais aussi lieu de contacts et d'échanges."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La IIIe République et la colonisation avant 1914 »",
+        "parts": [
+          { "title": "I. Une expansion coloniale considérable", "points": ["A. Les territoires : de l'Algérie au Maroc, le deuxième empire du monde", "B. Les acteurs de la colonisation", "C. Les motivations : économiques, politiques, idéologiques"] },
+          { "title": "II. Une politique débattue et source de tensions", "points": ["A. Les débats en métropole (Ferry contre Clemenceau, 1885)", "B. Les chocs entre puissances : Fachoda (1898), crises marocaines"] },
+          { "title": "III. Des sociétés coloniales inégalitaires", "points": ["A. Le cas de l'Algérie, départements français et colonie de peuplement", "B. Un ordre colonial fondé sur l'inégalité et la violence (indigénat, travail forcé)", "C. Résistances, négociations, contacts et échanges (exemple de Saigon)"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La conquête de l'Algérie commence en **1830**, sous Charles X, et non sous la IIIe République.",
+          "Les colonisés sont des **sujets** et non des citoyens : ils n'ont pas les droits politiques des Français de métropole.",
+          "Protectorat ≠ colonie : dans un protectorat (Tunisie, Maroc), le souverain local est maintenu, même si la France décide.",
+          "Ne reprends jamais à ton compte la « mission civilisatrice » : présente-la comme une **justification** de l'époque, fondée sur le racisme.",
+          "À Fachoda, il n'y a pas de guerre : c'est une **crise diplomatique** qui se termine par le recul français."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les trois arguments de Ferry : **économie, civilisation, puissance**.",
+          "Les dates des protectorats d'Afrique du Nord : **Tunisie 1881, Maroc 1912** ; l'Algérie, elle, est conquise dès **1830**.",
+          "Fachoda en 1898, Entente cordiale en 1904 : de la rivalité à l'alliance franco-britannique."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Quelles sont les motivations de l'expansion coloniale française ?", "answer": "Économiques : trouver des matières premières et des débouchés pour l'industrie, placer des capitaux. Politiques et stratégiques : après la défaite de 1870, affirmer la puissance française, posséder des bases navales et rivaliser avec le Royaume-Uni et l'Allemagne. Idéologiques : la « mission civilisatrice », fondée sur l'idée raciste d'une supériorité européenne, et la volonté des missionnaires de convertir." },
+          { "question": "Compare les positions de Jules Ferry et de Georges Clemenceau en 1885.", "answer": "Ferry défend la colonisation pour des raisons économiques (débouchés), politiques (grandeur et puissance de la France) et « humanitaires » : il affirme que les « races supérieures » ont le devoir de civiliser les « races inférieures ». Clemenceau la combat : il rejette l'idée de races supérieures, qui contredit les droits de l'homme, juge la conquête injuste et coûteuse, et pense que la France doit concentrer ses forces face à l'Allemagne pour retrouver l'Alsace-Moselle." },
+          { "question": "Pourquoi l'Algérie est-elle un cas particulier ?", "answer": "Conquise de 1830 à 1847, elle est organisée en trois départements français dès 1848 : elle est juridiquement considérée comme une partie de la France. C'est une colonie de peuplement où s'installent de nombreux Européens. Mais les droits sont inégaux : les Européens (et les Juifs après 1870) sont citoyens, tandis que les musulmans sont des sujets soumis au régime de l'indigénat." },
+          { "question": "Qu'est-ce que la crise de Fachoda et quelles en sont les conséquences ?", "answer": "En 1898, la mission française de Marchand, venue du Congo, occupe Fachoda sur le haut Nil, au moment où les Britanniques de Kitchener remontent le fleuve. Les projets coloniaux des deux pays (axe ouest-est pour la France, axe Le Caire - Le Cap pour le Royaume-Uni) se heurtent. Après une grave crise, la France cède. Les deux puissances délimitent ensuite leurs zones d'influence (1899) et se rapprochent face à l'Allemagne : c'est l'Entente cordiale de 1904." },
+          { "question": "Question problématisée : comment fonctionnent les sociétés coloniales sous la IIIe République ?", "answer": "Introduction : définir colonie, protectorat, colons et colonisés. Partie 1, une domination par la force : conquêtes, violences, travail forcé, impôts, code de l'indigénat (étendu à partir de 1887), inégalité entre citoyens et sujets. Partie 2, des résistances : Abd el-Kader en Algérie, Samory Touré, insurrections. Partie 3, des négociations, contacts et échanges : traités, souverains maintenus dans les protectorats, intermédiaires, écoles et missions, villes coloniales comme Saigon. Conclusion : des sociétés profondément inégalitaires, en contradiction avec les valeurs républicaines proclamées en métropole." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année l'Algérie est-elle organisée en départements français ?", "choix": ["1830", "1848", "1881", "1912"], "reponse": 1, "explication": "Conquise à partir de 1830, l'Algérie est organisée en trois départements en 1848." },
+    { "question": "Quel est le statut de la Tunisie à partir de 1881 ?", "choix": ["Un protectorat", "Un département français", "Une colonie de peuplement", "Un État indépendant allié"], "reponse": 0, "explication": "Le bey de Tunis reste en place, mais la France contrôle le pays : c'est un protectorat." },
+    { "question": "Qui affirme en 1885 que les « races supérieures » ont « le devoir de civiliser les races inférieures » ?", "choix": ["Clemenceau", "Jaurès", "Gambetta", "Jules Ferry"], "reponse": 3, "explication": "Jules Ferry, le 28 juillet 1885 ; Clemenceau lui répond en dénonçant cette hiérarchie des races." },
+    { "question": "Quelles puissances s'opposent à Fachoda en 1898 ?", "choix": ["La France et l'Allemagne", "La France et l'Italie", "La France et le Royaume-Uni", "Le Royaume-Uni et l'Allemagne"], "reponse": 2, "explication": "La mission Marchand se heurte aux troupes britanniques de Kitchener ; la France recule." },
+    { "question": "Que permet le code de l'indigénat ?", "choix": ["Donner la citoyenneté aux colonisés", "Punir les colonisés sans jugement pour des infractions spéciales", "Protéger les terres des paysans colonisés", "Élire des députés dans toutes les colonies"], "reponse": 1, "explication": "C'est un régime répressif d'exception, étendu à partir de 1887 aux colonies et aboli en 1944-1946." },
+    { "question": "Quelle ville est la capitale de la Cochinchine française ?", "choix": ["Saigon", "Hanoï", "Dakar", "Alger"], "reponse": 0, "explication": "Prise en 1859, Saigon est la capitale de la Cochinchine et une vitrine de la ville coloniale." },
+    { "question": "Quel accord de 1904 rapproche la France et le Royaume-Uni ?", "choix": ["Le traité du Bardo", "La conférence de Berlin", "Le traité de Fès", "L'Entente cordiale"], "reponse": 3, "explication": "Après Fachoda, l'Entente cordiale règle les différends coloniaux (Égypte, Maroc) face à l'Allemagne." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La Troisième République avant 1914", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lycee-g1histoiretheme-3troisiemer-avant1914-94095.pdf" },
+    { "titre": "Code de l'indigénat (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Code_de_l'indigénat" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

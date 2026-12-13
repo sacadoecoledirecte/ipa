@@ -130,6 +130,12 @@ const BLOCKS: Record<FicheBlockType, BlockSpec> = {
   }
 }
 
+/** Les champs de chaque balise (vérification des fiches de la bibliothèque : scripts/library/check.ts). */
+export const BLOCK_FIELDS = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, Object.keys(spec.fields)])) as Record<FicheBlockType, string[]>
+
+/** Quand utiliser chaque balise (même texte que dans le prompt de l'IA). */
+export const BLOCK_USES = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, spec.use])) as Record<FicheBlockType, string>
+
 /** Titre par défaut de chaque bloc quand l'IA n'en a pas donné. */
 const DEFAULT_TITLE: Partial<Record<FicheBlockType, string>> = {
   retenir: 'À retenir',
@@ -302,8 +308,8 @@ export function tidy(text: string): string {
       )
       // Commandes LaTeX restées hors des $ (\Delta, \times, \frac…).
       if (/\\[A-Za-z]{2,}/.test(s)) s = latexToText(s, false)
-      // Exposants écrits « x^2 », « 10^-3 ».
-      return s.replace(/([\w)²³])\^\{?([-−]?\d{1,3})\}?/g, (_m, base: string, exp: string) => base + script(exp, SUP, '^'))
+      // Exposants écrits « x^2 », « 10^-3 » (pas « 10^8,5 » : un exposant décimal reste tel quel).
+      return s.replace(/([\w)²³])\^\{?([-−]?\d{1,3})\}?(?![.,]\d)/g, (_m, base: string, exp: string) => base + script(exp, SUP, '^'))
     })
     .join('')
     .trim()

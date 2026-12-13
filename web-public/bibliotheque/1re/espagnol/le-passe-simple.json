@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "id": "espagnol/le-passe-simple",
+  "titre": "Le passé simple (pretérito indefinido) : formation",
+  "theme": "Grammaire",
+  "resume": "Former le passé simple espagnol : terminaisons régulières et accent écrit, changements orthographiques, verbes à affaiblissement et à alternance, passés simples irréguliers (tuve, hice, dije, fui…), tableaux et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["passé simple", "pretérito indefinido", "verbes irréguliers", "pretéritos fuertes", "fui", "tuve", "hice", "dije", "conjugaison"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le passé simple espagnol (**pretérito indefinido**) est un temps **très courant**, à l'oral comme à l'écrit : il raconte une action **terminée** dans un passé révolu (ayer, en 1936, el año pasado).",
+        "Terminaisons régulières : **-ar** → é, aste, ó, amos, asteis, aron ; **-er / -ir** → í, iste, ió, imos, isteis, ieron. L'**accent écrit** sur la 1re et la 3e personne du singulier est indispensable : hablo (je parle) ≠ habló (il parla).",
+        "Les verbes **irréguliers** ont un radical nouveau et des terminaisons **sans accent** : tuve, tuvo ; hice, hizo ; dije, dijo.",
+        "**Ser** et **ir** ont le même passé simple : **fui, fuiste, fue, fuimos, fuisteis, fueron**."
+      ] },
+      { "type": "tableau", "title": "Les verbes réguliers", "columns": ["Personne", "hablar", "comer", "vivir"], "rows": [
+        ["yo", "hablé", "comí", "viví"],
+        ["tú", "hablaste", "comiste", "viviste"],
+        ["él, ella, usted", "habló", "comió", "vivió"],
+        ["nosotros, as", "hablamos", "comimos", "vivimos"],
+        ["vosotros, as", "hablasteis", "comisteis", "vivisteis"],
+        ["ellos, ellas, ustedes", "hablaron", "comieron", "vivieron"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Changements orthographiques", "text": "Pour garder le même son, la 1re personne du singulier change :\n**-car → -qué** : buscar → busqué, explicar → expliqué, tocar → toqué.\n**-gar → -gué** : llegar → llegué, pagar → pagué, jugar → jugué.\n**-zar → -cé** : empezar → empecé, cruzar → crucé.\nQuand le radical se termine par une voyelle (leer, creer, caer, oír, construir, huir), le i des 3es personnes devient **y** : leyó, leyeron ; oyó, oyeron ; construyó, construyeron.", "example": "Llegué a Lima el lunes y busqué un hotel. Mi amigo leyó la carta y me creyó." },
+      { "type": "propriete", "label": "Règle", "title": "Verbes à affaiblissement et à alternance", "text": "Les verbes en **-ir** à affaiblissement ou à alternance changent leur radical aux **3es personnes** (singulier et pluriel) : **e → i** et **o → u**.\npedir → pidió, pidieron ; seguir → siguió, siguieron ; servir → sirvió ; vestirse → se vistió.\nsentir → sintió, sintieron ; preferir → prefirió ; divertirse → se divirtió.\ndormir → durmió, durmieron ; morir → murió, murieron.\nLes verbes à diphtongue en -ar et -er sont **réguliers** au passé simple : pensé, pensó ; volví, volvió (sauf **poder** et **querer**, qui ont un passé simple irrégulier : pude, quise).", "example": "Los soldados pidieron ayuda; muchos murieron en la batalla y los demás durmieron en el campo." },
+      { "type": "tableau", "title": "Les passés simples irréguliers (radical + e, iste, o, imos, isteis, ieron)", "columns": ["Infinitif", "Radical", "yo / él", "ellos"], "rows": [
+        ["tener", "tuv-", "tuve / tuvo", "tuvieron"],
+        ["estar", "estuv-", "estuve / estuvo", "estuvieron"],
+        ["andar", "anduv-", "anduve / anduvo", "anduvieron"],
+        ["poder", "pud-", "pude / pudo", "pudieron"],
+        ["poner", "pus-", "puse / puso", "pusieron"],
+        ["saber", "sup-", "supe / supo", "supieron"],
+        ["haber", "hub-", "hube / hubo", "hubieron"],
+        ["hacer", "hic- / hiz-", "hice / hizo", "hicieron"],
+        ["querer", "quis-", "quise / quiso", "quisieron"],
+        ["venir", "vin-", "vine / vino", "vinieron"],
+        ["decir", "dij-", "dije / dijo", "dijeron"],
+        ["traer", "traj-", "traje / trajo", "trajeron"],
+        ["conducir, traducir, producir", "conduj-, traduj-, produj-", "conduje / condujo", "condujeron"]
+      ] },
+      { "type": "tableau", "title": "Quatre verbes à connaître par cœur", "columns": ["Personne", "ser / ir", "dar", "ver"], "rows": [
+        ["yo", "fui", "di", "vi"],
+        ["tú", "fuiste", "diste", "viste"],
+        ["él, ella, usted", "fue", "dio", "vio"],
+        ["nosotros, as", "fuimos", "dimos", "vimos"],
+        ["vosotros, as", "fuisteis", "disteis", "visteis"],
+        ["ellos, ellas, ustedes", "fueron", "dieron", "vieron"]
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Groupe en **u** : tuve, estuve, anduve, pude, puse, supe, hube. Groupe en **i** : hice, quise, vine. Groupe en **j** : dije, traje, conduje.",
+        "Après un **j**, la 3e personne du pluriel perd son i : dij**eron**, traj**eron**, conduj**eron** (jamais dijieron).",
+        "**Fue** veut dire « il fut » ou « il alla » : le contexte tranche (Fue a Madrid / Fue un gran pintor).",
+        "Accent tonique des irréguliers : sur le radical (**tu**ve, **hi**zo), d'où l'absence d'accent écrit."
+      ] },
+      { "type": "methode", "title": "Mettre un verbe au passé simple", "steps": [
+        "Je vérifie si le verbe est dans la liste des irréguliers (tener, hacer, decir, ser, ir, dar, ver…).",
+        "S'il est régulier, je prends le radical de l'infinitif et j'ajoute les terminaisons de son groupe.",
+        "À la 1re personne, je vérifie -qué, -gué, -cé.",
+        "Pour un verbe en -ir à affaiblissement ou alternance, je modifie le radical aux 3es personnes.",
+        "Je place l'accent écrit à la 1re et à la 3e personne du singulier des verbes réguliers."
+      ], "example": "« Il a traduit le texte et nous l'avons lu » (récit d'un fait passé révolu) → Tradujo el texto y lo leímos. (traducir : irrégulier en j ; leer : régulier, 1re pers. du pluriel)." },
+      { "type": "attention", "title": "", "items": [
+        "N'oubliez pas l'accent écrit : **compró** (il acheta) ≠ **compro** (j'achète) ; **hablé** (je parlai) ≠ **hable** (subjonctif).",
+        "**Hizo** s'écrit avec un **z** (hic- + o donnerait le son k).",
+        "**Di, dio, vi, vio, fui, fue** : pas d'accent écrit (monosyllabes).",
+        "Avec **nosotros**, les verbes en -ar et -ir ont la même forme au présent et au passé simple (hablamos, vivimos) : c'est le contexte (ayer, el año pasado) qui fait la différence."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Conjuguez au passé simple : yo (llegar), yo (empezar), él (leer), ellos (pedir).", "answer": "**llegué**, **empecé**, **leyó**, **pidieron**." },
+        { "question": "Conjuguez au passé simple : nosotros (tener), tú (hacer), ellas (decir), usted (poner).", "answer": "**tuvimos**, **hiciste**, **dijeron**, **puso**." },
+        { "question": "Mettez le texte au passé simple : « Simón Bolívar nace en Caracas, viaja a Europa, vuelve a América y libera varios países. »", "answer": "**Simón Bolívar nació en Caracas, viajó a Europa, volvió a América y liberó varios países.**" },
+        { "question": "Traduisez : « Hier, nous sommes allés au musée et nous avons vu le Guernica. »", "answer": "**Ayer fuimos al museo y vimos el Guernica.** (ayer : passé révolu → passé simple ; ir → fuimos ; ver → vimos.)" },
+        { "question": "Corrigez les erreurs : « Los conquistadores trajieron caballos y Pizarro hació prisionero a Atahualpa. »", "answer": "**Los conquistadores trajeron caballos y Pizarro hizo prisionero a Atahualpa.** (trajeron sans i après j ; hacer → hizo.)" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la 3e personne du singulier de « tener » au passé simple ?", "choix": ["tenió", "tuvo", "tuvió", "tiene"], "reponse": 1, "explication": "Tener a un passé simple irrégulier sans accent : tuve, tuviste, tuvo…" },
+    { "question": "« Fueron » peut être le passé simple de quels verbes ?", "choix": ["ser et ir", "ser et estar", "ir et venir", "hacer et ir"], "reponse": 0, "explication": "Ser et ir ont la même conjugaison au passé simple." },
+    { "question": "Quelle est la 1re personne du singulier de « buscar » au passé simple ?", "choix": ["buscé", "busqué", "buscó", "busco"], "reponse": 1, "explication": "-car devient -qué à la 1re personne pour garder le son k." },
+    { "question": "Complétez : « Ayer mis abuelos … ocho horas. » (dormir)", "choix": ["dormieron", "duermieron", "durmieron", "dormían"], "reponse": 2, "explication": "Dormir est un verbe à alternance : o → u aux 3es personnes du passé simple." },
+    { "question": "Quelle forme est correcte ?", "choix": ["dijieron", "decieron", "dicieron", "dijeron"], "reponse": 3, "explication": "Après le j, la terminaison est -eron : dijeron." },
+    { "question": "Quelle est la différence entre « hablo » et « habló » ?", "choix": ["Aucune, ce sont deux orthographes", "Hablo = je parle (présent) ; habló = il/elle parla (passé simple)", "Hablo = il parle ; habló = je parlai", "Habló est un subjonctif"], "reponse": 1, "explication": "L'accent écrit change le temps et la personne : il est obligatoire." },
+    { "question": "Quelle est la 3e personne du singulier de « hacer » au passé simple ?", "choix": ["hizo", "hicio", "hació", "hico"], "reponse": 0, "explication": "Hice, hiciste, hizo : le c devient z devant o." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,227 @@
+{
+  "format": 1,
+  "id": "ses/deviance",
+  "titre": "Quels sont les processus sociaux qui contribuent à la déviance ?",
+  "theme": "Sociologie et science politique",
+  "resume": "Normes sociales et juridiques, formes du contrôle social, déviance relative, étiquetage, stigmatisation et carrière déviante (Becker, Goffman), déviance et délinquance, difficultés de mesure de la délinquance (chiffre noir, enquêtes de victimation du SSMSI).",
+  "dureeMin": 45,
+  "motsCles": ["déviance", "délinquance", "normes sociales", "normes juridiques", "contrôle social", "étiquetage", "stigmatisation", "carrière déviante", "Becker", "Goffman", "chiffre noir", "enquête de victimation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Les **normes sociales** sont des règles de conduite partagées ; les **normes juridiques** sont inscrites dans le droit et sanctionnées par l'État. Le respect des normes est assuré par le **contrôle social**, **formel** (police, justice, règlement) ou **informel** (regards, moqueries, réprimandes des proches).",
+          "La **déviance** est la **transgression d'une norme** et/ou la **désignation** d'un acte comme déviant. Elle est **relative** : elle varie selon les sociétés, les époques et, au sein d'une société, selon les groupes sociaux.",
+          "La déviance résulte de **processus sociaux** : l'**étiquetage** (un groupe qualifie un acte ou une personne de déviant), la **stigmatisation** (la personne est réduite à cette étiquette) et la **carrière déviante** (un engagement progressif dans la déviance), étudiés par Howard **Becker** et Erving **Goffman**.",
+          "La **délinquance** est la forme de déviance qui transgresse une **norme pénale** : toute délinquance est une déviance, mais toute déviance n'est pas de la délinquance.",
+          "La délinquance est **difficile à mesurer** : les statistiques de police et de justice ne voient que les faits connus. Le **chiffre noir** est estimé par les **enquêtes de victimation** : en 2022, seule 1 femme victime de violences au sein du couple sur 6 déclare avoir porté plainte (SSMSI)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "La déviance est-elle seulement le fait d'individus qui enfreignent les règles, ou aussi le produit de la manière dont la société définit, désigne et sanctionne certains comportements ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Norme sociale", "definition": "Règle de conduite, souvent implicite, que les membres d'un groupe sont censés respecter (ne pas couper la file d'attente, s'habiller selon les circonstances)." },
+          { "term": "Norme juridique", "definition": "Règle de droit (loi, décret, règlement) dont le non-respect est sanctionné par une autorité publique." },
+          { "term": "Contrôle social", "definition": "Ensemble des moyens par lesquels une société ou un groupe obtient de ses membres qu'ils respectent les normes : sanctions positives (récompenses) et négatives (punitions)." },
+          { "term": "Contrôle social formel", "definition": "Exercé par des institutions spécialisées selon des règles écrites : police, justice, règlement intérieur d'un lycée." },
+          { "term": "Contrôle social informel", "definition": "Exercé de façon diffuse par l'entourage : regard des autres, moqueries, félicitations, mise à l'écart." },
+          { "term": "Déviance", "definition": "Transgression d'une norme sociale ou juridique, et/ou désignation d'un comportement comme déviant par un groupe, qui entraîne une sanction." },
+          { "term": "Délinquance", "definition": "Ensemble des infractions à la loi pénale (contraventions, délits, crimes), sanctionnées par la justice." },
+          { "term": "Étiquetage", "definition": "Processus par lequel un groupe qualifie un individu ou un comportement de déviant." },
+          { "term": "Stigmatisation", "definition": "Processus par lequel un individu est discrédité et réduit à une caractéristique jugée négative (le « stigmate »), selon Erving Goffman (Stigmate, 1963)." },
+          { "term": "Carrière déviante", "definition": "Selon Howard Becker (Outsiders, 1963), suite d'étapes par lesquelles un individu s'engage progressivement et durablement dans la déviance." },
+          { "term": "Chiffre noir", "definition": "Partie de la délinquance qui n'est pas connue des services de police et de justice (faits non signalés ou non découverts)." },
+          { "term": "Enquête de victimation", "definition": "Enquête qui interroge un échantillon de la population sur les infractions dont elle a été victime, qu'elle ait porté plainte ou non." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Normes et contrôle social",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "tableau",
+        "title": "Les formes du contrôle social",
+        "columns": ["", "Contrôle informel", "Contrôle formel"],
+        "rows": [
+          ["Qui l'exerce ?", "Famille, amis, voisins, collègues", "Institutions spécialisées : police, justice, école, employeur"],
+          ["Comment ?", "Regards, remarques, moqueries, compliments, mise à l'écart", "Règles écrites, procédures, sanctions officielles (amende, prison, exclusion)"],
+          ["Exemple de sanction négative", "Des amis qui se moquent d'un camarade", "Une amende pour excès de vitesse"],
+          ["Exemple de sanction positive", "Les félicitations des parents", "Une mention au bac, une médaille"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un contrôle social qui se transforme",
+        "text": "Dans les petites communautés d'autrefois, chacun était sous le regard des autres : le **contrôle informel** était très fort. Dans les sociétés urbaines et anonymes, le contrôle passe davantage par des **institutions spécialisées** (police, justice, travailleurs sociaux), donc par le **contrôle formel**.\n\nLe contrôle social prend aussi de nouvelles formes : **vidéosurveillance**, contrôles automatisés (radars), traces numériques. Sur les **réseaux sociaux**, le contrôle informel peut devenir massif : un comportement filmé et diffusé peut valoir à son auteur des milliers de commentaires réprobateurs.\n\nEnfin, les normes sont en grande partie **intériorisées** grâce à la socialisation : on parle d'**autocontrôle** quand l'individu respecte la norme sans qu'on ait besoin de le surveiller."
+      },
+      {
+        "type": "partie",
+        "title": "La déviance, une notion relative produite par des processus sociaux",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "liste",
+        "title": "Une déviance qui varie selon les sociétés, les époques et les groupes",
+        "items": [
+          "**Selon les époques** : fumer dans un restaurant était banal en France ; c'est interdit depuis le 1er janvier 2008 (et dans la plupart des lieux publics fermés depuis le 1er février 2007).",
+          "**Selon les sociétés** : la consommation d'alcool est un acte ordinaire dans certains pays et sévèrement réprimée dans d'autres.",
+          "**Selon les groupes sociaux** : un tatouage visible peut être valorisé dans un groupe d'amis et mal perçu dans certains milieux professionnels.",
+          "**Selon le contexte** : crier est normal dans un stade, déviant dans une bibliothèque.",
+          "La déviance n'est donc pas une propriété de l'acte lui-même : elle dépend des **normes du groupe** et de la **réaction** de ceux qui jugent l'acte."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "L'approche interactionniste : étiquetage et stigmatisation",
+        "text": "Le sociologue américain **Howard Becker**, dans *Outsiders* (1963), propose de regarder la déviance comme le résultat d'une **interaction** : un acte devient déviant lorsqu'un groupe le **désigne** comme tel et réussit à **coller une étiquette** à son auteur. Ce sont souvent des « **entrepreneurs de morale** » (associations, responsables politiques, médias) qui obtiennent que de nouvelles normes soient créées et appliquées.\n\nUne fois étiqueté (« voleur », « drogué », « fou »), l'individu peut être **stigmatisé** : selon **Erving Goffman** (*Stigmate*, 1963), il est alors réduit à cette caractéristique, traité différemment et exclu de certaines relations ou de certains emplois.\n\nCette étiquette peut avoir un effet de **prophétie autoréalisatrice** : rejeté par les groupes « conformes », l'individu se tourne vers des groupes déviants qui l'acceptent, et la déviance s'installe."
+      },
+      {
+        "type": "etapes",
+        "title": "La carrière déviante selon Becker",
+        "steps": [
+          "Un premier acte de transgression, souvent occasionnel (par curiosité, sous l'influence de pairs).",
+          "L'apprentissage, au contact d'un groupe déviant, des techniques et des justifications de la pratique.",
+          "La découverte publique de l'acte et l'étiquetage : l'individu est désigné comme déviant.",
+          "La stigmatisation : il est exclu de certains groupes, emplois ou relations.",
+          "L'entrée dans un groupe déviant organisé, qui lui fournit soutien, identité et justifications : la déviance devient durable."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Déviance, délinquance et mesure de la délinquance",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "tableau",
+        "title": "Déviance ou délinquance ?",
+        "columns": ["Comportement", "Déviant ?", "Délinquant ?"],
+        "rows": [
+          ["Doubler dans la file de la cantine", "Oui (norme sociale)", "Non"],
+          ["Venir en pyjama à un entretien d'embauche", "Oui (norme sociale)", "Non"],
+          ["Voler dans un magasin", "Oui", "Oui (délit)"],
+          ["Rouler à 60 km/h au lieu de 50 en ville", "Souvent peu réprouvé socialement", "Oui (contravention)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi la délinquance est difficile à mesurer",
+        "text": "Il existe deux grandes sources de mesure.\n\nLes **statistiques administratives** recensent les infractions **enregistrées** par la police et la gendarmerie, puis les affaires traitées et les condamnations prononcées par la justice. Elles dépendent de la **propension des victimes à porter plainte** (élevée quand l'assurance l'exige, faible quand la victime a honte, connaît l'auteur ou n'a pas confiance) et de l'**activité des services** (plus de contrôles routiers ou de contrôles de stupéfiants font « augmenter » ces infractions). Elles changent aussi avec la **loi** et avec les **règles d'enregistrement**.\n\nLes **enquêtes de victimation** interrogent directement un échantillon de la population : depuis 2022, le service statistique du ministère de l'Intérieur (SSMSI) réalise l'enquête annuelle « **Vécu et ressenti en matière de sécurité** » (VRS), qui a succédé à l'enquête « Cadre de vie et sécurité ». Elles révèlent une partie du **chiffre noir**, mais reposent sur la mémoire et la sincérité des personnes interrogées et ne couvrent pas toutes les infractions (les victimes de meurtre ou les infractions « sans victime » directe, comme le trafic de stupéfiants, n'y figurent pas).\n\nExemple : le nombre de victimes de violences sexuelles **enregistrées** a été multiplié par **2,2 entre 2016 et 2023** (114 135 victimes enregistrées en 2023, SSMSI). Cette hausse traduit sans doute en partie une **libération de la parole** (plus de plaintes), pas seulement une hausse des faits : c'est toute la difficulté d'interpréter ces chiffres."
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de données : du fait à la condamnation, les violences au sein du couple",
+        "statement": "Données SSMSI et ministère de la Justice publiées par l'Observatoire national des violences faites aux femmes : 484 000 victimes de violences au sein du couple déclarées dans l'enquête VRS (faits de 2022) ; 270 711 victimes enregistrées par la police et la gendarmerie en 2023 ; 130 294 mis en cause dans des affaires traitées par les parquets ; 40 409 auteurs condamnés. Que montrent ces chiffres ?",
+        "solution": "**Calcul d'ordres de grandeur** : 270 711 / 484 000 × 100 ≈ 56 % ; 40 409 / 484 000 × 100 ≈ 8 %. Pour environ 100 victimes déclarées dans l'enquête, on compte environ 56 victimes enregistrées par les forces de sécurité et 8 auteurs condamnés.\n\n**Interprétation** : une grande partie des violences n'arrive pas à la connaissance de la police : c'est le **chiffre noir**. L'enquête indique d'ailleurs qu'**1 femme victime sur 6** seulement déclare avoir porté plainte. Ensuite, toutes les affaires n'aboutissent pas à une condamnation (preuves insuffisantes, classements sans suite).\n\n**Précaution** : les chiffres ne portent pas exactement sur la même année ni sur la même population (l'enquête interroge des adultes ; une victime peut subir plusieurs faits). Il s'agit d'ordres de grandeur, pas d'un suivi des mêmes personnes."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre déviance et délinquance : la délinquance n'est qu'**une forme** de déviance, celle qui viole la loi pénale.",
+          "Croire que la déviance est toujours négative ou rare : elle peut annoncer un changement de normes (des comportements autrefois déviants sont devenus acceptés).",
+          "Lire une hausse des faits **enregistrés** comme une hausse certaine de la délinquance : elle peut venir de plus de plaintes ou de plus de contrôles.",
+          "Oublier que les enquêtes de victimation ont aussi des limites (mémoire, honte, champ limité).",
+          "Confondre **étiquetage** (désigner comme déviant) et **stigmatisation** (réduire la personne à ce stigmate et l'exclure)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Retiens le couple d'auteurs de 1963 : **Becker** (*Outsiders* : étiquetage, carrière déviante) et **Goffman** (*Stigmate*).",
+          "Pour la mesure : **statistiques administratives** = ce que les institutions voient ; **victimation** = ce que vivent les gens ; l'écart = le **chiffre noir**.",
+          "Pour montrer la relativité de la déviance, donne toujours un exemple dans le temps, dans l'espace et selon les groupes."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "La déviance",
+        "branches": [
+          { "title": "Normes", "items": ["Sociales et juridiques", "Contrôle formel et informel", "Sanctions positives et négatives"] },
+          { "title": "Relativité", "items": ["Selon les époques", "Selon les sociétés", "Selon les groupes"] },
+          { "title": "Processus", "items": ["Étiquetage", "Stigmatisation (Goffman)", "Carrière déviante (Becker)"] },
+          { "title": "Délinquance", "items": ["Infraction pénale", "Contravention, délit, crime", "Forme de déviance"] },
+          { "title": "Mesure", "items": ["Plaintes, police, justice", "Enquêtes de victimation (VRS)", "Chiffre noir"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Distinguez contrôle social formel et contrôle social informel à l'aide d'exemples.",
+            "answer": "Le contrôle social formel est exercé par des institutions spécialisées, selon des règles écrites : un policier qui verbalise un automobiliste, un conseil de discipline qui exclut un élève. Le contrôle social informel est exercé de façon diffuse par l'entourage : des amis qui se moquent d'une tenue jugée ridicule, des parents qui félicitent leur enfant. Les deux visent à faire respecter les normes par des sanctions positives ou négatives."
+          },
+          {
+            "question": "Montrez que la déviance est relative.",
+            "answer": "Un même acte n'est pas jugé déviant partout ni toujours. Dans le temps : fumer dans un restaurant était banal en France avant son interdiction au 1er janvier 2008. Dans l'espace : la consommation d'alcool est ordinaire dans certains pays et interdite dans d'autres. Selon les groupes : un langage familier est normal entre amis mais déviant face à un jury d'examen. La déviance dépend donc des normes du groupe et de la réaction des autres, pas seulement de l'acte."
+          },
+          {
+            "question": "Expliquez comment l'étiquetage peut conduire à une carrière déviante.",
+            "answer": "Selon Howard Becker, un premier acte déviant, souvent occasionnel, ne fait pas encore de l'individu un déviant. Mais si l'acte est découvert et que l'entourage ou les institutions lui collent une étiquette (« délinquant »), il risque d'être stigmatisé : on se méfie de lui, il est exclu de certains groupes ou d'emplois. Rejeté par les groupes conformes, il se rapproche de groupes déviants qui l'acceptent et lui apportent des justifications. Il s'engage alors durablement dans la déviance : c'est la carrière déviante."
+          },
+          {
+            "question": "Pourquoi les statistiques de police ne suffisent-elles pas à mesurer la délinquance ?",
+            "answer": "Elles ne recensent que les infractions connues des services : celles que les victimes signalent et celles que les policiers découvrent. Or beaucoup de victimes ne portent pas plainte (honte, peur, auteur proche, faits jugés peu graves) : c'est le chiffre noir. En 2022, selon l'enquête de victimation du SSMSI, seules 6 % des femmes majeures victimes de violences sexuelles déclarent avoir porté plainte. De plus, ces statistiques dépendent de l'activité des services (plus de contrôles font augmenter certaines infractions enregistrées) et des changements de loi. Il faut donc les compléter par des enquêtes de victimation."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Un regard réprobateur dans le bus est un exemple de :",
+      "choix": ["contrôle social informel", "contrôle social formel", "délinquance", "norme juridique"],
+      "reponse": 0,
+      "explication": "Il est exercé de façon diffuse par l'entourage, sans institution spécialisée."
+    },
+    {
+      "question": "Quelle affirmation est juste ?",
+      "choix": ["Toute déviance est de la délinquance", "La délinquance n'est pas une déviance", "Toute délinquance est une déviance, mais toute déviance n'est pas de la délinquance", "Déviance et délinquance sont synonymes"],
+      "reponse": 2,
+      "explication": "La délinquance est la forme de déviance qui viole la loi pénale."
+    },
+    {
+      "question": "Qui a analysé la déviance comme le résultat d'un étiquetage et décrit la « carrière déviante » ?",
+      "choix": ["Émile Durkheim", "Howard Becker", "Pierre Bourdieu", "Mark Granovetter"],
+      "reponse": 1,
+      "explication": "Howard Becker, Outsiders (1963)."
+    },
+    {
+      "question": "Le chiffre noir de la délinquance, c'est :",
+      "choix": ["le nombre de condamnations", "le budget de la police", "la délinquance commise la nuit", "les infractions qui ne sont pas connues de la police et de la justice"],
+      "reponse": 3,
+      "explication": "Les enquêtes de victimation permettent d'en estimer une partie."
+    },
+    {
+      "question": "Selon l'Observatoire national des violences faites aux femmes (enquête VRS, faits de 2022), quelle part des femmes victimes de violences au sein du couple déclare avoir porté plainte ?",
+      "choix": ["Toutes", "Environ 1 sur 2", "Environ 1 sur 6", "Aucune"],
+      "reponse": 2,
+      "explication": "1 sur 6 : la majorité des faits ne sont pas connus de la police."
+    },
+    {
+      "question": "Le nombre de victimes de violences sexuelles enregistrées a été multiplié par 2,2 entre 2016 et 2023. On peut en conclure :",
+      "choix": ["que les violences ont exactement doublé", "que la hausse peut venir en partie d'une augmentation des plaintes", "que les statistiques sont fausses", "que le chiffre noir a disparu"],
+      "reponse": 1,
+      "explication": "Les faits enregistrés dépendent aussi de la propension à porter plainte, qui a augmenté avec la libération de la parole."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Observatoire national des violences faites aux femmes (Miprof) : chiffres clés 2023 (SSMSI, ministère de la Justice)", "url": "https://arretonslesviolences.gouv.fr/sites/default/files/2025-01/2%20pages%20Lettre%202024_Miprof_Violences%20faites%20aux%20femmes_MAJ.pdf" },
+    { "titre": "Insee : Insécurité, victimation (enquête VRS 2024 du SSMSI)", "url": "https://www.insee.fr/fr/statistiques/8612552" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,276 @@
+{
+  "format": 1,
+  "id": "francais-bac/explication-lineaire",
+  "titre": "L'explication linéaire : méthode et exemple",
+  "theme": "L'oral",
+  "resume": "Expliquer un texte au fil de la lecture à l'oral : introduction, mouvements, analyse vers après vers, conclusion. Exemple complet sur « Demain, dès l'aube… » de Victor Hugo.",
+  "dureeMin": 45,
+  "motsCles": ["explication linéaire", "lecture linéaire", "oral du bac de français", "mouvements du texte", "projet de lecture", "Victor Hugo", "Les Contemplations", "Demain, dès l'aube", "Léopoldine"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'explication linéaire suit le texte **dans l'ordre**, phrase après phrase ou vers après vers, pour montrer **comment il construit son sens**.",
+          "Elle porte sur un passage d'**une vingtaine de lignes** d'un texte du récapitulatif et vaut **8 points**.",
+          "Introduction : situer le texte, dire de quoi il parle et sous quelle forme, dégager ses **mouvements**, proposer un **projet de lecture** (conseillé, mais pas obligatoire).",
+          "Pour chaque passage : **citer, nommer le procédé, interpréter**.",
+          "Conclusion : un bilan qui répond au projet de lecture, puis une ouverture courte et précise si elle est pertinente."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Expliquer, c'est quoi ?",
+        "text": "Expliquer un texte, c'est **rendre compte de ta lecture** : montrer, au fur et à mesure, ce que le texte dit et **comment** il le dit, et pourquoi cette manière de dire compte pour le sens.\n\nLa lecture linéaire avance comme un lecteur attentif : tu ne fais pas une liste de remarques détachées, tu montres comment chaque phrase prolonge, nuance ou retourne ce qui précède. Le point de départ est souvent un **étonnement** : qu'est-ce qui est singulier, surprenant ou émouvant dans ce passage ?"
+      },
+      {
+        "type": "methode",
+        "title": "L'introduction",
+        "steps": [
+          "Situe le texte : auteur, œuvre, date, place du passage dans l'œuvre ou lien avec le parcours.",
+          "Lis le texte à voix haute : c'est la lecture notée sur 2 points.",
+          "Présente l'unité du passage : son thème (de quoi il parle) et sa forme (sonnet, monologue, portrait, dialogue…).",
+          "Annonce les mouvements du passage, avec les numéros de lignes ou de vers.",
+          "Formule ton projet de lecture : la question que ton explication va suivre."
+        ],
+        "example": ""
+      },
+      {
+        "type": "methode",
+        "title": "Le développement",
+        "steps": [
+          "Avance mouvement par mouvement, en annonçant chacun.",
+          "Pour chaque phrase ou groupe de vers : cite précisément, nomme le procédé (image, rythme, temps verbal, ponctuation, lexique…), puis dis ce qu'il signifie ou produit.",
+          "Fais le lien avec ce qui précède : continuité, opposition, progression.",
+          "Sélectionne : tu n'as pas le temps de tout dire ; garde ce qui sert ton projet de lecture.",
+          "Termine chaque mouvement par une phrase de bilan."
+        ],
+        "example": ""
+      },
+      {
+        "type": "methode",
+        "title": "La conclusion",
+        "steps": [
+          "Réponds au projet de lecture en reprenant les étapes de ton explication.",
+          "Ouvre éventuellement vers un autre texte de l'œuvre ou du parcours, avec un lien précis."
+        ],
+        "example": ""
+      },
+      {
+        "type": "extrait",
+        "title": "« Demain, dès l'aube… »",
+        "author": "Victor Hugo, Les Contemplations (1856), livre IV « Pauca meae », XIV, poème daté du 3 septembre 1847",
+        "lines": [
+          "Demain, dès l'aube, à l'heure où blanchit la campagne,",
+          "Je partirai. Vois-tu, je sais que tu m'attends.",
+          "J'irai par la forêt, j'irai par la montagne.",
+          "Je ne puis demeurer loin de toi plus longtemps.",
+          "",
+          "Je marcherai les yeux fixés sur mes pensées,",
+          "Sans rien voir au dehors, sans entendre aucun bruit,",
+          "Seul, inconnu, le dos courbé, les mains croisées,",
+          "Triste, et le jour pour moi sera comme la nuit.",
+          "",
+          "Je ne regarderai ni l'or du soir qui tombe,",
+          "Ni les voiles au loin descendant vers Harfleur,",
+          "Et quand j'arriverai, je mettrai sur ta tombe",
+          "Un bouquet de houx vert et de bruyère en fleur."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Introduction rédigée",
+        "text": "Ce poème appartient au livre IV des Contemplations, « Pauca meae », que Victor Hugo consacre à sa fille Léopoldine, morte noyée dans la Seine en 1843. Daté du 3 septembre 1847, veille du quatrième anniversaire de sa mort, il évoque en trois quatrains d'alexandrins le voyage du poète vers un être aimé. [Lecture] Le texte avance en trois mouvements : le départ décidé et la promesse d'un rendez-vous (v. 1-4), la marche d'un homme coupé du monde (v. 5-8), puis l'arrivée et la révélation de la tombe (v. 9-12). Nous verrons comment Hugo transforme ce qui ressemble à un rendez-vous amoureux en un hommage bouleversant à sa fille disparue."
+      },
+      {
+        "type": "partie",
+        "title": "Un départ décidé, un rendez-vous mystérieux",
+        "subtitle": "Mouvement 1 · vers 1 à 4"
+      },
+      {
+        "type": "analyse",
+        "title": "",
+        "items": [
+          {
+            "quote": "Demain, dès l'aube, à l'heure où blanchit la campagne,",
+            "device": "Accumulation de compléments de temps ; rythme ample de l'alexandrin",
+            "meaning": "Le poème s'ouvre sur une indication de temps précise et insistante : le départ est fixé, préparé. L'image de la campagne qui « blanchit » évoque la lumière naissante et installe un cadre paisible."
+          },
+          {
+            "quote": "Je partirai. Vois-tu, je sais que tu m'attends.",
+            "device": "Rejet de « Je partirai » ; phrase brève au futur ; adresse à un « tu »",
+            "meaning": "Le futur et la brièveté traduisent une décision ferme. Le poète s'adresse à quelqu'un qui l'attend : le lecteur imagine un rendez-vous amoureux. L'identité de ce « tu » reste volontairement cachée."
+          },
+          {
+            "quote": "J'irai par la forêt, j'irai par la montagne.",
+            "device": "Anaphore de « j'irai », parallélisme, rythme binaire",
+            "meaning": "La répétition montre la détermination du voyageur : aucun obstacle de la nature ne l'arrêtera."
+          },
+          {
+            "quote": "Je ne puis demeurer loin de toi plus longtemps.",
+            "device": "Négation avec la forme littéraire « je ne puis »",
+            "meaning": "Le vers exprime un besoin vital de rejoindre l'autre : l'absence est devenue insupportable. Le premier mouvement se clôt sur l'intensité du lien."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une marche coupée du monde",
+        "subtitle": "Mouvement 2 · vers 5 à 8"
+      },
+      {
+        "type": "analyse",
+        "title": "",
+        "items": [
+          {
+            "quote": "Je marcherai les yeux fixés sur mes pensées,",
+            "device": "Image paradoxale : on ne fixe pas des pensées avec les yeux",
+            "meaning": "Le voyage est intérieur : le poète ne regarde que son souvenir et sa douleur."
+          },
+          {
+            "quote": "Sans rien voir au dehors, sans entendre aucun bruit,",
+            "device": "Parallélisme et négations (« sans rien », « sans… aucun »)",
+            "meaning": "La vue puis l'ouïe sont niées tour à tour : le marcheur se ferme au monde extérieur."
+          },
+          {
+            "quote": "Seul, inconnu, le dos courbé, les mains croisées,",
+            "device": "Accumulation d'adjectifs et de groupes nominaux ; rythme haché",
+            "meaning": "Le portrait s'alourdit : solitude, anonymat, posture accablée. Les mains croisées évoquent aussi la prière ou le recueillement."
+          },
+          {
+            "quote": "Triste, et le jour pour moi sera comme la nuit.",
+            "device": "Mot « Triste » en tête de vers ; comparaison et antithèse jour / nuit",
+            "meaning": "Le sentiment est enfin nommé. La comparaison montre que le deuil efface toute lumière : le lecteur commence à pressentir que ce voyage n'a rien de joyeux."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'arrivée et la révélation",
+        "subtitle": "Mouvement 3 · vers 9 à 12"
+      },
+      {
+        "type": "analyse",
+        "title": "",
+        "items": [
+          {
+            "quote": "Je ne regarderai ni l'or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur,",
+            "device": "Négation « ne… ni… ni » ; métaphore de « l'or du soir » ; synecdoque des « voiles » pour les bateaux",
+            "meaning": "Le poète refuse la beauté du paysage, mais le poème la fait pourtant voir : couleurs du couchant, bateaux au loin. Le soir indique que la marche a duré toute la journée."
+          },
+          {
+            "quote": "Et quand j'arriverai, je mettrai sur ta tombe",
+            "device": "Subordonnée de temps ; mot « tombe » placé à la rime",
+            "meaning": "Le mot « tombe » révèle brutalement le sens du voyage : la personne attendue est morte. Il rime avec le verbe « tombe » du vers 9 : la chute du jour annonçait déjà la mort."
+          },
+          {
+            "quote": "Un bouquet de houx vert et de bruyère en fleur.",
+            "device": "Vers final : une offrande ; couleurs et images de vie (« vert », « en fleur »)",
+            "meaning": "Le poème se termine sur un geste simple et tendre. Le houx, toujours vert, et la bruyère en fleur suggèrent la fidélité et la vie qui continue : le souvenir de la fille reste vivant."
+          }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Conclusion rédigée",
+        "text": "Hugo construit dans ce poème un véritable effet de surprise : ce qui ressemble d'abord à un rendez-vous amoureux se révèle, au dernier quatrain, être un pèlerinage sur la tombe de sa fille. La marche, déterminée puis coupée du monde, traduit la force d'un amour que la mort n'a pas interrompu. On pourrait rapprocher ce texte du poème qui le suit dans Les Contemplations, « À Villequier », où le père endeuillé s'adresse à Dieu."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Faire une explication par thèmes : en explication linéaire, on suit l'ordre du texte.",
+          "**Paraphraser** : redire le texte avec d'autres mots sans l'analyser.",
+          "Relever des procédés sans dire à quoi ils servent.",
+          "Passer trop de temps sur le début et bâcler la fin : répartis ton temps entre les mouvements.",
+          "Lire tes notes sans regarder l'examinateur."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Au brouillon, partage ta feuille en trois colonnes : citation, procédé, interprétation.",
+          "Utilise des formules de liaison : « Ce premier vers… », « Le vers suivant prolonge… », « Le poète opère alors un retournement… ».",
+          "Prépare chez toi, pour chaque texte du récapitulatif, l'introduction, les mouvements et un projet de lecture."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quelle est la différence entre une explication linéaire et un commentaire ?",
+            "answer": "L'explication linéaire suit l'ordre du texte, mouvement par mouvement, à l'oral. Le commentaire, à l'écrit, regroupe les analyses par axes de lecture dans un plan organisé, sans suivre l'ordre du texte."
+          },
+          {
+            "question": "Pourquoi le poète ne révèle-t-il le mot « tombe » qu'au vers 11 ?",
+            "answer": "Pour créer un effet de surprise : tout le début laisse croire à un rendez-vous amoureux (tutoiement, impatience, détermination). La révélation tardive bouleverse le lecteur et lui fait relire le poème comme un hommage à une morte."
+          },
+          {
+            "question": "Analyse la rime « tombe » / « tombe » des vers 9 et 11.",
+            "answer": "Le même mot rime avec lui-même, mais avec deux sens différents : le verbe (« le soir qui tombe ») et le nom (« ta tombe »). La chute du jour annonce ainsi la mort ; la rime relie le paysage du soir à la sépulture de la fille."
+          },
+          {
+            "question": "Propose un autre projet de lecture pour ce poème.",
+            "answer": "Par exemple : comment le poème fait-il d'une simple marche un rituel de deuil ? Ou : comment Hugo exprime-t-il un amour paternel plus fort que la mort ?"
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Que signifie « linéaire » dans « explication linéaire » ?",
+      "choix": ["Le texte est expliqué dans l'ordre, au fil de la lecture", "Le texte est expliqué ligne par ligne sans plan", "On ne lit qu'une ligne", "On trace des lignes sur le texte"],
+      "reponse": 0,
+      "explication": "On suit l'ordre du texte, mouvement par mouvement, en montrant comment il construit son sens."
+    },
+    {
+      "question": "Sur quelle longueur porte en général le passage expliqué ?",
+      "choix": ["5 lignes", "Une vingtaine de lignes", "Une page entière", "Tout le chapitre"],
+      "reponse": 1,
+      "explication": "L'examinateur choisit un passage d'une vingtaine de lignes si le texte est plus long."
+    },
+    {
+      "question": "Le projet de lecture est-il obligatoire ?",
+      "choix": ["Oui, sinon la note est zéro", "Non, il est interdit", "Il est conseillé mais pas obligatoire", "Seulement en voie technologique"],
+      "reponse": 2,
+      "explication": "Eduscol indique qu'il peut être utile de formuler la question dès l'introduction, même si ce n'est pas obligatoire."
+    },
+    {
+      "question": "Dans « Demain, dès l'aube… », à qui le poète s'adresse-t-il ?",
+      "choix": ["À une femme aimée qu'il va épouser", "À sa fille Léopoldine, morte", "Au lecteur", "À Dieu"],
+      "reponse": 1,
+      "explication": "Le « tu » est sa fille Léopoldine, morte en 1843 ; le mot « tombe », au vers 11, le révèle."
+    },
+    {
+      "question": "Quelle figure trouve-t-on dans « J'irai par la forêt, j'irai par la montagne » ?",
+      "choix": ["Une litote", "Un oxymore", "Une anaphore", "Une métonymie"],
+      "reponse": 2,
+      "explication": "« J'irai » est répété en tête de chaque partie du vers : c'est une anaphore."
+    },
+    {
+      "question": "Combien de points vaut l'explication linéaire ?",
+      "choix": ["2", "8", "12", "20"],
+      "reponse": 1,
+      "explication": "L'explication est notée sur 8 points, la lecture sur 2 et la grammaire sur 2."
+    },
+    {
+      "question": "Que représentent « les voiles » au vers 10 ?",
+      "choix": ["Des rideaux", "Des vêtements de deuil", "Des nuages", "Des bateaux, par synecdoque"],
+      "reponse": 3,
+      "explication": "La partie (la voile) désigne le tout (le bateau) : c'est une synecdoque."
+    }
+  ],
+  "sources": [
+    { "titre": "L'explication linéaire (Eduscol, ressource pour le lycée)", "url": "https://eduscol.education.fr/document/24373/download" },
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "Victor Hugo, « Demain, dès l'aube… », Les Contemplations (Wikisource)", "url": "https://fr.wikisource.org/wiki/Les_Contemplations/%C2%AB_Demain,_d%C3%A8s_l%E2%80%99aube,_%C3%A0_l%E2%80%99heure_o%C3%B9_blanchit_la_campagne_%C2%BB" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

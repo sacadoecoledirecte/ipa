@@ -1,0 +1,195 @@
+{
+  "format": 1,
+  "id": "hggsp/puissance-des-etats-unis-aujourd-hui",
+  "titre": "La puissance des États-Unis aujourd'hui",
+  "theme": "Thème 2 : Analyser les dynamiques des puissances internationales",
+  "resume": "Objet de travail conclusif : les lieux et les formes de la puissance américaine (ONU, Hollywood, MIT…), le débat entre unilatéralisme et multilatéralisme, les points d'appui et zones d'influence des États-Unis dans un monde multipolaire.",
+  "dureeMin": 50,
+  "motsCles": ["États-Unis", "superpuissance", "hyperpuissance", "unilatéralisme", "multilatéralisme", "ONU", "Hollywood", "MIT", "OTAN", "dollar", "soft power", "monde multipolaire", "Chine"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les **États-Unis** sont la seule puissance **globale** : ils dominent dans tous les domaines, militaire, économique, financier, technologique, culturel et diplomatique.",
+          "Cette puissance s'incarne dans des **lieux** : le siège de l'**ONU** à New York, **Hollywood**, le **MIT** et les grandes universités, Wall Street, la Silicon Valley, le Pentagone, Washington.",
+          "Les États-Unis hésitent entre **multilatéralisme** (agir avec les autres, dans des institutions qu'ils ont créées : ONU, FMI, OTAN) et **unilatéralisme** (agir seuls, selon leurs intérêts : guerre d'Irak en 2003, retraits de traités sous Donald Trump).",
+          "Ils disposent de **points d'appui** dans le monde entier : alliances (OTAN, Japon, Corée du Sud, Australie), centaines de bases militaires, flotte présente sur tous les océans.",
+          "Leur domination est **contestée** dans un monde devenu **multipolaire** : rivalité avec la **Chine**, opposition de la **Russie** et de l'Iran, affirmation des BRICS.",
+          "Les États-Unis restent la première puissance mondiale, mais leur leadership est remis en question à l'extérieur comme à l'intérieur (polarisation politique, repli)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Sur quoi repose la puissance des États-Unis aujourd'hui, et comment l'exercent-ils dans un monde multipolaire où elle est de plus en plus contestée ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1823", "event": "**Doctrine Monroe** : les États-Unis refusent toute intervention européenne dans les Amériques." },
+          { "date": "1919-1920", "event": "Le président Wilson inspire la Société des Nations, mais le Sénat refuse de ratifier le traité de Versailles : retour à l'isolationnisme." },
+          { "date": "1944-1945", "event": "Accords de **Bretton Woods** (FMI, Banque mondiale) ; conférence de San Francisco et **charte des Nations unies** (26 juin 1945)." },
+          { "date": "1949", "event": "Création de l'**OTAN**." },
+          { "date": "1952", "event": "Inauguration du siège de l'**ONU** à New York." },
+          { "date": "1991", "event": "Fin de l'URSS : les États-Unis restent la seule superpuissance ; guerre du Golfe sous mandat de l'ONU." },
+          { "date": "11 septembre 2001", "event": "Attentats d'al-Qaïda à New York et Washington ; guerre en Afghanistan (2001-2021)." },
+          { "date": "Mars 2003", "event": "**Invasion de l'Irak** sans l'accord du Conseil de sécurité, malgré l'opposition de la France et de l'Allemagne." },
+          { "date": "2015", "event": "Sous Obama, accord de **Paris** sur le climat et accord sur le nucléaire iranien." },
+          { "date": "2017-2021", "event": "Premier mandat de **Donald Trump** (« America First ») : retrait de l'accord de Paris, de l'accord sur le nucléaire iranien (2018), de l'UNESCO." },
+          { "date": "2021", "event": "Joe Biden réintègre l'accord de Paris ; retrait d'Afghanistan ; alliance **AUKUS** avec l'Australie et le Royaume-Uni." },
+          { "date": "2022", "event": "Soutien massif à l'Ukraine envahie par la Russie." },
+          { "date": "20 janvier 2025", "event": "Retour de Donald Trump : nouveau retrait de l'accord de Paris et de l'OMS, puis hausse générale des droits de douane (avril 2025)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Puissance globale", "definition": "Puissance qui s'exerce dans tous les domaines (militaire, économique, culturel, diplomatique) et sur toute la planète." },
+          { "term": "Hyperpuissance", "definition": "Terme employé par le ministre français Hubert Védrine à la fin des années 1990 pour désigner les États-Unis, sans rival après la fin de l'URSS." },
+          { "term": "Multilatéralisme", "definition": "Gestion des affaires du monde par la coopération entre plusieurs États, au sein d'organisations internationales et selon des règles communes." },
+          { "term": "Unilatéralisme", "definition": "Politique d'un État qui agit seul, selon ses propres intérêts, sans tenir compte des institutions internationales ni de l'avis de ses partenaires." },
+          { "term": "Isolationnisme", "definition": "Refus de s'engager dans les affaires du monde, en particulier hors du continent américain (politique dominante aux États-Unis entre les deux guerres mondiales)." },
+          { "term": "Point d'appui", "definition": "Lieu qui permet à une puissance d'agir loin de son territoire : base militaire, port, État allié." },
+          { "term": "Zone d'influence", "definition": "Espace où une puissance pèse sur les choix politiques, économiques ou militaires d'autres États." },
+          { "term": "Monde multipolaire", "definition": "Monde organisé autour de plusieurs pôles de puissance (États-Unis, Chine, Union européenne, Russie, Inde…)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les lieux et les formes de la puissance aux États-Unis",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "Une puissance complète",
+        "text": "Les États-Unis réunissent tous les **attributs de la puissance**. Sur le plan **militaire**, leur budget de défense atteint environ 997 milliards de dollars en 2024, soit 37 % des dépenses militaires mondiales (SIPRI). Ils possèdent onze porte-avions, l'un des deux plus grands arsenaux nucléaires et des centaines de bases à l'étranger : c'est la seule armée capable d'intervenir partout dans le monde.\n\nSur le plan **économique et financier**, ils produisent environ un quart de la richesse mondiale. Le **dollar** est la principale monnaie des échanges et des réserves de change des banques centrales, ce qui permet aux États-Unis de s'endetter facilement et d'imposer des **sanctions** à des entreprises étrangères (extraterritorialité du droit américain). **Wall Street** (New York) est la première place financière mondiale.\n\nSur le plan **technologique**, la **Silicon Valley** concentre les géants du numérique (Apple, Google, Meta, Nvidia…). Les universités américaines (Harvard, Stanford, le **MIT** à Cambridge, dans le Massachusetts) dominent les classements internationaux et attirent chercheurs et étudiants du monde entier : c'est un **brain drain** (fuite des cerveaux) à leur profit.\n\nSur le plan **culturel**, **Hollywood**, les plateformes de streaming, la musique, le sport et les marques mondiales diffusent l'**American way of life** : c'est le **soft power**. Sur le plan **diplomatique**, ils sont membres permanents du Conseil de sécurité, accueillent le **siège de l'ONU** à New York et ceux du **FMI** et de la **Banque mondiale** à Washington, où ils disposent d'une minorité de blocage."
+      },
+      {
+        "type": "tableau",
+        "title": "Des lieux de la puissance américaine",
+        "columns": ["Lieu", "Forme de puissance", "Ce qu'il montre"],
+        "rows": [
+          ["Siège de l'ONU (New York)", "Diplomatique", "Les États-Unis ont voulu et accueillent l'organisation au cœur du multilatéralisme"],
+          ["Hollywood (Los Angeles)", "Culturelle (soft power)", "Le cinéma diffuse les valeurs et l'image des États-Unis"],
+          ["MIT (Cambridge, Massachusetts)", "Scientifique et technologique", "Excellence de la recherche, innovation, attraction des talents"],
+          ["Silicon Valley (Californie)", "Technologique et économique", "Siège de géants du numérique qui dominent le monde"],
+          ["Wall Street (New York)", "Financière", "Première place financière mondiale, poids du dollar"],
+          ["Pentagone (près de Washington)", "Militaire", "Commandement de la première armée du monde"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Unilatéralisme et multilatéralisme : un débat international",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Les États-Unis, bâtisseurs et contestataires de l'ordre multilatéral",
+        "text": "Les États-Unis ont **construit l'ordre multilatéral** après 1945 : ONU, FMI, Banque mondiale, accords commerciaux (GATT, puis OMC en 1995), OTAN. Ce système servait leurs intérêts tout en organisant la coopération entre États. Ils ont souvent préféré agir avec des alliés et un mandat international, comme lors de la guerre du Golfe (1991).\n\nMais ils pratiquent aussi l'**unilatéralisme** quand ils jugent leurs intérêts menacés. Après les attentats du 11 septembre 2001, George W. Bush mène la « guerre contre le terrorisme » et envahit l'**Irak en 2003** sans l'accord du Conseil de sécurité, au nom de prétendues armes de destruction massive jamais trouvées. La France et l'Allemagne s'y opposent. Les États-Unis refusent aussi certains traités : ils n'ont jamais ratifié le protocole de Kyoto sur le climat ni la convention de Montego Bay sur le droit de la mer, et ne reconnaissent pas la Cour pénale internationale.\n\nAvec **Donald Trump** (« **America First** »), l'unilatéralisme devient une doctrine : retrait de l'accord de Paris et de l'accord sur le nucléaire iranien, guerre commerciale avec la Chine, critiques de l'OTAN et de l'OMC. Joe Biden (2021-2025) revient au multilatéralisme (« America is back »), mais Trump, réélu, reprend cette politique dès janvier 2025 : nouveau retrait de l'accord de Paris et de l'OMS, hausse massive des droits de douane, y compris contre des alliés.\n\nCe débat est aussi **international** : les alliés européens défendent le multilatéralisme, tandis que la Chine et la Russie dénoncent l'hégémonie américaine tout en défendant elles-mêmes leurs intérêts."
+      },
+      {
+        "type": "tableau",
+        "title": "Multilatéralisme ou unilatéralisme ?",
+        "columns": ["", "Multilatéralisme", "Unilatéralisme"],
+        "rows": [
+          ["Principe", "Agir avec les autres, dans des institutions", "Agir seul, selon ses intérêts"],
+          ["Exemples", "ONU (1945), OTAN (1949), guerre du Golfe avec mandat de l'ONU (1991), accord de Paris (2015)", "Guerre d'Irak (2003), retraits de traités sous Trump (2017-2021 et depuis 2025)"],
+          ["Avantages", "Légitimité, partage des coûts, alliances solides", "Liberté d'action, rapidité"],
+          ["Risques", "Lenteur, compromis", "Isolement, perte de légitimité, affaiblissement des alliances"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Points d'appui et zones d'influence des États-Unis dans un monde multipolaire",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Un réseau mondial d'alliances et de bases",
+        "text": "Les États-Unis disposent d'un réseau unique de **points d'appui**. En Europe, l'**OTAN** (32 membres depuis l'entrée de la Suède en 2024) et des bases comme Ramstein en Allemagne. En Asie-Pacifique, des alliances avec le **Japon** (bases d'Okinawa), la **Corée du Sud**, les Philippines et l'**Australie**, renforcées par l'alliance **AUKUS** (2021) et le dialogue du **Quad** avec l'Inde. Au Moyen-Orient, des bases dans les monarchies du Golfe (Qatar, Bahreïn, où stationne la 5e flotte) et une alliance étroite avec **Israël**. Des îles comme **Guam** ou **Diego Garcia**, dans l'océan Indien, complètent ce dispositif, avec des flottes présentes sur tous les océans.\n\nLeurs **zones d'influence** traditionnelles sont les Amériques (doctrine Monroe), l'Europe occidentale et l'Asie orientale alliée. Mais cette influence est **contestée**. La **Chine** est devenue leur principal rival : puissance économique, technologique et militaire, elle s'affirme en mer de Chine méridionale et autour de **Taïwan**. La **Russie** défie l'ordre international en Ukraine. L'**Iran** et la **Corée du Nord** s'opposent à eux. Les **BRICS**, élargis en 2024, rassemblent des pays qui veulent un monde moins dominé par l'Occident et parfois moins dépendant du dollar.\n\nLes États-Unis restent la première puissance, mais dans un **monde multipolaire** où ils doivent compter avec d'autres pôles. Leur puissance est aussi fragilisée de l'intérieur : forte **polarisation politique** (assaut du Capitole le 6 janvier 2021), dette publique élevée, tentation du repli."
+      },
+      {
+        "type": "carte",
+        "center": "La puissance des États-Unis aujourd'hui",
+        "branches": [
+          { "title": "Lieux", "items": ["Siège de l'ONU", "Hollywood", "MIT", "Silicon Valley", "Wall Street", "Pentagone"] },
+          { "title": "Formes", "items": ["Hard power militaire", "Dollar et sanctions", "Technologie", "Soft power culturel"] },
+          { "title": "Politique étrangère", "items": ["Multilatéralisme (1945, 2021)", "Unilatéralisme (2003, Trump)", "America First"] },
+          { "title": "Points d'appui", "items": ["OTAN", "Japon, Corée du Sud", "AUKUS", "Bases du Golfe", "Guam, Diego Garcia"] },
+          { "title": "Rivaux", "items": ["Chine", "Russie", "Iran", "BRICS"] }
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Les États-Unis sont-ils toujours la première puissance mondiale ? »",
+        "parts": [
+          { "title": "I. Une puissance globale sans équivalent", "points": ["A. La première puissance militaire (budget, porte-avions, bases)", "B. Une domination économique, financière et technologique (dollar, Wall Street, Silicon Valley)", "C. Un soft power mondial (Hollywood, universités, MIT)"] },
+          { "title": "II. Une puissance qui hésite entre multilatéralisme et unilatéralisme", "points": ["A. Les bâtisseurs de l'ordre multilatéral (ONU, FMI, OTAN)", "B. Les tentations unilatérales (Irak 2003, America First)", "C. Un débat qui divise les alliés et le pays lui-même"] },
+          { "title": "III. Une puissance contestée dans un monde multipolaire", "points": ["A. Des points d'appui et des alliances dans le monde entier", "B. La rivalité avec la Chine et les défis russe et iranien", "C. Des fragilités internes (polarisation, dette, repli)"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Construire une argumentation sur une puissance",
+        "steps": [
+          "Je ne me contente pas de lister les atouts : je les **hiérarchise** et je les relie à des **lieux** et des **exemples datés**.",
+          "Je montre les **dynamiques** : la puissance augmente, se maintient ou recule par rapport aux autres.",
+          "Je montre les **limites** et les contestations, sans tomber dans le discours du déclin.",
+          "Je termine par une conclusion nuancée qui répond à la question posée."
+        ],
+        "example": "« Les États-Unis restent la première puissance militaire (37 % des dépenses militaires mondiales en 2024), mais leur puissance est relative : la Chine les rattrape sur le plan économique et technologique, et leur politique unilatérale depuis 2017 affaiblit la confiance de leurs alliés. On peut donc parler d'une puissance dominante mais contestée, plutôt que d'un déclin. »"
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne confonds pas **unilatéralisme** (agir seul) et **isolationnisme** (refuser de s'engager dans le monde) : la guerre d'Irak de 2003 est unilatérale, pas isolationniste.",
+          "Le MIT n'est pas à Washington : il est à **Cambridge**, près de Boston, dans le Massachusetts.",
+          "Ne parle pas trop vite de « déclin » américain : les États-Unis restent en tête dans presque tous les domaines ; leur déclin est **relatif**, face à la montée de la Chine.",
+          "Les États-Unis ont créé l'ONU, mais ils n'y sont pas tout-puissants : la Chine et la Russie y ont aussi un droit de veto."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Six lieux, six formes : ONU (diplomatie), Hollywood (culture), MIT (savoir), Silicon Valley (technologie), Wall Street (finance), Pentagone (armée).",
+          "Multilatéralisme : 1945, 1949, 1991, 2015. Unilatéralisme : 2003, 2017, 2025.",
+          "Pour un exemple chiffré : 997 milliards de dollars de dépenses militaires en 2024, 37 % du total mondial."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Explique pourquoi le siège de l'ONU, Hollywood et le MIT sont des lieux de la puissance américaine.", "answer": "Le siège de l'ONU à New York montre la puissance diplomatique : les États-Unis ont été les principaux fondateurs de l'organisation en 1945, l'accueillent sur leur sol et en sont membres permanents du Conseil de sécurité. Hollywood incarne le soft power : le cinéma américain diffuse dans le monde entier l'image et les valeurs des États-Unis. Le MIT, à Cambridge (Massachusetts), symbolise la puissance scientifique et technologique : recherche de pointe, innovation, attraction des meilleurs étudiants et chercheurs du monde." },
+          { "question": "Définis unilatéralisme et multilatéralisme et donne un exemple américain de chacun.", "answer": "Le multilatéralisme consiste à agir avec d'autres États, dans des institutions et selon des règles communes : par exemple la création de l'ONU en 1945 ou la signature de l'accord de Paris sur le climat en 2015. L'unilatéralisme consiste à agir seul, selon ses intérêts : par exemple l'invasion de l'Irak en 2003 sans l'accord du Conseil de sécurité, ou les retraits de traités décidés par Donald Trump (accord de Paris, accord sur le nucléaire iranien)." },
+          { "question": "Quels sont les principaux points d'appui des États-Unis dans le monde ?", "answer": "Des alliances : l'OTAN en Europe, des traités avec le Japon, la Corée du Sud, les Philippines et l'Australie, l'alliance AUKUS (2021). Des bases militaires : Ramstein en Allemagne, Okinawa au Japon, Bahreïn et le Qatar dans le Golfe, Guam et Diego Garcia. Des flottes présentes sur tous les océans. Ces points d'appui permettent d'intervenir rapidement partout dans le monde." },
+          { "question": "Montre que la puissance américaine est contestée dans un monde multipolaire.", "answer": "La Chine est devenue un rival économique, technologique et militaire, qui s'affirme en mer de Chine et autour de Taïwan et étend son influence par les nouvelles routes de la Soie. La Russie défie l'ordre international en envahissant l'Ukraine (2022). L'Iran et la Corée du Nord s'opposent aux États-Unis. Les BRICS, élargis en 2024, veulent un monde moins dominé par l'Occident. Enfin, la politique unilatérale de Washington inquiète ses propres alliés, et la polarisation interne (assaut du Capitole en 2021) fragilise son modèle." },
+          { "question": "Question problématisée : les États-Unis sont-ils encore une hyperpuissance ?", "answer": "Oui par bien des aspects : ils restent la première puissance militaire (37 % des dépenses mondiales), économique, financière (dollar) et technologique, avec un soft power sans équivalent et un réseau mondial d'alliances. Mais le terme d'hyperpuissance, né dans les années 1990 quand ils n'avaient plus de rival, convient moins aujourd'hui : la Chine les concurrence dans de nombreux domaines, la Russie et l'Iran les défient, le monde est multipolaire. Leur hésitation entre multilatéralisme et unilatéralisme, et leurs divisions internes, limitent leur leadership. Ils sont une superpuissance dominante mais contestée." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans quelle ville se trouve le siège de l'ONU ?", "choix": ["Washington", "Genève", "New York", "San Francisco"], "reponse": 2, "explication": "La charte a été signée à San Francisco en 1945, mais le siège est à New York ; Genève accueille d'autres agences de l'ONU." },
+    { "question": "Qu'est-ce que l'unilatéralisme ?", "choix": ["Le refus de toute intervention extérieure", "L'action d'un État seul, selon ses intérêts", "La coopération au sein de l'ONU", "L'alliance de deux États"], "reponse": 1, "explication": "Le refus de s'engager à l'extérieur, c'est l'isolationnisme ; l'unilatéralisme, c'est agir seul (Irak, 2003)." },
+    { "question": "Quelle intervention américaine a eu lieu sans l'accord du Conseil de sécurité ?", "choix": ["La guerre du Golfe (1991)", "La guerre de Corée (1950)", "L'intervention en Afghanistan (2001)", "La guerre d'Irak (2003)"], "reponse": 3, "explication": "En 2003, la France et l'Allemagne s'opposent à l'invasion de l'Irak, menée sans mandat de l'ONU." },
+    { "question": "Quelle part des dépenses militaires mondiales les États-Unis représentent-ils en 2024 selon le SIPRI ?", "choix": ["Environ 10 %", "Environ 20 %", "Environ 37 %", "Environ 75 %"], "reponse": 2, "explication": "Avec environ 997 milliards de dollars, ils dépensent plus de trois fois plus que la Chine, deuxième du classement." },
+    { "question": "Où se trouve le MIT ?", "choix": ["À Cambridge, dans le Massachusetts", "À Los Angeles", "À Washington", "À Chicago"], "reponse": 0, "explication": "Le Massachusetts Institute of Technology, près de Boston, est l'une des premières universités scientifiques du monde." },
+    { "question": "Quelle alliance de 2021 associe les États-Unis, l'Australie et le Royaume-Uni ?", "choix": ["L'OTAN", "AUKUS", "Le Quad", "L'ANZUS"], "reponse": 1, "explication": "AUKUS vise la Chine dans l'Indo-Pacifique ; le Quad associe les États-Unis, le Japon, l'Inde et l'Australie." },
+    { "question": "Quelle formule résume la politique étrangère de Donald Trump ?", "choix": ["America is back", "Yes we can", "America First", "Axis of evil"], "reponse": 2, "explication": "« America First » (l'Amérique d'abord) ; « America is back » est le slogan de Joe Biden." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "SIPRI, Trends in World Military Expenditure, 2024 (avril 2025)", "url": "https://sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

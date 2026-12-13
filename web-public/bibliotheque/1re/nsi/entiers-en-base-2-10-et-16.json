@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "id": "nsi/entiers-en-base-2-10-et-16",
+  "titre": "Écrire un entier positif en base 2, 10 et 16",
+  "theme": "Représentation des données : types et valeurs de base",
+  "resume": "Bits et octets, écriture d'un entier naturel en base b, conversions entre les bases 2, 10 et 16 (divisions successives, groupes de 4 bits), nombre de bits nécessaires, addition binaire et fonctions Python bin, hex et int.",
+  "dureeMin": 45,
+  "motsCles": ["binaire", "hexadécimal", "base 2", "base 16", "conversion", "bit", "octet", "divisions successives", "poids fort", "bin", "hex"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une machine manipule des **bits** (0 ou 1) ; un **octet** est un groupe de **8 bits**.",
+        "En **base b**, on utilise b chiffres (de 0 à b − 1) et chaque rang vaut une **puissance de b** : en base 2, les rangs valent 1, 2, 4, 8, 16… ; en base 16, 1, 16, 256, 4 096…",
+        "La base 16 (**hexadécimal**) utilise les chiffres 0 à 9 puis **A = 10, B = 11, C = 12, D = 13, E = 14, F = 15**. Un chiffre hexadécimal correspond à **4 bits**.",
+        "Avec **n bits**, on écrit **2ⁿ** entiers différents : de **0 à 2ⁿ − 1** (de 0 à 255 sur 8 bits).",
+        "Décimal → binaire : **divisions successives par 2**, on lit les restes **de bas en haut**. Binaire → décimal : on **additionne les puissances de 2** des rangs où il y a un 1.",
+        "En Python : `bin(45)` donne `'0b101101'`, `hex(182)` donne `'0xb6'`, `int('101101', 2)` donne 45 ; on peut écrire directement `0b101101` ou `0xB6`."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Bit", "definition": "Abréviation de *binary digit* : chiffre binaire, 0 ou 1. C'est la plus petite unité d'information." },
+        { "term": "Octet", "definition": "Groupe de 8 bits ; il peut prendre 2⁸ = 256 valeurs (de 0 à 255). En anglais : *byte*." },
+        { "term": "Base", "definition": "Nombre de chiffres utilisés pour écrire les nombres : 10 pour nous, 2 pour la machine, 16 pour écrire les octets de façon compacte." },
+        { "term": "Bit de poids fort, de poids faible", "definition": "Le bit de **poids fort** est le plus à gauche (il vaut le plus) ; le bit de **poids faible** est le plus à droite (il vaut 1 ou 0)." },
+        { "term": "Notation", "definition": "On précise la base en indice : 101101₂ = 45₁₀ = 2D₁₆. En Python, les préfixes `0b` (binaire) et `0x` (hexadécimal) jouent ce rôle." }
+      ] },
+      { "type": "propriete", "label": "Définition", "title": "Écriture d'un entier en base b", "text": "Tout entier naturel N s'écrit de façon unique en base b (b ≥ 2) : N = aₙ × bⁿ + … + a₂ × b² + a₁ × b + a₀, où chaque chiffre aₖ est compris entre 0 et b − 1. On note simplement N = (aₙ…a₁a₀) en base b.", "example": "1 011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1 = 11 ; 2A₁₆ = 2 × 16 + 10 = 42 ; 345₁₀ = 3 × 100 + 4 × 10 + 5." },
+      { "type": "partie", "title": "Les conversions", "subtitle": "Savoir-faire attendus" },
+      { "type": "methode", "title": "Passer du binaire au décimal", "steps": [
+        "J'écris sous chaque bit la puissance de 2 de son rang, en partant de 1 à droite : 1, 2, 4, 8, 16, 32, 64, 128…",
+        "Je garde les puissances placées sous un 1.",
+        "Je les additionne."
+      ], "example": "101101₂ : les 1 sont aux rangs valant 32, 8, 4 et 1, donc 101101₂ = 32 + 8 + 4 + 1 = 45." },
+      { "type": "methode", "title": "Passer du décimal au binaire (divisions successives)", "steps": [
+        "Je divise le nombre par 2 : je note le quotient et le reste (0 ou 1).",
+        "Je recommence avec le quotient, jusqu'à obtenir un quotient nul.",
+        "J'écris les restes **du dernier au premier** : c'est l'écriture binaire."
+      ], "example": "45 = 2 × 22 + 1 ; 22 = 2 × 11 + 0 ; 11 = 2 × 5 + 1 ; 5 = 2 × 2 + 1 ; 2 = 2 × 1 + 0 ; 1 = 2 × 0 + 1. Restes lus de bas en haut : 101101. Donc 45 = 101101₂. Autre méthode : retirer la plus grande puissance de 2 possible (45 − 32 = 13, 13 − 8 = 5, 5 − 4 = 1, 1 − 1 = 0)." },
+      { "type": "methode", "title": "Passer du binaire à l'hexadécimal (et inversement)", "steps": [
+        "Je découpe le nombre binaire en **paquets de 4 bits en partant de la droite** (je complète à gauche par des 0 si besoin).",
+        "Je remplace chaque paquet par son chiffre hexadécimal (voir le tableau).",
+        "Dans l'autre sens, je remplace chaque chiffre hexadécimal par ses 4 bits."
+      ], "example": "10110110₂ → 1011 | 0110 → B | 6 → B6₁₆. Vérification : B6₁₆ = 11 × 16 + 6 = 182 et 10110110₂ = 128 + 32 + 16 + 4 + 2 = 182. Pour passer du décimal à l'hexadécimal, on peut aussi diviser par 16 : 182 = 16 × 11 + 6, donc B6." },
+      { "type": "tableau", "title": "Les 16 premiers entiers", "columns": ["Décimal", "Binaire (4 bits)", "Hexadécimal"], "rows": [
+        ["0", "0000", "0"], ["1", "0001", "1"], ["2", "0010", "2"], ["3", "0011", "3"],
+        ["4", "0100", "4"], ["5", "0101", "5"], ["6", "0110", "6"], ["7", "0111", "7"],
+        ["8", "1000", "8"], ["9", "1001", "9"], ["10", "1010", "A"], ["11", "1011", "B"],
+        ["12", "1100", "C"], ["13", "1101", "D"], ["14", "1110", "E"], ["15", "1111", "F"]
+      ] },
+      { "type": "partie", "title": "Taille des entiers et calculs", "subtitle": "Combien de bits ?" },
+      { "type": "propriete", "label": "Propriété", "title": "Nombre de bits nécessaires", "text": "Un entier N ≥ 1 s'écrit avec **n bits** lorsque 2ⁿ⁻¹ ≤ N < 2ⁿ. La somme de deux entiers de n bits tient sur **n + 1 bits** au plus ; le produit d'un entier de n bits par un entier de m bits tient sur **n + m bits** au plus.", "example": "2⁹ = 512 ≤ 1 000 < 1 024 = 2¹⁰ : 1 000 s'écrit avec 10 bits. 255 + 255 = 510 tient sur 9 bits ; 255 × 255 = 65 025 tient sur 16 bits." },
+      { "type": "tableau", "title": "Tailles courantes des entiers", "columns": ["Taille", "Nombre de valeurs", "Entiers naturels écrits"], "rows": [
+        ["8 bits (1 octet)", "2⁸ = 256", "0 à 255"],
+        ["16 bits", "2¹⁶ = 65 536", "0 à 65 535"],
+        ["32 bits", "2³² ≈ 4,3 milliards", "0 à 4 294 967 295"],
+        ["64 bits", "2⁶⁴ ≈ 1,8 × 10¹⁹", "0 à 2⁶⁴ − 1"]
+      ] },
+      { "type": "exemple", "title": "Addition binaire posée", "statement": "Calculer 1011₂ + 0110₂ et vérifier en décimal.", "solution": "On additionne de droite à gauche avec les règles 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 10 (j'écris 0, je retiens 1) et 1 + 1 + 1 = 11 (j'écris 1, je retiens 1). Rang 1 : 1 + 0 = 1. Rang 2 : 1 + 1 = 10, j'écris 0 et je retiens 1. Rang 3 : 0 + 1 + 1 = 10, j'écris 0 et je retiens 1. Rang 4 : 1 + 0 + 1 = 10, j'écris 0 et je retiens 1. La retenue donne un cinquième bit : 1011₂ + 0110₂ = 10001₂. Vérification : 11 + 6 = 17 = 16 + 1. Le résultat a besoin de 5 bits alors que les deux nombres en avaient 4." },
+      { "type": "code", "title": "Conversions en Python", "language": "python", "code": "def binaire_vers_decimal(s):\n    \"\"\"s est une chaîne de 0 et de 1, par exemple '101101'.\"\"\"\n    n = 0\n    for chiffre in s:\n        n = n * 2 + int(chiffre)\n    return n\n\ndef decimal_vers_binaire(n):\n    \"\"\"n est un entier positif ou nul.\"\"\"\n    if n == 0:\n        return \"0\"\n    s = \"\"\n    while n > 0:\n        s = str(n % 2) + s   # le reste se place à gauche\n        n = n // 2           # quotient entier\n    return s\n\nprint(binaire_vers_decimal(\"101101\"))  # 45\nprint(decimal_vers_binaire(45))        # 101101\nprint(bin(45), hex(182))               # 0b101101 0xb6\nprint(int(\"101101\", 2), int(\"B6\", 16)) # 45 182", "explanation": "binaire_vers_decimal lit les bits de gauche à droite : à chaque bit, on multiplie par 2 ce qu'on a déjà et on ajoute le bit (méthode de Horner). decimal_vers_binaire applique les divisions successives : n % 2 est le reste, n // 2 le quotient ; chaque nouveau reste est ajouté à gauche, ce qui revient à lire les restes de bas en haut. Les fonctions intégrées bin et hex renvoient des chaînes avec un préfixe ; int(chaîne, base) fait la conversion inverse." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Dans les divisions successives, on lit les restes **à l'envers** (du dernier au premier).",
+        "Pour passer en hexadécimal, on fait les paquets de 4 bits **à partir de la droite**, pas de la gauche.",
+        "Le rang le plus à droite vaut **2⁰ = 1**, pas 2.",
+        "`bin()` et `hex()` renvoient des **chaînes de caractères** (avec `0b` ou `0x` devant), pas des nombres.",
+        "En Python, les entiers n'ont pas de taille maximale (ils grandissent selon les besoins) ; dans beaucoup d'autres langages, ils ont une taille fixe (32 ou 64 bits)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Convertir 1100100₂ et 2A₁₆ en décimal.", "answer": "1100100₂ = 64 + 32 + 4 = 100. 2A₁₆ = 2 × 16 + 10 = 42." },
+        { "question": "Convertir 2026 en binaire puis en hexadécimal.", "answer": "2026 = 1024 + 512 + 256 + 128 + 64 + 32 + 8 + 2, donc 2026 = 11111101010₂. Paquets de 4 bits à partir de la droite : 111 | 1110 | 1010 → 7 | E | A, donc 2026 = 7EA₁₆. Vérification : 7 × 256 + 14 × 16 + 10 = 1 792 + 224 + 10 = 2 026." },
+        { "question": "Convertir C4₁₆ en binaire puis en décimal.", "answer": "C = 1100 et 4 = 0100, donc C4₁₆ = 11000100₂ = 128 + 64 + 4 = 196. Vérification : 12 × 16 + 4 = 196." },
+        { "question": "Combien de bits faut-il pour écrire 1 000 ? Et pour écrire le produit de deux entiers de 8 bits ?", "answer": "2⁹ = 512 ≤ 1 000 < 2¹⁰ = 1 024, donc 10 bits. Le produit de deux entiers de 8 bits tient sur au plus 16 bits (le plus grand est 255 × 255 = 65 025 < 65 536 = 2¹⁶)." },
+        { "question": "Quel est le plus grand entier qu'on peut écrire sur 2 octets ? Donner son écriture hexadécimale.", "answer": "2 octets = 16 bits : le plus grand est 2¹⁶ − 1 = 65 535, soit 16 bits à 1, c'est-à-dire FFFF₁₆." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que vaut 1101₂ en décimal ?", "choix": ["11", "13", "14", "1101"], "reponse": 1, "explication": "8 + 4 + 1 = 13." },
+    { "question": "Combien de valeurs différentes peut prendre un octet ?", "choix": ["8", "128", "255", "256"], "reponse": 3, "explication": "8 bits donnent 2⁸ = 256 valeurs, de 0 à 255." },
+    { "question": "Que vaut FF₁₆ en décimal ?", "choix": ["255", "256", "1515", "150"], "reponse": 0, "explication": "15 × 16 + 15 = 255." },
+    { "question": "Quelle est l'écriture hexadécimale de 10110110₂ ?", "choix": ["5B", "B6", "AE", "186"], "reponse": 1, "explication": "1011 = B et 0110 = 6, en découpant à partir de la droite." },
+    { "question": "Que renvoie `int('110', 2)` en Python ?", "choix": ["110", "'6'", "6", "3"], "reponse": 2, "explication": "La chaîne '110' lue en base 2 vaut 4 + 2 = 6, et int renvoie un entier." },
+    { "question": "Combien de bits faut-il au minimum pour écrire 300 ?", "choix": ["8", "10", "3", "9"], "reponse": 3, "explication": "2⁸ = 256 ≤ 300 < 512 = 2⁹ : il faut 9 bits." },
+    { "question": "Dans les divisions successives par 2, comment lit-on les restes ?", "choix": ["Du dernier au premier", "Du premier au dernier", "Dans n'importe quel ordre", "On lit les quotients"], "reponse": 0, "explication": "Le premier reste est le bit de poids faible : il s'écrit à droite." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Fonctions natives bin, hex et int (documentation Python)", "url": "https://docs.python.org/fr/3/library/functions.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

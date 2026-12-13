@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "id": "physique-chimie/mouvement-et-deuxieme-loi-de-newton",
+  "titre": "Mouvement d'un système : variation de vitesse et forces",
+  "theme": "Mouvement et interactions",
+  "resume": "Vecteur vitesse et vecteur variation de vitesse, relation approchée entre la variation de vitesse et la somme des forces (forme approchée de la deuxième loi de Newton), rôle de la masse, exploitation d'une chronophotographie et programme Python.",
+  "dureeMin": 50,
+  "motsCles": ["deuxième loi de Newton", "vecteur vitesse", "variation de vitesse", "somme des forces", "chronophotographie", "point matériel", "principe d'inertie", "référentiel", "chute libre", "masse"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "On modélise le système par un **point matériel** et on étudie son mouvement dans un **référentiel** (souvent terrestre).",
+          "Le **vecteur variation de vitesse** entre deux instants voisins est Δv⃗ = v⃗(t + Δt) − v⃗(t).",
+          "**Relation approchée** (forme de la deuxième loi de Newton vue en 1re) : **ΣF⃗ ≈ m × Δv⃗ / Δt**, d'autant plus exacte que Δt est petit.",
+          "Conséquences : Δv⃗ a la **même direction et le même sens** que la somme des forces ΣF⃗ ; si ΣF⃗ = 0⃗, la vitesse ne change pas (**principe d'inertie**).",
+          "**Rôle de la masse** : pour une même force pendant la même durée, plus la masse est grande, plus la variation de vitesse est petite."
+        ]
+      },
+      { "type": "partie", "title": "Décrire le mouvement", "subtitle": "Rappels de 2de et vecteur variation de vitesse" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Référentiel", "definition": "Objet de référence par rapport auquel on décrit le mouvement, muni d'un repère et d'une horloge. Le référentiel terrestre convient pour les mouvements courants." },
+          { "term": "Point matériel", "definition": "Modèle d'un système réduit à un point qui porte toute sa masse, quand on ne s'intéresse pas à sa rotation ou à sa forme." },
+          { "term": "Vecteur vitesse", "definition": "Vecteur tangent à la trajectoire, dans le sens du mouvement, de valeur la vitesse (m·s⁻¹). Sur une chronophotographie : v⃗ᵢ ≈ MᵢMᵢ₊₁⃗ / Δt." },
+          { "term": "Vecteur variation de vitesse", "definition": "Δv⃗ᵢ = v⃗ᵢ₊₁ − v⃗ᵢ. Il est nul seulement si la vitesse garde même valeur, même direction et même sens (mouvement rectiligne uniforme)." },
+          { "term": "Somme des forces ΣF⃗", "definition": "Somme vectorielle de toutes les forces exercées sur le système (poids, réaction d'un support, frottements, tension d'un fil, poussée…)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Construire un vecteur variation de vitesse sur une chronophotographie",
+        "steps": [
+          "Je calcule les vitesses aux points Mᵢ et Mᵢ₊₁ : vᵢ = MᵢMᵢ₊₁ / Δt et vᵢ₊₁ = Mᵢ₊₁Mᵢ₊₂ / Δt, en tenant compte de l'échelle du document.",
+          "Je trace v⃗ᵢ et v⃗ᵢ₊₁ avec une échelle de vitesse, chacun tangent à la trajectoire.",
+          "Je reporte les deux vecteurs à partir d'un même point (par exemple Mᵢ).",
+          "Je trace Δv⃗ᵢ de l'extrémité de v⃗ᵢ vers l'extrémité de v⃗ᵢ₊₁ (car v⃗ᵢ + Δv⃗ᵢ = v⃗ᵢ₊₁).",
+          "Je mesure sa longueur et je la convertis en m·s⁻¹ avec l'échelle des vitesses."
+        ],
+        "example": "Pour une balle en chute libre filmée avec Δt = 0,040 s, on trouve à chaque point un vecteur Δv⃗ vertical, vers le bas, de valeur environ 0,39 m·s⁻¹. On vérifie : Δv / Δt ≈ 0,39 / 0,040 ≈ 9,8 m·s⁻², c'est la valeur de g."
+      },
+      { "type": "partie", "title": "Le lien entre forces et variation de vitesse", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Relation approchée entre forces et variation de vitesse",
+        "text": "Pour un système de masse m, modélisé par un point matériel et étudié dans un référentiel galiléen (le référentiel terrestre l'est en bonne approximation), entre deux instants voisins séparés de Δt : ΣF⃗ ≈ m × Δv⃗ / Δt.",
+        "example": "Une voiture de 1 200 kg passe de 72 km·h⁻¹ (20 m·s⁻¹) à l'arrêt en 4,0 s sur une route rectiligne. En supposant la force constante : ΣF ≈ 1 200 × 20 / 4,0 = 6,0 × 10³ N, opposée au mouvement."
+      },
+      {
+        "type": "formules",
+        "title": "Formules et unités",
+        "items": [
+          { "formula": "ΣF⃗ ≈ m × Δv⃗ / Δt", "legend": "ΣF⃗ en N ; m en kg ; Δv⃗ en m·s⁻¹ ; Δt en s." },
+          { "formula": "Δv⃗ ≈ (ΣF⃗ / m) × Δt", "legend": "Pour prévoir la variation de vitesse quand on connaît les forces." },
+          { "formula": "Δv⃗ = g⃗ × Δt", "legend": "Chute libre (seul le poids P⃗ = m × g⃗ agit) : la variation de vitesse est verticale, vers le bas, de valeur g × Δt, quelle que soit la masse." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Lire le mouvement à partir des forces",
+        "columns": ["Forces", "Variation de vitesse", "Mouvement"],
+        "rows": [
+          ["ΣF⃗ = 0⃗ (forces qui se compensent)", "Δv⃗ = 0⃗", "rectiligne uniforme (ou repos)"],
+          ["ΣF⃗ dans le sens du mouvement", "Δv⃗ dans le sens de v⃗", "accéléré"],
+          ["ΣF⃗ opposée au mouvement", "Δv⃗ opposé à v⃗", "ralenti (freinage)"],
+          ["ΣF⃗ perpendiculaire à v⃗", "Δv⃗ perpendiculaire à v⃗, vers l'intérieur de la courbe", "la direction change, pas la valeur de la vitesse (virage, mouvement circulaire uniforme)"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Estimer une force à partir du mouvement",
+        "steps": [
+          "Je définis le système et le référentiel.",
+          "Je détermine Δv⃗ entre deux instants voisins (valeur, direction, sens).",
+          "J'applique ΣF⃗ ≈ m × Δv⃗ / Δt : la somme des forces a la direction et le sens de Δv⃗, et pour valeur m × Δv / Δt.",
+          "Je compare éventuellement aux forces connues (poids…) pour en déduire une force inconnue (frottements, poussée)."
+        ],
+        "example": "Un ballon de football de 0,43 kg, immobile, part à 25 m·s⁻¹ après un contact de 8,0 ms avec le pied. Force moyenne exercée : F ≈ 0,43 × 25 / 0,0080 ≈ 1,3 × 10³ N, dans la direction du tir (le poids, environ 4 N, est négligeable devant cette force)."
+      },
+      {
+        "type": "code",
+        "title": "Capacité numérique : estimer la somme des forces à partir de positions mesurées",
+        "language": "python",
+        "code": "# Positions relevées sur une chronophotographie (en m), toutes les 0,040 s\ndt = 0.040\nx = [0.000, 0.120, 0.240, 0.360, 0.480, 0.600]\ny = [0.000, 0.152, 0.289, 0.409, 0.514, 0.604]\nm = 0.058                       # masse de la balle (kg)\n\n# Vitesses : v_i = (M_i M_i+1) / dt\nvx = [(x[i+1] - x[i]) / dt for i in range(len(x) - 1)]\nvy = [(y[i+1] - y[i]) / dt for i in range(len(y) - 1)]\n\n# Variations de vitesse et force estimée : F = m * dv / dt\nfor i in range(len(vx) - 1):\n    dvx = vx[i+1] - vx[i]\n    dvy = vy[i+1] - vy[i]\n    print(\"point\", i, \": Fx =\", round(m * dvx / dt, 2), \"N ; Fy =\", round(m * dvy / dt, 2), \"N\")",
+        "explanation": "Le programme calcule les coordonnées des vitesses, puis celles des variations de vitesse, et enfin m × Δv⃗ / Δt. Il affiche Fx = 0.0 N et Fy entre −0,62 et −0,54 N selon les points. Le poids de la balle vaut m × g = 0,058 × 9,81 ≈ 0,57 N, vertical vers le bas : la relation approchée est vérifiée, aux erreurs de pointage près (positions arrondies au millimètre). Les frottements de l'air sont donc négligeables ici."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "La somme des forces n'a **pas** le sens de la vitesse, mais celui de la **variation** de vitesse : une balle lancée vers le haut monte alors que la seule force (le poids) est vers le bas.",
+          "Si la vitesse change de **direction** sans changer de valeur (virage), Δv⃗ n'est pas nul : il y a forcément une force.",
+          "La relation est **approchée** : elle est d'autant meilleure que Δt est petit devant la durée du mouvement.",
+          "Convertis les vitesses en **m·s⁻¹** (divise les km·h⁻¹ par 3,6) et les durées en **s**.",
+          "Δv⃗ est une **différence de vecteurs** : on ne peut pas simplement soustraire les valeurs si la direction change."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Une bille de 50 g est en chute libre. Calculer la variation de vitesse pendant Δt = 0,10 s. Dépend-elle de la masse ?", "answer": "Seul le poids agit : m × Δv / Δt = m × g, donc Δv = g × Δt = 9,81 × 0,10 ≈ 0,98 m·s⁻¹, vers le bas. La masse se simplifie : tous les corps en chute libre ont la même variation de vitesse." },
+          { "question": "Un skieur de 80 kg descend une piste en ligne droite à vitesse constante. Que vaut la somme des forces qui s'exercent sur lui ?", "answer": "Sa vitesse est constante en valeur, en direction et en sens : Δv⃗ = 0⃗, donc ΣF⃗ = 0⃗. Le poids, la réaction de la piste et les frottements (neige et air) se compensent." },
+          { "question": "Un chariot de 2,0 kg roulant à 1,5 m·s⁻¹ est poussé dans le sens du mouvement par une force constante de 4,0 N pendant 0,50 s (frottements négligeables). Estimer sa vitesse finale.", "answer": "Δv = F × Δt / m = 4,0 × 0,50 / 2,0 = 1,0 m·s⁻¹, dans le sens du mouvement. Vitesse finale : 1,5 + 1,0 = 2,5 m·s⁻¹." },
+          { "question": "On exerce la même force pendant la même durée sur un chariot vide (2,0 kg) et sur un chariot chargé (6,0 kg), initialement immobiles. Comparer leurs variations de vitesse.", "answer": "Δv = F × Δt / m. Le chariot chargé a une masse 3 fois plus grande : sa variation de vitesse est 3 fois plus petite. C'est le rôle de la masse, qui mesure l'inertie du système." },
+          { "question": "La Lune décrit autour de la Terre un mouvement presque circulaire et uniforme. Quelle est la direction de Δv⃗ ? Quelle force en est responsable ?", "answer": "La valeur de la vitesse est constante mais sa direction tourne : Δv⃗ est dirigé vers le centre de la trajectoire, c'est-à-dire vers la Terre. La force responsable est l'attraction gravitationnelle exercée par la Terre, elle aussi dirigée vers le centre de la Terre." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Selon la relation approchée ΣF⃗ ≈ m × Δv⃗ / Δt, le vecteur Δv⃗ a :", "choix": ["le sens de la vitesse", "le sens opposé au poids", "la direction et le sens de ΣF⃗", "toujours une direction verticale"], "reponse": 2, "explication": "m et Δt sont positifs : Δv⃗ est colinéaire à ΣF⃗ et de même sens." },
+    { "question": "Si les forces exercées sur un système se compensent :", "choix": ["il est forcément immobile", "il est immobile ou en mouvement rectiligne uniforme", "il ralentit", "il tourne"], "reponse": 1, "explication": "C'est le principe d'inertie : Δv⃗ = 0⃗." },
+    { "question": "Une force de 10 N agit pendant 2,0 s sur un objet de 5,0 kg. La variation de la valeur de sa vitesse est :", "choix": ["25 m·s⁻¹", "1,0 m·s⁻¹", "100 m·s⁻¹", "4,0 m·s⁻¹"], "reponse": 3, "explication": "Δv = F × Δt / m = 10 × 2,0 / 5,0 = 4,0 m·s⁻¹ (force dans la direction du mouvement)." },
+    { "question": "Une voiture prend un virage à vitesse constante (en valeur). La somme des forces qui s'exercent sur elle :", "choix": ["est nulle", "est dirigée vers l'intérieur du virage", "est dans le sens du mouvement", "est dirigée vers l'extérieur du virage"], "reponse": 1, "explication": "La direction de la vitesse change : Δv⃗ et donc ΣF⃗ sont orientés vers l'intérieur de la courbe." },
+    { "question": "Pour une même force appliquée pendant la même durée, un objet deux fois plus lourd (en masse) a une variation de vitesse :", "choix": ["deux fois plus petite", "deux fois plus grande", "identique", "quatre fois plus petite"], "reponse": 0, "explication": "Δv = F × Δt / m : Δv est inversement proportionnelle à m." },
+    { "question": "Une balle lancée vers le haut monte encore. Sans frottements, la somme des forces est :", "choix": ["dirigée vers le haut", "nulle", "verticale vers le bas", "horizontale"], "reponse": 2, "explication": "Seul le poids agit, vers le bas : la balle ralentit pendant la montée." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Lois du mouvement de Newton (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

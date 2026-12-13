@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-modaux",
+  "titre": "Grammaire : les auxiliaires de modalité (can, must, should, may…)",
+  "theme": "Grammaire",
+  "resume": "Exprimer la capacité, la permission, l'obligation, le conseil et la probabilité avec les modaux et leurs équivalents (be able to, have to, be allowed to), au présent et au passé (must have, should have) : règles, exemples, pièges et exercices.",
+  "dureeMin": 40,
+  "motsCles": ["modaux", "auxiliaires de modalité", "can", "could", "must", "have to", "should", "ought to", "may", "might", "be able to", "be allowed to", "should have", "probabilité", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **modal** (can, could, may, might, must, shall, should, will, would, ought to) est suivi de la **base verbale**, ne prend **jamais de -s** et forme seul sa négation et sa question : She can't swim. Must we go?",
+          "Les modaux n'ont ni infinitif, ni participe, ni futur : on utilise alors des **équivalents** : be able to, have to, be allowed to (I will be able to come).",
+          "Deux grands usages : **ce qu'on peut, doit ou a le droit de faire** (capacité, obligation, permission, conseil) et **le degré de certitude** (it must be / may be / can't be true).",
+          "Modal + **have + participe passé** parle du **passé** : He must have missed the bus (déduction), You should have told me (reproche)."
+        ]
+      },
+      { "type": "partie", "title": "Capacité, permission, obligation, conseil", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Les valeurs principales",
+        "columns": ["Valeur", "Modaux et équivalents", "Exemples"],
+        "rows": [
+          ["Capacité", "can, could (passé), be able to", "She can speak three languages. / He couldn't swim when he was five. / One day, we will be able to travel to Mars."],
+          ["Réussite ponctuelle au passé", "was able to, managed to (pas could)", "Despite the storm, they managed to reach the shore."],
+          ["Permission", "can, could (poli), may (soutenu), be allowed to", "Can I borrow your pen? / May I come in? / Visitors are allowed to take photos."],
+          ["Interdiction", "mustn't, can't, not be allowed to, be forbidden to", "You mustn't smoke here. / We weren't allowed to use our phones."],
+          ["Obligation", "must (imposée par celui qui parle), have to (extérieure : règle, loi), need to", "I must finish this tonight. / In the UK, you have to drive on the left."],
+          ["Absence d'obligation", "don't have to, needn't, don't need to", "You don't have to come if you're tired."],
+          ["Conseil, devoir moral", "should, ought to, had better (+ menace implicite)", "You should apologise. / Rich countries ought to help. / You'd better hurry or you'll miss the train."],
+          ["Proposition, suggestion", "shall (questions avec I / we), could", "Shall we start? / We could meet at the library."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "mustn't ou don't have to ?",
+        "text": "**Mustn't** exprime une **interdiction** : il ne faut pas. **Don't have to** (ou needn't) exprime une **absence d'obligation** : ce n'est pas la peine, tu n'es pas obligé. Les deux ne sont jamais interchangeables.",
+        "example": "You mustn't tell anyone. (c'est interdit)\nYou don't have to tell anyone. (tu n'es pas obligé, fais comme tu veux)"
+      },
+      { "type": "partie", "title": "Probabilité et déduction", "subtitle": "Le degré de certitude" },
+      {
+        "type": "tableau",
+        "title": "Du certain à l'impossible",
+        "columns": ["Degré", "Présent", "Passé (modal + have + participe passé)"],
+        "rows": [
+          ["Quasi certain (oui)", "It must be true.", "It must have been true."],
+          ["Probable", "He should / ought to be home by now.", "He should have arrived by now."],
+          ["Possible", "It may / might / could be true.", "It may / might / could have been true."],
+          ["Quasi impossible (non)", "It can't / couldn't be true.", "It can't / couldn't have been true."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Reproche, regret et occasion manquée",
+        "text": "**Should have / ought to have + participe passé** : reproche ou regret, ce qui aurait dû se passer et ne s'est pas passé. **Shouldn't have + participe passé** : ce qui n'aurait pas dû se passer. **Could have + participe passé** : une possibilité qui ne s'est pas réalisée.",
+        "example": "The government should have listened to the residents. (il ne l'a pas fait)\nI shouldn't have said that. (je l'ai dit, je le regrette)\nYou could have been killed! (ça ne s'est pas produit)"
+      },
+      {
+        "type": "methode",
+        "title": "Traduire « pouvoir » et « devoir »",
+        "steps": [
+          "Je cherche le **sens** du verbe français : capacité, permission, possibilité, obligation, conseil, probabilité ?",
+          "« Pouvoir » = **can / be able to** (capacité), **can / may / be allowed to** (permission), **may / might / could** (possibilité).",
+          "« Devoir » = **must / have to** (obligation), **should / ought to** (conseil, « devrait »), **must** (déduction : « il doit être malade »), **be supposed to** (« je suis censé »).",
+          "Au passé, je vérifie s'il faut un **équivalent** (had to, was able to, was allowed to) ou un **modal + have + participe passé** (« il a dû se tromper » = he must have made a mistake)."
+        ],
+        "example": "« Il a dû partir tôt. » Obligation (il a été obligé) → He had to leave early. Déduction (il est sans doute parti) → He must have left early. Le contexte décide."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Pas de **to** après un modal (sauf ought to) : *I must to go* est faux → I must go.",
+          "Pas de **-s** : *She cans* / *He musts* sont faux.",
+          "Pas deux modaux à la suite : *I will can* est faux → I will be able to.",
+          "**Must** n'a pas de passé : « j'ai dû » (obligation) = **I had to**.",
+          "**Could** pour une réussite précise au passé est fautif à l'affirmatif : *They could escape* → They managed to escape / were able to escape."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Complète avec mustn't ou don't have to : a) You … park here, it's reserved for ambulances. b) It's Sunday, you … get up early. c) Students … cheat during exams. d) We … wear a uniform at my school, but many do.", "answer": "a) mustn't (interdiction) ; b) don't have to (pas obligé) ; c) mustn't ; d) don't have to." },
+          { "question": "Réécris avec un modal de déduction : a) I'm sure he is tired. b) Perhaps she has forgotten. c) I'm sure they didn't see us.", "answer": "a) He must be tired. b) She may (might) have forgotten. c) They can't (couldn't) have seen us." },
+          { "question": "Traduis : « Tu aurais dû me prévenir. Je n'ai pas pu venir parce que j'ai dû travailler. »", "answer": "You should have warned me (ou told me). I couldn't come (ou wasn't able to come) because I had to work." },
+          { "question": "Corrige : « In the future, people will can live on Mars but they must to respect the rules. »", "answer": "In the future, people will be able to live on Mars, but they will have to respect the rules. (Pas de will can ; pas de to après must ; obligation future : will have to.)" },
+          { "question": "Donne trois conseils en anglais à un élève qui prépare un oral, avec trois structures différentes.", "answer": "Exemple : You should prepare key words rather than full sentences. You ought to speak slowly and clearly. You'd better revise the main references of each axis, or you might panic on the day." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle phrase est correcte ?", "choix": ["She can to drive.", "She cans drive.", "She can drive.", "She can drives."], "reponse": 2, "explication": "Modal + base verbale, sans to et sans -s." },
+    { "question": "« Tu n'es pas obligé de venir » se dit :", "choix": ["You mustn't come.", "You don't have to come.", "You can't come.", "You shouldn't come."], "reponse": 1, "explication": "Absence d'obligation : don't have to (ou needn't). Mustn't = interdiction." },
+    { "question": "« Il a dû se tromper » (déduction) se dit :", "choix": ["He must have made a mistake.", "He had to make a mistake.", "He must make a mistake.", "He should make a mistake."], "reponse": 0, "explication": "Déduction sur le passé : must have + participe passé." },
+    { "question": "Complète : « Next year, I … drive. »", "choix": ["will can", "can will", "could", "will be able to"], "reponse": 3, "explication": "Can n'a pas de futur : will be able to." },
+    { "question": "« You should have told me » exprime :", "choix": ["Une obligation présente", "Une capacité", "Un reproche sur le passé", "Une permission"], "reponse": 2, "explication": "Should have + participe passé : ce qui aurait dû être fait et ne l'a pas été." },
+    { "question": "Quel modal exprime une possibilité faible ?", "choix": ["must", "might", "can't", "have to"], "reponse": 1, "explication": "Might = il se pourrait que ; must = quasi certain ; can't = quasi impossible." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : modals, permission and obligation", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation" },
+    { "titre": "British Council LearnEnglish : modals, deductions about the past", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

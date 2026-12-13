@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "id": "maths-techno/probabilites-conditionnelles-et-independance",
+  "titre": "Probabilités conditionnelles et indépendance",
+  "theme": "Statistiques et probabilités",
+  "resume": "Calculer une probabilité conditionnelle à partir d'un tableau croisé ou d'un arbre pondéré, utiliser la formule des probabilités totales et justifier que deux événements sont indépendants ou non.",
+  "dureeMin": 50,
+  "motsCles": [
+    "probabilités",
+    "probabilité conditionnelle",
+    "arbre pondéré",
+    "tableau croisé",
+    "indépendance",
+    "probabilités totales",
+    "faux positifs",
+    "test de dépistage",
+    "intersection"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une loi de probabilité est une **hypothèse de modèle** : elle vient de l'équiprobabilité ou de fréquences observées sur un grand nombre d'expériences (loi des grands nombres).",
+          "Si P(A) ≠ 0, la **probabilité de B sachant A** est P_A(B) = P(A ∩ B) / P(A).",
+          "Dans un arbre pondéré : on **multiplie** le long d'un chemin, on **additionne** les chemins qui mènent au même événement.",
+          "**Probabilités totales** : P(B) = P(A ∩ B) + P(Ā ∩ B) = P(A) × P_A(B) + P(Ā) × P_Ā(B).",
+          "A et B (de probabilités non nulles) sont **indépendants** si P_A(B) = P(B), ce qui équivaut à **P(A ∩ B) = P(A) × P(B)**."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          {
+            "term": "Probabilité conditionnelle P_A(B)",
+            "definition": "Probabilité que B soit réalisé sachant que A l'est : on ne regarde plus que les issues de A."
+          },
+          {
+            "term": "Arbre pondéré",
+            "definition": "Schéma où chaque branche porte une probabilité ; au deuxième niveau, ce sont des probabilités conditionnelles."
+          },
+          {
+            "term": "Partition",
+            "definition": "A et Ā découpent l'univers en deux morceaux disjoints qui le recouvrent : c'est ce qui permet la formule des probabilités totales."
+          },
+          {
+            "term": "Événements indépendants",
+            "definition": "Savoir que A est réalisé ne change pas la probabilité de B."
+          },
+          {
+            "term": "Faux positif, faux négatif",
+            "definition": "Test positif chez une personne non malade ; test négatif chez une personne malade."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Probabilité conditionnelle",
+        "subtitle": "Tableau croisé ou arbre"
+      },
+      {
+        "type": "propriete",
+        "label": "Définition",
+        "title": "Probabilité de B sachant A",
+        "text": "Si P(A) ≠ 0 : P_A(B) = P(A ∩ B) / P(A). On en déduit la formule du produit : P(A ∩ B) = P(A) × P_A(B). Lorsqu'on choisit un individu au hasard dans une population, P_A(B) = Card(A ∩ B) / Card(A) : c'est la fréquence conditionnelle de B dans A.",
+        "example": "Sur 200 élèves, 110 filles dont 70 demi-pensionnaires. On choisit un élève au hasard. P_F(D) = 70/110 = 7/11 ≈ 0,64 et P(F ∩ D) = 70/200 = 0,35."
+      },
+      {
+        "type": "propriete",
+        "label": "Règles",
+        "title": "Arbre pondéré et probabilités totales",
+        "text": "La somme des probabilités des branches issues d'un même nœud vaut 1. La probabilité d'un chemin est le produit des probabilités de ses branches. Si A et Ā forment une partition de l'univers : P(B) = P(A) × P_A(B) + P(Ā) × P_Ā(B).",
+        "example": "P(A) = 0,4, P_A(B) = 0,3, P_Ā(B) = 0,6 : P(B) = 0,4 × 0,3 + 0,6 × 0,6 = 0,12 + 0,36 = 0,48."
+      },
+      {
+        "type": "exemple",
+        "title": "Test de dépistage : le piège des faux positifs",
+        "statement": "Une maladie touche 2 % d'une population. Un test est positif chez 95 % des malades et chez 10 % des personnes non malades. On choisit une personne au hasard. M : « malade » ; T : « test positif ». Calculer P(T), puis la probabilité qu'une personne testée positive soit malade.",
+        "solution": "Arbre : P(M) = 0,02 ; P_M(T) = 0,95 ; P(M̄) = 0,98 ; P_M̄(T) = 0,10. Probabilités totales : P(T) = 0,02 × 0,95 + 0,98 × 0,10 = 0,019 + 0,098 = **0,117**. Ensuite P_T(M) = P(M ∩ T) / P(T) = 0,019 / 0,117 ≈ **0,16**. Seulement 16 % environ des personnes positives sont malades : comme la maladie est rare, la plupart des positifs sont des faux positifs."
+      },
+      {
+        "type": "partie",
+        "title": "Indépendance",
+        "subtitle": "Quand une information ne change rien"
+      },
+      {
+        "type": "propriete",
+        "label": "Définition",
+        "title": "Deux événements indépendants",
+        "text": "Pour P(A) ≠ 0, B est indépendant de A si P_A(B) = P(B). Lorsque P(A) et P(B) sont non nulles, cela équivaut à P(A ∩ B) = P(A) × P(B), et la relation est symétrique : A est aussi indépendant de B.",
+        "example": "On lance une pièce et un dé : obtenir pile et obtenir 6 sont indépendants, donc P(pile et 6) = 1/2 × 1/6 = 1/12."
+      },
+      {
+        "type": "methode",
+        "title": "Justifier l'indépendance (ou non)",
+        "steps": [
+          "Calculer P(A), P(B) et P(A ∩ B) (ou P_A(B)).",
+          "Comparer P(A ∩ B) et P(A) × P(B) (ou P_A(B) et P(B)).",
+          "S'il y a égalité exacte, A et B sont indépendants ; sinon, ils ne le sont pas.",
+          "Si l'énoncé dit que les expériences sont indépendantes (tirages avec remise, lancers successifs), on peut **utiliser** l'indépendance pour multiplier."
+        ],
+        "example": "Sur 200 élèves, 120 filles ; 50 élèves font de la musique, dont 30 filles. P(F) = 0,6 ; P(M) = 0,25 ; P(F ∩ M) = 30/200 = 0,15 et 0,6 × 0,25 = 0,15 : F et M sont indépendants. Avec 35 filles musiciennes, on aurait 0,175 ≠ 0,15 : pas indépendants."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges classiques",
+        "items": [
+          "Ne pas confondre P_A(B), P_B(A) et P(A ∩ B) : le test de dépistage montre que P_M(T) = 0,95 mais P_T(M) ≈ 0,16.",
+          "Indépendants ne veut pas dire incompatibles : deux événements incompatibles de probabilités non nulles ne sont **jamais** indépendants (P(A ∩ B) = 0 alors que P(A) × P(B) > 0).",
+          "Pour prouver l'indépendance, il faut une **égalité exacte**, pas des valeurs « proches ».",
+          "Tirages **sans** remise : la composition de l'urne change, les tirages ne sont pas indépendants."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Dans un club, 60 % des membres sont des adultes. 30 % des adultes et 70 % des jeunes font de la compétition. On choisit un membre au hasard. Calculer la probabilité qu'il fasse de la compétition.",
+            "answer": "Probabilités totales : 0,6 × 0,3 + 0,4 × 0,7 = 0,18 + 0,28 = 0,46."
+          },
+          {
+            "question": "Suite : on choisit un membre qui fait de la compétition. Quelle est la probabilité que ce soit un adulte ?",
+            "answer": "P (adulte sachant compétition) = 0,18 / 0,46 = 18/46 = 9/23 ≈ 0,39."
+          },
+          {
+            "question": "Une urne contient 3 boules rouges et 2 vertes. On tire deux boules successivement sans remise. Calculer la probabilité d'obtenir deux rouges.",
+            "answer": "Premier tirage : P(R₁) = 3/5. Il reste 2 rouges sur 4 : P_R₁(R₂) = 2/4. P(R₁ ∩ R₂) = 3/5 × 2/4 = 6/20 = 3/10."
+          },
+          {
+            "question": "Même urne, mais avec remise. Les deux tirages sont-ils indépendants ? Calculer la probabilité de deux rouges.",
+            "answer": "Avec remise, l'urne est identique avant chaque tirage : les tirages sont indépendants. P = 3/5 × 3/5 = 9/25 = 0,36."
+          },
+          {
+            "question": "On donne P(A) = 0,5, P(B) = 0,4 et P(A ∩ B) = 0,2. A et B sont-ils indépendants ? Calculer P_A(B).",
+            "answer": "P(A) × P(B) = 0,5 × 0,4 = 0,2 = P(A ∩ B) : ils sont indépendants. P_A(B) = 0,2 / 0,5 = 0,4 = P(B), ce qui confirme."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Si P(A) = 0,5 et P(A ∩ B) = 0,1, alors P_A(B) vaut :",
+      "choix": [
+        "0,05",
+        "0,2",
+        "0,6",
+        "0,4"
+      ],
+      "reponse": 1,
+      "explication": "P_A(B) = 0,1 / 0,5 = 0,2."
+    },
+    {
+      "question": "Dans un arbre, P(A) = 0,3 et P_A(B) = 0,5. P(A ∩ B) vaut :",
+      "choix": [
+        "0,8",
+        "0,6",
+        "0,15",
+        "0,2"
+      ],
+      "reponse": 2,
+      "explication": "Produit le long du chemin : 0,3 × 0,5 = 0,15."
+    },
+    {
+      "question": "A et B sont indépendants, P(A) = 0,2 et P(B) = 0,5. P(A ∩ B) vaut :",
+      "choix": [
+        "0,7",
+        "0,3",
+        "0,4",
+        "0,1"
+      ],
+      "reponse": 3,
+      "explication": "Indépendance : P(A ∩ B) = 0,2 × 0,5 = 0,1."
+    },
+    {
+      "question": "P(A) = 0,4 ; P_A(B) = 0,5 ; P_Ā(B) = 0,25. P(B) vaut :",
+      "choix": [
+        "0,35",
+        "0,75",
+        "0,2",
+        "0,15"
+      ],
+      "reponse": 0,
+      "explication": "0,4 × 0,5 + 0,6 × 0,25 = 0,2 + 0,15 = 0,35."
+    },
+    {
+      "question": "Deux événements incompatibles de probabilités non nulles sont :",
+      "choix": [
+        "toujours indépendants",
+        "jamais indépendants",
+        "indépendants une fois sur deux",
+        "contraires"
+      ],
+      "reponse": 1,
+      "explication": "P(A ∩ B) = 0 alors que P(A) × P(B) > 0."
+    },
+    {
+      "question": "Un test est positif chez 99 % des malades. Cela signifie :",
+      "choix": [
+        "P_M(T) = 0,99",
+        "P_T(M) = 0,99",
+        "P(M ∩ T) = 0,99",
+        "P(T) = 0,99"
+      ],
+      "reponse": 0,
+      "explication": "« Chez les malades » : on se place sachant M."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

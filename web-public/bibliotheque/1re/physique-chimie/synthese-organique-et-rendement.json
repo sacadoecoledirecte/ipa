@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "id": "physique-chimie/synthese-organique-et-rendement",
+  "titre": "Synthèse d'une espèce organique et rendement",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Les quatre étapes d'un protocole de synthèse (transformation, isolement, purification, analyse), le choix des techniques selon les propriétés physiques, le chauffage à reflux et le calcul du rendement.",
+  "dureeMin": 45,
+  "motsCles": ["synthèse organique", "chauffage à reflux", "isolement", "purification", "recristallisation", "distillation fractionnée", "chromatographie sur couche mince", "rendement", "ester", "aspirine"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un protocole de synthèse comporte quatre étapes : **transformation** des réactifs, **isolement** du produit, **purification**, **analyse** (identification et pureté).",
+          "Le **chauffage à reflux** accélère la transformation (température élevée) **sans perte de matière** : les vapeurs se condensent dans le réfrigérant et retombent dans le ballon.",
+          "Chaque technique s'appuie sur une **propriété physique** : solubilité (extraction, filtration, recristallisation), densité (décantation), température d'ébullition (distillation), température de fusion (analyse).",
+          "Le **rendement** η compare la quantité de produit obtenue à la quantité maximale possible : **η = n(obtenu) / n(max)**, avec n(max) calculé à partir du **réactif limitant**.",
+          "On a toujours η ≤ 1 (100 %) : des pertes ont lieu à chaque étape, et la transformation peut être non totale."
+        ]
+      },
+      { "type": "partie", "title": "Les étapes d'une synthèse", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Étapes, techniques et propriétés exploitées",
+        "columns": ["Étape", "Techniques courantes", "Propriété exploitée"],
+        "rows": [
+          ["Transformation", "chauffage à reflux, catalyseur, agitation", "la vitesse augmente avec la température ; le reflux évite les pertes"],
+          ["Isolement", "filtration sous vide (Büchner), extraction et décantation à l'ampoule, relargage", "solubilités différentes, densités différentes, état physique"],
+          ["Purification", "recristallisation (solide), lavage, séchage, distillation fractionnée (liquide)", "solubilité qui varie avec la température ; températures d'ébullition différentes"],
+          ["Analyse", "chromatographie sur couche mince (CCM), température de fusion (banc Kofler), température d'ébullition, spectre IR", "comparaison à une espèce de référence"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire du laboratoire",
+        "items": [
+          { "term": "Montage à reflux", "definition": "Ballon chauffé (chauffe-ballon) surmonté d'un réfrigérant à eau. L'eau froide entre par le bas du réfrigérant et sort par le haut. On ajoute de la pierre ponce pour une ébullition régulière." },
+          { "term": "Catalyseur", "definition": "Espèce qui accélère une transformation sans figurer dans l'équation de la réaction (par exemple quelques gouttes d'acide sulfurique pour une synthèse d'ester)." },
+          { "term": "Relargage", "definition": "Ajout d'eau salée : le produit organique, moins soluble dans l'eau salée que dans l'eau pure, se sépare mieux." },
+          { "term": "Séchage", "definition": "Élimination des traces d'eau d'une phase organique avec un desséchant (sulfate de magnésium anhydre), puis filtration." },
+          { "term": "Recristallisation", "definition": "Purification d'un solide : on le dissout à chaud dans un minimum de solvant où il est très soluble à chaud et peu soluble à froid ; en refroidissant, il recristallise et les impuretés restent en solution." },
+          { "term": "Distillation fractionnée", "definition": "Séparation de liquides miscibles de températures d'ébullition différentes, grâce à une colonne de Vigreux : le plus volatil sort en premier." },
+          { "term": "CCM", "definition": "Chromatographie sur couche mince : on compare les taches du produit à celles d'espèces de référence. Une seule tache, à la même hauteur que la référence, indique un produit identifié et a priori pur." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Identifier les étapes d'un protocole",
+        "steps": [
+          "Je repère où les réactifs sont mélangés et chauffés : c'est la transformation.",
+          "Je repère où le produit est séparé du milieu réactionnel (filtration, décantation, extraction) : c'est l'isolement.",
+          "Je repère les opérations qui éliminent les impuretés restantes (lavage, séchage, recristallisation, distillation) : c'est la purification.",
+          "Je repère les mesures et tests de contrôle (CCM, température de fusion ou d'ébullition, spectre IR) : c'est l'analyse.",
+          "Pour chaque choix, je cite la propriété physique utilisée (solubilité, densité, température de changement d'état)."
+        ],
+        "example": "Synthèse de l'éthanoate de 3-méthylbutyle (odeur de banane) : on chauffe à reflux de l'acide éthanoïque, du 3-méthylbutan-1-ol et quelques gouttes d'acide sulfurique (transformation, avec catalyseur). On verse dans de l'eau salée et on élimine la phase aqueuse à l'ampoule à décanter (isolement par relargage et décantation : l'ester, peu soluble dans l'eau salée et moins dense, forme la phase supérieure). On lave avec une solution d'hydrogénocarbonate de sodium pour éliminer l'acide restant, on sèche avec du sulfate de magnésium anhydre et on filtre (purification). On mesure la température d'ébullition et on trace le spectre IR (analyse)."
+      },
+      { "type": "partie", "title": "Le rendement d'une synthèse", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Rendement",
+        "items": [
+          { "formula": "η = n(obtenu) / n(max)", "legend": "n(obtenu) : quantité de produit réellement recueillie (mol) ; n(max) : quantité que l'on obtiendrait si la transformation était totale et sans perte. η est sans unité, souvent exprimé en %." },
+          { "formula": "η = m(obtenue) / m(max)", "legend": "Même rapport écrit avec les masses (m = n × M, la masse molaire se simplifie)." },
+          { "formula": "n(max) = (c / a) × n₀(réactif limitant)", "legend": "Pour a A + … → c C + …, si A est limitant : n(max) de C = c × xmax = (c / a) × n₀(A)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer le rendement d'une synthèse",
+        "steps": [
+          "Je calcule les quantités de matière initiales des réactifs (n = m/M, ou m = ρ × V puis n = m/M pour un liquide).",
+          "Je détermine le réactif limitant et xmax grâce à l'équation de la réaction.",
+          "J'en déduis la quantité, puis la masse maximale de produit : m(max) = n(max) × M(produit).",
+          "Je calcule η = m(obtenue) / m(max) et je vérifie que η ≤ 100 %."
+        ],
+        "example": "Acide éthanoïque + 3-méthylbutan-1-ol → éthanoate de 3-méthylbutyle + eau (nombres stœchiométriques égaux à 1). On utilise 20,0 mL d'acide (ρ = 1,05 g·mL⁻¹, M = 60,0 g·mol⁻¹) et 15,0 mL d'alcool (ρ = 0,81 g·mL⁻¹, M = 88,0 g·mol⁻¹). n(acide) = 20,0 × 1,05 / 60,0 = 0,350 mol ; n(alcool) = 15,0 × 0,81 / 88,0 ≈ 0,138 mol. L'alcool est limitant : n(max) = 0,138 mol d'ester (M = 130,0 g·mol⁻¹), soit m(max) ≈ 17,9 g. On recueille 11,6 g : η = 11,6 / 17,9 ≈ 0,65 = 65 %."
+      },
+      {
+        "type": "texte",
+        "title": "Chimie et environnement",
+        "text": "Améliorer une synthèse, ce n'est pas seulement augmenter le rendement. On cherche aussi à utiliser des solvants moins dangereux (l'eau quand c'est possible), à consommer moins d'énergie (catalyseurs, températures plus basses), à produire moins de déchets et à partir de matières premières renouvelables. C'est l'objectif de la chimie dite « verte », très présente dans la synthèse des médicaments."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Le rendement se calcule à partir du **réactif limitant**, pas du réactif en excès.",
+          "Un rendement **supérieur à 100 %** est impossible : il signale un produit encore humide ou impur, ou une erreur de calcul.",
+          "Ne confonds pas **reflux** (les vapeurs retombent dans le ballon, rien ne sort) et **distillation** (les vapeurs sont recueillies ailleurs).",
+          "Dans un réfrigérant, l'eau entre **par le bas** et sort par le haut, pour que le réfrigérant soit entièrement rempli.",
+          "Le catalyseur n'apparaît pas dans l'équation de réaction et n'est pas un réactif limitant."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Pourquoi chauffe-t-on à reflux plutôt que dans un bécher ouvert ?", "answer": "Le chauffage augmente la vitesse de la transformation. Avec un bécher ouvert, les espèces volatiles (réactifs, produit, solvant) s'évaporeraient : on perdrait de la matière et l'on dégagerait des vapeurs parfois dangereuses. Avec le reflux, les vapeurs se condensent dans le réfrigérant et retombent dans le ballon." },
+          { "question": "Synthèse de l'aspirine : acide salicylique (M = 138,0 g·mol⁻¹) + anhydride acétique (en excès) → aspirine (M = 180,0 g·mol⁻¹) + acide acétique. On part de 5,0 g d'acide salicylique et on obtient 4,9 g d'aspirine sèche. Calculer le rendement.", "answer": "n(acide salicylique) = 5,0 / 138,0 ≈ 3,6 × 10⁻² mol ; il est limitant (l'anhydride est en excès) et les nombres stœchiométriques valent 1. n(max) = 3,6 × 10⁻² mol, soit m(max) = 3,62 × 10⁻² × 180,0 ≈ 6,5 g. η = 4,9 / 6,5 ≈ 0,75 = 75 %." },
+          { "question": "Un autre élève trouve 7,2 g d'aspirine avec les mêmes quantités. Que penser de son résultat ?", "answer": "η = 7,2 / 6,5 ≈ 1,1, soit 110 % : c'est impossible. Son produit contient autre chose que de l'aspirine (eau non éliminée, acide acétique, impuretés). Il faut le sécher et le purifier (recristallisation) avant de le peser." },
+          { "question": "Comment vérifier que l'aspirine obtenue est pure ? (Température de fusion de l'aspirine : environ 135 °C ; de l'acide salicylique : environ 159 °C.)", "answer": "On mesure sa température de fusion au banc Kofler : une valeur proche de 135 °C et nette indique un produit pur ; une valeur plus basse ou une fusion étalée signale des impuretés. On peut aussi faire une CCM avec l'aspirine commerciale et l'acide salicylique comme références : le produit pur donne une seule tache, au niveau de l'aspirine de référence." },
+          { "question": "Dans la synthèse de l'ester à odeur de banane, quel est le rôle du lavage avec la solution d'hydrogénocarbonate de sodium ? Qu'observe-t-on ?", "answer": "Il élimine l'acide éthanoïque (introduit en excès) et l'acide sulfurique restés dans la phase organique : ils réagissent avec les ions hydrogénocarbonate en donnant du dioxyde de carbone. On observe un dégagement gazeux (effervescence) ; il faut dégazer souvent l'ampoule. C'est une étape de purification." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans quel ordre se déroulent les étapes d'une synthèse ?", "choix": ["Analyse, transformation, isolement, purification", "Transformation, isolement, purification, analyse", "Isolement, transformation, analyse, purification", "Purification, transformation, analyse, isolement"], "reponse": 1, "explication": "On fabrique le produit, on le sépare du milieu, on le purifie, puis on l'analyse." },
+    { "question": "Le chauffage à reflux permet :", "choix": ["de séparer deux liquides", "d'accélérer la transformation sans perte de matière", "de sécher le produit", "de mesurer une température de fusion"], "reponse": 1, "explication": "On chauffe pour accélérer ; les vapeurs condensées retombent dans le ballon." },
+    { "question": "Le rendement d'une synthèse se calcule par :", "choix": ["n(max) / n(obtenu)", "n(obtenu) × n(max)", "m(réactif limitant) / m(produit)", "n(obtenu) / n(max)"], "reponse": 3, "explication": "η = n(obtenu) / n(max), avec n(max) calculé à partir du réactif limitant." },
+    { "question": "Quelle technique purifie un produit solide ?", "choix": ["La recristallisation", "Le chauffage à reflux", "La distillation fractionnée", "Le relargage"], "reponse": 0, "explication": "La recristallisation exploite la différence de solubilité à chaud et à froid." },
+    { "question": "Un rendement calculé de 115 % signifie que :", "choix": ["la synthèse est excellente", "le réactif limitant était en excès", "le produit est impur ou humide, ou le calcul est faux", "la transformation est totale"], "reponse": 2, "explication": "Un rendement ne peut pas dépasser 100 %." },
+    { "question": "Une CCM du produit montre deux taches, dont une au niveau du réactif de départ. On en conclut que :", "choix": ["le produit est pur", "il reste du réactif dans le produit", "le rendement est de 100 %", "la plaque est mal séchée"], "reponse": 1, "explication": "Une tache au niveau du réactif indique que le produit en contient encore : il faut le purifier." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Recristallisation (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Recristallisation" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

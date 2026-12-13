@@ -1,0 +1,247 @@
+{
+  "format": 1,
+  "id": "ses/entreprises-organisation-et-gouvernance",
+  "titre": "Comment les entreprises sont-elles organisées et gouvernées ?",
+  "theme": "Regards croisés",
+  "resume": "Le cycle de vie d'une entreprise (créations record en 2025, Insee), les figures de l'entrepreneur (statut juridique, fonctions économiques), gouvernance, autorité, centralisation et décentralisation, l'entreprise comme lieu de coopération, de hiérarchie et de conflit entre parties prenantes.",
+  "dureeMin": 45,
+  "motsCles": ["entreprise", "cycle de vie", "entrepreneur", "micro-entrepreneur", "entrepreneur individuel", "manager", "actionnaire", "gouvernance", "autorité", "centralisation", "décentralisation", "parties prenantes", "coopérative"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Une entreprise a un **cycle de vie** : **création**, **croissance**, **changements de statut juridique**, et parfois **disparition** (cessation, faillite, rachat). En 2025, la France compte un record d'environ **1,17 million de créations d'entreprises**, dont **65 %** de micro-entrepreneurs (Insee).",
+          "Les **figures de l'entrepreneur** se distinguent par leur **statut juridique** (entrepreneur individuel, micro-entrepreneur, chef d'entreprise d'une société) et par leurs **fonctions économiques** (**entrepreneur-innovateur**, **manager**, **actionnaire**).",
+          "La **gouvernance** désigne la façon dont l'entreprise est dirigée et contrôlée : qui décide, qui surveille les dirigeants, au profit de qui.",
+          "L'**autorité** est le pouvoir de décider et de se faire obéir, reconnu comme légitime. Les décisions peuvent être **centralisées** (prises au sommet) ou **décentralisées** (déléguées aux échelons inférieurs).",
+          "L'entreprise est un **lieu de relations sociales** entre **parties prenantes** (salariés, managers, actionnaires, associés d'une coopérative) : **coopération**, **hiérarchie** et **conflit** y coexistent."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Qui détient le pouvoir dans l'entreprise, comment s'organise-t-il, et comment des acteurs aux intérêts parfois opposés parviennent-ils à produire ensemble ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Entreprise", "definition": "Organisation qui produit des biens ou des services marchands, en combinant travail et capital, le plus souvent dans le but de réaliser un profit." },
+          { "term": "Entrepreneur individuel (EI)", "definition": "Personne qui exerce une activité professionnelle en son nom propre, sans créer de société. Depuis 2022, son patrimoine personnel est en principe séparé de son patrimoine professionnel." },
+          { "term": "Micro-entrepreneur", "definition": "Entrepreneur individuel qui bénéficie d'un régime simplifié (formalités, calcul des cotisations sur le chiffre d'affaires), sous un plafond de chiffre d'affaires. Ce régime a été créé en 2009 sous le nom d'auto-entrepreneur." },
+          { "term": "Chef d'entreprise", "definition": "Dirigeant d'une société (gérant de SARL, président de SAS, directeur général de SA), qui agit au nom de la société, personne morale distincte de ses associés." },
+          { "term": "Entrepreneur-innovateur", "definition": "Selon Joseph Schumpeter, celui qui introduit des innovations (nouveaux produits, procédés, marchés, organisations) et bouscule les positions établies." },
+          { "term": "Manager", "definition": "Dirigeant, souvent salarié, chargé de gérer l'entreprise sans en être forcément propriétaire." },
+          { "term": "Actionnaire", "definition": "Propriétaire d'une part du capital d'une société ; il vote en assemblée générale et perçoit des dividendes." },
+          { "term": "Gouvernance", "definition": "Ensemble des règles et des organes (assemblée générale, conseil d'administration, direction) qui déterminent comment l'entreprise est dirigée et contrôlée." },
+          { "term": "Autorité", "definition": "Pouvoir de prendre des décisions et de les faire appliquer, reconnu comme légitime par ceux qui obéissent (par exemple grâce au contrat de travail, qui place le salarié sous la subordination de l'employeur)." },
+          { "term": "Centralisation / décentralisation", "definition": "Les décisions sont centralisées quand elles sont prises au sommet de la hiérarchie, décentralisées quand elles sont déléguées à des niveaux inférieurs (filiales, établissements, équipes)." },
+          { "term": "Parties prenantes", "definition": "Ensemble des acteurs concernés par l'activité de l'entreprise : salariés, managers, actionnaires, clients, fournisseurs, associés d'une coopérative, collectivités." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le cycle de vie de l'entreprise",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "etapes",
+        "title": "Exemple fictif : de l'atelier à l'entreprise de taille intermédiaire",
+        "steps": [
+          "**Création** : en 2015, une ébéniste lance son activité seule, comme micro-entrepreneuse, pour tester son idée de meubles en bois recyclé.",
+          "**Premier changement de statut** : son chiffre d'affaires dépasse le plafond du régime ; en 2018, elle crée une SAS avec un associé pour embaucher et emprunter plus facilement.",
+          "**Croissance interne** : l'entreprise ouvre un atelier, recrute 30 salariés et vend en ligne dans toute l'Europe.",
+          "**Croissance externe** : en 2023, elle rachète un concurrent pour acquérir son savoir-faire et ses clients ; de nouveaux actionnaires entrent au capital.",
+          "**Disparition possible** : l'entreprise pourrait être absorbée par un grand groupe, ou cesser son activité en cas de difficultés (liquidation judiciaire après une faillite)."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Créations d'entreprises en France en 2025 (Insee, données brutes)",
+        "columns": ["Type de création", "Nombre", "Part du total"],
+        "rows": [
+          ["Micro-entrepreneurs", "758 554", "65,1 %"],
+          ["Sociétés", "301 340", "25,8 %"],
+          ["Entreprises individuelles classiques", "105 919", "9,1 %"],
+          ["Total", "1 165 813 (+4,9 % par rapport à 2024)", "100 %"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des entreprises de tailles très différentes",
+        "text": "Depuis la loi de modernisation de l'économie de 2008, la statistique publique distingue quatre catégories d'entreprises : les **microentreprises** (moins de 10 personnes), les **petites et moyennes entreprises** (PME, moins de 250 personnes), les **entreprises de taille intermédiaire** (ETI, moins de 5 000 personnes) et les **grandes entreprises**, avec aussi des critères de chiffre d'affaires ou de total de bilan.\n\nLes créations sont très nombreuses mais beaucoup d'entreprises restent petites : la grande majorité des micro-entrepreneurs travaillent seuls. Leur forte progression traduit à la fois un désir d'autonomie, la recherche d'un revenu complémentaire et, parfois, une forme d'emploi précaire (livreurs de plateformes, par exemple)."
+      },
+      {
+        "type": "partie",
+        "title": "Les figures de l'entrepreneur",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Deux façons de classer les entrepreneurs",
+        "columns": ["Critère", "Figure", "Exemple"],
+        "rows": [
+          ["Statut juridique", "Entrepreneur individuel", "Un plombier installé à son compte, sans société"],
+          ["Statut juridique", "Micro-entrepreneur", "Un graphiste qui travaille seul en complément de ses études"],
+          ["Statut juridique", "Chef d'entreprise (dirigeant de société)", "La présidente d'une SAS de 50 salariés"],
+          ["Fonction économique", "Entrepreneur-innovateur", "Le fondateur d'une start-up qui lance un nouveau service"],
+          ["Fonction économique", "Manager", "Un directeur général salarié d'un grand groupe"],
+          ["Fonction économique", "Actionnaire", "Un fonds d'investissement ou un particulier qui détient des actions"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Propriété et pouvoir : qui dirige vraiment ?",
+        "text": "Dans une petite entreprise, la même personne est souvent à la fois **propriétaire**, **dirigeante** et **innovatrice**. Pour l'économiste **Joseph Schumpeter**, l'entrepreneur est d'abord celui qui **innove** : il introduit de « nouvelles combinaisons » et provoque une « **destruction créatrice** » qui renouvelle l'économie.\n\nDans les grandes sociétés par actions, ces rôles se **séparent** : les **actionnaires** possèdent le capital, mais la gestion quotidienne est confiée à des **managers** salariés. Dès 1932, Adolf Berle et Gardiner Means ont décrit cette séparation de la propriété et du contrôle. Elle pose une question de **gouvernance** : comment les actionnaires peuvent-ils s'assurer que les managers agissent dans leur intérêt ? Et les autres parties prenantes (salariés, clients, environnement) doivent-elles aussi être prises en compte ?"
+      },
+      {
+        "type": "partie",
+        "title": "Gouvernance, autorité et organisation des décisions",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "La gouvernance d'une société anonyme",
+        "items": [
+          "**L'assemblée générale des actionnaires** approuve les comptes, vote les dividendes et désigne les administrateurs ; chaque action donne en principe une voix.",
+          "**Le conseil d'administration** fixe les grandes orientations et contrôle la direction ; il comprend des administrateurs, parfois indépendants, et des représentants des salariés dans les plus grandes sociétés.",
+          "**La direction générale** dirige l'entreprise au quotidien et rend des comptes au conseil.",
+          "**La loi Pacte de 2019** a précisé que la société doit être gérée dans son intérêt social en prenant en compte les enjeux sociaux et environnementaux de son activité ; elle permet aussi de devenir « **société à mission** », avec une raison d'être et des objectifs sociaux ou environnementaux inscrits dans les statuts.",
+          "**Dans une coopérative** (par exemple une Scop), les salariés associés détiennent la majorité du capital et la règle est « **une personne, une voix** », quel que soit le capital détenu."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Centraliser ou décentraliser les décisions ?",
+        "columns": ["", "Centralisation", "Décentralisation"],
+        "rows": [
+          ["Principe", "Les décisions sont prises au sommet", "Les décisions sont déléguées aux filiales, aux établissements, aux équipes"],
+          ["Avantages", "Cohérence, contrôle, rapidité de mise en œuvre d'une stratégie unique", "Adaptation au terrain, réactivité, motivation et autonomie des salariés"],
+          ["Inconvénients", "Lenteur pour remonter l'information, décisions éloignées du terrain, salariés peu impliqués", "Risque d'incohérence, coordination plus difficile, contrôle plus complexe"],
+          ["Exemple", "Une chaîne de restauration qui impose les mêmes menus et les mêmes prix partout", "Un groupe qui laisse chaque filiale fixer ses prix et recruter selon son marché"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'entreprise, lieu de relations sociales",
+        "subtitle": "Partie IV"
+      },
+      {
+        "type": "tableau",
+        "title": "Coopération, hiérarchie, conflit",
+        "columns": ["Relation", "Ce que c'est", "Exemple"],
+        "rows": [
+          ["Coopération", "Les acteurs travaillent ensemble vers un objectif commun : produire, satisfaire les clients, faire vivre l'entreprise", "Une équipe qui partage ses savoir-faire ; un accord d'entreprise négocié entre direction et syndicats"],
+          ["Hiérarchie", "Une chaîne d'autorité organise la division du travail : certains décident et contrôlent, d'autres exécutent", "Le manager fixe les objectifs, le salarié est subordonné à l'employeur par son contrat de travail"],
+          ["Conflit", "Les intérêts divergent : salaires contre dividendes, conditions de travail, emploi, stratégie", "Une grève pour des hausses de salaires, une opposition au projet de fermeture d'un site"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des intérêts à la fois communs et divergents",
+        "text": "Les **parties prenantes** ont un intérêt commun à la réussite de l'entreprise : sans production ni ventes, pas de salaires ni de profits. Mais elles s'opposent sur le **partage de la valeur ajoutée** (salaires des salariés, dividendes des actionnaires, investissements), sur les **conditions de travail** ou sur les **choix stratégiques** (délocaliser, automatiser, fermer un site).\n\nCes conflits sont en partie **institutionnalisés** : élections du **comité social et économique** (CSE), présence de **syndicats**, **négociations** obligatoires sur les salaires, droit de grève. Le conflit n'est donc pas seulement destructeur : il peut aboutir à des **compromis** et à de nouvelles règles qui organisent la coopération.\n\nLes **coopératives** montrent une autre organisation : les salariés y sont aussi associés et décident ensemble des grandes orientations, ce qui atténue la séparation entre travail et propriété, sans supprimer la hiérarchie ni les désaccords."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **entreprise** et **société** : un entrepreneur individuel a une entreprise sans avoir créé de société.",
+          "Croire que le dirigeant est toujours le propriétaire : dans les grandes sociétés, les **managers** sont souvent salariés et distincts des **actionnaires**.",
+          "Voir l'entreprise uniquement comme un lieu de conflit, ou uniquement comme un lieu d'harmonie : **coopération, hiérarchie et conflit** coexistent.",
+          "Confondre **autorité** (pouvoir reconnu comme légitime) et simple contrainte.",
+          "Oublier que la décentralisation n'est pas toujours meilleure : elle a aussi des inconvénients (coordination, cohérence)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Classe toujours les entrepreneurs selon **deux critères** : le statut juridique et la fonction économique.",
+          "Retiens **Schumpeter** pour l'entrepreneur-innovateur et la destruction créatrice.",
+          "Pour les relations sociales, utilise le trio **coopération-hiérarchie-conflit** avec un exemple pour chacun."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "L'entreprise",
+        "branches": [
+          { "title": "Cycle de vie", "items": ["Création : 1,17 million en 2025", "Croissance interne et externe", "Changement de statut, disparition"] },
+          { "title": "Entrepreneurs", "items": ["EI, micro-entrepreneur, chef d'entreprise", "Innovateur (Schumpeter)", "Manager, actionnaire"] },
+          { "title": "Gouvernance", "items": ["Assemblée générale, conseil, direction", "Loi Pacte 2019", "Coopérative : une personne, une voix"] },
+          { "title": "Organisation", "items": ["Autorité légitime", "Centralisation", "Décentralisation"] },
+          { "title": "Relations sociales", "items": ["Coopération", "Hiérarchie", "Conflit entre parties prenantes"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Selon l'Insee, 758 554 micro-entrepreneurs ont été immatriculés en 2025 sur 1 165 813 créations d'entreprises. Calculez leur part et rédigez une phrase.",
+            "answer": "Part = 758 554 / 1 165 813 × 100 ≈ 65,1 %. En France, en 2025, environ 65 créations d'entreprises sur 100 sont des immatriculations de micro-entrepreneurs (Insee)."
+          },
+          {
+            "question": "Présentez les étapes du cycle de vie d'une entreprise.",
+            "answer": "Une entreprise naît (création), souvent sous une forme simple (entreprise individuelle, micro-entreprise). Elle peut ensuite croître, par croissance interne (embauches, investissements, nouveaux produits) ou externe (rachat d'autres entreprises). Sa croissance s'accompagne souvent d'un changement de statut juridique : passage de l'entreprise individuelle à une société (SARL, SAS), entrée de nouveaux actionnaires, introduction en Bourse. Enfin, elle peut disparaître : cessation volontaire, rachat et absorption par une autre entreprise, ou liquidation après une faillite."
+          },
+          {
+            "question": "Distinguez l'entrepreneur-innovateur, le manager et l'actionnaire.",
+            "answer": "L'entrepreneur-innovateur, au sens de Schumpeter, introduit des innovations (nouveau produit, procédé, marché) et prend le risque de les lancer. Le manager est un dirigeant, souvent salarié, chargé de gérer l'entreprise au quotidien sans en être nécessairement propriétaire. L'actionnaire est propriétaire d'une part du capital : il vote en assemblée générale et perçoit des dividendes. Dans une petite entreprise, une même personne peut cumuler les trois rôles ; dans une grande société, ils sont souvent séparés."
+          },
+          {
+            "question": "Montrez que l'entreprise est à la fois un lieu de coopération et de conflit.",
+            "answer": "Les salariés, les managers et les actionnaires coopèrent pour produire : chacun a intérêt à ce que l'entreprise réussisse, car elle verse les salaires et les profits. Mais leurs intérêts divergent sur le partage de la valeur ajoutée (hausse des salaires ou des dividendes), les conditions de travail ou les choix stratégiques comme la fermeture d'un site, ce qui peut entraîner des conflits (grèves). Ces conflits sont encadrés par des institutions (comité social et économique, syndicats, négociation collective) et peuvent déboucher sur des compromis qui organisent à nouveau la coopération."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien d'entreprises ont été créées en France en 2025 selon l'Insee (données brutes) ?",
+      "choix": ["Environ 117 000", "Environ 1,17 million", "Environ 11,7 millions", "Environ 4 millions"],
+      "reponse": 1,
+      "explication": "1 165 813 créations, un record, dont 65,1 % de micro-entrepreneurs."
+    },
+    {
+      "question": "Pour Joseph Schumpeter, l'entrepreneur est avant tout :",
+      "choix": ["un gestionnaire salarié", "un actionnaire", "un innovateur", "un fonctionnaire"],
+      "reponse": 2,
+      "explication": "Il introduit de nouvelles combinaisons et provoque une destruction créatrice."
+    },
+    {
+      "question": "Dans une grande société par actions, la gestion quotidienne est souvent confiée à :",
+      "choix": ["des managers", "l'assemblée générale", "l'Insee", "des micro-entrepreneurs"],
+      "reponse": 0,
+      "explication": "C'est la séparation entre propriété (actionnaires) et contrôle (managers)."
+    },
+    {
+      "question": "Une entreprise qui laisse chacune de ses filiales fixer ses prix pratique :",
+      "choix": ["la centralisation", "la décentralisation", "le monopole", "la croissance externe"],
+      "reponse": 1,
+      "explication": "Les décisions sont déléguées à des niveaux inférieurs, plus proches du terrain."
+    },
+    {
+      "question": "Dans une coopérative de type Scop, la règle de vote est :",
+      "choix": ["une action, une voix", "seul le dirigeant vote", "les clients votent", "une personne, une voix"],
+      "reponse": 3,
+      "explication": "Chaque associé a une voix, quel que soit le capital qu'il détient."
+    },
+    {
+      "question": "Une grève pour des hausses de salaires illustre surtout :",
+      "choix": ["la coopération", "la hiérarchie", "le conflit entre parties prenantes", "la création d'entreprise"],
+      "reponse": 2,
+      "explication": "Salariés et actionnaires s'opposent sur le partage de la valeur ajoutée."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Insee, Informations rapides : Créations d'entreprises en décembre 2025, une accélération qui clôt une année record", "url": "https://www.insee.fr/fr/statistiques/8728683" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

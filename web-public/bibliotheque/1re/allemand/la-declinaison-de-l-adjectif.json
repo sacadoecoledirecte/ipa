@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "id": "allemand/la-declinaison-de-l-adjectif",
+  "titre": "La déclinaison de l'adjectif épithète",
+  "theme": "Grammaire",
+  "resume": "Adjectif après der (déclinaison faible), après ein, kein, mein (mixte) ou sans article (forte) : tableaux, principe de la « marque forte », adjectifs substantivés (ein Deutscher, etwas Neues), pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["adjectif épithète", "déclinaison de l'adjectif", "déclinaison faible", "déclinaison mixte", "déclinaison forte", "adjectif substantivé", "der Deutsche", "etwas Neues"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'adjectif **attribut** (après sein, werden, bleiben) est **invariable** : Das Haus ist **alt**. Seul l'adjectif **épithète**, placé devant le nom, se décline : das **alte** Haus.",
+        "Principe : la **marque du genre et du cas** (r, e, s, m, n) doit apparaître **une fois**. Si l'article la porte (der, dem…), l'adjectif prend seulement **-e** ou **-en** ; sinon, c'est l'adjectif qui la prend (ein alt**er** Mann, kalt**es** Wasser).",
+        "Trois déclinaisons : **faible** après der, dieser, jeder… ; **mixte** après ein, kein, mein… ; **forte** sans article.",
+        "Les **adjectifs substantivés** se déclinent comme des adjectifs : der Deutsch**e**, ein Deutsch**er**, die Geflüchtet**en** ; etwas Neu**es**, nichts Besonder**es**."
+      ] },
+      { "type": "tableau", "title": "Déclinaison faible : après der, dieser, jeder, welcher, alle", "columns": ["Cas", "Masculin", "Féminin", "Neutre", "Pluriel"], "rows": [
+        ["Nominatif", "der alte Mann", "die alte Stadt", "das alte Haus", "die alten Häuser"],
+        ["Accusatif", "den alten Mann", "die alte Stadt", "das alte Haus", "die alten Häuser"],
+        ["Datif", "dem alten Mann", "der alten Stadt", "dem alten Haus", "den alten Häusern"],
+        ["Génitif", "des alten Mannes", "der alten Stadt", "des alten Hauses", "der alten Häuser"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "La déclinaison faible en une phrase", "text": "Après un déterminant qui porte déjà la marque (der, dieser, jener, jeder, welcher, mancher, solcher, alle au pluriel), l'adjectif prend **-e** au **nominatif singulier** (trois genres) et à l'**accusatif singulier féminin et neutre** ; partout ailleurs, il prend **-en**.", "example": "Dieser junge Künstler wohnt in der alten Stadt. Alle neuen Schüler kennen den berühmten Roman." },
+      { "type": "tableau", "title": "Déclinaison mixte : après ein, kein, mein, dein, sein, unser…", "columns": ["Cas", "Masculin", "Féminin", "Neutre", "Pluriel (kein, mein…)"], "rows": [
+        ["Nominatif", "ein alter Mann", "eine alte Stadt", "ein altes Haus", "keine alten Häuser"],
+        ["Accusatif", "einen alten Mann", "eine alte Stadt", "ein altes Haus", "keine alten Häuser"],
+        ["Datif", "einem alten Mann", "einer alten Stadt", "einem alten Haus", "keinen alten Häusern"],
+        ["Génitif", "eines alten Mannes", "einer alten Stadt", "eines alten Hauses", "keiner alten Häuser"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Pourquoi « ein alter Mann » et « ein altes Haus » ?", "text": "Aux trois endroits où **ein** n'a pas de terminaison (nominatif masculin, nominatif et accusatif neutres), on ne sait pas quel est le genre : c'est donc l'**adjectif** qui prend la marque, **-er** (masculin) ou **-es** (neutre). Ailleurs, la déclinaison mixte est identique à la faible.", "example": "Ein neuer Film (masc.), ein neues Buch (neutre), eine neue Serie (fém.) ; mit einem neuen Film, mit einer neuen Serie." },
+      { "type": "tableau", "title": "Déclinaison forte : sans article (ou après un nombre, viele, einige, wenige)", "columns": ["Cas", "Masculin", "Féminin", "Neutre", "Pluriel"], "rows": [
+        ["Nominatif", "guter Wein", "frische Luft", "kaltes Wasser", "alte Häuser"],
+        ["Accusatif", "guten Wein", "frische Luft", "kaltes Wasser", "alte Häuser"],
+        ["Datif", "gutem Wein", "frischer Luft", "kaltem Wasser", "alten Häusern"],
+        ["Génitif", "guten Weines", "frischer Luft", "kalten Wassers", "alter Häuser"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "La déclinaison forte", "text": "Sans article, l'adjectif prend les **terminaisons de l'article défini** (der → -er, das → -es, dem → -em, der → -er…), sauf au **génitif masculin et neutre** où il prend **-en** (le nom porte déjà le -s).", "example": "Bei schönem Wetter gehen viele Berliner in den Park. Mit freundlichen Grüßen. Zwei junge Forscherinnen haben eine wichtige Entdeckung gemacht." },
+      { "type": "definitions", "title": "Les adjectifs substantivés", "items": [
+        { "term": "der / die Deutsche – ein Deutscher / eine Deutsche", "definition": "l'Allemand, l'Allemande. Pluriel : die Deutschen, mais **viele Deutsche** (déclinaison forte)." },
+        { "term": "der / die Geflüchtete, Erwachsene, Jugendliche, Arbeitslose, Bekannte, Verwandte", "definition": "le réfugié, l'adulte, le jeune, le chômeur, la connaissance, le parent : même déclinaison que les adjectifs (ein Jugendlicher, mit einer Bekannten)." },
+        { "term": "etwas Neues, nichts Besonderes, viel Gutes", "definition": "quelque chose de nouveau, rien de spécial, beaucoup de bien : neutre fort avec **majuscule**." },
+        { "term": "das Gute / das Schöne", "definition": "le bien / le beau (le neutre substantivé exprime une idée abstraite)." }
+      ] },
+      { "type": "methode", "title": "Trouver la bonne terminaison", "steps": [
+        "Je trouve le **genre**, le **nombre** et le **cas** du nom (fonction dans la phrase ou préposition).",
+        "Je regarde le déterminant : der, dieser… (faible) ; ein, kein, mein… (mixte) ; rien, un nombre, viele (forte).",
+        "Je me demande si le déterminant porte déjà la marque du cas (r, s, m, n). Si oui, l'adjectif prend -e ou -en.",
+        "Sinon, l'adjectif prend lui-même la marque : -er, -es, -em, -e…",
+        "Je relis : un seul -r, -s ou -m dans le groupe, jamais deux, jamais zéro (sauf génitif)."
+      ], "example": "« Il vit dans une petite maison. » → in + datif (lieu), das Haus, déterminant mixte einem (porte le -m) → in einem klein**en** Haus." },
+      { "type": "attention", "title": "", "items": [
+        "Les adjectifs en **-el** et **-er** perdent souvent leur e : dunkel → ein dunk**les** Zimmer ; teuer → ein teu**res** Auto. **Hoch** devient **hoh-** : ein **hohes** Haus.",
+        "Les adjectifs de ville en **-er** sont invariables et prennent une majuscule : die **Berliner** Mauer, der **Kölner** Dom, in der **Frankfurter** Innenstadt.",
+        "Quelques adjectifs de couleur empruntés restent invariables : ein **lila** Kleid, ein **rosa** Pullover (à l'oral, on entend aussi lilanes, mais évitez-le à l'écrit).",
+        "Avec plusieurs adjectifs, ils prennent tous la **même** terminaison : mit gut**em**, frisch**em** Brot ; der junge, talentierte Regisseur.",
+        "**Viele, einige, wenige, mehrere** ne sont pas des articles : l'adjectif qui suit est fort (viele jung**e** Leute, mit vielen jung**en** Leuten)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez : « Der jung… Künstler zeigt sein neu… Bild in einer berühmt… Galerie. »", "answer": "**Der junge Künstler** (faible, nominatif) **zeigt sein neues Bild** (mixte, accusatif neutre : sein n'a pas de terminaison) **in einer berühmten Galerie** (mixte, datif féminin)." },
+        { "question": "Complétez : « Bei schön… Wetter trinken wir kalt… Wasser. »", "answer": "**Bei schönem Wetter** (fort, datif neutre : -em) **trinken wir kaltes Wasser** (fort, accusatif neutre : -es)." },
+        { "question": "Traduisez : « Un jeune Allemand a trouvé une nouvelle solution. »", "answer": "**Ein junger Deutscher hat eine neue Lösung gefunden.** Deutscher : adjectif substantivé, mixte au nominatif masculin (-er), comme junger." },
+        { "question": "Corrigez : « Die Geflüchtete Familien haben ein neue Heimat gefunden. »", "answer": "**Die geflüchteten Familien haben eine neue Heimat gefunden.** Pluriel après die → -en (et minuscule car adjectif épithète) ; die Heimat est féminin → eine neue." },
+        { "question": "Complétez : « Gibt es etwas Neu… ? – Nein, nichts Besonder… . »", "answer": "**etwas Neues** / **nichts Besonderes** : neutre fort, avec majuscule." },
+        { "question": "Mettez au datif pluriel : « die alten Häuser » ; « viele junge Leute ».", "answer": "**den alten Häusern** ; **vielen jungen Leuten** (datif pluriel : -en partout et -n au nom)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Das ist ein interessant… Buch. »", "choix": ["interessante", "interessanter", "interessantes", "interessanten"], "reponse": 2, "explication": "Nominatif neutre après ein (sans terminaison) : l'adjectif prend -es." },
+    { "question": "Complétez : « Ich sehe den neu… Film. »", "choix": ["neuen", "neue", "neuer", "neues"], "reponse": 0, "explication": "Accusatif masculin après den : déclinaison faible en -en." },
+    { "question": "Complétez : « Mit freundlich… Grüßen »", "choix": ["freundlichen", "freundliche", "freundlicher", "freundlichem"], "reponse": 0, "explication": "Datif pluriel sans article : -en (formule de fin de lettre)." },
+    { "question": "Quelle forme est correcte ?", "choix": ["ein hoches Haus", "ein hohes Haus", "ein hoher Haus", "ein hohe Haus"], "reponse": 1, "explication": "Hoch devient hoh- devant une terminaison ; neutre après ein → -es." },
+    { "question": "Complétez : « Er ist Deutsch… . » (il est allemand)", "choix": ["Deutsche", "Deutschen", "Deutsches", "Deutscher"], "reponse": 3, "explication": "Sans article, au nominatif masculin : Er ist Deutscher (mais : Er ist ein Deutscher / der Deutsche)." },
+    { "question": "Complétez : « Viele jung… Leute wohnen in einer WG. »", "choix": ["jungen", "junger", "junge", "junges"], "reponse": 2, "explication": "Après viele, déclinaison forte : nominatif pluriel -e." },
+    { "question": "Complétez : « Die Berlin… Mauer fiel 1989. »", "choix": ["Berliner", "Berlinere", "Berlinische", "Berlins"], "reponse": 0, "explication": "Les adjectifs de ville en -er sont invariables : die Berliner Mauer." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Propädeutische Grammatik ProGr@mm (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/progr@mm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "physique-chimie/mesure-et-incertitudes",
+  "titre": "Mesure et incertitudes",
+  "theme": "Mesure et incertitudes",
+  "resume": "Variabilité d'une mesure, moyenne et écart-type, incertitude-type de type A et de type B, écriture d'un résultat avec les bons chiffres significatifs et comparaison à une valeur de référence.",
+  "dureeMin": 40,
+  "motsCles": ["incertitude-type", "type A", "type B", "écart-type", "moyenne", "histogramme", "chiffres significatifs", "valeur de référence", "mesure", "variabilité"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Quand on répète une même mesure, on n'obtient pas toujours la même valeur : c'est la **variabilité de la mesure** (instrument, opérateur, protocole, conditions).",
+          "Une série de mesures indépendantes se résume par sa **moyenne** x̄ (meilleure estimation) et son **écart-type** s (dispersion), et se visualise avec un **histogramme**.",
+          "L'**incertitude-type** u(x) chiffre le doute sur le résultat. Elle s'évalue soit par une approche **statistique** (type A), soit par une **autre approche** (type B), par exemple à partir des indications de l'instrument.",
+          "Type A, pour une série de n mesures : **u(x̄) = s / √n**. Type B, pour une mesure unique : u dépend de l'instrument (résolution, graduation, tolérance du fabricant).",
+          "On écrit le résultat avec son unité et son incertitude-type : u avec **1 ou 2 chiffres significatifs**, et la valeur arrondie **au même rang** que le dernier chiffre de u.",
+          "En 1re, on compare **qualitativement** le résultat à une valeur de référence : un écart de l'ordre de u ou de quelques u est acceptable, un écart très grand signale un problème."
+        ]
+      },
+      { "type": "partie", "title": "Une mesure n'est jamais parfaite", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Mesurage", "definition": "Ensemble des opérations qui permettent d'obtenir une valeur d'une grandeur (une longueur, un volume, une durée…)." },
+          { "term": "Variabilité", "definition": "Les valeurs obtenues en répétant une mesure sont dispersées. Causes : lecture de l'opérateur, réglage de l'instrument, petites différences de protocole, conditions extérieures." },
+          { "term": "Mesures indépendantes", "definition": "Mesures réalisées séparément (par exemple par différents groupes), le résultat de l'une n'influençant pas celui de l'autre." },
+          { "term": "Histogramme", "definition": "Diagramme en barres qui indique combien de mesures tombent dans chaque intervalle de valeurs. Il montre la forme de la dispersion." },
+          { "term": "Moyenne x̄", "definition": "Somme des valeurs divisée par leur nombre. C'est la meilleure estimation de la grandeur mesurée." },
+          { "term": "Écart-type s", "definition": "Nombre qui mesure la dispersion des valeurs autour de la moyenne : plus il est grand, plus les mesures sont dispersées. Il a la même unité que la grandeur." },
+          { "term": "Incertitude-type u(x)", "definition": "Grandeur positive, de même unité que x, qui caractérise l'étendue des valeurs que l'on peut raisonnablement attribuer à la grandeur mesurée." },
+          { "term": "Valeur de référence", "definition": "Valeur admise pour la grandeur, trouvée dans une table ou une notice (par exemple la célérité du son dans l'air à 20 °C)." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Exploiter une série de n mesures",
+        "items": [
+          { "formula": "x̄ = (x₁ + x₂ + … + xₙ) / n", "legend": "Moyenne des n valeurs mesurées, dans l'unité de la grandeur." },
+          { "formula": "s = √[ ((x₁ − x̄)² + (x₂ − x̄)² + … + (xₙ − x̄)²) / (n − 1) ]", "legend": "Écart-type expérimental. En pratique, on le calcule avec la calculatrice (touche « sx » ou « σn−1 ») ou un tableur (fonction ECARTYPE)." },
+          { "formula": "u(x̄) = s / √n", "legend": "Incertitude-type de type A sur la moyenne : elle diminue quand on augmente le nombre n de mesures." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Évaluer une incertitude-type de type A",
+        "steps": [
+          "Je rassemble les n valeurs mesurées de façon indépendante (même protocole, même grandeur).",
+          "Je calcule la moyenne x̄ et l'écart-type s avec la calculatrice ou le tableur.",
+          "Je calcule u(x̄) = s / √n.",
+          "J'arrondis u à 1 ou 2 chiffres significatifs, puis j'arrondis x̄ au même rang décimal.",
+          "J'écris le résultat avec l'unité : x = x̄ avec u(x) = …"
+        ],
+        "example": "Dix groupes mesurent le même volume équivalent (en mL) : 12,1 ; 12,3 ; 12,0 ; 12,4 ; 12,2 ; 12,2 ; 12,5 ; 12,1 ; 12,3 ; 12,2. Moyenne : V̄ = 122,3 / 10 = 12,23 mL. Écart-type (calculatrice) : s ≈ 0,15 mL. Incertitude-type : u(V) = 0,15 / √10 ≈ 0,047 mL, arrondie à 0,05 mL. Résultat : V = 12,23 mL avec u(V) = 0,05 mL."
+      },
+      { "type": "partie", "title": "Une mesure unique : l'incertitude de type B", "subtitle": "Nouveauté de la classe de 1re" },
+      {
+        "type": "texte",
+        "title": "Le principe",
+        "text": "Souvent, on ne fait qu'une seule mesure : pas de série, donc pas d'écart-type. On évalue alors l'incertitude-type à partir de ce que l'on sait de l'instrument : sa résolution (le plus petit écart qu'il affiche), ses graduations, ou la tolérance indiquée par le fabricant (par exemple « 100,0 mL ± 0,1 mL » sur une fiole jaugée).\n\nCette évaluation « sans statistique » s'appelle l'évaluation de **type B**. Au contrôle, la relation à utiliser est en général donnée par l'énoncé : il faut surtout savoir l'appliquer et écrire correctement le résultat."
+      },
+      {
+        "type": "formules",
+        "title": "Relations usuelles de type B",
+        "items": [
+          { "formula": "u(x) = a / √3", "legend": "Le fabricant indique un intervalle « ± a » sans autre précision (verrerie jaugée, notice d'un appareil). a et u ont la même unité." },
+          { "formula": "u(x) = Δ / √12 ≈ 0,29 × Δ", "legend": "Lecture unique d'un affichage numérique de résolution Δ (ou d'une graduation de pas Δ) : la valeur vraie peut être n'importe où dans un intervalle de largeur Δ." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Deux évaluations de type B",
+        "statement": "a) Une pipette jaugée porte l'indication « 20,00 mL ± 0,03 mL ». Donner l'incertitude-type sur le volume prélevé, sachant que u = a / √3, puis écrire le résultat.\nb) Un thermomètre numérique de résolution 0,1 °C affiche 21,4 °C. Évaluer l'incertitude-type sachant que u = Δ / √12.",
+        "solution": "a) u(V) = 0,03 / √3 ≈ 0,017 mL, arrondie à 0,02 mL. On écrit V = 20,00 mL avec u(V) = 0,02 mL.\nb) u(θ) = 0,1 / √12 ≈ 0,029 °C, arrondie à 0,03 °C. La valeur affichée 21,4 °C est le centre de l'intervalle possible ; pour s'arrêter au même rang que u, on écrit θ = 21,40 °C avec u(θ) = 0,03 °C."
+      },
+      { "type": "partie", "title": "Écrire et exploiter un résultat", "subtitle": "" },
+      {
+        "type": "liste",
+        "title": "Les chiffres significatifs",
+        "items": [
+          "Ce sont les chiffres d'un nombre en partant du **premier chiffre non nul** à gauche : 0,0450 a **3** chiffres significatifs (4, 5 et 0) ; 2,0 × 10³ en a **2**.",
+          "Les zéros à gauche ne comptent pas, les zéros à droite comptent : 3,20 m est plus précis que 3,2 m.",
+          "Pour lever l'ambiguïté d'un nombre comme 1 200, on utilise l'écriture scientifique : 1,2 × 10³ (2 chiffres significatifs) ou 1,200 × 10³ (4).",
+          "Dans une multiplication ou une division, le résultat garde **autant de chiffres significatifs que la donnée qui en a le moins**.",
+          "Avec une incertitude, c'est elle qui commande : le dernier chiffre de la valeur est au **même rang** que le dernier chiffre de u."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Comparer qualitativement un résultat à une valeur de référence",
+        "steps": [
+          "Je calcule l'écart entre la valeur mesurée et la valeur de référence : |x − x_réf|.",
+          "Je compare cet écart à l'incertitude-type u(x).",
+          "Si l'écart est de l'ordre de u (ou de quelques u), le résultat est compatible avec la référence.",
+          "Si l'écart vaut un grand nombre de fois u, je cherche une cause : erreur de protocole, de lecture, instrument mal réglé, modèle inadapté."
+        ],
+        "example": "On mesure la célérité du son dans l'air : v = 338 m/s avec u(v) = 4 m/s. La valeur de référence à 20 °C est d'environ 343 m/s. L'écart vaut 5 m/s, un peu plus d'une incertitude-type : le résultat est compatible avec la référence. En terminale, on rendra ce critère chiffré avec le quotient |x − x_réf| / u(x)."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas l'**écart-type s** (dispersion des mesures) et l'**incertitude-type de la moyenne** s / √n, plus petite.",
+          "Un résultat sans unité ou sans incertitude est incomplet ; un résultat avec 8 décimales recopiées de la calculatrice est faux dans sa présentation.",
+          "On arrondit **d'abord** l'incertitude, **puis** la valeur au même rang, jamais l'inverse.",
+          "Une incertitude-type est toujours **positive** et a la **même unité** que la grandeur.",
+          "Faire plus de mesures diminue u(x̄), mais ne corrige pas une erreur systématique (instrument mal étalonné, mauvaise lecture répétée)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Combien de chiffres significatifs ont : 0,0072 ; 7,20 × 10⁻³ ; 305 ; 3,050 ?", "answer": "0,0072 : 2 chiffres significatifs (7 et 2). 7,20 × 10⁻³ : 3. 305 : 3. 3,050 : 4 (le zéro final compte)." },
+          { "question": "Une onde parcourt d = 2,50 m en Δt = 7,3 ms. Calculer sa célérité avec un nombre adapté de chiffres significatifs.", "answer": "v = d / Δt = 2,50 / (7,3 × 10⁻³) ≈ 342,5 m/s. Δt n'a que 2 chiffres significatifs, donc on écrit v ≈ 3,4 × 10² m/s." },
+          { "question": "Six mesures de la période d'un pendule donnent (en s) : 1,42 ; 1,40 ; 1,43 ; 1,41 ; 1,44 ; 1,42. L'écart-type vaut s ≈ 0,014 s. Calculer la moyenne et l'incertitude-type de type A, puis écrire le résultat.", "answer": "Moyenne : T̄ = 8,52 / 6 = 1,42 s. u(T) = s / √6 = 0,014 / 2,449 ≈ 0,0058 s, arrondie à 0,006 s. Résultat : T = 1,420 s avec u(T) = 0,006 s." },
+          { "question": "Une burette graduée tous les 0,1 mL donne une lecture unique. En prenant u = Δ / √12, calculer u. Le volume lu est 14,3 mL : écrire le résultat.", "answer": "u = 0,1 / √12 ≈ 0,029 mL, soit environ 0,03 mL. Résultat : V = 14,30 mL avec u(V) = 0,03 mL (valeur écrite jusqu'au centième, comme u)." },
+          { "question": "Un élève mesure g = 9,2 m·s⁻² avec u(g) = 0,1 m·s⁻². La valeur de référence au lieu de mesure est 9,81 m·s⁻². Que conclure ?", "answer": "L'écart vaut |9,2 − 9,81| = 0,61 m·s⁻², soit environ 6 fois l'incertitude-type. Le résultat n'est pas compatible avec la référence : il faut chercher une erreur (protocole, mesure de durée, frottements négligés…)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Pour une série de n mesures indépendantes d'écart-type s, l'incertitude-type de type A sur la moyenne vaut :", "choix": ["s × n", "s / n", "s / √n", "s × √n"], "reponse": 2, "explication": "u(x̄) = s / √n : elle diminue quand on fait davantage de mesures." },
+    { "question": "Une évaluation de type B d'une incertitude-type :", "choix": ["utilise les indications de l'instrument, sans série statistique", "nécessite au moins 10 mesures", "donne toujours u = 0", "ne s'applique qu'en chimie"], "reponse": 0, "explication": "Le type B s'emploie pour une mesure unique, à partir de la résolution, des graduations ou de la tolérance de l'instrument." },
+    { "question": "Combien de chiffres significatifs le nombre 0,0300 comporte-t-il ?", "choix": ["5", "2", "4", "3"], "reponse": 3, "explication": "On compte à partir du premier chiffre non nul : 3, 0, 0 donnent 3 chiffres significatifs." },
+    { "question": "On trouve m = 25,347 g et u(m) = 0,02 g. Quelle écriture est correcte ?", "choix": ["m = 25,347 g avec u(m) = 0,02 g", "m = 25,35 g avec u(m) = 0,02 g", "m = 25 g avec u(m) = 0,02 g", "m = 25,3 g avec u(m) = 0,02 g"], "reponse": 1, "explication": "La valeur s'arrête au même rang que le dernier chiffre de u (les centièmes) : 25,35 g." },
+    { "question": "Que montre un écart-type plus grand pour une série de mesures ?", "choix": ["Une moyenne plus grande", "Une plus grande dispersion des mesures", "Moins de mesures réalisées", "Une valeur de référence fausse"], "reponse": 1, "explication": "L'écart-type caractérise la dispersion des valeurs autour de la moyenne." },
+    { "question": "Une valeur mesurée diffère de la référence de 10 fois son incertitude-type. On conclut que :", "choix": ["le résultat est parfaitement compatible", "il faut arrondir davantage", "il faut chercher une erreur ou une cause d'écart", "l'incertitude est forcément nulle"], "reponse": 2, "explication": "Un écart de nombreuses incertitudes-types n'est pas dû au hasard de la mesure : on cherche une erreur de protocole ou un modèle inadapté." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Mesures et incertitudes en sciences physiques au lycée (académie de Nice)", "url": "https://www.pedagogie.ac-nice.fr/physique/wp-content/uploads/sites/23/2022/04/MesuresIncertitudesAuLycee.pdf" },
+    { "titre": "Incertitude de mesure (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Incertitude_de_mesure" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

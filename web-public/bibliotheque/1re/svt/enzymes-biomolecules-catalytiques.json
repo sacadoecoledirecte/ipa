@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "id": "svt/enzymes-biomolecules-catalytiques",
+  "titre": "Les enzymes, des biomolécules aux propriétés catalytiques",
+  "theme": "Transmission, variation et expression du patrimoine génétique",
+  "resume": "Les enzymes, protéines catalyseurs : site actif, complexe enzyme-substrat, double spécificité, vitesse initiale et influence des concentrations, enzymes marqueurs de la spécialisation des cellules.",
+  "dureeMin": 40,
+  "motsCles": ["enzyme", "catalyse", "substrat", "produit", "site actif", "spécificité", "complexe enzyme-substrat", "vitesse initiale", "amylase", "glucose oxydase", "métabolisme"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les **enzymes** sont des **protéines** qui **catalysent** (accélèrent fortement) des réactions chimiques du **métabolisme** cellulaire, sans être consommées.",
+          "Chaque enzyme a une **structure tridimensionnelle** précise. Une petite région, le **site actif**, accueille le **substrat** : c'est là que la réaction se produit.",
+          "Les enzymes ont une **double spécificité** : spécificité de **substrat** (une enzyme reconnaît un substrat précis) et spécificité de **réaction** (elle catalyse une transformation précise).",
+          "On compare l'activité d'une enzyme par sa **vitesse initiale**, la pente de la tangente à l'origine de la courbe d'apparition du produit.",
+          "Les enzymes sont produites par **l'expression des gènes** : chaque type de cellule possède un équipement enzymatique propre, **marqueur de sa spécialisation**."
+        ]
+      },
+      { "type": "partie", "title": "Des catalyseurs biologiques", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Catalyseur", "definition": "Substance qui accélère une réaction chimique et que l'on retrouve intacte à la fin. Une enzyme peut donc être utilisée de très nombreuses fois." },
+          { "term": "Métabolisme", "definition": "Ensemble des réactions chimiques qui se déroulent dans une cellule ou un organisme. La plupart sont catalysées par des enzymes." },
+          { "term": "Substrat", "definition": "Molécule transformée par l'enzyme." },
+          { "term": "Produit", "definition": "Molécule obtenue à la fin de la réaction." },
+          { "term": "Site actif", "definition": "Petite région de l'enzyme, formée de quelques acides aminés, où se fixe le substrat (site de fixation) et où se déroule la transformation (site catalytique)." },
+          { "term": "Complexe enzyme-substrat", "definition": "Association temporaire de l'enzyme et de son substrat, indispensable à la catalyse." }
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Le fonctionnement d'une enzyme",
+        "steps": [
+          "Le substrat rencontre l'enzyme et se **fixe dans le site actif**, grâce à une **complémentarité de forme** et à des liaisons chimiques faibles.",
+          "Il se forme un **complexe enzyme-substrat**.",
+          "La réaction chimique a lieu dans le site actif : le substrat est transformé en produit(s).",
+          "Le ou les produits se détachent ; l'enzyme, **intacte**, peut prendre en charge une nouvelle molécule de substrat."
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "La double spécificité des enzymes",
+        "text": "Une enzyme est **spécifique de son substrat** : seule une molécule dont la forme et les propriétés chimiques correspondent au site actif peut s'y fixer. Elle est aussi **spécifique de la réaction** qu'elle catalyse : un même substrat peut subir des transformations différentes, chacune catalysée par une enzyme différente. Ces spécificités s'expliquent par la **structure tridimensionnelle** de l'enzyme, en particulier celle du site actif.",
+        "example": "La glucose oxydase oxyde le glucose mais pas le galactose, une molécule qui ne diffère du glucose que par l'orientation d'un seul groupement. D'autres enzymes de la cellule transforment le glucose d'une autre façon (par exemple en lui ajoutant un groupement phosphate)."
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques enzymes à connaître",
+        "columns": ["Enzyme", "Substrat", "Produits", "Où ?"],
+        "rows": [
+          ["Amylase", "Amidon", "Maltose (et petits fragments d'amidon)", "Salive, suc pancréatique"],
+          ["Lactase", "Lactose", "Glucose + galactose", "Intestin grêle"],
+          ["Saccharase", "Saccharose", "Glucose + fructose", "Intestin grêle, levures"],
+          ["Catalase", "Eau oxygénée (H₂O₂)", "Eau + dioxygène", "Presque toutes les cellules (foie, pomme de terre…)"],
+          ["Glucose oxydase", "Glucose + dioxygène", "Acide gluconique + eau oxygénée", "Champignons (utilisée dans les bandelettes de mesure du glucose)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi la forme compte",
+        "text": "Une enzyme est une **chaîne d'acides aminés** (sa séquence dépend du gène) qui se **replie** dans l'espace pour prendre une forme précise. Les quelques acides aminés du site actif peuvent être très éloignés dans la séquence, mais **proches dans l'espace** une fois la protéine repliée.\n\nOn a longtemps comparé l'enzyme et son substrat à une **serrure et sa clé**. On sait aujourd'hui que le site actif est un peu souple : il **s'ajuste** au substrat au moment de la fixation. Dans tous les cas, une **mutation** qui change un acide aminé du site actif, ou qui modifie le repliement, peut rendre l'enzyme inactive.\n\nAvec un logiciel de modélisation moléculaire, on peut visualiser l'enzyme en 3D, colorer les acides aminés du site actif et observer comment le substrat s'y loge."
+      },
+      { "type": "partie", "title": "Étudier l'activité d'une enzyme", "subtitle": "Expériences et calculs" },
+      {
+        "type": "methode",
+        "title": "Mettre en évidence la spécificité de substrat",
+        "steps": [
+          "Je choisis une enzyme et plusieurs substrats possibles (par exemple glucose, galactose, fructose pour la glucose oxydase).",
+          "Je prépare un tube ou un bioréacteur par substrat, avec la même quantité d'enzyme, la même température et le même volume : un seul facteur varie, la nature du substrat.",
+          "Je prévois un **témoin** sans enzyme.",
+          "Je mesure l'apparition d'un produit ou la disparition d'un réactif (consommation de dioxygène mesurée par une sonde en expérimentation assistée par ordinateur, test coloré…).",
+          "Je conclus : l'enzyme n'est active qu'avec le ou les substrats pour lesquels la mesure varie."
+        ],
+        "example": "Avec la glucose oxydase, la teneur en dioxygène du milieu chute rapidement quand on ajoute du glucose, mais reste stable avec le galactose ou le fructose, comme dans le témoin. L'enzyme est spécifique du glucose."
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une vitesse initiale",
+        "steps": [
+          "Je repère la courbe de concentration du produit en fonction du temps (ou celle du substrat qui disparaît).",
+          "Je trace la **tangente à la courbe à t = 0** : une droite qui part de l'origine et suit le tout début de la courbe.",
+          "Je lis les coordonnées d'un point de cette tangente, loin de l'origine pour plus de précision.",
+          "Je calcule la pente : V₀ = variation de concentration / durée, avec les unités (par exemple mmol·L⁻¹·min⁻¹)."
+        ],
+        "example": "La tangente à l'origine passe par le point (2 min ; 1,6 mmol/L). V₀ = 1,6 / 2 = 0,8 mmol·L⁻¹·min⁻¹. On utilise la vitesse au début car le substrat n'est pas encore consommé et les conditions sont celles que l'on a choisies."
+      },
+      {
+        "type": "liste",
+        "title": "Influence des concentrations",
+        "items": [
+          "Quand on **augmente la concentration en substrat** (enzyme en quantité fixe), la vitesse initiale **augmente**, puis atteint un **plateau** : tous les sites actifs sont occupés en permanence, l'enzyme est saturée.",
+          "Quand on **augmente la quantité d'enzyme** (substrat en excès), la vitesse initiale augmente **proportionnellement** : il y a plus de sites actifs disponibles.",
+          "Ces résultats montrent que la catalyse passe par la **fixation du substrat** sur un nombre limité de sites actifs : c'est un argument en faveur du complexe enzyme-substrat."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Pour aller plus loin",
+        "text": "La **température** et le **pH** modifient aussi l'activité des enzymes. Chaque enzyme a un optimum : vers 37 °C pour la plupart des enzymes humaines, un pH très acide pour la pepsine de l'estomac. Une forte chaleur déforme l'enzyme de façon irréversible (dénaturation). Ces effets peuvent apparaître dans des documents, mais leur étude n'est pas exigée au programme."
+      },
+      { "type": "partie", "title": "Enzymes et spécialisation des cellules", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Un équipement enzymatique propre à chaque cellule",
+        "text": "Toutes les cellules d'un individu possèdent les mêmes gènes, mais chaque type cellulaire n'en exprime qu'une partie. Les enzymes présentes dans une cellule dépendent donc des gènes exprimés : elles reflètent sa **fonction**. Les cellules du pancréas exocrine fabriquent des enzymes digestives (amylase, lipase…), celles du foie des enzymes de stockage du glucose sous forme de glycogène, celles de l'intestin la lactase (chez les personnes qui la produisent à l'âge adulte).\n\nDes **profils d'expression**, qui indiquent quels gènes sont actifs dans chaque tissu, permettent de comparer cet équipement enzymatique : une enzyme abondante dans un seul tissu est un **marqueur** de la spécialisation de ses cellules."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Une enzyme n'est **pas consommée** par la réaction : elle est réutilisée de très nombreuses fois.",
+          "L'enzyme ne « choisit » pas son substrat : c'est la **complémentarité** de forme et de propriétés chimiques entre le site actif et le substrat qui rend la fixation possible.",
+          "La vitesse initiale se mesure sur la **tangente à l'origine**, pas entre le début et la fin de l'expérience.",
+          "Le plateau de la vitesse quand le substrat augmente n'est pas dû à un manque de substrat mais à la **saturation** de l'enzyme.",
+          "Pense au **témoin** sans enzyme : il montre que la réaction ne se fait pas (ou très lentement) sans catalyseur."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "On place de l'amidon avec de l'amylase dans un tube A, et de l'amidon seul dans un tube B, à 37 °C. Après 15 minutes, l'eau iodée reste jaune dans A mais devient bleu-noir dans B. Interpréter.", "answer": "L'eau iodée devient bleu-noir en présence d'amidon. Dans le tube B (témoin), l'amidon est toujours présent. Dans le tube A, il a disparu : l'amylase a catalysé sa transformation (en maltose). Sans enzyme, la réaction est trop lente pour être observée en 15 minutes." },
+          { "question": "On mesure V₀ pour différentes concentrations en substrat : 1 mmol/L → 0,5 ; 2 → 0,9 ; 5 → 1,6 ; 10 → 2,0 ; 20 → 2,1 (en mmol·L⁻¹·min⁻¹). Décrire et expliquer.", "answer": "V₀ augmente avec la concentration en substrat, rapidement d'abord, puis de moins en moins, jusqu'à un plateau vers 2 mmol·L⁻¹·min⁻¹. Quand le substrat est rare, de nombreux sites actifs sont libres et chaque molécule ajoutée accélère la réaction. Quand le substrat est abondant, tous les sites actifs sont occupés en permanence : l'enzyme est saturée et la vitesse ne peut plus augmenter." },
+          { "question": "Une mutation remplace un acide aminé du site actif d'une enzyme. Quelle conséquence peut-on prévoir ?", "answer": "Le site actif peut changer de forme ou de propriétés chimiques. Le substrat risque de ne plus s'y fixer, ou la réaction de ne plus s'y produire : l'enzyme peut devenir moins active, voire inactive. Si cette enzyme est nécessaire au métabolisme, cela peut modifier le phénotype (par exemple une maladie)." },
+          { "question": "La glucose oxydase agit sur le glucose mais pas sur le galactose, molécule presque identique. Qu'est-ce que cela montre ?", "answer": "Cela montre la spécificité de substrat de l'enzyme. Le glucose et le galactose ne diffèrent que par l'orientation d'un groupement : cette petite différence de forme suffit à empêcher le galactose de se fixer correctement dans le site actif. La spécificité repose donc sur une complémentarité très précise entre la structure 3D du site actif et celle du substrat." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qu'est-ce qu'une enzyme ?", "choix": ["Une protéine qui catalyse une réaction chimique", "Un sucre qui fournit de l'énergie", "Un acide nucléique", "Un produit de la réaction"], "reponse": 0, "explication": "Les enzymes sont des protéines qui accélèrent des réactions précises sans être consommées." },
+    { "question": "Où le substrat se fixe-t-il sur l'enzyme ?", "choix": ["Sur le noyau", "Sur n'importe quelle partie de l'enzyme", "Dans le site actif", "Sur l'ADN"], "reponse": 2, "explication": "Le site actif, formé de quelques acides aminés, accueille le substrat." },
+    { "question": "Qu'explique la structure tridimensionnelle d'une enzyme ?", "choix": ["Sa couleur", "Sa spécificité de substrat et de réaction", "Sa présence dans toutes les cellules", "Le fait qu'elle soit consommée"], "reponse": 1, "explication": "La forme du site actif conditionne quel substrat s'y fixe et quelle transformation se produit." },
+    { "question": "Comment détermine-t-on la vitesse initiale d'une réaction enzymatique ?", "choix": ["Par la concentration finale du produit", "Par la durée totale de l'expérience", "Par la quantité d'enzyme ajoutée", "Par la pente de la tangente à l'origine"], "reponse": 3, "explication": "V₀ est la pente de la tangente à la courbe au temps zéro." },
+    { "question": "Pourquoi la vitesse initiale atteint-elle un plateau quand on augmente beaucoup le substrat ?", "choix": ["L'enzyme est détruite", "Tous les sites actifs sont occupés", "Le substrat devient toxique", "Le produit disparaît"], "reponse": 1, "explication": "L'enzyme est saturée : ajouter du substrat ne peut plus accélérer la réaction." },
+    { "question": "Quelle enzyme transforme l'amidon en maltose ?", "choix": ["La lactase", "La catalase", "L'amylase", "La glucose oxydase"], "reponse": 2, "explication": "L'amylase de la salive et du pancréas hydrolyse l'amidon." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Enzyme (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Enzyme" },
+    { "titre": "Site actif (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Site_actif" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

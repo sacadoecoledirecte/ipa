@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "id": "maths/automatismes-evolutions-et-calcul",
+  "titre": "Automatismes : évolutions, calcul numérique et algébrique",
+  "theme": "Automatismes",
+  "resume": "Les réflexes de calcul à avoir sans calculatrice : coefficients multiplicateurs, taux d'évolution global et réciproque, fractions et puissances, identités remarquables, équation produit nul, signe d'une expression du premier degré ou factorisée.",
+  "dureeMin": 35,
+  "motsCles": ["automatismes", "taux d'évolution", "coefficient multiplicateur", "évolutions successives", "évolution réciproque", "pourcentage", "équation produit nul", "signe", "factoriser", "développer", "identités remarquables", "calcul mental"],
+  "fiche": {
+    "label": "Fiche d'automatismes",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Évoluer de t % revient à **multiplier par le coefficient multiplicateur** CM = 1 + t/100 : +15 % donne × 1,15 et −15 % donne × 0,85.",
+        "**Évolutions successives** : on multiplie les coefficients multiplicateurs, on n'additionne jamais les pourcentages. **Évolution réciproque** : son coefficient est 1/CM.",
+        "**Équation produit nul** : A × B = 0 si et seulement si A = 0 ou B = 0.",
+        "**Signe de ax + b** (a ≠ 0) : signe de a à droite de la racine −b/a, signe contraire à gauche.",
+        "**Signe de a(x − x₁)(x − x₂)** : signe de a à l'extérieur des racines, signe contraire entre les racines.",
+        "Ces automatismes, ainsi que ceux de seconde, sont évalués **sans calculatrice** dans la première partie de l'épreuve anticipée."
+      ] },
+      { "type": "partie", "title": "Évolutions et variations", "subtitle": "Pourcentages et coefficients multiplicateurs" },
+      { "type": "formules", "title": "Les formules d'évolution", "items": [
+        { "formula": "CM = 1 + t", "legend": "t est le taux d'évolution écrit en décimal : +12 % donne t = 0,12 et CM = 1,12 ; −12 % donne t = −0,12 et CM = 0,88." },
+        { "formula": "VF = VI × CM", "legend": "VI : valeur initiale, VF : valeur finale." },
+        { "formula": "VI = VF ÷ CM", "legend": "Pour retrouver une valeur initiale, on divise par le coefficient multiplicateur (on ne retire pas le pourcentage)." },
+        { "formula": "t = (VF − VI)/VI = VF/VI − 1", "legend": "Taux d'évolution (variation relative), à multiplier par 100 pour l'avoir en %. VF − VI est la variation absolue." },
+        { "formula": "CM global = CM₁ × CM₂ × … × CMₙ", "legend": "Évolutions successives ; le taux global vaut CM global − 1." },
+        { "formula": "CM réciproque = 1/CM", "legend": "Évolution qui ramène à la valeur initiale ; le taux réciproque vaut 1/CM − 1." }
+      ] },
+      { "type": "methode", "title": "Calculer un taux global ou réciproque", "steps": [
+        "Traduire chaque pourcentage en coefficient multiplicateur.",
+        "Pour un taux global, multiplier les coefficients ; pour un taux réciproque, prendre l'inverse du coefficient.",
+        "Retrancher 1 et traduire en pourcentage, avec le mot « hausse » ou « baisse »."
+      ], "example": "Hausse de 20 % puis baisse de 25 % : 1,2 × 0,75 = 0,9, donc baisse globale de 10 %. Après une hausse de 25 %, pour revenir au prix de départ : 1/1,25 = 0,8, il faut une baisse de 20 %." },
+      { "type": "tableau", "title": "Coefficients à connaître par cœur", "columns": ["Évolution", "CM", "Évolution réciproque"], "rows": [
+        ["+10 %", "1,1", "× 1/1,1 ≈ 0,909 : baisse d'environ 9,1 %"],
+        ["+25 %", "1,25", "× 0,8 : baisse de 20 %"],
+        ["+50 %", "1,5", "× 2/3 : baisse d'environ 33,3 %"],
+        ["+100 %", "2", "× 0,5 : baisse de 50 %"],
+        ["−20 %", "0,8", "× 1,25 : hausse de 25 %"],
+        ["−50 %", "0,5", "× 2 : hausse de 100 %"]
+      ] },
+      { "type": "exemple", "title": "Retrouver un prix avant remise", "statement": "Après une remise de 20 %, un article coûte 36 €. Quel était son prix initial ?", "solution": "Une baisse de 20 % correspond au coefficient 0,8 : VI × 0,8 = 36, donc VI = 36 ÷ 0,8 = 45 €. Vérification : 45 × 0,8 = 36. L'erreur classique serait 36 × 1,2 = 43,20 €." },
+      { "type": "partie", "title": "Calcul numérique et algébrique", "subtitle": "Développer, factoriser, résoudre, étudier un signe" },
+      { "type": "formules", "title": "Règles de calcul de seconde à entretenir", "items": [
+        { "formula": "a/b + c/d = (ad + bc)/(bd) ; (a/b) × (c/d) = (ac)/(bd) ; (a/b) ÷ (c/d) = (a/b) × (d/c)", "legend": "b, c, d non nuls ; on cherche d'abord un dénominateur commun simple." },
+        { "formula": "aⁿ × aᵐ = aⁿ⁺ᵐ ; aⁿ/aᵐ = aⁿ⁻ᵐ ; (aⁿ)ᵐ = aⁿᵐ ; a⁻ⁿ = 1/aⁿ", "legend": "a non nul, n et m entiers relatifs ; très utiles avec les puissances de 10." },
+        { "formula": "(a + b)² = a² + 2ab + b²", "legend": "Première identité remarquable." },
+        { "formula": "(a − b)² = a² − 2ab + b²", "legend": "Deuxième identité remarquable." },
+        { "formula": "(a + b)(a − b) = a² − b²", "legend": "Troisième identité remarquable, très utilisée pour factoriser une différence de deux carrés." }
+      ] },
+      { "type": "methode", "title": "Résoudre une équation produit nul", "steps": [
+        "Tout ramener d'un côté pour avoir « … = 0 ».",
+        "Factoriser (facteur commun ou identité remarquable).",
+        "Écrire : un produit est nul si et seulement si l'un de ses facteurs est nul, puis résoudre chaque équation du premier degré."
+      ], "example": "x² = 5x ⇔ x² − 5x = 0 ⇔ x(x − 5) = 0 ⇔ x = 0 ou x = 5. Diviser par x aurait fait perdre la solution 0." },
+      { "type": "methode", "title": "Étudier le signe d'une expression factorisée", "steps": [
+        "Chercher la valeur qui annule chaque facteur du premier degré.",
+        "Pour un facteur ax + b : signe de a à droite de sa racine, signe contraire à gauche.",
+        "Dresser le tableau de signes avec les racines rangées dans l'ordre croissant, puis appliquer la règle des signes pour le produit.",
+        "Raccourci pour a(x − x₁)(x − x₂) : signe de a à l'extérieur des racines, signe contraire entre elles."
+      ], "example": "(2x − 4)(3 − x) : 2x − 4 s'annule en 2 (négatif avant, positif après) ; 3 − x s'annule en 3 (positif avant, négatif après). Produit : négatif sur ]−∞ ; 2[, positif sur ]2 ; 3[, négatif sur ]3 ; +∞[. On retrouve le raccourci : (2x − 4)(3 − x) = −2(x − 2)(x − 3), avec a = −2 < 0, positif entre les racines." },
+      { "type": "exemple", "title": "Factoriser par un facteur commun", "statement": "Factoriser A = (x + 1)(2x − 3) − (x + 1)(x + 4), puis résoudre A = 0.", "solution": "Le facteur commun est (x + 1) : A = (x + 1)[(2x − 3) − (x + 4)] = (x + 1)(x − 7). Attention au signe moins devant la parenthèse. Vérification en développant : x² − 6x − 7 des deux façons. A = 0 ⇔ x = −1 ou x = 7." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Une hausse de 10 % suivie d'une baisse de 10 % n'est pas nulle : 1,1 × 0,9 = 0,99, soit une baisse de 1 %.",
+        "Deux hausses de 10 % ne font pas 20 % : 1,1² = 1,21, soit 21 %.",
+        "(a + b)² n'est pas égal à a² + b² : il manque le double produit 2ab.",
+        "x² = 9 a deux solutions, −3 et 3 ; (x − 3)² = 0 n'en a qu'une, 3.",
+        "Multiplier ou diviser une inégalité par un nombre négatif change son sens : −2x < 6 ⇔ x > −3.",
+        "Un pourcentage de pourcentage se multiplie : 30 % de 40 % font 12 %."
+      ] },
+      { "type": "astuce", "title": "Calculer vite sans calculatrice", "items": [
+        "10 % d'un nombre : diviser par 10 ; 5 % : la moitié de 10 % ; 1 % : diviser par 100.",
+        "Diviser par 0,8 revient à multiplier par 1,25 ; diviser par 1,25 revient à multiplier par 0,8 ; diviser par 0,5 revient à multiplier par 2.",
+        "Avec des puissances de 10, regrouper les nombres d'un côté et les puissances de l'autre : (3 × 10⁴) × (5 × 10⁻⁶) = 15 × 10⁻² = 0,15.",
+        "Toujours contrôler un résultat par un ordre de grandeur."
+      ] },
+      { "type": "exercices", "title": "Questions flash corrigées (sans calculatrice)", "items": [
+        { "question": "Un article à 80 € augmente de 15 %. Quel est son nouveau prix ?", "answer": "80 × 1,15 = 92 €. (10 % font 8 € et 5 % font 4 €, soit 12 € de hausse.)" },
+        { "question": "Un prix passe de 50 € à 42 €. Quel est le taux d'évolution ?", "answer": "(42 − 50)/50 = −8/50 = −0,16 : baisse de 16 %." },
+        { "question": "Après une hausse de 25 %, une population compte 1 500 individus. Combien en comptait-elle avant ?", "answer": "1 500 ÷ 1,25 = 1 500 × 0,8 = 1 200 individus." },
+        { "question": "Quelle est l'évolution globale d'une baisse de 20 % suivie d'une hausse de 20 % ?", "answer": "0,8 × 1,2 = 0,96 : baisse globale de 4 %." },
+        { "question": "Un prix a baissé de 50 %. Quelle évolution le ramène à sa valeur initiale ?", "answer": "CM réciproque : 1/0,5 = 2, soit une hausse de 100 %." },
+        { "question": "Calculer 2/3 + 5/6.", "answer": "4/6 + 5/6 = 9/6 = 3/2." },
+        { "question": "Écrire (3 × 10⁴) × (5 × 10⁻⁶) en écriture scientifique.", "answer": "15 × 10⁻² = 1,5 × 10⁻¹." },
+        { "question": "Résoudre (x + 2)(3x − 1) = 0.", "answer": "x + 2 = 0 ou 3x − 1 = 0, donc x = −2 ou x = 1/3." },
+        { "question": "Pour quelles valeurs de x l'expression 5 − 2x est-elle positive ?", "answer": "5 − 2x ≥ 0 ⇔ −2x ≥ −5 ⇔ x ≤ 5/2 (on divise par −2, le sens change). Elle est positive sur ]−∞ ; 5/2]." },
+        { "question": "Développer et réduire (x − 4)(x + 4) − (x − 1)².", "answer": "x² − 16 − (x² − 2x + 1) = x² − 16 − x² + 2x − 1 = 2x − 17." },
+        { "question": "Factoriser 4x² − 12x + 9 et 9x² − 25.", "answer": "4x² − 12x + 9 = (2x)² − 2 × 2x × 3 + 3² = (2x − 3)². 9x² − 25 = (3x)² − 5² = (3x − 5)(3x + 5)." },
+        { "question": "Sur quel ensemble l'expression (x − 1)(x + 4) est-elle strictement négative ?", "answer": "Racines −4 et 1 ; le coefficient de x² vaut 1 > 0, donc l'expression est négative entre les racines : sur ]−4 ; 1[." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Par quel nombre multiplie-t-on une quantité qui baisse de 7 % ?", "choix": ["0,07", "1,07", "0,93", "0,3"], "reponse": 2, "explication": "CM = 1 − 0,07 = 0,93." },
+    { "question": "Deux hausses successives de 10 % correspondent à une hausse de :", "choix": ["20 %", "21 %", "11 %", "100 %"], "reponse": 1, "explication": "1,1 × 1,1 = 1,21, soit +21 %." },
+    { "question": "Un prix augmente de 25 %. Quelle baisse le ramène au prix initial ?", "choix": ["25 %", "75 %", "15 %", "20 %"], "reponse": 3, "explication": "1/1,25 = 0,8 : il faut une baisse de 20 %." },
+    { "question": "Quelles sont les solutions de x(x − 3) = 0 ?", "choix": ["0 et 3", "3 seulement", "−3 et 0", "0 et −3 et 3"], "reponse": 0, "explication": "Un produit est nul si l'un des facteurs est nul : x = 0 ou x = 3." },
+    { "question": "Quelle est la forme développée de (2x − 5)² ?", "choix": ["4x² − 25", "4x² − 10x + 25", "4x² − 20x + 25", "2x² − 20x + 25"], "reponse": 2, "explication": "(2x)² − 2 × 2x × 5 + 5² = 4x² − 20x + 25." },
+    { "question": "Le signe de −3(x − 1)(x − 4) est positif :", "choix": ["sur ]1 ; 4[", "sur ]−∞ ; 1[ et ]4 ; +∞[", "pour tout réel x", "jamais"], "reponse": 0, "explication": "Le coefficient −3 est négatif : l'expression est du signe de −3 à l'extérieur des racines, du signe contraire (positif) entre 1 et 4." },
+    { "question": "Un prix passe de 40 € à 50 €. Le taux d'évolution est :", "choix": ["+20 %", "+10 %", "+25 %", "+50 %"], "reponse": 2, "explication": "(50 − 40)/40 = 10/40 = 0,25, soit +25 %." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Taux d'évolution (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Taux_d%27%C3%A9volution" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

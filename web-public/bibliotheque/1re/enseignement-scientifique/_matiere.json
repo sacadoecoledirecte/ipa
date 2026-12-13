@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique",
+  "nom": "Enseignement scientifique",
+  "court": "ES",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": { "titre": "Programme d'enseignement scientifique de première générale (arrêté du 30 mai 2023, BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+  "chapitres": [
+    "elements-chimiques-et-nucleosynthese",
+    "radioactivite-et-demi-vie",
+    "les-cristaux",
+    "la-cellule-vivante",
+    "le-rayonnement-solaire",
+    "le-bilan-radiatif-terrestre",
+    "photosynthese-et-energie-du-vivant",
+    "diversite-des-sources-d-energie",
+    "la-forme-de-la-terre",
+    "age-de-la-terre",
+    "la-terre-dans-l-univers",
+    "son-et-musique",
+    "le-son-une-information-a-coder",
+    "entendre-et-proteger-son-audition"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "format": 1,
+  "id": "francais-bac/versification",
+  "titre": "La versification : lire et analyser un poème",
+  "theme": "Outils d'analyse",
+  "resume": "Compter les syllabes (e muet, élision, diérèse), reconnaître les vers et la césure, analyser les rimes, les strophes et les formes fixes comme le sonnet, repérer enjambement, rejet et contre-rejet, et interpréter ces effets.",
+  "dureeMin": 40,
+  "motsCles": ["versification", "alexandrin", "syllabe", "e muet", "diérèse", "césure", "rimes", "sonnet", "enjambement", "rejet", "strophe", "poésie"],
+  "fiche": {
+    "label": "Fiche outil",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **vers** se mesure en **syllabes** prononcées : l'alexandrin en compte 12, le décasyllabe 10, l'octosyllabe 8.",
+          "Le **e muet** se prononce devant une consonne, s'élide devant une voyelle ou un h muet, et ne compte jamais en fin de vers.",
+          "L'**alexandrin** classique est coupé en son milieu par une **césure** (6 + 6) : ses deux moitiés sont les **hémistiches**.",
+          "Les rimes s'analysent par leur **disposition** (plates, croisées, embrassées), leur **richesse** (pauvre, suffisante, riche) et leur **genre** (masculin, féminin).",
+          "Le **sonnet** compte 14 vers : deux quatrains puis deux tercets."
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Compter les syllabes",
+        "text": "On compte les syllabes prononcées. Le e muet (non accentué) compte devant une consonne ; il ne compte pas devant une voyelle ou un h muet (élision) ; il ne compte jamais en fin de vers. Un groupe de voyelles peut être prononcé en deux syllabes (diérèse : vi-o-lons) ou en une seule (synérèse : hier prononcé en une syllabe).",
+        "example": "« Pour / qui / sont / ces / ser / pents // qui / sif / flent / sur / vos / tê(tes) ? » (Racine, Andromaque) : 12 syllabes ; la fin de « têtes » ne compte pas. « Ma / jeu / nes / se / ne / fut // qu'un / té / né / breux / o / ra(ge) » (Baudelaire) : le e de « jeunesse » compte, car il est suivi d'une consonne."
+      },
+      {
+        "type": "tableau",
+        "title": "Les principaux vers",
+        "columns": ["Vers", "Syllabes", "Remarques et exemple"],
+        "rows": [
+          ["Alexandrin", "12", "Vers de la tragédie classique et de très nombreux poèmes ; césure à l'hémistiche (6 / 6)."],
+          ["Décasyllabe", "10", "Vers des chansons de geste et de nombreux sonnets du XVIe siècle ; souvent coupé 4 / 6."],
+          ["Octosyllabe", "8", "Vers léger, fréquent dans la poésie lyrique et la chanson."],
+          ["Vers courts", "Moins de 8", "« Les sanglots longs / Des violons » (Verlaine) : 4 syllabes chacun, avec la diérèse « vi-o-lons »."],
+          ["Vers libre", "Variable", "Pas de nombre de syllabes fixe ni de rime obligatoire (poésie moderne)."]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Césure, coupe, enjambement",
+        "items": [
+          { "term": "Césure", "definition": "Pause principale à l'intérieur du vers ; dans l'alexandrin classique, après la 6e syllabe." },
+          { "term": "Hémistiche", "definition": "Chacune des deux moitiés de l'alexandrin." },
+          { "term": "Coupe", "definition": "Pause secondaire à l'intérieur d'un hémistiche ; elle crée le rythme (binaire, ternaire…)." },
+          { "term": "Enjambement", "definition": "La phrase déborde d'un vers sur le suivant, sans pause en fin de vers." },
+          { "term": "Rejet", "definition": "Élément court rejeté au début du vers suivant, et ainsi mis en valeur. « Accrochant follement aux herbes des haillons / D'argent » (Rimbaud)." },
+          { "term": "Contre-rejet", "definition": "Élément court placé en fin de vers, qui commence une phrase poursuivie au vers suivant. « Souriant comme / Sourirait un enfant malade » (Rimbaud)." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les rimes",
+        "columns": ["Critère", "Types", "Exemple"],
+        "rows": [
+          ["Disposition", "Plates ou suivies (AABB), croisées (ABAB), embrassées (ABBA)", "« Demain, dès l'aube… » (Hugo) : campagne / attends / montagne / longtemps = rimes croisées"],
+          ["Richesse", "Pauvre (un son commun, la voyelle), suffisante (deux sons), riche (trois sons ou plus)", "ami / joli (pauvre) ; bruit / nuit (suffisante) ; Harfleur / fleur (riche)"],
+          ["Genre", "Féminine : terminée par un e muet (-e, -es, -ent) ; masculine : toutes les autres. La poésie classique les alterne.", "campagne (féminine) / attends (masculine)"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Strophes et formes fixes",
+        "columns": ["Nom", "Définition"],
+        "rows": [
+          ["Distique, tercet, quatrain, quintil, sizain", "Strophes de 2, 3, 4, 5, 6 vers."],
+          ["Sonnet", "14 vers : deux quatrains puis deux tercets, souvent en alexandrins ; le dernier vers, la chute, est souvent mis en valeur. Forme venue d'Italie, introduite en France au XVIe siècle."],
+          ["Ballade, rondeau", "Formes fixes de la fin du Moyen Âge, construites sur un refrain."],
+          ["Poème en prose", "Poème sans vers, en paragraphes (Baudelaire, Petits poèmes en prose)."],
+          ["Vers libres", "Vers de longueurs variables, sans rime régulière."]
+        ]
+      },
+      {
+        "type": "extrait",
+        "title": "Un sonnet : « Le Dormeur du val »",
+        "author": "Arthur Rimbaud, poème daté d'octobre 1870 (texte de l'édition de Paul Hartmann)",
+        "lines": [
+          "C'est un trou de verdure où chante une rivière",
+          "Accrochant follement aux herbes des haillons",
+          "D'argent ; où le soleil, de la montagne fière,",
+          "Luit : c'est un petit val qui mousse de rayons.",
+          "",
+          "Un soldat jeune, bouche ouverte, tête nue,",
+          "Et la nuque baignant dans le frais cresson bleu,",
+          "Dort ; il est étendu dans l'herbe, sous la nue,",
+          "Pâle dans son lit vert où la lumière pleut.",
+          "",
+          "Les pieds dans les glaïeuls, il dort. Souriant comme",
+          "Sourirait un enfant malade, il fait un somme :",
+          "Nature, berce-le chaudement : il a froid.",
+          "",
+          "Les parfums ne font pas frissonner sa narine ;",
+          "Il dort dans le soleil, la main sur sa poitrine",
+          "Tranquille. Il a deux trous rouges au côté droit."
+        ]
+      },
+      {
+        "type": "analyse",
+        "title": "Analyser la versification : exemples",
+        "items": [
+          {
+            "quote": "Demain, dès l'aube, à l'heure où blanchit la campagne,",
+            "device": "Alexandrin : De / main / dès / l'au / b(e) à / l'heu // r(e) où / blan / chit / la / cam / pa(gne)",
+            "meaning": "Les e muets de « aube » et « heure » s'élident devant une voyelle ; celui de « campagne » ne compte pas en fin de vers. La césure tombe après « l'heure » : le premier hémistiche fixe le moment, le second ouvre le paysage (Hugo)."
+          },
+          {
+            "quote": "Les sanglots longs / Des violons",
+            "device": "Vers de 4 syllabes ; diérèse « vi-o-lons »",
+            "meaning": "La diérèse allonge le mot et fait entendre la plainte de l'instrument ; les vers très courts et les sons répétés créent une musique monotone (Verlaine)."
+          },
+          {
+            "quote": "Accrochant follement aux herbes des haillons / D'argent",
+            "device": "Enjambement et rejet de « D'argent »",
+            "meaning": "Le rejet met en valeur l'éclat de la lumière sur l'eau : les « haillons » deviennent précieux."
+          },
+          {
+            "quote": "Un soldat jeune, bouche ouverte, tête nue, / Et la nuque baignant dans le frais cresson bleu, / Dort",
+            "device": "Rejet du verbe « Dort » au début du vers 7",
+            "meaning": "Le verbe principal, attendu depuis deux vers, est mis en relief : tout insiste sur ce « sommeil », qui se révélera être la mort."
+          },
+          {
+            "quote": "Il dort dans le soleil, la main sur sa poitrine / Tranquille. Il a deux trous rouges au côté droit.",
+            "device": "Rejet de « Tranquille », phrase brève finale : la chute du sonnet",
+            "meaning": "Le dernier vers révèle brutalement la mort du soldat : tout le sonnet préparait cette chute. Le sonnet est irrégulier : ses quatrains ont des rimes croisées (ABAB CDCD) au lieu des rimes embrassées du sonnet classique."
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser la versification dans un commentaire",
+        "steps": [
+          "Identifie la forme : nombre de vers, strophes, forme fixe éventuelle.",
+          "Compte les syllabes de quelques vers pour identifier le mètre.",
+          "Repère la disposition des rimes et les rimes remarquables, qui rapprochent des mots.",
+          "Observe le rythme : césure, coupes, enjambements, rejets.",
+          "Interprète : ne relève une particularité que si elle sert le sens (mise en relief, rupture, harmonie)."
+        ],
+        "example": "Dans « Demain, dès l'aube… », la rime « tombe » (verbe, v. 9) / « tombe » (nom, v. 11) rapproche la chute du jour et la sépulture : la rime elle-même annonce la mort."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Oublier que le e muet compte devant une consonne : « jeu-nes-se » compte 3 syllabes dans « Ma jeunesse ne fut ».",
+          "Compter le e muet de fin de vers : il ne compte jamais.",
+          "Confondre rime féminine et mot féminin : « le monde » donne une rime féminine (e muet final).",
+          "Confondre enjambement (la phrase continue) et rejet (le mot rejeté est court et mis en valeur).",
+          "Décrire la versification sans l'interpréter."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pour compter, frappe chaque syllabe du doigt sur la table en lisant lentement.",
+          "Rimes embrassées : ABBA, les deux A « embrassent » les deux B.",
+          "Pour le genre de la rime, regarde la fin du mot : un e muet final (-e, -es, ou -ent d'un verbe comme « chantent ») donne une rime féminine ; attention, les terminaisons en -aient (ils chantaient) comptent comme masculines."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Combien de syllabes dans « La rue assourdissante autour de moi hurlait » (Baudelaire) ? Où est la césure ?",
+            "answer": "La / ru(e) / as / sour / dis / san // t(e) au / tour / de / moi / hur / lait : 12 syllabes. Le e de « rue » et celui de « assourdissante » s'élident devant une voyelle. La césure tombe après « assourdissante » (6e syllabe) : c'est un alexandrin."
+          },
+          {
+            "question": "Rimes des vers 5 à 8 de « Demain, dès l'aube… » : « pensées / bruit / croisées / nuit ». Disposition et genre ?",
+            "answer": "Rimes croisées (ABAB). « pensées » et « croisées » sont des rimes féminines (e muet final) ; « bruit » et « nuit » sont masculines : rimes féminines et masculines alternent."
+          },
+          {
+            "question": "Qu'est-ce qu'un sonnet ? Pourquoi « Le Dormeur du val » en est-il un ?",
+            "answer": "Un poème à forme fixe de 14 vers, deux quatrains puis deux tercets. « Le Dormeur du val » en a la structure (4 + 4 + 3 + 3 vers, en alexandrins), même si ses rimes ne suivent pas le modèle classique."
+          },
+          {
+            "question": "Repère et interprète le contre-rejet des vers 9-10 du « Dormeur du val ».",
+            "answer": "« Souriant comme » est placé en fin de vers 9, alors que la comparaison se poursuit au vers 10 (« Sourirait un enfant malade »). La phrase déborde le vers : la comparaison est mise en attente, et l'adjectif « malade » introduit discrètement le malaise avant la révélation finale."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien de syllabes compte un alexandrin ?",
+      "choix": ["8", "10", "12", "14"],
+      "reponse": 2,
+      "explication": "L'alexandrin compte 12 syllabes, en deux hémistiches de 6."
+    },
+    {
+      "question": "Le e muet en fin de vers…",
+      "choix": ["ne compte jamais", "compte toujours", "compte devant une consonne", "compte s'il est suivi de -s"],
+      "reponse": 0,
+      "explication": "En fin de vers, le e muet ne se compte pas."
+    },
+    {
+      "question": "Prononcer « vi-o-lons » en trois syllabes est…",
+      "choix": ["une synérèse", "une diérèse", "une élision", "une césure"],
+      "reponse": 1,
+      "explication": "La diérèse sépare en deux syllabes deux voyelles qui se suivent."
+    },
+    {
+      "question": "Des rimes ABBA sont…",
+      "choix": ["plates", "croisées", "suivies", "embrassées"],
+      "reponse": 3,
+      "explication": "Les rimes A encadrent les rimes B : rimes embrassées."
+    },
+    {
+      "question": "« Harfleur / fleur » forment une rime…",
+      "choix": ["pauvre", "suffisante", "riche", "féminine"],
+      "reponse": 2,
+      "explication": "Les deux mots partagent au moins trois sons ([f], [l], la voyelle et [r]) : la rime est riche ; elle est masculine."
+    },
+    {
+      "question": "Combien de vers compte un sonnet ?",
+      "choix": ["12", "16", "10", "14"],
+      "reponse": 3,
+      "explication": "Deux quatrains et deux tercets : 14 vers."
+    },
+    {
+      "question": "Un mot court placé au début du vers suivant et mis en valeur est…",
+      "choix": ["un rejet", "un contre-rejet", "une césure", "un hémistiche"],
+      "reponse": 0,
+      "explication": "Le rejet prolonge la phrase sur le vers suivant par un élément bref, mis en relief."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Rimbaud, « Le Dormeur du val » (Wikisource, édition Hartmann)", "url": "https://fr.wikisource.org/wiki/%C5%92uvres_(Rimbaud)/Po%C3%A9sies/Le_Dormeur_du_Val" },
+    { "titre": "Verlaine, « Chanson d'automne », Poèmes saturniens, 1866 (Wikisource)", "url": "https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens_(1866)/Chanson_d%E2%80%99automne" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

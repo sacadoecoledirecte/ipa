@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "id": "allemand/axe-6-l-allemagne-dans-le-monde",
+  "titre": "Axe 6 : L'Allemagne dans le monde",
+  "theme": "Axes culturels",
+  "resume": "L'axe obligatoire de 1re : émigration allemande, soft power (Goethe-Institut, fondations), colonialisme allemand et ses traces, politique étrangère depuis 1945. Vocabulaire traduit, repères vérifiés, structures, méthode de l'exposé et exercices.",
+  "dureeMin": 50,
+  "motsCles": ["l'Allemagne dans le monde", "Auswanderung", "Soft Power", "Goethe-Institut", "Kolonialismus", "Platz an der Sonne", "Herero und Nama", "Benin-Bronzen", "Außenpolitik", "Zeitenwende", "Élysée-Vertrag", "Ostpolitik", "Kniefall"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "C'est l'**axe obligatoire** de 1re en voie générale (vivement recommandé en voie technologique) : il interroge l'**influence** de l'Allemagne dans le monde, hier et aujourd'hui, par ses migrants, sa culture, ses colonies, son économie et sa diplomatie.",
+        "Quatre objets d'étude possibles : **Deutschland Auswanderungsland** (l'émigration germanophone) ; **Die deutsche Soft Power** ; **Platz an der Sonne** (le colonialisme allemand et ses traces) ; **« Unser Land ist keine Insel »** (la politique étrangère de l'Allemagne).",
+        "Repères à connaître : l'émigration vers l'Amérique au XIXe siècle (Bremerhaven, **Levi Strauss**), le **Goethe-Institut** (1951), la **conférence de Berlin** (1884-1885), le **génocide des Herero et des Nama** (1904-1908), le traité de l'**Élysée** (1963), l'**Ostpolitik** de Willy Brandt, la **Zeitenwende** (2022).",
+        "Pour en parler : les **marqueurs de temps** (während + génitif, nachdem + plus-que-parfait, bevor, seit), **Einfluss haben auf + acc.**, **eine Rolle spielen**, le **passif** pour les faits historiques."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**Welche Rolle hat Deutschland in der Welt gespielt und welche spielt es heute?** Longtemps pays d'émigration, puissance coloniale tardive, responsable de deux guerres mondiales, l'Allemagne a choisi après 1945 une politique étrangère prudente, multilatérale et pacifique. La guerre en Ukraine (2022) l'oblige à repenser ce rôle." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Wortschatz" },
+      { "type": "definitions", "title": "Politique étrangère et influence", "items": [
+        { "term": "die Außenpolitik", "definition": "la politique étrangère. **Das Auswärtige Amt** : le ministère des Affaires étrangères ; **der Außenminister** : le ministre des Affaires étrangères." },
+        { "term": "die Botschaft (-en) / der Botschafter (-)", "definition": "l'ambassade / l'ambassadeur. **Das Konsulat** : le consulat." },
+        { "term": "die Verhandlung (-en) / verhandeln", "definition": "la négociation / négocier. **Einen Vertrag schließen** : conclure un traité." },
+        { "term": "das Bündnis (-se) / der Verbündete (-n)", "definition": "l'alliance / l'allié. **Die NATO**, **die Vereinten Nationen (UNO)**, **die Europäische Union (EU)**." },
+        { "term": "Einfluss haben auf + acc.", "definition": "avoir de l'influence sur. **Eine wichtige Rolle spielen** : jouer un rôle important." },
+        { "term": "die Weltmacht (¨-e) / die Großmacht", "definition": "la puissance mondiale / la grande puissance." },
+        { "term": "der Export / die Exportnation", "definition": "l'exportation / la nation exportatrice. **Der Mittelstand** : les PME, colonne vertébrale de l'économie." },
+        { "term": "intervenieren / neutral bleiben / sich zurück/halten", "definition": "intervenir / rester neutre / se tenir en retrait." }
+      ] },
+      { "type": "definitions", "title": "Émigration et colonialisme", "items": [
+        { "term": "die Auswanderung / der Auswanderer", "definition": "l'émigration / l'émigrant. **Nach Amerika aus/wandern** : émigrer en Amérique." },
+        { "term": "die Kolonie (-n) / der Kolonialismus", "definition": "la colonie / le colonialisme. **Kolonien erobern** : conquérir des colonies ; **die Kolonialmacht** : la puissance coloniale." },
+        { "term": "der Aufstand (¨-e)", "definition": "le soulèvement, la révolte. **Niederschlagen** : réprimer." },
+        { "term": "der Völkermord", "definition": "le génocide. **Als Völkermord anerkennen** : reconnaître comme génocide." },
+        { "term": "sich entschuldigen für + acc.", "definition": "s'excuser pour, demander pardon de." },
+        { "term": "die Rückgabe / zurück/geben", "definition": "la restitution / rendre. **Die Raubkunst** : les œuvres d'art spoliées." },
+        { "term": "die Erinnerungskultur", "definition": "la culture de la mémoire : la manière dont un pays se souvient de son passé." },
+        { "term": "die Spur (-en)", "definition": "la trace. **Spuren hinterlassen** : laisser des traces." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Das muss man wissen" },
+      { "type": "definitions", "title": "Deutschland Auswanderungsland", "items": [
+        { "term": "L'émigration du XIXe siècle", "definition": "Pauvreté, famines, échec de la révolution de 1848 : plus de cinq millions d'Allemands partent pour les États-Unis au XIXe siècle, beaucoup par le port de **Bremerhaven** (le **Deutsches Auswandererhaus** y raconte leur histoire). Des dizaines de millions d'Américains ont aujourd'hui des ancêtres allemands." },
+        { "term": "Levi Strauss", "definition": "Né en 1829 à Buttenheim (Franconie), il émigre en 1847 et fonde une entreprise à San Francisco ; en 1873, il fait breveter avec Jacob Davis le pantalon en toile renforcé de rivets : le **jean**." },
+        { "term": "L'Amérique du Sud", "definition": "Des colonies allemandes s'installent aussi au Brésil, au Chili ou en Argentine. La ville de **Blumenau** (Brésil), fondée en 1850 par Hermann Blumenau, fête chaque année son Oktoberfest." },
+        { "term": "Kafka, Amerika", "definition": "Le roman inachevé de Franz Kafka (publié en 1927, après sa mort) suit un jeune émigrant perdu dans une Amérique rêvée et inquiétante." }
+      ] },
+      { "type": "definitions", "title": "Die deutsche Soft Power", "items": [
+        { "term": "Le Goethe-Institut", "definition": "Fondé en **1951**, il fait connaître la langue et la culture allemandes à travers un réseau de plus de 150 instituts dans le monde (cours, examens, bibliothèques, festivals)." },
+        { "term": "DAAD et Deutsche Welle", "definition": "Le **DAAD** (Office allemand d'échanges universitaires) attribue des bourses à des étudiants du monde entier ; la **Deutsche Welle** est le média international allemand (radio, télévision, internet, en plus de 30 langues)." },
+        { "term": "Les fondations politiques", "definition": "Chaque grand parti a sa fondation, active à l'étranger : Konrad-Adenauer-Stiftung (CDU), Friedrich-Ebert-Stiftung (SPD), Heinrich-Böll-Stiftung (Verts), Rosa-Luxemburg-Stiftung (Die Linke)… S'y ajoutent des fondations privées (Robert Bosch Stiftung) et des œuvres caritatives (Caritas)." },
+        { "term": "Image et attractivité", "definition": "Qualité « Made in Germany », universités sans frais de scolarité élevés, football, musique classique, passeports allemand, autrichien et suisse parmi les plus puissants au monde : l'espace germanophone attire et rayonne." }
+      ] },
+      { "type": "definitions", "title": "Platz an der Sonne : le colonialisme allemand", "items": [
+        { "term": "Une puissance coloniale tardive", "definition": "À partir de 1884, l'Empire allemand acquiert des colonies : **Deutsch-Südwestafrika** (Namibie), le **Cameroun**, le **Togo**, **Deutsch-Ostafrika** (Tanzanie, Rwanda, Burundi), des îles du Pacifique (Nouvelle-Guinée, Samoa) et le comptoir chinois de **Kiautschou** (Tsingtao), loué en 1898. La bière Tsingtao vient d'une brasserie fondée en 1903." },
+        { "term": "La conférence de Berlin (1884-1885)", "definition": "Réunie par Bismarck, elle fixe les règles du partage de l'Afrique entre puissances européennes, sans aucun Africain à la table." },
+        { "term": "« Platz an der Sonne »", "definition": "En 1897, le futur chancelier **Bernhard von Bülow** réclame au Reichstag « une place au soleil » pour l'Allemagne : l'expression résume l'ambition impériale (Weltpolitik)." },
+        { "term": "Le génocide des Herero et des Nama", "definition": "En Namibie, après le soulèvement des Herero (1904), les troupes du général von Trotha les repoussent dans le désert : des dizaines de milliers de Herero et de Nama meurent (1904-1908). En 2021, l'Allemagne reconnaît ces crimes comme un **génocide** et promet 1,1 milliard d'euros d'aide." },
+        { "term": "Les traces aujourd'hui", "definition": "L'Allemagne perd ses colonies par le traité de **Versailles** (1919). Le débat porte aujourd'hui sur les noms de rues, les musées (le **Humboldt Forum** de Berlin) et les restitutions : en 2022, l'Allemagne transfère au Nigeria la propriété de plus de 1 000 **bronzes du Bénin**. Le roman **Morenga** d'Uwe Timm (1978) raconte la guerre en Namibie." }
+      ] },
+      { "type": "chronologie", "title": "La politique étrangère depuis 1945", "items": [
+        { "date": "1955", "event": "La RFA de Konrad Adenauer entre dans l'**OTAN** : c'est l'ancrage à l'Ouest (Westbindung). En 1957, elle fonde la CEE avec la France, l'Italie et le Benelux." },
+        { "date": "1963", "event": "**Traité de l'Élysée** (22 janvier) entre de Gaulle et Adenauer : la réconciliation franco-allemande ; création de l'OFAJ la même année." },
+        { "date": "1970", "event": "**Ostpolitik** : le chancelier Willy Brandt s'agenouille devant le monument du ghetto de Varsovie (**Kniefall**, 7 décembre). Prix Nobel de la paix en 1971." },
+        { "date": "1973", "event": "La RFA et la RDA entrent à l'**ONU**." },
+        { "date": "1990", "event": "Traité « 2 + 4 » (12 septembre) puis **réunification** (3 octobre) : l'Allemagne retrouve sa pleine souveraineté." },
+        { "date": "1999", "event": "Kosovo : première participation de la Bundeswehr à des combats depuis 1945. En 2003, le chancelier Schröder refuse la guerre en Irak." },
+        { "date": "2022", "event": "Après l'invasion de l'Ukraine par la Russie, le chancelier Olaf Scholz annonce une « **Zeitenwende** » (27 février) : fonds spécial de 100 milliards d'euros pour l'armée, fin de la dépendance au gaz russe, aide massive à l'Ukraine." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Nützliche Strukturen" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["situer dans le temps", "während + génitif", "**Während der** Berliner Konferenz legten die europäischen Mächte Regeln für die Aufteilung Afrikas fest."],
+        ["dire ce qui s'est passé avant", "nachdem + plus-que-parfait", "**Nachdem** Deutschland den Krieg **verloren hatte**, musste es seine Kolonien abgeben."],
+        ["dire la durée", "von … bis … / seit + datif", "Deutschland hatte **vom** Ende des 19. Jahrhunderts **bis** 1919 Kolonien. **Seit** 1951 gibt es das Goethe-Institut."],
+        ["parler d'influence", "Einfluss haben auf + acc. / eine Rolle spielen", "Deutschland **hat** großen **Einfluss auf** die Politik der EU. Es **spielt** eine wichtige **Rolle** in der NATO."],
+        ["présenter un fait", "passif", "Der Völkermord an den Herero und Nama **wurde** 2021 offiziell **anerkannt**."],
+        ["donner son avis nuancé", "zwar … aber / trotzdem", "Die Rückgabe der Bronzen ist **zwar** ein wichtiger Schritt, **aber** sie reicht nicht."]
+      ] },
+      { "type": "methode", "title": "Construire un exposé oral sur un événement ou un personnage", "steps": [
+        "J'annonce le sujet et la question (Ich möchte euch heute … vorstellen. Ich frage mich, ob / warum …).",
+        "J'annonce mon plan en deux ou trois parties (Zuerst …, dann …, zum Schluss …).",
+        "Je présente le contexte et les faits dans l'ordre avec des marqueurs de temps précis (im Jahr 1904, danach, während …).",
+        "J'explique les conséquences et les traces aujourd'hui (Heute … / Bis heute …).",
+        "Je conclus en répondant à la question et je donne mon avis ; je prévois une question pour lancer le débat (Was meint ihr dazu?)."
+      ], "example": "Ich möchte euch heute den Völkermord an den Herero und Nama vorstellen. Ich frage mich, warum Deutschland ihn erst 2021 anerkannt hat. Zuerst erkläre ich den Kontext, dann die Ereignisse, zum Schluss die Debatte von heute. Deutsch-Südwestafrika war ab 1884 eine deutsche Kolonie. 1904 erhoben sich die Herero gegen die Kolonialherren. Danach wurden sie in die Wüste getrieben, wo Zehntausende starben. Lange wurde dieses Kapitel vergessen. Erst 2021 hat Deutschland den Völkermord offiziell anerkannt. Meiner Meinung nach ist diese Erinnerung wichtig, damit man aus der Geschichte lernt. Was meint ihr dazu?" },
+      { "type": "attention", "title": "", "items": [
+        "**Während** + génitif = pendant (während **des** Krieges) ; **während** + verbe à la fin = tandis que (während er arbeitete…).",
+        "**Nachdem** demande un temps antérieur : plus-que-parfait si la principale est au passé (nachdem er **gegangen war**, …).",
+        "**Die Botschaft** = l'ambassade **et** le message : le contexte décide.",
+        "**Das Auswärtige Amt** se décline comme un adjectif : im Auswärtig**en** Amt.",
+        "Le **Kniefall** de Brandt a eu lieu à **Varsovie** (devant le monument aux héros du ghetto), pas à Berlin."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Reliez avec nachdem : « Deutschland verlor den Ersten Weltkrieg. Es musste seine Kolonien abgeben. »", "answer": "**Nachdem Deutschland den Ersten Weltkrieg verloren hatte, musste es seine Kolonien abgeben.** Plus-que-parfait dans la subordonnée ; la subordonnée occupe la 1re place, donc le verbe conjugué (musste) vient juste après." },
+        { "question": "Traduisez : « Pendant la guerre, beaucoup d'artistes allemands ont vécu en exil aux États-Unis. »", "answer": "**Während des Krieges lebten viele deutsche Künstler im Exil in den USA.** Während + génitif (des Krieges) ; inversion sujet-verbe après le complément de temps." },
+        { "question": "Complétez avec la bonne préposition et le bon cas : « Deutschland hat einen großen Einfluss … (die Europäische Union). »", "answer": "**auf die Europäische Union** : Einfluss haben **auf + accusatif**." },
+        { "question": "Expliquez en allemand l'expression « Platz an der Sonne ».", "answer": "Exemple : **1897 sagte Bernhard von Bülow im Reichstag, dass Deutschland auch einen „Platz an der Sonne“ wolle. Damit meinte er Kolonien und Macht in der Welt, wie England und Frankreich sie hatten.**" },
+        { "question": "Citez trois outils de la « soft power » allemande et dites en une phrase allemande à quoi sert l'un d'eux.", "answer": "Par exemple : le **Goethe-Institut**, le **DAAD**, la **Deutsche Welle** (ou les fondations politiques). **Das Goethe-Institut bietet in der ganzen Welt Deutschkurse an und organisiert kulturelle Veranstaltungen.**" },
+        { "question": "Expression orale (2 minutes) : Welche Rolle spielt Deutschland heute in der Welt?", "answer": "Pistes : wirtschaftliche Rolle (Exportnation, EU) ; diplomatische Rolle (EU, NATO, UNO, deutsch-französische Freundschaft) ; Verantwortung für die Vergangenheit (Erinnerungskultur, Kolonialismus) ; neue Rolle seit der Zeitenwende 2022. Conclusion : Meiner Meinung nach … Utilisez Einfluss haben auf, eine Rolle spielen, zwar … aber." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le statut de l'axe 6 en 1re voie générale ?", "choix": ["Facultatif", "Réservé à la LVA", "Obligatoire", "Étudié seulement en terminale"], "reponse": 2, "explication": "Cinq axes sur six sont traités dans l'année, dont obligatoirement l'axe 6 ; en voie technologique, il est vivement recommandé." },
+    { "question": "Qui a réclamé en 1897 « une place au soleil » pour l'Allemagne ?", "choix": ["Bernhard von Bülow", "Otto von Bismarck", "Guillaume Ier", "Konrad Adenauer"], "reponse": 0, "explication": "Bülow, alors secrétaire d'État aux Affaires étrangères, devant le Reichstag." },
+    { "question": "Quels peuples ont été victimes d'un génocide en Namibie entre 1904 et 1908 ?", "choix": ["Les Zoulous et les Xhosa", "Les Herero et les Nama", "Les Tutsi et les Hutu", "Les Bamiléké"], "reponse": 1, "explication": "L'Allemagne l'a reconnu officiellement comme génocide en 2021." },
+    { "question": "Où a eu lieu le Kniefall de Willy Brandt en 1970 ?", "choix": ["À Moscou", "À Berlin", "À Prague", "À Varsovie"], "reponse": 3, "explication": "Devant le monument aux héros du ghetto de Varsovie, symbole de l'Ostpolitik et de la reconnaissance des crimes nazis." },
+    { "question": "En quelle année le Goethe-Institut a-t-il été fondé ?", "choix": ["1951", "1871", "1990", "1925"], "reponse": 0, "explication": "Il fait rayonner la langue et la culture allemandes dans le monde." },
+    { "question": "Que désigne la « Zeitenwende » d'Olaf Scholz (2022) ?", "choix": ["La réunification", "Le changement d'heure", "Le tournant de la politique de défense après l'invasion de l'Ukraine", "La sortie du nucléaire"], "reponse": 2, "explication": "Discours du 27 février 2022 : fonds de 100 milliards d'euros pour la Bundeswehr et fin de la dépendance au gaz russe." },
+    { "question": "Complétez : « Während … Krieges lebte Brecht in den USA. »", "choix": ["dem", "der", "den", "des"], "reponse": 3, "explication": "Während est suivi du génitif : des Krieges." },
+    { "question": "Quel personnage né en Franconie a fait breveter le jean aux États-Unis ?", "choix": ["Levi Strauss", "Carl Benz", "Hermann Blumenau", "Rudolf Diesel"], "reponse": 0, "explication": "Émigré en 1847, il dépose le brevet du pantalon à rivets avec Jacob Davis en 1873." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Allemand, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65234/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

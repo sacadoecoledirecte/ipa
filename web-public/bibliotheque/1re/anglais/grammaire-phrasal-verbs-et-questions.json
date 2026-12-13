@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-phrasal-verbs-et-questions",
+  "titre": "Grammaire : phrasal verbs, questions, question tags et réponses courtes",
+  "theme": "Grammaire",
+  "resume": "Les phrasal verbs (sens, place du complément, liste utile), les questions en How (how often, how long…), les questions sur le sujet, les question tags et les réponses courtes (So do I, Neither can she) : règles, exemples, pièges et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["phrasal verbs", "verbes à particule", "give up", "look forward to", "questions", "how often", "how long", "question tags", "réponses courtes", "so do I", "neither", "interaction", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **phrasal verb** = verbe + particule (up, out, off, on, down…). Son sens est souvent **différent** de celui du verbe seul : give up = abandonner, find out = découvrir.",
+          "Avec un phrasal verb séparable, un **pronom** complément se place **entre** le verbe et la particule : turn it off (pas *turn off it*).",
+          "**Questions** : auxiliaire + sujet + verbe (Where do you live?), sauf quand on interroge sur le **sujet** (Who wrote this book?).",
+          "**Question tag** : on reprend l'**auxiliaire** de la phrase, à la forme **inverse** (affirmative → tag négatif) : It's cold, isn't it?",
+          "**Réponses courtes** : Yes, I do. / No, she hasn't. Pour dire « moi aussi » : **So do I** ; « moi non plus » : **Neither do I**."
+        ]
+      },
+      { "type": "partie", "title": "Les phrasal verbs", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Où placer le complément ?",
+        "text": "Beaucoup de phrasal verbs transitifs sont **séparables** : le complément **nom** se place après la particule ou entre le verbe et la particule, mais un complément **pronom** se place obligatoirement **entre** les deux. D'autres sont **inséparables** (look after, deal with, get over) : le complément vient toujours après. Les verbes à **deux particules** (look forward to, put up with, come up with, run out of) ne se séparent jamais.",
+        "example": "She turned down the offer. / She turned the offer down. / She turned it down.\nWho looks after the children? → Who looks after them?\nWe've run out of time.\nI'm looking forward to the holidays."
+      },
+      {
+        "type": "definitions",
+        "title": "Phrasal verbs utiles",
+        "items": [
+          { "term": "give up (sth / doing sth)", "definition": "abandonner, arrêter de" },
+          { "term": "look forward to (sth / doing sth)", "definition": "avoir hâte de, attendre avec impatience" },
+          { "term": "get by", "definition": "se débrouiller, s'en sortir (avec peu)" },
+          { "term": "cheer up", "definition": "remonter le moral ; reprendre courage" },
+          { "term": "figure out", "definition": "comprendre, trouver (une solution)" },
+          { "term": "find out", "definition": "découvrir, apprendre (une information)" },
+          { "term": "carry on / go on", "definition": "continuer" },
+          { "term": "set up", "definition": "créer, fonder, installer" },
+          { "term": "bring up", "definition": "élever (un enfant) ; soulever (une question)" },
+          { "term": "turn down", "definition": "refuser (une offre) ; baisser (le son)" },
+          { "term": "point out", "definition": "faire remarquer, souligner" },
+          { "term": "come up with", "definition": "trouver, proposer (une idée)" },
+          { "term": "put up with", "definition": "supporter, tolérer" },
+          { "term": "get along (on) with", "definition": "bien s'entendre avec" },
+          { "term": "stand up for", "definition": "défendre (une cause, une personne)" },
+          { "term": "break down", "definition": "tomber en panne ; s'effondrer (en larmes)" },
+          { "term": "run out of", "definition": "manquer de, ne plus avoir de" },
+          { "term": "take off", "definition": "décoller ; enlever (un vêtement) ; connaître un succès soudain" }
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Deviner le sens grâce à la particule",
+        "items": [
+          "**up** : achèvement ou augmentation (eat up = tout manger, speed up = accélérer).",
+          "**down** : diminution ou arrêt (cut down on = réduire, slow down = ralentir, close down = fermer définitivement).",
+          "**out** : sortie, découverte ou épuisement (find out, run out, sell out = être épuisé).",
+          "**on** : continuation (carry on, keep on, go on) ; **off** : départ ou arrêt (set off = partir, call off = annuler).",
+          "Apprends-les en **phrases** liées aux axes : Many migrants had to get by on low wages. / She stood up for women's rights."
+        ]
+      },
+      { "type": "partie", "title": "Poser des questions et réagir", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Les questions en How",
+        "columns": ["Question", "Porte sur", "Exemple"],
+        "rows": [
+          ["How often…? / How many times…?", "la fréquence", "How often do you read the news? Every day."],
+          ["How long…?", "la durée", "How long does it take to reach Glasgow? About an hour."],
+          ["How much…? / How many…?", "la quantité (indénombrable / dénombrable)", "How much does a ticket cost? / How many passengers were on board?"],
+          ["How far…?", "la distance", "How far is Seattle from Vancouver?"],
+          ["How tall / old / wide / deep…?", "la mesure", "How tall is the Space Needle?"],
+          ["How well…?", "le degré, la qualité", "How well do you speak Spanish?"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Questions sur le sujet et préposition finale",
+        "text": "Quand **who** ou **what** est le **sujet** du verbe, on n'emploie pas do / does / did : le verbe suit directement. Quand le mot interrogatif est complément d'une préposition, la préposition se place en général **à la fin** de la question.",
+        "example": "Who wrote The Grapes of Wrath? (sujet : pas de did)\nWho did you meet? (complément : did)\nWhat happened? (sujet)\nWhat is this article about? / Who are you talking to?"
+      },
+      {
+        "type": "tableau",
+        "title": "Question tags et réponses courtes",
+        "columns": ["Phrase", "Tag ou réponse", "Remarque"],
+        "rows": [
+          ["You live in Leeds,", "don't you?", "affirmatif → tag négatif, même auxiliaire (do pour un verbe simple)"],
+          ["She hasn't finished,", "has she?", "négatif → tag affirmatif"],
+          ["I'm right,", "aren't I?", "forme particulière avec I am"],
+          ["Let's go,", "shall we?", "proposition"],
+          ["Close the door,", "will you?", "ordre adouci"],
+          ["« Do you like jazz? »", "« Yes, I do. » / « No, I don't. »", "réponse courte : on reprend l'auxiliaire"],
+          ["« I love this city. »", "« So do I. » (moi aussi)", "So + auxiliaire + sujet"],
+          ["« I can't swim. »", "« Neither (Nor) can I. » (moi non plus)", "Neither + auxiliaire + sujet"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "L'intonation du tag",
+        "items": [
+          "**Intonation descendante** : on attend une confirmation, on est presque sûr (It's a great film, isn't it? ↘).",
+          "**Intonation montante** : c'est une vraie question, on n'est pas sûr (You've met him before, haven't you? ↗).",
+          "Les tags et réponses courtes rendent l'**interaction** naturelle à l'oral : ils montrent que tu écoutes et réagis."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*Turn off it* est faux → **turn it off**.",
+          "*I look forward to see you* est faux → I look forward to **seeing** you (to est une préposition).",
+          "*Who did write this book?* est faux (sauf insistance) → **Who wrote** this book?",
+          "Le tag reprend l'**auxiliaire**, pas le verbe : *You like it, like you?* → You like it, **don't** you?",
+          "*Me too* répond à une affirmation, *me neither* à une négation ; à l'écrit soigné, préfère **So do I** / **Neither do I**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Remplace le verbe entre parenthèses par un phrasal verb de la fiche : a) She (abandoned) her studies. b) We must (find) a solution. c) I can't (tolerate) this noise anymore. d) They (created) a charity in 2010.", "answer": "a) gave up ; b) come up with (ou figure out) ; c) put up with ; d) set up." },
+          { "question": "Remplace le complément par un pronom : a) Turn down the music. b) She brought up three children. c) Can you look after my dog?", "answer": "a) Turn it down. b) She brought them up. c) Can you look after it? (inséparable)" },
+          { "question": "Ajoute le question tag : a) Seattle is in Washington State, … ? b) They didn't vote, … ? c) You've read this novel, … ? d) Let's start, … ?", "answer": "a) isn't it? b) did they? c) haven't you? d) shall we?" },
+          { "question": "Pose la question qui correspond à la partie entre parenthèses : a) (Margaret Atwood) wrote The Handmaid's Tale. b) The trip takes (three hours). c) I go to the cinema (twice a month).", "answer": "a) Who wrote The Handmaid's Tale? b) How long does the trip take? c) How often do you go to the cinema?" },
+          { "question": "Réagis avec So ou Neither : a) « I'm tired. » b) « I didn't understand the question. » c) « I have visited Dublin. »", "answer": "a) So am I. b) Neither did I. c) So have I." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "« She gave up smoking » signifie :", "choix": ["Elle a arrêté de fumer", "Elle a recommencé à fumer", "Elle a offert des cigarettes", "Elle fume davantage"], "reponse": 0, "explication": "Give up = abandonner, arrêter de." },
+    { "question": "Quelle forme est correcte ?", "choix": ["Switch off it.", "Switch it off.", "Switch it of.", "Off switch it."], "reponse": 1, "explication": "Avec un pronom, il se place entre le verbe et la particule." },
+    { "question": "Complète : « You're coming tonight, … ? »", "choix": ["are you", "do you", "aren't you", "don't you"], "reponse": 2, "explication": "Phrase affirmative avec be → tag négatif avec le même auxiliaire." },
+    { "question": "Quelle question est correcte ?", "choix": ["Who did invent the telephone?", "Who invented the telephone?", "Who does invented the telephone?", "Who invent the telephone did?"], "reponse": 1, "explication": "Who est sujet : pas d'auxiliaire do." },
+    { "question": "« I can't drive. » « … »", "choix": ["So can I.", "So can't I.", "Neither can I.", "Neither I can."], "reponse": 2, "explication": "Moi non plus : Neither + auxiliaire + sujet." },
+    { "question": "Pour demander une fréquence, on dit :", "choix": ["How long", "How often", "How far", "How much"], "reponse": 1, "explication": "How often = à quelle fréquence, combien de fois." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : phrasal verbs", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs" },
+    { "titre": "British Council LearnEnglish : question tags", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

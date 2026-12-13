@@ -1,0 +1,207 @@
+{
+  "format": 1,
+  "id": "maths-techno/repetition-epreuves-de-bernoulli",
+  "titre": "Répétition d'épreuves de Bernoulli",
+  "theme": "Statistiques et probabilités",
+  "resume": "Reconnaître une épreuve de Bernoulli, représenter par un arbre la répétition de 2 à 4 épreuves identiques et indépendantes, calculer les probabilités et simuler l'expérience.",
+  "dureeMin": 40,
+  "motsCles": [
+    "épreuve de Bernoulli",
+    "succès",
+    "échec",
+    "répétition",
+    "épreuves indépendantes",
+    "arbre de probabilités",
+    "au moins un",
+    "simulation",
+    "loi des grands nombres"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **épreuve de Bernoulli** est une expérience aléatoire à deux issues : **succès** (probabilité p) et **échec** (probabilité 1 − p).",
+          "Quand on répète n fois la même épreuve de façon **indépendante**, on représente l'expérience par un arbre à n niveaux (n ≤ 4 en 1re).",
+          "La probabilité d'un chemin est le **produit** des probabilités de ses branches : un chemin avec k succès et n − k échecs a pour probabilité pᵏ × (1 − p)ⁿ⁻ᵏ.",
+          "Pour obtenir la probabilité d'un événement, on **additionne** les probabilités de tous les chemins qui le réalisent.",
+          "Pour « **au moins un** succès », on passe par le contraire : 1 − P(aucun succès) = 1 − (1 − p)ⁿ."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          {
+            "term": "Épreuve de Bernoulli de paramètre p",
+            "definition": "Expérience à deux issues : S (succès) avec la probabilité p, S̄ (échec) avec la probabilité 1 − p."
+          },
+          {
+            "term": "Épreuves identiques et indépendantes",
+            "definition": "On répète la même expérience dans les mêmes conditions, et le résultat de l'une n'influence pas les autres (lancers successifs, tirages avec remise)."
+          },
+          {
+            "term": "Chemin",
+            "definition": "Liste ordonnée des résultats, par exemple (S ; S̄ ; S) pour trois épreuves."
+          }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Arbre à trois niveaux",
+        "statement": "Un joueur réussit un tir avec la probabilité p = 0,2. Il tire 3 fois, les tirs étant indépendants. Calculer la probabilité de chaque nombre de succès.",
+        "solution": "L'arbre a 2 × 2 × 2 = 8 chemins. Aucun succès : un seul chemin (S̄ ; S̄ ; S̄), de probabilité 0,8³ = **0,512**. Un succès : trois chemins (S en 1re, 2e ou 3e position), chacun de probabilité 0,2 × 0,8² = 0,128, d'où 3 × 0,128 = **0,384**. Deux succès : trois chemins, chacun 0,2² × 0,8 = 0,032, d'où **0,096**. Trois succès : 0,2³ = **0,008**. Contrôle : 0,512 + 0,384 + 0,096 + 0,008 = 1."
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une probabilité dans une répétition",
+        "steps": [
+          "Identifier le succès, sa probabilité p, le nombre n de répétitions, et justifier l'indépendance.",
+          "Dessiner l'arbre (ou l'imaginer) : chaque niveau a deux branches S (p) et S̄ (1 − p).",
+          "Lister les chemins qui réalisent l'événement et calculer la probabilité de l'un d'eux (produit).",
+          "Multiplier par le nombre de chemins s'ils ont tous la même probabilité, ou additionner.",
+          "Pour « au moins un », utiliser l'événement contraire."
+        ],
+        "example": "On lance 4 fois une pièce équilibrée. P(4 piles) = (1/2)⁴ = 1/16. Au moins une face : 1 − 1/16 = 15/16. Exactement 2 piles : il y a 6 chemins (PPFF, PFPF, PFFP, FPPF, FPFP, FFPP), chacun de probabilité 1/16, d'où 6/16 = 3/8."
+      },
+      {
+        "type": "tableau",
+        "title": "Nombre de chemins avec k succès",
+        "columns": [
+          "n",
+          "k = 0, 1, 2, 3, 4",
+          "Total des chemins"
+        ],
+        "rows": [
+          [
+            "2",
+            "1 ; 2 ; 1",
+            "4"
+          ],
+          [
+            "3",
+            "1 ; 3 ; 3 ; 1",
+            "8"
+          ],
+          [
+            "4",
+            "1 ; 4 ; 6 ; 4 ; 1",
+            "16"
+          ]
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Histoire",
+        "text": "En 1754, dans l'Encyclopédie, d'Alembert affirmait qu'en lançant deux fois une pièce, la probabilité d'obtenir au moins une fois « croix » était 2/3 : il comptait trois cas (croix au premier lancer ; pile puis croix ; pile puis pile). Son erreur : ces trois cas ne sont pas équiprobables. Avec l'arbre, on trouve 1 − (1/2)² = 3/4."
+      },
+      {
+        "type": "code",
+        "title": "Simuler la répétition et observer la fréquence",
+        "language": "python",
+        "code": "from random import random\n\ndef nombre_succes(n, p):\n    succes = 0\n    for i in range(n):\n        if random() < p:\n            succes = succes + 1\n    return succes\n\n# fréquence des succès sur 10 000 épreuves de paramètre 0.2\nprint(nombre_succes(10000, 0.2) / 10000)",
+        "explanation": "random() renvoie un nombre au hasard entre 0 et 1 ; il est inférieur à p avec la probabilité p, ce qui simule un succès. Sur un grand nombre d'épreuves, la fréquence affichée est proche de 0,2 : c'est la loi des grands nombres (version simplifiée)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges classiques",
+        "items": [
+          "Ne pas oublier qu'un même nombre de succès peut être obtenu par **plusieurs chemins** : avec 3 tirs, « exactement un succès » correspond à 3 chemins.",
+          "La formule produit suppose l'**indépendance** : elle ne s'applique pas à des tirages sans remise.",
+          "« Au moins un » n'est pas « exactement un ».",
+          "La probabilité d'échec est 1 − p, pas −p."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Un basketteur réussit un lancer franc avec la probabilité 0,7. Il en tire 2, de façon indépendante. Calculer la probabilité de réussir les deux, d'en réussir exactement un, de n'en réussir aucun.",
+            "answer": "Deux réussites : 0,7 × 0,7 = 0,49. Exactement une : deux chemins de probabilité 0,7 × 0,3 = 0,21, d'où 0,42. Aucune : 0,3 × 0,3 = 0,09. Contrôle : 0,49 + 0,42 + 0,09 = 1."
+          },
+          {
+            "question": "Une ampoule est défectueuse avec la probabilité 0,1. On en prend 3 au hasard dans un très grand stock (tirages assimilés à des tirages indépendants). Quelle est la probabilité qu'au moins une soit défectueuse ?",
+            "answer": "Aucune défectueuse : 0,9³ = 0,729. Au moins une : 1 − 0,729 = 0,271."
+          },
+          {
+            "question": "On lance 3 fois un dé équilibré. Le succès est « obtenir 6 ». Calculer la probabilité d'obtenir exactement deux 6.",
+            "answer": "p = 1/6. Trois chemins avec deux succès et un échec, chacun de probabilité (1/6)² × 5/6 = 5/216. Total : 3 × 5/216 = 15/216 = 5/72 ≈ 0,069."
+          },
+          {
+            "question": "Un QCM comporte 4 questions, chacune avec 4 réponses dont une seule juste. Un élève répond au hasard. Quelle est la probabilité qu'il ait tout faux ? Au moins une bonne réponse ?",
+            "answer": "Succès : p = 1/4, échec 3/4. Tout faux : (3/4)⁴ = 81/256 ≈ 0,316. Au moins une bonne réponse : 1 − 81/256 = 175/256 ≈ 0,684."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Une épreuve de Bernoulli a :",
+      "choix": [
+        "deux issues",
+        "trois issues",
+        "autant d'issues qu'on veut",
+        "une seule issue"
+      ],
+      "reponse": 0,
+      "explication": "Succès ou échec."
+    },
+    {
+      "question": "On répète 3 fois une épreuve de paramètre p = 0,5. La probabilité de 3 succès est :",
+      "choix": [
+        "1,5",
+        "0,5",
+        "0,125",
+        "0,25"
+      ],
+      "reponse": 2,
+      "explication": "0,5³ = 0,125."
+    },
+    {
+      "question": "Avec n = 4 épreuves, combien de chemins comportent exactement 2 succès ?",
+      "choix": [
+        "4",
+        "6",
+        "2",
+        "8"
+      ],
+      "reponse": 1,
+      "explication": "On compte 6 chemins (1 ; 4 ; 6 ; 4 ; 1)."
+    },
+    {
+      "question": "p = 0,1 et n = 2. La probabilité d'au moins un succès est :",
+      "choix": [
+        "0,2",
+        "0,01",
+        "0,81",
+        "0,19"
+      ],
+      "reponse": 3,
+      "explication": "1 − 0,9² = 1 − 0,81 = 0,19."
+    },
+    {
+      "question": "Pour utiliser la formule produit sur les chemins, il faut que les épreuves soient :",
+      "choix": [
+        "indépendantes",
+        "incompatibles",
+        "équiprobables",
+        "au nombre de 2"
+      ],
+      "reponse": 0,
+      "explication": "Le produit des probabilités le long d'un chemin repose sur l'indépendance."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "id": "anglais/methode-comprehension-oral",
+  "titre": "Méthode : la compréhension de l'oral",
+  "theme": "Méthode",
+  "resume": "Comprendre un document audio ou vidéo en anglais et en rendre compte en français : format des évaluations (trois écoutes), stratégies écoute par écoute, prise de notes, pièges de prononciation, compte rendu modèle et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["compréhension de l'oral", "écoute", "audio", "vidéo", "prise de notes", "compte rendu", "accents", "mots accentués", "méthode", "évaluation", "bac"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En classe, la compréhension de l'oral est évaluée tout au long de l'année (**contrôle continu**) ; elle fait aussi partie de l'**attestation de langues** délivrée à la fin de la terminale.",
+          "Format de référence (évaluations ponctuelles de terminale) : un document **audio ou vidéo de 1 min 30 au plus**, écouté **trois fois** avec **une minute** entre chaque écoute ; on peut **prendre des notes** ; on rend compte **en français**, de façon libre ou guidée.",
+          "On ne comprend jamais tout, et ce n'est pas grave : on s'appuie sur les **mots accentués**, les **mots transparents**, les **chiffres**, le **ton** et les **bruits de fond**.",
+          "Chaque écoute a son objectif : **la situation** (1re), **les informations** (2e), **les détails et l'intention** (3e)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Ce qu'on évalue",
+        "text": "Les grilles officielles évaluent trois choses : as-tu identifié le **contexte** et la situation d'énonciation (qui parle, à qui, où, dans quel type de document) ? as-tu reconstitué les **informations essentielles** et leurs liens (causes, conséquences, chronologie) ? as-tu perçu les **intentions** et points de vue des locuteurs (convaincre, informer, se plaindre, ironiser) ? D'après ces grilles, relever quelques mots isolés correspond au niveau A1 ; identifier le sujet principal, au niveau A2 ; relier les informations essentielles (causes, chronologie), au niveau B1 ; percevoir la cohérence d'ensemble, les points de vue et l'implicite, au niveau B2."
+      },
+      { "type": "partie", "title": "Avant et pendant les écoutes", "subtitle": "Stratégies" },
+      {
+        "type": "methode",
+        "title": "Trois écoutes, trois objectifs",
+        "steps": [
+          "**Avant d'écouter** : je lis le titre et la consigne, je pense au thème et à l'axe du programme, je prépare mentalement le vocabulaire probable (5 mots-clés). Je prépare ma feuille : une colonne par locuteur ou par partie.",
+          "**Première écoute** : je n'écris presque rien. Je repère la **situation** : type de document (journal télévisé, interview, débat, publicité, extrait de film, discours), nombre de locuteurs, lieu, ambiance, ton général, thème.",
+          "**Pendant la minute de pause** : je note tout ce dont je me souviens (who, what, where, when) et les questions que je me pose.",
+          "**Deuxième écoute** : je note les **informations** : mots accentués, noms propres, chiffres, dates, mots répétés, connecteurs (but, so, because, however) qui structurent le propos.",
+          "**Troisième écoute** : je **vérifie** mes hypothèses, je complète les trous, je cherche les **points de vue** et l'intention (pour ou contre ? inquiet, enthousiaste, ironique ?).",
+          "**Ensuite** : je classe mes notes et je rédige le compte rendu en français, de manière organisée, sans inventer pour combler les trous."
+        ],
+        "example": "Exemple de notes après la 2e écoute d'un reportage : « journalist + 2 farmers (Iowa) / drought 3rd year / corn ↓ 40 % ? / water costs ↑ / farmer 1 : wants help from gov. / farmer 2 : change crops, adapt ». Ces notes suffisent pour un compte rendu clair."
+      },
+      {
+        "type": "tableau",
+        "title": "Abréviations et symboles pour la prise de notes",
+        "columns": ["Symbole", "Sens", "Exemple"],
+        "rows": [
+          ["↑ / ↓", "augmente / diminue", "prices ↑"],
+          ["→", "entraîne, donc", "drought → crops ↓"],
+          ["≠", "contraire, opposition", "young ≠ old"],
+          ["+ / −", "avantage / inconvénient, plus / moins", "+ jobs, − pollution"],
+          ["gov., pb, ex.", "government, problème, exemple", "gov. = no help"],
+          ["?", "information incertaine à vérifier", "1952 ?"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Ce qui aide à comprendre",
+        "items": [
+          "Les **mots accentués** portent le sens : en anglais, les mots importants (noms, verbes, adjectifs) sont prononcés plus fort et plus longtemps, les petits mots (articles, prépositions, auxiliaires) sont réduits.",
+          "Les **mots transparents** et les noms propres : President, climate, technology, New York…",
+          "Les **connecteurs** annoncent la suite : first of all, then, however, on the other hand, as a result, to sum up.",
+          "L'**intonation** et le ton : une voix qui monte peut marquer une question ou la surprise ; un ton sec, la colère ; un rire, l'ironie.",
+          "Le **son et l'image** : bruits de fond (rue, stade, salle de classe), musique, images d'une vidéo, sous-titres d'un nom ou d'une fonction.",
+          "Les **accents** (américain, britannique, irlandais, indien, australien…) renseignent sur l'origine du locuteur et le contexte."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Pièges de prononciation fréquents",
+        "columns": ["On entend…", "Attention", "Astuce"],
+        "rows": [
+          ["thirteen / thirty", "13 ≠ 30 (de même 14/40, 15/50…)", "Les nombres en -teen sont accentués à la fin : thirTEEN ; en -ty, au début : THIRty"],
+          ["can / can't", "En anglais américain, can est souvent réduit (/kən/), can't reste plein (/kænt/)", "Écoute la voyelle et la longueur"],
+          ["he'd", "he would OU he had", "Regarde la suite : he'd gone = he had ; he'd go = he would"],
+          ["gonna, wanna", "going to, want to", "Formes orales courantes, surtout en anglais américain"],
+          ["live (adj.) / live (verbe)", "/laɪv/ (en direct) ≠ /lɪv/ (vivre)", "Le contexte tranche"]
+        ]
+      },
+      { "type": "partie", "title": "Rendre compte", "subtitle": "Le compte rendu en français" },
+      {
+        "type": "exemple",
+        "title": "Du document au compte rendu",
+        "statement": "Transcription d'un court document audio (inventé pour la fiche) : un reportage radio.\n\n« Good morning. I'm standing outside Riverside High School, where students have just voted to ban phones during lunch breaks. Emma, you're seventeen, why did you vote yes? — Well, honestly, nobody was talking anymore. Everybody was scrolling. Now we actually play games and chat. — But not everyone is happy. Jake, you voted no? — Yeah, I think it should be our choice. We're not kids. And some of us need our phones to check on family. — The head teacher says the rule will be reviewed in June. »",
+        "solution": "Ce document est un reportage radiophonique réalisé devant un lycée (Riverside High School) où les élèves viennent de voter l'interdiction des téléphones pendant la pause déjeuner. Le journaliste interroge deux élèves. Emma, 17 ans, a voté pour : selon elle, plus personne ne se parlait car tout le monde faisait défiler son écran ; désormais, les élèves jouent et discutent. Jake, au contraire, a voté contre : il estime que les lycéens devraient pouvoir choisir et que certains ont besoin de leur téléphone pour prendre des nouvelles de leur famille. Le chef d'établissement précise que la règle sera réexaminée en juin. Le reportage présente donc de façon équilibrée un débat sur la place du numérique dans la vie des adolescents."
+      },
+      {
+        "type": "attention",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Tout écrire pendant la première écoute** : tu rates la situation générale. Écoute d'abord, note ensuite.",
+          "**Paniquer sur un mot inconnu** : continue d'écouter, le sens vient souvent de la phrase suivante.",
+          "**Inventer pour combler un trou** : mieux vaut une information juste et incomplète qu'une erreur.",
+          "**Rendre une liste de mots** sans liens : relie les idées (parce que, donc, mais, alors que).",
+          "**Oublier les points de vue** : dis qui pense quoi et si le ton est neutre, critique, enthousiaste ou ironique."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "S'entraîner toute l'année",
+        "items": [
+          "Écoute régulièrement des documents **courts** (2 à 3 minutes) : bulletins d'information, podcasts pour apprenants, bandes-annonces, extraits d'émissions.",
+          "Regarde des séries en **VO sous-titrée en anglais**, puis sans sous-titres pour une scène que tu connais.",
+          "Après une écoute, **résume oralement** en 3 phrases : c'est l'exercice du compte rendu.",
+          "Apprends les **nombres, dates et pourcentages** à l'oral : ce sont souvent les informations demandées."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Dans le reportage de la fiche, quels indices permettent d'identifier la situation dès la première écoute ?", "answer": "La formule d'accueil (Good morning), la phrase du journaliste qui situe le lieu (I'm standing outside Riverside High School), les questions posées à deux élèves par leur prénom et leur âge : c'est un reportage avec interviews, sur le thème des téléphones au lycée." },
+          { "question": "Transforme ces notes en deux phrases de compte rendu : « mayor / new bike lanes / traffic ↓ 20 % ? / shopkeepers ≠ : fewer clients ».", "answer": "Le maire a créé de nouvelles pistes cyclables, ce qui aurait fait baisser la circulation d'environ 20 % (chiffre à confirmer). Les commerçants, eux, s'y opposent, car ils disent avoir moins de clients." },
+          { "question": "Comment distinguer à l'oral « fifteen » et « fifty » ?", "answer": "Par l'accent : fifTEEN est accentué sur la dernière syllabe, avec un t bien prononcé et une voyelle longue ; FIFty est accentué sur la première syllabe. Le contexte aide aussi (âge, prix, année)." },
+          { "question": "Quel est le point de vue de Jake dans le reportage et quel connecteur du journaliste annonce une opposition ?", "answer": "Jake est contre l'interdiction : il pense que c'est aux élèves de choisir et que certains ont besoin de leur téléphone pour leur famille. Le journaliste annonce l'opposition par « But not everyone is happy »." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans le format de référence, combien de fois écoute-t-on le document ?", "choix": ["Une fois", "Deux fois", "Trois fois", "Autant qu'on veut"], "reponse": 2, "explication": "Trois écoutes ou visionnages, espacés d'une minute, avec prise de notes autorisée." },
+    { "question": "Quelle est la durée maximale du document audio ou vidéo dans les évaluations ponctuelles ?", "choix": ["1 min 30", "3 minutes", "5 minutes", "10 minutes"], "reponse": 0, "explication": "Le document ne dépasse pas 1 minute 30." },
+    { "question": "Quels mots sont accentués dans une phrase anglaise ?", "choix": ["Les articles", "Les prépositions", "Les auxiliaires", "Les mots porteurs de sens (noms, verbes, adjectifs)"], "reponse": 3, "explication": "Les mots importants sont accentués, les mots grammaticaux sont réduits : écoute-les en priorité." },
+    { "question": "Que faire pendant la première écoute ?", "choix": ["Tout noter mot à mot", "Repérer la situation : type de document, locuteurs, ton, thème", "Traduire la première phrase", "Rédiger le compte rendu"], "reponse": 1, "explication": "La première écoute sert à comprendre la situation générale ; les détails viennent ensuite." },
+    { "question": "« He'd left » signifie :", "choix": ["He would left", "He did left", "He had left", "He should leave"], "reponse": 2, "explication": "Devant un participe passé, 'd = had (past perfect)." },
+    { "question": "Dans le compte rendu, si tu n'as pas compris une information :", "choix": ["Tu l'inventes de façon logique", "Tu recopies le mot entendu sans explication", "Tu écris tout le passage en anglais", "Tu ne la mentionnes pas ou tu signales le doute"], "reponse": 3, "explication": "Une erreur coûte plus cher qu'un oubli : ne mets que ce que tu as compris." }
+  ],
+  "sources": [
+    { "titre": "Évaluations ponctuelles de langues vivantes A et B (note de service, BO n° 30 du 23 juillet 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo30/MENE2618195N" },
+    { "titre": "Éduscol : modalités d'évaluation des langues vivantes au bac général et technologique", "url": "https://eduscol.education.gouv.fr/5664/modalites-d-evaluation-de-langues-vivantes-aux-baccalaureats-general-et-technologique-et-attestation-de-langues" },
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,233 @@
+{
+  "format": 1,
+  "id": "ses/opinion-publique",
+  "titre": "Comment se forme et s'exprime l'opinion publique ?",
+  "theme": "Sociologie et science politique",
+  "resume": "Naissance de l'opinion publique avec la démocratie, principes et techniques des sondages (échantillon, quotas, marge d'erreur calculée), critiques (Bourdieu), effets des sondages sur la démocratie et la vie politique, règles légales en France.",
+  "dureeMin": 45,
+  "motsCles": ["opinion publique", "sondage", "échantillon représentatif", "méthode des quotas", "marge d'erreur", "démocratie d'opinion", "Bourdieu", "Habermas", "Commission des sondages", "communication politique", "participation électorale"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "L'**opinion publique** est née avec l'**avènement de la démocratie** : au XVIIIe siècle, elle est le **monopole des catégories « éclairées »** (élites cultivées des salons, des cafés et de la presse) ; aujourd'hui, elle est entendue comme **l'opinion du plus grand nombre**.",
+          "Le **sondage** mesure cette opinion en interrogeant un **échantillon représentatif** de la population, construit au hasard ou, en France le plus souvent, par la **méthode des quotas**.",
+          "Tout sondage comporte une **marge d'erreur** : pour 1 000 personnes interrogées au hasard, environ **3 points** autour de 50 %. Un écart de 1 ou 2 points entre deux candidats n'est donc souvent pas significatif.",
+          "Les sondages sont **critiqués** : selon Pierre **Bourdieu** (« L'opinion publique n'existe pas », 1973), ils supposent à tort que tout le monde a une opinion, que toutes les opinions se valent et que les questions posées sont celles que les gens se posent.",
+          "Leur usage fréquent contribue à **forger l'opinion** et modifie la démocratie : on parle de **démocratie d'opinion**. Ils influencent le **contrôle des gouvernants**, la **participation électorale** et la **communication politique**.",
+          "En France, la **loi du 19 juillet 1977** encadre les sondages électoraux, contrôlés par la **Commission des sondages** ; leur publication est interdite **la veille et le jour du scrutin**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "L'opinion publique est-elle une réalité que les sondages se contentent de mesurer, ou en partie une construction produite par les sondages eux-mêmes ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Opinion publique", "definition": "Ensemble des jugements, attitudes et préférences d'une population sur des questions d'intérêt général, tels qu'ils s'expriment dans l'espace public (votes, presse, manifestations, sondages)." },
+          { "term": "Espace public", "definition": "Lieux et supports où les citoyens débattent des affaires communes (salons, cafés, presse, puis médias et réseaux sociaux). Notion analysée par Jürgen Habermas (L'Espace public, 1962)." },
+          { "term": "Sondage d'opinion", "definition": "Enquête par questionnaire auprès d'un échantillon représentatif, pour connaître les opinions de toute une population." },
+          { "term": "Échantillon représentatif", "definition": "Groupe de personnes interrogées dont les caractéristiques reproduisent celles de la population étudiée." },
+          { "term": "Méthode aléatoire", "definition": "Tirage des personnes interrogées au hasard : chacun a la même chance d'être choisi." },
+          { "term": "Méthode des quotas", "definition": "Construction d'un échantillon qui respecte la répartition de la population selon plusieurs critères (sexe, âge, profession, région, taille de la commune)." },
+          { "term": "Marge d'erreur", "definition": "Écart possible entre le résultat du sondage et la vraie valeur dans la population, dû au fait qu'on n'interroge qu'un échantillon." },
+          { "term": "Redressement", "definition": "Correction (pondération) des résultats bruts pour mieux coller à la structure de la population ou aux votes passés." },
+          { "term": "Démocratie d'opinion", "definition": "Fonctionnement de la démocratie où l'opinion mesurée en continu (sondages, réseaux sociaux) pèse fortement sur les décisions politiques, entre deux élections." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "De l'opinion des élites à l'opinion du plus grand nombre",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "chronologie",
+        "title": "Quelques repères",
+        "items": [
+          { "date": "XVIIIe siècle", "event": "Avec les Lumières, une opinion publique se forme dans les salons, les cafés et la presse ; elle est réservée à une élite cultivée qui prétend juger le pouvoir au nom de la raison." },
+          { "date": "1848", "event": "En France, instauration du suffrage universel masculin : l'opinion du plus grand nombre (des hommes) s'exprime par le vote." },
+          { "date": "1936", "event": "Aux États-Unis, George Gallup prévoit la réélection de Roosevelt grâce à un échantillon représentatif, alors que le magazine Literary Digest, avec plus de deux millions de réponses non représentatives, s'est trompé." },
+          { "date": "1938", "event": "Jean Stoetzel fonde l'IFOP, premier institut de sondage français." },
+          { "date": "1944", "event": "Droit de vote des femmes en France (premier vote en 1945)." },
+          { "date": "1965", "event": "Première élection présidentielle au suffrage universel direct : l'IFOP annonce que de Gaulle sera mis en ballottage, ce qui se produit." },
+          { "date": "1977", "event": "Loi du 19 juillet 1977 encadrant les sondages électoraux et créant la Commission des sondages." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une opinion publique indissociable de la démocratie",
+        "text": "Dans une monarchie absolue, l'opinion des sujets compte peu. L'idée qu'il existe une **opinion publique** capable de juger les gouvernants apparaît au XVIIIe siècle, en même temps que l'idée de **souveraineté du peuple**. Mais elle est alors le **monopole des catégories « éclairées »** : bourgeois instruits, écrivains, journalistes, qui débattent dans les salons et les journaux.\n\nAvec l'**extension du droit de vote**, la **scolarisation** et les **médias de masse**, l'opinion publique devient progressivement celle du **plus grand nombre**. Le **sondage**, qui donne le même poids à chaque personne interrogée, incarne cette conception : l'opinion publique serait l'addition des opinions individuelles. C'est justement ce que certains sociologues contestent."
+      },
+      {
+        "type": "partie",
+        "title": "Principes et techniques des sondages",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "etapes",
+        "title": "Comment se fabrique un sondage",
+        "steps": [
+          "Le commanditaire (média, parti, entreprise) définit le sujet ; l'institut rédige des questions claires et neutres.",
+          "L'institut construit un échantillon représentatif, souvent d'environ 1 000 personnes, par tirage aléatoire ou par quotas (sexe, âge, profession, région, taille de la commune).",
+          "Les personnes sont interrogées, aujourd'hui surtout en ligne, parfois par téléphone.",
+          "Les résultats bruts sont redressés (pondérés) pour corriger les écarts avec la population.",
+          "Les résultats sont publiés avec une notice : dates, taille de l'échantillon, méthode, questions posées et marge d'erreur."
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "La marge d'erreur (échantillon aléatoire, niveau de confiance de 95 %)",
+        "items": [
+          { "formula": "Marge ≈ 1,96 × √( p × (1 − p) / n )", "legend": "p = proportion mesurée (en décimal, par exemple 0,5), n = taille de l'échantillon. Le résultat, multiplié par 100, s'exprime en points de pourcentage." },
+          { "formula": "p = 50 % et n = 1 000 : marge ≈ 3,1 points", "legend": "Le vrai résultat a 95 chances sur 100 de se trouver entre 46,9 % et 53,1 %." },
+          { "formula": "Quadrupler l'échantillon divise la marge par 2", "legend": "Avec 4 000 personnes, la marge tombe à environ 1,5 point autour de 50 %." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Interpréter un sondage avec sa marge d'erreur",
+        "steps": [
+          "Je repère la taille de l'échantillon, la méthode, les dates et la question exacte.",
+          "Je calcule ou je lis la marge d'erreur de chaque résultat.",
+          "Je construis l'intervalle : résultat − marge ; résultat + marge.",
+          "Si les intervalles de deux candidats se chevauchent, je ne peux pas affirmer que l'un devance l'autre.",
+          "Je rappelle qu'un sondage est une photographie à un moment donné, pas une prévision."
+        ],
+        "example": "Sondage auprès de 1 000 personnes : A obtient 22 %, B obtient 20 %.\nMarge pour A ≈ 1,96 × √(0,22 × 0,78 / 1 000) ≈ 2,6 points, donc A entre 19,4 % et 24,6 %.\nMarge pour B ≈ 2,5 points, donc B entre 17,5 % et 22,5 %.\nLes intervalles se chevauchent : on ne peut pas dire que A devance réellement B. Le titre « A creuse l'écart » serait trompeur.\nRemarque : ce calcul vaut pour un échantillon aléatoire ; pour un échantillon par quotas, il donne seulement un ordre de grandeur."
+      },
+      {
+        "type": "tableau",
+        "title": "Les débats sur l'interprétation des sondages",
+        "columns": ["Critique", "Explication"],
+        "rows": [
+          ["Tout le monde n'a pas d'opinion", "Beaucoup répondent à des questions auxquelles ils n'avaient jamais pensé ; les « sans opinion » sont plus nombreux chez les moins diplômés (Bourdieu)."],
+          ["Toutes les opinions ne se valent pas", "Le sondage additionne des avis d'intensité très différente : une opinion forte et mobilisée compte autant qu'un avis donné au hasard."],
+          ["La question impose le problème", "Les instituts et leurs commanditaires choisissent les sujets et la formulation, qui influence les réponses."],
+          ["Des erreurs possibles", "Échantillon mal construit, réponses insincères, refus de répondre, électeurs qui décident au dernier moment. Le 21 avril 2002, les sondages n'avaient pas anticipé la qualification de Jean-Marie Le Pen au second tour."],
+          ["Une photographie, pas une prévision", "Le sondage mesure un état de l'opinion à une date donnée, qui peut évoluer d'ici au vote."]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les sondages transforment la démocratie",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "Des sondages qui forgent l'opinion et pèsent sur la vie politique",
+        "text": "Les sondages ne se contentent pas de mesurer l'opinion : **publiés et commentés**, ils contribuent à la **forger**. Ils désignent les sujets dont « tout le monde parle » et les candidats « qui comptent ». Certains électeurs rejoignent le favori, d'autres soutiennent celui qui est distancé, d'autres encore votent « utile » pour un candidat bien placé.\n\nIls modifient l'**exercice de la démocratie** : entre deux élections, les gouvernants sont jugés en continu par les **baromètres de popularité**. On parle de **démocratie d'opinion**. Cela peut renforcer le **contrôle des gouvernants**, mais aussi pousser à décider en fonction du court terme.\n\nIls modifient la **vie politique** :\n\n**participation électorale** : un résultat annoncé comme joué d'avance peut démobiliser, une élection serrée peut mobiliser ;\n\n**communication politique** : les partis testent leurs slogans et leurs propositions, choisissent parfois leurs candidats en fonction de leurs résultats dans les sondages.\n\nC'est pourquoi la loi les **encadre** : notice obligatoire avec la **marge d'erreur** (renforcée par la loi du 25 avril 2016), contrôle de la Commission des sondages et **interdiction de publication la veille et le jour du scrutin**, pour que les derniers sondages ne pèsent pas sur le vote."
+      },
+      {
+        "type": "citation",
+        "text": "L'opinion publique n'existe pas",
+        "author": "Pierre Bourdieu, titre d'un article publié en 1973 dans Les Temps modernes",
+        "comment": "Bourdieu ne dit pas que les gens n'ont pas d'opinions. Il critique l'idée qu'additionner des réponses à des questions imposées produirait « une » opinion publique : c'est en partie un artefact fabriqué par les sondages."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Prendre un sondage pour une **prévision** : c'est un état de l'opinion à une date donnée.",
+          "Oublier la **marge d'erreur** : 2 points d'écart entre deux candidats sur 1 000 personnes ne prouvent rien.",
+          "Confondre **opinion publique** et **opinion publiée** (celle des médias et des commentateurs).",
+          "Résumer la critique de Bourdieu à « les sondages sont faux » : il critique surtout leurs **présupposés**.",
+          "Croire que l'opinion publique a toujours été celle de tous : elle fut d'abord celle des élites « éclairées »."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Retiens les trois présupposés critiqués par Bourdieu : **tout le monde a une opinion, toutes se valent, les questions vont de soi**.",
+          "Ordre de grandeur à connaître : **1 000 personnes → environ 3 points** de marge d'erreur autour de 50 %.",
+          "Les trois effets du programme sur la vie politique : **contrôle des gouvernants, participation électorale, communication politique**."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "L'opinion publique",
+        "branches": [
+          { "title": "Histoire", "items": ["XVIIIe : élites éclairées", "Suffrage universel", "Opinion du plus grand nombre"] },
+          { "title": "Sondages", "items": ["Échantillon représentatif", "Quotas ou hasard", "Marge d'erreur ≈ 3 points pour 1 000"] },
+          { "title": "Critiques", "items": ["Bourdieu, 1973", "Effets de la question", "Photographie, pas prévision"] },
+          { "title": "Effets", "items": ["Démocratie d'opinion", "Participation électorale", "Communication politique"] },
+          { "title": "Règles", "items": ["Loi du 19 juillet 1977", "Commission des sondages", "Interdiction veille et jour du vote"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Montrez que l'opinion publique est liée à l'avènement de la démocratie.",
+            "answer": "L'opinion publique suppose que les gouvernés aient le droit de juger les gouvernants. Elle apparaît au XVIIIe siècle avec les idées de souveraineté du peuple, mais elle reste alors le monopole des élites « éclairées » qui débattent dans les salons et la presse. Avec le suffrage universel (masculin en 1848, étendu aux femmes en 1944), la scolarisation et les médias de masse, elle devient l'opinion du plus grand nombre, que le vote puis les sondages prétendent mesurer. L'opinion publique et la démocratie se sont donc développées ensemble."
+          },
+          {
+            "question": "Qu'est-ce que la méthode des quotas ? Pourquoi un échantillon de 1 000 personnes peut-il suffire ?",
+            "answer": "La méthode des quotas consiste à construire un échantillon qui reproduit la structure de la population selon quelques critères (sexe, âge, profession, région, taille de la commune) : si la population compte 52 % de femmes, l'échantillon aussi. Un échantillon de 1 000 personnes suffit si sa composition est représentative : ce qui compte est la qualité de l'échantillon plus que sa taille. Le Literary Digest s'est trompé en 1936 avec plus de deux millions de réponses non représentatives, quand Gallup a vu juste avec un échantillon bien plus petit. La précision reste limitée : environ 3 points de marge d'erreur pour 1 000 personnes."
+          },
+          {
+            "question": "Un sondage réalisé auprès de 1 000 personnes donne 51 % de « oui » à un référendum. Peut-on annoncer la victoire du « oui » ?",
+            "answer": "Non. Avec 1 000 personnes, la marge d'erreur est d'environ 3 points autour de 50 % : le vrai pourcentage de « oui » se situe probablement entre 48 % et 54 %. Le « non » pourrait donc l'emporter. De plus, un sondage est une photographie à une date donnée : l'opinion peut changer d'ici au vote, et certains électeurs s'abstiendront."
+          },
+          {
+            "question": "Montrez que les sondages peuvent modifier la vie politique.",
+            "answer": "D'abord, ils influencent la participation électorale : un résultat présenté comme acquis peut démobiliser des électeurs, une élection serrée peut les mobiliser. Ensuite, ils influencent le choix des électeurs, qui votent parfois « utile » pour un candidat bien placé. Enfin, ils transforment la communication politique : les partis testent leurs propositions et choisissent parfois leurs candidats selon leurs résultats dans les sondages, et les gouvernants surveillent leur popularité en continu (démocratie d'opinion). C'est pourquoi la loi interdit leur publication la veille et le jour du scrutin."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Au XVIIIe siècle, l'opinion publique est surtout :",
+      "choix": ["celle de toute la population", "celle des élites « éclairées » des salons et de la presse", "mesurée par des sondages", "celle des paysans"],
+      "reponse": 1,
+      "explication": "Elle devient l'opinion du plus grand nombre avec la démocratisation."
+    },
+    {
+      "question": "La méthode des quotas consiste à :",
+      "choix": ["interroger toute la population", "tirer les personnes au sort sans autre règle", "reproduire dans l'échantillon la structure de la population selon quelques critères", "interroger uniquement des volontaires"],
+      "reponse": 2,
+      "explication": "Sexe, âge, profession, région, taille de la commune…"
+    },
+    {
+      "question": "Pour un échantillon aléatoire de 1 000 personnes et un résultat proche de 50 %, la marge d'erreur est d'environ :",
+      "choix": ["0,1 point", "10 points", "1 000 personnes", "3 points"],
+      "reponse": 3,
+      "explication": "1,96 × √(0,5 × 0,5 / 1 000) ≈ 0,031, soit environ 3 points."
+    },
+    {
+      "question": "Qui a écrit « L'opinion publique n'existe pas » (1973) ?",
+      "choix": ["Pierre Bourdieu", "Émile Durkheim", "Jürgen Habermas", "George Gallup"],
+      "reponse": 0,
+      "explication": "Il critique les présupposés des sondages."
+    },
+    {
+      "question": "En France, la publication de sondages électoraux est interdite :",
+      "choix": ["pendant toute la campagne", "la veille et le jour du scrutin", "jamais", "le mois précédant l'élection"],
+      "reponse": 1,
+      "explication": "Pour éviter qu'un dernier sondage ne pèse sur le vote sans pouvoir être discuté."
+    },
+    {
+      "question": "La « démocratie d'opinion » désigne :",
+      "choix": ["un régime sans élections", "le vote obligatoire", "une démocratie où l'opinion mesurée en continu pèse fortement sur les décisions", "le référendum"],
+      "reponse": 2,
+      "explication": "Les gouvernants sont jugés en permanence par les sondages et les baromètres de popularité."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Vie publique : Les sondages d'opinion, foire aux questions", "url": "https://www.vie-publique.fr/questions-reponses/269387-les-sondages-dopinion-foire-aux-questions-faq" },
+    { "titre": "Sénat : rapport sur la loi organique relative à l'élection présidentielle (2021), mention des marges d'erreur", "url": "https://www.senat.fr/rap/l20-354/l20-35411.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

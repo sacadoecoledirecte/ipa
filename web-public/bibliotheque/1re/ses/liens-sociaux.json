@@ -1,0 +1,247 @@
+{
+  "format": 1,
+  "id": "ses/liens-sociaux",
+  "titre": "Comment se construisent et évoluent les liens sociaux ?",
+  "theme": "Sociologie et science politique",
+  "resume": "Diversité des liens sociaux et des groupes, critères des PCS, individualisation et solidarités mécanique et organique (Durkheim), sociabilités numériques, facteurs d'affaiblissement ou de rupture des liens (précarité, isolement, ségrégation, ruptures familiales).",
+  "dureeMin": 45,
+  "motsCles": ["lien social", "groupe social", "PCS", "catégories socioprofessionnelles", "individualisation", "solidarité mécanique", "solidarité organique", "Durkheim", "sociabilité numérique", "liens faibles", "isolement", "désaffiliation", "disqualification sociale"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Le **lien social** désigne l'ensemble des relations qui unissent les individus entre eux et à la société. Il se construit dans des **groupes** variés : famille, pairs, travail, associations, réseaux.",
+          "Les **professions et catégories socioprofessionnelles (PCS)** de l'Insee classent les actifs selon plusieurs critères : **statut** (indépendant ou salarié), **métier**, **qualification**, **position hiérarchique**, **taille de l'entreprise** et **secteur** (public ou privé).",
+          "Avec le **processus d'individualisation**, les individus choisissent davantage leurs liens et s'émancipent des appartenances imposées.",
+          "Selon **Émile Durkheim** (*De la division du travail social*, 1893), on passe d'une **solidarité mécanique**, fondée sur les **ressemblances**, à une **solidarité organique**, fondée sur la **complémentarité** née de la division du travail.",
+          "Les **sociabilités numériques** entretiennent et élargissent les liens (notamment les **liens faibles**), mais ne remplacent pas les relations en face à face et peuvent exclure ceux qui maîtrisent mal le numérique.",
+          "**Précarités, isolements, ségrégations et ruptures familiales** peuvent **affaiblir ou rompre** les liens sociaux, souvent de façon cumulative."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Dans des sociétés où chacun revendique son autonomie, qu'est-ce qui relie encore les individus entre eux, et pourquoi certains voient-ils leurs liens sociaux se défaire ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Lien social", "definition": "Ensemble des relations qui unissent les individus à d'autres individus, aux groupes et à la société, et qui leur apportent protection et reconnaissance." },
+          { "term": "Groupe social", "definition": "Ensemble d'individus qui ont des relations entre eux (directes ou indirectes), ont conscience d'appartenir au groupe et sont reconnus comme tels par les autres." },
+          { "term": "Groupe primaire / secondaire", "definition": "Le groupe primaire est restreint, avec des relations directes et affectives (famille, amis) ; le groupe secondaire est plus large, avec des relations plus impersonnelles et organisées (entreprise, syndicat)." },
+          { "term": "Catégorie statistique", "definition": "Regroupement d'individus qui ont des caractéristiques communes, construit par le statisticien (PCS, tranche d'âge), sans que ses membres se connaissent forcément." },
+          { "term": "Sociabilité", "definition": "Ensemble des relations qu'un individu entretient avec les autres (fréquence, intensité, diversité des contacts)." },
+          { "term": "Individualisation", "definition": "Processus par lequel les individus deviennent plus autonomes vis-à-vis des groupes et des traditions et choisissent davantage leurs appartenances et leurs valeurs." },
+          { "term": "Solidarité mécanique", "definition": "Selon Durkheim, cohésion fondée sur la ressemblance des individus, qui partagent les mêmes croyances et les mêmes activités ; la conscience collective est forte." },
+          { "term": "Solidarité organique", "definition": "Selon Durkheim, cohésion fondée sur la complémentarité d'individus différenciés, liés par la division du travail, comme les organes d'un corps." },
+          { "term": "Désaffiliation", "definition": "Notion de Robert Castel : processus de décrochage par rapport au travail et aux relations sociales, qui fragilise l'insertion dans la société." },
+          { "term": "Disqualification sociale", "definition": "Notion de Serge Paugam : processus par lequel des personnes en difficulté (chômage, pauvreté) perdent leur statut, se sentent dévalorisées et voient leurs liens s'affaiblir." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des liens sociaux divers",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "tableau",
+        "title": "La diversité des liens sociaux (d'après Serge Paugam, Le lien social)",
+        "columns": ["Type de lien", "Où il se noue", "Ce qu'il apporte"],
+        "rows": [
+          ["Lien de filiation", "La famille (parents, enfants, fratrie)", "Protection affective et matérielle, reconnaissance comme membre d'une famille"],
+          ["Lien de participation élective", "Groupes choisis : amis, couple, associations, réseaux", "Soutien, reconnaissance par des proches choisis"],
+          ["Lien de participation organique", "L'école, l'univers professionnel", "Revenu, protection sociale liée à l'emploi, reconnaissance par le travail"],
+          ["Lien de citoyenneté", "La nation, la communauté politique", "Droits civils, politiques et sociaux ; égalité devant la loi"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Groupes sociaux et réseaux",
+        "text": "Les individus appartiennent simultanément à de nombreux **groupes** : une famille, une classe, un groupe d'amis, une équipe sportive, une entreprise, une association. Certains sont des **groupes primaires** (relations directes, affectives), d'autres des **groupes secondaires** (relations plus formelles). On peut aussi appartenir à un groupe et en prendre un autre comme modèle (**groupe de référence**).\n\nUn **réseau social**, au sens sociologique, est l'ensemble des relations d'un individu, qu'elles soient en ligne ou non. Mark **Granovetter** (1973) a souligné la « **force des liens faibles** » : les simples connaissances, qui fréquentent d'autres milieux que nous, apportent des informations nouvelles, par exemple sur des offres d'emploi.\n\nUne **catégorie statistique** n'est pas un groupe social : les « 15-24 ans » ou les « employés » ne se connaissent pas tous et n'ont pas forcément conscience de former un groupe."
+      },
+      {
+        "type": "tableau",
+        "title": "Les PCS de l'Insee : 6 groupes socioprofessionnels pour les actifs",
+        "columns": ["Groupe", "Exemples de professions"],
+        "rows": [
+          ["Agriculteurs exploitants", "Céréalier, éleveur, viticulteur à son compte"],
+          ["Artisans, commerçants et chefs d'entreprise", "Boulanger, plombier à son compte, gérant d'une PME de 10 personnes ou plus"],
+          ["Cadres et professions intellectuelles supérieures", "Ingénieur, médecin libéral, professeur de lycée, cadre commercial"],
+          ["Professions intermédiaires", "Infirmier, professeur des écoles, technicien, contremaître"],
+          ["Employés", "Secrétaire, aide-soignant, caissier, agent de police"],
+          ["Ouvriers", "Maçon, ouvrier de l'industrie, chauffeur routier, ouvrier agricole"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Les critères de construction des PCS",
+        "items": [
+          "**Le statut** : indépendant (à son compte) ou salarié. C'est le premier clivage de la nomenclature.",
+          "**Le métier** exercé (la profession).",
+          "**La qualification** et la classification professionnelle (ouvrier qualifié ou non qualifié, par exemple).",
+          "**La position hiérarchique** : encadrer d'autres salariés ou non.",
+          "**La taille de l'entreprise** pour les indépendants (un artisan seul n'est pas classé comme un chef d'entreprise de 10 personnes ou plus).",
+          "**Le secteur** : public ou privé, et le secteur d'activité (agriculture, industrie, commerce…).",
+          "La nomenclature actuelle, la **PCS 2020**, conserve les 6 groupes ; les retraités et les autres personnes sans activité professionnelle sont classés à part."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'individualisation et l'évolution des solidarités",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Solidarité mécanique et solidarité organique selon Durkheim (1893)",
+        "columns": ["", "Solidarité mécanique", "Solidarité organique"],
+        "rows": [
+          ["Type de société", "Sociétés traditionnelles, peu nombreuses, faible division du travail", "Sociétés modernes, nombreuses, forte division du travail"],
+          ["Fondement du lien", "La **ressemblance** : mêmes croyances, mêmes activités", "La **complémentarité** : chacun a besoin des autres"],
+          ["Place de l'individu", "Faible : le groupe et la conscience collective dominent", "Forte : les individus se différencient et gagnent en autonomie"],
+          ["Type de droit dominant", "Droit **répressif** (punir celui qui offense la conscience collective)", "Droit **restitutif** (réparer, rétablir l'équilibre : droit civil, commercial)"],
+          ["Exemple", "Un village rural d'autrefois", "Une métropole où chacun dépend du travail de milliers d'inconnus"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Le processus d'individualisation",
+        "text": "Depuis le XIXe siècle, et plus encore depuis les années 1960, les individus s'émancipent des appartenances imposées : on choisit davantage son conjoint, son métier, sa religion ou son absence de religion, son lieu de vie, ses amis. Les liens deviennent plus **électifs** et plus **réversibles** (on peut divorcer, changer d'emploi, quitter une association).\n\nCe processus se lit dans les statistiques : selon l'Insee, la part des **ménages composés d'une seule personne** est passée de **27 % en 1990 à 38 % en 2021**.\n\nL'individualisation ne signifie pas la fin du lien social : les individus restent **interdépendants**, et la solidarité organique repose justement sur leurs différences. Mais des liens choisis peuvent aussi être rompus plus facilement, ce qui rend certains individus plus vulnérables."
+      },
+      {
+        "type": "texte",
+        "title": "Les sociabilités numériques",
+        "text": "Messageries, réseaux sociaux, jeux en ligne et forums permettent d'**entretenir des liens à distance** (famille éloignée, amis partis étudier ailleurs), de **multiplier les liens faibles** (contacts professionnels, communautés d'intérêt) et de **créer de nouveaux liens** autour de passions communes. Ils facilitent aussi la mobilisation collective (pétitions, entraide, cagnottes).\n\nMais ces sociabilités ont des **limites** : elles prolongent souvent des relations déjà existantes plutôt qu'elles n'en créent ; elles peuvent enfermer dans des groupes qui se ressemblent ; elles exposent au **cyberharcèlement** ; et elles laissent de côté les personnes qui n'ont pas d'équipement ou ne maîtrisent pas le numérique, souvent âgées ou peu diplômées."
+      },
+      {
+        "type": "partie",
+        "title": "Quand les liens s'affaiblissent ou se rompent",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "tableau",
+        "title": "Quatre facteurs d'affaiblissement des liens sociaux",
+        "columns": ["Facteur", "Mécanisme", "Exemple"],
+        "rows": [
+          ["Précarités", "Le chômage ou l'emploi instable privent du lien de participation organique (collègues, statut, revenu) et réduisent les moyens de sortir ou de recevoir", "Un chômeur de longue durée qui s'éloigne de ses anciens collègues et a honte de sa situation (disqualification sociale)"],
+          ["Isolements", "Peu ou pas de contacts réguliers avec la famille, les amis, les voisins, le travail", "Une personne âgée veuve, sans proches à proximité"],
+          ["Ségrégations", "La concentration des populations défavorisées dans certains quartiers limite les contacts avec d'autres milieux et l'accès à l'emploi", "Des jeunes d'un quartier éloigné des centres d'activité dont le réseau ne contient pas de liens utiles pour trouver un stage"],
+          ["Ruptures familiales", "Divorce, séparation, décès, conflit : perte du soutien affectif et matériel", "Un parent isolé après une séparation, qui perd aussi une partie de son réseau amical"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Un processus souvent cumulatif",
+        "steps": [
+          "Une première fragilité apparaît, par exemple la perte d'un emploi.",
+          "Les revenus baissent et les relations avec les collègues disparaissent.",
+          "La personne sort moins, peut avoir honte de sa situation et s'éloigne de ses amis.",
+          "Des tensions familiales peuvent survenir, jusqu'à la séparation.",
+          "Le cumul des ruptures peut conduire à la **désaffiliation** (Robert Castel) : l'individu perd à la fois ses protections et sa place dans la société."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **vivre seul** et **être isolé** : une personne qui vit seule peut avoir de nombreuses relations, une personne en couple peut être isolée.",
+          "Dire que l'individualisation détruit le lien social : elle **transforme** les liens, qui deviennent plus choisis.",
+          "Inverser les solidarités de Durkheim : **mécanique = ressemblance** (sociétés traditionnelles), **organique = complémentarité** (sociétés modernes).",
+          "Confondre **catégorie statistique** (PCS) et **groupe social** (relations réelles et conscience d'appartenance).",
+          "Juger les sociabilités numériques uniquement positives ou uniquement négatives : il faut montrer les deux."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Moyen mnémotechnique : solidarité **organique** comme les **organes** d'un corps, différents mais complémentaires.",
+          "Pour les PCS, retiens le **statut** (indépendant ou salarié) comme premier critère, puis métier, qualification, position hiérarchique, taille de l'entreprise, secteur.",
+          "Les quatre facteurs du programme : **P-I-S-R** (Précarités, Isolements, Ségrégations, Ruptures familiales)."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les liens sociaux",
+        "branches": [
+          { "title": "Diversité", "items": ["Famille, pairs, travail", "Associations, réseaux", "Liens forts et liens faibles"] },
+          { "title": "PCS", "items": ["6 groupes socioprofessionnels", "Statut, métier, qualification", "Hiérarchie, taille, secteur"] },
+          { "title": "Durkheim", "items": ["Mécanique : ressemblance", "Organique : complémentarité", "Division du travail social"] },
+          { "title": "Évolutions", "items": ["Individualisation", "Ménages d'une personne : 38 % (2021)", "Sociabilités numériques"] },
+          { "title": "Fragilités", "items": ["Précarités, isolements", "Ségrégations, ruptures familiales", "Désaffiliation, disqualification"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Un groupe d'élèves qui attend le bus est-il un groupe social ? Et une équipe de handball ?",
+            "answer": "Des élèves qui attendent le bus ensemble sans se connaître ne forment pas un groupe social : il n'y a ni relations durables ni conscience d'appartenance commune (c'est un simple agrégat). Une équipe de handball est un groupe social : ses membres interagissent régulièrement, ont des objectifs communs, ont conscience d'en faire partie et sont reconnus comme tels par les autres (maillot, nom de l'équipe)."
+          },
+          {
+            "question": "Distinguez solidarité mécanique et solidarité organique.",
+            "answer": "Pour Durkheim, la solidarité mécanique caractérise les sociétés traditionnelles, où la division du travail est faible : les individus se ressemblent, partagent les mêmes croyances et sont soumis à une conscience collective forte. La solidarité organique caractérise les sociétés modernes : la division du travail rend les individus différents mais complémentaires, chacun dépendant des autres comme les organes d'un corps. L'individu y gagne en autonomie."
+          },
+          {
+            "question": "Selon l'Insee, la part des ménages d'une seule personne est passée de 27 % en 1990 à 38 % en 2021. Calculez la variation et montrez en quoi ce chiffre illustre l'individualisation, sans prouver un isolement.",
+            "answer": "La part a augmenté de 38 − 27 = 11 points de pourcentage. Plus de ménages sont composés d'une seule personne : on vit plus souvent seul, par choix (autonomie, vie de couple sans cohabitation) ou à la suite d'une séparation ou d'un veuvage, ce qui illustre l'individualisation des modes de vie. Mais vivre seul ne signifie pas être isolé : une personne seule peut avoir une vie sociale très riche. Il faudrait des données sur la fréquence des contacts pour mesurer l'isolement."
+          },
+          {
+            "question": "Montrez que la précarité peut conduire à l'affaiblissement des liens sociaux.",
+            "answer": "La précarité de l'emploi (chômage, contrats courts) prive d'abord l'individu des liens noués au travail : collègues, statut, reconnaissance. La baisse des revenus limite ensuite les sorties, les invitations, les activités associatives. La personne peut ressentir de la honte et s'éloigner de ses proches : c'est la disqualification sociale décrite par Serge Paugam. Ces difficultés peuvent provoquer des tensions familiales. Par un processus cumulatif, la précarité peut conduire à la désaffiliation (Robert Castel)."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Pour Durkheim, la solidarité organique repose sur :",
+      "choix": ["la ressemblance des individus", "la complémentarité des individus liée à la division du travail", "la religion commune", "les liens familiaux"],
+      "reponse": 1,
+      "explication": "Comme les organes d'un corps, les individus sont différents mais ont besoin les uns des autres."
+    },
+    {
+      "question": "Quel est le premier critère qui structure les PCS ?",
+      "choix": ["Le niveau de diplôme", "L'âge", "Le statut : indépendant ou salarié", "Le revenu"],
+      "reponse": 2,
+      "explication": "Le statut est le premier clivage ; viennent ensuite le métier, la qualification, la position hiérarchique, la taille de l'entreprise et le secteur."
+    },
+    {
+      "question": "Selon l'Insee, quelle part des ménages est composée d'une seule personne en 2021 ?",
+      "choix": ["38 %", "12 %", "18 %", "60 %"],
+      "reponse": 0,
+      "explication": "38 % des ménages en 2021, contre 27 % en 1990 ; ils regroupent 18 % de la population."
+    },
+    {
+      "question": "« La force des liens faibles » est une idée de :",
+      "choix": ["Émile Durkheim", "Robert Castel", "Serge Paugam", "Mark Granovetter"],
+      "reponse": 3,
+      "explication": "Granovetter (1973) montre que les simples connaissances apportent des informations nouvelles, par exemple pour trouver un emploi."
+    },
+    {
+      "question": "Les « 15-24 ans » forment :",
+      "choix": ["un groupe primaire", "une catégorie statistique", "un groupe secondaire", "une association"],
+      "reponse": 1,
+      "explication": "Ses membres ne se connaissent pas tous et n'ont pas forcément conscience de former un groupe."
+    },
+    {
+      "question": "Le processus de décrochage par rapport au travail et aux relations sociales décrit par Robert Castel s'appelle :",
+      "choix": ["la socialisation", "l'individualisation", "la désaffiliation", "la solidarité mécanique"],
+      "reponse": 2,
+      "explication": "La désaffiliation résulte souvent du cumul de la précarité et de l'isolement relationnel."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Insee : Une nomenclature socioprofessionnelle rénovée pour mieux décrire la société actuelle (PCS 2020)", "url": "https://www.insee.fr/fr/statistiques/4506075?sommaire=4504425" },
+    { "titre": "Insee : Ménages, couples et familles (fiche thématique, données 1990-2021)", "url": "https://www.insee.fr/fr/statistiques/8242327" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

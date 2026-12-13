@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-groupe-nominal",
+  "titre": "Grammaire : le groupe nominal (articles, quantifieurs, génitif, noms composés)",
+  "theme": "Grammaire",
+  "resume": "Dénombrables et indénombrables, articles a, the et zéro, quantifieurs (much, many, few, a little…), distributifs (both, either, each, every), génitif et noms composés, adjectifs composés, réfléchis et démonstratifs : règles, pièges et exercices.",
+  "dureeMin": 40,
+  "motsCles": ["groupe nominal", "articles", "the", "article zéro", "dénombrable", "indénombrable", "few", "a few", "both", "either", "every", "génitif", "noms composés", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un nom **indénombrable** (information, advice, news, research, progress…) n'a pas de pluriel ni d'article **a** : on dit **a piece of** advice.",
+          "**Article zéro** pour parler d'une chose **en général** (Nature is fragile, People love music) ; **the** pour une chose **précise**, identifiée (The music of this film is beautiful).",
+          "**Few / little** = peu (sens négatif) ; **a few / a little** = quelques, un peu (sens positif). **Many / few** avec les dénombrables, **much / little** avec les indénombrables.",
+          "Le **génitif** (N's N) relie un possesseur, souvent une personne, à ce qu'il possède : the President's speech. Dans un **nom composé**, le premier nom est **au singulier** et joue le rôle d'adjectif : a ten-minute break."
+        ]
+      },
+      { "type": "partie", "title": "Noms et articles", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Indénombrables fréquents (singulier, sans a)",
+        "columns": ["Mot", "Sens", "Pour compter"],
+        "rows": [
+          ["information, advice, news", "des informations, des conseils, les nouvelles", "a piece of information / advice / news"],
+          ["research, progress, knowledge", "la recherche, les progrès, les connaissances", "a piece of research, an advance"],
+          ["evidence, damage, homework", "les preuves, les dégâts, les devoirs", "a piece of evidence"],
+          ["furniture, luggage, equipment", "les meubles, les bagages, l'équipement", "a piece of furniture, a suitcase"],
+          ["travel, work, accommodation", "les voyages, le travail, le logement", "a trip, a journey, a job"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Article zéro, a / an, the",
+        "text": "**Article zéro** : noms au pluriel ou indénombrables pris dans un sens **général** (Immigrants contribute to the economy) ; noms de pays, de villes, de continents (Canada, London) ; repas, jours, langues, matières (at lunch, on Monday, French, history) ; institutions dans leur fonction (go to school, be in hospital). **A / an** : une chose parmi d'autres, une profession (She is a lawyer) ; **an** devant un **son** voyelle (an hour, an MP) mais **a** devant un son consonne (a university, a European country). **The** : une chose **précise** ou **unique** (the Supreme Court, the Moon), les pays au nom pluriel ou composé (the USA, the UK, the Netherlands), **the + adjectif** pour un groupe de personnes (the poor, the elderly).",
+        "example": "Life is short. (en général) / The life of Derek Walcott was rich. (précis)\nShe wants to become an engineer.\nThe rich should pay more taxes. (les riches)"
+      },
+      { "type": "partie", "title": "Quantifieurs et distributifs", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Exprimer la quantité",
+        "columns": ["Avec un dénombrable pluriel", "Avec un indénombrable", "Sens"],
+        "rows": [
+          ["many", "much", "beaucoup (surtout en négation et question)"],
+          ["a lot of, lots of, plenty of", "a lot of, lots of, plenty of", "beaucoup (affirmation)"],
+          ["a few", "a little", "quelques, un peu (sens positif : assez)"],
+          ["few", "little", "peu (sens négatif : pas assez)"],
+          ["fewer", "less", "moins de"],
+          ["some / any / no", "some / any / no", "du, des / pas de, aucun"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les distributifs",
+        "columns": ["Mot", "Sens", "Exemple"],
+        "rows": [
+          ["both (… and)", "les deux", "Both Vancouver and Seattle are ports. / Both cities are rainy."],
+          ["either (… or)", "l'un ou l'autre (des deux)", "You can take either bus. / Either you come or you stay."],
+          ["neither (… nor)", "ni l'un ni l'autre", "Neither answer is correct. / Neither he nor she knew."],
+          ["each", "chaque (pris un par un)", "Each student received a certificate."],
+          ["every", "chaque, tous (ensemble, sans exception)", "Every citizen has the right to vote. (verbe au singulier)"],
+          ["all", "tous, tout", "All the passengers were Caribbean. / All my money."]
+        ]
+      },
+      { "type": "partie", "title": "Génitif, noms et adjectifs composés", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Génitif ou nom composé ?",
+        "text": "Le **génitif** (nom + **'s**, ou seulement **'** après un pluriel en -s) exprime surtout la **possession** par une personne, un groupe, un pays, ou une **durée** : Shakespeare's plays, the students' results, a day's work. **Of** s'emploie surtout pour les choses : the end of the film, the roof of the house. Dans le **nom composé**, le premier nom **classe** le second (quelle sorte de ?) : a teacup, a sports car, the Home Secretary. Le premier nom reste au **singulier**, même avec un nombre : a ten-minute break, a five-year-old boy.",
+        "example": "a children's book (un livre pour enfants : génitif de classification)\na cup of tea (une tasse remplie de thé) ≠ a teacup (une tasse à thé)\na pair of shoes, a group of tourists"
+      },
+      {
+        "type": "liste",
+        "title": "Adjectifs composés",
+        "items": [
+          "**adjectif + nom + -ed** : a black-haired man (aux cheveux noirs), a blue-eyed girl, an open-minded person.",
+          "**nombre + nom singulier** : a ten-minute break, a three-day trip, a 20-year-old student.",
+          "**adverbe + participe passé** : a well-known writer, a badly-paid job.",
+          "**nom + V-ing ou participe passé** : a record-breaking year, a man-made lake, a home-made cake.",
+          "Les adjectifs restent **invariables** et se placent **avant** le nom : interesting books (pas *interestings*)."
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Réfléchis et démonstratifs",
+        "items": [
+          "**Réfléchis** : myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. Ils renvoient au sujet (She taught herself to code) ou insistent (I did it myself = moi-même).",
+          "**Themselves ≠ each other** : They looked at themselves (chacun se regarde) / They looked at each other (l'un l'autre).",
+          "Certains verbes ne sont pas réfléchis en anglais : se lever = get up, se souvenir = remember, se sentir = feel, se rencontrer = meet.",
+          "**This / these** : ce qui est proche (dans l'espace, le temps, ou ce qui va être dit). **That / those** : ce qui est éloigné, ou ce qui vient d'être dit (That's a good point)."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*an advice*, *informations*, *researches* sont faux → **a piece of advice**, **information**, **research**.",
+          "*The nature*, *the life*, *the people think* au sens général sont faux → **nature**, **life**, **people think**.",
+          "**People** est pluriel : people **are**, people **think**. **The police** aussi : the police **are** investigating.",
+          "**Every** + nom **singulier** : every student **has** (pas *every students*).",
+          "*A ten-minutes break* est faux → **a ten-minute break** (pas de pluriel dans l'adjectif composé)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Article zéro, a / an ou the ? a) … music can help people relax. b) … music of this film is by John Williams. c) She is … architect. d) They live in … United Kingdom. e) It took … hour.", "answer": "a) zéro (Music, en général) ; b) The (précis) ; c) an (profession, son voyelle) ; d) the (nom composé de pays) ; e) an (h muet)." },
+          { "question": "few, a few, little ou a little ? a) Hurry up, we have … time left. b) I have … friends in Dublin, so I won't be alone. c) Sadly, … people came to the meeting. d) Can I have … milk in my tea?", "answer": "a) little (pas beaucoup, sens négatif) ; b) a few (quelques-uns, positif) ; c) few (peu, négatif) ; d) a little (un peu)." },
+          { "question": "Transforme en nom ou adjectif composé : a) a break of fifteen minutes ; b) a woman with long hair ; c) a cup used for tea ; d) a lake made by man.", "answer": "a) a fifteen-minute break ; b) a long-haired woman ; c) a teacup ; d) a man-made lake." },
+          { "question": "Corrige : « Every students must give their informations to the police, which want to help the poors. »", "answer": "Every student must give their information to the police, who want to help the poor. (every + singulier ; information indénombrable ; police pluriel ; the poor sans -s.)" },
+          { "question": "Complète avec both, either, neither, each ou every : a) … of my parents speak English: they are both Irish. b) You can pay … by card or in cash. c) … of the two candidates won a majority, so there will be a second round. d) … citizen has the right to vote.", "answer": "a) Both ; b) either ; c) Neither ; d) Every (ou Each)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle phrase est correcte ?", "choix": ["She gave me an advice.", "She gave me some advices.", "She gave me a piece of advice.", "She gave me a advice."], "reponse": 2, "explication": "Advice est indénombrable : a piece of advice, some advice." },
+    { "question": "« Peu de gens savent cela » se dit :", "choix": ["A few people know that.", "Few people know that.", "Little people know that.", "A little people know that."], "reponse": 1, "explication": "Few (sens négatif) avec un dénombrable pluriel." },
+    { "question": "Complète : « … is beautiful in autumn. » (la nature en général)", "choix": ["The nature", "A nature", "Natures", "Nature"], "reponse": 3, "explication": "Sens général : article zéro." },
+    { "question": "Quelle forme est correcte ?", "choix": ["a two-hour film", "a two-hours film", "a two hour's film", "a film of two-hour"], "reponse": 0, "explication": "Dans l'adjectif composé, le nom reste au singulier." },
+    { "question": "« Neither of them came » signifie :", "choix": ["Les deux sont venus", "L'un des deux est venu", "Aucun des deux n'est venu", "Tous sont venus"], "reponse": 2, "explication": "Neither = ni l'un ni l'autre." },
+    { "question": "Quel article devant « university » ?", "choix": ["a", "an", "the obligatoirement", "aucun article possible"], "reponse": 0, "explication": "University commence par le son /j/ (consonne) : a university." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : countable and uncountable nouns", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable" },
+    { "titre": "British Council LearnEnglish : possession and noun modifiers", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/possession-noun-modifiers" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

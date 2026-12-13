@@ -7,6 +7,8 @@ import logo from '../assets/logo.png'
 import { useApp } from '../lib/context'
 import { useNow } from '../lib/hooks'
 import { useNav } from '../lib/sections'
+import { portalEnabled } from '../portal/site'
+import { AppSwitch } from './AppSwitch'
 import { syncLabel, useSyncStatus } from './Sidebar'
 
 export function MobileTopBar(): ReactNode {
@@ -16,10 +18,18 @@ export function MobileTopBar(): ReactNode {
   const initials = `${account.prenom.charAt(0)}${account.nom.charAt(0)}`.toUpperCase()
   return (
     <header className="m-topbar">
-      <button className="m-brand" onClick={() => navigate('accueil')} aria-label="Accueil">
-        <img src={logo} alt="" width={28} height={28} />
-        <span>Sacado</span>
-      </button>
+      {portalEnabled() ? (
+        // Site : le même sélecteur que sur les fiches, pour y revenir d'un clic.
+        <div className="m-switch-brand">
+          <img src={logo} alt="" width={28} height={28} />
+          <AppSwitch side="ecole" school={account.provider === 'pronote' ? 'pronote' : 'ed'} onSame={() => navigate('accueil')} />
+        </div>
+      ) : (
+        <button className="m-brand" onClick={() => navigate('accueil')} aria-label="Accueil">
+          <img src={logo} alt="" width={28} height={28} />
+          <span>Sacado</span>
+        </button>
+      )}
       <div className="m-top-actions">
         <button className="m-icon-btn" onClick={openPalette} aria-label="Rechercher">
           <Search size={20} />

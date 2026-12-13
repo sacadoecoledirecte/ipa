@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "id": "allemand/verbes-prepositionnels-et-pronoms-en-da-et-wo",
+  "titre": "Verbes à rection, verbes prépositionnels et pronoms en da- et wo-",
+  "theme": "Grammaire",
+  "resume": "Les verbes suivis du datif (helfen, danken, gefallen), les verbes et adjectifs suivis d'une préposition (Angst haben vor, stolz sein auf, Einfluss haben auf), les pronoms adverbiaux en da- (darauf, davor) et les interrogatifs en wo- (worauf ?, wovon ?). Tableau à apprendre, pièges et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["rection", "verbes prépositionnels", "verbes à datif", "darauf", "daran", "worauf", "wovon", "pronoms adverbiaux", "Einfluss haben auf", "stolz sein auf", "sich erinnern an", "Angst haben vor"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Beaucoup de verbes allemands imposent un **cas** ou une **préposition** qu'il faut apprendre avec eux, souvent différents du français : **jm helfen** (datif), **sich interessieren für** + acc., **Angst haben vor** + dat.",
+        "Quand le complément prépositionnel est une **chose** ou une **idée**, on le reprend par **da(r)- + préposition** : Ich warte **darauf**. Sie haben uns **davor** gewarnt. Devant une voyelle, on ajoute **r** : dar**auf**, dar**an**, dar**über**.",
+        "Pour **interroger** sur une chose : **wo(r)- + préposition** : **Worauf** wartest du? **Wovon** träumst du? Pour une **personne** : préposition + **wen / wem** : **Auf wen** wartest du?",
+        "Le pronom en da- peut **annoncer** une subordonnée ou une infinitive : Ich freue mich **darauf**, dich zu sehen. Er erinnert sich **daran**, dass …"
+      ] },
+      { "type": "tableau", "title": "Verbes suivis du datif (ou datif + accusatif)", "columns": ["Verbe", "Sens", "Exemple"], "rows": [
+        ["jm helfen", "aider qqn", "Ich helfe **meinem** Bruder."],
+        ["jm danken", "remercier qqn", "Wir danken **Ihnen** für Ihre Antwort."],
+        ["jm gefallen", "plaire à qqn", "Der Film gefällt **mir**."],
+        ["jm gehören", "appartenir à qqn", "Das Buch gehört **der** Lehrerin."],
+        ["jm folgen / begegnen", "suivre / rencontrer (par hasard)", "Er ist **einem** alten Freund begegnet."],
+        ["jm widersprechen", "contredire qqn", "Sie widerspricht **ihrem** Vater."],
+        ["jm etwas geben / zeigen / erklären / empfehlen", "donner / montrer / expliquer / recommander qqch. à qqn", "Ich erkläre **dem** Kind **die** Regel."],
+        ["jn um etwas bitten", "demander qqch. à qqn (accusatif + um)", "Ich bitte **dich um** einen Gefallen."],
+        ["sich einer Sache bewusst sein", "avoir conscience de qqch. (génitif, B1+)", "Er ist sich **der** Gefahr bewusst."]
+      ] },
+      { "type": "tableau", "title": "Verbes et adjectifs prépositionnels à connaître", "columns": ["Expression", "Sens", "Exemple"], "rows": [
+        ["Angst haben vor + dat.", "avoir peur de", "Viele haben Angst **vor dem** Klimawandel."],
+        ["warnen vor + dat.", "mettre en garde contre", "Sie haben uns **davor** gewarnt."],
+        ["denken an + acc.", "penser à", "Ich denke oft **an meine** Heimat."],
+        ["sich erinnern an + acc.", "se souvenir de", "Er erinnert sich **an den** Mauerfall."],
+        ["sich gewöhnen an + acc.", "s'habituer à", "Sie hat sich **an das** Leben in Berlin gewöhnt."],
+        ["teilnehmen an + dat.", "participer à", "Wir nehmen **an einem** Austausch teil."],
+        ["interessiert sein an + dat. / sich interessieren für + acc.", "s'intéresser à", "Ich bin **an** Politik interessiert. Ich interessiere mich **für** Politik."],
+        ["warten auf + acc.", "attendre", "Wir warten **auf den** Bus."],
+        ["stolz sein auf + acc.", "être fier de", "Sie ist stolz **auf ihren** Erfolg."],
+        ["Einfluss haben auf + acc.", "avoir de l'influence sur", "Deutschland hat Einfluss **auf die** EU."],
+        ["sich freuen auf + acc. / über + acc.", "se réjouir de (à venir) / être content de (présent, passé)", "Ich freue mich **auf die** Ferien. Ich freue mich **über das** Geschenk."],
+        ["sprechen / diskutieren über + acc.", "parler / discuter de", "Wir sprechen **über den** Film."],
+        ["sich einsetzen für + acc. / kämpfen für, gegen + acc.", "s'engager pour / lutter pour, contre", "Sie setzt sich **für die** Rechte der Frauen ein."],
+        ["sich auflehnen gegen + acc. / verstoßen gegen + acc.", "se révolter contre / enfreindre", "Er hat **gegen das** Gesetz verstoßen."],
+        ["betrachten als + acc.", "considérer comme", "Man betrachtet ihn **als einen** großen Künstler."],
+        ["sich beschäftigen mit + dat.", "s'occuper de, étudier", "Wir beschäftigen uns **mit der** Kolonialgeschichte."],
+        ["abhängen von + dat. / träumen von + dat.", "dépendre de / rêver de", "Das hängt **vom** Wetter ab. Er träumt **von einer** Reise."],
+        ["beitragen zu + dat. / gehören zu + dat.", "contribuer à / faire partie de", "Vereine tragen **zum** Zusammenleben bei."],
+        ["leiden an / unter + dat.", "souffrir de (maladie) / souffrir de (situation)", "Viele leiden **unter dem** Stress."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les pronoms adverbiaux en da- et wo-", "text": "**Pour une chose ou une idée** : da(r)- + préposition remplace « préposition + pronom » : auf den Bus → **darauf** ; mit dem Projekt → **damit** ; über das Thema → **darüber**.\n**Pour une personne** : on garde préposition + pronom personnel : auf meinen Bruder → **auf ihn** ; mit meiner Freundin → **mit ihr**.\nEn **question** : chose → **wo(r)- + préposition** (Worüber sprecht ihr? Womit fährst du?) ; personne → **préposition + wen / wem** (Über wen sprecht ihr? Mit wem fährst du?).", "example": "Interessierst du dich für Fußball? – Ja, ich interessiere mich sehr dafür. / Interessierst du dich für diesen Sänger? – Ja, ich interessiere mich für ihn." },
+      { "type": "propriete", "label": "Règle", "title": "Annoncer une subordonnée avec da-", "text": "Quand le complément d'un verbe prépositionnel est une **proposition entière** (dass…, ob…, zu + infinitif), on place le pronom en **da-** dans la principale pour l'annoncer. Il est obligatoire avec certains verbes (sich verlassen auf, bestehen auf…), fréquent avec d'autres.", "example": "Ich freue mich darauf, dass du kommst. Wir haben lange darüber diskutiert, ob man Kreuzberg schützen soll. Sie setzt sich dafür ein, die Natur zu schützen." },
+      { "type": "methode", "title": "Utiliser un verbe prépositionnel sans erreur", "steps": [
+        "J'apprends le verbe avec sa préposition et son cas (comme un bloc : Angst haben vor + datif).",
+        "Je décline l'article selon ce cas.",
+        "Pour reprendre une chose déjà citée, j'emploie da(r)- + préposition.",
+        "Pour poser la question, j'emploie wo(r)- + préposition (chose) ou préposition + wen / wem (personne).",
+        "Si le complément est une proposition, je l'annonce avec da(r)- dans la principale."
+      ], "example": "« De quoi as-tu peur ? – J'ai peur du changement climatique. Tout le monde en parle. » → Wovor hast du Angst? – Ich habe Angst vor dem Klimawandel. Alle sprechen darüber." },
+      { "type": "attention", "title": "", "items": [
+        "Ne traduisez pas mot à mot : **attendre qqn** = warten **auf** jn ; **avoir peur de** = Angst haben **vor** ; **penser à** = denken **an** ; **s'intéresser à** = sich interessieren **für**.",
+        "**Helfen, danken, folgen, gefallen** prennent le **datif**, alors qu'en français le complément est souvent direct : Ich helfe **ihm** (je l'aide).",
+        "**Darauf, daran, darüber** : jamais pour une **personne**. On dit Ich warte **auf ihn** (et non « darauf ») quand il s'agit de quelqu'un.",
+        "**Sich freuen auf** (ce qui va arriver) ≠ **sich freuen über** (ce qu'on a reçu, ce qui se passe)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec la préposition et l'article : « Ich erinnere mich gern … (der) Austausch in Leipzig. » / « Sie hat Angst … (die) Prüfung. »", "answer": "**an den** Austausch (sich erinnern an + accusatif) ; **vor der** Prüfung (Angst haben vor + datif)." },
+        { "question": "Remplacez le groupe souligné par un pronom : « Wir sprechen über den Klimawandel. » / « Wir sprechen über unsere Lehrerin. »", "answer": "**Wir sprechen darüber.** (chose) / **Wir sprechen über sie.** (personne)" },
+        { "question": "Posez la question qui correspond à la partie en gras : « Er träumt von **einer Weltreise**. » / « Er träumt von **seiner Freundin**. »", "answer": "**Wovon träumt er?** (chose) / **Von wem träumt er?** (personne)" },
+        { "question": "Complétez avec le pronom personnel au bon cas : « Das Buch gefällt … (ich). Kannst du … (wir) helfen? Ich danke … (du). »", "answer": "**mir** ; **uns** ; **dir** (gefallen, helfen, danken + datif)." },
+        { "question": "Reliez en annonçant la subordonnée avec da- : « Sie setzt sich ein. Alle Kinder sollen zur Schule gehen. » (dass)", "answer": "**Sie setzt sich dafür ein, dass alle Kinder zur Schule gehen.** sich einsetzen für → dafür annonce la subordonnée." },
+        { "question": "Traduisez : « Les jeunes s'intéressent à la politique et sont fiers de leur engagement. »", "answer": "**Die Jugendlichen interessieren sich für Politik und sind stolz auf ihr Engagement.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Ich warte … den Zug. »", "choix": ["für", "auf", "an", "nach"], "reponse": 1, "explication": "Warten auf + accusatif." },
+    { "question": "Complétez : « Der Film gefällt … sehr. »", "choix": ["mich", "ich", "mir", "mein"], "reponse": 2, "explication": "Gefallen + datif : der Film gefällt mir." },
+    { "question": "Comment reprendre « an die Ferien » dans « Ich denke an die Ferien » ?", "choix": ["daran", "an sie", "woran", "darauf"], "reponse": 0, "explication": "Une chose : da(r)- + la même préposition : daran." },
+    { "question": "Quelle question porte sur une personne ?", "choix": ["Worüber sprecht ihr?", "Wovon träumst du?", "Woran denkst du?", "Mit wem sprichst du?"], "reponse": 3, "explication": "Pour une personne : préposition + wen / wem." },
+    { "question": "Complétez : « Viele Menschen haben Angst … Zukunft. »", "choix": ["vor der", "für die", "an der", "über die"], "reponse": 0, "explication": "Angst haben vor + datif." },
+    { "question": "Que signifie « Ich freue mich auf das Wochenende » ?", "choix": ["Je suis content du week-end passé", "Je me réjouis du week-end à venir", "J'ai peur du week-end", "Je pense au week-end dernier"], "reponse": 1, "explication": "Sich freuen auf = attendre avec plaisir quelque chose de futur." },
+    { "question": "Complétez : « … interessierst du dich? – Für Geschichte. »", "choix": ["Wofür", "Woran", "Für wen", "Wovon"], "reponse": 0, "explication": "Chose : wo- + für = wofür." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Wörterbuch zur Verbvalenz E-VALBU (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/verbvalenz" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

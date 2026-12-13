@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "id": "espagnol/subjonctif-imparfait-et-concordance-des-temps",
+  "titre": "Le subjonctif imparfait et la concordance des temps",
+  "theme": "Grammaire",
+  "resume": "Former le subjonctif imparfait à partir du passé simple (tuviera, fuera, dijera), appliquer la concordance des temps (quería que vinieras) et l'employer après si, como si et ojalá. Tableaux, méthode de transposition et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["subjonctif imparfait", "imperfecto de subjuntivo", "concordance des temps", "como si", "si + subjonctif imparfait", "ojalá", "discours indirect", "tuviera", "fuera"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Formation : on prend la **3e personne du pluriel du passé simple**, on enlève **-ron** et on ajoute **-ra, -ras, -ra, -ramos, -rais, -ran** : tuvieron → **tuviera** ; fueron → **fuera**. Une forme en **-se** existe aussi (tuviese).",
+        "**Concordance des temps** : si le verbe principal est au **passé** ou au **conditionnel**, le verbe au subjonctif se met à l'**imparfait du subjonctif** : **Quería que vinieras**.",
+        "Le français dit « je voulais que tu viennes » (subjonctif présent) : l'espagnol exige le subjonctif **imparfait**.",
+        "Emplois propres : **si + subjonctif imparfait** (hypothèse), **como si** (comme si), **ojalá** (souhait peu probable), **quisiera** (politesse)."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Formation", "text": "Radical = 3e personne du pluriel du **passé simple** sans **-ron**. Terminaisons : **-ra, -ras, -ra, -ramos, -rais, -ran** (ou **-se, -ses, -se, -semos, -seis, -sen**). La 1re personne du pluriel porte un **accent écrit** sur la voyelle avant -ramos : habláramos, tuviéramos, fuéramos.\nToutes les irrégularités du passé simple se retrouvent : pidieron → pidiera ; durmieron → durmiera ; leyeron → leyera ; dijeron → dijera.", "example": "hablar → hablaron → hablara, hablaras, hablara, habláramos, hablarais, hablaran." },
+      { "type": "tableau", "title": "Formes à connaître", "columns": ["Infinitif", "Passé simple (ellos)", "Subjonctif imparfait (yo / él)"], "rows": [
+        ["hablar", "hablaron", "hablara"],
+        ["comer / vivir", "comieron / vivieron", "comiera / viviera"],
+        ["ser / ir", "fueron", "fuera"],
+        ["tener", "tuvieron", "tuviera"],
+        ["estar", "estuvieron", "estuviera"],
+        ["hacer", "hicieron", "hiciera"],
+        ["decir", "dijeron", "dijera"],
+        ["poder", "pudieron", "pudiera"],
+        ["querer", "quisieron", "quisiera"],
+        ["venir", "vinieron", "viniera"],
+        ["saber", "supieron", "supiera"],
+        ["dar", "dieron", "diera"],
+        ["haber", "hubieron", "hubiera"],
+        ["pedir / dormir", "pidieron / durmieron", "pidiera / durmiera"],
+        ["leer / construir", "leyeron / construyeron", "leyera / construyera"]
+      ] },
+      { "type": "tableau", "title": "Conjugaison complète : tener", "columns": ["Personne", "Forme en -ra", "Forme en -se"], "rows": [
+        ["yo", "tuviera", "tuviese"],
+        ["tú", "tuvieras", "tuvieses"],
+        ["él, ella, usted", "tuviera", "tuviese"],
+        ["nosotros, as", "tuviéramos", "tuviésemos"],
+        ["vosotros, as", "tuvierais", "tuvieseis"],
+        ["ellos, ellas, ustedes", "tuvieran", "tuviesen"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "La concordance des temps", "text": "Verbe principal au **présent, futur, impératif ou passé composé** → **subjonctif présent** dans la subordonnée.\nVerbe principal à l'**imparfait, au passé simple, au plus-que-parfait ou au conditionnel** → **subjonctif imparfait**.", "example": "Quiero que vengas. → Quería que vinieras. / Le pidió que vinieran. / Me gustaría que vinieras." },
+      { "type": "tableau", "title": "Transposer au passé", "columns": ["Présent", "Passé"], "rows": [
+        ["Te pido que me **ayudes**.", "Te pedí que me **ayudaras**."],
+        ["Es necesario que **estudiemos**.", "Era necesario que **estudiáramos**."],
+        ["No creo que **sea** verdad.", "No creía que **fuera** verdad."],
+        ["Lo hago para que **estés** contenta.", "Lo hice para que **estuvieras** contenta."],
+        ["Me alegra que **vengáis**.", "Me alegró que **vinierais**."]
+      ] },
+      { "type": "propriete", "label": "Emplois", "title": "Si, como si, ojalá, quisiera", "text": "**Si + subjonctif imparfait, conditionnel** : hypothèse irréelle ou peu probable dans le présent : **Si tuviera** dinero, **viajaría** a Chile.\n**Como si + subjonctif imparfait** (toujours) : Habla **como si fuera** el jefe.\n**Ojalá + subjonctif imparfait** : souhait difficile ou impossible : ¡**Ojalá pudiera** volar! (comparez : ¡Ojalá pueda venir!, souhait possible).\n**Quisiera** : forme de politesse, comme le conditionnel : **Quisiera** hacer una pregunta.", "example": "Si fuera presidente, protegería los Andes. Me miró como si no me conociera." },
+      { "type": "methode", "title": "Passer un texte au discours indirect passé", "steps": [
+        "Je repère le verbe introducteur au passé (dijo, pidió, quería, esperaba).",
+        "Les indicatifs reculent d'un temps : présent → imparfait ; futur → conditionnel ; passé composé → plus-que-parfait.",
+        "Les subjonctifs présents et les impératifs deviennent des **subjonctifs imparfaits**.",
+        "J'adapte les personnes, les possessifs et les repères de temps (hoy → aquel día ; mañana → al día siguiente)."
+      ], "example": "Mi madre: «Haz tus deberes y no salgas hasta que termines.» → Mi madre me dijo que hiciera mis deberes y que no saliera hasta que terminara." },
+      { "type": "attention", "title": "", "items": [
+        "**Quería que vengas** est une faute : après un passé, **Quería que vinieras**.",
+        "Après **si** (hypothèse), jamais de subjonctif présent ni de conditionnel : **Si pudiera**… (et non si pueda, si podría).",
+        "N'oubliez pas l'**accent** à nosotros : **fuéramos, tuviéramos, habláramos**.",
+        "Les formes en **-ra** et en **-se** ont le même sens ; la forme en -ra est la plus fréquente à l'oral.",
+        "Ne confondez pas **fuera** (subjonctif imparfait de ser / ir) et **fuera** (adverbe : dehors) : le contexte tranche."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Formez le subjonctif imparfait (3e personne du singulier) de : poner, traer, seguir, oír, ser.", "answer": "**pusiera** (pusieron), **trajera** (trajeron), **siguiera** (siguieron), **oyera** (oyeron), **fuera** (fueron)." },
+        { "question": "Mettez au passé : « El profesor nos pide que leamos el texto y que hagamos un resumen. »", "answer": "**El profesor nos pidió (ou pedía) que leyéramos el texto y que hiciéramos un resumen.**" },
+        { "question": "Traduisez : « Il voulait que nous partions tôt. »", "answer": "**Quería que saliéramos temprano.** (verbe principal au passé → subjonctif imparfait.)" },
+        { "question": "Complétez : « Si (yo, tener) más tiempo, (aprender) quechua. »", "answer": "**Si tuviera más tiempo, aprendería quechua.** (si + subjonctif imparfait, puis conditionnel.)" },
+        { "question": "Traduisez : « Il parle de Cuzco comme s'il y avait vécu toute sa vie. »", "answer": "**Habla de Cuzco como si hubiera vivido allí toda su vida.** (como si + subjonctif plus-que-parfait : hubiera + participe, pour un fait antérieur.)" },
+        { "question": "Passez au discours indirect : Ana me dijo: «Espero que me llames y que vengas a verme.»", "answer": "**Ana me dijo que esperaba que la llamara y que fuera (ou viniera) a verla.** Espero → esperaba ; les subjonctifs présents deviennent imparfaits : llames → llamara, vengas → fuera ou viniera (je raconte, donc je n'ai plus le point de vue d'Ana) ; me → la (il s'agit d'Ana)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le subjonctif imparfait de « decir » à la 3e personne du singulier ?", "choix": ["diciera", "dijiera", "dijera", "diría"], "reponse": 2, "explication": "Dijeron → dij- + era : dijera." },
+    { "question": "Complétez : « Mis padres querían que yo … medicina. »", "choix": ["estudie", "estudiara", "estudio", "estudiaría"], "reponse": 1, "explication": "Verbe principal au passé → subjonctif imparfait." },
+    { "question": "Complétez : « Si … rico, viajaría por todo el mundo. »", "choix": ["fuera", "sea", "sería", "soy"], "reponse": 0, "explication": "Hypothèse irréelle : si + subjonctif imparfait, puis conditionnel." },
+    { "question": "Complétez : « Me habla como si … tonto. »", "choix": ["soy", "sea", "sería", "fuera"], "reponse": 3, "explication": "Como si est toujours suivi du subjonctif imparfait (ou plus-que-parfait)." },
+    { "question": "Quelle forme de « tener » est correcte avec nosotros ?", "choix": ["tuvieramos", "tuviéramos", "tengamos ayer", "tuvíeramos"], "reponse": 1, "explication": "L'accent écrit tombe sur la voyelle qui précède -ramos : tuviéramos." },
+    { "question": "Complétez : « Me gustaría que … conmigo. »", "choix": ["vienes", "vengas", "vinieras", "vendrías"], "reponse": 2, "explication": "Le conditionnel (me gustaría) entraîne aussi le subjonctif imparfait." },
+    { "question": "D'où vient la forme « durmiera » ?", "choix": ["De la 3e personne du pluriel du passé simple : durmieron", "Du présent : duermo", "Du futur : dormiré", "De l'imparfait : dormía"], "reponse": 0, "explication": "Le subjonctif imparfait se forme toujours sur ellos au passé simple." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

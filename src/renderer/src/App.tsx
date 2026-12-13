@@ -13,6 +13,9 @@ import { Spinner } from './components/ui'
 import { AppContext, type AppContextValue } from './lib/context'
 import { api, warmResources } from './lib/hooks'
 import { pageUrl, readLocation } from './lib/routes'
+import { clearNotes, refreshNotes, RETOUR_KEY } from './portal/notes'
+import { portalEnabled } from './portal/site'
+import { setSchool } from './portal/store'
 import { NavContext, useNavValue } from './lib/sections'
 import { CloudPage } from './pages/Cloud'
 import { Dashboard } from './pages/Dashboard'
@@ -79,11 +82,34 @@ export default function App(): ReactNode {
     return api().on('auth-changed', setAuth)
   }, [])
 
+  // Le portail de révision (site) affiche « Mon école » quand l'élève est connecté sur cet appareil.
+  // Il y lit aussi un résumé des notes et du cahier de textes (gardé sur l'appareil) pour ses conseils
+  // de révision ; si l'élève est venu du portail pour relier son école, on l'y ramène ensuite.
+  useEffect(() => {
+    if (auth.state === 'logged-in') {
+      const provider = auth.account.provider === 'pronote' ? 'pronote' : 'ed'
+      setSchool(provider)
+      if (!portalEnabled()) return
+      const retour = sessionStorage.getItem(RETOUR_KEY)
+      void refreshNotes(api().data, provider, !!retour).then(() => {
+        if (!retour) return
+        sessionStorage.removeItem(RETOUR_KEY)
+        location.assign(retour)
+      })
+    } else if (auth.state === 'logged-out') {
+      setSchool(null)
+      clearNotes()
+      // Site : on relie son école depuis « Mon compte » du portail, pas depuis un écran à part.
+      if (portalEnabled()) location.replace('/compte/ecole')
+    }
+  }, [auth])
+  const toAccount = portalEnabled() && auth.state === 'logged-out'
+
   if (isMini) return <MiniWidget auth={auth} key={JSON.stringify(settings?.subjectHues ?? {})} />
 
   return (
     <ToastProvider>
-      {auth.state === 'loading' ? (
+      {auth.state === 'loading' || toAccount ? (
         <div className="splash drag">
           <img src={logo} alt="" width={64} height={64} />
           <Spinner size={22} />
@@ -251,6 +277,8 @@ function Shell({ account, settings }: { account: Account; settings: Settings | n
         if (ev.defaultPrevented) return
         if (pageRef.current !== 'accueil' && canGoBack) history.back()
         else if (pageRef.current !== 'accueil') navigate('accueil')
+        // Depuis l'accueil de l'école : retour aux fiches de révision (l'appli s'ouvre dessus).
+        else if (portalEnabled()) location.assign('/')
         else void NativeApp.minimizeApp()
       })
       if (cancelled) void handle.remove()

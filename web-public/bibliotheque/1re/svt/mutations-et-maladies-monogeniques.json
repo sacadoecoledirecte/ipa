@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "id": "svt/mutations-et-maladies-monogeniques",
+  "titre": "Mutations et santé : les maladies génétiques monogéniques",
+  "theme": "Variation génétique et santé",
+  "resume": "Comment une mutation cause une maladie, lecture d'arbres généalogiques (transmission autosomique récessive ou dominante), calcul du risque génétique, exemple de la mucoviscidose et traitements possibles, dont la thérapie génique.",
+  "dureeMin": 45,
+  "motsCles": ["maladie génétique", "monogénique", "arbre généalogique", "autosomique récessive", "porteur sain", "hétérozygote", "homozygote", "risque génétique", "conseil génétique", "mucoviscidose", "thérapie génique", "allèle muté"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Certaines **mutations**, héritées ou nouvellement apparues, provoquent des maladies parce qu'elles modifient l'**expression** d'un gène ou **altèrent la protéine** qu'il code.",
+          "Une maladie **monogénique** est due à l'altération d'**un seul gène**. Les **arbres généalogiques** permettent de connaître son **mode de transmission** ; l'étude des génomes de grands groupes de patients permet d'identifier le gène en cause.",
+          "Dans une maladie **autosomique récessive**, seuls les **homozygotes** pour l'allèle muté sont malades. Les **hétérozygotes** sont des **porteurs sains**.",
+          "Le **conseil génétique** calcule la **probabilité** qu'un enfant soit atteint : c'est le **risque génétique**.",
+          "Les traitements visent à **compenser** par des médicaments la fonction altérée, ou à **contrôler les conditions de milieu**. Dans certains cas, on envisage une **thérapie génique** : apporter un allèle fonctionnel aux cellules du tissu atteint."
+        ]
+      },
+      { "type": "partie", "title": "Des mutations responsables de maladies", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Maladie monogénique", "definition": "Maladie due à l'altération d'un seul gène." },
+          { "term": "Autosome", "definition": "Chromosome non sexuel (paires 1 à 22 chez l'être humain). Une maladie autosomique touche autant les garçons que les filles." },
+          { "term": "Homozygote / hétérozygote", "definition": "Un individu est homozygote pour un gène s'il possède deux allèles identiques, hétérozygote s'il en possède deux différents." },
+          { "term": "Allèle récessif", "definition": "Allèle qui ne s'exprime dans le phénotype que s'il est présent en **deux exemplaires** (homozygote)." },
+          { "term": "Allèle dominant", "definition": "Allèle qui s'exprime même s'il n'est présent qu'en **un exemplaire** (hétérozygote)." },
+          { "term": "Porteur sain", "definition": "Personne hétérozygote pour l'allèle muté d'une maladie récessive : elle n'est pas malade mais peut transmettre l'allèle." },
+          { "term": "Risque génétique", "definition": "Probabilité, calculée à partir de l'arbre généalogique et des génotypes, qu'un individu soit atteint ou porteur." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "La mucoviscidose à trois échelles",
+        "columns": ["Échelle", "Ce qui se passe"],
+        "rows": [
+          ["Génotype", "Deux allèles mutés du gène **CFTR**, situé sur le chromosome 7. Près de 2 000 altérations de ce gène sont connues ; la plus fréquente, appelée F508del (ou ΔF508), est retrouvée chez environ 70 % des patients."],
+          ["Moléculaire", "La protéine CFTR, un **canal** qui laisse passer les ions chlorure à travers la membrane des cellules des muqueuses, est absente, mal placée ou inefficace."],
+          ["Cellulaire", "Les échanges d'ions et d'eau à la surface des cellules sont perturbés : le **mucus** qui tapisse les bronches et les canaux digestifs devient épais et collant."],
+          ["Organisme", "Encombrement des bronches et infections respiratoires répétées, mauvaise digestion (le pancréas libère mal ses enzymes), sueur très salée."]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Du génotype au phénotype",
+        "text": "En France, la mucoviscidose touche environ 1 nouveau-né sur 4 500, et un dépistage est proposé à tous les nouveau-nés depuis 2002. Comme il existe de très nombreux allèles mutés, les médecins disposent d'un **catalogue d'allèles** qui relie chaque génotype à un phénotype plus ou moins sévère : selon les mutations, la protéine est totalement absente ou garde une activité partielle, les organes touchés et l'âge d'apparition des symptômes varient.\n\nD'autres maladies monogéniques fréquentes suivent la même logique : la **drépanocytose** (gène de la bêta-globine, transmission autosomique récessive), la bêta-thalassémie, la myopathie de Duchenne. Le programme n'exige la connaissance d'aucune maladie en particulier : il faut savoir **raisonner à partir des documents**."
+      },
+      { "type": "partie", "title": "Lire un arbre généalogique", "subtitle": "Mode de transmission et risque" },
+      {
+        "type": "liste",
+        "title": "Les conventions d'un arbre généalogique",
+        "items": [
+          "Un **carré** représente un homme, un **rond** une femme.",
+          "Un symbole **plein** indique une personne malade, un symbole **vide** une personne saine ; un symbole à moitié rempli, parfois utilisé, signale un porteur sain connu.",
+          "Un trait horizontal relie un couple ; un trait vertical descend vers les enfants.",
+          "Les générations sont numérotées en chiffres romains (I, II, III), les individus en chiffres arabes dans chaque génération."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer le mode de transmission",
+        "steps": [
+          "Je cherche un couple de **parents sains** ayant un **enfant malade**. S'il existe, l'allèle muté était présent chez les parents sans s'exprimer : il est **récessif**.",
+          "S'il n'existe pas, je vérifie si chaque malade a au moins un parent malade, et si deux parents malades ont un enfant sain : l'allèle est alors **dominant**.",
+          "Je vérifie que la maladie touche autant les filles que les garçons et qu'une fille malade peut avoir un père sain : le gène est porté par un **autosome** (au programme, on se limite à ce cas).",
+          "J'écris les génotypes certains (malades, parents de malades), puis les génotypes possibles des autres."
+        ],
+        "example": "Dans une famille, II-3, fille malade, a deux parents sains I-1 et I-2. L'allèle de la maladie est donc récessif, et chaque parent est hétérozygote (porteur sain). La fille malade a un père sain : la transmission n'est pas liée au chromosome X, elle est autosomique récessive."
+      },
+      {
+        "type": "tableau",
+        "title": "Échiquier de croisement : deux parents porteurs sains (A = allèle normal, a = allèle muté)",
+        "columns": ["Gamètes", "A (1/2)", "a (1/2)"],
+        "rows": [
+          ["A (1/2)", "AA, sain non porteur (1/4)", "Aa, porteur sain (1/4)"],
+          ["a (1/2)", "Aa, porteur sain (1/4)", "aa, **malade** (1/4)"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer un risque génétique",
+        "steps": [
+          "Je détermine pour chaque futur parent la probabilité qu'il soit **porteur** de l'allèle muté (1 s'il est hétérozygote certain, 2/3 s'il est sain et né de deux porteurs, la fréquence des porteurs dans la population s'il n'a pas d'antécédent familial).",
+          "Je détermine la probabilité que chacun transmette l'allèle muté s'il le porte : 1/2 pour un hétérozygote.",
+          "Pour une maladie récessive, l'enfant est malade s'il reçoit l'allèle muté de **ses deux parents** : je **multiplie** les probabilités.",
+          "Je donne le résultat en fraction et je l'interprète."
+        ],
+        "example": "Un homme sain a un frère atteint de mucoviscidose : ses parents sont porteurs, et comme il est sain, il a 2/3 de chances d'être porteur. Sa compagne, sans antécédent, a environ 1 chance sur 34 d'être porteuse (fréquence en France). Risque pour leur enfant : 2/3 × 1/2 × 1/34 × 1/2 = 2/408 = 1/204, soit environ 0,5 %."
+      },
+      { "type": "partie", "title": "Soigner les maladies monogéniques", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Trois stratégies de traitement",
+        "columns": ["Stratégie", "Principe", "Exemples"],
+        "rows": [
+          ["Compenser la fonction altérée", "Apporter par un médicament ce qui manque, ou aider la protéine déficiente à fonctionner", "Enzymes digestives à chaque repas pour la mucoviscidose ; « modulateurs » de la protéine CFTR, qui améliorent nettement l'état de nombreux patients depuis le début des années 2020"],
+          ["Contrôler les conditions de milieu", "Agir sur l'environnement de l'organisme pour limiter les symptômes", "Kinésithérapie respiratoire et antibiotiques (mucoviscidose) ; régime pauvre en phénylalanine dès la naissance pour la phénylcétonurie"],
+          ["Thérapie génique", "Apporter un allèle fonctionnel (ou corriger l'allèle muté) dans les cellules du tissu atteint", "Traitements autorisés pour quelques maladies du sang ou du système immunitaire ; encore expérimentale pour la mucoviscidose"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Le principe de la thérapie génique",
+        "text": "On utilise souvent un **vecteur** : un virus rendu inoffensif, qui ne sert plus qu'à transporter un gène. On y place une version fonctionnelle du gène, puis on l'introduit dans les cellules du patient. Pour les maladies du sang, on prélève les cellules souches de la moelle osseuse, on les modifie au laboratoire, puis on les réinjecte au patient.\n\nEn 2000, à l'hôpital Necker (Paris), une thérapie génique a permis pour la première fois de soigner des enfants atteints d'un déficit immunitaire grave (les « bébés bulles »). Des techniques plus récentes, comme CRISPR-Cas9, permettent de modifier un endroit précis de l'ADN : un traitement de ce type a été autorisé à partir de 2023 contre la drépanocytose et la bêta-thalassémie. Les difficultés restent nombreuses : atteindre les bonnes cellules, éviter les réactions immunitaires contre le vecteur, garantir la sécurité et réduire le coût très élevé."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un **porteur sain** n'est pas malade : il possède un seul allèle muté, compensé par l'allèle normal.",
+          "Une probabilité de 1/4 ne signifie pas qu'un enfant sur quatre de la famille sera malade : **chaque enfant** a, indépendamment, 1 risque sur 4.",
+          "Un enfant sain de deux parents porteurs a **2/3** (et non 1/2) de risque d'être porteur : on exclut le cas aa, puisqu'il est sain.",
+          "Pour une maladie récessive, il faut que l'enfant reçoive l'allèle muté de **ses deux parents** : n'oublie pas les deux facteurs 1/2.",
+          "La thérapie génique sur des cellules du corps (somatiques) ne se transmet pas aux enfants."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Deux parents sains ont un premier enfant atteint d'une maladie autosomique récessive. Quelle est la probabilité que leur deuxième enfant soit atteint ? Qu'il soit porteur sain ?", "answer": "Le premier enfant malade est aa : chaque parent lui a transmis un allèle a, donc les deux parents sont Aa. Pour chaque enfant : 1/4 AA, 1/2 Aa, 1/4 aa. Le deuxième enfant a 1/4 de risque d'être atteint et 1/2 d'être porteur sain, quel que soit le résultat du premier." },
+          { "question": "En France, environ 1 personne sur 34 est porteuse d'un allèle muté du gène CFTR. Calculer la probabilité qu'un couple sans antécédent familial ait un enfant atteint. Comparer avec la fréquence de la maladie à la naissance (1 sur 4 500).", "answer": "Probabilité que les deux soient porteurs : 1/34 × 1/34 = 1/1 156. Probabilité qu'ils transmettent tous deux l'allèle muté : 1/2 × 1/2 = 1/4. Risque : 1/1 156 × 1/4 = 1/4 624, soit environ 1 sur 4 600, très proche de la fréquence observée de 1 sur 4 500." },
+          { "question": "Dans une famille, chaque malade a au moins un parent malade, et deux parents malades ont eu une fille saine. L'allèle est-il dominant ou récessif ? Justifier.", "answer": "Deux parents malades ont une fille saine : ils portaient donc tous deux un allèle normal, qui ne s'exprimait pas chez eux. L'allèle de la maladie s'exprime donc même en un seul exemplaire : il est dominant. Les parents sont hétérozygotes et leur fille saine est homozygote pour l'allèle normal." },
+          { "question": "Expliquer pourquoi la mucoviscidose provoque des troubles respiratoires et digestifs.", "answer": "Les deux allèles mutés du gène CFTR conduisent à une protéine CFTR absente ou inefficace. Cette protéine est un canal à ions chlorure présent dans les cellules des muqueuses respiratoires et digestives. Son mauvais fonctionnement perturbe les échanges d'ions et d'eau : le mucus devient épais. Dans les bronches, il gêne la respiration et favorise les infections ; dans le pancréas, il bloque l'arrivée des enzymes digestives dans l'intestin, d'où une mauvaise digestion." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans une maladie autosomique récessive, qui est malade ?", "choix": ["Les homozygotes pour l'allèle muté", "Les hétérozygotes", "Tous les porteurs de l'allèle muté", "Seulement les garçons"], "reponse": 0, "explication": "Il faut deux allèles mutés ; les hétérozygotes sont des porteurs sains." },
+    { "question": "Deux parents porteurs sains ont un enfant. Quel est le risque qu'il soit atteint ?", "choix": ["1/2", "1/4", "2/3", "0"], "reponse": 1, "explication": "Il faut recevoir l'allèle muté de chaque parent : 1/2 × 1/2 = 1/4." },
+    { "question": "Dans un arbre généalogique, deux parents sains ont un enfant malade. On en déduit que l'allèle est :", "choix": ["dominant", "porté par le chromosome Y", "absent chez les parents", "récessif"], "reponse": 3, "explication": "Les parents portaient l'allèle sans l'exprimer : il est récessif." },
+    { "question": "Quel gène est altéré dans la mucoviscidose ?", "choix": ["Le gène de la bêta-globine", "Le gène de l'insuline", "Le gène CFTR", "Le gène de la lactase"], "reponse": 2, "explication": "CFTR, sur le chromosome 7, code un canal à ions chlorure." },
+    { "question": "Quel est le principe de la thérapie génique ?", "choix": ["Apporter un allèle fonctionnel aux cellules du tissu atteint", "Supprimer le chromosome porteur de la mutation", "Changer de groupe sanguin", "Vacciner contre la maladie"], "reponse": 0, "explication": "Un vecteur apporte une copie fonctionnelle du gène (ou on corrige l'allèle muté) dans les cellules concernées." },
+    { "question": "Un enfant sain de deux parents porteurs : probabilité d'être porteur ?", "choix": ["1/4", "1/2", "3/4", "2/3"], "reponse": 3, "explication": "Parmi les enfants sains (AA, Aa, Aa), deux sur trois sont porteurs." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Mucoviscidose (Inserm)", "url": "https://www.inserm.fr/dossier/mucoviscidose/" },
+    { "titre": "Thérapie génique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Th%C3%A9rapie_g%C3%A9nique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

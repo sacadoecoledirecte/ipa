@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "id": "francais-bac/verbe-temps-modes-concordance",
+  "titre": "Le verbe : valeurs des temps et des modes, concordance des temps",
+  "theme": "Grammaire",
+  "resume": "Les valeurs temporelles, aspectuelles et modales des principaux temps (présent, imparfait, passé simple, futur, conditionnel, subjonctif), le mode dans les subordonnées et la concordance des temps.",
+  "dureeMin": 35,
+  "motsCles": ["temps verbaux", "modes", "valeurs des temps", "aspect", "concordance des temps", "imparfait", "passé simple", "subjonctif", "conditionnel", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un temps verbal a une **valeur temporelle** (passé, présent, futur), une **valeur d'aspect** (action vue en cours ou achevée, dans sa durée ou en bloc) et parfois une **valeur modale** (certitude, hypothèse, atténuation…).",
+          "Les modes conjugués : **indicatif**, **subjonctif**, **impératif** ; les formes non conjuguées : **infinitif**, **participe**, **gérondif**. Le **conditionnel**, longtemps présenté comme un mode, est aujourd'hui souvent rattaché à l'indicatif.",
+          "Dans un récit au passé : **passé simple** pour les actions de premier plan, **imparfait** pour l'arrière-plan.",
+          "La **concordance des temps** : le temps de la subordonnée dépend du temps de la principale et du rapport chronologique (antériorité, simultanéité, postériorité).",
+          "À la question de grammaire de l'oral, la valeur d'un temps n'est interrogée **qu'en lien avec une subordonnée**."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Valeur temporelle", "definition": "Situe l'action par rapport au moment où l'on parle ou à un repère du récit : avant, pendant, après." },
+          { "term": "Aspect accompli / non accompli", "definition": "Les temps composés présentent l'action comme achevée (il a fini) ; les temps simples la présentent en cours de réalisation (il finit)." },
+          { "term": "Aspect sécant / global", "definition": "L'imparfait montre l'action de l'intérieur, en cours, sans limites nettes (il marchait) ; le passé simple la montre en bloc, du début à la fin (il marcha)." },
+          { "term": "Valeur modale", "definition": "Ce que le temps exprime de l'attitude de celui qui parle : certitude, possibilité, irréel, politesse…" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Le présent et les temps du passé",
+        "columns": ["Temps", "Valeurs principales", "Exemple"],
+        "rows": [
+          ["Présent", "D'énonciation (en ce moment) ; de vérité générale ; d'habitude ; de narration (rend vivant un récit passé) ; futur proche ou passé récent", "« La raison du plus fort est toujours la meilleure » (La Fontaine) : présent de vérité générale."],
+          ["Imparfait", "Arrière-plan, description, action en cours (aspect sécant), habitude dans le passé ; hypothèse après « si » ; atténuation polie", "« l'infirme qui volait » (Baudelaire) : action passée vue dans sa durée, révolue."],
+          ["Passé simple", "Action de premier plan, achevée, vue en bloc (aspect global), coupée du présent du narrateur", "« Candide (…) se cacha du mieux qu'il put » (Voltaire)"],
+          ["Passé composé", "Action passée envisagée depuis le présent de celui qui parle ; accompli du présent", "J'ai fini mon travail : je peux sortir."],
+          ["Plus-que-parfait", "Action antérieure à une autre action passée ; accompli du passé", "Il avait perdu son cheval quand il vit la charrette."]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Futur, conditionnel, subjonctif, impératif",
+        "columns": ["Forme", "Valeurs principales", "Exemple"],
+        "rows": [
+          ["Futur simple", "Action à venir ; certitude ; ordre atténué ; futur historique (annonce la suite dans un récit)", "« Demain, dès l'aube (…) Je partirai » (Hugo) : décision ferme."],
+          ["Conditionnel présent", "Futur dans le passé (concordance) ; hypothèse ou irréel du présent ; politesse ; information non confirmée", "Il disait qu'il viendrait. Si j'étais riche, je voyagerais. Je voudrais un renseignement."],
+          ["Conditionnel passé", "Irréel du passé ; futur antérieur dans le passé", "Si tu m'avais prévenu, je serais venu."],
+          ["Subjonctif", "Action envisagée, non affirmée comme réelle : souhait, volonté, doute, crainte, but, concession", "Je veux qu'il parte. Bien qu'il soit tard, il continue."],
+          ["Impératif", "Ordre, conseil, prière", "« Nature, berce-le chaudement » (Rimbaud)"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Le mode dans les subordonnées",
+        "text": "Le mode du verbe subordonné dépend souvent du verbe principal ou du mot qui introduit la subordonnée. Indicatif après un verbe d'affirmation, de certitude ou d'opinion à la forme affirmative (je sais que, je pense que). Subjonctif après un verbe de volonté, de sentiment, de doute ou de crainte (je veux que, je regrette que, je doute que, je crains que) et après certaines conjonctions (pour que, afin que, bien que, quoique, avant que).",
+        "example": "« je sais que tu m'attends » (Hugo) : indicatif, car le fait est présenté comme certain. Comparez : « je veux que tu m'attendes » : subjonctif de volonté."
+      },
+      {
+        "type": "tableau",
+        "title": "La concordance des temps (subordonnée à l'indicatif)",
+        "columns": ["Rapport chronologique", "Principale au présent", "Principale au passé"],
+        "rows": [
+          ["Antériorité", "Je sais qu'il est venu. (passé composé)", "Je savais qu'il était venu. (plus-que-parfait)"],
+          ["Simultanéité", "Je sais qu'il vient. (présent)", "Je savais qu'il venait. (imparfait)"],
+          ["Postériorité", "Je sais qu'il viendra. (futur)", "Je savais qu'il viendrait. (conditionnel présent)"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "À savoir",
+        "title": "La concordance au subjonctif",
+        "text": "En français courant, on emploie le subjonctif présent (simultanéité, postériorité) ou passé (antériorité), quel que soit le temps de la principale. Dans la langue littéraire classique, après une principale au passé, on trouve l'imparfait et le plus-que-parfait du subjonctif.",
+        "example": "Courant : Il fallait qu'il parte. Littéraire : Il fallait qu'il partît."
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un temps dans un texte",
+        "steps": [
+          "Identifie précisément la forme : mode, temps, personne.",
+          "Cherche sa valeur dans le contexte : temporelle, aspectuelle, modale.",
+          "Compare avec les temps voisins : premier plan et arrière-plan, rupture, alternance.",
+          "Dis ce que ce choix produit : vivacité, durée, certitude, irréel…"
+        ],
+        "example": "« Je partirai » (Hugo) : futur simple de l'indicatif, 1re personne du singulier. Valeur temporelle : action à venir ; valeur modale : certitude et détermination. Tout le poème est au futur : le voyage est une promesse que le poète se fait."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Confondre futur (je partirai) et conditionnel présent (je partirais) : remplace par « il » : il partira / il partirait.",
+          "Confondre passé simple et imparfait à la 1re personne : je chantai / je chantais.",
+          "Mettre un conditionnel après « si » de condition : « si j'aurais » est fautif ; on dit « si j'avais ».",
+          "Croire que le présent exprime toujours le moment présent : il peut raconter le passé ou énoncer une vérité générale."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quelle est la valeur du présent dans « La raison du plus fort est toujours la meilleure » (La Fontaine) ?",
+            "answer": "Présent de vérité générale : la morale est présentée comme valable en tout temps, ce que souligne l'adverbe « toujours »."
+          },
+          {
+            "question": "Applique la concordance : « Il affirme qu'il reviendra. » devient « Il affirmait… »",
+            "answer": "« Il affirmait qu'il reviendrait. » Le futur devient conditionnel présent, qui exprime ici le futur dans le passé (postériorité par rapport à un moment passé)."
+          },
+          {
+            "question": "Justifie le mode : « Bien qu'il soit fatigué, il continue. »",
+            "answer": "Subjonctif, car la conjonction de concession « bien que » se construit toujours avec le subjonctif."
+          },
+          {
+            "question": "Oppose les deux temps : « Il marchait dans la forêt quand un cri retentit. »",
+            "answer": "L'imparfait « marchait » présente une action d'arrière-plan, en cours, vue dans sa durée (aspect sécant) ; le passé simple « retentit » présente une action de premier plan, soudaine, vue en bloc, qui interrompt la première."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel temps exprime le plus souvent l'arrière-plan d'un récit au passé ?",
+      "choix": ["Le passé simple", "L'imparfait", "Le futur", "Le conditionnel"],
+      "reponse": 1,
+      "explication": "L'imparfait sert à la description et aux actions d'arrière-plan ; le passé simple aux actions de premier plan."
+    },
+    {
+      "question": "« Je savais qu'il viendrait. » Quelle est la valeur de « viendrait » ?",
+      "choix": ["Irréel du passé", "Politesse", "Futur dans le passé", "Hypothèse"],
+      "reponse": 2,
+      "explication": "Le conditionnel présent exprime ici la postériorité par rapport à un moment passé : c'est un futur dans le passé."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "choix": ["Si j'aurais le temps, je viendrais.", "Si j'avais le temps, je viendrais.", "Si j'avais le temps, je viendrai.", "Si j'aurai le temps, je viendrais."],
+      "reponse": 1,
+      "explication": "Système hypothétique : si + imparfait, puis conditionnel présent."
+    },
+    {
+      "question": "Quel mode suit « bien que » ?",
+      "choix": ["L'indicatif", "Le conditionnel", "L'impératif", "Le subjonctif"],
+      "reponse": 3,
+      "explication": "« Bien que » se construit avec le subjonctif : bien qu'il soit."
+    },
+    {
+      "question": "Que signifie l'aspect accompli ?",
+      "choix": ["L'action est présentée comme achevée", "L'action se répète", "L'action est future", "L'action est imaginaire"],
+      "reponse": 0,
+      "explication": "Les temps composés (il a fini, il avait fini) présentent l'action comme achevée."
+    },
+    {
+      "question": "« Nature, berce-le chaudement » (Rimbaud) : quel est le mode de « berce » ?",
+      "choix": ["Indicatif", "Subjonctif", "Impératif", "Infinitif"],
+      "reponse": 2,
+      "explication": "C'est un impératif présent : le poète adresse une prière à la Nature."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "id": "nsi/architecture-de-von-neumann",
+  "titre": "L'architecture de von Neumann",
+  "theme": "Architectures matérielles et systèmes d'exploitation",
+  "resume": "Les constituants d'un ordinateur (processeur avec UAL et unité de commande, mémoire, entrées-sorties, bus), le cycle d'exécution d'une instruction, le déroulement d'un petit programme en langage d'assemblage, les architectures multiprocesseurs et les circuits logiques.",
+  "dureeMin": 45,
+  "motsCles": ["von Neumann", "processeur", "UAL", "unité de commande", "registre", "mémoire", "bus", "langage machine", "assembleur", "cycle d'exécution", "multicœur", "porte logique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Dans l'**architecture de von Neumann** (1945), un ordinateur a quatre parties : l'**unité arithmétique et logique** (UAL), l'**unité de commande**, la **mémoire** et les **entrées-sorties**, reliées par des **bus**.",
+        "Idée clé : le **programme et les données sont rangés dans la même mémoire**, sous forme de nombres binaires.",
+        "Le **processeur** (UAL + unité de commande + **registres**) exécute les instructions une par une : il va **chercher** l'instruction dont l'adresse est dans le **compteur de programme**, la **décode**, l'**exécute**, puis passe à la suivante.",
+        "Le **langage machine** est la suite des instructions binaires du processeur ; le **langage d'assemblage** l'écrit avec des mots lisibles (LDR, ADD, STR…).",
+        "Une machine **multiprocesseur** (ou un processeur **multicœur**) exécute plusieurs suites d'instructions **en même temps**.",
+        "Les calculs sont réalisés par des **circuits combinatoires** faits de **portes logiques** (ET, OU, NON) : ils calculent des fonctions booléennes."
+      ] },
+      { "type": "partie", "title": "Les constituants", "subtitle": "Rôles et caractéristiques" },
+      { "type": "definitions", "title": "Les parties d'un ordinateur", "items": [
+        { "term": "Unité arithmétique et logique (UAL)", "definition": "Fait les calculs : additions, soustractions, comparaisons, opérations logiques (ET, OU…)." },
+        { "term": "Unité de commande (de contrôle)", "definition": "Lit et décode les instructions, puis commande les autres parties pour les exécuter, dans l'ordre." },
+        { "term": "Registres", "definition": "Petites mémoires très rapides situées dans le processeur. Le **compteur de programme** (CO, ou PC) contient l'adresse de la prochaine instruction ; le **registre d'instruction** contient celle en cours." },
+        { "term": "Mémoire centrale (RAM)", "definition": "Suite de cases numérotées (les **adresses**) qui contiennent les instructions et les données du programme en cours. Elle est **volatile** : son contenu disparaît à l'extinction." },
+        { "term": "Entrées-sorties", "definition": "Échanges avec l'extérieur : clavier, écran, disque, réseau, capteurs…" },
+        { "term": "Bus", "definition": "Ensemble de fils qui transportent les adresses, les données et les signaux de commande entre le processeur, la mémoire et les entrées-sorties." },
+        { "term": "Horloge", "definition": "Donne le rythme du processeur ; sa fréquence se mesure en gigahertz (GHz), soit des milliards de cycles par seconde." }
+      ] },
+      { "type": "tableau", "title": "Les mémoires, de la plus rapide à la plus grande", "columns": ["Mémoire", "Où ?", "Caractéristiques"], "rows": [
+        ["Registres", "Dans le processeur", "Les plus rapides, quelques dizaines seulement"],
+        ["Mémoire cache", "Dans ou tout près du processeur", "Très rapide, quelques mégaoctets : copie des données souvent utilisées"],
+        ["Mémoire vive (RAM)", "Sur la carte mère", "Rapide, quelques gigaoctets, volatile"],
+        ["Stockage (SSD, disque dur)", "Périphérique", "Plus lent, des centaines de gigaoctets ou plus, persistant (garde les fichiers)"]
+      ] },
+      { "type": "etapes", "title": "Le cycle d'exécution d'une instruction", "steps": [
+        "Chercher : l'unité de commande lit en mémoire l'instruction dont l'adresse est dans le compteur de programme.",
+        "Décoder : elle détermine l'opération à faire et les registres ou adresses concernés.",
+        "Exécuter : l'UAL calcule, ou une donnée est lue ou écrite en mémoire.",
+        "Le compteur de programme passe à l'instruction suivante (ou à l'adresse indiquée par un saut), et le cycle recommence."
+      ] },
+      { "type": "partie", "title": "Dérouler un programme", "subtitle": "Instructions du type langage machine" },
+      { "type": "tableau", "title": "Un jeu d'instructions simplifié (pour les exemples)", "columns": ["Instruction", "Effet"], "rows": [
+        ["LDR R0, 10", "Charge dans le registre R0 le contenu de la case mémoire d'adresse 10"],
+        ["STR R0, 20", "Range le contenu de R0 dans la case mémoire d'adresse 20"],
+        ["MOV R1, #5", "Met la valeur 5 dans R1 (le # indique une valeur, pas une adresse)"],
+        ["ADD R2, R0, R1", "R2 reçoit R0 + R1 (le dernier opérande peut aussi être une valeur #n)"],
+        ["SUB R1, R1, #1", "R1 reçoit R1 − 1"],
+        ["CMP R1, #0", "Compare R1 à 0 (le résultat sert au saut suivant)"],
+        ["BGT 2", "Si la comparaison a donné « plus grand », saute à l'instruction d'adresse 2"],
+        ["B 2", "Saute toujours à l'instruction d'adresse 2"],
+        ["HALT", "Arrête le programme"]
+      ] },
+      { "type": "code", "title": "Additionner deux nombres de la mémoire", "language": "asm", "code": "0: LDR R0, 10       ; R0 <- mémoire[10]\n1: LDR R1, 11       ; R1 <- mémoire[11]\n2: ADD R2, R0, R1   ; R2 <- R0 + R1\n3: STR R2, 20       ; mémoire[20] <- R2\n4: HALT", "explanation": "On suppose que la case 10 contient 7 et la case 11 contient 5. Instruction 0 : R0 = 7. Instruction 1 : R1 = 5. Instruction 2 : l'UAL calcule R2 = 12. Instruction 3 : la case 20 reçoit 12. Instruction 4 : arrêt. Les instructions elles-mêmes sont rangées en mémoire (adresses 0 à 4), à côté des données (adresses 10, 11 et 20) : c'est le principe de von Neumann." },
+      { "type": "exemple", "title": "Une boucle en langage d'assemblage", "statement": "Dérouler le programme suivant et donner le contenu final de la case 30. 0: MOV R0, #0 ; 1: MOV R1, #5 ; 2: ADD R0, R0, R1 ; 3: SUB R1, R1, #1 ; 4: CMP R1, #0 ; 5: BGT 2 ; 6: STR R0, 30 ; 7: HALT.", "solution": "Au départ, R0 = 0 et R1 = 5. Premier passage (instructions 2 à 5) : R0 = 5, R1 = 4 ; 4 > 0 donc on saute à 2. Deuxième passage : R0 = 9, R1 = 3, on saute. Troisième : R0 = 12, R1 = 2, on saute. Quatrième : R0 = 14, R1 = 1, on saute. Cinquième : R0 = 15, R1 = 0 ; 0 n'est pas plus grand que 0, donc on continue à l'instruction 6 : la case 30 reçoit 15, puis arrêt. Le programme calcule 5 + 4 + 3 + 2 + 1 = 15 : c'est une boucle « tant que R1 > 0 » écrite avec un saut conditionnel." },
+      { "type": "partie", "title": "Plusieurs processeurs", "subtitle": "Monoprocesseur et multiprocesseur" },
+      { "type": "texte", "title": "Pourquoi des processeurs multicœurs ?", "text": "Pendant longtemps, on a rendu les processeurs plus rapides en augmentant la fréquence de l'horloge. Depuis le milieu des années 2000, la fréquence plafonne à quelques gigahertz, car la puce chaufferait trop. Les fabricants placent donc **plusieurs cœurs** (plusieurs unités de calcul complètes) sur une même puce : un processeur à 8 cœurs peut exécuter 8 suites d'instructions en même temps.\n\nUne machine **monoprocesseur** exécute une seule instruction à la fois (le système donne l'illusion du parallélisme en alternant très vite entre les programmes). Une machine **multiprocesseur** fait vraiment plusieurs calculs simultanément. Le gain n'est réel que si le travail peut être **découpé** en parties indépendantes ; et les cœurs se partagent la mémoire, ce qui demande de la coordination." },
+      { "type": "partie", "title": "Les circuits logiques", "subtitle": "Des fonctions booléennes en électronique" },
+      { "type": "tableau", "title": "Portes logiques de base", "columns": ["Porte", "Sortie", "Fonction booléenne"], "rows": [
+        ["NON (NOT)", "1 si l'entrée vaut 0", "not a"],
+        ["ET (AND)", "1 si les deux entrées valent 1", "a and b"],
+        ["OU (OR)", "1 si au moins une entrée vaut 1", "a or b"],
+        ["OU exclusif (XOR)", "1 si les entrées sont différentes", "a xor b"],
+        ["NON-ET (NAND)", "0 seulement si les deux entrées valent 1", "not (a and b)"]
+      ] },
+      { "type": "texte", "title": "Des transistors aux calculs", "text": "Les portes logiques sont fabriquées avec des **transistors**, qui laissent passer ou non le courant (1 ou 0). En les combinant, on obtient des **circuits combinatoires** : leurs sorties ne dépendent que de leurs entrées. Par exemple, un **demi-additionneur** additionne deux bits avec une porte XOR (bit de somme) et une porte ET (retenue) ; en enchaînant des additionneurs, l'UAL additionne des nombres de 32 ou 64 bits. Un processeur actuel contient des milliards de transistors." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le **compteur de programme** contient une **adresse** (celle de la prochaine instruction), pas l'instruction elle-même.",
+        "Ne pas confondre la **mémoire vive** (RAM, volatile, pour le programme en cours) et le **stockage** (SSD, disque : persistant, pour les fichiers).",
+        "Dans `LDR R0, 10`, 10 est une **adresse** : on charge le contenu de la case 10, pas la valeur 10 (qui s'écrirait `MOV R0, #10`).",
+        "Le jeu d'instructions ci-dessus est simplifié ; chaque famille de processeurs a le sien, mais on y retrouve toujours chargement, rangement, calcul, comparaison et saut.",
+        "Instructions et données partageant la mémoire et le bus, le processeur attend souvent la mémoire : c'est le « goulot d'étranglement » de von Neumann, que les mémoires caches atténuent."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Citer les quatre parties de l'architecture de von Neumann et le rôle de chacune.", "answer": "L'UAL fait les calculs ; l'unité de commande lit, décode et fait exécuter les instructions ; la mémoire contient le programme et les données ; les entrées-sorties communiquent avec l'extérieur (clavier, écran, disque, réseau)." },
+        { "question": "La case 10 contient 9 et la case 11 contient 4. Dérouler : 0: LDR R0, 10 ; 1: ADD R0, R0, R0 ; 2: LDR R1, 11 ; 3: SUB R2, R0, R1 ; 4: STR R2, 12 ; 5: HALT. Que contient la case 12 ?", "answer": "R0 = 9, puis R0 = 9 + 9 = 18, R1 = 4, R2 = 18 − 4 = 14 ; la case 12 reçoit 14. Le programme calcule 2 × mémoire[10] − mémoire[11]." },
+        { "question": "Modifier le programme de la boucle (exemple résolu) pour qu'il calcule 6 × 3 par additions successives et range le résultat dans la case 40.", "answer": "0: MOV R0, #0 ; 1: MOV R1, #3 ; 2: ADD R0, R0, #6 ; 3: SUB R1, R1, #1 ; 4: CMP R1, #0 ; 5: BGT 2 ; 6: STR R0, 40 ; 7: HALT. R0 vaut successivement 6, 12, 18 et R1 3, 2, 1, 0 : la case 40 reçoit 18." },
+        { "question": "Pourquoi un ordinateur éteint puis rallumé n'a-t-il pas perdu vos fichiers, alors que la mémoire vive est effacée ?", "answer": "Les fichiers sont enregistrés sur le stockage (SSD ou disque), qui est persistant. La mémoire vive ne contient que les programmes en cours d'exécution et leurs données ; elle est volatile." },
+        { "question": "Un programme met 8 s sur un cœur. Peut-on être sûr qu'il mettra 2 s sur 4 cœurs ?", "answer": "Non. Il faut que le travail puisse être découpé en 4 parties indépendantes ; les parties qui doivent s'exécuter dans l'ordre, et la coordination entre les cœurs (accès à la mémoire partagée), limitent le gain. 2 s est le meilleur cas." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans l'architecture de von Neumann, où est rangé le programme ?", "choix": ["Dans l'UAL", "Dans la même mémoire que les données", "Sur des cartes perforées", "Dans le bus"], "reponse": 1, "explication": "C'est le principe du programme enregistré." },
+    { "question": "Quel composant effectue les additions et les comparaisons ?", "choix": ["L'UAL", "L'horloge", "La mémoire vive", "Le bus"], "reponse": 0, "explication": "L'unité arithmétique et logique fait les calculs." },
+    { "question": "Que contient le compteur de programme ?", "choix": ["Le nombre d'instructions exécutées", "Le résultat du dernier calcul", "L'heure", "L'adresse de la prochaine instruction"], "reponse": 3, "explication": "Il indique où chercher l'instruction suivante en mémoire." },
+    { "question": "Dans l'ordre, les étapes du cycle d'exécution sont :", "choix": ["Exécuter, décoder, chercher", "Décoder, chercher, exécuter", "Chercher, décoder, exécuter", "Chercher, exécuter, décoder"], "reponse": 2, "explication": "On lit l'instruction, on la décode, puis on l'exécute." },
+    { "question": "Que fait `STR R2, 20` ?", "choix": ["Range le contenu de R2 dans la case mémoire 20", "Met la valeur 20 dans R2", "Ajoute 20 à R2", "Saute à l'instruction 20"], "reponse": 0, "explication": "STR (store) écrit un registre en mémoire." },
+    { "question": "Quelle mémoire perd son contenu quand on éteint l'ordinateur ?", "choix": ["Le SSD", "Le disque dur", "La clé USB", "La mémoire vive (RAM)"], "reponse": 3, "explication": "La RAM est volatile." },
+    { "question": "Quelle porte logique donne 1 seulement si ses deux entrées valent 1 ?", "choix": ["OU", "ET", "NON", "XOR"], "reponse": 1, "explication": "C'est la porte ET (AND)." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Architecture de von Neumann (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Architecture_de_von_Neumann" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

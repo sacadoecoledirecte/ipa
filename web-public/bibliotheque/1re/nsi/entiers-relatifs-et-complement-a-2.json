@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "id": "nsi/entiers-relatifs-et-complement-a-2",
+  "titre": "Les entiers relatifs : le complément à 2",
+  "theme": "Représentation des données : types et valeurs de base",
+  "resume": "Représenter un entier relatif sur n bits avec le complément à 2 : intervalle des valeurs, codage et décodage d'un négatif, addition, dépassement de capacité, et le cas des entiers de Python.",
+  "dureeMin": 40,
+  "motsCles": ["complément à 2", "entier relatif", "entier signé", "bit de signe", "dépassement de capacité", "overflow", "binaire", "8 bits", "inverser les bits"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Pour les entiers relatifs, les machines utilisent le **complément à 2** sur un nombre de bits **fixé** n (8, 16, 32 ou 64).",
+        "Sur n bits, on représente les entiers de **−2ⁿ⁻¹ à 2ⁿ⁻¹ − 1** : de **−128 à 127** sur 8 bits.",
+        "Le bit de poids fort indique le signe : **0 pour un positif ou nul, 1 pour un négatif**.",
+        "Pour coder un négatif −x : j'écris x sur n bits, j'**inverse tous les bits** puis j'**ajoute 1**. Autre façon : −x est codé comme l'entier naturel **2ⁿ − x**.",
+        "L'**addition** se fait comme pour les entiers naturels, en **ignorant la retenue** qui sort à gauche : c'est tout l'intérêt de ce codage.",
+        "Si le vrai résultat sort de l'intervalle, il y a **dépassement de capacité** (overflow) : le résultat obtenu est faux. Les entiers de **Python** n'ont pas ce problème, car leur taille n'est pas limitée."
+      ] },
+      { "type": "texte", "title": "Pourquoi pas un simple bit de signe ?", "text": "Une première idée serait de réserver le bit de gauche au signe et d'écrire la valeur absolue avec les autres bits. Sur 8 bits, +5 serait 00000101 et −5 serait 10000101.\n\nCette idée a deux défauts. Le zéro aurait **deux écritures** (00000000 et 10000000). Surtout, l'addition binaire habituelle donnerait des résultats faux : 00000101 + 10000101 donne 10001010, c'est-à-dire −10 et non 0.\n\nLe **complément à 2** corrige ces deux défauts : zéro a une seule écriture et le circuit d'addition des entiers naturels fonctionne aussi pour les négatifs." },
+      { "type": "partie", "title": "Coder et décoder", "subtitle": "Exemples sur 8 bits" },
+      { "type": "methode", "title": "Coder un entier négatif en complément à 2", "steps": [
+        "J'écris la valeur absolue en binaire sur n bits (en complétant à gauche par des 0).",
+        "J'inverse tous les bits : les 0 deviennent 1 et les 1 deviennent 0.",
+        "J'ajoute 1 au résultat (addition binaire)."
+      ], "example": "−5 sur 8 bits : 5 = 00000101 → inversion : 11111010 → +1 : 11111011. Vérification avec l'autre méthode : 2⁸ − 5 = 256 − 5 = 251 = 11111011₂." },
+      { "type": "methode", "title": "Retrouver la valeur d'un mot binaire", "steps": [
+        "Si le bit de poids fort est **0**, le nombre est positif : je le convertis normalement.",
+        "S'il vaut **1**, le nombre est négatif : je calcule sa valeur comme un entier naturel, puis je **retire 2ⁿ**.",
+        "Autre méthode : je donne au bit de poids fort le poids **−2ⁿ⁻¹** au lieu de 2ⁿ⁻¹, et j'additionne normalement."
+      ], "example": "11101100 sur 8 bits : en entier naturel, il vaut 128 + 64 + 32 + 8 + 4 = 236 ; donc la valeur est 236 − 256 = −20. Autre méthode : −128 + 64 + 32 + 8 + 4 = −20. Contrôle : inverser puis ajouter 1 donne 00010100 = 20." },
+      { "type": "tableau", "title": "Quelques valeurs sur 8 bits", "columns": ["Entier", "Complément à 2 sur 8 bits", "Remarque"], "rows": [
+        ["127", "01111111", "Le plus grand"],
+        ["1", "00000001", ""],
+        ["0", "00000000", "Une seule écriture"],
+        ["−1", "11111111", "Tous les bits à 1"],
+        ["−2", "11111110", ""],
+        ["−127", "10000001", ""],
+        ["−128", "10000000", "Le plus petit, sans opposé sur 8 bits"]
+      ] },
+      { "type": "tableau", "title": "Tailles courantes des entiers signés", "columns": ["Taille", "Plus petit", "Plus grand"], "rows": [
+        ["8 bits", "−128", "127"],
+        ["16 bits", "−32 768", "32 767"],
+        ["32 bits", "−2 147 483 648", "2 147 483 647"],
+        ["64 bits", "−2⁶³ (environ −9,2 × 10¹⁸)", "2⁶³ − 1"]
+      ] },
+      { "type": "partie", "title": "Calculer", "subtitle": "Addition et dépassement" },
+      { "type": "exemple", "title": "Une soustraction faite par une addition", "statement": "Calculer 5 − 3 sur 8 bits en complément à 2.", "solution": "5 − 3 = 5 + (−3). 5 = 00000101 et −3 = 11111101. L'addition donne 1 00000010 : il y a 9 bits. On ignore la retenue qui sort à gauche et on garde les 8 bits : 00000010 = 2. Le résultat est juste : le processeur n'a pas besoin d'un circuit de soustraction." },
+      { "type": "exemple", "title": "Un dépassement de capacité", "statement": "Calculer 100 + 50 sur 8 bits en complément à 2.", "solution": "100 = 01100100 et 50 = 00110010. La somme est 10010110. Le bit de poids fort vaut 1 : la machine lit un négatif, 150 − 256 = −106. Le vrai résultat, 150, dépasse 127 : il n'est pas représentable sur 8 bits. C'est un **dépassement de capacité**. Un indice : deux positifs ont donné un négatif." },
+      { "type": "code", "title": "Coder et décoder en Python", "language": "python", "code": "def code_c2(x, n):\n    \"\"\"Écriture de x en complément à 2 sur n bits.\"\"\"\n    assert -2**(n - 1) <= x < 2**(n - 1), \"x ne tient pas sur n bits\"\n    if x < 0:\n        x = x + 2**n\n    s = \"\"\n    for i in range(n):\n        s = str(x % 2) + s\n        x = x // 2\n    return s\n\ndef decode_c2(s):\n    \"\"\"Entier relatif écrit en complément à 2 par la chaîne s.\"\"\"\n    n = len(s)\n    x = int(s, 2)\n    if s[0] == \"1\":\n        x = x - 2**n\n    return x\n\nprint(code_c2(-5, 8))          # 11111011\nprint(decode_c2(\"11101100\"))   # -20\nprint(2**100)                  # Python calcule sans dépassement", "explanation": "code_c2 vérifie d'abord avec une assertion que x est dans l'intervalle ; un négatif est remplacé par 2ⁿ + x, puis on fait exactement n divisions par 2 pour obtenir n bits (avec les 0 de gauche). decode_c2 lit le mot comme un entier naturel avec int(s, 2) et retire 2ⁿ si le bit de poids fort vaut 1. Enfin, 2**100 s'affiche en entier : Python agrandit la mémoire d'un entier autant que nécessaire (entiers de taille arbitraire)." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le complément à 2 n'a de sens que pour un **nombre de bits fixé** : 11111011 vaut −5 sur 8 bits, mais 0000000011111011 vaut 251 sur 16 bits.",
+        "Inverser les bits **sans ajouter 1** donne le complément à 1, pas le complément à 2.",
+        "Le bit de poids fort n'est pas un simple signe moins : 10000001 vaut **−127** et non −1.",
+        "Sur n bits, il y a un négatif de plus que de positifs : **−128** existe sur 8 bits, mais pas +128.",
+        "Ignorer la retenue de gauche est normal ; un **dépassement** se repère autrement : deux nombres de même signe qui donnent un résultat de signe contraire."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Coder −1, −100 et 42 en complément à 2 sur 8 bits.", "answer": "−1 : 1 = 00000001 → 11111110 → +1 → 11111111. −100 : 100 = 01100100 → 10011011 → +1 → 10011100 (contrôle : 256 − 100 = 156 = 10011100₂). 42 est positif : 00101010." },
+        { "question": "Quel entier représente 10110000 sur 8 bits en complément à 2 ?", "answer": "Le bit de poids fort vaut 1 : c'est un négatif. En entier naturel : 128 + 32 + 16 = 176 ; donc 176 − 256 = −80. Contrôle : −128 + 32 + 16 = −80." },
+        { "question": "Quel est l'intervalle des entiers représentables sur 16 bits ? Et sur 4 bits ?", "answer": "Sur 16 bits : de −2¹⁵ = −32 768 à 2¹⁵ − 1 = 32 767. Sur 4 bits : de −8 (1000) à 7 (0111)." },
+        { "question": "Calculer 7 − 9 sur 8 bits par une addition et vérifier.", "answer": "7 = 00000111 et −9 = 11110111 (9 = 00001001 → 11110110 → +1). Somme : 11111110, sans retenue sortante. Bit de poids fort à 1 : 254 − 256 = −2. C'est bien 7 − 9." },
+        { "question": "Sur 8 bits, que se passe-t-il quand on calcule 127 + 1 ?", "answer": "01111111 + 00000001 = 10000000, qui se lit −128. Le vrai résultat, 128, dépasse 127 : c'est un dépassement de capacité (deux positifs donnent un négatif)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est l'intervalle des entiers représentables en complément à 2 sur 8 bits ?", "choix": ["0 à 255", "−127 à 127", "−128 à 127", "−256 à 255"], "reponse": 2, "explication": "De −2⁷ à 2⁷ − 1." },
+    { "question": "Quelle est l'écriture de −1 sur 8 bits en complément à 2 ?", "choix": ["11111111", "10000001", "11111110", "00000001"], "reponse": 0, "explication": "256 − 1 = 255 = 11111111." },
+    { "question": "Pour coder −x, on écrit x en binaire puis :", "choix": ["on met le bit de gauche à 1", "on inverse les bits puis on ajoute 1", "on ajoute 1 puis on écrit à l'envers", "on inverse seulement le dernier bit"], "reponse": 1, "explication": "Inversion de tous les bits, puis ajout de 1." },
+    { "question": "Que vaut 11111011 en complément à 2 sur 8 bits ?", "choix": ["251", "−4", "−123", "−5"], "reponse": 3, "explication": "251 − 256 = −5." },
+    { "question": "Sur 8 bits, 01111111 + 00000001 donne 10000000. Que s'est-il passé ?", "choix": ["Un dépassement de capacité", "Rien d'anormal", "Une erreur de syntaxe", "Une division par zéro"], "reponse": 0, "explication": "127 + 1 = 128 dépasse 127 : la machine lit −128." },
+    { "question": "Que donne `2**100` en Python ?", "choix": ["Une erreur de dépassement", "Un nombre négatif", "Le nombre exact 1267650600228229401496703205376", "0"], "reponse": 2, "explication": "Les entiers de Python ont une taille arbitraire : pas de dépassement." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Complément à deux (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Compl%C3%A9ment_%C3%A0_deux" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "francais",
+  "nom": "Français",
+  "court": "Fr",
+  "niveau": "1re",
+  "voies": ["generale", "technologique"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": { "titre": "Programme de français de 1re (BO spécial n° 1 du 22 janvier 2019) et œuvres 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+  "chapitres": [
+    "poesie-du-xixe-au-xxie-siecle",
+    "rimbaud-cahier-de-douai",
+    "ponge-la-rage-de-l-expression",
+    "dorion-mes-forets",
+    "litterature-d-idees-du-xvie-au-xviiie-siecle",
+    "la-boetie-discours-de-la-servitude-volontaire",
+    "fontenelle-entretiens-sur-la-pluralite-des-mondes",
+    "graffigny-lettres-d-une-peruvienne",
+    "roman-et-recit-du-moyen-age-au-xxie-siecle",
+    "chretien-de-troyes-le-chevalier-de-la-charrette",
+    "zola-pot-bouille",
+    "zola-therese-raquin",
+    "schwarz-bart-pluie-et-vent-sur-telumee-miracle",
+    "theatre-du-xviie-au-xxie-siecle",
+    "corneille-le-menteur",
+    "musset-on-ne-badine-pas-avec-l-amour",
+    "sarraute-pour-un-oui-ou-pour-un-non"
+  ]
+}

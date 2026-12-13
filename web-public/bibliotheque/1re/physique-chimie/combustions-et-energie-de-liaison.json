@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "physique-chimie/combustions-et-energie-de-liaison",
+  "titre": "Combustions, énergie de liaison et pouvoir calorifique",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Équations de combustion complète des alcanes et des alcools, combustion vue comme une oxydo-réduction, estimation de l'énergie molaire de réaction avec les énergies de liaison, pouvoir calorifique et enjeux de société.",
+  "dureeMin": 45,
+  "motsCles": ["combustion", "combustible", "comburant", "énergie de liaison", "énergie molaire de réaction", "pouvoir calorifique", "exothermique", "alcane", "alcool", "biocarburant"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **combustion** est une réaction entre un **combustible** (alcane, alcool…) et un **comburant**, le dioxygène. Complète, elle ne produit que du **dioxyde de carbone** et de l'**eau**.",
+          "C'est une **réaction d'oxydo-réduction** : le combustible est le réducteur, le dioxygène est l'oxydant.",
+          "Lors d'une réaction, des liaisons sont **rompues** (cela coûte de l'énergie) et d'autres sont **formées** (cela en libère). En phase gazeuse : **Eᵣ ≈ Σ E(liaisons rompues) − Σ E(liaisons formées)**.",
+          "Si Eᵣ < 0, la réaction libère de l'énergie : elle est **exothermique**. Toutes les combustions sont exothermiques.",
+          "Le **pouvoir calorifique massique** est l'énergie libérée par la combustion complète d'un kilogramme de combustible (en MJ·kg⁻¹, ou kJ·g⁻¹ : c'est la même valeur)."
+        ]
+      },
+      { "type": "partie", "title": "Écrire une combustion", "subtitle": "" },
+      {
+        "type": "methode",
+        "title": "Écrire l'équation de combustion complète d'un alcane ou d'un alcool",
+        "steps": [
+          "J'écris le combustible et O₂ à gauche, CO₂ et H₂O à droite.",
+          "J'ajuste le carbone (autant de CO₂ que d'atomes de C), puis l'hydrogène (H₂O = nombre de H divisé par 2).",
+          "J'ajuste l'oxygène en dernier avec O₂ (sans oublier l'atome O d'un alcool).",
+          "Si le coefficient de O₂ est fractionnaire, je multiplie toute l'équation par 2."
+        ],
+        "example": "Butane C₄H₁₀ : 4 CO₂ et 5 H₂O, soit 8 + 5 = 13 atomes O à droite, donc 13/2 O₂. En multipliant par 2 : 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O. Éthanol C₂H₆O : 2 CO₂ et 3 H₂O, soit 7 atomes O à droite, dont 1 apporté par l'éthanol : 3 O₂. C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O."
+      },
+      {
+        "type": "exemple",
+        "title": "La combustion du méthane est une oxydo-réduction",
+        "statement": "Montrer que la combustion du méthane CH₄ + 2 O₂ → CO₂ + 2 H₂O peut s'obtenir à partir des couples CO₂/CH₄ et O₂/H₂O.",
+        "solution": "Demi-équations : CO₂ + 8 H⁺ + 8 e⁻ = CH₄ + 2 H₂O et O₂ + 4 H⁺ + 4 e⁻ = 2 H₂O.\nLe méthane (réducteur) cède 8 électrons : CH₄ + 2 H₂O → CO₂ + 8 H⁺ + 8 e⁻.\nLe dioxygène (oxydant) en capte 4, il en faut donc 2 : 2 O₂ + 8 H⁺ + 8 e⁻ → 4 H₂O.\nEn additionnant et en simplifiant (8 H⁺, 8 e⁻ et 2 H₂O de chaque côté) : CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+      },
+      { "type": "partie", "title": "L'énergie libérée par une combustion", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Énergie de liaison", "definition": "Énergie qu'il faut fournir pour rompre une mole de liaisons d'un type donné, toutes les espèces étant à l'état gazeux. Elle est toujours positive, en kJ·mol⁻¹." },
+          { "term": "Énergie molaire de réaction Eᵣ", "definition": "Énergie échangée par le système avec l'extérieur lorsque la réaction se produit pour une mole d'avancement (en kJ·mol⁻¹). Négative si le système libère de l'énergie." },
+          { "term": "Pouvoir calorifique massique", "definition": "Énergie libérée par la combustion complète d'une masse de 1 kg de combustible, en MJ·kg⁻¹." },
+          { "term": "Réaction exothermique", "definition": "Réaction qui libère de l'énergie (thermique) vers l'extérieur : le milieu s'échauffe." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Énergies de liaison moyennes (kJ·mol⁻¹, valeurs usuelles qui varient un peu selon les tables)",
+        "columns": ["Liaison", "Énergie", "Liaison", "Énergie"],
+        "rows": [
+          ["H–H", "436", "O=O", "498"],
+          ["C–H", "413", "C=O (dans CO₂)", "804"],
+          ["C–C", "348", "O–H", "463"],
+          ["C–O", "358", "N≡N", "945"]
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Formules",
+        "items": [
+          { "formula": "Eᵣ ≈ Σ E(liaisons rompues dans les réactifs) − Σ E(liaisons formées dans les produits)", "legend": "En kJ·mol⁻¹, pour l'équation écrite et des espèces gazeuses. Chaque énergie est multipliée par le nombre de liaisons concernées (et par le nombre stœchiométrique)." },
+          { "formula": "PC = −Eᵣ / M", "legend": "Pouvoir calorifique massique : Eᵣ pour une mole de combustible (kJ·mol⁻¹) et M en g·mol⁻¹ donnent PC en kJ·g⁻¹, c'est-à-dire en MJ·kg⁻¹." },
+          { "formula": "Q = m × PC", "legend": "Énergie libérée par la combustion d'une masse m de combustible (m en kg et PC en MJ·kg⁻¹ donnent Q en MJ)." },
+          { "formula": "Q = m(eau) × c(eau) × Δθ", "legend": "Énergie reçue par de l'eau qui s'échauffe : c(eau) = 4,18 kJ·kg⁻¹·°C⁻¹ ; Δθ en °C ; m en kg ; Q en kJ. Sert à estimer un pouvoir calorifique au laboratoire." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Estimer l'énergie molaire de combustion à partir des énergies de liaison",
+        "steps": [
+          "J'écris l'équation ajustée pour une mole de combustible et les formules développées des molécules.",
+          "Je compte toutes les liaisons rompues dans les réactifs et j'additionne leurs énergies.",
+          "Je compte toutes les liaisons formées dans les produits et j'additionne leurs énergies.",
+          "Je calcule Eᵣ = (énergie des liaisons rompues) − (énergie des liaisons formées) et je vérifie que Eᵣ < 0 pour une combustion.",
+          "Si on le demande, j'en déduis le pouvoir calorifique : PC = −Eᵣ / M."
+        ],
+        "example": "CH₄ + 2 O₂ → CO₂ + 2 H₂O (tout à l'état gazeux). Rompues : 4 C–H et 2 O=O, soit 4 × 413 + 2 × 498 = 2 648 kJ·mol⁻¹. Formées : 2 C=O et 4 O–H, soit 2 × 804 + 4 × 463 = 3 460 kJ·mol⁻¹. Eᵣ ≈ 2 648 − 3 460 = −812 kJ·mol⁻¹. PC ≈ 812 / 16,0 ≈ 51 kJ·g⁻¹ = 51 MJ·kg⁻¹ (valeur tabulée : environ 50 MJ·kg⁻¹)."
+      },
+      {
+        "type": "exemple",
+        "title": "Mesurer un pouvoir calorifique au laboratoire",
+        "statement": "Une lampe à éthanol chauffe 200 g d'eau, dont la température passe de 18,0 °C à 38,0 °C. La lampe a perdu 1,20 g d'éthanol. Estimer le pouvoir calorifique de l'éthanol et comparer à la valeur tabulée (environ 27 MJ·kg⁻¹).",
+        "solution": "Énergie reçue par l'eau : Q = 0,200 × 4,18 × (38,0 − 18,0) ≈ 16,7 kJ. Pouvoir calorifique estimé : 16,7 / 1,20 ≈ 13,9 kJ·g⁻¹ = 13,9 MJ·kg⁻¹. C'est environ deux fois moins que la valeur tabulée : une grande partie de l'énergie libérée chauffe l'air, le récipient et le support au lieu de l'eau, et la combustion peut être incomplète."
+      },
+      { "type": "partie", "title": "Combustions et société", "subtitle": "" },
+      {
+        "type": "liste",
+        "title": "Usages, risques et pistes durables",
+        "items": [
+          "**Usages** : chauffage (gaz naturel, bois, fioul), cuisson (butane, propane), transports (essence, gazole, kérosène), production d'électricité dans les centrales thermiques.",
+          "**Risque d'intoxication** : avec trop peu de dioxygène, la combustion est **incomplète** et produit du **monoxyde de carbone** CO, gaz incolore, inodore et mortel, ainsi que des suies. D'où l'entretien des appareils, l'aération et les détecteurs de CO.",
+          "**Incendies et explosions** : un mélange de gaz combustible et d'air peut exploser au contact d'une étincelle.",
+          "**Climat** : la combustion des combustibles fossiles (pétrole, gaz, charbon) libère du CO₂ stocké depuis des millions d'années, ce qui renforce l'effet de serre.",
+          "**Pistes durables** : biocarburants (bioéthanol), biogaz issu de la **méthanisation** des déchets, dihydrogène (sa combustion ne produit que de l'eau, mais sa production doit elle-même être peu émettrice), meilleure efficacité des moteurs et des chaudières."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Rompre une liaison **coûte** de l'énergie, en former une en **libère** : l'ordre de la soustraction est « rompues − formées ».",
+          "Compte **toutes** les liaisons : CO₂ contient 2 liaisons C=O, H₂O contient 2 liaisons O–H, l'éthanol contient 5 C–H.",
+          "La méthode des énergies de liaison n'est valable que pour des espèces **gazeuses** et ne donne qu'une **estimation**.",
+          "1 kJ·g⁻¹ = 1 MJ·kg⁻¹ : pas de conversion à faire entre ces deux unités.",
+          "Dans l'équation d'un alcool, l'oxygène de l'alcool compte dans l'ajustement des atomes O."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Écrire l'équation de combustion complète du propane C₃H₈ et du méthanol CH₄O.", "answer": "Propane : 3 CO₂ et 4 H₂O, soit 10 atomes O : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Méthanol : CO₂ et 2 H₂O, soit 4 atomes O dont 1 apporté par le méthanol : 3/2 O₂, d'où 2 CH₄O + 3 O₂ → 2 CO₂ + 4 H₂O." },
+          { "question": "Estimer l'énergie molaire de la réaction H₂ + ½ O₂ → H₂O (gaz), puis le pouvoir calorifique du dihydrogène (M = 2,0 g·mol⁻¹).", "answer": "Rompues : 1 H–H + ½ O=O = 436 + 249 = 685 kJ·mol⁻¹. Formées : 2 O–H = 926 kJ·mol⁻¹. Eᵣ ≈ 685 − 926 = −241 kJ·mol⁻¹. PC ≈ 241 / 2,0 ≈ 1,2 × 10² MJ·kg⁻¹, environ 2,4 fois plus que le méthane." },
+          { "question": "Estimer l'énergie molaire de combustion du propane (C₃H₈ contient 8 liaisons C–H et 2 liaisons C–C) et son pouvoir calorifique (M = 44,0 g·mol⁻¹).", "answer": "Rompues : 8 × 413 + 2 × 348 + 5 × 498 = 3 304 + 696 + 2 490 = 6 490 kJ·mol⁻¹. Formées : 6 C=O + 8 O–H = 6 × 804 + 8 × 463 = 4 824 + 3 704 = 8 528 kJ·mol⁻¹. Eᵣ ≈ −2 038 kJ·mol⁻¹. PC ≈ 2 038 / 44,0 ≈ 46 MJ·kg⁻¹." },
+          { "question": "Quelle énergie libère la combustion complète de 13 kg de propane (contenu d'une bouteille domestique), avec PC = 46 MJ·kg⁻¹ ? Exprimer le résultat en kWh (1 kWh = 3,6 MJ).", "answer": "Q = 13 × 46 ≈ 6,0 × 10² MJ. En kWh : 598 / 3,6 ≈ 1,7 × 10² kWh." },
+          { "question": "Pourquoi une chaudière mal réglée, dans une pièce mal aérée, est-elle dangereuse ?", "answer": "Si le dioxygène manque, la combustion devient incomplète : elle produit du monoxyde de carbone CO au lieu de CO₂. Ce gaz incolore et inodore est très toxique et peut être mortel. Il faut aérer, faire entretenir l'appareil et installer un détecteur de CO." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Les produits d'une combustion complète d'un alcane sont :", "choix": ["CO et H₂", "CO₂ et H₂O", "C et H₂O", "O₂ et CO₂"], "reponse": 1, "explication": "Une combustion complète ne donne que du dioxyde de carbone et de l'eau." },
+    { "question": "Lors d'une combustion, le dioxygène joue le rôle :", "choix": ["de combustible", "de réducteur", "d'oxydant (comburant)", "de catalyseur"], "reponse": 2, "explication": "Le combustible est le réducteur, le dioxygène est l'oxydant." },
+    { "question": "Rompre une liaison covalente :", "choix": ["libère de l'énergie", "ne met pas en jeu d'énergie", "dépend du signe de la charge", "nécessite de l'énergie"], "reponse": 3, "explication": "Les énergies de liaison sont positives : il faut les fournir pour rompre les liaisons." },
+    { "question": "Une réaction pour laquelle Eᵣ = −812 kJ·mol⁻¹ est :", "choix": ["exothermique", "endothermique", "athermique", "impossible"], "reponse": 0, "explication": "Eᵣ < 0 : le système libère de l'énergie vers l'extérieur." },
+    { "question": "Quel gaz toxique produit une combustion incomplète ?", "choix": ["Le dioxyde de carbone CO₂", "Le dihydrogène H₂", "Le monoxyde de carbone CO", "Le diazote N₂"], "reponse": 2, "explication": "Par manque de dioxygène, il se forme du CO, incolore, inodore et très toxique." },
+    { "question": "Le pouvoir calorifique du méthane est d'environ 50 MJ·kg⁻¹. Quelle énergie libère la combustion de 2,0 kg de méthane ?", "choix": ["25 MJ", "52 MJ", "100 MJ", "1 000 MJ"], "reponse": 2, "explication": "Q = m × PC = 2,0 × 50 = 100 MJ." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Énergie de liaison (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_de_liaison" },
+    { "titre": "Pouvoir calorifique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Pouvoir_calorifique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "id": "espagnol/axe-1-identites-et-echanges",
+  "titre": "Axe 1 : Identités et échanges",
+  "theme": "Axes culturels",
+  "resume": "Voyages, frontières et migrations dans le monde hispanique : vocabulaire traduit, repères culturels (Camino de Santiago, frontière Mexique–États-Unis, exils), structures utiles et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["identités et échanges", "migration", "frontera", "exilio", "Camino de Santiago", "Erasmus", "Ceuta y Melilla", "La Bestia", "echar de menos", "viaje"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'axe interroge les **déplacements humains**, choisis (voyage, études, pèlerinage) ou subis (exil, migration économique), et ce qu'ils changent dans les **identités** individuelles et collectives.",
+        "Trois objets d'étude possibles dans le programme : **voyager pour rencontrer l'autre**, **les frontières** (séparation ou rencontre ?), **la migration** (quête d'une terre d'accueil ou fuite).",
+        "Repères à connaître : le **Camino de Santiago**, **Erasmus+**, la **frontière Mexique–États-Unis**, **Ceuta et Melilla**, les **pateras** et **cayucos**, l'**exil républicain de 1939** et les exils sous les dictatures du Cône Sud.",
+        "Pour en parler : **echar de menos** (la nostalgie), **para que + subjonctif** (le but), le **passé simple** pour raconter un parcours, **llevar + durée + gérondif** pour dire depuis combien de temps."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**¿Las fronteras separan o unen a los pueblos?** Depuis la colonisation, le monde hispanique est fait de rencontres et de métissages. Ces échanges enrichissent, mais ils créent aussi des tensions : murs, traversées dangereuses, déracinement. Témoignages, romans, films, fresques et photos racontent ces trajectoires." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Vocabulario" },
+      { "type": "definitions", "title": "Voyager, partir, arriver", "items": [
+        { "term": "el viaje / viajar", "definition": "le voyage / voyager. **El viaje iniciático** : le voyage initiatique, qui fait grandir." },
+        { "term": "el intercambio", "definition": "l'échange (scolaire, culturel). **Los viajes escolares** : les voyages scolaires." },
+        { "term": "la peregrinación / el peregrino", "definition": "le pèlerinage / le pèlerin (sur le Camino de Santiago)." },
+        { "term": "la emigración / emigrar", "definition": "l'émigration / émigrer : **quitter** son pays. **El emigrante** : celui qui part." },
+        { "term": "la inmigración / el inmigrante", "definition": "l'immigration / l'immigré : celui qui **arrive** dans un pays." },
+        { "term": "el exilio / exiliarse", "definition": "l'exil / s'exiler (souvent pour des raisons politiques). **El exiliado** : l'exilé." },
+        { "term": "la travesía", "definition": "la traversée (de la mer, du désert)." },
+        { "term": "la frontera / cruzar la frontera", "definition": "la frontière / traverser la frontière (attention : **crucé**, avec c devant e)." },
+        { "term": "el muro / la valla", "definition": "le mur / la clôture grillagée (à Ceuta et Melilla, on parle de **la valla**)." },
+        { "term": "la patera / el cayuco", "definition": "petite embarcation utilisée pour traverser le détroit de Gibraltar / grande pirogue venue d'Afrique de l'Ouest vers les Canaries." },
+        { "term": "el coyote / el pollero", "definition": "le passeur (à la frontière mexicaine)." },
+        { "term": "los papeles / sin papeles", "definition": "les papiers / sans papiers. **Regularizar su situación** : régulariser sa situation." },
+        { "term": "el país de acogida", "definition": "le pays d'accueil. **Acoger** : accueillir." }
+      ] },
+      { "type": "definitions", "title": "Sentiments et parcours", "items": [
+        { "term": "el sueño / la pesadilla", "definition": "le rêve / le cauchemar. **El sueño americano** : le rêve américain." },
+        { "term": "la esperanza", "definition": "l'espoir. **Tener la esperanza de** + infinitif : avoir l'espoir de." },
+        { "term": "el peligro / peligroso", "definition": "le danger / dangereux." },
+        { "term": "arriesgar / jugarse la vida", "definition": "risquer / risquer sa vie." },
+        { "term": "mejorar su vida", "definition": "améliorer sa vie. **Buscar una vida mejor** : chercher une vie meilleure." },
+        { "term": "adaptarse / integrarse", "definition": "s'adapter / s'intégrer. **La integración** : l'intégration." },
+        { "term": "echar de menos", "definition": "regretter l'absence de, manquer : **Echo de menos a mi familia** (ma famille me manque)." },
+        { "term": "la nostalgia / la añoranza", "definition": "la nostalgie / le regret de ce qu'on a quitté." },
+        { "term": "el desarraigo / las raíces", "definition": "le déracinement / les racines." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Lo que hay que saber" },
+      { "type": "definitions", "title": "Voyager pour rencontrer l'autre", "items": [
+        { "term": "El Camino de Santiago", "definition": "Pèlerinage vers **Saint-Jacques-de-Compostelle** (Galice), où la tradition situe le tombeau de l'apôtre Jacques. Des pèlerins du monde entier le parcourent à pied ou à vélo ; la **Compostela**, document délivré à l'arrivée, certifie au moins **100 km** à pied. Il est inscrit au patrimoine mondial de l'Unesco." },
+        { "term": "Erasmus+", "definition": "Programme européen d'échanges (créé en 1987 sous le nom d'Erasmus) qui permet d'étudier ou de se former dans un autre pays. L'Espagne est l'une des destinations préférées des étudiants européens." },
+        { "term": "Diarios de motocicleta (2004)", "definition": "Film de Walter Salles : le voyage à moto du jeune **Ernesto Guevara** à travers l'Amérique du Sud, un **viaje iniciático** qui lui fait découvrir la pauvreté du continent." }
+      ] },
+      { "type": "definitions", "title": "Frontières et migrations", "items": [
+        { "term": "La frontera México – Estados Unidos", "definition": "Plus de **3 000 km** de frontière, en partie fermée par un mur. Des migrants mexicains et centraméricains tentent de la franchir, souvent avec des passeurs (**coyotes**), au péril de leur vie dans le désert." },
+        { "term": "La Bestia", "definition": "Surnom des **trains de marchandises** sur lesquels des migrants traversent le Mexique vers le nord, accrochés sur le toit des wagons. Le film **Sin nombre** (Cary Joji Fukunaga, 2009) et **La jaula de oro** (Diego Quemada-Díez, 2013) racontent ce voyage." },
+        { "term": "La Triple Frontera", "definition": "Point où se rencontrent l'**Argentine**, le **Paraguay** et le **Brésil**, au confluent de l'Iguazú et du Paraná : une région d'échanges et de trafics." },
+        { "term": "Ceuta y Melilla", "definition": "Deux **villes autonomes espagnoles** situées en Afrique du Nord, entourées par le Maroc : la seule frontière terrestre entre l'Union européenne et l'Afrique, protégée par de hautes clôtures (**las vallas**)." },
+        { "term": "Pateras y cayucos", "definition": "Embarcations de fortune qui traversent le **détroit de Gibraltar** ou l'Atlantique jusqu'aux **îles Canaries**. Beaucoup de migrants y ont perdu la vie." },
+        { "term": "Los hispanos en Estados Unidos", "definition": "Des dizaines de millions d'habitants des États-Unis sont d'origine hispanique. Les **chicanos** (Américains d'origine mexicaine) ont créé une culture propre (fresques murales, littérature) ; le **spanglish** mêle anglais et espagnol." }
+      ] },
+      { "type": "chronologie", "title": "L'exil et l'émigration : quelques dates", "items": [
+        { "date": "1939", "event": "Fin de la guerre civile espagnole (1936-1939) : lors de la **Retirada**, près d'un demi-million de républicains fuient en France. Le **Mexique** du président Lázaro Cárdenas accueille des milliers d'exilés. Le poète Antonio Machado meurt à Collioure." },
+        { "date": "Années 1960", "event": "Des centaines de milliers d'Espagnols **émigrent** pour travailler en France, en Allemagne ou en Suisse." },
+        { "date": "1973", "event": "Coup d'État du général Pinochet au **Chili** (11 septembre) : de nombreux Chiliens partent en exil." },
+        { "date": "1976-1983", "event": "Dictature militaire en **Argentine** : persécutions, disparitions et exil d'opposants." },
+        { "date": "1987", "event": "Création du programme européen **Erasmus**." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Estructuras útiles" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["dire le but", "para + infinitif / para que + subjonctif", "Emigró **para** trabajar. Emigró **para que** sus hijos **tuvieran** un futuro mejor."],
+        ["dire depuis quand", "llevar + durée + gérondif / desde hace", "**Lleva** dos años **viviendo** en Madrid. Vive en Madrid **desde hace** dos años."],
+        ["raconter un parcours", "passé simple", "Adriana **cruzó** la frontera de noche y **llegó** a Los Ángeles en 2022."],
+        ["exprimer la nostalgie", "echar de menos", "**Echa de menos** su pueblo y a sus amigos."],
+        ["exprimer un changement", "cambiar, convertirse en", "Este viaje la **ha cambiado** para siempre. Se **ha convertido en** otra persona."],
+        ["donner son avis", "creo que + indicatif / no creo que + subjonctif", "**Creo que** los muros **son** inútiles. **No creo que** un muro **detenga** la migración."],
+        ["imaginer", "si + subjonctif imparfait, conditionnel", "**Si tuviera** que irme, **echaría de menos** a mi familia."]
+      ] },
+      { "type": "methode", "title": "Présenter un document sur la migration", "steps": [
+        "J'identifie le document : nature (photo, article, extrait de roman, affiche), auteur, date, source.",
+        "Je décris ce que je vois ou ce qui est raconté : qui ? où ? quand ? quoi ? (Se trata de… / En primer plano se ve…).",
+        "Je situe le document dans son contexte : quelle frontière, quel pays, quelle époque.",
+        "J'explique le message ou le point de vue de l'auteur (El autor quiere denunciar… / Muestra que…).",
+        "Je donne mon avis argumenté et je relie le document à l'axe « Identités et échanges »."
+      ], "example": "Esta foto muestra a un grupo de jóvenes sentados en el techo de un tren de mercancías, en México. Se trata de La Bestia, el tren que muchos migrantes centroamericanos toman para llegar a Estados Unidos. El fotógrafo quiere mostrar el peligro de este viaje: los jóvenes arriesgan la vida para buscar una vida mejor. A mi parecer, esta imagen plantea la pregunta de la frontera: ¿es una barrera o un puente?" },
+      { "type": "attention", "title": "", "items": [
+        "**Emigrar** = partir de son pays ; **inmigrar** = arriver dans un pays. Un même migrant est **emigrante** pour son pays d'origine et **inmigrante** pour le pays d'accueil.",
+        "**La frontera** est féminin, **el viaje** est masculin.",
+        "**Echar de menos** se conjugue comme echar : **echo de menos**, **echamos de menos**. Le complément de personne prend **a** : Echo de menos **a** mi madre.",
+        "**Cruzar**, **empezar** : z devient c devant e (**crucé**, **empecé**)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Traduisez : « Ma famille me manque depuis que je vis à Séville. »", "answer": "**Echo de menos a mi familia desde que vivo en Sevilla.** On emploie echar de menos, avec a devant le complément de personne, et desde que + indicatif." },
+        { "question": "Complétez avec emigrar ou inmigrar au passé simple : « En los años sesenta, muchos españoles … a Francia. »", "answer": "**emigraron** : ils quittent l'Espagne, c'est donc une émigration (passé simple, 3e personne du pluriel)." },
+        { "question": "Transformez avec llevar + gérondif : « Trabaja en Barcelona desde hace tres meses. »", "answer": "**Lleva tres meses trabajando en Barcelona.**" },
+        { "question": "Expliquez en espagnol, en deux ou trois phrases, ce que sont Ceuta et Melilla.", "answer": "Exemple de réponse : **Ceuta y Melilla son dos ciudades autónomas españolas situadas en el norte de África, junto a Marruecos. Son la única frontera terrestre entre la Unión Europea y África. Están protegidas por vallas que muchos migrantes intentan saltar.**" },
+        { "question": "Expression écrite (8 à 10 lignes) : ¿Viajar es la mejor manera de conocer al otro? Donnez votre avis avec au moins un exemple culturel.", "answer": "Plan possible : introduction (el viaje ya no es un privilegio: Erasmus, intercambios) ; argument 1 (viajar permite aprender un idioma y descubrir otra cultura, ejemplo del Camino de Santiago o de Erasmus) ; argument 2, nuance (no todos los viajes son elegidos: los migrantes de La Bestia no viajan para descubrir, sino para sobrevivir) ; conclusion avec votre avis (Creo que… aunque…). Pensez aux connecteurs (en primer lugar, además, sin embargo, por eso) et au subjonctif après no creo que." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie « echar de menos a alguien » ?", "choix": ["Mépriser quelqu'un", "Regretter l'absence de quelqu'un", "Oublier quelqu'un", "Attendre quelqu'un"], "reponse": 1, "explication": "Echar de menos exprime le manque : Echo de menos a mis amigos = mes amis me manquent." },
+    { "question": "Où se trouvent Ceuta et Melilla ?", "choix": ["Aux îles Canaries", "En Afrique du Nord, à la frontière du Maroc", "Dans les Pyrénées", "Aux Baléares"], "reponse": 1, "explication": "Ce sont deux villes autonomes espagnoles en Afrique du Nord, entourées par le Maroc." },
+    { "question": "Qu'est-ce que « La Bestia » ?", "choix": ["Un film de Pedro Almodóvar", "Le surnom d'un passeur célèbre", "Les trains de marchandises que prennent des migrants pour traverser le Mexique", "Le mur entre le Mexique et les États-Unis"], "reponse": 2, "explication": "Les migrants voyagent sur le toit de ces trains, au péril de leur vie." },
+    { "question": "Quel mot désigne celui qui ARRIVE dans un pays ?", "choix": ["el emigrante", "el exiliado", "el peregrino", "el inmigrante"], "reponse": 3, "explication": "L'inmigrante arrive ; l'emigrante part de son pays." },
+    { "question": "Que certifie la Compostela ?", "choix": ["Au moins 100 km parcourus à pied sur le Camino de Santiago", "Un séjour Erasmus réussi", "La nationalité espagnole", "Un diplôme de langue"], "reponse": 0, "explication": "Elle est délivrée à Saint-Jacques-de-Compostelle aux pèlerins qui ont fait au moins les 100 derniers kilomètres à pied." },
+    { "question": "Complétez : « Emigró para que sus hijos … un futuro mejor. »", "choix": ["tienen", "tendrán", "tuvieran", "tenían"], "reponse": 2, "explication": "Para que exige le subjonctif ; le verbe principal est au passé, donc subjonctif imparfait : tuvieran." },
+    { "question": "Quel pays a accueilli des milliers de républicains espagnols exilés en 1939, sous le président Lázaro Cárdenas ?", "choix": ["L'Argentine", "Le Mexique", "Cuba", "Le Chili"], "reponse": 1, "explication": "Le Mexique de Lázaro Cárdenas a ouvert ses portes aux exilés républicains." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Espagnol, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65258/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

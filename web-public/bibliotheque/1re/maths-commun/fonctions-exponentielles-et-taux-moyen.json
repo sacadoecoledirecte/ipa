@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "id": "maths-commun/fonctions-exponentielles-et-taux-moyen",
+  "titre": "Fonctions exponentielles x ↦ aˣ et taux d'évolution moyen",
+  "theme": "Phénomènes d'évolution",
+  "resume": "Prolonger une suite géométrique en fonction x ↦ aˣ, connaître ses propriétés algébriques, ses variations et sa courbe, le cas de l'exposant 1/n, et calculer un taux d'évolution moyen ou une valeur au bout d'une fraction de période.",
+  "dureeMin": 45,
+  "motsCles": ["fonction exponentielle", "a puissance x", "propriétés algébriques", "racine n-ième", "exposant 1/n", "taux d'évolution moyen", "intérêts composés", "demi-vie", "carbone 14", "croissance exponentielle"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Pour a > 0, la **fonction exponentielle de base a** associe à tout réel x ≥ 0 le nombre aˣ : elle prolonge la suite géométrique n ↦ aⁿ aux exposants non entiers.",
+        "a⁰ = 1, a¹ = a et aˣ > 0 pour tout x.",
+        "Les règles des puissances restent vraies : aˣ × aʸ = aˣ⁺ʸ, aˣ / aʸ = aˣ⁻ʸ, (aˣ)ʸ = aˣʸ, (ab)ˣ = aˣ × bˣ.",
+        "Si a > 1, x ↦ aˣ est **croissante** ; si 0 < a < 1, elle est **décroissante** ; si a = 1, elle est constante égale à 1.",
+        "a^(1/n) est le nombre positif dont la puissance n-ième vaut a ; en particulier a^(1/2) = √a.",
+        "Si n évolutions successives donnent un coefficient multiplicateur global C, le **taux moyen** t vérifie (1 + t)ⁿ = C, donc **t = C^(1/n) − 1**."
+      ] },
+      { "type": "partie", "title": "La fonction x ↦ aˣ", "subtitle": "Des suites géométriques aux fonctions" },
+      { "type": "texte", "title": "D'où viennent ces fonctions ?", "text": "Une suite géométrique uₙ = u₀ × aⁿ n'est définie que pour des entiers n : 0, 1, 2… Ses points (n ; uₙ) sont isolés. Si l'on veut connaître la valeur d'un capital au bout de 6 mois, ou la quantité de noyaux radioactifs au bout d'une fraction de demi-vie, il faut donner un sens à aˣ pour x non entier.\n\nLa fonction x ↦ aˣ « remplit les trous » entre les points du nuage : sa courbe passe par tous les points (n ; aⁿ) et relie ces points de façon continue. On calcule aˣ avec la touche puissance de la calculatrice. Ses propriétés algébriques sont admises : ce sont celles des puissances entières." },
+      { "type": "formules", "title": "Propriétés algébriques (a > 0, b > 0)", "items": [
+        { "formula": "aˣ × aʸ = aˣ⁺ʸ", "legend": "Exemple : 2^(0,5) × 2^(1,5) = 2² = 4." },
+        { "formula": "aˣ / aʸ = aˣ⁻ʸ", "legend": "Exemple : 5³ / 5¹ = 5² = 25." },
+        { "formula": "(aˣ)ʸ = aˣʸ", "legend": "Exemple : (9^(0,5))² = 9¹ = 9." },
+        { "formula": "(ab)ˣ = aˣ × bˣ", "legend": "Exemple : 6^(0,5) = 2^(0,5) × 3^(0,5)." },
+        { "formula": "a^(1/n) = racine n-ième de a", "legend": "Le nombre positif b tel que bⁿ = a. Exemples : 8^(1/3) = 2 car 2³ = 8 ; 16^(1/4) = 2 ; 1,21^(1/2) = 1,1." }
+      ] },
+      { "type": "tableau", "title": "Variations et allure de la courbe", "columns": ["Base a", "Sens de variation", "Allure"], "rows": [
+        ["a > 1 (exemple : 1,5ˣ)", "Croissante", "Courbe qui monte de plus en plus vite, passe par (0 ; 1) et (1 ; a)"],
+        ["0 < a < 1 (exemple : 0,5ˣ)", "Décroissante", "Courbe qui descend et s'aplatit en se rapprochant de 0, passe par (0 ; 1) et (1 ; a)"],
+        ["a = 1", "Constante", "Droite horizontale y = 1"]
+      ] },
+      { "type": "partie", "title": "Applications", "subtitle": "Taux moyen, fraction de période" },
+      { "type": "methode", "title": "Calculer un taux d'évolution moyen", "steps": [
+        "Calculer le coefficient multiplicateur global C sur toute la durée (C = valeur finale / valeur initiale, ou produit des coefficients).",
+        "Noter n le nombre de périodes (années, mois…).",
+        "Le taux moyen t vérifie (1 + t)ⁿ = C, donc 1 + t = C^(1/n).",
+        "Calculer t = C^(1/n) − 1 et l'écrire en pourcentage par période."
+      ], "example": "Un prix a augmenté de 21 % en 2 ans : C = 1,21 et 1,21^(1/2) = 1,1. Le taux moyen est 10 % par an (et non 10,5 %). Un chiffre d'affaires a augmenté de 60 % en 4 ans : 1,6^(1/4) ≈ 1,1247, soit environ 12,5 % par an." },
+      { "type": "methode", "title": "Valeur au bout d'une fraction de période", "steps": [
+        "Écrire le modèle V(x) = V₀ × aˣ, où a est le coefficient multiplicateur sur une période et x le nombre de périodes, éventuellement non entier.",
+        "Remplacer x par la durée exprimée en périodes (6 mois = 0,5 an).",
+        "Calculer à la calculatrice et arrondir avec l'unité."
+      ], "example": "1 000 € placés à intérêts composés à 4 % par an : V(x) = 1 000 × 1,04ˣ. Au bout de 6 mois : V(0,5) = 1 000 × 1,04^(0,5) ≈ 1 019,80 €. Au bout d'un an et demi : V(1,5) ≈ 1 060,60 €." },
+      { "type": "exemple", "title": "Radioactivité et datation", "statement": "La demi-vie du carbone 14 est d'environ 5 730 ans : au bout de 5 730 ans, il reste la moitié des noyaux. On admet que la proportion restante après x demi-vies est 0,5ˣ. Quelle proportion reste-t-il après 11 460 ans ? Après 2 865 ans ?", "solution": "11 460 ans = 2 demi-vies : 0,5² = 0,25, il reste **25 %** des noyaux. 2 865 ans = 0,5 demi-vie : 0,5^(0,5) = √0,5 ≈ 0,707, il reste environ **70,7 %** des noyaux (et non 75 % : la décroissance n'est pas linéaire)." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le taux moyen n'est **pas** la moyenne des taux : +21 % en 2 ans donne 10 % par an, pas 10,5 %.",
+        "aˣ × aʸ = aˣ⁺ʸ, mais aˣ + aʸ n'est pas égal à aˣ⁺ʸ.",
+        "Une demi-période ne correspond pas à la moitié de l'évolution : après une demi-demi-vie il reste environ 70,7 % et pas 75 %.",
+        "Pour une baisse de t % par période, la base est 1 − t (par exemple 0,97 pour −3 %)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Calculer sans calculatrice : 4^(1/2), 27^(1/3), 9^(1,5) et 2^(0,5) × 2^(1,5).", "answer": "4^(1/2) = 2 ; 27^(1/3) = 3 car 3³ = 27 ; 9^(1,5) = 9¹ × 9^(0,5) = 9 × 3 = 27 ; 2^(0,5) × 2^(1,5) = 2^(2) = 4." },
+        { "question": "Un loyer a augmenté de 33,1 % en 3 ans. Quel est le taux d'augmentation annuel moyen ?", "answer": "C = 1,331 et 1,331^(1/3) = 1,1 (car 1,1³ = 1,331). Taux moyen : 10 % par an." },
+        { "question": "Une population a été multipliée par 1,5 en 5 ans. Calculer le taux d'évolution annuel moyen (calculatrice).", "answer": "1,5^(1/5) ≈ 1,0845, donc environ 8,45 % par an." },
+        { "question": "On considère f(x) = 0,8ˣ sur [0 ; +∞[. Donner son sens de variation, f(0) et f(2). La quantité 1 000 × 0,8ˣ peut-elle devenir négative ?", "answer": "0 < 0,8 < 1 : f est décroissante. f(0) = 1 ; f(2) = 0,64. Non : 0,8ˣ est toujours strictement positif, donc 1 000 × 0,8ˣ aussi ; la quantité se rapproche de 0 sans l'atteindre." },
+        { "question": "Un capital est placé à 3 % par an. Exprimer sa valeur au bout de x années et indiquer comment calculer sa valeur au bout de 3 mois.", "answer": "V(x) = V₀ × 1,03ˣ. 3 mois = 0,25 an : V(0,25) = V₀ × 1,03^(0,25), environ V₀ × 1,0074." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien vaut 2^(0,5) × 2^(2,5) ?", "choix": ["2^(1,25)", "4", "8", "2^(5)"], "reponse": 2, "explication": "On additionne les exposants : 0,5 + 2,5 = 3, et 2³ = 8." },
+    { "question": "La fonction x ↦ 0,6ˣ est :", "choix": ["croissante", "décroissante", "constante", "négative"], "reponse": 1, "explication": "0 < 0,6 < 1 : décroissante (et toujours positive)." },
+    { "question": "Un prix augmente de 44 % en 2 ans. Le taux annuel moyen est :", "choix": ["22 %", "21 %", "44 %", "20 %"], "reponse": 3, "explication": "1,44^(1/2) = 1,2, soit 20 % par an." },
+    { "question": "Pour tout a > 0, a⁰ vaut :", "choix": ["1", "0", "a", "impossible"], "reponse": 0, "explication": "a⁰ = 1 : toutes les courbes passent par (0 ; 1)." },
+    { "question": "8^(1/3) est égal à :", "choix": ["8/3", "24", "2", "512"], "reponse": 2, "explication": "C'est le nombre dont le cube vaut 8 : 2." },
+    { "question": "Avec un placement à 4 % par an, la valeur de 1 000 € au bout de 6 mois est :", "choix": ["1 020 €", "1 000 × 1,04^(0,5) €", "1 000 × 1,02^(0,5) €", "1 040 €"], "reponse": 1, "explication": "Modèle V(x) = 1 000 × 1,04ˣ avec x = 0,5 an (environ 1 019,80 €, un peu moins que 1 020 €)." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

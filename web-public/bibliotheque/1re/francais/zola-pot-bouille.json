@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "id": "francais/zola-pot-bouille",
+  "titre": "Zola, Pot-Bouille — parcours « dévoiler les rouages de la société »",
+  "theme": "Le roman et le récit du Moyen Âge au XXIe siècle",
+  "resume": "Zola et le naturalisme, le résumé de Pot-Bouille (1882), l'immeuble bourgeois et ses habitants, la satire de l'hypocrisie, le parcours « dévoiler les rouages de la société » et des pistes de dissertation (voie générale).",
+  "dureeMin": 50,
+  "motsCles": ["Zola", "Pot-Bouille", "dévoiler les rouages de la société", "naturalisme", "Rougon-Macquart", "Octave Mouret", "bourgeoisie", "immeuble", "satire", "Second Empire"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Pot-Bouille** (1882) est le **dixième roman** des **Rougon-Macquart** d'Émile Zola, l'« histoire naturelle et sociale d'une famille sous le Second Empire ».",
+        "Le jeune **Octave Mouret**, venu de Plassans, s'installe dans un **immeuble bourgeois** neuf de la **rue de Choiseul**, à Paris, et cherche à réussir par les femmes.",
+        "Derrière la **façade** respectable (grand escalier, faux marbre, salons), Zola montre l'envers du décor : mariages d'argent, adultères, avarice, hypocrisie religieuse, mépris des domestiques.",
+        "La **cour intérieure** où les bonnes s'interpellent d'une cuisine à l'autre révèle tous les secrets : c'est l'**envers** de la façade.",
+        "Parcours **« dévoiler les rouages de la société »** (voie générale) : comment le roman réaliste et naturaliste démonte les mécanismes sociaux (argent, ambition, apparences)."
+      ] },
+      { "type": "partie", "title": "Zola et le naturalisme", "subtitle": "Contexte" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1840", "event": "Naissance d'Émile Zola à Paris ; enfance à Aix-en-Provence." },
+        { "date": "1867", "event": "**Thérèse Raquin**, premier grand roman." },
+        { "date": "1871", "event": "Début des **Rougon-Macquart** (La Fortune des Rougon) : 20 romans jusqu'en 1893." },
+        { "date": "1877", "event": "**L'Assommoir** : immense succès et scandale." },
+        { "date": "1880", "event": "**Le Roman expérimental** : Zola théorise le naturalisme." },
+        { "date": "1882", "event": "**Pot-Bouille**, publié en feuilleton dans Le Gaulois (janvier-avril) puis en volume chez Charpentier." },
+        { "date": "1883", "event": "**Au Bonheur des Dames** : suite de l'histoire d'Octave Mouret, devenu patron d'un grand magasin." },
+        { "date": "1898", "event": "« **J'accuse… !** » : Zola s'engage pour Dreyfus." },
+        { "date": "1902", "event": "Mort de Zola." }
+      ] },
+      { "type": "definitions", "title": "Notions clés", "items": [
+        { "term": "Naturalisme", "definition": "Prolongement du réalisme : le romancier observe et expérimente comme un savant, en montrant comment l'**hérédité** et le **milieu** déterminent les personnages." },
+        { "term": "Rougon-Macquart", "definition": "Cycle de 20 romans qui suivent les membres d'une famille sous le Second Empire (1852-1870), dans tous les milieux sociaux." },
+        { "term": "Pot-bouille", "definition": "Au XIXe siècle, mot familier pour la cuisine ordinaire d'un ménage, la « popote ». Le titre ironique désigne la médiocrité cachée des ménages bourgeois." },
+        { "term": "Satire", "definition": "Critique moqueuse d'un groupe social ou de ses mœurs : ici, la bourgeoisie parisienne." }
+      ] },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Résumé et personnages" },
+      { "type": "etapes", "title": "Le fil de l'histoire", "steps": [
+        "Octave Mouret arrive de Plassans et loge chez l'architecte **Campardon**, dans l'immeuble de **M. Vabre**, gardé par le concierge **Gourd**, très attaché aux apparences.",
+        "Employé au magasin **Au Bonheur des Dames** de **Mme Hédouin**, Octave essaie de la séduire, échoue et quitte le magasin.",
+        "Il a une brève liaison avec sa voisine **Marie Pichon** et observe les ménages de l'immeuble.",
+        "**Mme Josserand**, mère tyrannique et ruinée, cherche par tous les moyens à marier ses filles **Berthe** et **Hortense** ; Berthe épouse **Auguste Vabre**, qui tient un magasin de soieries.",
+        "Octave devient l'amant de Berthe ; trahis par la bonne **Rachel**, ils sont surpris par Auguste. Le duel prévu n'a pas lieu.",
+        "Scandales en chaîne : héritage disputé à la mort du vieux Vabre, tentative de suicide ratée de **Duveyrier**, mort du père **Josserand** ; la bonne **Adèle** accouche seule dans sa chambre.",
+        "Tout rentre dans l'ordre en apparence : les époux se réconcilient, l'abbé **Mauduit** couvre les fautes, et Octave épouse **Mme Hédouin**, devenue veuve."
+      ] },
+      { "type": "tableau", "title": "Les habitants de l'immeuble", "columns": ["Personnage", "Rôle", "Ce qu'il dévoile"], "rows": [
+        ["**Octave Mouret**", "Jeune ambitieux, séducteur calculateur.", "L'ambition qui utilise les femmes pour réussir."],
+        ["**M. Vabre** et ses enfants (Auguste, Théophile, Clotilde)", "Propriétaire et sa famille.", "L'avidité autour de l'héritage."],
+        ["**Duveyrier** et Clotilde", "Magistrat à la cour et sa femme, pianiste froide.", "L'hypocrisie morale d'un juge qui entretient une maîtresse."],
+        ["**Mme Josserand**, Berthe, Hortense", "Mère et filles à marier.", "Le mariage comme marché et l'éducation des filles à la « chasse au mari »."],
+        ["**Campardon**", "Architecte diocésain.", "Le respect affiché de la religion et une vie privée arrangée."],
+        ["**Marie Pichon**", "Voisine soumise et naïve.", "L'ennui des épouses mal éduquées."],
+        ["**Trublot**", "Ami d'Octave, célibataire.", "Le mépris des bourgeois pour leurs bonnes, qu'ils séduisent."],
+        ["**Gourd** et l'abbé **Mauduit**", "Concierge et prêtre.", "Le culte de la façade : on étouffe les scandales."],
+        ["**Les bonnes** (Adèle, Julie, Lisa, Rachel…)", "Domestiques logées sous les toits.", "La vérité crue de l'immeuble, vue depuis les cuisines."]
+      ] },
+      { "type": "partie", "title": "Comprendre l'œuvre", "subtitle": "Façade et envers" },
+      { "type": "texte", "title": "L'immeuble, une maquette de la société", "text": "Zola organise son roman comme une **coupe** d'immeuble : chaque étage abrite un ménage, et l'on passe de l'un à l'autre en suivant Octave. Le **grand escalier**, avec son luxe de façade, représente l'apparence bourgeoise : silence, décence, respectabilité. La **cour de service**, où donnent les cuisines, en est l'envers : les bonnes y vident les eaux sales et y crient les secrets de leurs maîtres.\n\nLe roman est une **satire** : les bourgeois prêchent la morale et la religion, mais leurs mariages sont des affaires d'argent, l'adultère est partout et la vertu n'est qu'une question de discrétion. Zola dévoile les « rouages » de cette société : l'argent, la dot, l'héritage, la peur du scandale, l'exploitation des domestiques.\n\nLe ton mêle **réalisme** minutieux et **comique** grinçant : situations de vaudeville (portes, maris trompés), personnages caricaturaux, ironie du narrateur." },
+      { "type": "citation", "text": "Celle-ci ou celle-là, toutes les baraques se ressemblent.", "author": "Une bonne, à la fin de Pot-Bouille", "comment": "La conclusion vient des domestiques : l'immeuble de la rue de Choiseul n'est pas une exception, toutes les maisons bourgeoises cachent la même pourriture. La critique devient générale." },
+      { "type": "partie", "title": "Le parcours : dévoiler les rouages de la société", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "tableau", "title": "Des œuvres pour le parcours", "columns": ["Œuvre", "Ce qu'elle dévoile"], "rows": [
+        ["Balzac, Le Père Goriot (1835)", "La pension Vauquer, l'argent et l'ambition dans le Paris de la Restauration."],
+        ["Flaubert, Madame Bovary (1857)", "La médiocrité et les illusions de la bourgeoisie de province."],
+        ["Zola, Au Bonheur des Dames (1883)", "La suite d'Octave : le grand magasin et le capitalisme moderne."],
+        ["Maupassant, Bel-Ami (1885)", "La presse, la politique et un ambitieux qui réussit par les femmes."],
+        ["Mirbeau, Le Journal d'une femme de chambre (1900)", "La bourgeoisie vue par une domestique."],
+        ["Perec, La Vie mode d'emploi (1978)", "Un immeuble parisien raconté pièce par pièce, comme une maquette."]
+      ] },
+      { "type": "plan", "title": "Piste de dissertation : « Pot-Bouille est-il seulement une satire de la bourgeoisie ? »", "parts": [
+        { "title": "I. Une satire féroce de la bourgeoisie", "points": ["Hypocrisie morale et religieuse (Duveyrier, Campardon, l'abbé Mauduit).", "Mariages d'argent et éducation des filles (les Josserand).", "Un comique grinçant de vaudeville."] },
+        { "title": "II. Un tableau plus large des rouages sociaux", "points": ["L'ambition d'Octave : un mécanisme de réussite.", "Les domestiques, victimes et témoins.", "La place des femmes, prisonnières du mariage."] },
+        { "title": "III. Une démarche naturaliste", "points": ["L'immeuble comme milieu qui façonne les personnages.", "Observation minutieuse, enquête documentaire.", "Une vérité qui choque pour faire réfléchir."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Pot-Bouille est au programme de la **voie générale** ; en voie technologique, l'œuvre de Zola est **Thérèse Raquin**.",
+        "Octave Mouret n'est pas un héros positif : c'est un **ambitieux** observé avec ironie.",
+        "Ne confonds pas le roman avec Au Bonheur des Dames, qui en est la suite (1883).",
+        "Le titre n'est pas sur la cuisine : c'est une **métaphore** de la vie domestique médiocre."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Expliquez le titre Pot-Bouille.", "answer": "Le « pot-bouille » désignait familièrement la cuisine ordinaire d'un ménage. Zola l'emploie ironiquement : derrière la façade luxueuse de l'immeuble, la vie des ménages bourgeois est aussi **banale et peu ragoûtante** qu'une popote quotidienne. Le titre annonce la satire." },
+        { "question": "Quel rôle joue la cour des bonnes ?", "answer": "Les cuisines donnent sur une cour intérieure où les domestiques se parlent d'une fenêtre à l'autre. Elles y révèlent les **secrets** de leurs maîtres et y jettent les eaux sales. Cette cour est l'**envers** du grand escalier : elle dit la vérité que la façade cache." },
+        { "question": "En quoi Pot-Bouille est-il un roman naturaliste ?", "answer": "Zola y observe un **milieu** précis (la bourgeoisie parisienne d'un immeuble neuf) avec une grande exactitude documentaire, montre comment ce milieu façonne les comportements (argent, apparences) et n'hésite pas à décrire le corps et les réalités crues (adultères, accouchement d'Adèle). Octave, personnage des Rougon-Macquart, s'inscrit aussi dans le cycle sur l'hérédité." },
+        { "question": "Sujet : « Le roman doit-il choquer pour dévoiler la société ? » Propose une problématique et des axes appuyés sur Pot-Bouille.", "answer": "Problématique : le scandale est-il nécessaire pour faire voir les rouages sociaux ? I. Oui, choquer brise les apparences (scènes crues, adultères, accouchement d'Adèle, cour des bonnes). II. Mais le roman dévoile aussi par l'ironie et le rire (vaudeville, caricatures). III. Et par l'observation patiente : la structure de l'immeuble suffit à montrer les mécanismes. On peut ouvrir sur Balzac ou Maupassant." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année paraît Pot-Bouille ?", "choix": ["1867", "1877", "1882", "1893"], "reponse": 2, "explication": "En 1882, d'abord en feuilleton dans Le Gaulois." },
+    { "question": "Dans quelle rue se trouve l'immeuble ?", "choix": ["Rue de Choiseul", "Rue de la Goutte-d'Or", "Passage du Pont-Neuf", "Rue Mouffetard"], "reponse": 0, "explication": "Un immeuble bourgeois neuf de la rue de Choiseul." },
+    { "question": "Qui est le personnage principal ?", "choix": ["Auguste Vabre", "Octave Mouret", "Duveyrier", "Trublot"], "reponse": 1, "explication": "Octave Mouret, jeune ambitieux venu de Plassans." },
+    { "question": "Qui Octave épouse-t-il à la fin ?", "choix": ["Berthe Josserand", "Marie Pichon", "Hortense", "Mme Hédouin"], "reponse": 3, "explication": "Caroline Hédouin, veuve, patronne d'Au Bonheur des Dames." },
+    { "question": "Que désigne familièrement « pot-bouille » ?", "choix": ["Une fête", "La cuisine ordinaire d'un ménage", "Un scandale", "Un immeuble"], "reponse": 1, "explication": "La popote quotidienne : métaphore de la médiocrité bourgeoise." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Anatomie des passions", "Personnages en marge", "Dévoiler les rouages de la société", "Les romans de l'énergie"], "reponse": 2, "explication": "« Dévoiler les rouages de la société », en voie générale." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Pot-Bouille (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Pot-Bouille" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

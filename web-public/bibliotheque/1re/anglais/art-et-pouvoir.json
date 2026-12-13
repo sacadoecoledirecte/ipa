@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "anglais/art-et-pouvoir",
+  "titre": "Axe 3 : Art et pouvoir",
+  "theme": "Axes culturels",
+  "resume": "Portraits officiels, art engagé, caricature et photojournalisme, pouvoir mis en scène au cinéma et dans les séries : repères vérifiés, vocabulaire traduit, méthode pour décrire une image et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["art et pouvoir", "portrait officiel", "propagande", "art engagé", "caricature", "satire", "photojournalisme", "Migrant Mother", "liberté de la presse", "Watergate", "séries politiques", "décrire une image"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Axe 3 du programme de **1re** : l'art peut **représenter** le pouvoir, le **renforcer** (portraits officiels, art de commande) ou le **remettre en cause** (satire, art engagé, photojournalisme).",
+          "Le pouvoir se met en scène : du **portrait d'Élisabeth Ire** (vers 1588) aux portraits officiels de **Barack et Michelle Obama** (2018).",
+          "L'art peut **résister** ou faire **reconnaître** des groupes oubliés : chansons contre le racisme, photos de la Grande Dépression, street art de **Banksy**.",
+          "La **presse** est un contre-pouvoir : caricatures de James Gillray, enquête du **Watergate** (1972-1974) qui pousse Nixon à démissionner.",
+          "Le cinéma et les séries (**The West Wing**, **House of Cards**, **The Crown**) montrent les coulisses du pouvoir, entre admiration et critique."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "How can art, whatever its form, represent institutional power, strengthen it or challenge it?\n\nPour chaque œuvre, pose-toi trois questions : qui l'a commandée ou créée ? quel message transmet-elle ? quel effet a-t-elle eu sur le public ou sur le pouvoir ?"
+      },
+      { "type": "partie", "title": "L'art au service du pouvoir… ou contre lui", "subtitle": "Objets d'étude : l'art, les artistes et le pouvoir ; l'art comme résistance ou reconnaissance" },
+      {
+        "type": "texte",
+        "title": "Montrer, glorifier, contester",
+        "text": "Pendant des siècles, les puissants ont **commandé** des œuvres pour affirmer leur autorité. Le peintre Hans Holbein le Jeune fait d'**Henri VIII** une figure massive et imposante ; le **portrait dit « de l'Armada »** (vers 1588) montre **Élisabeth Ire** la main posée sur un globe, après la victoire sur la flotte espagnole. Aujourd'hui encore, les **portraits officiels** construisent une image : en 2018, ceux de **Barack Obama** par Kehinde Wiley et de **Michelle Obama** par Amy Sherald, dévoilés à la National Portrait Gallery de Washington, ont marqué les esprits par leurs couleurs et leur modernité. L'affiche **Hope** de Shepard Fairey (2008) montre qu'une image peut aussi aider à conquérir le pouvoir.\n\nL'État peut soutenir les artistes : pendant la Grande Dépression, le **New Deal** de Franklin D. Roosevelt crée le **Federal Art Project** (1935), qui emploie des milliers d'artistes. C'est dans ce contexte que la photographe **Dorothea Lange** prend **Migrant Mother** (1936), le portrait d'une mère de famille épuisée qui devient le symbole de la misère des travailleurs agricoles.\n\nL'art peut aussi **résister**. En 1939, **Billie Holiday** chante **Strange Fruit**, une chanson contre les lynchages dans le Sud des États-Unis. Dans les années 1960, **Bob Dylan** accompagne le mouvement des droits civiques (Blowin' in the Wind, 1963) ; il reçoit le prix Nobel de littérature en 2016. Le street artist anonyme **Banksy**, originaire de Bristol, critique la guerre, la surveillance et le marché de l'art : en 2018, son tableau Girl with Balloon s'autodétruit en partie juste après avoir été vendu aux enchères. Enfin, l'art peut apporter la **reconnaissance** : la comédie musicale **Hamilton** (Lin-Manuel Miranda, 2015) fait jouer les Pères fondateurs par des acteurs noirs et latinos."
+      },
+      { "type": "partie", "title": "Presse, caricature et photojournalisme", "subtitle": "Objet d'étude : s'engager dans la presse et les médias" },
+      {
+        "type": "texte",
+        "title": "Un contre-pouvoir",
+        "text": "La **caricature** (cartoon, caricature) exagère les traits pour faire rire et critiquer. Au tournant du XIXe siècle, le Britannique **James Gillray** se moque du roi George III comme de Napoléon ; dans The Plumb-pudding in Danger (1805), Pitt et Napoléon se partagent le globe comme un gâteau. Le magazine satirique **Punch**, fondé en 1841, puis l'émission de marionnettes **Spitting Image** (années 1980-1990) prolongent cette tradition.\n\nAux États-Unis, la **liberté de la presse** est protégée par le **premier amendement** de la Constitution (1791). En 1972, deux journalistes du Washington Post, **Bob Woodward et Carl Bernstein**, enquêtent sur un cambriolage au siège du Parti démocrate, dans l'immeuble du Watergate. Leur enquête révèle l'implication de la Maison-Blanche : le président **Richard Nixon** démissionne le **9 août 1974**. Le film All the President's Men (1976) raconte cette histoire.\n\nLe **photojournalisme** témoigne et peut changer l'opinion. La photo de soldats américains levant le drapeau sur l'île d'**Iwo Jima** (Joe Rosenthal, 1945) devient une image patriotique ; à l'inverse, les images de la guerre du Vietnam ont alimenté l'opposition à la guerre. Une photo n'est jamais neutre : cadrage, moment choisi et légende orientent le regard."
+      },
+      { "type": "partie", "title": "Le pouvoir à l'écran", "subtitle": "Objet d'étude : cinéma et séries de fiction" },
+      {
+        "type": "tableau",
+        "title": "Films et séries sur le pouvoir",
+        "columns": ["Œuvre", "Sujet", "Regard sur le pouvoir"],
+        "rows": [
+          ["Mr. Smith Goes to Washington (Frank Capra, 1939)", "Un sénateur naïf affronte la corruption", "Idéaliste : un citoyen honnête peut changer le système"],
+          ["The Great Dictator (Charlie Chaplin, 1940)", "Parodie d'un dictateur inspiré d'Hitler", "Satire : le rire comme arme contre la tyrannie"],
+          ["The West Wing (NBC, 1999-2006)", "Le quotidien d'un président américain et de son équipe", "Plutôt admiratif : le service de l'État"],
+          ["House of Cards (Netflix, 2013-2018)", "Un homme politique manipulateur qui gravit les échelons", "Cynique : le pouvoir corrompt"],
+          ["The Crown (Netflix, 2016-2023)", "Le règne d'Élisabeth II", "Le poids de l'institution sur la personne"],
+          ["Darkest Hour (Joe Wright, 2017)", "Churchill en mai 1940", "Le pouvoir des mots dans une crise"]
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "All animals are equal, but some animals are more equal than others.",
+        "author": "George Orwell, Animal Farm (1945)",
+        "comment": "Dans cette fable, les cochons prennent le pouvoir après une révolution et trahissent son idéal d'égalité. La phrase sert à dénoncer tout pouvoir qui proclame l'égalité tout en s'accordant des privilèges."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : représenter le pouvoir",
+        "items": [
+          { "term": "to portray / a portrait / portraiture", "definition": "représenter, dépeindre / un portrait / l'art du portrait" },
+          { "term": "to commission a work", "definition": "commander une œuvre" },
+          { "term": "public patronage", "definition": "le mécénat public, le soutien de l'État aux artistes" },
+          { "term": "propaganda", "definition": "la propagande (indénombrable)" },
+          { "term": "symbolic of / iconic", "definition": "symbolique de / emblématique, culte" },
+          { "term": "iconography", "definition": "l'iconographie, l'ensemble des images et symboles" },
+          { "term": "to convey a message", "definition": "transmettre un message" },
+          { "term": "a political subtext", "definition": "un message politique implicite" },
+          { "term": "to glorify / to praise", "definition": "glorifier / faire l'éloge de" }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : contester, témoigner",
+        "items": [
+          { "term": "to challenge / to subvert", "definition": "remettre en question / renverser, subvertir" },
+          { "term": "to expose injustice", "definition": "dénoncer, mettre au jour l'injustice" },
+          { "term": "to denounce / to criticise", "definition": "dénoncer / critiquer" },
+          { "term": "to mock / to make fun of", "definition": "se moquer de" },
+          { "term": "a cartoon / a cartoonist", "definition": "un dessin de presse / un dessinateur" },
+          { "term": "satire / satirical", "definition": "la satire / satirique" },
+          { "term": "to witness / to testify", "definition": "être témoin de / témoigner" },
+          { "term": "to document / to chronicle", "definition": "documenter / relater, faire la chronique de" },
+          { "term": "to raise / heighten public awareness", "definition": "sensibiliser l'opinion" },
+          { "term": "freedom of the press / censorship", "definition": "la liberté de la presse / la censure" },
+          { "term": "a whistleblower", "definition": "un lanceur d'alerte" },
+          { "term": "non-violent resistance", "definition": "la résistance non violente" },
+          { "term": "to capture a mood", "definition": "saisir une atmosphère" },
+          { "term": "impactful / thought-provoking", "definition": "marquant / qui fait réfléchir" }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Décrire et analyser une image (photo, tableau, affiche, dessin)",
+        "steps": [
+          "Je présente le document : nature, auteur, date, source. This is a photograph / a painting / a cartoon by… published in…",
+          "Je décris du général au détail : in the foreground (au premier plan), in the background (à l'arrière-plan), in the middle, on the left / right, at the top / bottom.",
+          "Je repère les procédés : couleurs, lumière, cadrage (close-up = gros plan, wide shot = plan large), point de vue (low angle = contre-plongée, high angle = plongée), texte et légende.",
+          "J'interprète avec des modaux : it may / might / must represent…, it seems that…, the artist probably wants to…",
+          "Je relie à l'axe et je donne mon avis : This picture illustrates the link between art and power because… In my opinion, it is effective since…"
+        ],
+        "example": "This photograph, entitled Migrant Mother, was taken by Dorothea Lange in 1936, during the Great Depression. In the foreground, we can see a worried woman with two children hiding their faces on her shoulders. The close-up and the black-and-white contrast make her look exhausted. The photographer probably wanted to expose the poverty of farm workers and to raise public awareness. As it was taken for a government agency, it shows that the state itself used art to justify its New Deal policies."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**A cartoon** est un dessin de presse (ou un dessin animé) ; une caricature au sens de portrait exagéré se dit aussi **a caricature**.",
+          "**Propaganda** est indénombrable : propaganda **is**, sans article *a*.",
+          "**Actual** signifie « réel », pas « actuel » (current) : the actual message = le vrai message.",
+          "**Photograph** (une photo) ≠ **photographer** (le photographe) ≠ **photography** (l'art de la photo). Attention à l'accent : PHOtograph, phoTOgrapher.",
+          "Pour décrire ce qu'on voit, on emploie le **présent be+ing** pour les actions (the soldiers are raising the flag) et le **présent simple** pour les faits (the painting shows…)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Complète avec : foreground, commissioned, mock, whistleblower. a) The king … a portrait to show his power. b) Cartoonists often … politicians. c) In the …, we can see a woman. d) A … revealed secret documents to the press.", "answer": "a) commissioned ; b) mock ; c) foreground ; d) whistleblower." },
+          { "question": "Traduis : « Cette caricature se moque du président et dénonce sa politique. »", "answer": "This cartoon makes fun of (ou mocks) the president and denounces (ou criticises) his policy." },
+          { "question": "Pourquoi le Watergate est-il un exemple de presse contre-pouvoir ? Réponds en anglais en 3 phrases.", "answer": "Exemple : In 1972, two Washington Post journalists, Bob Woodward and Carl Bernstein, investigated a break-in at the Watergate building. They revealed that the White House was involved. As a result, President Nixon resigned in 1974, which shows that a free press can hold the most powerful people accountable." },
+          { "question": "Décris en anglais, en 4 ou 5 phrases, une affiche de campagne imaginaire : un candidat souriant, en contre-plongée, devant un drapeau, avec le slogan « Together ».", "answer": "Exemple : This is a campaign poster. In the foreground, there is a smiling candidate, and in the background we can see a flag. The low-angle shot makes him look taller and more powerful. The slogan « Together » suggests that he wants to unite the nation. The poster obviously aims at convincing voters that he is a strong and friendly leader." },
+          { "question": "Expression (100 mots environ) : « Can art change the world? » Donne ton avis avec deux exemples précis.", "answer": "Exemple : Art cannot change laws by itself, but it can change the way people see the world. For example, Dorothea Lange's photograph Migrant Mother made Americans aware of the poverty caused by the Great Depression. Similarly, Billie Holiday's song Strange Fruit denounced lynching at a time when few people dared to speak about it. However, art can also serve those in power, like official portraits or propaganda posters. In my opinion, art changes the world when it touches people's emotions and pushes them to act." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui a photographié Migrant Mother (1936) ?", "choix": ["Joe Rosenthal", "Dorothea Lange", "Banksy", "Kehinde Wiley"], "reponse": 1, "explication": "Dorothea Lange, pendant la Grande Dépression, pour une agence fédérale du New Deal." },
+    { "question": "Quel scandale révélé par le Washington Post a conduit Nixon à démissionner en 1974 ?", "choix": ["Le Watergate", "Les Pentagon Papers", "Le scandale Windrush", "L'Irangate"], "reponse": 0, "explication": "L'enquête de Woodward et Bernstein sur le Watergate a révélé l'implication de la Maison-Blanche." },
+    { "question": "Que signifie « to raise public awareness » ?", "choix": ["Augmenter les impôts", "Organiser une élection", "Sensibiliser l'opinion", "Censurer la presse"], "reponse": 2, "explication": "Awareness = la conscience d'un problème ; to raise awareness = sensibiliser." },
+    { "question": "Quelle série montre un homme politique cynique et manipulateur ?", "choix": ["The West Wing", "The Crown", "Derry Girls", "House of Cards"], "reponse": 3, "explication": "House of Cards présente un pouvoir corrompu, alors que The West Wing est plutôt admirative." },
+    { "question": "« In the foreground » signifie :", "choix": ["À l'arrière-plan", "Au premier plan", "En haut à gauche", "En gros plan"], "reponse": 1, "explication": "Foreground = premier plan ; background = arrière-plan ; close-up = gros plan." },
+    { "question": "Quel texte protège la liberté de la presse aux États-Unis ?", "choix": ["Le premier amendement", "Le Civil Rights Act", "La Magna Carta", "Le 14e amendement"], "reponse": 0, "explication": "Le premier amendement (1791) protège la liberté d'expression, de religion et de la presse." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["This is a propaganda.", "These propagandas are effective.", "This propaganda is effective.", "A propaganda are effective."], "reponse": 2, "explication": "Propaganda est indénombrable : pas d'article a, pas de pluriel, verbe au singulier." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "Éduscol : programmes et ressources en langues vivantes, voie GT", "url": "https://eduscol.education.gouv.fr/5811/programmes-et-ressources-en-langues-vivantes-voie-gt" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

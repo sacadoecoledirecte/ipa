@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "id": "francais/litterature-d-idees-du-xvie-au-xviiie-siecle",
+  "titre": "La littérature d'idées du XVIe au XVIIIe siècle : repères",
+  "theme": "La littérature d'idées du XVIe au XVIIIe siècle",
+  "resume": "Humanisme, classicisme et Lumières : auteurs, dates, genres de l'argumentation (essai, dialogue, apologue, lettre…), notions clés, et les trois œuvres au programme 2026-2027.",
+  "dureeMin": 45,
+  "motsCles": ["littérature d'idées", "humanisme", "Lumières", "classicisme", "argumentation", "essai", "apologue", "dialogue", "Montaigne", "Voltaire", "Querelle des Anciens et des Modernes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **littérature d'idées** cherche à faire réfléchir le lecteur : elle défend une **thèse** sur l'homme, la société, la politique, la religion ou la science.",
+        "Trois grandes époques : l'**humanisme** (XVIe siècle : confiance en l'homme, retour aux textes antiques), le **classicisme** (XVIIe siècle : raison, morale, peinture de l'homme), les **Lumières** (XVIIIe siècle : esprit critique, tolérance, progrès, combat contre l'injustice).",
+        "Les auteurs utilisent des **formes très variées** : essai, discours, traité, dialogue, lettre, fable, conte philosophique, maxime, article d'encyclopédie.",
+        "On distingue **convaincre** (s'adresser à la raison par des arguments) et **persuader** (toucher les émotions).",
+        "Au programme 2026-2027 : **La Boétie**, Discours de la servitude volontaire ; **Fontenelle**, Entretiens sur la pluralité des mondes ; **Françoise de Graffigny**, Lettres d'une Péruvienne."
+      ] },
+      { "type": "encadre", "label": "Au programme en 2026-2027", "text": "La Boétie, **Discours de la servitude volontaire** — parcours : **« Défendre » et « entretenir » la liberté**.\n\nFontenelle, **Entretiens sur la pluralité des mondes** — parcours : **le goût de la science** (en voie technologique, seuls les trois premiers soirs sont au programme).\n\nFrançoise de Graffigny, **Lettres d'une Péruvienne** (avec l'introduction historique et les lettres XXVIII, XXIX, XXX et XXXIV de l'édition de 1752) — parcours : **« un nouvel univers s'est offert à mes yeux »**." },
+      { "type": "citation", "text": "Les textes d'idées sont étudiés dans leur développement logique et le mouvement de leur argumentation ; une attention particulière est portée aux nuances qu'ils peuvent receler.", "author": "Programme de français de 1re (2019)", "comment": "Ce qu'on attend de toi : suivre le raisonnement de l'auteur, étape par étape, et en repérer les nuances." },
+      { "type": "partie", "title": "Trois siècles d'idées", "subtitle": "Mouvements et auteurs" },
+      { "type": "chronologie", "title": "Repères chronologiques", "items": [
+        { "date": "1511", "event": "**Érasme**, Éloge de la folie : satire humaniste." },
+        { "date": "1516", "event": "**Thomas More**, Utopie : invention d'une société idéale." },
+        { "date": "1532-1534", "event": "**Rabelais**, Pantagruel puis Gargantua (l'abbaye de Thélème, l'éducation humaniste)." },
+        { "date": "Vers 1548", "event": "**La Boétie** écrit le Discours de la servitude volontaire (publié en 1574-1576)." },
+        { "date": "1580-1595", "event": "**Montaigne**, Essais : l'auteur se prend lui-même pour sujet d'étude." },
+        { "date": "1637", "event": "**Descartes**, Discours de la méthode : la raison et le doute méthodique." },
+        { "date": "1665-1694", "event": "**La Rochefoucauld**, Maximes (1665) ; **La Fontaine**, Fables (1668-1694)." },
+        { "date": "1670", "event": "**Pascal**, Pensées (publication posthume)." },
+        { "date": "1686", "event": "**Fontenelle**, Entretiens sur la pluralité des mondes : vulgarisation scientifique." },
+        { "date": "1687-1688", "event": "**Querelle des Anciens et des Modernes** ; La Bruyère, Les Caractères (1688)." },
+        { "date": "1721", "event": "**Montesquieu**, Lettres persanes : le regard étranger critique la France." },
+        { "date": "1734", "event": "**Voltaire**, Lettres philosophiques." },
+        { "date": "1747", "event": "**Françoise de Graffigny**, Lettres d'une Péruvienne (édition augmentée en 1752)." },
+        { "date": "1748", "event": "**Montesquieu**, De l'esprit des lois (séparation des pouvoirs)." },
+        { "date": "1751-1772", "event": "**L'Encyclopédie** dirigée par Diderot et d'Alembert." },
+        { "date": "1755-1762", "event": "**Rousseau**, Discours sur l'origine de l'inégalité (1755), Du contrat social (1762)." },
+        { "date": "1759-1763", "event": "**Voltaire**, Candide (1759), Traité sur la tolérance (1763)." },
+        { "date": "1791", "event": "**Olympe de Gouges**, Déclaration des droits de la femme et de la citoyenne." }
+      ] },
+      { "type": "tableau", "title": "Les trois grands moments", "columns": ["Époque", "Idées principales", "Auteurs"], "rows": [
+        ["**Humanisme** (XVIe siècle)", "Redécouverte des textes grecs et latins, confiance dans l'éducation et la raison, homme au centre ; mais aussi guerres de Religion et réflexion sur le pouvoir.", "Érasme, Rabelais, Montaigne, La Boétie, Du Bellay."],
+        ["**Classicisme** (XVIIe siècle)", "Raison, ordre, clarté ; observation morale de l'homme (ses passions, son orgueil) ; débuts de la science moderne.", "Descartes, Pascal, La Rochefoucauld, La Fontaine, La Bruyère, Fontenelle."],
+        ["**Lumières** (XVIIIe siècle)", "Esprit critique, lutte contre le fanatisme, l'intolérance et l'arbitraire ; foi dans le progrès et la diffusion des savoirs ; débat sur les droits.", "Montesquieu, Voltaire, Diderot, Rousseau, Graffigny, Olympe de Gouges."]
+      ] },
+      { "type": "partie", "title": "Les formes de l'argumentation", "subtitle": "Genres et notions" },
+      { "type": "definitions", "title": "Les genres de la littérature d'idées", "items": [
+        { "term": "Essai", "definition": "Réflexion personnelle, libre et sans plan rigide sur un sujet (Montaigne invente le mot au sens littéraire)." },
+        { "term": "Discours", "definition": "Texte argumentatif suivi, adressé à un destinataire qu'il faut convaincre (La Boétie, Rousseau)." },
+        { "term": "Dialogue", "definition": "Échange entre plusieurs interlocuteurs qui confrontent des idées ; il rend la réflexion vivante (Fontenelle, Diderot)." },
+        { "term": "Lettre et roman épistolaire", "definition": "Correspondance réelle ou fictive ; le roman par lettres permet un regard critique sur la société (Montesquieu, Graffigny)." },
+        { "term": "Apologue", "definition": "Récit court qui contient une leçon : fable, conte philosophique (Candide), utopie." },
+        { "term": "Maxime, pensée, caractère", "definition": "Formes brèves : une phrase frappante (La Rochefoucauld), un fragment (Pascal), un portrait satirique (La Bruyère)." },
+        { "term": "Traité, article", "definition": "Exposé méthodique d'un savoir ou d'une thèse (De l'esprit des lois, articles de l'Encyclopédie)." }
+      ] },
+      { "type": "definitions", "title": "Vocabulaire de l'argumentation", "items": [
+        { "term": "Thèse", "definition": "L'idée que l'auteur défend. La **thèse adverse** est celle qu'il combat." },
+        { "term": "Argument et exemple", "definition": "L'argument est une raison qui soutient la thèse ; l'exemple est un fait concret qui illustre ou prouve l'argument." },
+        { "term": "Convaincre / persuader", "definition": "Convaincre fait appel à la raison ; persuader fait appel aux sentiments (émotion, admiration, indignation)." },
+        { "term": "Concession", "definition": "Reconnaître une part de vérité à l'adversaire pour mieux le réfuter ensuite." },
+        { "term": "Ironie", "definition": "Dire le contraire de ce qu'on pense pour le faire comprendre au lecteur et ridiculiser une idée." },
+        { "term": "Raisonnement par analogie", "definition": "Comparer deux réalités pour éclairer l'une par l'autre (Fontenelle compare l'univers à un opéra)." },
+        { "term": "Registres", "definition": "Polémique (attaquer), satirique (se moquer), didactique (enseigner), pathétique (émouvoir), épidictique (louer ou blâmer)." }
+      ] },
+      { "type": "carte", "center": "La littérature d'idées (XVIe-XVIIIe)", "branches": [
+        { "title": "Mouvements", "items": ["humanisme", "classicisme", "Lumières"] },
+        { "title": "Genres", "items": ["essai", "discours", "dialogue", "lettre", "apologue", "maxime"] },
+        { "title": "Combats", "items": ["liberté", "tolérance", "savoir", "égalité", "critique du pouvoir"] },
+        { "title": "Œuvres au programme", "items": ["La Boétie", "Fontenelle", "Graffigny"] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Les Lumières commencent avant 1750 : Montesquieu (1721) et Fontenelle (fin XVIIe) les annoncent déjà.",
+        "Un **apologue** argumente aussi, même s'il raconte une histoire : la fiction sert la thèse.",
+        "Ne résume pas un texte d'idées : montre **comment** il argumente (ordre des idées, procédés, ton).",
+        "Les textes du XVIe siècle sont souvent lus en **orthographe modernisée** : cite toujours l'édition de ta classe."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Quelle différence fais-tu entre convaincre et persuader ?", "answer": "**Convaincre**, c'est obtenir l'adhésion par la raison : arguments logiques, exemples, raisonnement. **Persuader**, c'est obtenir l'adhésion en touchant la sensibilité : émotions, images frappantes, appel à l'indignation ou à la pitié. Les grands textes combinent souvent les deux." },
+        { "question": "Pourquoi les auteurs des Lumières utilisent-ils souvent la fiction (contes, lettres d'étrangers) ?", "answer": "La fiction rend les idées **plaisantes** et accessibles (« instruire et plaire »), permet de **contourner la censure** en déguisant la critique, et le **regard naïf d'un étranger** (Persans, Péruvienne) fait apparaître l'absurdité de coutumes que les Français ne voyaient plus." },
+        { "question": "Cite une œuvre pour chacun des trois siècles et son genre.", "answer": "XVIe : Montaigne, Essais (essai) ou La Boétie, Discours de la servitude volontaire (discours). XVIIe : La Fontaine, Fables (apologue) ou Fontenelle, Entretiens sur la pluralité des mondes (dialogue). XVIIIe : Voltaire, Candide (conte philosophique) ou Graffigny, Lettres d'une Péruvienne (roman épistolaire)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel mouvement correspond au XVIe siècle ?", "choix": ["Les Lumières", "L'humanisme", "Le romantisme", "Le classicisme"], "reponse": 1, "explication": "L'humanisme : Érasme, Rabelais, Montaigne, La Boétie." },
+    { "question": "Qui a dirigé l'Encyclopédie ?", "choix": ["Voltaire et Rousseau", "Montesquieu et Fontenelle", "Diderot et d'Alembert", "Pascal et Descartes"], "reponse": 2, "explication": "Diderot et d'Alembert, de 1751 à 1772." },
+    { "question": "Qu'est-ce qu'un apologue ?", "choix": ["Un court récit porteur d'une leçon", "Un poème lyrique", "Une lettre d'amour", "Un discours politique"], "reponse": 0, "explication": "Fable, conte philosophique, utopie : la fiction au service d'une idée." },
+    { "question": "Quelle œuvre utilise le regard d'étrangers pour critiquer la France en 1721 ?", "choix": ["Candide", "Les Caractères", "Les Essais", "Les Lettres persanes"], "reponse": 3, "explication": "Montesquieu, Lettres persanes (1721), modèle des Lettres d'une Péruvienne." },
+    { "question": "Faire appel aux émotions du lecteur, c'est…", "choix": ["Convaincre", "Persuader", "Concéder", "Réfuter"], "reponse": 1, "explication": "Persuader touche la sensibilité ; convaincre s'adresse à la raison." },
+    { "question": "Quel est le parcours associé à Fontenelle ?", "choix": ["Le goût de la science", "Écrire et combattre pour l'égalité", "Défendre et entretenir la liberté", "Un nouvel univers s'est offert à mes yeux"], "reponse": 0, "explication": "« Le goût de la science » pour les Entretiens sur la pluralité des mondes." }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "id": "francais/sarraute-pour-un-oui-ou-pour-un-non",
+  "titre": "Sarraute, Pour un oui ou pour un non — parcours « théâtre et dispute »",
+  "theme": "Le théâtre du XVIIe au XXIe siècle",
+  "resume": "Nathalie Sarraute, les tropismes et la sous-conversation, le déroulement de la pièce (1982), les personnages H.1 et H.2, une dispute née d'une intonation, le parcours « théâtre et dispute » et des pistes de dissertation.",
+  "dureeMin": 45,
+  "motsCles": ["Sarraute", "Pour un oui ou pour un non", "théâtre et dispute", "tropismes", "sous-conversation", "H.1", "H.2", "langage", "amitié", "théâtre contemporain"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Nathalie Sarraute** (1900-1999), romancière liée au **Nouveau Roman**, écrit aussi un théâtre de la parole. **Pour un oui ou pour un non** est diffusée à la radio en **1981**, publiée en **1982** (Gallimard) et créée sur scène en **1986**.",
+        "Deux amis de longue date, **H.1** et **H.2**, s'expliquent : H.2 s'est éloigné de H.1 parce que celui-ci lui a dit un jour « **C'est bien… ça** », avec une intonation qu'il a ressentie comme condescendante.",
+        "D'un rien naît une **dispute** de plus en plus profonde : elle révèle deux visions du monde opposées et la fragilité de l'amitié.",
+        "Sarraute met en scène les **tropismes** : ces mouvements intérieurs minuscules, presque imperceptibles, qui se cachent sous les paroles banales (la **sous-conversation**).",
+        "Parcours **« théâtre et dispute »** : le conflit verbal, moteur du théâtre, de la comédie classique au théâtre contemporain."
+      ] },
+      { "type": "partie", "title": "L'autrice et son œuvre", "subtitle": "Contexte" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1900", "event": "Naissance de Natalia Tcherniak en **Russie** (Ivanovo-Voznessensk) ; elle grandit entre la Russie et Paris." },
+        { "date": "1939", "event": "**Tropismes**, premier livre : de courts textes sur les mouvements intérieurs." },
+        { "date": "1956", "event": "**L'Ère du soupçon**, essais sur le roman : elle y parle de « sous-conversation » ; elle est associée au **Nouveau Roman**." },
+        { "date": "1964-1978", "event": "Pièces de théâtre, souvent écrites d'abord pour la radio : Le Silence, Le Mensonge, Isma, C'est beau, Elle est là." },
+        { "date": "1981-1982", "event": "**Pour un oui ou pour un non** : diffusion radiophonique (décembre 1981), puis publication chez Gallimard (1982)." },
+        { "date": "1983", "event": "**Enfance**, récit autobiographique." },
+        { "date": "1986", "event": "Première mise en scène de la pièce au théâtre ; elle devient sa pièce la plus jouée." },
+        { "date": "1999", "event": "Mort de Nathalie Sarraute à Paris." }
+      ] },
+      { "type": "definitions", "title": "Notions clés", "items": [
+        { "term": "Tropismes", "definition": "Mot emprunté à la biologie (mouvement d'une plante vers la lumière). Pour Sarraute, ce sont des mouvements intérieurs très rapides et à peine conscients (attirance, recul, blessure) qui précèdent et accompagnent nos paroles." },
+        { "term": "Sous-conversation", "definition": "Ce qui se joue sous les mots échangés : les sensations, les intentions, les menaces cachées. Le théâtre de Sarraute fait monter cette sous-conversation à la surface." },
+        { "term": "Nouveau Roman", "definition": "Mouvement des années 1950 (Robbe-Grillet, Butor, Sarraute) qui remet en cause le personnage, l'intrigue et le récit traditionnels." },
+        { "term": "Pour un oui ou pour un non", "definition": "Expression qui signifie « pour un rien », « sans raison sérieuse » : le titre résume l'apparente futilité de la dispute." }
+      ] },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Personnages et déroulement" },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "H.1", "definition": "Homme qui réussit, à l'aise dans le monde et les conventions ; il vient demander à son ami la raison de son éloignement." },
+        { "term": "H.2", "definition": "Homme plus solitaire, sensible, contemplatif, à l'écart de la réussite sociale ; il a été blessé par une intonation." },
+        { "term": "H.3 et F.", "definition": "Un couple de voisins appelé à jouer les arbitres ; incapables de comprendre la dispute, ils la trouvent absurde." }
+      ] },
+      { "type": "texte", "title": "Une pièce sans actes ni noms", "text": "La pièce est **courte**, sans division en actes ni en scènes. Les personnages n'ont **pas de nom** : H.1, H.2 (pour « homme »), H.3 et F. (« femme »). Il n'y a presque pas de décor ni d'action : tout se joue dans la **parole**. Sarraute ne cherche pas à peindre des caractères, mais à montrer ce qui se passe entre deux consciences.\n\nH.1 rend visite à H.2, qui l'évite depuis quelque temps. Après des dérobades, H.2 finit par avouer : un jour, alors qu'il lui parlait d'un de ses succès, H.1 a répondu « C'est bien… ça », avec un suspens et un accent sur « bien » qui sonnaient comme une **condescendance**. H.1 trouve ce reproche ridicule ; mais en discutant, les deux hommes font apparaître des rancœurs plus profondes : l'un vit dans le monde de la réussite et des valeurs reconnues, l'autre dans la contemplation, à la fenêtre, d'une vie « simple et tranquille » (il cite Verlaine).\n\nIls vont jusqu'à appeler des **voisins** pour juger, comme dans un tribunal, mais ceux-ci ne voient pas le problème. La dispute s'envenime et la fin reste ouverte : la pièce s'achève sur la question de la rupture, qui donne son sens au titre, sans que l'on sache vraiment si l'amitié survivra." },
+      { "type": "analyse", "title": "Répliques et procédés à connaître", "items": [
+        { "quote": "C'est bien… ça", "device": "Points de suspension, accent sur « bien », séparation de « ça »", "meaning": "Tout le drame tient dans une **intonation** : le compliment semble cacher un jugement de supériorité. Sarraute montre la violence possible des mots les plus banals." },
+        { "quote": "pour un oui ou pour un non", "device": "Expression figée, antithèse oui / non, titre", "meaning": "La rupture semble avoir lieu pour un rien, mais la pièce montre que ce « rien » contient une vérité profonde sur la relation." }
+      ] },
+      { "type": "liste", "title": "Les grands thèmes", "items": [
+        "Le **pouvoir des mots** : une intonation peut blesser durablement.",
+        "L'**amitié** et sa fragilité : ce qu'on ne dit pas finit par tout détruire.",
+        "Le **conflit de valeurs** : réussite sociale contre vie intérieure et contemplation.",
+        "Le **jugement** des autres : les voisins incapables de comprendre ; la dispute vue comme un procès.",
+        "Le **comique** : l'absurde apparent de la querelle, les malentendus, la gêne des voisins."
+      ] },
+      { "type": "partie", "title": "Le parcours : théâtre et dispute", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "tableau", "title": "Des disputes célèbres au théâtre", "columns": ["Œuvre", "La dispute"], "rows": [
+        ["Corneille, Le Cid (1637)", "La querelle entre Don Diègue et le Comte, qui déclenche la tragédie."],
+        ["Molière, Le Misanthrope (1666)", "Alceste et Philinte s'opposent sur la sincérité et la politesse dès la première scène."],
+        ["Molière, Les Femmes savantes (1672)", "Deux pédants, Trissotin et Vadius, passent des compliments aux insultes."],
+        ["Marivaux, La Dispute (1744)", "Qui, de l'homme ou de la femme, a été infidèle le premier ? Une expérience sur l'amour."],
+        ["Ionesco, La Cantatrice chauve (1950)", "Des dialogues absurdes qui dégénèrent en cris : le langage se défait."],
+        ["Yasmina Reza, Art (1994)", "Trois amis se déchirent à cause d'un tableau blanc : un objet futile révèle les rancœurs."]
+      ] },
+      { "type": "plan", "title": "Piste de dissertation : « La dispute dans Pour un oui ou pour un non est-elle vraiment futile ? »", "parts": [
+        { "title": "I. Une dispute en apparence dérisoire", "points": ["Un simple « C'est bien… ça » à l'origine de la brouille.", "L'incompréhension de H.1 et des voisins.", "Le comique de la situation et du titre."] },
+        { "title": "II. Une dispute qui révèle des fractures profondes", "points": ["Deux visions du monde : réussite contre contemplation.", "Les blessures accumulées dans l'amitié.", "La violence cachée sous le langage poli (tropismes)."] },
+        { "title": "III. Une dispute qui interroge le langage et le théâtre", "points": ["Le théâtre fait voir la sous-conversation.", "Les mots ne disent jamais tout : importance du ton.", "Une forme moderne de la dispute, sans action, toute en parole."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "L'œuvre est **protégée par le droit d'auteur** : cite des passages très courts, exactement tirés de ton édition.",
+        "Ne cherche pas de noms ni de biographies aux personnages : leur anonymat (H.1, H.2) est voulu.",
+        "Ne donne pas raison trop vite à H.1 : la pièce ne tranche pas, elle montre deux sensibilités.",
+        "Les **points de suspension** et les silences sont essentiels : analyse-les comme des procédés."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Qu'est-ce qu'un tropisme selon Nathalie Sarraute ?", "answer": "C'est un mouvement intérieur très rapide, presque inconscient (attirance, recul, sentiment d'être blessé ou menacé), qui se produit sous nos paroles et nos gestes. Sarraute emprunte le mot à la biologie, où il désigne par exemple le mouvement d'une plante vers la lumière." },
+        { "question": "Pourquoi H.2 s'est-il éloigné de H.1 ?", "answer": "Parce que H.1, apprenant un succès de H.2, lui a répondu « C'est bien… ça » avec une intonation qui a paru **condescendante** : le suspens et l'accent sur « bien » laissaient entendre que ce succès était modeste, voire méprisable." },
+        { "question": "Quel est le rôle des voisins H.3 et F. ?", "answer": "Appelés comme **arbitres**, ils représentent le regard extérieur et le sens commun : ils ne comprennent pas pourquoi on se dispute pour si peu, ce qui crée un effet comique et montre que la blessure de H.2 est invisible pour les autres." },
+        { "question": "Sujet : « Le théâtre est-il le lieu privilégié de la dispute ? » Propose un plan appuyé sur Sarraute et le parcours.", "answer": "I. Oui : le théâtre est fait de dialogues et de conflits ; la dispute crée l'action et le rythme (Le Cid, Le Misanthrope). II. La dispute y est aussi spectacle et source de comique (Les Femmes savantes, La Cantatrice chauve, Art). III. Chez Sarraute, elle devient un moyen d'exploration intérieure : la scène rend visible la sous-conversation, ce que le roman ne peut que décrire." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle phrase est à l'origine de la dispute ?", "choix": ["« Tu as menti »", "« C'est bien… ça »", "« Je ne te crois pas »", "« Oui ou non ? »"], "reponse": 1, "explication": "Une simple remarque, dont l'intonation a blessé H.2." },
+    { "question": "Comment s'appellent les deux personnages principaux ?", "choix": ["Pierre et Paul", "Alceste et Philinte", "H.1 et H.2", "Vladimir et Estragon"], "reponse": 2, "explication": "Ils n'ont pas de nom : H.1 et H.2." },
+    { "question": "Qu'est-ce que la « sous-conversation » ?", "choix": ["Ce qui se joue sous les mots échangés", "Une conversation à voix basse", "Un aparté", "Un monologue"], "reponse": 0, "explication": "Les mouvements intérieurs cachés sous le dialogue, que Sarraute rend visibles." },
+    { "question": "À quel mouvement littéraire Sarraute est-elle associée ?", "choix": ["Le surréalisme", "Le naturalisme", "Le théâtre de l'absurde", "Le Nouveau Roman"], "reponse": 3, "explication": "Le Nouveau Roman, avec Robbe-Grillet et Butor (L'Ère du soupçon, 1956)." },
+    { "question": "Pour quel média la pièce a-t-elle d'abord été écrite ?", "choix": ["La radio", "Le cinéma", "La télévision", "Le roman"], "reponse": 0, "explication": "Diffusée à la radio en 1981, publiée en 1982, jouée sur scène en 1986." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Les jeux du cœur et de la parole", "Mensonge et comédie", "Crise personnelle, crise familiale", "Théâtre et dispute"], "reponse": 3, "explication": "« Théâtre et dispute »." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Pour un oui ou pour un non (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Pour_un_oui_ou_pour_un_non" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

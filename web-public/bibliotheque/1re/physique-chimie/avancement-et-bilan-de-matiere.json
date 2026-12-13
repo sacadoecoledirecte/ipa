@@ -1,0 +1,127 @@
+{
+  "format": 1,
+  "id": "physique-chimie/avancement-et-bilan-de-matiere",
+  "titre": "Avancement d'une réaction et bilan de matière",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Tableau d'avancement, avancement maximal et réactif limitant, composition de l'état final, transformations totales et non totales, mélanges stœchiométriques, avec un programme Python.",
+  "dureeMin": 50,
+  "motsCles": ["avancement", "tableau d'avancement", "avancement maximal", "avancement final", "réactif limitant", "état final", "transformation totale", "transformation non totale", "mélange stœchiométrique", "bilan de matière"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'**avancement** x (en mol) mesure la progression de la réaction : pour a A + b B → c C + d D, quand l'avancement vaut x, a·x mol de A et b·x mol de B ont réagi, c·x mol de C et d·x mol de D se sont formées.",
+          "Le **tableau d'avancement** donne les quantités de matière de toutes les espèces à l'état initial, en cours de transformation et à l'état final.",
+          "Le **réactif limitant** est celui qui est entièrement consommé le premier ; il fixe l'**avancement maximal** xmax (la plus petite des valeurs nᵢ / νᵢ).",
+          "Transformation **totale** : l'avancement final xf est égal à xmax. Transformation **non totale** : xf < xmax, les réactifs coexistent avec les produits à l'état final.",
+          "Mélange **stœchiométrique** : les réactifs sont introduits dans les proportions de l'équation (n(A)/a = n(B)/b) ; ils sont tous épuisés en même temps si la transformation est totale."
+        ]
+      },
+      { "type": "partie", "title": "Décrire l'évolution d'un système", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Système chimique", "definition": "Ensemble des espèces chimiques étudiées, décrit par leur nature, leur état physique et leur quantité de matière." },
+          { "term": "État initial, état final", "definition": "Composition du système avant la transformation, et lorsque la transformation est terminée (plus aucune évolution)." },
+          { "term": "Avancement x", "definition": "Quantité de matière (en mol) qui permet d'exprimer toutes les quantités en cours de réaction. Il vaut 0 à l'état initial." },
+          { "term": "Avancement maximal xmax", "definition": "Valeur de l'avancement pour laquelle le réactif limitant est entièrement consommé." },
+          { "term": "Avancement final xf", "definition": "Valeur de l'avancement réellement atteinte à l'état final, déterminée à partir d'une mesure (quantité de produit formé, par exemple)." },
+          { "term": "Réactif en excès", "definition": "Réactif dont il reste une partie lorsque le réactif limitant est épuisé." },
+          { "term": "Nombres stœchiométriques", "definition": "Les coefficients a, b, c, d de l'équation de réaction. Ils indiquent les proportions dans lesquelles les espèces réagissent et se forment." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Le tableau d'avancement en formules",
+        "items": [
+          { "formula": "n(A) = n₀(A) − a × x", "legend": "Un réactif disparaît : sa quantité diminue de a × x (a : nombre stœchiométrique de A, n₀(A) : quantité initiale)." },
+          { "formula": "n(C) = n₀(C) + c × x", "legend": "Un produit se forme : sa quantité augmente de c × x (n₀(C) vaut souvent 0)." },
+          { "formula": "xmax = plus petite valeur parmi n₀(A)/a et n₀(B)/b", "legend": "Chaque réactif s'épuiserait pour x = n₀/ν ; le premier épuisé est le réactif limitant." },
+          { "formula": "n₀(A) / a = n₀(B) / b", "legend": "Condition d'un mélange stœchiométrique." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Établir un tableau d'avancement et trouver l'état final (transformation totale)",
+        "steps": [
+          "J'écris l'équation de la réaction ajustée.",
+          "Je calcule les quantités de matière initiales de chaque réactif (n = m/M, n = C × V, n = V/Vₘ…).",
+          "Je remplis la ligne « en cours » : n₀ − ν × x pour les réactifs, n₀ + ν × x pour les produits.",
+          "Pour chaque réactif, je résous n₀ − ν × x = 0 ; la plus petite solution est xmax et désigne le réactif limitant.",
+          "Je remplace x par xmax pour obtenir l'état final, et je vérifie qu'aucune quantité n'est négative."
+        ],
+        "example": "2 Al + 6 H⁺ → 2 Al³⁺ + 3 H₂, avec n₀(Al) = 0,10 mol et n₀(H⁺) = 0,24 mol. Si Al est limitant : 0,10 − 2x = 0 donne x = 0,050 mol. Si H⁺ est limitant : 0,24 − 6x = 0 donne x = 0,040 mol. La plus petite valeur l'emporte : xmax = 0,040 mol, H⁺ est le réactif limitant (voir le tableau ci-dessous)."
+      },
+      {
+        "type": "tableau",
+        "title": "Tableau d'avancement (présenté en colonnes) pour 2 Al + 6 H⁺ → 2 Al³⁺ + 3 H₂",
+        "columns": ["Espèce", "État initial (mol)", "En cours (mol)", "État final, x = 0,040 mol"],
+        "rows": [
+          ["Al", "0,10", "0,10 − 2x", "0,020 mol"],
+          ["H⁺", "0,24", "0,24 − 6x", "0 mol (limitant)"],
+          ["Al³⁺", "0", "2x", "0,080 mol"],
+          ["H₂", "0", "3x", "0,12 mol, soit 0,12 × 24,0 ≈ 2,9 L à 20 °C"]
+        ]
+      },
+      {
+        "type": "code",
+        "title": "Capacité numérique : état final d'une transformation totale",
+        "language": "python",
+        "code": "# Réaction : a A + b B -> c C + d D (transformation totale)\na, b, c, d = 2, 6, 2, 3        # nombres stœchiométriques\nnA, nB = 0.10, 0.24            # quantités initiales (mol)\n\nxmax = min(nA / a, nB / b)     # plus petite valeur qui annule un réactif\nprint(\"xmax =\", round(xmax, 4), \"mol\")\nprint(\"A restant :\", round(nA - a * xmax, 4), \"mol\")\nprint(\"B restant :\", round(nB - b * xmax, 4), \"mol\")\nprint(\"C formé :\", round(c * xmax, 4), \"mol\")\nprint(\"D formé :\", round(d * xmax, 4), \"mol\")",
+        "explanation": "La fonction min choisit le plus petit des avancements qui épuiseraient chaque réactif : c'est xmax. Le programme affiche xmax = 0.04 mol, puis 0.02 mol de A restant, 0.0 mol de B, 0.08 mol de C et 0.12 mol de D. La fonction round évite d'afficher des nombres comme 0.020000000000000004, dus aux calculs en virgule flottante."
+      },
+      { "type": "partie", "title": "Transformation totale ou non totale ?", "subtitle": "" },
+      {
+        "type": "methode",
+        "title": "Comparer l'avancement final à l'avancement maximal",
+        "steps": [
+          "Je calcule xmax grâce au réactif limitant.",
+          "J'utilise une mesure de l'état final (quantité d'un produit formé ou d'un réactif restant) pour calculer xf.",
+          "Si xf = xmax, la transformation est totale ; si xf < xmax, elle est non totale."
+        ],
+        "example": "Acide éthanoïque + éthanol → éthanoate d'éthyle + eau, avec 0,50 mol de chaque réactif (nombres stœchiométriques tous égaux à 1). xmax = 0,50 mol. À l'état final, on mesure 0,33 mol d'ester : xf = 0,33 mol < xmax. La transformation est non totale : il reste 0,17 mol d'acide et 0,17 mol d'alcool."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Le réactif limitant n'est pas forcément celui qui a la plus petite quantité initiale : il faut tenir compte des **nombres stœchiométriques** (comparer n₀/ν).",
+          "L'avancement s'exprime en **mol**, pas en g ni en L.",
+          "Une quantité de matière ne peut jamais être **négative** : si tu trouves une valeur négative, tu t'es trompé de xmax.",
+          "Dans « en cours », on multiplie x par le nombre stœchiométrique : pour 6 H⁺, c'est 0,24 − **6x**, pas 0,24 − x.",
+          "Ne confonds pas xmax (calculé) et xf (mesuré) : ils ne sont égaux que pour une transformation totale."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Combustion du propane : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O, avec 0,20 mol de propane et 0,80 mol de dioxygène. Déterminer le réactif limitant et la composition de l'état final (transformation totale).", "answer": "Propane : 0,20 − x = 0 donne x = 0,20 mol. Dioxygène : 0,80 − 5x = 0 donne x = 0,16 mol. xmax = 0,16 mol : O₂ est limitant. État final : C₃H₈ : 0,20 − 0,16 = 0,04 mol ; O₂ : 0 ; CO₂ : 3 × 0,16 = 0,48 mol ; H₂O : 4 × 0,16 = 0,64 mol." },
+          { "question": "Quelle quantité de dioxygène faudrait-il pour un mélange stœchiométrique avec 0,20 mol de propane ?", "answer": "Il faut n(O₂)/5 = n(C₃H₈)/1, donc n(O₂) = 5 × 0,20 = 1,0 mol." },
+          { "question": "On plonge 2,8 g de fer (M = 55,8 g·mol⁻¹) dans 50,0 mL d'une solution d'ions Cu²⁺ à 0,50 mol·L⁻¹. Réaction totale : Fe + Cu²⁺ → Fe²⁺ + Cu. Quelle masse de cuivre se dépose ? (M(Cu) = 63,5 g·mol⁻¹)", "answer": "n₀(Fe) = 2,8 / 55,8 ≈ 5,0 × 10⁻² mol ; n₀(Cu²⁺) = 0,50 × 0,0500 = 2,5 × 10⁻² mol. Nombres stœchiométriques égaux à 1 : xmax = 2,5 × 10⁻² mol, Cu²⁺ est limitant. n(Cu) = xmax = 2,5 × 10⁻² mol, soit m = 2,5 × 10⁻² × 63,5 ≈ 1,6 g. Il reste environ 2,5 × 10⁻² mol de fer." },
+          { "question": "Synthèse de l'ammoniac : N₂ + 3 H₂ → 2 NH₃, avec 1,0 mol de N₂ et 3,0 mol de H₂. À l'état final, on obtient 0,60 mol de NH₃. La transformation est-elle totale ?", "answer": "Mélange stœchiométrique : xmax = 1,0 mol (1,0/1 = 3,0/3). n(NH₃) = 2xf = 0,60 mol donc xf = 0,30 mol. xf < xmax : la transformation est non totale (il reste 0,70 mol de N₂ et 2,1 mol de H₂)." },
+          { "question": "Que faut-il modifier dans le programme Python de la fiche pour traiter la combustion du propane de l'exercice 1 ?", "answer": "Il suffit de changer les données : a, b, c, d = 1, 5, 3, 4 et nA, nB = 0.20, 0.80. Le programme affiche alors xmax = 0.16 mol, A restant 0.04 mol, B restant 0.0 mol, C formé 0.48 mol et D formé 0.64 mol." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Pour 2 Al + 6 H⁺ → 2 Al³⁺ + 3 H₂, la quantité d'ions H⁺ en cours de réaction s'écrit :", "choix": ["n₀(H⁺) − x", "n₀(H⁺) + 6x", "n₀(H⁺) − 6x", "6 n₀(H⁺) − x"], "reponse": 2, "explication": "Un réactif disparaît proportionnellement à son nombre stœchiométrique : n₀ − 6x." },
+    { "question": "Le réactif limitant est :", "choix": ["toujours celui de plus petite masse", "celui qui est entièrement consommé le premier", "toujours celui de plus petite quantité de matière", "le produit formé en plus grande quantité"], "reponse": 1, "explication": "C'est lui qui fixe xmax ; il faut comparer les n₀/ν, pas seulement les n₀." },
+    { "question": "Avec 0,30 mol de A et 0,40 mol de B pour A + 2 B → C, l'avancement maximal vaut :", "choix": ["0,20 mol", "0,30 mol", "0,40 mol", "0,15 mol"], "reponse": 0, "explication": "A : x = 0,30 ; B : x = 0,40/2 = 0,20. La plus petite valeur est xmax = 0,20 mol (B limitant)." },
+    { "question": "Une transformation est non totale lorsque :", "choix": ["xf = xmax", "xf > xmax", "xmax = 0", "xf < xmax"], "reponse": 3, "explication": "L'avancement final n'atteint pas l'avancement maximal : réactifs et produits coexistent." },
+    { "question": "Pour A + 3 B → 2 C, lequel de ces mélanges est stœchiométrique ?", "choix": ["1 mol de A et 1 mol de B", "2 mol de A et 6 mol de B", "3 mol de A et 1 mol de B", "2 mol de A et 3 mol de B"], "reponse": 1, "explication": "Il faut n(A)/1 = n(B)/3 : 2/1 = 6/3 = 2." },
+    { "question": "Quelle est l'unité de l'avancement ?", "choix": ["g", "L", "mol", "mol·L⁻¹"], "reponse": 2, "explication": "L'avancement est une quantité de matière, en mol." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Avancement de réaction (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Avancement_de_r%C3%A9action" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

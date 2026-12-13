@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-present-et-futur",
+  "titre": "Grammaire : présent simple, présent be+ing et expression du futur",
+  "theme": "Grammaire",
+  "resume": "Choisir entre présent simple et présent be+ing, connaître les verbes d'état, exprimer le futur (will, be going to, présent be+ing, présent simple, be about to, futur antérieur) : règles, exemples, pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["présent simple", "présent be+ing", "present continuous", "verbes d'état", "stative verbs", "futur", "will", "be going to", "be about to", "futur antérieur", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Présent simple** : ce qui est habituel, général ou permanent (She works in Seattle). **Présent be+ing** : ce qui est en cours ou temporaire (She is working from home this week).",
+          "Les **verbes d'état** (like, know, want, believe, belong…) ne se mettent normalement pas à la forme be+ing.",
+          "Il n'y a pas un seul « futur » en anglais : **will** (prédiction, décision immédiate), **be going to** (intention, indice présent), **présent be+ing** (rendez-vous organisé), **présent simple** (horaire officiel).",
+          "Après **when, as soon as, until, before, after, if** (sens futur), on emploie le **présent**, pas will : When I get home, I'll call you."
+        ]
+      },
+      { "type": "partie", "title": "Les deux présents", "subtitle": "Forme et emplois" },
+      {
+        "type": "tableau",
+        "title": "Formes",
+        "columns": ["", "Présent simple", "Présent be+ing"],
+        "rows": [
+          ["Affirmation", "I / you / we / they play ; he / she / it plays", "I am playing ; he is playing ; they are playing"],
+          ["Négation", "I do not (don't) play ; she does not (doesn't) play", "I am not playing ; she isn't playing"],
+          ["Question", "Do you play? Does she play?", "Are you playing? Is she playing?"],
+          ["Orthographe", "-es après s, sh, ch, x, o (watches, goes) ; consonne + y → -ies (studies)", "make → making ; run → running ; lie → lying"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Présent simple ou présent be+ing ?",
+        "text": "Le **présent simple** présente un fait comme **habituel, général ou permanent** : habitudes (often, usually, every day), vérités générales, goûts, descriptions. Le **présent be+ing** présente une action **en cours** au moment où l'on parle (now, at the moment), une situation **temporaire**, une **évolution** en cours, ou un agacement avec always.",
+        "example": "Canada welcomes many immigrants every year. (fait général)\nLook! The students are protesting outside. (en cours)\nI'm living with my aunt until I find a flat. (temporaire)\nSea levels are rising. (évolution)\nHe is always interrupting me! (agacement)"
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Les verbes d'état",
+        "text": "Les verbes qui expriment un **état**, une **opinion**, un **sentiment**, une **possession** ou une **perception involontaire** ne prennent normalement pas be+ing : like, love, hate, prefer, want, need, know, understand, believe, mean, remember, seem, belong, own, contain. Certains changent de sens : ils peuvent prendre be+ing quand ils expriment une action.",
+        "example": "I think it's unfair. (opinion) / I'm thinking about my future. (réfléchir)\nShe has two brothers. (possession) / She's having lunch. (action)\nI see what you mean. (comprendre) / I'm seeing the doctor tomorrow. (rendez-vous)\nThis soup tastes good. (état) / He's tasting the soup. (action)"
+      },
+      { "type": "partie", "title": "Exprimer le futur", "subtitle": "Choisir la bonne forme" },
+      {
+        "type": "tableau",
+        "title": "Les formes du futur",
+        "columns": ["Forme", "Valeur", "Exemple"],
+        "rows": [
+          ["will + base verbale", "Prédiction, opinion sur l'avenir ; décision prise sur le moment ; promesse, offre", "Robots will replace many jobs. / Wait, I'll help you!"],
+          ["be going to + base verbale", "Intention déjà décidée ; prédiction fondée sur un indice présent", "I'm going to apply to a university in Canada. / Look at those clouds: it's going to rain."],
+          ["présent be+ing", "Projet organisé, rendez-vous fixé", "We're flying to Vancouver on Friday."],
+          ["présent simple", "Horaire, programme officiel", "The conference starts at 9 a.m. tomorrow."],
+          ["be about to + base verbale", "Futur immédiat : être sur le point de", "Hurry up, the train is about to leave!"],
+          ["will be + V-ing", "Action en cours à un moment du futur", "This time next year, I'll be studying in Dublin."],
+          ["will have + participe passé", "Action achevée avant un moment du futur (futur antérieur)", "By 2045, Scotland will have reached net zero, if all goes to plan."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Pas de will après when, as soon as, until…",
+        "text": "Dans une subordonnée de temps (when, as soon as, until, before, after, once) ou de condition (if, unless) qui renvoie au futur, on met le **présent simple** (ou le present perfect pour une action achevée), et will reste dans la principale.",
+        "example": "When she arrives, I'll tell her. (et non *When she will arrive*)\nI'll wait until you have finished.\nIf it rains, we'll stay inside."
+      },
+      {
+        "type": "methode",
+        "title": "Choisir la forme du futur",
+        "steps": [
+          "Est-ce un horaire officiel ? → présent simple.",
+          "Est-ce un rendez-vous ou un projet déjà organisé (billets, date fixée) ? → présent be+ing.",
+          "Est-ce une intention déjà prise, ou une prédiction fondée sur ce que je vois ? → be going to.",
+          "Est-ce une décision prise à l'instant, une promesse, une prédiction ou une opinion ? → will.",
+          "Est-ce imminent ? → be about to. Est-ce achevé avant un moment futur ? → will have + participe passé."
+        ],
+        "example": "« Je vais étudier l'histoire l'an prochain, j'ai déjà été accepté. » → intention décidée : I'm going to study history next year. « Tu as l'air fatigué, je vais faire la vaisselle. » → décision sur le moment : I'll do the washing-up."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "N'oublie pas le **-s** de la 3e personne : she want**s**, it seem**s**, everybody know**s**.",
+          "À la forme négative et interrogative, le -s passe sur **does** : she doesn't work (pas *doesn't works*).",
+          "*I am knowing*, *I am wanting* sont faux : **I know**, **I want**.",
+          "Le français « je vais » + infinitif ne se traduit pas toujours par going to : « je vais t'aider » (décision immédiate) = I'll help you.",
+          "**Will** ne s'emploie pas après when ou if à sens futur : *if it will rain* est faux."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Présent simple ou be+ing ? a) Water (boil) at 100°C. b) Be quiet, the baby (sleep). c) My brother (stay) with us this month. d) I (not / understand) this text.", "answer": "a) boils (vérité générale) ; b) is sleeping (en cours) ; c) is staying (temporaire) ; d) don't understand (verbe d'état)." },
+          { "question": "Choisis la bonne forme du futur : a) Look at that car! It (crash). b) The museum (open) at 10 tomorrow. c) I've decided: I (learn) Spanish. d) « The phone is ringing. » « I (answer) it. »", "answer": "a) is going to crash (indice présent) ; b) opens (horaire) ; c) am going to learn (intention décidée) ; d) I'll answer (décision immédiate)." },
+          { "question": "Corrige : « When I will be eighteen, I am going to vote for the first time and I am wanting to choose carefully. »", "answer": "When I am eighteen, I am going to vote (ou I will vote) for the first time and I want to choose carefully. (présent après when ; want est un verbe d'état.)" },
+          { "question": "Traduis : « D'ici 2030, la ville aura construit dix nouveaux parcs. Cette année, elle en construit deux. »", "answer": "By 2030, the city will have built ten new parks. This year, it is building two (of them). (Futur antérieur : will have + participe passé ; action en cours cette année : présent be+ing.)" },
+          { "question": "Explique la différence : « I think you're right » / « I'm thinking of moving to Canada ».", "answer": "I think = je pense, j'estime (opinion : verbe d'état, présent simple). I'm thinking of = je réfléchis à, j'envisage de (activité en cours : be+ing possible)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « She … in a hospital. She's a nurse. »", "choix": ["is working", "work", "works", "working"], "reponse": 2, "explication": "Fait permanent (sa profession) : présent simple avec -s à la 3e personne." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["I am knowing the answer.", "I know the answer.", "I knowing the answer.", "I does know the answer."], "reponse": 1, "explication": "Know est un verbe d'état : pas de be+ing." },
+    { "question": "« Le train part à 7 h demain. » se traduit par :", "choix": ["The train leaves at 7 tomorrow.", "The train will leaving at 7 tomorrow.", "The train is about to leave at 7 tomorrow.", "The train leave at 7 tomorrow."], "reponse": 0, "explication": "Horaire officiel : présent simple." },
+    { "question": "Complète : « I'll call you as soon as I … home. »", "choix": ["will get", "am going to get", "got", "get"], "reponse": 3, "explication": "Après as soon as à sens futur, on met le présent." },
+    { "question": "Quelle forme exprime une action achevée avant un moment du futur ?", "choix": ["will have + participe passé", "be about to", "will be + V-ing", "présent be+ing"], "reponse": 0, "explication": "By then, I will have finished = j'aurai fini." },
+    { "question": "« Regarde ce ciel ! Il va pleuvoir. »", "choix": ["It rains.", "It will raining.", "It's going to rain.", "It's raining tomorrow."], "reponse": 2, "explication": "Prédiction fondée sur un indice présent : be going to." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : stative verbs", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/stative-verbs" },
+    { "titre": "British Council LearnEnglish : future forms (will, be going to, present continuous)", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

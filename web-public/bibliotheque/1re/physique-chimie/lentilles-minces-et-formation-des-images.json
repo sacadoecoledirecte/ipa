@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "id": "physique-chimie/lentilles-minces-et-formation-des-images",
+  "titre": "Lentille mince convergente : relation de conjugaison et grandissement",
+  "theme": "Ondes et signaux",
+  "resume": "Construction de l'image d'un objet par une lentille mince convergente, relation de conjugaison et grandissement en grandeurs algébriques, image réelle ou virtuelle, droite ou renversée, mise au point (appareil photo, œil).",
+  "dureeMin": 50,
+  "motsCles": ["lentille convergente", "relation de conjugaison", "grandissement", "distance focale", "vergence", "image réelle", "image virtuelle", "foyer", "mise au point", "loupe"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une lentille mince convergente est caractérisée par son **centre optique O**, ses **foyers** F (objet) et F' (image), et sa **distance focale f' = OF'** (positive).",
+          "Avec un axe orienté dans le sens de la lumière, la **relation de conjugaison** s'écrit : **1/OA' − 1/OA = 1/f'** (grandeurs algébriques).",
+          "Le **grandissement** vaut **γ = A'B' / AB = OA' / OA**. Si |γ| > 1, l'image est plus grande que l'objet.",
+          "OA' > 0 : image **réelle** (observable sur un écran) ; OA' < 0 : image **virtuelle** (vue à travers la lentille). γ < 0 : image **renversée** ; γ > 0 : image **droite**.",
+          "Faire la **mise au point**, c'est obtenir une image nette sur l'écran ou le capteur : on modifie soit la distance lentille-capteur, soit la distance focale de la lentille."
+        ]
+      },
+      { "type": "partie", "title": "Construire une image", "subtitle": "Rappels de 2de" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Axe optique", "definition": "Droite perpendiculaire à la lentille passant par son centre optique O. On l'oriente dans le sens de propagation de la lumière (en général de gauche à droite)." },
+          { "term": "Foyer image F'", "definition": "Point de l'axe où convergent les rayons arrivant parallèles à l'axe. Le foyer objet F est symétrique de F' par rapport à O." },
+          { "term": "Distance focale f'", "definition": "f' = OF', en m ; elle est positive pour une lentille convergente." },
+          { "term": "Vergence C", "definition": "C = 1/f', en dioptries (δ), avec f' en mètres. Une lentille de 10 cm de distance focale a une vergence de 10 δ." },
+          { "term": "Grandeur algébrique", "definition": "Distance munie d'un signe selon l'orientation de l'axe : pour un objet réel placé avant la lentille, OA est négatif. Vers le haut, AB et A'B' sont positifs." }
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Les trois rayons de construction",
+        "items": [
+          "Un rayon qui passe par le **centre optique O** n'est pas dévié.",
+          "Un rayon qui arrive **parallèle à l'axe optique** ressort en passant par le **foyer image F'**.",
+          "Un rayon qui passe par le **foyer objet F** ressort **parallèle à l'axe optique**.",
+          "L'image B' du point B est à l'intersection des rayons émergents (ou de leurs prolongements, en pointillés, si l'image est virtuelle). A' est sur l'axe, à la verticale de B'."
+        ]
+      },
+      { "type": "partie", "title": "Les relations de conjugaison et de grandissement", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Formules (fournies au contrôle, mais à savoir utiliser)",
+        "items": [
+          { "formula": "1/OA' − 1/OA = 1/f'", "legend": "Relation de conjugaison : OA (position de l'objet) et OA' (position de l'image) algébriques, dans la même unité que f'." },
+          { "formula": "γ = A'B' / AB = OA' / OA", "legend": "Grandissement (sans unité). Il se démontre avec le théorème de Thalès dans les triangles OAB et OA'B' (le rayon passant par O n'est pas dévié)." },
+          { "formula": "C = 1 / f'", "legend": "Vergence en dioptries (δ) si f' est en mètres." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer la position et la taille d'une image",
+        "steps": [
+          "Je fais un schéma avec l'axe orienté dans le sens de la lumière et j'écris les valeurs algébriques (objet réel : OA < 0).",
+          "J'isole 1/OA' = 1/f' + 1/OA, je calcule, puis je prends l'inverse.",
+          "Je calcule γ = OA' / OA, puis A'B' = γ × AB.",
+          "Je conclus : réelle ou virtuelle (signe de OA'), droite ou renversée (signe de γ), agrandie ou réduite (|γ|).",
+          "Je vérifie par une construction graphique à l'échelle."
+        ],
+        "example": "Lentille de distance focale f' = 10 cm ; objet AB = 2,0 cm placé 30 cm avant la lentille : OA = −30 cm. 1/OA' = 1/10 + 1/(−30) = 3/30 − 1/30 = 2/30, donc OA' = 15 cm. γ = 15 / (−30) = −0,50 et A'B' = −0,50 × 2,0 = −1,0 cm. L'image est réelle (15 cm après la lentille), renversée et deux fois plus petite que l'objet."
+      },
+      {
+        "type": "tableau",
+        "title": "Nature de l'image d'un objet réel selon sa position",
+        "columns": ["Position de l'objet", "Image", "Exemple d'usage"],
+        "rows": [
+          ["Très loin (à « l'infini »)", "réelle, dans le plan focal image (OA' ≈ f'), très petite", "appareil photo visant un paysage"],
+          ["Au-delà de 2f' avant la lentille", "réelle, renversée, plus petite", "appareil photo, œil"],
+          ["À 2f' avant la lentille", "réelle, renversée, même taille (γ = −1)", ""],
+          ["Entre 2f' et f' avant la lentille", "réelle, renversée, agrandie", "vidéoprojecteur"],
+          ["Entre le foyer F et la lentille", "virtuelle, droite, agrandie", "loupe"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "La loupe",
+        "statement": "On observe un timbre placé 3,0 cm avant une loupe de distance focale f' = 5,0 cm. Caractériser l'image.",
+        "solution": "OA = −3,0 cm. 1/OA' = 1/5,0 + 1/(−3,0) = (3 − 5) / 15 = −2/15, donc OA' = −7,5 cm. γ = (−7,5) / (−3,0) = +2,5. L'image est virtuelle (située avant la lentille, du même côté que l'objet), droite et 2,5 fois plus grande. On ne peut pas la recueillir sur un écran : on la voit en regardant à travers la loupe."
+      },
+      { "type": "partie", "title": "Mise au point", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Appareil photo et œil",
+        "text": "Dans un **appareil photo**, la distance focale de l'objectif est fixe (pour un objectif simple) : pour photographier des objets à différentes distances, on déplace l'objectif par rapport au capteur. Avec f' = 50 mm, l'image d'un objet très lointain se forme à 50 mm de la lentille ; pour un objet situé à 2,0 m (OA = −2 000 mm), 1/OA' = 1/50 − 1/2 000 = 39/2 000, donc OA' ≈ 51,3 mm : il faut avancer l'objectif d'environ 1,3 mm.\n\nDans l'**œil** (modèle de l'œil réduit), la distance entre le cristallin et la rétine est fixe, environ 17 mm. C'est le cristallin qui se bombe pour diminuer sa distance focale : c'est l'**accommodation**. Pour voir net un objet à 25 cm, il faut f' ≈ 15,9 mm au lieu de 17 mm pour un objet lointain. Les lentilles « liquides » à focale variable des smartphones et de certaines caméras utilisent le même principe."
+      },
+      {
+        "type": "methode",
+        "title": "Estimer la distance focale d'une lentille",
+        "steps": [
+          "Je forme sur un écran l'image nette d'un objet très éloigné (fenêtre, paysage) : l'image se forme pratiquement dans le plan focal, donc OA' ≈ f'.",
+          "Ou bien je mesure OA et OA' pour plusieurs positions de l'objet sur un banc d'optique.",
+          "Je trace 1/OA' en fonction de 1/OA : j'obtiens une droite de coefficient directeur 1, dont l'ordonnée à l'origine vaut 1/f' (c'est un test de la relation de conjugaison).",
+          "J'en déduis f'."
+        ],
+        "example": "Sur un banc d'optique, avec OA = −15,0 cm, on obtient une image nette pour OA' = 30,0 cm. 1/f' = 1/30,0 − 1/(−15,0) = 1/30 + 2/30 = 3/30, donc f' = 10,0 cm, soit une vergence de 10 δ."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "N'oublie pas le **signe moins** de OA pour un objet réel : c'est l'erreur la plus fréquente.",
+          "La relation contient **1/OA' − 1/OA** : on calcule les inverses, puis on reprend l'inverse du résultat à la fin.",
+          "Toutes les distances dans la **même unité** ; pour la vergence, f' doit être en **mètres**.",
+          "Une image virtuelle **existe** (on la voit à la loupe), mais on ne peut pas la projeter sur un écran.",
+          "γ négatif ne veut pas dire « plus petit » : il veut dire **renversé**. La taille se lit sur |γ|."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un objet est placé 20 cm avant une lentille de distance focale 10 cm. Où se forme l'image et quel est le grandissement ?", "answer": "OA = −20 cm. 1/OA' = 1/10 − 1/20 = 1/20, donc OA' = 20 cm. γ = 20 / (−20) = −1 : image réelle, renversée, de même taille que l'objet." },
+          { "question": "Quelle est la vergence d'une lentille de distance focale 25 cm ? Quelle est la distance focale d'une lentille de 4 δ ?", "answer": "C = 1 / 0,25 = 4,0 δ. Réciproquement, une lentille de 4 δ a une distance focale f' = 1/4 = 0,25 m = 25 cm." },
+          { "question": "Un objet de 1,0 cm est placé 15 cm avant une lentille de distance focale 10 cm. Caractériser l'image.", "answer": "OA = −15 cm. 1/OA' = 1/10 − 1/15 = 1/30, donc OA' = 30 cm. γ = 30 / (−15) = −2,0 et A'B' = −2,0 cm. Image réelle, renversée, deux fois plus grande (situation d'un projecteur)." },
+          { "question": "On regarde un objet placé 12 cm avant une loupe de distance focale 20 cm. Calculer OA' et γ. Conclure.", "answer": "OA = −12 cm. 1/OA' = 1/20 − 1/12 = (3 − 5)/60 = −2/60, donc OA' = −30 cm. γ = (−30) / (−12) = +2,5. Image virtuelle, droite, 2,5 fois plus grande : l'objet est entre le foyer et la lentille, la lentille joue le rôle de loupe." },
+          { "question": "Un objectif d'appareil photo de distance focale 50 mm est réglé sur l'infini. De combien faut-il l'éloigner du capteur pour photographier nettement un objet situé à 2,0 m ?", "answer": "Réglé sur l'infini : OA' = 50 mm. Pour OA = −2 000 mm : 1/OA' = 1/50 − 1/2 000 = 39/2 000, donc OA' ≈ 51,3 mm. Il faut éloigner l'objectif du capteur d'environ 1,3 mm." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "La relation de conjugaison d'une lentille mince s'écrit :", "choix": ["1/OA + 1/OA' = 1/f'", "1/OA' − 1/OA = 1/f'", "OA' − OA = f'", "OA × OA' = f'"], "reponse": 1, "explication": "Avec des grandeurs algébriques et l'axe orienté dans le sens de la lumière." },
+    { "question": "Pour un objet réel placé avant la lentille, OA est :", "choix": ["négatif", "positif", "nul", "égal à f'"], "reponse": 0, "explication": "L'objet est du côté opposé au sens de l'axe par rapport à O." },
+    { "question": "Un grandissement γ = −3 signifie que l'image est :", "choix": ["droite et 3 fois plus petite", "virtuelle", "renversée et 3 fois plus grande", "renversée et 3 fois plus petite"], "reponse": 2, "explication": "γ < 0 : renversée ; |γ| = 3 : 3 fois plus grande." },
+    { "question": "Une loupe donne d'un objet placé entre le foyer et la lentille une image :", "choix": ["réelle et renversée", "réelle et droite", "virtuelle et renversée", "virtuelle, droite et agrandie"], "reponse": 3, "explication": "Exemple : OA = −3,0 cm, f' = 5,0 cm donne OA' = −7,5 cm et γ = +2,5." },
+    { "question": "Une lentille de distance focale 50 cm a une vergence de :", "choix": ["50 δ", "0,5 δ", "2,0 δ", "5,0 δ"], "reponse": 2, "explication": "C = 1/f' = 1/0,50 m = 2,0 δ." },
+    { "question": "Dans l'œil, la mise au point sur un objet proche se fait :", "choix": ["en déplaçant la rétine", "en modifiant la distance focale du cristallin", "en fermant la pupille", "elle est impossible"], "reponse": 1, "explication": "C'est l'accommodation : le cristallin se bombe et sa distance focale diminue." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Lentille optique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Lentille_optique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

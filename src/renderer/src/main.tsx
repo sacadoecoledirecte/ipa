@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client'
 import App from './App'
+import { PORTAL_PATH, portalEnabled } from './portal/site'
 import './styles.css'
 import './features.css'
 import './mobile.css'
@@ -24,6 +25,18 @@ async function boot(): Promise<void> {
     createRoot(document.getElementById('root')!).render(<InstallPage />)
     return
   }
+  // Site : le portail de révision (accueil, fiches, séances), sans connexion ni démarrage du cœur.
+  // L'appli EcoleDirecte / Pronote est à /ecole (et aux adresses de ses pages : /devoirs, /notes…).
+  if (portalEnabled() && PORTAL_PATH.test(location.pathname) && location.hash !== '#mini') {
+    const { Portal } = await import('./portal/Portal')
+    // Applis mobiles : les marges du téléphone (encoche, barre du bas) comme dans l'appli.
+    const cap = (window as { Capacitor?: { isNativePlatform?: () => boolean; getPlatform?: () => string } }).Capacitor
+    const native = !!cap?.isNativePlatform?.()
+    document.documentElement.dataset.platform = !__WEB__ ? 'desktop' : native ? (cap?.getPlatform?.() ?? 'android') : 'web'
+    createRoot(document.getElementById('root')!).render(<Portal />)
+    if (__WEB__ && !native) registerSiteWorker()
+    return
+  }
   if (!window.ed) {
     if (__WEB__) {
       // Site web et appli mobile : le cœur de Sacado tourne directement dans la page.
@@ -43,7 +56,12 @@ async function boot(): Promise<void> {
 
 /** Hors-ligne et notifications pour le site installé (pas dans l'appli Android, ni en développement). */
 function registerServiceWorker(): void {
-  if (!import.meta.env.PROD || window.ed.platform !== 'web' || !('serviceWorker' in navigator) || !window.isSecureContext) return
+  if (window.ed.platform !== 'web') return
+  registerSiteWorker()
+}
+
+function registerSiteWorker(): void {
+  if (!import.meta.env.PROD || !('serviceWorker' in navigator) || !window.isSecureContext) return
   void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`, { scope: import.meta.env.BASE_URL }).catch(() => undefined)
 }
 

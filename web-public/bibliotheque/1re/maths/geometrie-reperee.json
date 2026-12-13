@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "id": "maths/geometrie-reperee",
+  "titre": "Géométrie repérée : vecteur normal, projeté orthogonal, équation de cercle",
+  "theme": "Géométrie",
+  "resume": "Dans un repère orthonormé : vecteur normal et équation cartésienne d'une droite, droites perpendiculaires, coordonnées du projeté orthogonal d'un point sur une droite, équation d'un cercle (écrire, reconnaître, centre et rayon) et étude de configurations.",
+  "dureeMin": 45,
+  "motsCles": ["géométrie repérée", "vecteur normal", "équation cartésienne", "droites perpendiculaires", "projeté orthogonal", "équation de cercle", "centre et rayon", "cercle de diamètre", "tangente à un cercle", "repère orthonormé"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "encadre", "label": "Cadre", "text": "Dans toute la fiche, le plan est muni d'un repère orthonormé. Les vecteurs sont notés avec une flèche après leur nom (n→, AB→) ; sur ta copie, écris la flèche au-dessus." },
+      { "type": "retenir", "title": "", "items": [
+        "Un **vecteur normal** à une droite d est un vecteur non nul orthogonal à un vecteur directeur de d.",
+        "La droite d'équation **ax + by + c = 0** admet **n→(a ; b)** comme vecteur normal (et u→(−b ; a) comme vecteur directeur).",
+        "Droite passant par A(xA ; yA) de vecteur normal n→(a ; b) : M(x ; y) est sur la droite ⇔ AM→ · n→ = 0 ⇔ **a(x − xA) + b(y − yA) = 0**.",
+        "Le **projeté orthogonal** H d'un point A sur une droite d est le point de d tel que (AH) soit perpendiculaire à d ; AH est la distance de A à d.",
+        "Le cercle de centre Ω(a ; b) et de rayon r a pour équation **(x − a)² + (y − b)² = r²**.",
+        "Pour reconnaître un cercle dans x² + y² + … = 0, on **complète les carrés** en x et en y."
+      ] },
+      { "type": "partie", "title": "Vecteur normal et équation de droite", "subtitle": "L'orthogonalité en coordonnées" },
+      { "type": "propriete", "label": "Propriété", "title": "Vecteur normal et équation cartésienne", "text": "La droite d'équation ax + by + c = 0 (a et b non tous deux nuls) a pour vecteur directeur u→(−b ; a) et pour vecteur normal n→(a ; b), car u→ · n→ = −ba + ab = 0. Réciproquement, une droite de vecteur normal n→(a ; b) a une équation de la forme ax + by + c = 0 : si elle passe par A, M(x ; y) lui appartient si et seulement si AM→ · n→ = 0, soit a(x − xA) + b(y − yA) = 0.", "example": "La droite 3x − 2y + 5 = 0 a pour vecteur normal n→(3 ; −2) et pour vecteur directeur u→(2 ; 3)." },
+      { "type": "methode", "title": "Équation d'une droite connaissant un point et un vecteur normal", "steps": [
+        "Prendre un point M(x ; y) quelconque et écrire AM→(x − xA ; y − yA).",
+        "Écrire la condition AM→ · n→ = 0 avec les coordonnées : a(x − xA) + b(y − yA) = 0.",
+        "Développer pour obtenir ax + by + c = 0.",
+        "Vérifier que les coordonnées de A satisfont l'équation."
+      ], "example": "A(2 ; −1) et n→(3 ; 4) : 3(x − 2) + 4(y + 1) = 0, soit 3x + 4y − 2 = 0. Vérification : 3 × 2 + 4 × (−1) − 2 = 0." },
+      { "type": "liste", "title": "Applications courantes", "items": [
+        "Deux droites ax + by + c = 0 et a'x + b'y + c' = 0 sont **perpendiculaires** si et seulement si leurs vecteurs normaux sont orthogonaux : aa' + bb' = 0.",
+        "**Hauteur** d'un triangle ABC issue de C : c'est la droite passant par C de vecteur normal AB→.",
+        "**Médiatrice** de [AB] : droite passant par le milieu I de [AB] de vecteur normal AB→.",
+        "**Tangente à un cercle** de centre Ω en un point T du cercle : droite passant par T de vecteur normal ΩT→ (elle est perpendiculaire au rayon)."
+      ] },
+      { "type": "exemple", "title": "Hauteur d'un triangle", "statement": "A(1 ; 1), B(5 ; 3) et C(2 ; 6). Déterminer une équation de la hauteur issue de C dans le triangle ABC.", "solution": "La hauteur passe par C et est perpendiculaire à (AB) : AB→(4 ; 2) en est un vecteur normal. M(x ; y) est sur la hauteur ⇔ CM→ · AB→ = 0 ⇔ 4(x − 2) + 2(y − 6) = 0 ⇔ 4x + 2y − 20 = 0 ⇔ 2x + y − 10 = 0. Vérification avec C : 4 + 6 − 10 = 0." },
+      { "type": "partie", "title": "Projeté orthogonal d'un point sur une droite", "subtitle": "Et distance d'un point à une droite" },
+      { "type": "methode", "title": "Calculer les coordonnées du projeté orthogonal", "steps": [
+        "Lire un vecteur normal n→(a ; b) de la droite d : ax + by + c = 0.",
+        "Le projeté H est sur la perpendiculaire à d passant par A, qui est dirigée par n→ : H a des coordonnées de la forme (xA + ta ; yA + tb) pour un réel t.",
+        "Écrire que H est sur d : on remplace dans l'équation de d et on trouve t.",
+        "En déduire les coordonnées de H, puis éventuellement la distance AH de A à d."
+      ], "example": "A(3 ; 0) et d : x − y + 1 = 0, de vecteur normal n→(1 ; −1). H(3 + t ; −t). H ∈ d ⇔ (3 + t) − (−t) + 1 = 0 ⇔ 2t + 4 = 0 ⇔ t = −2. Donc H(1 ; 2). Vérification : 1 − 2 + 1 = 0. Distance de A à d : AH = √((1 − 3)² + (2 − 0)²) = √8 = 2√2." },
+      { "type": "partie", "title": "Équation de cercle", "subtitle": "Écrire et reconnaître" },
+      { "type": "propriete", "label": "Propriété", "title": "Équation d'un cercle", "text": "Le cercle de centre Ω(a ; b) et de rayon r > 0 est l'ensemble des points M(x ; y) tels que ΩM = r, c'est-à-dire ΩM² = r² : (x − a)² + (y − b)² = r². Le cercle de diamètre [AB] est l'ensemble des points M tels que MA→ · MB→ = 0.", "example": "Cercle de centre Ω(1 ; −2) et de rayon 3 : (x − 1)² + (y + 2)² = 9. Le point P(1 ; 1) est sur ce cercle car 0² + 3² = 9." },
+      { "type": "methode", "title": "Reconnaître une équation de cercle", "steps": [
+        "Regrouper les termes en x et les termes en y.",
+        "Compléter les carrés : x² − 2ax = (x − a)² − a², et de même pour y.",
+        "Tout ramener sous la forme (x − a)² + (y − b)² = k.",
+        "Conclure : si k > 0, cercle de centre (a ; b) et de rayon √k ; si k = 0, un seul point (a ; b) ; si k < 0, ensemble vide."
+      ], "example": "x² + y² − 4x + 6y − 3 = 0 ⇔ (x − 2)² − 4 + (y + 3)² − 9 − 3 = 0 ⇔ (x − 2)² + (y + 3)² = 16 : cercle de centre (2 ; −3) et de rayon 4. En revanche x² + y² + 2x + 5 = 0 ⇔ (x + 1)² + y² = −4 : aucun point." },
+      { "type": "exemple", "title": "Cercle de diamètre [AB] et tangente", "statement": "A(1 ; 2) et B(5 ; 4). a) Déterminer une équation du cercle de diamètre [AB] à l'aide de MA→ · MB→ = 0, puis son centre et son rayon. b) Le cercle de centre Ω(1 ; 2) et de rayon √5 passe par T(2 ; 4) : donner une équation de sa tangente en T.", "solution": "a) MA→(1 − x ; 2 − y) et MB→(5 − x ; 4 − y) : (1 − x)(5 − x) + (2 − y)(4 − y) = 0 ⇔ x² − 6x + 5 + y² − 6y + 8 = 0 ⇔ (x − 3)² − 9 + (y − 3)² − 9 + 13 = 0 ⇔ (x − 3)² + (y − 3)² = 5. Centre (3 ; 3), milieu de [AB], et rayon √5 = AB/2 car AB = √(16 + 4) = 2√5. b) T est sur le cercle car (2 − 1)² + (4 − 2)² = 5. La tangente en T a pour vecteur normal ΩT→(1 ; 2) : 1(x − 2) + 2(y − 4) = 0, soit x + 2y − 10 = 0." },
+      { "type": "exemple", "title": "Étudier une configuration avec un repère", "statement": "ABCD est un carré, I est le milieu de [BC] et J celui de [CD]. Montrer que les droites (AI) et (BJ) sont perpendiculaires.", "solution": "On choisit le repère orthonormé (A ; B, D) : A(0 ; 0), B(1 ; 0), C(1 ; 1), D(0 ; 1). Alors I(1 ; 1/2) et J(1/2 ; 1). AI→(1 ; 1/2) et BJ→(−1/2 ; 1). AI→ · BJ→ = 1 × (−1/2) + (1/2) × 1 = 0 : les droites (AI) et (BJ) sont perpendiculaires." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Le vecteur normal de ax + by + c = 0 est (a ; b) ; le vecteur directeur est (−b ; a) : ne pas les confondre.",
+        "Dans (x − a)² + (y − b)² = r², le centre est (a ; b) : (x + 2)² correspond à a = −2.",
+        "Le membre de droite est r², pas r : (x − 1)² + y² = 9 a pour rayon 3.",
+        "Toutes ces formules supposent un repère orthonormé.",
+        "Après une complétion du carré, vérifier que le nombre à droite est positif avant de parler de rayon."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Déterminer une équation de la droite passant par A(−1 ; 4) et de vecteur normal n→(2 ; −5).", "answer": "2(x + 1) − 5(y − 4) = 0, soit 2x − 5y + 22 = 0. Vérification : −2 − 20 + 22 = 0." },
+        { "question": "Montrer que les droites d : x − 2y + 3 = 0 et d' : 2x + y − 4 = 0 sont perpendiculaires, puis trouver leur point d'intersection.", "answer": "Vecteurs normaux (1 ; −2) et (2 ; 1) : 1 × 2 + (−2) × 1 = 0, les droites sont perpendiculaires. D'après d, x = 2y − 3 ; dans d' : 2(2y − 3) + y − 4 = 0, soit 5y = 10, y = 2 et x = 1. Intersection : (1 ; 2)." },
+        { "question": "Calculer les coordonnées du projeté orthogonal H de B(4 ; 5) sur la droite d : x + y − 3 = 0, puis la distance de B à d.", "answer": "n→(1 ; 1), donc H(4 + t ; 5 + t). H ∈ d ⇔ 4 + t + 5 + t − 3 = 0 ⇔ t = −3. H(1 ; 2) (vérification : 1 + 2 − 3 = 0). BH = √(3² + 3²) = 3√2." },
+        { "question": "Montrer que x² + y² + 4x − 2y − 4 = 0 est l'équation d'un cercle dont on donnera le centre et le rayon. Le point A(0 ; 1 + √5) est-il sur ce cercle ?", "answer": "(x + 2)² − 4 + (y − 1)² − 1 − 4 = 0 ⇔ (x + 2)² + (y − 1)² = 9 : cercle de centre (−2 ; 1) et de rayon 3. Pour A : (0 + 2)² + (√5)² = 4 + 5 = 9, donc A est sur le cercle." },
+        { "question": "Déterminer les points d'intersection du cercle d'équation x² + y² = 25 avec la droite d'équation y = 3, puis avec la droite d'équation x = 6.", "answer": "Avec y = 3 : x² = 16, donc x = −4 ou x = 4 : points (−4 ; 3) et (4 ; 3). Avec x = 6 : y² = 25 − 36 = −11 < 0, aucun point (la droite est à distance 6 du centre, plus que le rayon 5)." },
+        { "question": "Pour aller plus loin : déterminer l'ensemble des points M(x ; y) équidistants de l'axe des abscisses et du point F(0 ; 1).", "answer": "La distance de M à l'axe des abscisses est |y| et MF² = x² + (y − 1)². M convient ⇔ x² + (y − 1)² = y² ⇔ x² − 2y + 1 = 0 ⇔ y = (x² + 1)/2. C'est une parabole." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Un vecteur normal à la droite 5x − 3y + 2 = 0 est :", "choix": ["(3 ; 5)", "(5 ; −3)", "(−3 ; 5)", "(5 ; 3)"], "reponse": 1, "explication": "Pour ax + by + c = 0, n→(a ; b) = (5 ; −3). (3 ; 5) est un vecteur directeur." },
+    { "question": "Une équation de la droite passant par A(1 ; 2) de vecteur normal (2 ; 1) est :", "choix": ["x + 2y − 5 = 0", "2x + y + 4 = 0", "2x + y − 4 = 0", "x − 2y + 3 = 0"], "reponse": 2, "explication": "2(x − 1) + 1(y − 2) = 0, soit 2x + y − 4 = 0." },
+    { "question": "Le cercle (x + 3)² + (y − 1)² = 16 a pour centre et rayon :", "choix": ["(3 ; −1) et 16", "(−3 ; 1) et 4", "(3 ; −1) et 4", "(−3 ; 1) et 16"], "reponse": 1, "explication": "x + 3 = x − (−3) : centre (−3 ; 1) ; r² = 16 donc r = 4." },
+    { "question": "Les droites 2x + 3y = 0 et 3x − 2y + 1 = 0 sont :", "choix": ["parallèles", "confondues", "sécantes non perpendiculaires", "perpendiculaires"], "reponse": 3, "explication": "Normales (2 ; 3) et (3 ; −2) : 6 − 6 = 0." },
+    { "question": "x² + y² − 6x = 0 est l'équation :", "choix": ["du cercle de centre (3 ; 0) et de rayon 3", "du cercle de centre (−3 ; 0) et de rayon 3", "du cercle de centre (0 ; 0) et de rayon 6", "d'aucun cercle"], "reponse": 0, "explication": "(x − 3)² − 9 + y² = 0 ⇔ (x − 3)² + y² = 9." },
+    { "question": "Le projeté orthogonal de A(2 ; 5) sur l'axe des abscisses est :", "choix": ["(0 ; 5)", "(5 ; 2)", "(2 ; 0)", "(0 ; 0)"], "reponse": 2, "explication": "On garde l'abscisse et on prend une ordonnée nulle." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Vecteur normal (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Vecteur_normal" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

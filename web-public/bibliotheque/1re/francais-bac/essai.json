@@ -1,0 +1,189 @@
+{
+  "format": 1,
+  "id": "francais-bac/essai",
+  "titre": "L'essai (voie technologique)",
+  "theme": "L'écrit",
+  "resume": "Répondre à une question liée à l'œuvre de littérature d'idées étudiée en classe : analyser le sujet, prendre position, construire un plan argumenté avec des exemples précis. Exemple corrigé sur le voyage et la découverte de l'autre.",
+  "dureeMin": 40,
+  "motsCles": ["essai", "voie technologique", "argumentation", "littérature d'idées", "plan", "exemples", "prise de position", "Montaigne", "Des Cannibales", "contraction de texte"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'essai suit la contraction de texte et compte **pour 10 points**.",
+          "Le sujet porte sur **le thème ou la question** que le texte contracté partage avec **l'œuvre et le parcours** étudiés dans l'objet d'étude « La littérature d'idées du XVIe au XVIIIe siècle ».",
+          "Tu dois **prendre position** de façon personnelle et nuancée, et la défendre avec des **arguments construits** et des **exemples précis**.",
+          "Tes exemples viennent d'abord de **l'œuvre étudiée** et des textes de l'année ; tu peux aussi utiliser le texte de la contraction, tes lectures et ta culture personnelles.",
+          "Structure : introduction, développement en 2 ou 3 parties, conclusion."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Ce que le correcteur attend",
+        "items": [
+          { "term": "Comprendre le sujet", "definition": "Identifier les enjeux de la question et formuler une réponse personnelle qui montre que tu l'as comprise." },
+          { "term": "S'appuyer sur l'œuvre", "definition": "Montrer ta connaissance de l'œuvre intégrale et du parcours, utiliser judicieusement le texte de la contraction, citer des références culturelles précises." },
+          { "term": "Organiser sa réflexion", "definition": "Construire une progression, relier et hiérarchiser tes idées, nuancer ton propos." },
+          { "term": "Maîtriser la langue", "definition": "Un texte cohérent, un vocabulaire adapté, une orthographe et une syntaxe correctes." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser le sujet et prendre position",
+        "steps": [
+          "Souligne les mots clés du sujet et définis-les.",
+          "Reformule la question avec tes mots.",
+          "Cherche les réponses possibles : oui, non, oui mais…",
+          "Choisis ta position : elle guidera tout le devoir.",
+          "Formule une problématique qui montre ce qui fait débat."
+        ],
+        "example": "Sujet d'entraînement : « Voyager permet-il vraiment de mieux connaître les autres ? » Mots clés : « voyager » (se déplacer loin de chez soi), « vraiment » (le sujet invite à douter), « connaître les autres » (comprendre leurs façons de vivre et de penser). Position nuancée : le voyage peut ouvrir l'esprit, mais seulement si l'on accepte de remettre en question son propre regard."
+      },
+      {
+        "type": "methode",
+        "title": "Construire le développement",
+        "steps": [
+          "Choisis un plan : souvent dialectique (oui, mais, dépassement) ou en deux parties (oui, mais), parfois thématique.",
+          "Une partie = une grande idée ; un paragraphe = un argument + un exemple analysé.",
+          "Varie les exemples : œuvre étudiée, textes du parcours, texte de la contraction, autres lectures, films, faits de société.",
+          "Relie tes paragraphes par des connecteurs logiques (d'abord, de plus, cependant, ainsi…).",
+          "Termine par une conclusion qui répond nettement à la question."
+        ],
+        "example": ""
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible pour le sujet d'entraînement",
+        "parts": [
+          {
+            "title": "I. Le voyage peut ouvrir l'esprit",
+            "points": [
+              "A. Il confronte à d'autres façons de vivre : dans Candide de Voltaire, les voyages du héros détruisent peu à peu l'optimisme naïf que lui a enseigné Pangloss.",
+              "B. La rencontre avec d'autres peuples oblige à relativiser ses coutumes : dans « Des Cannibales », Montaigne conclut que « chacun appelle barbarie ce qui n'est pas de son usage »."
+            ]
+          },
+          {
+            "title": "II. Mais voyager ne suffit pas",
+            "points": [
+              "A. On peut parcourir le monde sans rien voir : des touristes enfermés dans leurs habitudes rapportent des images plutôt que des idées (c'est la thèse du texte contracté).",
+              "B. Le voyageur emporte ses préjugés : beaucoup d'Européens ont jugé les peuples du Nouveau Monde d'après leurs propres usages, ce que Montaigne critique."
+            ]
+          },
+          {
+            "title": "III. Connaître l'autre suppose surtout un changement de regard",
+            "points": [
+              "A. On peut découvrir l'autre sans partir : Montaigne n'est jamais allé en Amérique ; il s'est informé auprès d'un homme qui avait vécu au Brésil et a pu parler à des Indiens venus à Rouen.",
+              "B. La lecture, une langue apprise, un voisin venu d'ailleurs sont aussi des voyages, à condition d'accepter de douter."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Un paragraphe rédigé",
+        "statement": "Rédige le paragraphe I.B du plan.",
+        "solution": "La rencontre avec d'autres peuples peut aussi nous obliger à regarder nos propres coutumes avec distance. Dans « Des Cannibales », Montaigne s'appuie sur le témoignage d'un homme qui a vécu longtemps au Brésil pour décrire les peuples du Nouveau Monde. Au lieu de les mépriser, il retourne le regard vers les Européens et affirme que « chacun appelle barbarie ce qui n'est pas de son usage ». Cette formule montre que le jugement de « barbarie » en dit souvent plus sur celui qui juge que sur celui qui est jugé. Ainsi, la découverte de l'autre, directe ou par le récit d'un voyageur, peut nous apprendre à relativiser nos certitudes."
+      },
+      {
+        "type": "methode",
+        "title": "Introduction et conclusion",
+        "steps": [
+          "**Introduction** : une amorce liée au thème, le sujet (cité ou reformulé), la problématique, l'annonce du plan.",
+          "**Conclusion** : un bilan qui répond clairement à la question, puis éventuellement une ouverture."
+        ],
+        "example": "Introduction : On dit souvent que les voyages forment la jeunesse. Pourtant, il est possible de parcourir le monde sans rien comprendre de ceux que l'on croise. Voyager permet-il vraiment de mieux connaître les autres ? Nous verrons que le voyage peut ouvrir l'esprit, mais qu'il ne suffit pas, car connaître l'autre suppose avant tout un changement de regard."
+      },
+      {
+        "type": "encadre",
+        "label": "Important",
+        "text": "Cet exemple utilise Montaigne et Voltaire pour montrer la méthode. Le jour de l'épreuve, appuie-toi d'abord sur **l'œuvre de littérature d'idées que tu as étudiée en classe** et sur son parcours : c'est ce que le sujet et les correcteurs attendent."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Oublier l'œuvre étudiée : c'est elle qui doit fournir tes exemples principaux.",
+          "Accumuler des exemples sans les expliquer.",
+          "Donner un avis tranché sans nuance ni justification.",
+          "Utiliser des exemples inventés ou vagues (« par exemple, une personne… »).",
+          "Recopier la contraction au lieu d'en tirer des idées."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Prépare pendant l'année des fiches d'exemples sur ton œuvre de littérature d'idées : 5 ou 6 passages, avec une citation courte pour chacun.",
+          "Pense à la formule **argument + exemple précis + lien avec la question**.",
+          "Le texte de la contraction est une ressource : tu peux t'en servir comme exemple ou comme point de départ dans l'essai."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quelle différence entre la contraction et l'essai pour l'expression de ton avis ?",
+            "answer": "Dans la contraction, tu n'exprimes aucun avis : tu reformules la pensée de l'auteur à sa place. Dans l'essai, au contraire, tu dois prendre position et défendre ton point de vue avec des arguments et des exemples."
+          },
+          {
+            "question": "Transforme cet exemple vague en exemple précis : « Dans les livres, on voit que voyager change les gens. »",
+            "answer": "Par exemple : « Dans Candide, Voltaire montre que le voyage transforme le héros : chassé du château, confronté à la guerre et aux injustices, Candide perd peu à peu l'optimisme naïf que lui avait enseigné Pangloss. »"
+          },
+          {
+            "question": "Propose une problématique pour le sujet : « Faut-il se méfier des apparences ? »",
+            "answer": "Par exemple : les apparences nous trompent-elles toujours, ou peuvent-elles aussi révéler une part de vérité sur les êtres ? La problématique fait apparaître le débat au lieu de répéter le sujet."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Sur combien de points l'essai est-il noté ?",
+      "choix": ["20", "5", "10", "15"],
+      "reponse": 2,
+      "explication": "La contraction est notée sur 10 et l'essai sur 10."
+    },
+    {
+      "question": "À quel objet d'étude le sujet d'essai est-il lié ?",
+      "choix": ["La poésie du XIXe au XXIe siècle", "Le théâtre du XVIIe au XXIe siècle", "Le roman et le récit", "La littérature d'idées du XVIe au XVIIIe siècle"],
+      "reponse": 3,
+      "explication": "Le sujet porte sur la question que le texte partage avec l'œuvre et le parcours de littérature d'idées étudiés pendant l'année."
+    },
+    {
+      "question": "D'où doivent venir d'abord les exemples de l'essai ?",
+      "choix": ["De l'œuvre et des textes étudiés pendant l'année", "Uniquement de l'actualité", "D'exemples inventés", "Uniquement du texte de la contraction"],
+      "reponse": 0,
+      "explication": "Le candidat s'appuie sur sa connaissance de l'œuvre et des textes étudiés ; il peut ensuite faire appel à ses lectures et à sa culture personnelles."
+    },
+    {
+      "question": "Qu'est-ce qu'un bon paragraphe d'essai ?",
+      "choix": ["Une suite de citations", "Un argument, un exemple précis et l'explication du lien avec la question", "Un résumé de l'œuvre", "Une opinion sans justification"],
+      "reponse": 1,
+      "explication": "Chaque paragraphe développe un argument appuyé sur un exemple analysé."
+    },
+    {
+      "question": "Quelle phrase de Montaigne résume son relativisme dans « Des Cannibales » ?",
+      "choix": ["Je pense, donc je suis.", "Il faut cultiver notre jardin.", "Chacun appelle barbarie ce qui n'est pas de son usage.", "L'homme est un roseau pensant."],
+      "reponse": 2,
+      "explication": "La formule montre que le mot « barbarie » révèle surtout les habitudes de celui qui juge."
+    },
+    {
+      "question": "L'essai demande-t-il une prise de position ?",
+      "choix": ["Non, il faut rester neutre", "Oui, personnelle, nuancée et justifiée", "Oui, mais sans arguments", "Seulement dans la conclusion"],
+      "reponse": 1,
+      "explication": "Le correcteur attend une réponse personnelle à la question, argumentée et nuancée."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "Montaigne, Essais, livre I, « Des Cannibales » (Wikisource)", "url": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_31" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

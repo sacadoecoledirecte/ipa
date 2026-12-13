@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "id": "espagnol/expression-orale-et-mediation",
+  "titre": "Réussir l'expression orale et la médiation (EO)",
+  "theme": "Méthode",
+  "resume": "Prendre la parole en continu (présenter un document, un exposé), interagir (débat, questions, accord et désaccord) et faire de la médiation (résumer en français un document espagnol, expliquer une référence culturelle). Méthode, phrases utiles, prononciation et exemple corrigé.",
+  "dureeMin": 35,
+  "motsCles": ["expression orale", "EO", "interaction", "médiation", "présenter un document", "débat", "exposé", "prononciation", "prise de parole"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'oral est évalué sous trois formes : **en continu** (je présente, je raconte, j'argumente seul), **en interaction** (je dialogue, je réponds, je débats) et la **médiation** (je transmets à quelqu'un le contenu d'un document).",
+        "On prépare avec des **mots-clés**, pas avec un texte rédigé à lire : l'objectif est de **parler**, pas de réciter.",
+        "On structure son propos (introduction, parties, conclusion) avec des **connecteurs** bien audibles.",
+        "Quand un mot manque, on **contourne** : synonyme, périphrase (una persona que construye casas), exemple.",
+        "Le jury valorise ce que vous savez faire : clarté, réactivité, richesse et correction de la langue."
+      ] },
+      { "type": "methode", "title": "Présenter un document (prise de parole en continu)", "steps": [
+        "**Présenter** : nature, auteur, date, source (Se trata de una foto / un artículo publicado en…).",
+        "**Décrire ou résumer** : ce qu'on voit ou ce qui est dit (En primer plano… / El texto cuenta que…).",
+        "**Analyser** : relier au contexte et à l'axe, expliquer l'intention de l'auteur (El autor quiere denunciar…).",
+        "**Réagir** : donner son avis argumenté avec un exemple vu en classe.",
+        "**Conclure** : une phrase de bilan ou une question ouverte."
+      ], "example": "Document imaginé pour l'exemple : une affiche en faveur du don d'organes. Se trata de un cartel de una campaña para promover la donación de órganos en España. En el centro se ve un corazón rojo y el eslogan «Dona vida». El objetivo es concienciar a la población: gracias a la ONT, España es líder mundial en trasplantes. En mi opinión, este cartel es eficaz porque es sencillo y positivo. Para terminar, me pregunto si en Francia una campaña así tendría el mismo éxito." },
+      { "type": "tableau", "title": "Phrases utiles en interaction", "columns": ["Je veux…", "Formules"], "rows": [
+        ["donner mon avis", "Pienso que… / A mi parecer… / Lo que yo creo es que…"],
+        ["être d'accord", "Estoy de acuerdo contigo. / Tienes toda la razón. / Exacto."],
+        ["ne pas être d'accord", "No estoy de acuerdo. / No creo que tengas razón. / Lo siento, pero no lo veo así."],
+        ["nuancer", "Depende… / Es verdad, pero… / Hasta cierto punto…"],
+        ["faire répéter ou préciser", "¿Puedes repetir, por favor? / ¿Qué quieres decir con…? / ¿Podría usted aclarar…?"],
+        ["vérifier que j'ai compris", "O sea que piensas que… / Si no me equivoco… / A ver si lo entiendo bien…"],
+        ["gagner du temps", "Pues… / Bueno… / A ver… / Es una buena pregunta…"],
+        ["demander un mot", "¿Cómo se dice… en español? / No sé cómo se dice, pero es una cosa que sirve para…"]
+      ] },
+      { "type": "propriete", "label": "Définition", "title": "La médiation", "text": "Faire de la médiation, c'est **rendre accessible** à quelqu'un un contenu qu'il ne comprend pas : **résumer en français** un document en espagnol (ou l'inverse), **expliquer** une référence culturelle, **reformuler** plus simplement. On ne traduit pas mot à mot : on sélectionne l'essentiel en pensant au destinataire.", "example": "Situation : votre correspondant français ne parle pas espagnol. Vous lui résumez en français un article espagnol sur le Mar Menor : « C'est une lagune près de Murcie, polluée par les engrais agricoles ; en 2022, une loi lui a donné une personnalité juridique pour mieux la protéger. »" },
+      { "type": "methode", "title": "Réussir une médiation", "steps": [
+        "Je lis ou j'écoute le document en repérant l'**essentiel** (qui, quoi, où, pourquoi, conséquences).",
+        "Je pense au **destinataire** : que sait-il déjà ? que doit-il savoir ?",
+        "Je **reformule** avec des mots simples et j'explique les références culturelles (« la Movida, c'est le mouvement culturel madrilène des années 1980 »).",
+        "Je vérifie qu'il a compris en l'invitant à poser des questions."
+      ], "example": "Expliquer « el Inti Raymi » à un camarade : C'est une fête inca du Soleil, célébrée chaque 24 juin à Cuzco, au Pérou ; aujourd'hui, c'est une reconstitution qui attire beaucoup de touristes." },
+      { "type": "liste", "title": "Prononciation : les points qui comptent", "items": [
+        "L'**accent tonique** : il tombe sur l'avant-dernière syllabe si le mot finit par une voyelle, n ou s (**ca**sa, **jo**ven), sinon sur la dernière (ciu**dad**), sauf accent écrit (**mú**sica).",
+        "La **jota** (j, et g devant e, i) se prononce du fond de la gorge : **jamón**, **gente**.",
+        "Le **r** est roulé ; le **rr** (et le r en début de mot) est roulé plus fort : pero ≠ **perro**, **rosa**.",
+        "**b** et **v** se prononcent de la même façon : **vino**, **bien**.",
+        "Toutes les voyelles se prononcent : **e** se dit « é », **u** se dit « ou » (**mucho**), pas de voyelles nasales (**un** se dit « oun »)."
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "Ne lisez pas vos notes : regardez votre interlocuteur et ne gardez que des mots-clés.",
+        "Ne restez pas silencieux en cas de trou : reformulez, donnez un exemple, utilisez un mot de remplissage (pues, bueno).",
+        "Adaptez le registre : **tú** avec un camarade, **usted** avec un adulte dans un jeu de rôle formel.",
+        "Évitez le franglais et le mélange de langues : si un mot manque, faites une périphrase en espagnol."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Entraînez-vous en vous **enregistrant** sur votre téléphone (2 minutes) : réécoutez et corrigez un point à chaque fois.",
+        "Préparez pour chaque axe **trois exemples culturels** et **dix mots** que vous savez bien prononcer.",
+        "Apprenez par cœur une **phrase d'ouverture** et une **phrase de conclusion** : elles donnent confiance."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Votre camarade affirme : « El turismo solo trae cosas buenas a los Andes. » Réagissez en deux phrases pour nuancer.", "answer": "Exemple : **Es verdad que el turismo crea empleo, por ejemplo en Cuzco. Sin embargo, no creo que solo traiga cosas buenas: el turismo masivo pone en peligro sitios frágiles como Machu Picchu.**" },
+        { "question": "Vous ne connaissez pas le mot « el ascensor ». Faites une périphrase en espagnol.", "answer": "Exemple : **Es una máquina que sirve para subir y bajar a los pisos de un edificio sin usar la escalera.**" },
+        { "question": "Médiation : expliquez en français, en deux phrases, ce qu'est « la Retirada » à un camarade qui ne connaît pas l'histoire de l'Espagne.", "answer": "Exemple : **C'est l'exode de près d'un demi-million de républicains espagnols qui ont fui en France en 1939, à la fin de la guerre civile. Ils fuyaient les troupes de Franco et beaucoup ont été internés dans des camps sur les plages du Roussillon.**" },
+        { "question": "Préparez trois questions à poser en espagnol à un étudiant colombien en échange dans votre lycée.", "answer": "Exemples : **¿Cuánto tiempo llevas en Francia? ¿Qué es lo que más echas de menos de Colombia? ¿Qué diferencias has notado entre los institutos franceses y los colombianos?**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment prépare-t-on une prise de parole en continu ?", "choix": ["En rédigeant tout le texte pour le lire", "Avec des mots-clés et un plan", "Sans aucune préparation", "En apprenant un texte du manuel par cœur"], "reponse": 1, "explication": "Des mots-clés et un plan permettent de parler naturellement." },
+    { "question": "Quelle formule sert à exprimer un désaccord poli ?", "choix": ["Tienes toda la razón.", "Exacto.", "Lo siento, pero no lo veo así.", "A ver si lo entiendo bien."], "reponse": 2, "explication": "Lo siento, pero no lo veo así = désolé, mais je ne vois pas les choses ainsi." },
+    { "question": "Qu'est-ce que la médiation ?", "choix": ["Traduire mot à mot un texte", "Rendre accessible un contenu à quelqu'un en le reformulant", "Arbitrer une dispute", "Lire un texte à voix haute"], "reponse": 1, "explication": "On sélectionne et reformule l'essentiel pour un destinataire." },
+    { "question": "Où tombe l'accent tonique de « joven » ?", "choix": ["Sur jo", "Sur ven", "Sur les deux", "Il n'y en a pas"], "reponse": 0, "explication": "Mot terminé par n sans accent écrit : accent tonique sur l'avant-dernière syllabe (JO-ven)." },
+    { "question": "Que faire si un mot vous manque ?", "choix": ["Le dire en français", "S'arrêter de parler", "Faire une périphrase en espagnol", "Inventer un mot"], "reponse": 2, "explication": "La périphrase (una cosa que sirve para…) est une stratégie valorisée." },
+    { "question": "Quelle formule permet de faire préciser ?", "choix": ["¿Qué quieres decir con eso?", "Estoy de acuerdo.", "En conclusión…", "Me encanta."], "reponse": 0, "explication": "¿Qué quieres decir con…? = qu'entends-tu par… ?" }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Guide de l'évaluation des apprentissages au lycée général et technologique (Eduscol, novembre 2023)", "url": "https://eduscol.education.fr/document/5470/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

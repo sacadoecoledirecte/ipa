@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "francais-bac",
+  "nom": "Français : méthodes du bac",
+  "court": "Bac",
+  "niveau": "1re",
+  "voies": ["generale", "technologique"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": {
+    "titre": "Épreuves anticipées de français des voies générale et technologique (note de service du 11-9-2026, BO spécial n° 4 du 17 septembre 2026)",
+    "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N"
+  },
+  "chapitres": [
+    "ecrit-modalites-et-bareme",
+    "commentaire-de-texte",
+    "dissertation",
+    "contraction-de-texte",
+    "essai",
+    "oral-deroulement-et-bareme",
+    "explication-lineaire",
+    "question-de-grammaire",
+    "oeuvre-choisie-et-entretien",
+    "accords-groupe-nominal-et-sujet-verbe",
+    "verbe-temps-modes-concordance",
+    "phrase-complexe",
+    "subordonnees-relatives",
+    "subordonnees-circonstancielles",
+    "interrogation",
+    "negation",
+    "figures-de-style-et-procedes",
+    "versification",
+    "argumentation"
+  ]
+}

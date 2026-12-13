@@ -1,0 +1,227 @@
+{
+  "format": 1,
+  "id": "hggsp/democratie-directe-et-democratie-representative",
+  "titre": "Penser la démocratie : démocratie directe et démocratie représentative",
+  "theme": "Thème 1 : Comprendre un régime politique : la démocratie",
+  "resume": "Les caractéristiques des démocraties d'aujourd'hui face aux régimes autoritaires, la démocratie directe mais limitée d'Athènes au Ve siècle av. J.-C. et la « liberté des Anciens » opposée à la « liberté des Modernes » de Benjamin Constant.",
+  "dureeMin": 50,
+  "motsCles": ["démocratie", "démocratie directe", "démocratie représentative", "Athènes", "citoyenneté", "Ecclésia", "Clisthène", "Périclès", "Benjamin Constant", "liberté des Anciens", "régime autoritaire", "souveraineté"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **démocratie** (du grec dêmos, le peuple, et kratos, le pouvoir) est un régime où le **pouvoir appartient au peuple**. Aujourd'hui, les démocraties ont des points communs : **élections libres et pluralistes**, **libertés** garanties, **séparation des pouvoirs**, **État de droit** et possibilité d'**alternance**.",
+          "Dans un **régime autoritaire**, le pouvoir est concentré, l'opposition et la presse sont muselées, les élections, quand elles existent, ne permettent pas de changer de dirigeants.",
+          "À **Athènes au Ve siècle av. J.-C.**, la démocratie est **directe** : les citoyens votent eux-mêmes les lois à l'**Ecclésia**, beaucoup de charges sont tirées au sort. Mais elle est **limitée** : femmes, métèques (étrangers) et esclaves sont exclus de la citoyenneté.",
+          "Dans les grands États modernes, la démocratie est surtout **représentative** : les citoyens élisent des représentants qui décident en leur nom.",
+          "En **1819**, **Benjamin Constant** oppose la **« liberté des Anciens »** (participer directement au pouvoir) à la **« liberté des Modernes »** (jouir de libertés individuelles protégées, en déléguant le pouvoir à des représentants). Il conclut qu'il faut **combiner** les deux.",
+          "Les démocraties actuelles mêlent les deux modèles : démocratie représentative, mais aussi **référendum**, **initiatives citoyennes** et **démocratie participative**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Le peuple doit-il exercer lui-même le pouvoir ou le confier à des représentants ? Comment les démocraties, d'Athènes à nos jours, ont-elles répondu à cette question ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "Vers 594 av. J.-C.", "event": "Réformes de **Solon** à Athènes : fin de l'esclavage pour dettes, citoyens classés selon leur richesse." },
+          { "date": "508-507 av. J.-C.", "event": "Réformes de **Clisthène** : les citoyens sont répartis en dix tribus mêlant les différentes régions de l'Attique ; naissance de la démocratie athénienne." },
+          { "date": "462-461 av. J.-C.", "event": "Réformes d'**Éphialte** : l'Aréopage, conseil aristocratique, perd l'essentiel de ses pouvoirs politiques." },
+          { "date": "451 av. J.-C.", "event": "Loi de **Périclès** : seuls sont citoyens les fils d'un père citoyen et d'une mère fille de citoyen." },
+          { "date": "443-429 av. J.-C.", "event": "**Périclès** est réélu stratège chaque année et domine la vie politique athénienne." },
+          { "date": "431-404 av. J.-C.", "event": "**Guerre du Péloponnèse** contre Sparte ; coups d'État oligarchiques en 411 et en 404." },
+          { "date": "403 av. J.-C.", "event": "Rétablissement de la démocratie à Athènes." },
+          { "date": "322 av. J.-C.", "event": "Fin de la démocratie athénienne, sous la domination macédonienne." },
+          { "date": "1762", "event": "**Rousseau**, Du contrat social : la souveraineté ne peut pas être représentée." },
+          { "date": "26 août 1789", "event": "La **Déclaration des droits de l'homme et du citoyen** permet aux citoyens de faire la loi « personnellement, ou par leurs Représentants » (article 6)." },
+          { "date": "1819", "event": "**Benjamin Constant**, discours De la liberté des Anciens comparée à celle des Modernes, à l'Athénée royal de Paris." },
+          { "date": "1958", "event": "La Constitution de la Ve République associe représentants élus et **référendum** (article 3)." },
+          { "date": "2008", "event": "Révision constitutionnelle : création du **référendum d'initiative partagée**." },
+          { "date": "2019-2020", "event": "**Convention citoyenne pour le climat** : 150 citoyens tirés au sort font 149 propositions." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Démocratie directe", "definition": "Les citoyens exercent **eux-mêmes** le pouvoir : ils votent les lois et prennent les décisions, sans intermédiaires. Exemple : l'Ecclésia d'Athènes." },
+          { "term": "Démocratie représentative", "definition": "Les citoyens **élisent des représentants** (députés, sénateurs, président) qui décident en leur nom pour une durée limitée." },
+          { "term": "Démocratie semi-directe", "definition": "Démocratie représentative qui laisse aussi au peuple la possibilité de décider directement, par **référendum** ou **initiative populaire** (Suisse, France avec l'article 11 de la Constitution)." },
+          { "term": "Démocratie participative", "definition": "Dispositifs qui associent les citoyens à la préparation des décisions (budgets participatifs, conventions citoyennes, consultations), la décision finale restant aux élus." },
+          { "term": "Régime autoritaire", "definition": "Régime où le pouvoir est concentré entre les mains d'un dirigeant ou d'un parti, sans véritable contre-pouvoir : opposition empêchée, presse contrôlée, élections non libres ou sans enjeu." },
+          { "term": "État de droit", "definition": "Situation où les gouvernants sont soumis aux règles de droit, contrôlées par des juges indépendants, et où les droits fondamentaux sont protégés." },
+          { "term": "Alternance", "definition": "Changement de majorité au pouvoir à la suite d'élections : le camp vaincu accepte de laisser le pouvoir. C'est un signe fort de démocratie." },
+          { "term": "Citoyen (à Athènes)", "definition": "Homme libre, né (après 451 av. J.-C.) d'un père citoyen et d'une mère fille de citoyen, qui participe aux assemblées, aux tribunaux, aux magistratures et à la défense de la cité." },
+          { "term": "Métèque", "definition": "Étranger libre installé à Athènes : il paie une taxe, peut servir dans l'armée, mais n'a pas de droits politiques." },
+          { "term": "Isonomie et iségorie", "definition": "Deux principes de la démocratie athénienne : la répartition égale des citoyens et de leurs droits (isonomie) et le droit égal de prendre la parole à l'Assemblée (iségorie)." },
+          { "term": "Misthos", "definition": "Indemnité versée aux citoyens qui siègent dans les tribunaux ou au Conseil (introduite au milieu du Ve siècle, à l'époque de Périclès), étendue à l'Assemblée au début du IVe siècle : elle permet aux plus pauvres de participer." },
+          { "term": "Ostracisme", "definition": "Vote par lequel l'Ecclésia peut exiler pour dix ans un citoyen jugé dangereux pour la démocratie, en écrivant son nom sur un tesson de poterie (ostrakon), avec un quorum de 6 000 votants." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les démocraties aujourd'hui : quelles caractéristiques ?",
+        "subtitle": "Introduction du thème"
+      },
+      {
+        "type": "texte",
+        "title": "Ce qui fait une démocratie",
+        "text": "Les démocraties actuelles sont très diverses (république ou monarchie constitutionnelle, régime présidentiel ou parlementaire), mais elles partagent des caractéristiques communes. Le pouvoir vient du peuple : en France, l'article 3 de la Constitution de 1958 affirme que « la souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum ». Les dirigeants sont choisis par des **élections libres, régulières et pluralistes**, au suffrage universel.\n\nLes **libertés fondamentales** sont garanties : liberté d'expression, de la presse, de réunion, d'association, de conscience. Les pouvoirs législatif, exécutif et judiciaire sont **séparés** et se contrôlent mutuellement ; des juges indépendants et une cour constitutionnelle font respecter l'**État de droit**. Enfin, l'**alternance** est possible et acceptée : en France en 1981 ou en 2017, au Royaume-Uni en 2024, le camp au pouvoir a perdu les élections et a cédé la place.\n\nÀ l'inverse, dans un **régime autoritaire** (la Chine avec son parti unique, la Russie de Vladimir Poutine, l'Iran), le pouvoir est concentré, l'opposition est réprimée, la presse et Internet sont contrôlés, la justice n'est pas indépendante. Il existe aussi des situations intermédiaires : certains dirigeants, comme Viktor Orbán en Hongrie, revendiquent une **« démocratie illibérale »**, où les élections sont maintenues mais où les contre-pouvoirs (juges, médias) sont affaiblis."
+      },
+      {
+        "type": "tableau",
+        "title": "Démocratie et régime autoritaire",
+        "columns": ["Critère", "Démocratie", "Régime autoritaire"],
+        "rows": [
+          ["Origine du pouvoir", "Élections libres et pluralistes, au suffrage universel", "Parti unique, coup d'État, élections truquées ou sans véritable choix"],
+          ["Libertés", "Garanties par la Constitution et les juges", "Limitées : censure, répression des opposants"],
+          ["Séparation des pouvoirs", "Pouvoirs séparés, justice indépendante", "Pouvoirs concentrés, justice aux ordres"],
+          ["Alternance", "Possible et acceptée", "Impossible ou empêchée"],
+          ["Exemples", "France, Allemagne, Inde, Japon, Brésil", "Chine, Russie, Iran, Corée du Nord"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une démocratie directe mais limitée : être citoyen à Athènes au Ve siècle",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "Le peuple des citoyens gouverne lui-même",
+        "text": "Athènes est une **cité-État** (polis) de l'Attique. Après les réformes de **Clisthène** (508-507 av. J.-C.), le pouvoir appartient à l'ensemble des citoyens, et non plus à quelques familles aristocratiques. Au Ve siècle, sous l'influence de **Périclès**, la démocratie athénienne est à son apogée.\n\nLa démocratie est **directe** : les citoyens se réunissent plusieurs fois par mois en **Ecclésia** (assemblée du peuple) sur la colline de la **Pnyx**. Ils y votent les lois, décident de la guerre et de la paix, élisent les stratèges et peuvent pratiquer l'**ostracisme**. Chaque citoyen peut prendre la parole (**iségorie**). La **Boulè** (conseil de 500 membres tirés au sort, 50 par tribu) prépare les décisions de l'Ecclésia. L'**Héliée** (tribunal populaire de 6 000 citoyens tirés au sort chaque année) rend la justice.\n\nLe **tirage au sort** est la règle pour la plupart des charges : il traduit l'idée que tout citoyen est capable de gouverner. Seules les fonctions qui demandent une compétence particulière sont électives, comme celle des dix **stratèges** (chefs militaires élus pour un an et rééligibles). Le **misthos** permet aux citoyens pauvres de participer. Être citoyen, c'est aussi défendre la cité (comme hoplite ou rameur de la flotte), participer aux fêtes religieuses et, pour les plus riches, financer des dépenses publiques (les **liturgies**)."
+      },
+      {
+        "type": "texte",
+        "title": "Une démocratie réservée à une minorité",
+        "text": "La citoyenneté est un **privilège**. Depuis la loi de Périclès de **451 av. J.-C.**, il faut être né d'un père citoyen et d'une mère fille de citoyen. Sont exclus de la vie politique : les **femmes**, les **métèques** (étrangers libres, souvent artisans ou commerçants) et les **esclaves**, très nombreux. Les citoyens ne sont que quelques dizaines de milliers d'hommes adultes, une minorité de la population de l'Attique (les estimations varient).\n\nLa participation réelle est aussi inégale : les citoyens qui vivent loin de la ville viennent moins à l'Assemblée, et les orateurs les plus habiles, souvent issus de familles riches, dominent les débats. La démocratie athénienne a d'ailleurs ses critiques dès l'Antiquité, comme le philosophe **Platon**, qui reproche au peuple de se laisser guider par les démagogues. Elle reste pourtant une **invention politique majeure** : l'idée que les citoyens sont égaux et décident ensemble de leur sort."
+      },
+      {
+        "type": "tableau",
+        "title": "Les institutions d'Athènes au Ve siècle av. J.-C.",
+        "columns": ["Institution", "Composition", "Rôle"],
+        "rows": [
+          ["Ecclésia", "Tous les citoyens qui viennent à la Pnyx", "Vote les lois, la guerre et la paix, élit les stratèges, pratique l'ostracisme"],
+          ["Boulè", "500 citoyens tirés au sort (50 par tribu), pour un an", "Prépare les projets soumis à l'Ecclésia, surveille les magistrats"],
+          ["Héliée", "6 000 citoyens tirés au sort chaque année", "Tribunal populaire : juge la plupart des procès"],
+          ["Stratèges", "10 citoyens élus pour un an, rééligibles", "Commandent l'armée et la flotte, jouent un grand rôle politique (Périclès)"],
+          ["Archontes", "Magistrats tirés au sort", "Fonctions religieuses et judiciaires"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Participer ou être représenté : Benjamin Constant",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "La « liberté des Anciens » et la « liberté des Modernes »",
+        "text": "**Benjamin Constant** (1767-1830), écrivain et homme politique libéral, prononce en **1819**, à l'Athénée royal de Paris, un discours intitulé De la liberté des Anciens comparée à celle des Modernes. Il répond à ceux qui, pendant la Révolution, ont voulu imiter les cités antiques.\n\nPour les **Anciens**, la liberté consistait à **participer directement au pouvoir** : délibérer sur la place publique, voter les lois, juger. Mais l'individu était soumis à la collectivité, qui pouvait contrôler sa vie privée (l'ostracisme en est un exemple). Pour les **Modernes**, la liberté est d'abord **individuelle** : sûreté, liberté d'opinion, de religion, de travail, de commerce. Les États sont trop vastes et les citoyens trop occupés par leurs affaires privées pour gouverner eux-mêmes : ils confient donc le pouvoir à des représentants. C'est le **système représentatif**.\n\nConstant voit un danger dans chaque modèle. La liberté antique pouvait sacrifier les droits individuels ; la liberté moderne risque de pousser les citoyens à se désintéresser de la vie politique. Il conclut qu'il faut **combiner** les deux libertés : les citoyens doivent exercer une **surveillance active** sur leurs représentants. Ce débat avait été posé par **Rousseau**, pour qui la souveraineté ne peut pas être représentée, et tranché autrement par les révolutionnaires comme **Sieyès**, partisans d'un gouvernement représentatif."
+      },
+      {
+        "type": "extrait",
+        "title": "De la liberté des Anciens comparée à celle des Modernes (1819), extraits",
+        "author": "Benjamin Constant, discours prononcé à l'Athénée royal de Paris",
+        "lines": [
+          "Le but des anciens était le partage du pouvoir social entre tous les citoyens d'une même patrie : c'était là ce qu'ils nommaient liberté. Le but des modernes est la sécurité dans les jouissances privées ; et ils nomment liberté les garanties accordées par les institutions à ces jouissances.",
+          "",
+          "Le système représentatif n'est autre chose qu'une organisation à l'aide de laquelle une nation se décharge sur quelques individus de ce qu'elle ne peut ou ne veut pas faire elle-même.",
+          "",
+          "Le danger de la liberté moderne, c'est qu'absorbés dans la jouissance de notre indépendance privée, et dans la poursuite de nos intérêts particuliers, nous ne renoncions trop facilement à notre droit de partage dans le pouvoir politique.",
+          "",
+          "Loin donc, Messieurs, de renoncer à aucune des deux espèces de liberté dont je vous ai parlé, il faut, je l'ai démontré, apprendre à les combiner l'une avec l'autre."
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "Le peuple anglais pense être libre ; il se trompe fort, il ne l'est que durant l'élection des membres du Parlement ; sitôt qu'ils sont élus, il est esclave, il n'est rien.",
+        "author": "Jean-Jacques Rousseau, Du contrat social, livre III, chapitre 15, 1762 (orthographe modernisée)",
+        "comment": "Rousseau critique la représentation : pour lui, la souveraineté du peuple ne se délègue pas. Constant lui répond en 1819 que, dans les grands États modernes, la représentation est nécessaire, à condition que les citoyens surveillent leurs élus."
+      },
+      {
+        "type": "partie",
+        "title": "Aujourd'hui : des démocraties représentatives qui cherchent plus de participation",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Crise de la représentation et nouvelles formes de participation",
+        "text": "Les démocraties actuelles sont d'abord **représentatives**. Mais elles conservent des outils de **démocratie directe** : le **référendum** (en France, article 11 et révision de la Constitution), l'**initiative populaire** en Suisse, où les citoyens votent plusieurs fois par an sur des questions précises, ou le **référendum d'initiative partagée** créé en France en 2008.\n\nDepuis quelques décennies, on parle de **crise de la représentation** : forte abstention, défiance envers les partis et les élus, mouvements sociaux qui contestent les institutions. Pour y répondre, les démocraties développent la **démocratie participative** : budgets participatifs dans les communes, consultations, ou assemblées de citoyens **tirés au sort**, comme la **Convention citoyenne pour le climat** (2019-2020), qui renoue avec une pratique athénienne. On retrouve ainsi le dilemme de Constant : comment concilier l'efficacité de la représentation et la participation active des citoyens ?"
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Démocratie directe et démocratie représentative : deux modèles opposés ? »",
+        "parts": [
+          { "title": "I. Athènes : le modèle d'une démocratie directe", "points": ["A. Des citoyens qui votent eux-mêmes les lois (Ecclésia, Boulè, Héliée)", "B. Le tirage au sort et le misthos : une égalité politique réelle entre citoyens", "C. Mais une citoyenneté réservée à une minorité (femmes, métèques, esclaves exclus)"] },
+          { "title": "II. La démocratie représentative, une démocratie adaptée aux Modernes", "points": ["A. Des États trop vastes pour une démocratie directe : le choix de la représentation (Sieyès, 1789)", "B. La « liberté des Modernes » : des libertés individuelles protégées (Constant, 1819)", "C. Les critiques : la souveraineté ne se délègue pas (Rousseau)"] },
+          { "title": "III. Aujourd'hui, des modèles qui se combinent", "points": ["A. Des outils de démocratie directe dans les démocraties représentatives (référendum, Suisse, RIP)", "B. La crise de la représentation et l'essor de la démocratie participative (Convention citoyenne pour le climat)", "C. Combiner les deux libertés, comme le proposait Constant"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réussir l'étude critique de document(s)",
+        "steps": [
+          "Je lis le titre et la **consigne** : ils donnent la problématique et le fil de mon analyse.",
+          "Je présente le document : **nature** (discours, texte de loi, extrait d'essai), **auteur** (qui il est, de quel point de vue il parle), **date** et **contexte**, **destinataires**.",
+          "J'analyse le contenu en suivant la consigne, en **citant** le document (entre guillemets) et en l'**expliquant** avec mes connaissances.",
+          "J'exerce un **regard critique** : l'intérêt du document, ses limites, ce qu'il ne dit pas, le point de vue de l'auteur.",
+          "Je rédige une introduction (présentation + problématique), un développement en deux ou trois parties, une conclusion qui répond à la consigne."
+        ],
+        "example": "Document : extrait du discours de Benjamin Constant (1819). Consigne : « Montrez comment Benjamin Constant oppose deux conceptions de la liberté et ce qu'il propose. » Présentation : discours d'un libéral sous la Restauration, devant un public cultivé, alors que la France cherche un régime représentatif stable après la Révolution et l'Empire. Partie 1 : la liberté des Anciens (partage du pouvoir social) contre celle des Modernes (sécurité des jouissances privées). Partie 2 : la nécessité du système représentatif et ses dangers (le désintérêt des citoyens). Regard critique : Constant idéalise peu Athènes et défend un régime où, en 1819, le suffrage est censitaire : sa « liberté des Modernes » ne concerne alors qu'une petite partie des Français."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Athènes n'est pas une démocratie au sens actuel : la citoyenneté y exclut les **femmes**, les **métèques** et les **esclaves**. Ne parle pas de « suffrage universel » à Athènes.",
+          "La démocratie athénienne est **directe** mais pas totalement : les stratèges sont **élus**, et la Boulè prépare les décisions.",
+          "Ne confonds pas **tirage au sort** (la plupart des charges à Athènes) et **élection** (stratèges) : pour les Athéniens, l'élection favorise les riches et les célèbres.",
+          "Constant ne rejette pas la participation : il veut **combiner** les deux libertés et demande aux citoyens de surveiller leurs représentants.",
+          "Démocratie et république ne sont pas synonymes : le Royaume-Uni ou l'Espagne sont des **monarchies démocratiques**, alors que certaines « républiques » sont autoritaires."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Trois institutions athéniennes, trois verbes : l'**Ecclésia** décide, la **Boulè** prépare, l'**Héliée** juge.",
+          "Constant en une phrase : les Anciens voulaient **partager le pouvoir**, les Modernes veulent **être tranquilles chez eux** ; il faut les deux.",
+          "Pour une copie réussie, mobilise un exemple ancien (Athènes), un auteur (Constant ou Rousseau) et un exemple actuel (Suisse, Convention citoyenne)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Définis la démocratie directe et la démocratie représentative, avec un exemple pour chacune.", "answer": "Dans une démocratie directe, les citoyens exercent eux-mêmes le pouvoir en votant les lois et les décisions : c'est le cas de l'Ecclésia d'Athènes au Ve siècle av. J.-C. Dans une démocratie représentative, les citoyens élisent des représentants qui décident en leur nom pour une durée limitée : c'est le cas de l'Assemblée nationale en France. La France est en partie semi-directe, car le référendum permet aussi au peuple de trancher directement." },
+          { "question": "Pourquoi peut-on dire que la démocratie athénienne est « directe mais limitée » ?", "answer": "Elle est directe car les citoyens votent eux-mêmes les lois à l'Ecclésia, siègent à la Boulè et à l'Héliée, et la plupart des charges sont tirées au sort ; le misthos permet même aux pauvres de participer. Elle est limitée car la citoyenneté est réservée aux hommes libres nés de parents athéniens (loi de 451 av. J.-C.) : les femmes, les métèques et les esclaves en sont exclus, si bien que les citoyens ne forment qu'une minorité de la population. Enfin, la participation réelle est inégale et les orateurs les plus habiles dominent les débats." },
+          { "question": "Explique la phrase de Constant : « Le système représentatif n'est autre chose qu'une organisation à l'aide de laquelle une nation se décharge sur quelques individus de ce qu'elle ne peut ou ne veut pas faire elle-même. »", "answer": "Pour Constant, les nations modernes sont trop vastes et les citoyens trop absorbés par leur travail et leur vie privée pour gouverner eux-mêmes comme à Athènes (« ne peut ou ne veut pas »). Ils délèguent donc le pouvoir à des représentants élus. Mais cette délégation ne doit pas être un abandon : plus loin, Constant demande aux citoyens d'exercer une « surveillance active et constante » sur leurs représentants et de pouvoir les écarter s'ils les trompent." },
+          { "question": "Cite quatre critères qui permettent de distinguer une démocratie d'un régime autoritaire, avec un exemple.", "answer": "Des élections libres et pluralistes (en démocratie, plusieurs partis s'affrontent ; en Chine, le Parti communiste est le seul au pouvoir) ; des libertés garanties (presse libre contre censure) ; la séparation des pouvoirs et une justice indépendante (État de droit) ; la possibilité d'une alternance (en France en 1981 ou 2017, alors qu'en Russie l'opposition est réprimée et le pouvoir ne change pas de mains)." },
+          { "question": "Question problématisée : les démocraties actuelles sont-elles seulement représentatives ?", "answer": "Introduction : les grandes démocraties reposent sur l'élection de représentants, mais elles connaissent une crise de la représentation. Partie 1 : elles sont d'abord représentatives (Parlement, président élu ; la Constitution de 1958 dit que le peuple exerce la souveraineté par ses représentants). Partie 2 : elles gardent des outils de démocratie directe : référendum (France, article 11), votations et initiatives populaires en Suisse, référendum d'initiative partagée (2008). Partie 3 : elles développent la démocratie participative pour répondre à l'abstention et à la défiance : budgets participatifs, Convention citoyenne pour le climat (150 citoyens tirés au sort, 2019-2020). Conclusion : elles combinent les deux libertés décrites par Constant, sans que les dispositifs participatifs remplacent la décision des élus." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle institution athénienne vote les lois ?", "choix": ["La Boulè", "L'Ecclésia", "L'Héliée", "L'Aréopage"], "reponse": 1, "explication": "L'Ecclésia, l'assemblée des citoyens réunie sur la Pnyx, vote les lois ; la Boulè les prépare et l'Héliée juge." },
+    { "question": "Qui est exclu de la citoyenneté à Athènes au Ve siècle av. J.-C. ?", "choix": ["Les citoyens pauvres", "Les rameurs de la flotte", "Les femmes, les métèques et les esclaves", "Les paysans de l'Attique"], "reponse": 2, "explication": "Seuls les hommes libres nés de parents athéniens sont citoyens ; les pauvres en font partie et le misthos les aide à participer." },
+    { "question": "Comment sont désignés les stratèges à Athènes ?", "choix": ["Ils sont élus", "Ils sont tirés au sort", "Ils héritent de leur charge", "Ils sont nommés par l'Aréopage"], "reponse": 0, "explication": "Les dix stratèges sont élus chaque année et rééligibles, car leur fonction militaire demande une compétence ; Périclès l'a été de 443 à 429 av. J.-C." },
+    { "question": "Selon Benjamin Constant (1819), quel est le but des Modernes ?", "choix": ["Le partage du pouvoir social entre tous les citoyens", "La conquête militaire", "L'égalité des richesses", "La sécurité dans les jouissances privées"], "reponse": 3, "explication": "Le partage du pouvoir social était le but des Anciens ; les Modernes veulent des libertés individuelles garanties par les institutions." },
+    { "question": "Quel penseur affirme que la souveraineté ne peut pas être représentée ?", "choix": ["Benjamin Constant", "Jean-Jacques Rousseau", "Sieyès", "Périclès"], "reponse": 1, "explication": "Dans Du contrat social (1762), Rousseau critique le peuple anglais, libre seulement pendant l'élection de ses députés." },
+    { "question": "Qu'est-ce qu'une démocratie semi-directe ?", "choix": ["Une démocratie sans élections", "Un régime autoritaire qui organise des référendums", "Une démocratie représentative où le peuple peut aussi décider directement par référendum ou initiative", "Une démocratie réservée à la moitié de la population"], "reponse": 2, "explication": "La Suisse en est l'exemple type, avec ses votations et ses initiatives populaires." },
+    { "question": "Qu'était la Convention citoyenne pour le climat (2019-2020) ?", "choix": ["Une assemblée de 150 citoyens tirés au sort", "Un référendum national", "Une commission de députés", "Un traité international"], "reponse": 0, "explication": "Ses 150 membres tirés au sort ont fait 149 propositions : c'est un exemple de démocratie participative qui reprend le tirage au sort athénien." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Démocratie athénienne (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Démocratie_athénienne" },
+    { "titre": "De la liberté des Anciens comparée à celle des Modernes (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/De_la_liberté_des_Anciens_comparée_à_celle_des_Modernes" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

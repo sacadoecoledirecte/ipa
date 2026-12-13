@@ -1,0 +1,203 @@
+{
+  "format": 1,
+  "id": "hggsp/union-europeenne-et-democratie",
+  "titre": "L'Union européenne et la démocratie",
+  "theme": "Thème 1 : Comprendre un régime politique : la démocratie",
+  "resume": "Objet de travail conclusif : comment fonctionne l'Union européenne (démocratie représentative et démocratie déléguée) et pourquoi elle est remise en question par des citoyens et des États depuis 1992.",
+  "dureeMin": 50,
+  "motsCles": ["Union européenne", "Parlement européen", "Commission européenne", "Conseil européen", "démocratie déléguée", "déficit démocratique", "Maastricht", "référendum de 2005", "Brexit", "euroscepticisme", "État de droit", "citoyenneté européenne"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'Union européenne (UE, 27 États depuis 2020) n'est ni un État ni une simple organisation internationale : c'est une **union d'États** qui ont mis en commun une partie de leur souveraineté.",
+          "Elle repose sur une **double légitimité** : celle des **citoyens**, représentés directement au **Parlement européen** (élu au suffrage universel direct depuis 1979), et celle des **États**, représentés au **Conseil européen** et au **Conseil de l'UE** par des gouvernements élus.",
+          "Une partie du pouvoir est exercée par des institutions **non élues**, qui agissent par **délégation** : la **Commission**, la **Banque centrale européenne**, la **Cour de justice**. On parle de **démocratie déléguée**.",
+          "Depuis le **traité de Maastricht (1992)**, l'UE est de plus en plus contestée : référendums négatifs (Danemark 1992, France et Pays-Bas 2005, Irlande 2001 et 2008), forte abstention aux élections européennes, montée de l'**euroscepticisme**, **Brexit** (référendum de 2016, sortie en 2020).",
+          "Des États membres, comme la **Hongrie** et la **Pologne** (2015-2023), ont aussi été accusés de remettre en cause l'**État de droit**, une valeur fondatrice de l'Union.",
+          "L'UE a renforcé ses outils démocratiques : pouvoirs accrus du Parlement, **initiative citoyenne européenne** (traité de Lisbonne, 2009), lien entre élections européennes et choix du président de la Commission."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "L'Union européenne est-elle une démocratie ? Comment concilie-t-elle la représentation des citoyens et celle des États, et pourquoi sa légitimité est-elle contestée depuis 1992 ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1951 et 1957", "event": "Traités de Paris (CECA) et de **Rome** (CEE) : six États fondateurs." },
+          { "date": "Juin 1979", "event": "Première élection du **Parlement européen au suffrage universel direct** ; participation d'environ 62 %." },
+          { "date": "7 février 1992", "event": "Signature du **traité de Maastricht** : création de l'Union européenne, de la **citoyenneté européenne**, de la procédure de codécision, projet de monnaie unique." },
+          { "date": "2 juin 1992", "event": "Les Danois rejettent le traité de Maastricht par référendum (ils l'approuvent en 1993 après des dérogations)." },
+          { "date": "20 septembre 1992", "event": "Les Français approuvent le traité de Maastricht de justesse (environ 51 % de « oui »)." },
+          { "date": "Juin 2001", "event": "Les Irlandais rejettent le traité de Nice (ils l'approuvent en 2002)." },
+          { "date": "29 mai et 1er juin 2005", "event": "La France (près de 55 % de « non ») puis les Pays-Bas rejettent le **traité établissant une Constitution pour l'Europe**." },
+          { "date": "13 décembre 2007", "event": "Signature du **traité de Lisbonne**, qui reprend l'essentiel du projet de Constitution ; en France, il est ratifié par le Parlement, sans référendum." },
+          { "date": "12 juin 2008", "event": "« Non » irlandais au traité de Lisbonne ; « oui » lors d'un second référendum en octobre 2009." },
+          { "date": "1er décembre 2009", "event": "Entrée en vigueur du traité de Lisbonne." },
+          { "date": "5 juillet 2015", "event": "En pleine crise de la dette, les Grecs rejettent par référendum le plan proposé par leurs créanciers européens ; leur gouvernement accepte pourtant un nouveau plan quelques jours plus tard." },
+          { "date": "23 juin 2016", "event": "Les Britanniques votent à environ 52 % pour quitter l'UE (**Brexit**)." },
+          { "date": "Décembre 2017", "event": "La Commission engage contre la Pologne la procédure de l'**article 7** (risque de violation grave de l'État de droit) ; le Parlement fait de même contre la Hongrie en septembre 2018." },
+          { "date": "31 janvier 2020", "event": "Le Royaume-Uni quitte l'Union européenne." },
+          { "date": "6-9 juin 2024", "event": "Élections européennes : 720 députés élus, participation d'un peu plus de 50 % ; Ursula von der Leyen est réélue présidente de la Commission par le Parlement en juillet." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Démocratie représentative (dans l'UE)", "definition": "Les citoyens sont représentés par les députés européens qu'ils élisent directement, et indirectement par leurs gouvernements nationaux, eux-mêmes issus d'élections (article 10 du traité sur l'Union européenne)." },
+          { "term": "Démocratie déléguée", "definition": "Pouvoir exercé par des institutions **non élues** (Commission, Banque centrale européenne, Cour de justice), auxquelles les États ont délégué des compétences par des traités qu'ils ont ratifiés. Leur légitimité repose sur l'expertise, l'indépendance et le respect du droit, plus que sur le vote." },
+          { "term": "Supranationalité", "definition": "Fait que des institutions placées au-dessus des États prennent des décisions qui s'imposent à eux (Commission, Cour de justice, BCE). S'oppose à l'**intergouvernementalité**, où les États décident entre eux (Conseil européen)." },
+          { "term": "Citoyenneté européenne", "definition": "Créée par le traité de Maastricht (1992), elle s'ajoute à la nationalité : liberté de circuler et de s'installer, droit de vote et d'éligibilité aux élections européennes et municipales dans le pays de résidence, protection consulaire." },
+          { "term": "Déficit démocratique", "definition": "Critique selon laquelle les décisions européennes sont prises loin des citoyens, par des institutions peu connues ou non élues, sans véritable débat public européen." },
+          { "term": "Euroscepticisme", "definition": "Méfiance ou hostilité envers la construction européenne : certains veulent la réformer (moins de pouvoirs pour Bruxelles), d'autres en sortir (souverainistes)." },
+          { "term": "État de droit", "definition": "Principe selon lequel les gouvernants sont soumis au droit, sous le contrôle de juges indépendants. C'est une des valeurs de l'UE (article 2 du traité sur l'Union européenne)." },
+          { "term": "Procédure législative ordinaire", "definition": "Procédure par laquelle la plupart des lois européennes sont adoptées : la Commission propose, le **Parlement** et le **Conseil** votent à égalité (ancienne « codécision », créée en 1992)." },
+          { "term": "Initiative citoyenne européenne", "definition": "Depuis le traité de Lisbonne, au moins un million de citoyens venant d'au moins sept États membres peuvent demander à la Commission de proposer un texte. Elle n'est pas obligée de le faire." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le fonctionnement de l'Union européenne : démocratie représentative et démocratie déléguée",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "extrait",
+        "title": "Traité sur l'Union européenne, article 10 (extrait)",
+        "author": "Version issue du traité de Lisbonne (2007)",
+        "lines": [
+          "1. Le fonctionnement de l'Union est fondé sur la démocratie représentative.",
+          "2. Les citoyens sont directement représentés, au niveau de l'Union, au Parlement européen.",
+          "Les États membres sont représentés au Conseil européen par leur chef d'État ou de gouvernement et au Conseil par leurs gouvernements, eux-mêmes démocratiquement responsables, soit devant leurs parlements nationaux, soit devant leurs citoyens.",
+          "3. Tout citoyen a le droit de participer à la vie démocratique de l'Union. Les décisions sont prises aussi ouvertement et aussi près que possible des citoyens."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une double représentation : les citoyens et les États",
+        "text": "Le **Parlement européen** représente les citoyens. Élu au suffrage universel direct tous les cinq ans depuis 1979, il compte **720 députés** depuis 2024, répartis par États selon leur population. Ses pouvoirs ont beaucoup augmenté : il vote la plupart des lois européennes et le budget avec le Conseil, il élit le président de la Commission, approuve le collège des commissaires et peut le renverser par une motion de censure. En 1999, mise en cause par le Parlement pour des affaires de mauvaise gestion, la Commission Santer a démissionné.\n\nLes **États** sont représentés par deux institutions. Le **Conseil européen** réunit les chefs d'État ou de gouvernement : il fixe les grandes orientations. Le **Conseil de l'Union européenne** réunit les ministres des États selon les sujets ; il vote les lois avec le Parlement, souvent à la **majorité qualifiée** (55 % des États représentant 65 % de la population). Ces dirigeants sont légitimes parce qu'ils sont issus d'élections nationales : c'est une légitimité **indirecte**.\n\nCette double représentation fait de l'UE un système original, ni État fédéral ni simple alliance d'États. Elle rend aussi les décisions difficiles à comprendre pour les citoyens, qui ne savent pas toujours « qui décide »."
+      },
+      {
+        "type": "texte",
+        "title": "Des institutions non élues : la démocratie déléguée",
+        "text": "Une partie importante du pouvoir revient à des institutions **non élues**. La **Commission européenne** (un commissaire par État) a le monopole de l'**initiative** des lois, veille à l'application des traités et négocie les accords commerciaux. Son président est proposé par le Conseil européen « en tenant compte » des élections européennes, puis élu par le Parlement : en 2014, les partis ont présenté des « têtes de liste » (Spitzenkandidaten) et Jean-Claude Juncker, candidat du parti arrivé en tête, est devenu président. Mais en 2019, Ursula von der Leyen a été choisie sans avoir été tête de liste.\n\nLa **Banque centrale européenne** (Francfort), **indépendante** des gouvernements, conduit la politique monétaire de la zone euro. La **Cour de justice de l'UE** (Luxembourg) fait respecter le droit européen, qui l'emporte sur les lois nationales.\n\nCes institutions tirent leur légitimité de la **délégation** consentie par les États dans les traités, ratifiés par les parlements nationaux ou par référendum, et de leur compétence. Pour leurs partisans, cette délégation garantit des décisions stables, à l'abri des pressions électorales. Pour leurs critiques, elle crée un **déficit démocratique** : des choix politiques majeurs (concurrence, monnaie, règles budgétaires) échappent au vote des citoyens."
+      },
+      {
+        "type": "tableau",
+        "title": "Les principales institutions et leur légitimité",
+        "columns": ["Institution", "Composition", "Rôle", "Légitimité"],
+        "rows": [
+          ["Parlement européen (Strasbourg, Bruxelles)", "720 députés élus pour 5 ans", "Vote les lois et le budget, élit le président de la Commission, contrôle la Commission", "Directe : suffrage universel"],
+          ["Conseil européen", "Chefs d'État ou de gouvernement + son président + président de la Commission", "Fixe les grandes orientations, propose le président de la Commission", "Indirecte : dirigeants élus dans leur pays"],
+          ["Conseil de l'UE", "Ministres des 27 États", "Vote les lois et le budget avec le Parlement", "Indirecte : gouvernements nationaux"],
+          ["Commission européenne (Bruxelles)", "27 commissaires", "Propose les lois, exécute, contrôle l'application des traités", "Déléguée : traités, investiture par le Parlement"],
+          ["Cour de justice, BCE", "Juges et banquiers centraux nommés", "Font respecter le droit ; politique monétaire", "Déléguée : traités, indépendance, expertise"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'Union européenne face aux citoyens et aux États : les remises en question depuis 1992",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Des citoyens qui disent « non » ou qui s'abstiennent",
+        "text": "Le **traité de Maastricht** (1992) marque un tournant : l'Europe ne s'occupe plus seulement d'économie, elle crée une monnaie unique et une citoyenneté. Les peuples sont davantage consultés, et la contestation apparaît : « non » danois en juin 1992, « oui » français très serré en septembre (environ 51 %). C'est la fin du « consensus permissif » : la construction européenne ne se fait plus sans débat.\n\nLes **référendums négatifs** se succèdent : Irlande (traité de Nice, 2001 ; traité de Lisbonne, 2008), France et Pays-Bas (traité constitutionnel, 2005). Le traité de Lisbonne (2007), qui reprend l'essentiel du texte rejeté en 2005, est ratifié en France par le Parlement : pour une partie des électeurs, leur vote n'a pas été respecté. En Grèce, en 2015, le « non » au plan des créanciers est suivi d'un accord imposé par la crise financière.\n\nL'**abstention** aux élections européennes progresse de 1979 (environ 62 % de participation) à 2014 (environ 43 %), avant de remonter un peu en 2019 et 2024 (environ 50 %). Les partis **eurosceptiques** progressent. Le **Brexit** est la contestation la plus forte : le 23 juin 2016, les Britanniques votent pour quitter l'Union, au nom de la souveraineté (« Take back control ») ; le Royaume-Uni sort le 31 janvier 2020."
+      },
+      {
+        "type": "texte",
+        "title": "Des États qui contestent les règles communes",
+        "text": "La contestation vient aussi de **gouvernements**. En **Hongrie**, le gouvernement de Viktor Orbán, au pouvoir depuis 2010, défend une « démocratie illibérale » et est accusé de porter atteinte à l'indépendance des juges et des médias. En **Pologne**, le parti Droit et Justice (PiS), au pouvoir de 2015 à 2023, a réformé la justice d'une façon jugée contraire à l'État de droit par la Cour de justice de l'UE. L'Union a engagé la procédure de l'**article 7** (qui peut suspendre les droits de vote d'un État) et, depuis 2021, elle peut **suspendre des fonds européens** en cas d'atteinte à l'État de droit, ce qu'elle a fait contre la Hongrie.\n\nD'autres tensions opposent les États à l'UE : la crise de la dette (2010-2015), quand des règles budgétaires et des plans d'austérité ont été imposés à la Grèce ou au Portugal ; la crise migratoire de 2015, quand plusieurs États ont refusé la répartition des demandeurs d'asile ; les décisions de cours constitutionnelles nationales qui contestent la primauté du droit européen.\n\nL'Union cherche à répondre à ces critiques : pouvoirs accrus du Parlement (traité de Lisbonne), rôle des parlements nationaux dans le contrôle de la **subsidiarité**, **initiative citoyenne européenne**, Conférence sur l'avenir de l'Europe (2021-2022) avec des panels de citoyens tirés au sort."
+      },
+      {
+        "type": "tableau",
+        "title": "Les principaux référendums sur l'Europe depuis 1992",
+        "columns": ["Date", "Pays", "Objet", "Résultat"],
+        "rows": [
+          ["2 juin 1992", "Danemark", "Traité de Maastricht", "Non (oui en 1993 après dérogations)"],
+          ["20 septembre 1992", "France", "Traité de Maastricht", "Oui, environ 51 %"],
+          ["7 juin 2001", "Irlande", "Traité de Nice", "Non (oui en 2002)"],
+          ["29 mai 2005", "France", "Traité constitutionnel", "Non, près de 55 %"],
+          ["1er juin 2005", "Pays-Bas", "Traité constitutionnel", "Non, environ 62 %"],
+          ["12 juin 2008", "Irlande", "Traité de Lisbonne", "Non (oui en 2009)"],
+          ["23 juin 2016", "Royaume-Uni", "Maintien dans l'UE", "Sortie, environ 52 %"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « L'Union européenne est-elle démocratique ? »",
+        "parts": [
+          { "title": "I. Une Union fondée sur la démocratie représentative", "points": ["A. Des citoyens représentés directement au Parlement européen depuis 1979", "B. Des États représentés par des gouvernements élus (Conseil européen, Conseil de l'UE)", "C. Un Parlement aux pouvoirs croissants (codécision depuis 1992, élection du président de la Commission)"] },
+          { "title": "II. Une Union qui fonctionne aussi par délégation", "points": ["A. Des institutions non élues et puissantes (Commission, BCE, Cour de justice)", "B. Une légitimité fondée sur les traités et l'expertise", "C. La critique du déficit démocratique"] },
+          { "title": "III. Une Union contestée depuis 1992, qui cherche à se démocratiser", "points": ["A. Référendums négatifs, abstention et euroscepticisme, jusqu'au Brexit", "B. Des États qui remettent en cause l'État de droit (Hongrie, Pologne)", "C. Les réponses : initiative citoyenne, Spitzenkandidaten, panels de citoyens"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser des données électorales dans une étude critique",
+        "steps": [
+          "Je présente le document : source (Parlement européen, ministère de l'Intérieur), date, type de données (taux de participation, résultats).",
+          "Je dégage l'**évolution générale** avec des chiffres précis (début, fin, point le plus bas ou le plus haut).",
+          "Je **compare** (entre pays, entre types d'élections) et je repère les exceptions.",
+          "J'**explique** avec mes connaissances (contexte, enjeux, crises).",
+          "Je garde un **regard critique** : ce que les chiffres ne montrent pas (abstention ne veut pas toujours dire rejet de l'Europe)."
+        ],
+        "example": "Participation aux élections européennes dans l'UE : environ 62 % en 1979, environ 43 % en 2009 et 2014, un peu plus de 50 % en 2019 et 2024. Évolution : une baisse continue pendant 35 ans, puis une remontée. Explications : l'élargissement à des pays où la participation est faible, le sentiment que le Parlement compte peu et la défiance envers l'UE expliquent la baisse ; la remontée de 2019 s'explique par des enjeux plus visibles (Brexit, climat, migrations). Limite : la moyenne cache de grands écarts, puisque le vote est obligatoire en Belgique et au Luxembourg."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne confonds pas le **Conseil européen** (chefs d'État ou de gouvernement), le **Conseil de l'UE** (ministres) et le **Conseil de l'Europe** (organisation de 46 États, distincte de l'UE, qui veille aux droits de l'homme).",
+          "La Commission n'est pas élue par les citoyens, mais elle n'est pas sans légitimité : son président est **élu par le Parlement** et le collège doit être approuvé par lui.",
+          "Le Parlement européen n'a pas l'**initiative** des lois : c'est la Commission qui propose.",
+          "Le Brexit n'est pas un référendum de 2020 : le vote a lieu le **23 juin 2016**, la sortie effective le **31 janvier 2020**.",
+          "Euroscepticisme ne veut pas toujours dire volonté de sortir de l'UE : beaucoup d'eurosceptiques veulent seulement la réformer."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Trois légitimités : **directe** (Parlement), **indirecte** (Conseils, par les gouvernements élus), **déléguée** (Commission, BCE, Cour).",
+          "1979 : premier vote ; 1992 : Maastricht et premiers doutes ; 2005 : double « non » ; 2016 : Brexit.",
+          "Qui propose ? La Commission. Qui vote ? Le Parlement et le Conseil. Qui oriente ? Le Conseil européen."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi dit-on que l'UE repose sur une double légitimité démocratique ?", "answer": "Parce que les citoyens y sont représentés de deux façons, comme le dit l'article 10 du traité sur l'Union européenne : directement par les députés européens qu'ils élisent au suffrage universel depuis 1979, et indirectement par leurs gouvernements nationaux, issus d'élections, qui siègent au Conseil européen et au Conseil de l'UE. Les lois sont d'ailleurs votées à la fois par le Parlement et par le Conseil." },
+          { "question": "Qu'appelle-t-on « démocratie déléguée » dans l'Union européenne ? Donne deux exemples.", "answer": "C'est le fait que des institutions non élues exercent un pouvoir important parce que les États leur ont délégué des compétences par des traités ratifiés démocratiquement. Exemples : la Commission européenne, qui propose les lois et contrôle l'application des traités ; la Banque centrale européenne, indépendante, qui conduit la politique monétaire de la zone euro. On peut aussi citer la Cour de justice de l'UE." },
+          { "question": "Montre que le traité de Maastricht marque le début des remises en question de l'UE.", "answer": "Signé en 1992, le traité de Maastricht élargit fortement les compétences européennes (monnaie unique, citoyenneté européenne, politique étrangère commune). Il est soumis à référendum dans plusieurs pays : les Danois le rejettent le 2 juin 1992 et les Français ne l'approuvent qu'à environ 51 % le 20 septembre. La construction européenne devient un sujet de débat et d'opposition, ce qui annonce les « non » de 2005 et le Brexit de 2016." },
+          { "question": "Pourquoi le traité de Lisbonne a-t-il alimenté la critique du déficit démocratique en France ?", "answer": "En 2005, les Français avaient rejeté par référendum (près de 55 % de « non ») le traité établissant une Constitution pour l'Europe. Le traité de Lisbonne, signé en 2007, reprend l'essentiel de ce texte, mais il a été ratifié en France par le Parlement, sans nouveau référendum. Une partie des citoyens a eu le sentiment que leur vote avait été contourné." },
+          { "question": "Question problématisée : comment l'Union européenne répond-elle aux remises en question de sa légitimité démocratique ?", "answer": "Les remises en question viennent des citoyens (référendums négatifs, abstention, euroscepticisme, Brexit) et de certains États (atteintes à l'État de droit en Hongrie et en Pologne). L'UE répond d'abord en renforçant la démocratie représentative : le Parlement vote la plupart des lois depuis Lisbonne et élit le président de la Commission, en lien avec les élections européennes (Spitzenkandidaten en 2014). Elle développe la participation : initiative citoyenne européenne, Conférence sur l'avenir de l'Europe (2021-2022). Elle défend ses valeurs : procédure de l'article 7, suspension de fonds européens. Ces réponses restent limitées : la Commission n'est pas tenue de suivre une initiative citoyenne et la participation électorale reste autour de 50 %." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Depuis quand le Parlement européen est-il élu au suffrage universel direct ?", "choix": ["1957", "1979", "1992", "2009"], "reponse": 1, "explication": "La première élection directe a lieu en juin 1979 ; avant, les députés européens étaient désignés par les parlements nationaux." },
+    { "question": "Quelle institution européenne a l'initiative des lois ?", "choix": ["Le Parlement européen", "Le Conseil européen", "La Commission européenne", "La Cour de justice"], "reponse": 2, "explication": "La Commission propose ; le Parlement et le Conseil de l'UE votent." },
+    { "question": "Quel traité crée la citoyenneté européenne ?", "choix": ["Le traité de Maastricht (1992)", "Le traité de Rome (1957)", "Le traité de Nice (2001)", "Le traité de Lisbonne (2007)"], "reponse": 0, "explication": "Le traité de Maastricht crée l'Union européenne et la citoyenneté européenne (vote aux élections municipales et européennes dans le pays de résidence)." },
+    { "question": "Quels peuples rejettent le traité constitutionnel européen en 2005 ?", "choix": ["Les Danois et les Irlandais", "Les Britanniques et les Grecs", "Les Allemands et les Italiens", "Les Français et les Néerlandais"], "reponse": 3, "explication": "La France le 29 mai 2005, puis les Pays-Bas le 1er juin 2005." },
+    { "question": "Qu'appelle-t-on « démocratie déléguée » dans l'UE ?", "choix": ["Le vote des citoyens par référendum", "Le pouvoir d'institutions non élues auxquelles les États ont confié des compétences", "L'élection des députés européens", "Le droit de vote des étrangers"], "reponse": 1, "explication": "La Commission, la BCE ou la Cour de justice agissent par délégation des États, inscrite dans les traités." },
+    { "question": "Quand le Royaume-Uni quitte-t-il effectivement l'Union européenne ?", "choix": ["Le 23 juin 2016", "Le 29 mars 2019", "Le 31 janvier 2020", "Le 1er janvier 2021"], "reponse": 2, "explication": "Le référendum a lieu en 2016, la sortie le 31 janvier 2020 ; la période de transition se termine le 31 décembre 2020." },
+    { "question": "Que permet l'initiative citoyenne européenne ?", "choix": ["À un million de citoyens d'au moins sept États de demander à la Commission de proposer un texte", "Aux citoyens de renverser la Commission", "D'organiser un référendum dans toute l'UE", "D'élire directement le président du Conseil européen"], "reponse": 0, "explication": "Créée par le traité de Lisbonne, elle invite la Commission à agir, mais ne l'y oblige pas." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Traité sur l'Union européenne, version consolidée (EUR-Lex)", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016M010" },
+    { "titre": "Élections européennes de 2024 (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Élections_européennes_de_2024" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,266 @@
+{
+  "format": 1,
+  "id": "maths-techno/automatismes-fonctions-et-graphiques",
+  "titre": "Automatismes : fonctions, graphiques et droites",
+  "theme": "Automatismes",
+  "resume": "Lire un graphique (échelles, images, antécédents, variations), résoudre graphiquement f(x) = k ou f(x) < k, trouver un signe, et maîtriser les droites : équation réduite, coefficient directeur, tracé.",
+  "dureeMin": 40,
+  "motsCles": [
+    "automatismes",
+    "lecture graphique",
+    "image",
+    "antécédent",
+    "résolution graphique",
+    "tableau de variations",
+    "signe d'une fonction",
+    "fonction affine",
+    "équation réduite",
+    "coefficient directeur",
+    "ordonnée à l'origine"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Sur la courbe de f, un point a pour coordonnées (x ; f(x)) : on lit les **images** sur l'axe des ordonnées et les **antécédents** sur l'axe des abscisses.",
+          "Les solutions de **f(x) = k** sont les abscisses des points de la courbe situés **sur** la droite horizontale y = k ; celles de **f(x) < k** sont les abscisses des points situés **en dessous**.",
+          "f(x) ≥ 0 là où la courbe est **au-dessus** de l'axe des abscisses ; f(x) ≤ 0 là où elle est en dessous.",
+          "Une fonction **affine** f(x) = mx + p est représentée par une **droite** d'équation réduite y = mx + p : m est le **coefficient directeur**, p l'**ordonnée à l'origine**.",
+          "Entre deux points A et B d'une droite non verticale : **m = (y_B − y_A) / (x_B − x_A)**."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Lire un graphique",
+        "subtitle": "Grandeurs, unités, échelles"
+      },
+      {
+        "type": "liste",
+        "title": "Avant toute lecture",
+        "items": [
+          "Repérer quelle **grandeur** est en abscisse et laquelle est en ordonnée, avec leurs **unités** (heures, euros, milliers d'habitants…).",
+          "Repérer l'**échelle** de chaque axe (un carreau = 1 ? 5 ? 0,5 ?) et l'origine du repère, qui n'est pas toujours (0 ; 0).",
+          "Lire les **variations** : la grandeur augmente (courbe qui monte) ou diminue (courbe qui descend).",
+          "Lire l'allure : une croissance qui **accélère** (la courbe monte de plus en plus vite), qui **ralentit** (elle monte de moins en moins vite), ou un **doublement régulier** (la valeur double à intervalles de temps égaux).",
+          "Estimer une valeur atteinte, un antécédent ou le moment où un **seuil** est franchi, en traçant des pointillés jusqu'aux axes."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire des fonctions",
+        "items": [
+          {
+            "term": "Image",
+            "definition": "f(a) est l'image de a par f : l'ordonnée du point de la courbe d'abscisse a. Chaque nombre a au plus une image."
+          },
+          {
+            "term": "Antécédent",
+            "definition": "Un antécédent de b est un nombre x tel que f(x) = b. Un nombre peut avoir zéro, un ou plusieurs antécédents."
+          },
+          {
+            "term": "Fonction croissante",
+            "definition": "Sur un intervalle I, quand x augmente, f(x) augmente aussi : la courbe monte de gauche à droite."
+          },
+          {
+            "term": "Fonction décroissante",
+            "definition": "Sur un intervalle I, quand x augmente, f(x) diminue : la courbe descend de gauche à droite."
+          },
+          {
+            "term": "Maximum, minimum",
+            "definition": "Plus grande (ou plus petite) valeur prise par f(x) sur un intervalle, et la valeur de x où elle est atteinte."
+          },
+          {
+            "term": "Équation de courbe",
+            "definition": "Un point M(a ; b) est sur la courbe d'équation y = f(x) si et seulement si b = f(a)."
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Résoudre graphiquement f(x) = k ou f(x) < k",
+        "steps": [
+          "Tracer la droite horizontale d'équation y = k.",
+          "Repérer les points d'intersection avec la courbe et lire leurs abscisses : ce sont les solutions de f(x) = k.",
+          "Pour f(x) < k, repérer les parties de la courbe strictement **en dessous** de la droite et lire les intervalles d'abscisses correspondants (crochets ouverts aux points d'intersection).",
+          "Pour f(x) ≤ g(x), comparer de même les deux courbes : on garde les x où la courbe de f est en dessous de celle de g ou la touche."
+        ],
+        "example": "Une fonction f est définie sur [0 ; 6]. Sa courbe part de (0 ; 5), descend jusqu'à (3 ; −4) puis remonte jusqu'à (6 ; 5), et coupe la droite y = 1 aux points d'abscisses 1 et 5. Alors f(x) = 1 a pour solutions 1 et 5, et f(x) < 1 a pour solutions l'intervalle ]1 ; 5[."
+      },
+      {
+        "type": "exemple",
+        "title": "Du graphique au tableau de variations",
+        "statement": "La courbe d'une fonction g définie sur [−3 ; 4] passe par (−3 ; 2), monte jusqu'à (1 ; 5), puis descend jusqu'à (4 ; −1). Elle coupe l'axe des abscisses en x = 3. Donner les variations de g, son maximum et son signe.",
+        "solution": "g est **croissante** sur [−3 ; 1] et **décroissante** sur [1 ; 4]. Son **maximum** sur [−3 ; 4] est 5, atteint en x = 1 ; son minimum est −1, atteint en x = 4. Signe : g(x) ≥ 0 sur [−3 ; 3] (courbe au-dessus de l'axe ou dessus) et g(x) < 0 sur ]3 ; 4]."
+      },
+      {
+        "type": "partie",
+        "title": "Droites et fonctions affines",
+        "subtitle": "y = mx + p"
+      },
+      {
+        "type": "formules",
+        "title": "Droites",
+        "items": [
+          {
+            "formula": "f(x) = mx",
+            "legend": "Fonction linéaire : droite passant par l'origine (situation de proportionnalité)."
+          },
+          {
+            "formula": "f(x) = mx + p",
+            "legend": "Fonction affine : droite d'équation réduite y = mx + p, qui coupe l'axe des ordonnées au point (0 ; p)."
+          },
+          {
+            "formula": "m = (y_B − y_A) / (x_B − x_A)",
+            "legend": "Coefficient directeur de la droite (AB) avec x_A différent de x_B. Quand x augmente de 1, y varie de m."
+          },
+          {
+            "formula": "p = y_A − m × x_A",
+            "legend": "Ordonnée à l'origine, une fois m connu, à partir d'un point A de la droite."
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Trouver l'équation réduite d'une droite passant par deux points",
+        "steps": [
+          "Calculer le coefficient directeur m = (y_B − y_A) / (x_B − x_A).",
+          "Remplacer x et y par les coordonnées d'un des points dans y = mx + p pour trouver p.",
+          "Vérifier avec l'autre point."
+        ],
+        "example": "A(−2 ; 5) et B(2 ; −3). m = (−3 − 5) / (2 − (−2)) = −8 / 4 = −2. Avec A : 5 = −2 × (−2) + p, donc p = 1. Équation : y = −2x + 1. Vérification avec B : −2 × 2 + 1 = −3."
+      },
+      {
+        "type": "methode",
+        "title": "Tracer ou lire une droite",
+        "steps": [
+          "Placer le point (0 ; p) sur l'axe des ordonnées.",
+          "Depuis ce point, avancer de 1 vers la droite et monter de m (descendre si m est négatif) : on obtient un second point.",
+          "Pour lire m sur un graphique : choisir deux points bien placés de la droite et faire « déplacement vertical / déplacement horizontal ».",
+          "Une droite qui monte a un m positif, une droite qui descend un m négatif, une droite horizontale a m = 0."
+        ],
+        "example": "y = 0,5x − 2 : on place (0 ; −2), puis on avance de 2 et on monte de 1 pour arriver en (2 ; −1)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges classiques",
+        "items": [
+          "Ne pas inverser images et antécédents : l'image se lit sur l'axe **vertical**, l'antécédent sur l'axe **horizontal**.",
+          "Lire les **échelles** : si un carreau vaut 5, deux carreaux valent 10, pas 2.",
+          "Dans la formule du coefficient directeur, garder le **même ordre** des points en haut et en bas.",
+          "Une solution d'inéquation est un **intervalle** de x, pas une valeur de y.",
+          "Dans y = mx + p, p est l'ordonnée du point d'abscisse 0, pas le point où la droite coupe l'axe des abscisses."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Le point A(2 ; 5) est-il sur la courbe d'équation y = x² + 1 ? Et B(−3 ; 8) ?",
+            "answer": "2² + 1 = 5 : A est sur la courbe. (−3)² + 1 = 10, différent de 8 : B n'est pas sur la courbe."
+          },
+          {
+            "question": "Déterminer l'équation réduite de la droite passant par A(1 ; 3) et B(4 ; 9).",
+            "answer": "m = (9 − 3) / (4 − 1) = 6 / 3 = 2. Avec A : 3 = 2 × 1 + p donc p = 1. Équation : y = 2x + 1 (vérification : 2 × 4 + 1 = 9)."
+          },
+          {
+            "question": "Une droite passe par (0 ; 4) et descend de 3 quand x augmente de 1. Donner son équation et le point où elle coupe l'axe des abscisses.",
+            "answer": "p = 4 et m = −3 : y = −3x + 4. Elle coupe l'axe des abscisses quand y = 0 : −3x + 4 = 0, donc x = 4/3."
+          },
+          {
+            "question": "La courbe de h sur [0 ; 10] est au-dessus de l'axe des abscisses sur [0 ; 2[, le coupe en 2 et en 7, et est en dessous sur ]2 ; 7[ et au-dessus sur ]7 ; 10]. Donner le signe de h.",
+            "answer": "h(x) > 0 sur [0 ; 2[ et sur ]7 ; 10] ; h(x) = 0 pour x = 2 et x = 7 ; h(x) < 0 sur ]2 ; 7[."
+          },
+          {
+            "question": "Le prix d'une course de taxi est donné par P(d) = 1,5d + 4 (d en km, P en euros). Interpréter 1,5 et 4, puis calculer le prix pour 12 km.",
+            "answer": "4 € est la prise en charge (prix pour 0 km) : c'est l'ordonnée à l'origine. 1,5 € est le prix de chaque kilomètre : c'est le coefficient directeur. P(12) = 1,5 × 12 + 4 = 22 €."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Sur la courbe de f, le point (3 ; 7) signifie :",
+      "choix": [
+        "f(7) = 3",
+        "f(3) = 7",
+        "3 est l'image de 7",
+        "7 est un antécédent de 3"
+      ],
+      "reponse": 1,
+      "explication": "Un point de la courbe a pour coordonnées (x ; f(x)) : ici f(3) = 7, 7 est l'image de 3."
+    },
+    {
+      "question": "Le coefficient directeur de la droite passant par A(1 ; 2) et B(3 ; 8) est :",
+      "choix": [
+        "3",
+        "1/3",
+        "6",
+        "2"
+      ],
+      "reponse": 0,
+      "explication": "(8 − 2) / (3 − 1) = 6 / 2 = 3."
+    },
+    {
+      "question": "La droite d'équation y = −2x + 5 coupe l'axe des ordonnées au point :",
+      "choix": [
+        "(5 ; 0)",
+        "(0 ; −2)",
+        "(0 ; 5)",
+        "(2,5 ; 0)"
+      ],
+      "reponse": 2,
+      "explication": "Pour x = 0, y = 5 : c'est l'ordonnée à l'origine."
+    },
+    {
+      "question": "Pour résoudre graphiquement f(x) > 2, on cherche les abscisses des points de la courbe :",
+      "choix": [
+        "sur la droite y = 2",
+        "au-dessus de la droite y = 2",
+        "en dessous de la droite y = 2",
+        "sur l'axe des abscisses"
+      ],
+      "reponse": 1,
+      "explication": "f(x) > 2 : l'ordonnée des points doit être strictement supérieure à 2."
+    },
+    {
+      "question": "Une droite descend de gauche à droite. Son coefficient directeur est :",
+      "choix": [
+        "nul",
+        "positif",
+        "égal à l'ordonnée à l'origine",
+        "négatif"
+      ],
+      "reponse": 3,
+      "explication": "Quand x augmente, y diminue : m < 0."
+    },
+    {
+      "question": "Quelle fonction est représentée par une droite passant par l'origine ?",
+      "choix": [
+        "f(x) = 4x",
+        "f(x) = 4x + 1",
+        "f(x) = x²",
+        "f(x) = 4"
+      ],
+      "reponse": 0,
+      "explication": "Une fonction linéaire f(x) = mx donne une droite passant par (0 ; 0)."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+    },
+    {
+      "titre": "Programme de mathématiques de seconde générale et technologique, automatismes (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

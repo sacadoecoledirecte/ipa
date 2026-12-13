@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "id": "hggsp/tracer-des-frontieres",
+  "titre": "Tracer des frontières : une approche géopolitique",
+  "theme": "Thème 3 : Étudier les divisions politiques du monde : les frontières",
+  "resume": "Les frontières dans le monde d'aujourd'hui, puis trois raisons de tracer une frontière : se protéger (le limes rhénan), se partager des territoires (la conférence de Berlin et le partage de l'Afrique), séparer deux systèmes politiques (les deux Corées).",
+  "dureeMin": 50,
+  "motsCles": ["frontière", "limes", "Empire romain", "Rhin", "conférence de Berlin", "partage de l'Afrique", "colonisation", "Corée du Nord", "Corée du Sud", "DMZ", "38e parallèle", "espace transfrontalier", "mur"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **frontière** est une limite politique qui sépare deux souverainetés. C'est à la fois une **ligne de séparation** et une **zone de contact** : elle peut être ouverte ou fermée, matérialisée (mur, barrière) ou non.",
+          "Les frontières sont de plus en plus **nombreuses** (193 États membres de l'ONU) et parfois plus **fermées** (murs), mais aussi plus **ouvertes** dans des **espaces transfrontaliers** (Europe).",
+          "Les acteurs tracent des frontières pour des raisons géopolitiques : **se protéger**, **se partager des territoires**, **séparer des systèmes politiques**.",
+          "**Se protéger** : le **limes rhénan** marque la limite de l'Empire romain face aux peuples germaniques du Ier au Ve siècle ; c'est une frontière défensive mais aussi un lieu d'échanges.",
+          "**Se partager des territoires** : la **conférence de Berlin** (1884-1885) fixe des règles pour l'occupation de l'Afrique par les Européens ; le partage qui suit trace des frontières souvent artificielles, conservées à l'indépendance.",
+          "**Séparer deux systèmes politiques** : la **frontière entre les deux Corées**, née de la guerre froide (1945-1953), est l'une des plus fermées et militarisées du monde."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi les acteurs politiques tracent-ils des frontières, et quelles conséquences ce tracé a-t-il sur les territoires et les sociétés ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Frontière", "definition": "Limite séparant deux territoires sur lesquels s'exercent deux souverainetés différentes. Elle est d'abord tracée sur un traité ou une carte (**délimitation**), puis matérialisée sur le terrain (**démarcation**)." },
+          { "term": "Marche", "definition": "Zone frontalière aux limites floues, souvent militarisée. Avant l'époque moderne, les limites des États étaient souvent des marches plutôt que des lignes précises." },
+          { "term": "Frontière naturelle", "definition": "Frontière qui s'appuie sur un élément du relief ou de l'hydrographie (fleuve, montagne). L'expression est trompeuse : toute frontière est un **choix politique**." },
+          { "term": "Frontière géométrique", "definition": "Frontière en ligne droite, qui suit un méridien ou un parallèle, souvent tracée sur une carte sans tenir compte des populations (Afrique, Amérique du Nord)." },
+          { "term": "Limes", "definition": "Frontière fortifiée de l'Empire romain : un fleuve ou une ligne de fortifications (fossé, palissade, tours, forts), en arrière de laquelle stationnent les troupes." },
+          { "term": "Zone démilitarisée (DMZ)", "definition": "Zone tampon où les armées n'ont pas le droit de stationner, comme celle qui sépare les deux Corées depuis 1953." },
+          { "term": "Espace transfrontalier", "definition": "Espace de part et d'autre d'une frontière, organisé par les échanges et la coopération (travailleurs frontaliers, transports, projets communs)." },
+          { "term": "Intangibilité des frontières", "definition": "Principe adopté par l'Organisation de l'unité africaine en 1964 : les États africains conservent les frontières héritées de la colonisation, pour éviter les conflits." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les frontières dans le monde d'aujourd'hui",
+        "subtitle": "Introduction du thème"
+      },
+      {
+        "type": "texte",
+        "title": "Des frontières plus nombreuses, plus ou moins marquées, parfois dépassées",
+        "text": "Les frontières n'ont jamais été aussi **nombreuses**. La décolonisation, puis l'éclatement de l'URSS et de la Yougoslavie au début des années 1990, ont multiplié les États : l'ONU compte 193 membres, le dernier admis étant le **Soudan du Sud** en 2011. Des dizaines de milliers de kilomètres de frontières nouvelles ont été tracés depuis 1991. Certaines restent contestées (Cachemire, mer de Chine méridionale, Ukraine).\n\nLes frontières sont **plus ou moins marquées**. Certaines sont presque invisibles, comme entre la France et la Belgique. D'autres sont fortement surveillées ou fermées par des **murs** et des barrières : entre les États-Unis et le Mexique, entre l'Inde et le Bangladesh, entre Israël et la Cisjordanie, aux frontières extérieures de l'Union européenne. Les chercheurs en comptent plusieurs dizaines dans le monde. Ces murs servent à lutter contre les migrations, le terrorisme ou les trafics, ou à affirmer une souveraineté.\n\nEnfin, les frontières sont aussi des lieux d'**ouverture**. Des **espaces transfrontaliers** se développent grâce aux échanges : agglomérations transfrontalières (Grand Genève, Eurométropole Lille-Courtrai-Tournai), villes jumelles comme San Diego et Tijuana, coopérations régionales. La frontière crée alors des ressources (différences de salaires, de prix, de règles) qui attirent les flux."
+      },
+      {
+        "type": "partie",
+        "title": "Pour se protéger : le limes rhénan",
+        "subtitle": "Partie 1 · Ier-Ve siècle"
+      },
+      {
+        "type": "texte",
+        "title": "Une frontière militaire de l'Empire romain",
+        "text": "Après la conquête de la Gaule par César (58-51 av. J.-C.), le **Rhin** devient la limite entre le monde romain et les peuples germaniques. Auguste tente de conquérir la Germanie jusqu'à l'Elbe, mais trois légions sont anéanties lors de la **défaite de Varus** dans la forêt de Teutobourg en **9 apr. J.-C.** Rome renonce alors à aller plus loin : le Rhin devient une frontière durable.\n\nLe **limes rhénan** est d'abord une **frontière fluviale**, surveillée par une flotte et jalonnée de **camps légionnaires** : Xanten, Neuss, Bonn, Mayence, Strasbourg. Deux provinces sont créées à la fin du Ier siècle : la **Germanie inférieure** (capitale Cologne) et la **Germanie supérieure** (capitale Mayence). Entre le Rhin et le Danube, les empereurs, à partir de Domitien (fin du Ier siècle), font construire une ligne fortifiée de plus de 500 km : fossé, palissade puis parfois mur, des centaines de tours de guet et des forts. Ce limes de Germanie supérieure et de Rhétie est inscrit au patrimoine mondial de l'UNESCO depuis 2005, et le limes de Germanie inférieure depuis 2021.\n\nLe limes n'est pas un mur infranchissable : c'est une **frontière de contrôle**, qui filtre les passages, et une **zone de contact**. Les marchands traversent, des Germains sont recrutés dans l'armée romaine, des villes naissent autour des camps. Vers **260**, Rome abandonne les terres situées entre le Rhin et le Danube. À la fin de **406**, des peuples (Vandales, Suèves, Alains) franchissent le Rhin : le limes ne protège plus l'Empire d'Occident, qui disparaît en 476."
+      },
+      {
+        "type": "partie",
+        "title": "Pour se partager des territoires : la conférence de Berlin et le partage de l'Afrique",
+        "subtitle": "Partie 2 · 1884-1914"
+      },
+      {
+        "type": "texte",
+        "title": "Des frontières tracées par les Européens",
+        "text": "À la fin du XIXe siècle, les puissances européennes se lancent dans la conquête de l'Afrique : c'est la « **course au clocher** ». Pour éviter les conflits entre elles, le chancelier allemand **Bismarck** réunit à **Berlin**, du **15 novembre 1884 au 26 février 1885**, une conférence de quatorze États (puissances européennes, États-Unis, Empire ottoman). Aucun Africain n'y est invité.\n\nContrairement à une idée répandue, la conférence ne découpe pas l'Afrique sur une carte. L'**Acte général de Berlin** fixe des **règles** : liberté du commerce dans le bassin du Congo, liberté de navigation sur le Congo et le Niger, et surtout obligation, pour revendiquer une côte, d'y exercer une **occupation effective** et de la notifier aux autres puissances. En marge de la conférence, les puissances reconnaissent l'**État indépendant du Congo**, possession personnelle du roi des Belges Léopold II.\n\nLa conférence **accélère le partage** : en quelques années, des traités bilatéraux entre puissances tracent les frontières, souvent en **lignes droites** suivant des méridiens et des parallèles, sans tenir compte des peuples, des royaumes ou des routes commerciales. En 1914, seuls l'**Éthiopie** et le **Liberia** restent indépendants. À l'indépendance, l'**Organisation de l'unité africaine** décide en 1964 de conserver ces frontières (**intangibilité**) pour éviter des guerres sans fin. Elles ont tenu dans l'ensemble, mais elles sont à l'origine de conflits (Éthiopie-Érythrée, 1998-2000) et de sécessions (Soudan du Sud, 2011)."
+      },
+      {
+        "type": "citation",
+        "text": "Les Puissances signataires du présent Acte reconnaissent l'obligation d'assurer, dans les territoires occupés par elles, sur les côtes du continent africain, l'existence d'une autorité suffisante pour faire respecter les droits acquis et, le cas échéant, la liberté du commerce et du transit dans les conditions où elle serait stipulée.",
+        "author": "Acte général de la conférence de Berlin, article 35 (26 février 1885)",
+        "comment": "C'est le principe de l'**occupation effective** : pour qu'une conquête soit reconnue, il faut y installer une administration. Il pousse les Européens à installer rapidement une présence réelle (postes, administrateurs, troupes) dans les territoires qu'ils revendiquent."
+      },
+      {
+        "type": "partie",
+        "title": "Pour séparer deux systèmes politiques : la frontière entre les deux Corées",
+        "subtitle": "Partie 3 · depuis 1945"
+      },
+      {
+        "type": "texte",
+        "title": "Une frontière née de la guerre froide",
+        "text": "Colonie japonaise de 1910 à 1945, la Corée est libérée en août 1945 et **partagée le long du 38e parallèle** entre une zone soviétique au nord et une zone américaine au sud. Ce partage provisoire devient définitif avec la guerre froide : en 1948 naissent la **République de Corée** au sud (soutenue par les États-Unis) et la **République populaire démocratique de Corée** au nord (communiste, dirigée par **Kim Il-sung**).\n\nLe **25 juin 1950**, la Corée du Nord envahit le Sud : c'est la **guerre de Corée**, où interviennent une force de l'ONU dirigée par les États-Unis et des « volontaires » chinois. L'**armistice de Panmunjom** du **27 juillet 1953** fixe une **ligne de démarcation** proche du 38e parallèle, entourée d'une **zone démilitarisée** (DMZ) d'environ 4 km de large et 250 km de long. Aucun traité de paix n'a été signé : les deux Corées sont toujours techniquement en guerre.\n\nCette frontière sépare **deux systèmes** opposés : au nord, une dictature totalitaire héréditaire (Kim Il-sung, Kim Jong-il, Kim Jong-un), isolée, dotée de l'arme nucléaire ; au sud, une démocratie depuis la fin des années 1980, devenue une grande puissance économique et culturelle. C'est l'une des frontières les plus **fermées** et **militarisées** du monde : barbelés, mines, soldats de part et d'autre, incidents armés en mer. Des tentatives de rapprochement ont eu lieu (sommets de 2000, 2007 et 2018, zone industrielle commune de Kaesong fermée en 2016), mais en 2024 Kim Jong-un a renoncé à l'objectif de réunification et fait détruire les routes qui reliaient les deux pays."
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "9 apr. J.-C.", "event": "Défaite de **Varus** en Germanie : le Rhin devient la frontière durable de l'Empire romain." },
+          { "date": "Fin du Ier siècle", "event": "Création des provinces de Germanie inférieure et supérieure ; début de la construction du limes entre Rhin et Danube." },
+          { "date": "Vers 260", "event": "Abandon des terres entre Rhin et Danube : retour à la frontière du Rhin." },
+          { "date": "Fin 406", "event": "Vandales, Suèves et Alains franchissent le Rhin." },
+          { "date": "1884-1885", "event": "**Conférence de Berlin** (15 novembre 1884 - 26 février 1885)." },
+          { "date": "1914", "event": "L'Afrique est presque entièrement partagée ; seuls l'Éthiopie et le Liberia sont indépendants." },
+          { "date": "1945", "event": "Partage de la Corée le long du **38e parallèle** entre Soviétiques et Américains." },
+          { "date": "1948", "event": "Naissance des deux États coréens." },
+          { "date": "1950-1953", "event": "**Guerre de Corée** ; armistice de Panmunjom le 27 juillet 1953." },
+          { "date": "1964", "event": "L'OUA adopte le principe de l'**intangibilité des frontières** héritées de la colonisation." },
+          { "date": "2011", "event": "Indépendance du **Soudan du Sud**, 193e membre de l'ONU." },
+          { "date": "2018", "event": "Sommets intercoréens et rencontre Trump-Kim Jong-un à Singapour." },
+          { "date": "2024", "event": "La Corée du Nord renonce officiellement à la réunification." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Trois façons de tracer une frontière",
+        "columns": ["Exemple", "Acteurs", "Objectif", "Conséquences"],
+        "rows": [
+          ["Limes rhénan (Ier-Ve siècle)", "Empire romain", "Se protéger, contrôler les passages", "Frontière militaire mais lieu d'échanges ; franchie au Ve siècle"],
+          ["Conférence de Berlin (1884-1885)", "Puissances européennes", "Se partager l'Afrique sans se faire la guerre", "Frontières artificielles conservées à l'indépendance"],
+          ["Les deux Corées (depuis 1945-1953)", "États-Unis, URSS, puis les deux Corées", "Séparer deux systèmes politiques", "Frontière fermée, militarisée, familles séparées"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Pourquoi trace-t-on des frontières ? »",
+        "parts": [
+          { "title": "I. Pour se protéger", "points": ["A. Le limes rhénan, frontière militaire de l'Empire romain", "B. Une frontière de contrôle plus qu'un mur infranchissable", "C. Aujourd'hui, les murs frontaliers"] },
+          { "title": "II. Pour se partager des territoires", "points": ["A. La conférence de Berlin (1884-1885) fixe les règles du partage", "B. Des frontières tracées par les Européens sans les Africains", "C. Des frontières conservées à l'indépendance (intangibilité, 1964)"] },
+          { "title": "III. Pour séparer des systèmes politiques", "points": ["A. La Corée divisée par la guerre froide (1945-1953)", "B. Une frontière fermée et militarisée entre une dictature et une démocratie", "C. Des rapprochements toujours fragiles"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser un schéma de frontière",
+        "steps": [
+          "Je donne un **titre** précis au schéma (par exemple : « La frontière intercoréenne, une frontière fermée »).",
+          "Je représente la **ligne de frontière** par un figuré linéaire épais et la zone tampon (DMZ) par une bande.",
+          "Je localise les **lieux clés** : capitales (Séoul, Pyongyang), points de passage (Panmunjom), zones de tension (frontière maritime).",
+          "Je montre les **dynamiques** avec des flèches : flux bloqués, menaces, rares coopérations.",
+          "Je construis une **légende organisée** en deux ou trois parties."
+        ],
+        "example": "Légende : I. Deux États opposés (Corée du Nord : dictature communiste ; Corée du Sud : démocratie, alliée des États-Unis). II. Une frontière fermée (ligne de démarcation de 1953, DMZ, frontière maritime contestée). III. Des contacts limités (Panmunjom, lieu des négociations ; ancienne zone industrielle de Kaesong)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La conférence de Berlin n'a **pas découpé** l'Afrique sur une carte : elle a fixé des règles ; le tracé des frontières s'est fait ensuite, par des accords entre puissances.",
+          "Le limes n'est pas une muraille continue comme celle d'Hadrien en Bretagne : le long du Rhin, c'est le **fleuve** lui-même, surveillé par des camps et une flotte.",
+          "La DMZ coréenne ne suit pas exactement le 38e parallèle : elle suit la ligne de front de 1953.",
+          "Une frontière n'est jamais « naturelle » : même un fleuve devient frontière par un **choix politique**."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Trois verbes du programme : **protéger** (limes), **partager** (Berlin), **séparer** (Corées).",
+          "Deux dates coréennes : 1945 (38e parallèle) et 1953 (armistice) ; la guerre n'est officiellement pas terminée.",
+          "Pour chaque frontière, pense aux deux faces : **séparation** et **contact**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi peut-on dire qu'une frontière est à la fois une ligne de séparation et une zone de contact ?", "answer": "Elle sépare deux souverainetés, deux systèmes de lois, parfois deux peuples ; elle peut être fermée et contrôlée. Mais elle est aussi un lieu d'échanges et de rencontres : on la traverse pour travailler, commercer, se soigner. Le limes rhénan séparait Rome des Germains, mais les marchands le traversaient et des Germains servaient dans l'armée romaine ; aujourd'hui, des travailleurs frontaliers vivent en France et travaillent en Suisse ou au Luxembourg." },
+          { "question": "Quel a été le rôle de la conférence de Berlin dans le partage de l'Afrique ?", "answer": "Réunie par Bismarck du 15 novembre 1884 au 26 février 1885, avec quatorze États mais sans aucun Africain, elle fixe les règles du partage : liberté de commerce dans le bassin du Congo, liberté de navigation sur le Congo et le Niger, principe d'occupation effective des côtes. Elle reconnaît aussi l'État indépendant du Congo de Léopold II. Elle ne trace pas les frontières, mais accélère la course aux territoires : les frontières sont ensuite fixées par des traités entre puissances, souvent en lignes droites. En 1914, seuls l'Éthiopie et le Liberia sont indépendants." },
+          { "question": "Pourquoi les États africains ont-ils conservé les frontières coloniales ?", "answer": "À l'indépendance, remettre en cause les frontières aurait ouvert d'innombrables conflits, car presque toutes avaient été tracées sans tenir compte des peuples. En 1964, l'Organisation de l'unité africaine adopte donc le principe de l'intangibilité des frontières héritées de la colonisation. Ce principe a limité les guerres de frontières, même s'il n'a pas empêché certains conflits (Éthiopie-Érythrée) ni la sécession du Soudan du Sud en 2011." },
+          { "question": "En quoi la frontière intercoréenne sépare-t-elle deux systèmes politiques ?", "answer": "Née du partage de 1945 entre Soviétiques et Américains le long du 38e parallèle, elle sépare depuis 1948 une Corée du Nord communiste et totalitaire, dirigée par la dynastie des Kim, et une Corée du Sud alliée des États-Unis, devenue une démocratie et une grande puissance économique. Depuis l'armistice de 1953, la ligne de démarcation et la zone démilitarisée en font l'une des frontières les plus fermées du monde : presque aucun passage, des familles séparées, des incidents armés. En 2024, la Corée du Nord a même renoncé à l'objectif de réunification." },
+          { "question": "Question problématisée : les frontières sont-elles seulement des lignes de séparation ?", "answer": "Les frontières sont d'abord tracées pour séparer : se protéger (le limes rhénan face aux Germains), se partager des territoires (le partage de l'Afrique après la conférence de Berlin), séparer des systèmes politiques (les deux Corées). Certaines sont aujourd'hui renforcées par des murs. Mais elles sont aussi des zones de contact et d'échanges : le limes était traversé par les marchands, et de nombreux espaces transfrontaliers se développent aujourd'hui (Grand Genève, San Diego-Tijuana). La frontière est donc à la fois une limite et une ressource, plus ou moins ouverte selon les choix des acteurs." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle défaite romaine fait du Rhin une frontière durable ?", "choix": ["La défaite de Varus (9 apr. J.-C.)", "Le sac de Rome (410)", "La bataille d'Alésia (52 av. J.-C.)", "La bataille d'Andrinople (378)"], "reponse": 0, "explication": "Après la perte de trois légions en Germanie, Rome renonce à conquérir le territoire jusqu'à l'Elbe." },
+    { "question": "Qui réunit la conférence de Berlin en 1884 ?", "choix": ["Léopold II", "Jules Ferry", "Bismarck", "La reine Victoria"], "reponse": 2, "explication": "Le chancelier allemand Bismarck organise la conférence ; Léopold II en obtient la reconnaissance de l'État indépendant du Congo." },
+    { "question": "Quel principe l'Acte général de Berlin impose-t-il pour revendiquer une côte africaine ?", "choix": ["Le droit des peuples à disposer d'eux-mêmes", "Le référendum", "Les frontières naturelles", "L'occupation effective"], "reponse": 3, "explication": "Il faut y établir une autorité suffisante et le notifier aux autres puissances (articles 34 et 35)." },
+    { "question": "Quels pays africains restent indépendants en 1914 ?", "choix": ["L'Égypte et le Maroc", "L'Éthiopie et le Liberia", "L'Afrique du Sud et le Congo", "Le Ghana et le Sénégal"], "reponse": 1, "explication": "Tout le reste du continent est sous domination européenne." },
+    { "question": "Le long de quel parallèle la Corée est-elle partagée en 1945 ?", "choix": ["Le 17e parallèle", "Le 49e parallèle", "Le 38e parallèle", "L'équateur"], "reponse": 2, "explication": "Le 17e parallèle a séparé les deux Vietnam (1954) ; le 49e sépare en partie les États-Unis et le Canada." },
+    { "question": "Que signifie le principe d'intangibilité des frontières adopté par l'OUA en 1964 ?", "choix": ["Les frontières héritées de la colonisation sont conservées", "Les frontières sont supprimées", "Les frontières doivent suivre les peuples", "Les frontières sont fixées par l'ONU"], "reponse": 0, "explication": "Pour éviter des guerres sans fin, les États africains gardent les frontières coloniales." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Limes de Germanie (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Limes_de_Germanie" },
+    { "titre": "Conférence de Berlin (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Conférence_de_Berlin" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

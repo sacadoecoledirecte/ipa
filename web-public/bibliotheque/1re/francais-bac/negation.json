@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "id": "francais-bac/negation",
+  "titre": "L'expression de la négation",
+  "theme": "Grammaire",
+  "resume": "Négation totale, partielle et tournure restrictive ; « ne » seul et « ne » explétif ; « ni… ni » et « sans » ; négation par le lexique (préfixes, antonymes) : reconnaître et analyser la négation dans une phrase.",
+  "dureeMin": 30,
+  "motsCles": ["négation", "ne pas", "négation totale", "négation partielle", "ne que", "restriction", "ne explétif", "ni", "litote", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La négation se construit le plus souvent avec **deux éléments** : l'adverbe **ne**, placé devant le verbe, et un **second élément** (pas, point, plus, jamais, rien, personne, aucun, guère, nulle part…).",
+          "**Négation totale** : elle porte sur toute la proposition (ne… pas, ne… point).",
+          "**Négation partielle** : elle porte sur un élément : le temps (ne… jamais, ne… plus), la chose (ne… rien), la personne (ne… personne), la quantité (ne… aucun, ne… guère), le lieu (ne… nulle part).",
+          "**Ne… que** n'est pas une vraie négation : c'est une **restriction** (= seulement).",
+          "La négation existe aussi **dans le lexique** : préfixes (in-, im-, dé-, mal-, a-, non-) et antonymes."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les éléments de la négation",
+        "columns": ["Négation", "Second élément", "Nature", "Exemple"],
+        "rows": [
+          ["Totale", "pas, point (littéraire)", "Adverbe", "« Les parfums ne font pas frissonner sa narine » (Rimbaud)"],
+          ["Partielle (temps)", "jamais, plus", "Adverbe", "Il ne viendra jamais."],
+          ["Partielle (chose)", "rien", "Pronom indéfini", "Je ne vois rien."],
+          ["Partielle (personne)", "personne", "Pronom indéfini", "Je ne connais personne."],
+          ["Partielle (quantité)", "aucun(e), nul(le) ; guère", "Déterminant ou pronom indéfini ; adverbe pour « guère »", "Je n'ai aucune idée."],
+          ["Partielle (lieu)", "nulle part", "Locution adverbiale", "Je ne le trouve nulle part."],
+          ["Restriction", "que", "Tournure restrictive (= seulement)", "Il ne pense qu'à elle."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "À savoir",
+        "title": "Les « ne » particuliers",
+        "text": "Le **ne seul** : dans la langue soutenue, avec pouvoir, savoir, oser, cesser, la négation peut se faire avec « ne » seul (je ne puis vous répondre ; je ne sais que dire). Le **ne explétif** : après certains verbes ou conjonctions (craindre que, avant que, à moins que) et dans certaines comparaisons, « ne » n'a aucune valeur négative et peut être supprimé. À l'oral familier, au contraire, le « ne » de la négation disparaît souvent (je sais pas), ce qui est à éviter à l'écrit.",
+        "example": "Je crains qu'il ne pleuve = je crains qu'il pleuve : on craint justement la pluie. Partons avant qu'il ne soit trop tard = avant qu'il soit trop tard."
+      },
+      {
+        "type": "propriete",
+        "label": "À savoir",
+        "title": "« Ni… ni » et « sans »",
+        "text": "« Ni », répété, coordonne des éléments niés de même fonction, avec « ne » devant le verbe. La préposition « sans » et la locution « sans que » (suivie du subjonctif) expriment aussi une négation, souvent avec « rien », « aucun », « personne ».",
+        "example": "« Je ne regarderai ni l'or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur » (Hugo) : « ne » et « ni… ni » nient deux COD coordonnés. « Sans rien voir au dehors, sans entendre aucun bruit » (Hugo) : « sans » + « rien », « sans » + « aucun »."
+      },
+      {
+        "type": "tableau",
+        "title": "La négation dans le lexique",
+        "columns": ["Moyen", "Exemples"],
+        "rows": [
+          ["Préfixes", "in- (inconnu, inutile), im- (impossible), il- (illégal), ir- (irréel), dé-/dés- (défaire, désordre), mal- (malheureux), a- (anormal), non- (non-violence)"],
+          ["Antonymes", "beau / laid ; jour / nuit ; partir / rester"],
+          ["Mots de sens négatif", "refuser, manquer, interdire, absence, vide"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une négation à l'oral",
+        "steps": [
+          "Repère tous les éléments de la négation : ne, pas, jamais, ni, rien, sans…",
+          "Donne la nature de chacun : adverbe, pronom, déterminant, conjonction, préposition.",
+          "Dis sur quoi porte la négation : toute la proposition (totale) ou un élément (partielle).",
+          "Signale les cas particuliers : « ne » seul, « ne » explétif, restriction « ne… que », absence de « ne »."
+        ],
+        "example": "« Les parfums ne font pas frissonner sa narine » (Rimbaud) : négation totale, formée des adverbes « ne » et « pas », qui encadrent le verbe conjugué « font » ; elle porte sur toute la proposition."
+      },
+      {
+        "type": "encadre",
+        "label": "Pour l'analyse littéraire",
+        "text": "La négation a souvent des effets : la **litote** dit moins pour faire entendre plus (« Va, je ne te hais point », Corneille, Le Cid : Chimène laisse entendre qu'elle aime Rodrigue) ; la négation peut aussi montrer un refus, un manque, une absence. Ces effets servent l'explication de texte, mais la question de grammaire porte sur la construction de la négation, pas sur ses effets."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Oublier « ne » à l'écrit : « je sais pas » est familier ; on écrit « je ne sais pas ».",
+          "Prendre « ne… que » pour une négation : « Il ne mange que des fruits » signifie qu'il mange, mais seulement des fruits.",
+          "Prendre le « ne » explétif pour une négation : « avant qu'il ne parte » signifie « avant qu'il parte ».",
+          "Ajouter « pas » à un autre mot négatif : « je ne vois pas personne » est fautif ; on dit « je ne vois personne »."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Analyse la négation : « Je ne connais personne ici. »",
+            "answer": "Négation partielle, qui porte sur la personne : l'adverbe « ne » et le pronom indéfini « personne », COD du verbe « connais »."
+          },
+          {
+            "question": "Totale, partielle ou restrictive ? « Il ne lit que des romans. »",
+            "answer": "Tournure restrictive : « ne… que » signifie « seulement ». La phrase n'est pas négative : il lit, mais seulement des romans."
+          },
+          {
+            "question": "Le « ne » est-il négatif dans « Je crains qu'il ne soit trop tard » ?",
+            "answer": "Non : c'est un « ne » explétif, sans valeur négative, après le verbe de crainte « craindre que ». La phrase signifie « je crains qu'il soit trop tard »."
+          },
+          {
+            "question": "Mets à la forme négative avec « jamais », puis avec « plus » : « Il ment. »",
+            "answer": "« Il ne ment jamais. » (négation partielle portant sur le temps : à aucun moment) ; « Il ne ment plus. » (il a cessé de mentir)."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "« Il ne sort jamais » est une négation…",
+      "choix": ["totale", "partielle", "restrictive", "explétive"],
+      "reponse": 1,
+      "explication": "« Ne… jamais » porte sur le temps : c'est une négation partielle."
+    },
+    {
+      "question": "Que signifie « Il ne boit que de l'eau » ?",
+      "choix": ["Il ne boit pas d'eau.", "Il ne boit jamais.", "Il boit seulement de l'eau.", "Il boit de tout sauf de l'eau."],
+      "reponse": 2,
+      "explication": "« Ne… que » est une tournure restrictive : seulement."
+    },
+    {
+      "question": "Dans « Je ne vois rien », quelle est la nature de « rien » ?",
+      "choix": ["Pronom indéfini", "Adverbe", "Déterminant", "Conjonction"],
+      "reponse": 0,
+      "explication": "« Rien » est un pronom indéfini négatif, ici COD de « vois »."
+    },
+    {
+      "question": "Quelle phrase contient un « ne » explétif ?",
+      "choix": ["Je ne viens pas.", "Il ne parle à personne.", "Je ne puis répondre.", "Pars avant qu'il ne soit trop tard."],
+      "reponse": 3,
+      "explication": "Après « avant que », « ne » n'a pas de valeur négative : on peut le supprimer."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "choix": ["Je ne vois pas personne.", "Je vois pas personne.", "Je ne vois personne.", "Je ne vois pas rien."],
+      "reponse": 2,
+      "explication": "« Personne » remplace « pas » comme second élément de la négation."
+    },
+    {
+      "question": "« Va, je ne te hais point » (Corneille) : quelle figure repose sur cette négation ?",
+      "choix": ["Une hyperbole", "Une litote", "Une anaphore", "Une métaphore"],
+      "reponse": 1,
+      "explication": "Chimène dit moins pour faire entendre plus : elle aime Rodrigue."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

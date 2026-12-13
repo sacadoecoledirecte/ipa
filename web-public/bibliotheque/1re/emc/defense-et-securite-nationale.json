@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "id": "emc/defense-et-securite-nationale",
+  "titre": "Défense et sécurité nationale à l'heure du numérique et des guerres hybrides",
+  "theme": "La République et la Nation",
+  "resume": "La défense nationale, expression de la communauté nationale : notion de sécurité nationale (Livre blanc de 2008), terrorisme, cybersécurité et guerres hybrides, défense européenne, et engagement des jeunes (nouveau service national, cadets, classes de défense).",
+  "dureeMin": 35,
+  "motsCles": ["défense nationale", "sécurité nationale", "Livre blanc 2008", "terrorisme", "cybersécurité", "guerre hybride", "désinformation", "VIGINUM", "défense européenne", "OTAN", "service national", "engagement des jeunes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La communauté nationale se matérialise aussi par une **défense nationale** : protéger la population, le territoire et les institutions est une responsabilité de l'État et un devoir partagé par les citoyens.",
+          "Le **Livre blanc sur la défense et la sécurité nationale de 2008** a introduit la notion de **sécurité nationale** : face à des menaces variées, « l'ensemble des politiques publiques concourt à la sécurité nationale » (Code de la défense, art. L1111-1).",
+          "La défense fait face à des **enjeux renouvelés** : **terrorisme**, **cyberattaques**, **désinformation** et **guerres hybrides**, dans un monde interdépendant traversé par de fortes tensions (guerre en Ukraine depuis 2022).",
+          "La France s'appuie sur ses propres forces (dont la **dissuasion nucléaire**), sur l'**OTAN** et sur la **défense européenne** : en 2015, elle a été le premier et le seul pays à invoquer la clause d'assistance mutuelle de l'Union européenne (art. 42.7 du traité sur l'Union européenne).",
+          "Les jeunes peuvent s'engager : recensement et **journée défense et citoyenneté**, **nouveau service national** volontaire depuis septembre 2026 (qui remplace le service national universel), cadets, classes de défense, réserve."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment la Nation assure-t-elle sa sécurité face à des menaces nouvelles, et quel rôle peuvent y jouer les citoyens ?"
+      },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Code de la défense, article L1111-1 (rédaction issue de la loi du 29 juillet 2009, après le Livre blanc de 2008)",
+        "text": "« La stratégie de sécurité nationale a pour objet d'identifier l'ensemble des menaces et des risques susceptibles d'affecter la vie de la Nation, notamment en ce qui concerne la protection de la population, l'intégrité du territoire et la permanence des institutions de la République, et de déterminer les réponses que les pouvoirs publics doivent y apporter. L'ensemble des politiques publiques concourt à la sécurité nationale. »",
+        "example": "La même loi précise que « la politique de défense a pour objet d'assurer l'intégrité du territoire et la protection de la population contre les agressions armées » et qu'elle participe à la politique européenne de sécurité et de défense commune. La sécurité nationale englobe donc la défense militaire, mais aussi la sécurité intérieure, la sécurité civile, la santé, l'énergie, l'économie et le numérique."
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Défense nationale", "definition": "Ensemble des moyens, surtout militaires, destinés à protéger le territoire et la population contre les agressions armées." },
+          { "term": "Sécurité nationale", "definition": "Notion plus large, introduite par le Livre blanc de 2008 : elle couvre toutes les menaces et tous les risques pour la vie de la Nation (militaires, terroristes, cyber, sanitaires, naturels) et mobilise toutes les politiques publiques." },
+          { "term": "Cybersécurité", "definition": "Protection des systèmes informatiques, des réseaux et des données contre les attaques (piratage, rançongiciels, espionnage, sabotage)." },
+          { "term": "Guerre hybride", "definition": "Stratégie qui combine moyens militaires et non militaires (désinformation, cyberattaques, pressions économiques, ingérence dans les élections, sabotages) pour affaiblir un adversaire sans déclarer ouvertement la guerre." },
+          { "term": "Désinformation", "definition": "Diffusion volontaire d'informations fausses ou trompeuses pour manipuler l'opinion." },
+          { "term": "Dissuasion nucléaire", "definition": "Possession de l'arme nucléaire pour décourager tout adversaire de s'attaquer aux intérêts vitaux de la France." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Qui assure la défense et la sécurité de la Nation ?",
+        "subtitle": "Institutions et moyens"
+      },
+      {
+        "type": "liste",
+        "title": "Les acteurs",
+        "items": [
+          "**Le président de la République** : « Le Président de la République est le chef des armées » (Constitution, art. 15) ; il décide de l'emploi de l'arme nucléaire et préside le Conseil de défense et de sécurité nationale.",
+          "**Le Parlement** : « La déclaration de guerre est autorisée par le Parlement » (art. 35) ; le gouvernement l'informe de toute intervention militaire à l'étranger et il vote les lois de programmation militaire (loi 2024-2030, actualisée en 2026).",
+          "**Les armées** (Terre, Marine, Air et Espace) et la **gendarmerie** ; sur le territoire, l'opération **Sentinelle** mobilise des militaires contre le terrorisme depuis 2015, en complément du plan **Vigipirate**.",
+          "**Les services spécialisés** : renseignement, Agence nationale de la sécurité des systèmes d'information (ANSSI), commandement de la cyberdéfense, et **VIGINUM**, service créé en 2021 pour détecter les ingérences numériques étrangères.",
+          "**Les documents stratégiques** : Livres blancs (2008, 2013), revues stratégiques (2017), revues nationales stratégiques (2022 et 2025), qui analysent les menaces et fixent les priorités."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des enjeux renouvelés",
+        "subtitle": "Terrorisme, cybersécurité, guerres hybrides"
+      },
+      {
+        "type": "texte",
+        "title": "Un monde interdépendant et sous tension",
+        "text": "**Le terrorisme** frappe durement la France : attentats de janvier 2015 (Charlie Hebdo, Hyper Cacher) et du **13 novembre 2015** (130 morts à Paris et Saint-Denis), attentat de Nice le 14 juillet 2016, assassinats des professeurs Samuel Paty (2020) et Dominique Bernard (2023). La réponse associe renseignement, police, justice, armées (Sentinelle) et prévention de la radicalisation.\n\n**La cybersécurité** est devenue un enjeu vital : des **rançongiciels** paralysent des hôpitaux, des collectivités ou des entreprises ; des États espionnent ou sabotent des infrastructures (énergie, télécommunications, câbles sous-marins).\n\n**Les guerres hybrides** brouillent la frontière entre paix et guerre. L'annexion de la **Crimée** par la Russie en 2014 a mêlé soldats sans insignes, propagande et pression économique. En juin 2023, **VIGINUM** a révélé une campagne russe de désinformation, appelée « RRN » ou « Doppelgänger », qui imitait des sites de grands médias français pour diffuser de faux articles. La manipulation de l'information sur les réseaux sociaux, l'ingérence dans les élections, l'instrumentalisation de migrants à une frontière ou les sabotages sont d'autres armes hybrides.\n\nDepuis l'invasion de l'**Ukraine** par la Russie en février 2022, la guerre de haute intensité est revenue en Europe : la France et ses alliés renforcent leurs armées et leur industrie de défense."
+      },
+      {
+        "type": "tableau",
+        "title": "Une sécurité pensée à plusieurs échelles",
+        "columns": ["Échelle", "Outils", "Exemple"],
+        "rows": [
+          ["Nationale", "Armées, dissuasion nucléaire, renseignement, cyberdéfense, sécurité civile", "Opération Sentinelle depuis 2015"],
+          ["Européenne", "Politique de sécurité et de défense commune, clause d'assistance mutuelle (art. 42.7 TUE), financement d'une industrie de défense européenne", "Le 17 novembre 2015, la France invoque l'article 42.7 après les attentats de Paris"],
+          ["Atlantique", "OTAN : défense collective (article 5 du traité de l'Atlantique Nord)", "La France, membre fondateur (1949), a réintégré le commandement intégré en 2009"],
+          ["Mondiale", "ONU, opérations de maintien de la paix, coopération contre le terrorisme", "Participation française à des missions de l'ONU"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'engagement des jeunes et la cohésion nationale",
+        "subtitle": "Du service militaire au nouveau service national"
+      },
+      {
+        "type": "chronologie",
+        "title": "Le service national en France",
+        "items": [
+          { "date": "1798", "event": "Loi Jourdan-Delbrel : conscription universelle et obligatoire des hommes de 20 à 25 ans." },
+          { "date": "1997", "event": "Suspension du service militaire obligatoire (loi du 28 octobre 1997) : l'armée devient professionnelle." },
+          { "date": "Depuis la fin des années 1990", "event": "Recensement obligatoire à 16 ans et journée d'appel de préparation à la défense, devenue la journée défense et citoyenneté (JDC), pour les filles et les garçons." },
+          { "date": "2019", "event": "Lancement du service national universel (SNU) pour les 15-17 ans, sur la base du volontariat." },
+          { "date": "1er janvier 2026", "event": "Suppression de la délégation chargée du SNU, mis en extinction." },
+          { "date": "Septembre 2026", "event": "Entrée en application du nouveau service national (loi du 16 août 2026) : une première promotion de 3 000 volontaires." }
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Les dispositifs d'engagement",
+        "items": [
+          "**Le nouveau service national** : volontaire, pour les Français de 18 à 25 ans, sous forme d'un contrat de 10 mois non renouvelable ; les appelés ont la qualité de militaire et servent sur le territoire national. Objectif : 10 000 appelés en 2030.",
+          "**La journée défense et citoyenneté (JDC)**, après le recensement à 16 ans : information sur la défense, test de lecture ; l'attestation est exigée pour s'inscrire aux examens (baccalauréat, permis de conduire).",
+          "**Des dispositifs liés à la formation et à l'insertion** : service militaire volontaire (SMV) en métropole, service militaire adapté (SMA) en outre-mer, cadets de la Défense (14-16 ans), cadets de la République (préparation au métier de policier).",
+          "**À l'école** : classes de défense et de sécurité globales, classes et lycées engagés, trinômes académiques (éducation à la défense).",
+          "**Autres formes** : réserve opérationnelle des armées, de la police et de la gendarmerie (garde nationale), sapeurs-pompiers volontaires, service civique."
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**Faut-il rétablir un service militaire obligatoire ?** Certains pays européens l'ont fait face à la menace russe (Lituanie, Suède) ; la France a choisi le volontariat.",
+          "**Sécurité et libertés** : jusqu'où surveiller les réseaux et les communications pour lutter contre le terrorisme et les ingérences sans menacer la vie privée et la liberté d'expression ?",
+          "**Défense européenne** : l'Union doit-elle se doter d'une véritable armée commune, ou la défense doit-elle rester nationale et atlantique (OTAN) ?",
+          "**Lutte contre la désinformation** : qui doit décider qu'une information est fausse, l'État, les plateformes, les journalistes, le juge ?"
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Défense** et **sécurité nationale** ne sont pas synonymes : la sécurité nationale englobe la défense militaire et bien d'autres domaines (santé, cyber, énergie).",
+          "Le service militaire n'a pas été **supprimé** en 1997 mais **suspendu** : la loi prévoit qu'il peut être rétabli si la défense de la Nation l'exige.",
+          "Le programme évoque le **service national universel** : il a été mis en extinction en 2026 et remplacé par un **nouveau service national** volontaire, plus militaire.",
+          "L'article 42.7 du traité sur l'Union européenne (UE) n'est pas l'article 5 du traité de l'**OTAN** : la France a invoqué le premier en 2015 ; le second ne l'a été qu'une fois, par les États-Unis après le 11 septembre 2001."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Qu'apporte la notion de sécurité nationale introduite par le Livre blanc de 2008 ?",
+            "answer": "Elle élargit la défense militaire à toutes les menaces et tous les risques qui peuvent affecter la vie de la Nation (terrorisme, cyberattaques, pandémies, catastrophes, crises énergétiques). Comme le dit le Code de la défense (art. L1111-1), « l'ensemble des politiques publiques concourt à la sécurité nationale » : armées, police, santé, économie et numérique doivent agir ensemble."
+          },
+          {
+            "question": "Définissez la guerre hybride et donnez deux exemples.",
+            "answer": "C'est une stratégie qui combine moyens militaires et non militaires pour affaiblir un adversaire sans guerre déclarée. Exemples : l'annexion de la Crimée par la Russie (2014), avec des soldats sans insignes et de la propagande ; la campagne de désinformation « RRN / Doppelgänger » révélée par VIGINUM en 2023, qui imitait des sites de médias français."
+          },
+          {
+            "question": "Présentez une situation en lien avec la défense et la sécurité nationale et les valeurs en jeu (exercice de l'oral).",
+            "answer": "Situation : une fausse vidéo, fabriquée par intelligence artificielle, circule sur les réseaux sociaux avant une élection et attribue des propos inventés à un candidat. Valeurs et principes en jeu : souveraineté nationale et sincérité du scrutin, liberté d'expression et droit à une information fiable. Analyse : c'est une possible ingérence étrangère relevant de la guerre hybride ; VIGINUM peut l'analyser, les plateformes doivent agir selon le règlement européen sur les services numériques, et chaque citoyen doit vérifier ses sources avant de partager. Réflexion personnelle : la sécurité nationale concerne aussi nos comportements numériques."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel document a introduit en 2008 la notion de « sécurité nationale » ?",
+      "choix": ["La Constitution de 1958", "Le Livre blanc sur la défense et la sécurité nationale", "Le traité de Lisbonne", "La loi de programmation militaire 2024-2030"],
+      "reponse": 1,
+      "explication": "Le Livre blanc de 2008 ; la notion a été inscrite dans le Code de la défense par la loi du 29 juillet 2009."
+    },
+    {
+      "question": "Selon la Constitution, qui est le chef des armées ?",
+      "choix": ["Le Premier ministre", "Le ministre des Armées", "Le président de la République", "Le chef d'état-major des armées"],
+      "reponse": 2,
+      "explication": "Article 15 de la Constitution."
+    },
+    {
+      "question": "Quel service de l'État, créé en 2021, détecte les ingérences numériques étrangères ?",
+      "choix": ["VIGINUM", "Pharos", "L'Arcom", "La Cnil"],
+      "reponse": 0,
+      "explication": "VIGINUM dépend du Secrétariat général de la défense et de la sécurité nationale."
+    },
+    {
+      "question": "Quand la France a-t-elle invoqué la clause d'assistance mutuelle de l'Union européenne (art. 42.7 TUE) ?",
+      "choix": ["Après le 11 septembre 2001", "En 2022, lors de l'invasion de l'Ukraine", "Jamais", "Après les attentats du 13 novembre 2015"],
+      "reponse": 3,
+      "explication": "Le 17 novembre 2015 ; c'est la seule activation de cette clause à ce jour."
+    },
+    {
+      "question": "Qu'est-ce qu'une guerre hybride ?",
+      "choix": ["Une guerre menée uniquement avec des drones", "Une stratégie mêlant moyens militaires et non militaires (désinformation, cyberattaques, pressions)", "Une guerre civile", "Une guerre entre deux alliances"],
+      "reponse": 1,
+      "explication": "Elle vise à affaiblir un adversaire sans guerre ouverte et déclarée."
+    },
+    {
+      "question": "Qu'est-ce que le nouveau service national entré en application en septembre 2026 ?",
+      "choix": ["Un service militaire obligatoire de 12 mois", "Un séjour de deux semaines pour les 15-17 ans", "Un engagement volontaire de 10 mois pour les 18-25 ans, avec le statut de militaire", "Une journée d'information au lycée"],
+      "reponse": 2,
+      "explication": "Il remplace le service national universel ; la première promotion compte 3 000 volontaires."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Loi du 29 juillet 2009 relative à la programmation militaire, article 5 (Légifrance)", "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000020915150" },
+    { "titre": "Vie-publique, De la conscription au service militaire volontaire (octobre 2026)", "url": "https://www.vie-publique.fr/eclairage/272290-de-la-conscription-au-service-militaire-volontaire" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

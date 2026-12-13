@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "id": "espagnol/axe-6-l-espace-andin",
+  "titre": "Axe 6 : L'espace andin, la colonne vertébrale de l'Amérique du Sud",
+  "theme": "Axes culturels",
+  "resume": "Les Andes : paysages, héritage inca et colonial, indépendances, cultures vivantes et défis actuels (eau, mines, tourisme). Vocabulaire traduit, chronologie, repères culturels, structures et exercices. Axe obligatoire en voie générale.",
+  "dureeMin": 55,
+  "motsCles": ["espace andin", "los Andes", "incas", "Cuzco", "Machu Picchu", "Potosí", "Túpac Amaru", "Simón Bolívar", "quechua", "lago Titicaca", "Pachamama", "altiplano"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **cordillère des Andes** traverse l'Amérique du Sud du nord au sud sur **plus de 8 500 km** et sept pays : **Venezuela, Colombie, Équateur, Pérou, Bolivie, Chili, Argentine**. Point culminant : l'**Aconcagua** (environ 6 960 m, en Argentine).",
+        "C'est l'**axe 6**, propre à l'espagnol : il est **obligatoire en voie générale** et vivement recommandé en voie technologique.",
+        "Les pays andins partagent un **héritage commun** : les civilisations précolombiennes (l'**Empire inca**, capitale **Cuzco**), la **conquête espagnole** au XVIe siècle, puis les **indépendances** au début du XIXe siècle (Bolívar, San Martín).",
+        "Objets d'étude possibles : **les Andes dans l'imaginaire** des artistes, **diversité géographique et héritage commun**, **défis socio-économiques et environnementaux** (inégalités, mines, eau, tourisme).",
+        "Structures clés : **situer** (se encuentra a 3 800 metros de altitud), le **passé simple** pour l'histoire, **seguir + gérondif** pour ce qui dure encore."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**¿Qué une a los pueblos andinos?** Malgré des paysages très contrastés (glaciers, haut plateau, vallées, forêt), les pays andins partagent une histoire, des langues (quechua, aymara), des fêtes et une vision du monde. Ils affrontent aussi les mêmes défis : inégalités, conflits miniers, manque d'eau et protection d'un patrimoine fragile." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Vocabulario" },
+      { "type": "definitions", "title": "Le milieu andin", "items": [
+        { "term": "la cordillera / las montañas", "definition": "la cordillère / les montagnes. **La cima** : le sommet ; **el nevado** : le sommet enneigé." },
+        { "term": "el altiplano", "definition": "le haut plateau andin (Bolivie, Pérou), à près de 4 000 m." },
+        { "term": "el valle / la quebrada", "definition": "la vallée / la gorge, le ravin." },
+        { "term": "el glaciar / el deshielo", "definition": "le glacier / la fonte des glaces." },
+        { "term": "el clima / la altitud", "definition": "le climat / l'altitude. **El soroche** : le mal des montagnes." },
+        { "term": "la fauna / la flora", "definition": "la faune / la flore." },
+        { "term": "la llama, la alpaca, la vicuña", "definition": "le lama, l'alpaga, la vigogne : animaux andins dont on utilise la laine." },
+        { "term": "el cóndor", "definition": "le condor, grand rapace des Andes, symbole de plusieurs pays." },
+        { "term": "la papa / la quinua", "definition": "la pomme de terre (en Amérique ; **la patata** en Espagne), originaire des Andes / le quinoa." },
+        { "term": "la hoja de coca", "definition": "la feuille de coca, mâchée ou bue en infusion (**mate de coca**) contre la fatigue et l'altitude." }
+      ] },
+      { "type": "definitions", "title": "Histoire et héritage", "items": [
+        { "term": "los pueblos indígenas / originarios", "definition": "les peuples autochtones. **Los antepasados** : les ancêtres." },
+        { "term": "el imperio / el Inca", "definition": "l'empire / l'Inca (le souverain). **Los incas** : le peuple." },
+        { "term": "la conquista / los conquistadores", "definition": "la conquête / les conquérants espagnols." },
+        { "term": "la colonia / colonial", "definition": "la période coloniale / colonial." },
+        { "term": "la esclavitud / la explotación", "definition": "l'esclavage / l'exploitation." },
+        { "term": "la independencia / el libertador", "definition": "l'indépendance / le libérateur." },
+        { "term": "la herencia / el legado", "definition": "l'héritage. **Heredar** : hériter." },
+        { "term": "los orígenes / la descendencia", "definition": "les origines / la descendance." },
+        { "term": "las costumbres / la tradición", "definition": "les coutumes / la tradition." },
+        { "term": "la artesanía / los tejidos", "definition": "l'artisanat / les tissages." },
+        { "term": "los bailes / la música / la fiesta", "definition": "les danses / la musique / la fête." },
+        { "term": "el charango, la quena, la zampoña", "definition": "petite guitare andine / flûte droite en roseau / flûte de Pan." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Historia" },
+      { "type": "chronologie", "title": "Des Incas aux indépendances", "items": [
+        { "date": "XVe siècle", "event": "Expansion de l'**Empire inca** (le **Tahuantinsuyo**, « les quatre régions »), de l'actuelle Colombie au Chili, avec Cuzco pour capitale. Construction de **Machu Picchu** et d'un immense réseau de chemins, le **Qhapaq Ñan**." },
+        { "date": "1532", "event": "À **Cajamarca**, le conquistador **Francisco Pizarro** capture l'Inca **Atahualpa**, exécuté l'année suivante : début de la conquête du Pérou." },
+        { "date": "1535", "event": "Pizarro fonde **Lima**, future capitale de la vice-royauté du Pérou." },
+        { "date": "1545", "event": "Découverte de l'argent du **Cerro Rico de Potosí** (Bolivie actuelle). Des milliers d'autochtones y travaillent de force (la **mita**). L'expression **valer un Potosí** signifie « valoir une fortune »." },
+        { "date": "1780-1781", "event": "Rébellion de **Túpac Amaru II** dans la région de Cuzco contre les abus coloniaux ; vaincu, il est exécuté en 1781." },
+        { "date": "1817", "event": "**José de San Martín** franchit les Andes avec l'armée des Andes pour libérer le Chili." },
+        { "date": "1821", "event": "San Martín proclame l'**indépendance du Pérou** à Lima." },
+        { "date": "1824", "event": "Bataille d'**Ayacucho** : victoire décisive des indépendantistes (Antonio José de Sucre) ; fin de la domination espagnole en Amérique du Sud." },
+        { "date": "1825", "event": "Naissance de la **Bolivie**, nommée en l'honneur de **Simón Bolívar**, le **Libertador** vénézuélien." }
+      ] },
+      { "type": "definitions", "title": "Lieux et cultures vivantes", "items": [
+        { "term": "Cuzco (Cusco)", "definition": "Ancienne capitale inca, au Pérou : on y voit des églises coloniales construites sur des murs incas. Chaque **24 juin**, la fête de l'**Inti Raymi** y célèbre le Soleil." },
+        { "term": "Machu Picchu", "definition": "Citadelle inca du XVe siècle perchée dans les montagnes, révélée au monde en 1911 par l'explorateur Hiram Bingham. C'est aujourd'hui le site le plus visité du Pérou." },
+        { "term": "El lago Titicaca", "definition": "Lac partagé entre le **Pérou** et la **Bolivie**, à environ **3 800 m** d'altitude. Selon la légende, les fondateurs de l'Empire inca en sont sortis. Les **Uros** vivent sur des îles flottantes en roseau (totora)." },
+        { "term": "El salar de Uyuni", "definition": "En Bolivie, le plus grand désert de sel du monde (plus de 10 000 km²), riche en **lithium**." },
+        { "term": "La Paz y El Alto", "definition": "La Paz est le siège du gouvernement bolivien (la capitale constitutionnelle est **Sucre**). Depuis 2014, un réseau de **téléphériques** (Mi Teleférico) relie La Paz à la ville voisine d'El Alto." },
+        { "term": "El carnaval de Oruro", "definition": "Grande fête bolivienne avec la danse de la **Diablada**, mélange de traditions andines et catholiques, inscrite au patrimoine immatériel de l'Unesco." },
+        { "term": "Las lenguas", "definition": "Le **quechua** (langue des Incas) et l'**aymara** sont encore parlés par des millions de personnes ; ils sont officiels à côté de l'espagnol au Pérou et en Bolivie." }
+      ] },
+      { "type": "definitions", "title": "Les Andes dans l'art", "items": [
+        { "term": "Pablo Neruda, Alturas de Macchu Picchu", "definition": "Long poème du Chilien (dans **Canto general**, 1950) : la visite des ruines devient un hommage aux travailleurs anonymes qui les ont bâties." },
+        { "term": "José María Arguedas, Los ríos profundos (1958)", "definition": "Roman péruvien : un adolescent, élevé parmi les Indiens quechuas, découvre la violence du monde des Blancs." },
+        { "term": "El cóndor pasa", "definition": "Air de la zarzuela du Péruvien **Daniel Alomía Robles** (1913), inspiré de la musique andine, devenu célèbre dans le monde entier." },
+        { "term": "La teta asustada (2009)", "definition": "Film de la Péruvienne **Claudia Llosa** sur les traumatismes de la violence des années 1980-1990 ; Ours d'or au festival de Berlin." },
+        { "term": "También la lluvia (2010)", "definition": "Film d'**Icíar Bollaín** : une équipe de cinéma tourne un film sur la conquête en Bolivie pendant la **guerra del agua** de Cochabamba (2000), révolte contre la privatisation de l'eau." }
+      ] },
+      { "type": "liste", "title": "Défis actuels", "items": [
+        "**L'eau** : les glaciers reculent avec le réchauffement climatique (en Bolivie, le glacier de Chacaltaya a disparu vers 2009), alors qu'ils alimentent des villes comme La Paz ou Lima.",
+        "**Les mines** (cuivre, or, argent, lithium) font la richesse des pays andins, mais provoquent pollution et conflits avec les communautés locales.",
+        "**Les inégalités** restent fortes entre villes et campagnes, et touchent surtout les populations autochtones.",
+        "**Le tourisme de masse** menace des sites fragiles : le nombre de visiteurs de Machu Picchu est limité."
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Estructuras útiles" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["situer un lieu", "se encuentra / está situado a… metros de altitud", "El lago Titicaca **se encuentra a** unos 3 800 metros de altitud."],
+        ["décrire l'étendue", "atravesar, extenderse", "Los Andes **atraviesan** siete países y **se extienden** sobre más de 8 500 km."],
+        ["raconter l'histoire", "passé simple", "Pizarro **capturó** a Atahualpa en Cajamarca en 1532."],
+        ["dire qui a fondé", "passif : fue fundada por", "Lima **fue fundada por** Francisco Pizarro en 1535."],
+        ["dire ce qui continue", "seguir + gérondif", "Millones de personas **siguen hablando** quechua."],
+        ["dire depuis quand", "desde hace / hace… que", "**Hace** siglos **que** se celebra el Inti Raymi."]
+      ] },
+      { "type": "methode", "title": "Présenter un lieu andin à l'oral", "steps": [
+        "Je situe le lieu : pays, région, altitude (Se encuentra en…, a… metros).",
+        "Je le décris : paysage, climat, habitants (Es un lugar…, Allí viven…).",
+        "Je raconte son histoire en deux ou trois dates au passé simple.",
+        "J'explique ce qu'il montre de l'héritage andin (lengua, fiesta, creencias).",
+        "Je termine par un défi actuel ou par mon avis (Hoy en día… / Me gustaría visitarlo porque…)."
+      ], "example": "Cuzco se encuentra en el sur de Perú, a unos 3 400 metros de altitud. Fue la capital del Imperio inca. En el siglo XVI, los conquistadores españoles construyeron iglesias sobre los muros incas: por eso la ciudad mezcla dos culturas. Hoy en día, cada 24 de junio, miles de personas asisten al Inti Raymi, la fiesta del Sol. Sin embargo, el turismo masivo es también un desafío para la ciudad." },
+      { "type": "attention", "title": "", "items": [
+        "On dit **los Andes** (pluriel) et **la cordillera de los Andes**.",
+        "**La papa** (Amérique) = **la patata** (Espagne). Ne confondez pas avec **el Papa** (le pape).",
+        "**El Inca** désigne le souverain ; **los incas**, le peuple. On écrit **Cuzco** ou **Cusco** (les deux graphies existent).",
+        "Capitale de la Bolivie : **Sucre** (capitale constitutionnelle) ; **La Paz** est le siège du gouvernement.",
+        "Les sept pays andins du programme : Venezuela, Colombie, Équateur, Pérou, Bolivie, Chili, Argentine."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez les verbes au passé simple : « En 1532, Pizarro (llegar) a Cajamarca y (capturar) a Atahualpa. »", "answer": "**llegó** et **capturó** (verbes réguliers en -ar, 3e personne du singulier)." },
+        { "question": "Traduisez : « Les Andiens continuent à célébrer la Pachamama. »", "answer": "**Los andinos siguen celebrando a la Pachamama.** (seguir + gérondif, sans préposition.)" },
+        { "question": "Citez quatre des sept pays andins et leur capitale.", "answer": "Par exemple : **Perú – Lima ; Colombia – Bogotá ; Ecuador – Quito ; Chile – Santiago** ; Argentina – Buenos Aires ; Venezuela – Caracas ; Bolivia – Sucre (capitale constitutionnelle), La Paz étant le siège du gouvernement." },
+        { "question": "Expliquez en espagnol ce qu'était la mita de Potosí (2 phrases).", "answer": "Exemple : **La mita era un sistema de trabajo forzado impuesto por los españoles. Obligaba a miles de indígenas a trabajar en las minas de plata del Cerro Rico de Potosí, en condiciones muy duras.**" },
+        { "question": "Expression écrite (10 à 12 lignes) : ¿Qué une hoy a los países andinos?", "answer": "Plan possible : 1) une géographie commune, la cordillère (altitude, climat, agriculture de la papa et de la quinua) ; 2) une histoire commune : Empire inca, conquête (Cajamarca 1532), exploitation coloniale (Potosí), indépendances (Bolívar, San Martín, Ayacucho 1824) ; 3) une culture vivante : quechua et aymara, Inti Raymi, Pachamama, musique andine ; 4) des défis partagés : eau, mines, tourisme. Conclusion avec votre avis. Utilisez le passé simple, seguir + gérondif, sin embargo, por eso." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le point culminant des Andes ?", "choix": ["Le Huascarán", "Le Chimborazo", "L'Aconcagua", "Le Cotopaxi"], "reponse": 2, "explication": "L'Aconcagua, en Argentine, culmine à environ 6 960 m : c'est le plus haut sommet des Amériques." },
+    { "question": "Quelle était la capitale de l'Empire inca ?", "choix": ["Cuzco", "Lima", "Quito", "La Paz"], "reponse": 0, "explication": "Cuzco était le centre du Tahuantinsuyo ; Lima a été fondée par Pizarro en 1535." },
+    { "question": "Où et quand Pizarro a-t-il capturé Atahualpa ?", "choix": ["À Cuzco, en 1492", "À Cajamarca, en 1532", "À Lima, en 1535", "À Potosí, en 1545"], "reponse": 1, "explication": "La capture d'Atahualpa à Cajamarca, en 1532, marque le début de la conquête du Pérou." },
+    { "question": "Que signifie « valer un Potosí » ?", "choix": ["Être très lourd", "Être très dangereux", "Être très ancien", "Valoir une fortune"], "reponse": 3, "explication": "L'expression vient de la richesse des mines d'argent du Cerro Rico de Potosí." },
+    { "question": "Quelle bataille met fin à la domination espagnole en Amérique du Sud en 1824 ?", "choix": ["Ayacucho", "Boyacá", "Chacabuco", "Cajamarca"], "reponse": 0, "explication": "La victoire d'Ayacucho (Sucre) en 1824 scelle l'indépendance de l'Amérique du Sud." },
+    { "question": "Complétez : « Muchos bolivianos siguen … aymara. »", "choix": ["hablar", "a hablar", "hablado", "hablando"], "reponse": 3, "explication": "Seguir + gérondif = continuer à : siguen hablando." },
+    { "question": "Entre quels pays se trouve le lac Titicaca ?", "choix": ["Chili et Argentine", "Pérou et Bolivie", "Équateur et Colombie", "Bolivie et Paraguay"], "reponse": 1, "explication": "Le lac Titicaca, à environ 3 800 m, est partagé entre le Pérou et la Bolivie." },
+    { "question": "Que dénonce la « guerra del agua » de Cochabamba (2000) ?", "choix": ["La construction d'un barrage", "La sécheresse due au climat", "La privatisation de l'eau", "La pollution d'un lac par une mine"], "reponse": 2, "explication": "Les habitants se sont révoltés contre la privatisation du service de l'eau ; le film También la lluvia l'évoque." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Espagnol, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65258/download" },
+    { "titre": "Cordillera de los Andes (Wikipedia en espagnol)", "url": "https://es.wikipedia.org/wiki/Cordillera_de_los_Andes" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

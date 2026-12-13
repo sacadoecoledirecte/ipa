@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "id": "espagnol/comprehension-de-l-oral",
+  "titre": "Réussir la compréhension de l'oral (CO)",
+  "theme": "Méthode",
+  "resume": "La méthode pour comprendre un document audio ou vidéo en espagnol : anticiper, écouter en plusieurs fois, prendre des notes efficaces, reconnaître les nombres et les accents du monde hispanique (seseo, voseo…), puis rédiger un compte rendu organisé.",
+  "dureeMin": 30,
+  "motsCles": ["compréhension de l'oral", "CO", "écoute", "prise de notes", "compte rendu", "accents", "seseo", "voseo", "nombres", "vidéo"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "On ne comprend jamais tout à la première écoute : on avance **du global au détail**, écoute après écoute (le plus souvent, le document est diffusé **trois fois**).",
+        "Avant d'écouter, on **anticipe** : titre, image, axe étudié, vocabulaire probable.",
+        "On note des **mots-clés**, des **chiffres** et des **noms**, jamais des phrases entières.",
+        "On identifie la **situation** : type de document (reportage, interview, publicité, chanson), nombre de personnes, ton (sérieux, ironique, indigné).",
+        "Le compte rendu est **organisé** : présentation, idée générale, informations principales, détails, point de vue."
+      ] },
+      { "type": "methode", "title": "Les étapes d'une compréhension de l'oral", "steps": [
+        "**Avant** : je lis le titre et la consigne, je regarde l'image ; je note le thème et les mots espagnols que je m'attends à entendre.",
+        "**Écoute 1 (globale)** : type de document, qui parle, combien de voix, où, de quoi, sur quel ton.",
+        "**Écoute 2 (détaillée)** : qui ? quoi ? où ? quand ? pourquoi ? comment ? ; je note les chiffres, les dates, les noms et les connecteurs (pero, por eso, sin embargo).",
+        "**Écoute 3 (vérification)** : je complète les trous, je vérifie mes hypothèses, je cherche l'opinion et l'intention.",
+        "**Après** : je classe mes notes par thèmes, puis je rédige le compte rendu dans la langue demandée."
+      ], "example": "Titre : « Jóvenes peruanos que vuelven al campo ». Anticipation : axe 6 ou 5 ; mots attendus : el campo, la ciudad, la agricultura, la papa, la quinua, volver, el futuro. Écoute 1 : reportage, une journaliste et deux jeunes agriculteurs, ton optimiste." },
+      { "type": "tableau", "title": "Prendre des notes vite", "columns": ["Symbole ou abréviation", "Sens"], "rows": [
+        ["+ / −", "más, plus / menos, moins"],
+        ["→", "provoca, entraîne, conduit à"],
+        ["= / ≠", "es igual, c'est / es diferente, c'est différent"],
+        ["↗ / ↘", "aumenta, augmente / disminuye, diminue"],
+        ["pq", "porque, parce que"],
+        ["pers., hab., %", "personnes, habitants, pour cent"],
+        ["1re lettre + point", "pour un nom propre long : B. pour Bolivia"]
+      ] },
+      { "type": "tableau", "title": "Reconnaître les nombres", "columns": ["Piège", "Exemple", "Valeur"], "rows": [
+        ["sesenta / setenta", "sesenta y seis / setenta y seis", "66 / 76"],
+        ["quince / cincuenta", "quince / cincuenta", "15 / 50"],
+        ["centaines irrégulières", "quinientos, setecientos, novecientos", "500, 700, 900"],
+        ["années", "mil novecientos setenta y tres", "1973"],
+        ["années après 2000", "dos mil veinticuatro", "2024"],
+        ["grands nombres", "un millón de personas, mil millones", "1 000 000 de personnes, un milliard"]
+      ] },
+      { "type": "definitions", "title": "Les accents du monde hispanique", "items": [
+        { "term": "le seseo", "definition": "Le **z** et le **c** (devant e, i) se prononcent **s** : c'est la norme en **Amérique latine**, aux Canaries et dans une partie de l'Andalousie (cerveza se dit « servesa »)." },
+        { "term": "le yeísmo", "definition": "**ll** et **y** se prononcent pareil : c'est le cas de la majorité des hispanophones (calle, cayó)." },
+        { "term": "l'accent du Río de la Plata", "definition": "En **Argentine** et en **Uruguay**, ll et y se prononcent comme « ch » ou « j » français : yo, calle." },
+        { "term": "l'aspiration du s", "definition": "En Andalousie, aux Canaries, dans les Caraïbes, le **s** en fin de syllabe s'affaiblit ou devient une légère expiration : « lo(h) amigo(h) »." },
+        { "term": "le voseo", "definition": "En Argentine, en Uruguay et dans une partie de l'Amérique centrale, on tutoie avec **vos** : **vos tenés**, **vos sos**, **vos querés** (= tú tienes, tú eres, tú quieres)." },
+        { "term": "vosotros / ustedes", "definition": "En Espagne, **vosotros** pour tutoyer plusieurs personnes ; en Amérique latine, **ustedes** sert à tout le monde." }
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "Ne restez pas bloqué sur un mot inconnu : continuez à écouter, le sens viendra souvent avec la suite.",
+        "Ne notez pas tout : vous ne pourrez pas relire. Des **mots-clés** suffisent.",
+        "Méfiez-vous des faux amis entendus trop vite : **largo** = long (et non large) ; **el suceso** = l'événement, le fait divers (et non le succès, qui se dit **el éxito**).",
+        "Dans le compte rendu, n'inventez rien et ne faites pas une liste de mots : faites des phrases reliées par des connecteurs."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Entraînez-vous avec des vidéos courtes en espagnol (journaux télévisés, reportages, podcasts) : d'abord avec sous-titres espagnols, puis sans.",
+        "Préparez une **grille** avant l'écoute : quién / qué / dónde / cuándo / por qué / opinión.",
+        "Écoutez la **voix** : le ton (enthousiasme, colère, ironie) aide à comprendre l'intention."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Vous entendez « mil quinientos treinta y dos ». Quelle date notez-vous, et à quel événement de l'axe 6 peut-elle correspondre ?", "answer": "**1532** : la capture de l'Inca Atahualpa par Francisco Pizarro à Cajamarca." },
+        { "question": "Un Argentin dit : « Vos sabés que tenés razón ». Traduisez en espagnol standard d'Espagne, puis en français.", "answer": "**Tú sabes que tienes razón.** / Tu sais que tu as raison." },
+        { "question": "Vos notes : « jóv. → campo (Perú) ; pq ciudad = paro + contaminación ; quinua ↗ ventas ». Rédigez une phrase de compte rendu en français.", "answer": "Exemple : **Des jeunes Péruviens retournent à la campagne parce qu'en ville ils trouvent du chômage et de la pollution ; la vente de quinoa augmente.**" },
+        { "question": "Quelles questions préparez-vous avant d'écouter un reportage intitulé « El Mar Menor, una laguna en peligro » ?", "answer": "**¿Dónde está? ¿Qué problema tiene (contaminación, peces muertos)? ¿Quién es responsable (la agricultura)? ¿Qué soluciones se proponen? ¿Qué opinan los vecinos?** Mots attendus : la laguna, contaminar, los fertilizantes, proteger, la ley." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que fait-on lors de la première écoute ?", "choix": ["On note toutes les phrases", "On cherche la situation générale : type de document, voix, thème, ton", "On traduit chaque mot", "On rédige directement le compte rendu"], "reponse": 1, "explication": "La première écoute est globale ; les détails viennent ensuite." },
+    { "question": "« Setenta y cinco » correspond à :", "choix": ["65", "57", "75", "15"], "reponse": 2, "explication": "Setenta = 70 ; sesenta = 60." },
+    { "question": "Qu'est-ce que le seseo ?", "choix": ["Prononcer z et c (devant e, i) comme un s", "Prononcer ll comme y", "Tutoyer avec vos", "Supprimer le s final"], "reponse": 0, "explication": "C'est la prononciation habituelle en Amérique latine et aux Canaries." },
+    { "question": "Que veut dire « vos sos » en Argentine ?", "choix": ["Vous êtes", "Tu es", "Ils sont", "Nous sommes"], "reponse": 1, "explication": "Voseo : vos sos = tú eres." },
+    { "question": "Comment dit-on 500 ?", "choix": ["cincocientos", "quinientos", "cincuentos", "quincientos"], "reponse": 1, "explication": "500 est irrégulier : quinientos (de même setecientos, novecientos)." },
+    { "question": "Que faut-il noter pendant l'écoute ?", "choix": ["Des phrases complètes", "Uniquement les verbes", "Rien, il faut tout mémoriser", "Des mots-clés, des chiffres, des noms"], "reponse": 3, "explication": "Des notes courtes permettent de suivre le document sans décrocher." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Guide de l'évaluation des apprentissages au lycée général et technologique (Eduscol, novembre 2023)", "url": "https://eduscol.education.fr/document/5470/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

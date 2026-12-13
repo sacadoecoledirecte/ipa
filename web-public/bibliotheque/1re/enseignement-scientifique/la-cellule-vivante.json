@@ -1,0 +1,195 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/la-cellule-vivante",
+  "titre": "La cellule, unité fondamentale du vivant",
+  "theme": "Thème 1 : Une longue histoire de la matière",
+  "resume": "Du microscope à la théorie cellulaire, les ordres de grandeur du vivant, la membrane plasmique et les échanges de la cellule, le statut des virus, les molécules venues de l'extérieur, utiles ou toxiques.",
+  "dureeMin": 40,
+  "motsCles": ["cellule", "théorie cellulaire", "microscope", "membrane plasmique", "organite", "ordres de grandeur", "virus", "échanges cellulaires", "plasmolyse", "molécules exogènes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La découverte de la cellule est liée à l'invention du **microscope** (XVIIe siècle). L'observation de structures semblables chez de très nombreux organismes a conduit à la **théorie cellulaire** : tout être vivant est formé d'une ou de plusieurs cellules, et toute cellule provient d'une autre cellule.",
+          "Le **microscope électronique** (années 1930) a permis d'explorer l'intérieur de la cellule et de relier l'échelle des molécules à celle de la cellule.",
+          "La cellule est un **milieu réactionnel aqueux** séparé de l'extérieur par la **membrane plasmique**.",
+          "Pour fonctionner, la cellule a besoin d'un **apport d'énergie** : elle réalise de nombreux **échanges** avec son environnement (eau, nutriments, dioxygène, déchets).",
+          "Les **virus** ne sont pas des cellules et n'ont pas de fonctionnement propre : leur statut, vivant ou non vivant, est discuté."
+        ]
+      },
+      { "type": "partie", "title": "La théorie cellulaire", "subtitle": "Une construction historique" },
+      {
+        "type": "chronologie",
+        "title": "Du microscope à la théorie cellulaire",
+        "items": [
+          { "date": "1665", "event": "Robert **Hooke** observe au microscope de fines lamelles de liège et y voit de petites cavités qu'il nomme « cells » (cellules). Ce sont en fait les parois de cellules mortes." },
+          { "date": "Années 1670", "event": "Antoni **van Leeuwenhoek**, avec des microscopes à une seule lentille très puissante, observe des êtres vivants microscopiques (bactéries, protistes), des globules rouges et des spermatozoïdes." },
+          { "date": "1838-1839", "event": "Matthias **Schleiden** (pour les plantes) puis Theodor **Schwann** (pour les animaux) affirment que tous les êtres vivants sont formés de cellules : c'est la **théorie cellulaire**." },
+          { "date": "1855", "event": "Rudolf **Virchow** complète la théorie : toute cellule provient d'une autre cellule (« omnis cellula e cellula »)." },
+          { "date": "1931-1933", "event": "Ernst **Ruska** et Max Knoll construisent le premier **microscope électronique**, qui dépasse dès 1933 la résolution du microscope optique (prix Nobel de physique pour Ruska en 1986)." },
+          { "date": "1953", "event": "James Watson et Francis Crick proposent la structure en double hélice de l'ADN, grâce notamment aux clichés de Rosalind Franklin : naissance de la biologie moléculaire, née de la rencontre entre physique, chimie et biologie." },
+          { "date": "1972", "event": "Seymour Singer et Garth Nicolson proposent le modèle de la « mosaïque fluide » de la membrane plasmique : une double couche de lipides dans laquelle se déplacent des protéines." }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "À savoir",
+        "text": "En sciences, une **théorie** n'est pas une simple supposition : c'est une explication générale, construite collectivement à partir de très nombreuses observations, qui résiste aux tests. La théorie cellulaire s'est construite en deux siècles, au rythme des progrès des microscopes."
+      },
+      { "type": "partie", "title": "Des échelles emboîtées", "subtitle": "De l'atome à l'organisme" },
+      {
+        "type": "tableau",
+        "title": "Ordres de grandeur du vivant",
+        "columns": ["Objet", "Taille typique", "En mètres (environ)"],
+        "rows": [
+          ["Atome", "0,1 nm", "10⁻¹⁰ m"],
+          ["Molécule d'eau", "0,3 nm", "3 × 10⁻¹⁰ m"],
+          ["Protéine (hémoglobine)", "environ 5 nm", "5 × 10⁻⁹ m"],
+          ["Épaisseur de la membrane plasmique", "environ 7,5 nm", "7,5 × 10⁻⁹ m"],
+          ["Virus", "20 à 300 nm", "2 × 10⁻⁸ à 3 × 10⁻⁷ m"],
+          ["Mitochondrie (organite)", "environ 1 µm", "10⁻⁶ m"],
+          ["Bactérie", "1 à 5 µm", "10⁻⁶ à 5 × 10⁻⁶ m"],
+          ["Noyau d'une cellule", "5 à 10 µm", "5 × 10⁻⁶ à 10⁻⁵ m"],
+          ["Cellule animale ou végétale", "10 à 100 µm", "10⁻⁵ à 10⁻⁴ m"],
+          ["Être humain", "environ 1,7 m", "1,7 m"]
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Échelles et conversions",
+        "items": [
+          { "formula": "1 mm = 10⁻³ m ; 1 µm = 10⁻⁶ m ; 1 nm = 10⁻⁹ m", "legend": "Donc 1 mm = 1 000 µm et 1 µm = 1 000 nm." },
+          { "formula": "taille réelle = taille sur l'image / grossissement", "legend": "Le grossissement est un nombre sans unité ; les deux tailles sont dans la même unité." },
+          { "formula": "taille réelle = taille sur l'image × (valeur de la barre d'échelle / longueur de la barre sur l'image)", "legend": "C'est la proportionnalité : la barre d'échelle sert de référence." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer la taille réelle d'un objet sur une image de microscopie",
+        "steps": [
+          "Je mesure à la règle l'objet sur l'image et la barre d'échelle, dans la même unité (cm ou mm).",
+          "Je calcule combien de fois l'objet est plus long que la barre.",
+          "Je multiplie par la valeur indiquée sur la barre d'échelle.",
+          "Je convertis si besoin dans l'unité la plus adaptée (µm pour une cellule, nm pour un virus) et je vérifie l'ordre de grandeur."
+        ],
+        "example": "Sur une photo, la barre d'échelle mesure 2 cm et correspond à 10 µm. Une cellule mesure 5 cm sur l'image. Elle est 5 / 2 = 2,5 fois plus longue que la barre, donc sa taille réelle est 2,5 × 10 = 25 µm. C'est bien l'ordre de grandeur d'une cellule (10 à 100 µm)."
+      },
+      {
+        "type": "liste",
+        "title": "Ce que montre chaque microscope",
+        "items": [
+          "Le **microscope optique** ne distingue pas deux points plus proches qu'environ **0,2 µm** : on y voit les cellules, leur noyau, parfois des organites, mais pas la plupart des virus ni l'épaisseur de la membrane.",
+          "Le **microscope électronique** distingue des détails de l'ordre du **nanomètre** ou moins : il montre l'intérieur des organites, les virus, l'aspect de la membrane plasmique."
+        ]
+      },
+      { "type": "partie", "title": "La cellule, un milieu qui échange", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Les constituants de la cellule",
+        "items": [
+          { "term": "Membrane plasmique", "definition": "Double couche de lipides (environ 7,5 nm d'épaisseur) dans laquelle sont insérées des protéines. Elle sépare la cellule du milieu extérieur et contrôle les échanges." },
+          { "term": "Cytoplasme", "definition": "Milieu **aqueux** (une cellule contient environ 70 % d'eau en masse) où se déroulent de nombreuses réactions chimiques." },
+          { "term": "Noyau", "definition": "Organite qui contient l'ADN dans les cellules eucaryotes (animaux, végétaux, champignons). Les bactéries n'en ont pas." },
+          { "term": "Organites", "definition": "Compartiments spécialisés de la cellule : mitochondries (respiration, libération d'énergie), chloroplastes des cellules végétales (photosynthèse)…" },
+          { "term": "Paroi", "definition": "Enveloppe rigide autour de la membrane chez les végétaux (cellulose) et la plupart des bactéries. Les cellules animales n'en ont pas." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des échanges permanents",
+        "text": "Pour fonctionner, la cellule a besoin d'énergie. Elle prélève dans son milieu des **nutriments** (glucose, acides aminés…), du **dioxygène** et de l'**eau**, et elle rejette du **dioxyde de carbone** et des déchets. Elle est donc en interaction permanente avec son environnement.\n\nCes échanges traversent la membrane plasmique. Certaines petites molécules (eau, dioxygène, dioxyde de carbone) la traversent assez facilement ; d'autres ont besoin de protéines de la membrane qui servent de canaux ou de transporteurs.\n\nL'eau se déplace vers le milieu le plus concentré. Une cellule végétale placée dans de l'eau très salée perd de l'eau : sa vacuole rétrécit et le contenu de la cellule se décolle de la paroi, c'est la **plasmolyse**. Dans de l'eau pure, elle gagne de l'eau et se gonfle contre sa paroi, c'est la **turgescence**."
+      },
+      {
+        "type": "methode",
+        "title": "Mettre en évidence des échanges à travers la membrane plasmique",
+        "steps": [
+          "Je prépare deux lames avec un fragment d'épiderme d'oignon rouge (la vacuole colorée est bien visible) : l'une dans de l'eau pure (témoin), l'autre dans de l'eau très salée.",
+          "J'observe au microscope après quelques minutes et je compare la taille de la vacuole colorée.",
+          "J'interprète : une variation de volume de la vacuole signifie que de l'eau est entrée ou sortie de la cellule.",
+          "Je conclus sur le rôle de la membrane plasmique, que l'eau traverse."
+        ],
+        "example": "Dans l'eau pure, les vacuoles violettes remplissent les cellules (turgescence). Dans l'eau salée, elles sont rétractées et le cytoplasme se décolle de la paroi (plasmolyse). L'eau est sortie des cellules vers le milieu plus concentré : elle traverse donc la membrane plasmique."
+      },
+      { "type": "partie", "title": "Les virus : vivants ou non ?", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Cellule ou virus ?",
+        "columns": ["Critère", "Cellule (par exemple une bactérie)", "Virus"],
+        "rows": [
+          ["Organisation", "Membrane plasmique, cytoplasme, matériel génétique", "Matériel génétique (ADN ou ARN) dans une coque de protéines (capside), parfois entourée d'une enveloppe"],
+          ["Taille", "Environ 1 à 100 µm", "Environ 20 à 300 nm (quelques virus géants sont plus gros)"],
+          ["Fonctionnement propre", "Oui : elle produit son énergie et fabrique ses molécules", "Non : aucun fonctionnement en dehors d'une cellule"],
+          ["Multiplication", "Se divise seule", "Uniquement dans une cellule hôte, qui fabrique de nouveaux virus"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les arguments du débat",
+        "text": "Arguments pour dire qu'un virus **n'est pas vivant** : il n'a pas de métabolisme, il ne peut pas se multiplier seul, et certains virus peuvent même être cristallisés comme un minéral.\n\nArguments pour le rapprocher du **vivant** : il possède un programme génétique, il se multiplie (grâce à une cellule), il varie par mutations et évolue par sélection naturelle. Les virus géants, comme le Mimivirus décrit en 2003, ont même un génome plus grand que celui de certaines bactéries.\n\nLa réponse dépend de la définition du vivant que l'on adopte : on dit souvent que les virus sont « à la frontière du vivant »."
+      },
+      {
+        "type": "chronologie",
+        "title": "La découverte des virus",
+        "items": [
+          { "date": "1892", "event": "Dmitri **Ivanovski** montre que l'agent de la maladie de la mosaïque du tabac traverse des filtres qui retiennent les bactéries." },
+          { "date": "1898", "event": "Martinus **Beijerinck** confirme ce résultat et conclut à un agent infectieux d'un nouveau type ; la même année, Friedrich Loeffler et Paul Frosch trouvent le premier virus animal (fièvre aphteuse)." },
+          { "date": "1935", "event": "Wendell **Stanley** obtient des cristaux du virus de la mosaïque du tabac (prix Nobel de chimie 1946)." },
+          { "date": "1939", "event": "Premières images d'un virus (celui de la mosaïque du tabac) au microscope électronique." }
+        ]
+      },
+      { "type": "partie", "title": "Des molécules venues de l'extérieur", "subtitle": "Bon fonctionnement ou dysfonctionnement" },
+      {
+        "type": "liste",
+        "title": "Molécules exogènes",
+        "items": [
+          "Une molécule **exogène** vient de l'extérieur de l'organisme (alimentation, air, médicaments, polluants).",
+          "Certaines sont **indispensables** au bon fonctionnement cellulaire : eau, dioxygène, nutriments (glucides, lipides, acides aminés), vitamines, ions minéraux.",
+          "Les **médicaments** sont des molécules exogènes qui corrigent un dysfonctionnement ; les antibiotiques, par exemple, agissent sur les bactéries.",
+          "D'autres sont **toxiques** pour les cellules : l'alcool (qui atteint notamment le foie et le système nerveux), la fumée de cigarette (monoxyde de carbone, goudrons, nombreuses substances cancérogènes), les métaux lourds (plomb, mercure), certains solvants.",
+          "Le **protoxyde d'azote** (N₂O), détourné de ses usages, inactive la vitamine B12 : une consommation répétée peut provoquer de graves atteintes des nerfs et de la moelle épinière.",
+          "À l'inverse, des êtres vivants peuvent **dépolluer** : des bactéries dégradent des hydrocarbures, certaines plantes accumulent des métaux du sol."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "1 µm = 1 000 nm : une bactérie de 2 µm mesure 2 000 nm. Vérifie toujours tes conversions.",
+          "Un virus n'est pas une bactérie : les **antibiotiques n'agissent pas** sur les virus.",
+          "Hooke n'a pas vu de cellules vivantes : il a observé les parois de cellules mortes du liège.",
+          "Le microscope optique ne permet pas de voir la plupart des virus : sa limite de résolution (environ 0,2 µm) est plus grande que leur taille."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Une bactérie mesure 2 µm et un virus 100 nm. Combien de fois la bactérie est-elle plus longue que le virus ?", "answer": "2 µm = 2 000 nm. 2 000 / 100 = 20 : la bactérie est 20 fois plus longue que le virus." },
+          { "question": "Sur une photographie, une barre d'échelle de 1,5 cm représente 10 µm. Une cellule y mesure 6 cm. Quelle est sa taille réelle ?", "answer": "La cellule est 6 / 1,5 = 4 fois plus longue que la barre. Taille réelle : 4 × 10 = 40 µm." },
+          { "question": "Au microscope optique (grossissement × 400), l'image d'une cellule mesure 8 mm. Quelle est sa taille réelle ?", "answer": "Taille réelle = 8 / 400 = 0,02 mm = 20 µm." },
+          { "question": "Pourquoi a-t-il fallu attendre le microscope électronique pour observer la plupart des virus ?", "answer": "Le microscope optique ne sépare pas des détails de moins de 0,2 µm environ, soit 200 nm. La plupart des virus mesurent entre 20 et 300 nm : ils sont trop petits. Le microscope électronique, qui distingue des détails de l'ordre du nanomètre, a permis de les voir (dès 1939)." },
+          { "question": "Donner deux arguments pour et deux arguments contre l'idée que les virus sont vivants.", "answer": "Contre : ils n'ont pas de métabolisme (pas de production d'énergie) et ne se multiplient pas seuls, seulement dans une cellule hôte. Pour : ils possèdent un matériel génétique (ADN ou ARN) et ils évoluent par mutations et sélection naturelle. Leur statut dépend de la définition du vivant choisie." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que dit la théorie cellulaire ?", "choix": ["Seuls les animaux sont formés de cellules", "Tout être vivant est formé de cellules, et toute cellule provient d'une cellule", "Les cellules naissent spontanément de la matière inerte", "Les virus sont les plus petites cellules"], "reponse": 1, "explication": "Schleiden et Schwann (1838-1839) puis Virchow (1855) ont établi les deux idées de la théorie cellulaire." },
+    { "question": "Quel est l'ordre de grandeur de la taille d'une cellule animale ?", "choix": ["10 µm", "10 nm", "1 mm", "0,1 nm"], "reponse": 0, "explication": "Une cellule animale mesure en général de 10 à 100 µm (10⁻⁵ à 10⁻⁴ m)." },
+    { "question": "Quelle structure sépare la cellule de son milieu extérieur ?", "choix": ["Le noyau", "La mitochondrie", "La membrane plasmique", "Le cytoplasme"], "reponse": 2, "explication": "La membrane plasmique, double couche de lipides avec des protéines, délimite la cellule et contrôle les échanges." },
+    { "question": "Une cellule d'oignon placée dans de l'eau très salée :", "choix": ["gagne de l'eau (turgescence)", "ne change pas", "se divise", "perd de l'eau (plasmolyse)"], "reponse": 3, "explication": "L'eau sort vers le milieu le plus concentré : la vacuole rétrécit, c'est la plasmolyse." },
+    { "question": "Quel instrument a permis d'explorer l'intérieur des cellules et d'observer les virus ?", "choix": ["La loupe", "Le microscope électronique", "Le microscope de Hooke", "Le télescope"], "reponse": 1, "explication": "Le microscope électronique (années 1930) distingue des détails de l'ordre du nanomètre." },
+    { "question": "Pourquoi le statut des virus est-il discuté ?", "choix": ["Parce qu'ils sont plus gros que les cellules", "Parce qu'ils fabriquent eux-mêmes leur énergie", "Parce qu'ils ont un matériel génétique mais ne se multiplient que dans une cellule hôte", "Parce qu'ils ont un noyau"], "reponse": 2, "explication": "Ils ont un programme génétique et évoluent, mais n'ont aucun fonctionnement propre hors d'une cellule." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Théorie cellulaire (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_cellulaire" },
+    { "titre": "Virus (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Virus" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "id": "maths-techno/nombre-derive-et-tangente",
+  "titre": "Nombre dérivé et tangente à une courbe",
+  "theme": "Analyse",
+  "resume": "Passer des sécantes à la tangente, définir le nombre dérivé comme limite du taux de variation, le lire sur un graphique comme coefficient directeur de la tangente, et déterminer l'équation réduite de la tangente ; vitesse instantanée et coût marginal.",
+  "dureeMin": 45,
+  "motsCles": ["dérivation", "nombre dérivé", "tangente", "sécante", "taux de variation", "limite", "coefficient directeur", "équation de la tangente", "vitesse instantanée", "coût marginal"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le taux de variation de f entre a et a + h est **(f(a + h) − f(a)) / h** : c'est la pente de la sécante passant par A(a ; f(a)) et M(a + h ; f(a + h)).",
+        "Quand h se rapproche de 0, la sécante (AM) se rapproche d'une position limite : la **tangente** à la courbe au point A.",
+        "Le **nombre dérivé** de f en a, noté **f′(a)**, est la limite de ce taux de variation quand h tend vers 0.",
+        "f′(a) est le **coefficient directeur de la tangente** à la courbe au point d'abscisse a.",
+        "Équation réduite de la tangente au point d'abscisse a : **y = f′(a)(x − a) + f(a)**.",
+        "En physique, le nombre dérivé de la position est une **vitesse instantanée** ; en économie, le nombre dérivé du coût est le **coût marginal**."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Taux de variation en a", "definition": "τ(h) = (f(a + h) − f(a)) / h, pour h non nul." },
+        { "term": "Limite", "definition": "Valeur dont τ(h) se rapproche autant qu'on veut quand h devient très proche de 0. On écrit lim τ(h) quand h → 0. Aucune définition formelle n'est demandée." },
+        { "term": "Nombre dérivé f′(a)", "definition": "Limite du taux de variation en a quand h tend vers 0, si elle existe : on dit alors que f est dérivable en a." },
+        { "term": "Tangente", "definition": "Droite qui passe par le point A(a ; f(a)) et qui a pour coefficient directeur f′(a). Près de A, elle « colle » à la courbe." }
+      ] },
+      { "type": "methode", "title": "Calculer un nombre dérivé par la limite", "steps": [
+        "Calculer f(a + h) en développant.",
+        "Calculer f(a + h) − f(a) et simplifier : tous les termes sans h doivent disparaître.",
+        "Diviser par h (h non nul) et simplifier.",
+        "Faire tendre h vers 0 : les termes qui contiennent encore h disparaissent ; ce qui reste est f′(a)."
+      ], "example": "f(x) = x² et a = 3. f(3 + h) = 9 + 6h + h², donc f(3 + h) − f(3) = 6h + h² et le taux vaut (6h + h²)/h = 6 + h. Quand h tend vers 0, 6 + h tend vers 6 : **f′(3) = 6**." },
+      { "type": "methode", "title": "Déterminer l'équation de la tangente", "steps": [
+        "Calculer f(a) (ordonnée du point de contact).",
+        "Calculer ou lire f′(a) (coefficient directeur).",
+        "Remplacer dans y = f′(a)(x − a) + f(a), puis développer pour obtenir y = mx + p.",
+        "Contrôle : la tangente doit passer par le point (a ; f(a))."
+      ], "example": "f(x) = x² en a = 3 : f(3) = 9 et f′(3) = 6. Tangente : y = 6(x − 3) + 9 = **6x − 9**. Contrôle : 6 × 3 − 9 = 9." },
+      { "type": "methode", "title": "Lire un nombre dérivé sur un graphique", "steps": [
+        "Repérer la tangente tracée au point d'abscisse a.",
+        "Choisir deux points de la tangente faciles à lire (sur le quadrillage).",
+        "Calculer son coefficient directeur : déplacement vertical / déplacement horizontal. C'est f′(a).",
+        "Une tangente horizontale donne f′(a) = 0 ; une tangente qui monte donne f′(a) > 0 ; qui descend, f′(a) < 0."
+      ], "example": "La tangente au point A(2 ; 1) passe aussi par le point (0 ; 5). f′(2) = (1 − 5)/(2 − 0) = −2, et la tangente a pour équation y = −2(x − 2) + 1 = −2x + 5." },
+      { "type": "exemple", "title": "Vitesse instantanée", "statement": "Un objet en chute parcourt d(t) = 5t² mètres en t secondes. Calculer sa vitesse moyenne entre 2 et 2 + h, puis sa vitesse instantanée à t = 2 s.", "solution": "d(2 + h) − d(2) = 5(4 + 4h + h²) − 20 = 20h + 5h². Vitesse moyenne : (20h + 5h²)/h = 20 + 5h. Quand h tend vers 0, elle tend vers 20 : la vitesse instantanée à t = 2 s est **d′(2) = 20 m/s**." },
+      { "type": "exemple", "title": "Coût marginal", "statement": "Le coût de production de q objets est C(q) = 0,5q² + 10q + 200 euros. Calculer C′(20) par la limite et comparer avec C(21) − C(20).", "solution": "C(20 + h) − C(20) = 0,5(400 + 40h + h²) + 10(20 + h) + 200 − 600 = 30h + 0,5h². Taux : 30 + 0,5h, qui tend vers 30 : **C′(20) = 30**. C(21) − C(20) = 630,5 − 600 = 30,5 : le coût marginal (30 €) donne une bonne approximation du coût du 21e objet." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "f′(a) est un **nombre** (une pente), pas un point : ne pas le confondre avec f(a).",
+        "Dans l'équation de la tangente, on utilise f(a) **et** f′(a) : y = f′(a)(x − a) + f(a).",
+        "On divise par h **après** avoir simplifié f(a + h) − f(a), et h ne doit jamais valoir 0 dans le taux.",
+        "Pour lire f′(a), il faut la pente de la **tangente**, pas celle d'une sécante quelconque."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "f(x) = x³. Calculer f′(1) avec la limite, puis l'équation de la tangente au point d'abscisse 1.", "answer": "(1 + h)³ = 1 + 3h + 3h² + h³, donc le taux vaut (3h + 3h² + h³)/h = 3 + 3h + h², qui tend vers 3. f′(1) = 3 et f(1) = 1 : y = 3(x − 1) + 1 = 3x − 2." },
+        { "question": "f(x) = 2x² − x. Calculer f′(1) puis la tangente en 1.", "answer": "f(1 + h) = 2(1 + 2h + h²) − (1 + h) = 1 + 3h + 2h². f(1 + h) − f(1) = 3h + 2h², taux 3 + 2h, limite 3. f′(1) = 3, f(1) = 1 : tangente y = 3x − 2." },
+        { "question": "Sur un graphique, la tangente à la courbe de g au point d'abscisse −1 est horizontale et passe par (−1 ; 4). Donner g(−1), g′(−1) et l'équation de la tangente.", "answer": "g(−1) = 4 ; tangente horizontale donc g′(−1) = 0 ; équation y = 4." },
+        { "question": "On sait que f(2) = 5 et f′(2) = −3. Écrire l'équation de la tangente au point d'abscisse 2 et calculer son ordonnée à l'origine.", "answer": "y = −3(x − 2) + 5 = −3x + 11 : ordonnée à l'origine 11." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "f′(a) est :", "choix": ["l'ordonnée du point d'abscisse a", "le coefficient directeur de la tangente en a", "l'abscisse du sommet", "l'aire sous la courbe"], "reponse": 1, "explication": "Interprétation géométrique du nombre dérivé." },
+    { "question": "Le taux de variation de f(x) = x² entre 3 et 3 + h vaut 6 + h. Alors f′(3) vaut :", "choix": ["6 + h", "9", "6", "3"], "reponse": 2, "explication": "On fait tendre h vers 0 : 6." },
+    { "question": "Si f(1) = 2 et f′(1) = 4, la tangente en 1 a pour équation :", "choix": ["y = 4x − 2", "y = 2x + 4", "y = 4x + 2", "y = 2x − 4"], "reponse": 0, "explication": "y = 4(x − 1) + 2 = 4x − 2." },
+    { "question": "Une tangente horizontale au point d'abscisse a signifie :", "choix": ["f(a) = 0", "f′(a) = 1", "la fonction n'est pas définie en a", "f′(a) = 0"], "reponse": 3, "explication": "Une droite horizontale a un coefficient directeur nul." },
+    { "question": "Si d(t) est une position (en m) à l'instant t (en s), d′(t) représente :", "choix": ["une vitesse instantanée", "une distance totale", "une durée", "une vitesse moyenne sur une heure"], "reponse": 0, "explication": "Limite des vitesses moyennes sur des durées de plus en plus courtes." },
+    { "question": "La tangente au point A(1 ; 3) passe par B(3 ; 7). Alors f′(1) vaut :", "choix": ["4", "3", "2", "0,5"], "reponse": 2, "explication": "(7 − 3)/(3 − 1) = 2." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "id": "hggsp/revolutions-techniques-de-l-information",
+  "titre": "Les grandes révolutions techniques de l'information",
+  "theme": "Thème 4 : S'informer : un regard critique sur les sources",
+  "resume": "Comment on s'informe aujourd'hui, puis les trois grandes révolutions de l'information : l'imprimé (de Gutenberg à la presse à grand tirage), le son et l'image (radio et télévision au XXe siècle), Internet (information mondialisée et individualisée).",
+  "dureeMin": 45,
+  "motsCles": ["information", "médias", "imprimerie", "Gutenberg", "presse à grand tirage", "loi de 1881", "radio", "télévision", "Internet", "Web", "réseaux sociaux", "fracture numérique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Aujourd'hui, les **médias** et les supports d'information n'ont jamais été aussi **nombreux** (presse, radio, télévision, sites, réseaux sociaux, podcasts) et les **pratiques** varient selon l'âge, le milieu social et le territoire.",
+          "Trois **révolutions techniques** ont changé la façon de produire, de diffuser et de recevoir l'information : l'**imprimé**, le **son et l'image**, **Internet**.",
+          "L'**imprimerie** de **Gutenberg** (vers 1450) permet de multiplier les textes. Au XIXe siècle, la **presse à grand tirage** (Le Petit Journal, 1863) touche des millions de lecteurs grâce aux rotatives, au télégraphe, à l'alphabétisation et à la liberté de la presse (**loi du 29 juillet 1881**).",
+          "Au XXe siècle, la **radio** (années 1920) puis la **télévision** (années 1950-1960) apportent une information **instantanée**, orale et visuelle, qui entre dans tous les foyers ; les États s'en servent aussi pour la **propagande**.",
+          "**Internet** (ARPANET en 1969, Web en 1989-1991) rend l'information **mondialisée**, **instantanée** et **individualisée** : chacun peut publier et choisir ses sources. Environ 6 milliards de personnes l'utilisent en 2025.",
+          "Chaque révolution n'efface pas les précédentes : les médias **s'ajoutent** et se transforment."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les progrès techniques ont-ils, depuis l'invention de l'imprimerie et surtout depuis le XIXe siècle, renforcé la place de l'information dans notre quotidien ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "Vers 1450-1455", "event": "À Mayence, **Gutenberg** met au point l'imprimerie à caractères mobiles en métal et imprime la Bible dite « à 42 lignes »." },
+          { "date": "1517", "event": "Les thèses de **Luther** se diffusent grâce à l'imprimerie : naissance de la Réforme protestante." },
+          { "date": "30 mai 1631", "event": "Théophraste Renaudot fonde **La Gazette**, premier périodique français, soutenu par Richelieu." },
+          { "date": "1789", "event": "L'article 11 de la **Déclaration des droits de l'homme et du citoyen** proclame la libre communication des pensées et des opinions." },
+          { "date": "1835", "event": "Création à Paris de l'agence **Havas**, première agence de presse." },
+          { "date": "1844", "event": "Premier message par **télégraphe électrique** de Samuel Morse aux États-Unis." },
+          { "date": "1863", "event": "Lancement du **Petit Journal**, vendu un sou : début de la presse populaire à grand tirage." },
+          { "date": "29 juillet 1881", "event": "**Loi sur la liberté de la presse** en France." },
+          { "date": "1920-1922", "event": "Premières stations de **radio** régulières (KDKA à Pittsburgh en 1920, émissions depuis la tour Eiffel, création de la BBC en 1922)." },
+          { "date": "1933", "event": "Le président Roosevelt lance ses « causeries au coin du feu » radiophoniques ; en Allemagne, Goebbels fait de la radio un outil de propagande." },
+          { "date": "18 juin 1940", "event": "Appel du **général de Gaulle** sur les ondes de la BBC." },
+          { "date": "1947", "event": "Invention du **transistor** : la radio devient portable dans les années 1950." },
+          { "date": "1960", "event": "Premier débat télévisé entre candidats à la présidence des États-Unis (Kennedy contre Nixon)." },
+          { "date": "21 juillet 1969", "event": "Des centaines de millions de téléspectateurs suivent en direct les premiers pas sur la **Lune**." },
+          { "date": "29 octobre 1969", "event": "Premier message échangé sur **ARPANET**, ancêtre d'Internet." },
+          { "date": "1989-1991", "event": "**Tim Berners-Lee** invente le **World Wide Web** au CERN ; le CERN le met dans le domaine public en 1993." },
+          { "date": "2004-2007", "event": "Naissance de Facebook (2004), YouTube (2005), Twitter (2006) et de l'iPhone (2007) : l'ère des **réseaux sociaux** et du **smartphone**." },
+          { "date": "2025", "event": "Environ **6 milliards** d'internautes, soit les trois quarts de l'humanité ; 2,2 milliards de personnes restent hors ligne (UIT)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Information", "definition": "Fait ou événement porté à la connaissance du public après avoir été recueilli, vérifié, mis en forme et diffusé." },
+          { "term": "Média", "definition": "Moyen de diffusion de l'information vers un public (presse écrite, radio, télévision, sites web, réseaux sociaux)." },
+          { "term": "Média de masse", "definition": "Média qui touche simultanément un très large public (presse à grand tirage, radio, télévision)." },
+          { "term": "Agence de presse", "definition": "Entreprise qui collecte les informations dans le monde et les vend aux journaux, radios et télévisions (Havas puis AFP, Reuters, Associated Press)." },
+          { "term": "Pluralisme", "definition": "Existence de médias variés, indépendants les uns des autres, qui expriment des opinions différentes : une condition de la démocratie." },
+          { "term": "Fracture numérique", "definition": "Inégalités d'accès à Internet et d'usage des outils numériques, entre pays, territoires, générations ou milieux sociaux." },
+          { "term": "Infobésité", "definition": "Surabondance d'informations, qui rend difficile le tri entre l'essentiel et l'accessoire, le vrai et le faux." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Comment s'informe-t-on aujourd'hui ?",
+        "subtitle": "Introduction du thème"
+      },
+      {
+        "type": "texte",
+        "title": "Des médias très nombreux, des pratiques différenciées",
+        "text": "Jamais les sources d'information n'ont été aussi **nombreuses et diverses** : presse papier et en ligne, radio, télévision (chaînes généralistes et chaînes d'information en continu), sites d'information, réseaux sociaux, plateformes vidéo, podcasts, newsletters, messageries. L'information circule **en continu**, souvent gratuitement, et chacun peut aussi en produire.\n\nLes **pratiques** sont pourtant très **différenciées**. Selon l'**âge** : les plus âgés s'informent surtout par la télévision, la radio et la presse ; les jeunes surtout par les réseaux sociaux et les vidéos en ligne, souvent de façon **incidente** (ils tombent sur l'information sans la chercher). Selon le **milieu social** et le niveau de diplôme : lecture de la presse, confiance dans les médias, diversité des sources varient. Selon le **territoire** : dans le monde, environ 2,2 milliards de personnes n'utilisent pas Internet en 2025, surtout dans les pays pauvres et les campagnes ; en France même, il reste des zones mal couvertes et des personnes en difficulté avec le numérique (**fracture numérique**).\n\nCette abondance pose des questions : comment **vérifier** l'information, distinguer les faits des opinions, repérer les fausses nouvelles ? C'est l'objet de ce thème : comprendre comment l'information est produite, diffusée et reçue, pour s'informer de façon critique."
+      },
+      {
+        "type": "partie",
+        "title": "L'information imprimée : de la diffusion de l'imprimerie à la presse à grand tirage",
+        "subtitle": "Partie 1 · XVe-XIXe siècle"
+      },
+      {
+        "type": "texte",
+        "title": "De Gutenberg à la presse populaire",
+        "text": "Vers **1450**, à Mayence, **Johannes Gutenberg** met au point l'imprimerie à **caractères mobiles** en métal (les Chinois et les Coréens connaissaient déjà des procédés de caractères mobiles). Les textes, jusque-là copiés à la main, peuvent être reproduits rapidement et en grand nombre. L'imprimerie se diffuse très vite en Europe : des dizaines de milliers d'éditions sont publiées avant 1501. Elle favorise la diffusion des idées de la Renaissance et de la **Réforme** : les écrits de Luther circulent par centaines de milliers d'exemplaires. Les pouvoirs réagissent par la **censure**.\n\nAux XVIIe et XVIIIe siècles naissent les premiers **périodiques** (La Gazette de Renaudot en 1631), étroitement contrôlés par le pouvoir royal. La Révolution proclame la liberté d'expression (article 11 de la DDHC, 1789) et voit fleurir des centaines de journaux.\n\nAu **XIXe siècle**, la presse devient un **média de masse**. Plusieurs progrès se combinent : la **rotative** permet d'imprimer des dizaines de milliers d'exemplaires à l'heure ; le **télégraphe** électrique et les **agences de presse** (Havas, 1835) apportent les nouvelles du monde entier ; le **chemin de fer** distribue les journaux dans tout le pays ; l'**alphabétisation** (lois Ferry, 1881-1882) crée des millions de lecteurs ; la **publicité** fait baisser les prix. Le **Petit Journal**, lancé en 1863 et vendu un sou, dépasse le million d'exemplaires à la fin du siècle. Avant 1914, quatre grands quotidiens parisiens (Le Petit Parisien, Le Petit Journal, Le Matin, Le Journal) dominent le marché avec des tirages de plusieurs centaines de milliers d'exemplaires chacun, jusqu'à 1,5 million pour Le Petit Parisien. La **loi du 29 juillet 1881** sur la liberté de la presse supprime l'autorisation préalable et la censure : c'est « l'âge d'or » de la presse française."
+      },
+      {
+        "type": "citation",
+        "text": "La libre communication des pensées et des opinions est un des droits les plus précieux de l'Homme : tout Citoyen peut donc parler, écrire, imprimer librement, sauf à répondre de l'abus de cette liberté dans les cas déterminés par la Loi.",
+        "author": "Déclaration des droits de l'homme et du citoyen, article 11 (26 août 1789)",
+        "comment": "La liberté de la presse devient un droit fondamental, mais encadré par la loi (diffamation, injures). La loi du 29 juillet 1881 l'organise pour longtemps en France."
+      },
+      {
+        "type": "partie",
+        "title": "L'information par le son et l'image : radio et télévision au XXe siècle",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "L'information instantanée entre dans les foyers",
+        "text": "Inventée à la fin du XIXe siècle (Marconi), la **radio** (TSF, télégraphie sans fil) devient un média de masse dans les **années 1920-1930** : premières stations régulières aux États-Unis (1920), en France (émissions depuis la tour Eiffel) et au Royaume-Uni (BBC, 1922). Pour la première fois, l'information est **instantanée** et **orale** : elle touche aussi ceux qui ne savent pas lire. Les dirigeants l'utilisent : Roosevelt s'adresse directement aux Américains dans ses « causeries au coin du feu » (1933) ; les régimes totalitaires en font un instrument de **propagande** (Goebbels fait produire en Allemagne un poste de radio bon marché). Pendant la Seconde Guerre mondiale, la radio est une arme : l'**appel du 18 juin 1940** de de Gaulle sur la BBC, Radio Londres face à Radio Paris contrôlée par l'occupant. Le **transistor** (1947) rend la radio portable : en Mai 68 ou pendant la guerre d'Algérie, on suit les événements en direct.\n\nLa **télévision** se répand en France dans les **années 1960-1970** : elle ajoute l'**image** et l'émotion. Elle crée des moments partagés par des centaines de millions de personnes (premiers pas sur la Lune en 1969). Elle transforme la vie politique : débat Kennedy-Nixon en 1960, qui profite au candidat le plus à l'aise à l'écran ; en France, débats télévisés entre les deux tours de la présidentielle depuis 1974.\n\nEn France, radio et télévision restent longtemps un **monopole d'État** (RTF, puis ORTF de 1964 à 1974), soupçonné d'être aux ordres du gouvernement. Les **radios libres** sont autorisées en 1981, les premières chaînes de télévision privées apparaissent dans les années 1980 (Canal+ en 1984, privatisation de TF1 en 1987). Une autorité indépendante (aujourd'hui l'**Arcom**) régule désormais l'audiovisuel."
+      },
+      {
+        "type": "partie",
+        "title": "L'information mondialisée et individualisée : naissance et extension d'Internet",
+        "subtitle": "Partie 3 · depuis 1969"
+      },
+      {
+        "type": "texte",
+        "title": "Du réseau militaire au réseau mondial",
+        "text": "**Internet** naît d'un projet de recherche financé par le ministère américain de la Défense : **ARPANET** relie des ordinateurs universitaires à partir de **1969**. Le protocole commun **TCP/IP** est adopté en 1983. Au **CERN**, près de Genève, le Britannique **Tim Berners-Lee** invente en 1989-1991 le **World Wide Web**, un système de pages reliées par des liens hypertextes ; le CERN le met dans le **domaine public** en 1993, ce qui permet son essor mondial. En France, le **Minitel** (1982-2012) avait déjà familiarisé des millions de foyers avec les services en ligne.\n\nInternet change profondément l'information. Elle devient **mondialisée** : on peut lire en direct des médias du monde entier, et un événement local peut faire le tour de la planète en quelques minutes. Elle devient **instantanée** et **continue**. Elle devient surtout **individualisée** : avec les moteurs de recherche (Google, 1998), les **réseaux sociaux** (Facebook 2004, YouTube 2005, Twitter 2006) et le **smartphone** (2007), chacun choisit ses sources, reçoit des contenus sélectionnés par des **algorithmes** selon ses goûts, et peut lui-même publier, commenter, partager.\n\nLes conséquences sont considérables : crise du modèle économique de la presse papier, concurrence des plateformes qui captent la publicité, rôle nouveau des citoyens témoins, mais aussi diffusion massive de **fausses informations**. En 2025, environ 6 milliards de personnes utilisent Internet, mais l'accès reste inégal."
+      },
+      {
+        "type": "tableau",
+        "title": "Trois révolutions de l'information",
+        "columns": ["Révolution", "Innovations", "Ce qui change", "Limites et risques"],
+        "rows": [
+          ["L'imprimé (XVe-XIXe siècle)", "Imprimerie, rotative, télégraphe, chemin de fer", "Diffusion massive de l'écrit ; presse à grand tirage", "Censure, presse d'opinion partisane, rumeurs"],
+          ["Le son et l'image (XXe siècle)", "Radio, transistor, télévision", "Information instantanée, orale et visuelle, dans chaque foyer", "Propagande, monopole d'État, information-spectacle"],
+          ["Internet (depuis 1969)", "Web, moteurs de recherche, réseaux sociaux, smartphone", "Information mondiale, continue, individualisée, chacun peut publier", "Fausses informations, bulles de filtre, fracture numérique"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Comment les progrès techniques ont-ils transformé l'information depuis le XIXe siècle ? »",
+        "parts": [
+          { "title": "I. L'âge de la presse à grand tirage (XIXe siècle)", "points": ["A. Des progrès techniques : rotative, télégraphe, chemin de fer", "B. De nouveaux lecteurs : alphabétisation, baisse des prix", "C. La liberté de la presse (1881) et l'âge d'or des quotidiens"] },
+          { "title": "II. L'information par le son et l'image (XXe siècle)", "points": ["A. La radio, une information instantanée (années 1920-1930)", "B. Un outil de propagande et de résistance (1933-1945)", "C. La télévision, média dominant de la seconde moitié du siècle"] },
+          { "title": "III. Internet : une information mondialisée et individualisée", "points": ["A. D'ARPANET au Web (1969-1993)", "B. Réseaux sociaux et smartphones : chacun devient émetteur", "C. Des risques nouveaux : fausses informations, fracture numérique"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une source d'information (presse, vidéo, publication en ligne)",
+        "steps": [
+          "**Qui** parle ? Un média connu, un journaliste, une institution, un particulier, un compte anonyme ?",
+          "**Quand** et **où** l'information a-t-elle été publiée ? Est-elle récente, de première main ?",
+          "**Quelle est la nature** du contenu : un fait, une opinion, une publicité, une satire ?",
+          "**Les sources** sont-elles citées ? Peut-on recouper l'information avec d'autres médias fiables ?",
+          "**Dans quel but** l'information est-elle diffusée : informer, convaincre, vendre, manipuler ?"
+        ],
+        "example": "Une vidéo partagée sur un réseau social montre une manifestation présentée comme « d'aujourd'hui à Paris ». Une recherche d'image inversée montre qu'elle date de plusieurs années et a été tournée dans un autre pays. Conclusion : l'image est authentique, mais elle est sortie de son contexte, ce qui en fait une fausse information."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Gutenberg n'a pas inventé l'imprimerie de rien : il a mis au point en Europe un procédé à **caractères mobiles métalliques** ; des techniques existaient déjà en Chine et en Corée.",
+          "Une révolution technique ne remplace pas les médias précédents : la radio n'a pas tué la presse, Internet n'a pas tué la télévision.",
+          "Internet et le Web ne sont pas la même chose : **Internet** est le réseau (1969-1983), le **Web** est un service qui fonctionne sur ce réseau (1989-1991).",
+          "La liberté de la presse n'est pas absolue : la loi de 1881 punit la diffamation, l'injure, la provocation à la haine."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Quatre dates-clés : **1450** (Gutenberg), **1881** (liberté de la presse), **1920** (radio), **1969** (ARPANET).",
+          "Imprimé = lire ; radio = écouter ; télévision = voir ; Internet = participer.",
+          "Pour chaque révolution, pense aux trois étapes : **production**, **diffusion**, **réception** de l'information."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi la presse devient-elle un média de masse au XIXe siècle ?", "answer": "Grâce à des progrès techniques (rotative pour imprimer vite, télégraphe et agences de presse pour recevoir les nouvelles, chemin de fer pour distribuer), à l'alphabétisation (lois Ferry de 1881-1882), à la baisse des prix permise par la publicité (le Petit Journal à un sou en 1863) et à la liberté de la presse garantie par la loi du 29 juillet 1881. Avant 1914, les grands quotidiens parisiens tirent à plusieurs centaines de milliers d'exemplaires, jusqu'à 1,5 million pour Le Petit Parisien." },
+          { "question": "Qu'apporte la radio par rapport à la presse écrite ?", "answer": "La radio apporte une information instantanée (en direct), orale (accessible à ceux qui ne lisent pas) et diffusée simultanément dans tous les foyers. Elle crée une relation directe entre les dirigeants et la population (causeries de Roosevelt, 1933), mais elle peut aussi servir la propagande (régime nazi) ou la résistance (appel du 18 juin 1940 sur la BBC)." },
+          { "question": "Distingue Internet et le Web.", "answer": "Internet est le réseau mondial qui relie les ordinateurs entre eux ; il est né d'ARPANET (1969) et fonctionne avec le protocole TCP/IP (1983). Le Web (World Wide Web) est un service qui utilise ce réseau : des pages reliées par des liens hypertextes, inventé par Tim Berners-Lee au CERN en 1989-1991 et mis dans le domaine public en 1993. La messagerie électronique est un autre service d'Internet." },
+          { "question": "En quoi l'information est-elle devenue « individualisée » avec Internet ?", "answer": "Chacun choisit ses sources parmi une offre immense, consulte l'information quand il veut, et reçoit des contenus sélectionnés par des algorithmes selon ses goûts et son historique (fils d'actualité des réseaux sociaux, recommandations). Chacun peut aussi devenir émetteur en publiant, commentant ou partageant. Cela enrichit l'information, mais peut enfermer dans des « bulles » où l'on ne voit que ce qui conforte ses opinions." },
+          { "question": "Question problématisée : chaque révolution technique de l'information a-t-elle rendu les citoyens mieux informés ?", "answer": "Oui, en partie : l'imprimerie, la presse à grand tirage, la radio, la télévision puis Internet ont élargi l'accès à l'information, accéléré sa diffusion et permis à un public de plus en plus large de s'informer, ce qui a nourri la démocratie (liberté de la presse en 1881, pluralisme). Mais chaque révolution a aussi ses risques : censure et rumeurs à l'époque de l'imprimé, propagande radiophonique des régimes totalitaires, monopole d'État sur l'audiovisuel, fausses informations et bulles de filtre sur Internet, fracture numérique. Être mieux informé dépend donc aussi de la liberté des médias et de l'esprit critique des citoyens." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Vers quelle date Gutenberg met-il au point l'imprimerie à caractères mobiles ?", "choix": ["Vers 1050", "Vers 1450", "Vers 1631", "Vers 1789"], "reponse": 1, "explication": "À Mayence, vers 1450 ; la Bible à 42 lignes est achevée vers 1455. 1631 est la date de La Gazette de Renaudot." },
+    { "question": "Quelle loi garantit la liberté de la presse en France ?", "choix": ["La loi du 9 décembre 1905", "La loi Ferry de 1882", "La loi du 29 juillet 1881", "La loi Toubon de 1994"], "reponse": 2, "explication": "La loi du 29 juillet 1881 supprime l'autorisation préalable et la censure ; la loi de 1905 concerne la séparation des Églises et de l'État." },
+    { "question": "Quel journal, lancé en 1863 et vendu un sou, inaugure la presse populaire en France ?", "choix": ["Le Petit Journal", "Le Monde", "La Gazette", "L'Aurore"], "reponse": 0, "explication": "Il dépasse le million d'exemplaires à la fin du XIXe siècle ; Le Monde est fondé en 1944." },
+    { "question": "Sur quelle radio le général de Gaulle lance-t-il son appel du 18 juin 1940 ?", "choix": ["Radio Paris", "Radio Luxembourg", "Europe 1", "La BBC"], "reponse": 3, "explication": "Depuis Londres, sur la radio britannique ; Radio Paris est alors contrôlée par l'occupant." },
+    { "question": "Qui a inventé le World Wide Web ?", "choix": ["Bill Gates", "Tim Berners-Lee", "Mark Zuckerberg", "Steve Jobs"], "reponse": 1, "explication": "Au CERN, en 1989-1991 ; le Web est mis dans le domaine public en 1993." },
+    { "question": "Combien de personnes utilisent Internet dans le monde en 2025, selon l'UIT ?", "choix": ["Environ 1 milliard", "Environ 3 milliards", "Environ 8 milliards", "Environ 6 milliards"], "reponse": 3, "explication": "Environ 6 milliards, soit les trois quarts de l'humanité ; 2,2 milliards restent hors ligne." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "UIT, Facts and Figures 2025 (communiqué du 17 novembre 2025)", "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

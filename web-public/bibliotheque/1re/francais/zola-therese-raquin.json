@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "id": "francais/zola-therese-raquin",
+  "titre": "Zola, Thérèse Raquin — parcours « anatomie des passions »",
+  "theme": "Le roman et le récit du Moyen Âge au XXIe siècle",
+  "resume": "Zola et le naturalisme, le résumé de Thérèse Raquin (1867), les personnages et leurs tempéraments, la préface de 1868, le parcours « anatomie des passions » et des pistes de dissertation (voie technologique).",
+  "dureeMin": 50,
+  "motsCles": ["Zola", "Thérèse Raquin", "anatomie des passions", "naturalisme", "tempérament", "Laurent", "Camille", "Madame Raquin", "remords", "passage du Pont-Neuf"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Thérèse Raquin** (1867) est le premier grand roman d'**Émile Zola**, alors âgé de 27 ans : il annonce le **naturalisme**, qu'il théorisera dans Le Roman expérimental (1880).",
+        "**Thérèse**, mariée à son cousin maladif **Camille**, devient la maîtresse de **Laurent**, ami de Camille. Les amants **noient Camille** dans la Seine, se marient, puis sont détruits par la peur, les hallucinations et la haine, sous le regard de **Mme Raquin**, paralysée et muette.",
+        "Zola étudie des **tempéraments** plus que des caractères : Thérèse la **nerveuse**, Laurent le **sanguin**, Camille le faible et flegmatique. Le remords n'est pas moral mais **physique** : il est dans les nerfs et le corps.",
+        "Dans la **préface de 1868**, Zola répond aux critiques qui crient au scandale : il dit avoir fait « sur deux corps vivants le travail analytique que les chirurgiens font sur des cadavres ».",
+        "Parcours **« anatomie des passions »** (voie technologique) : comment le roman dissèque les passions et leurs effets sur les corps."
+      ] },
+      { "type": "partie", "title": "Contexte", "subtitle": "Vers le naturalisme" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1840", "event": "Naissance d'Émile Zola à Paris." },
+        { "date": "1867", "event": "**Thérèse Raquin** : premier succès, et premier scandale." },
+        { "date": "1868", "event": "Préface de la **seconde édition** : Zola défend sa méthode contre les critiques, notamment Louis Ulbach qui dénonçait une « littérature putride »." },
+        { "date": "1871-1893", "event": "**Les Rougon-Macquart**, 20 romans sur une famille sous le Second Empire." },
+        { "date": "1880", "event": "**Le Roman expérimental** : le romancier doit observer et expérimenter comme un savant." },
+        { "date": "1902", "event": "Mort de Zola." }
+      ] },
+      { "type": "encadre", "label": "L'influence de la science", "text": "Zola admire les savants de son temps et le critique **Hippolyte Taine**, pour qui l'homme est déterminé par la race, le milieu et le moment. Dans Thérèse Raquin, il applique cette idée : les personnages n'ont pas de **libre arbitre**, ils obéissent à leur **tempérament** (leurs nerfs, leur sang) et au milieu où ils vivent." },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Résumé et personnages" },
+      { "type": "extrait", "title": "Incipit : le passage du Pont-Neuf", "author": "Émile Zola, Thérèse Raquin, chapitre I", "lines": [
+        "Au bout de la rue Guénégaud, lorsqu'on vient des quais, on trouve le passage du Pont-Neuf, une sorte de corridor étroit et sombre qui va de la rue Mazarine à la rue de Seine."
+      ] },
+      { "type": "etapes", "title": "Le fil de l'histoire", "steps": [
+        "Thérèse, orpheline, est élevée par sa tante **Mme Raquin** avec son cousin **Camille**, enfant chétif ; on les marie sans passion.",
+        "La famille s'installe à Paris, dans une petite **mercerie** du **passage du Pont-Neuf**, lieu humide et sombre. Le jeudi soir, on reçoit des invités (le vieux commissaire **Michaud**, son fils **Olivier**, sa belle-fille **Suzanne**, le vieil employé **Grivet**) pour jouer aux dominos.",
+        "Camille ramène son ami d'enfance **Laurent**, collègue de bureau, paresseux et sensuel. Thérèse et Laurent deviennent **amants**.",
+        "Lors d'une promenade en barque sur la Seine, à **Saint-Ouen**, Laurent **noie Camille** ; en se débattant, Camille le **mord** au cou. Laurent va chaque jour à la **Morgue** jusqu'à voir le cadavre.",
+        "Après une longue attente pour ne pas éveiller les soupçons, les amis poussent au mariage de Thérèse et Laurent. Mais dès la nuit de noces, le **spectre** de Camille se dresse entre eux : la passion se change en terreur.",
+        "**Mme Raquin**, frappée de paralysie, découvre la vérité en les entendant se disputer ; muette et immobile, elle ne peut les dénoncer, et ne vit plus que par son **regard** de haine.",
+        "Laurent tente de peindre : tous ses visages ressemblent à Camille. Le couple se déchire, chacun prépare la mort de l'autre ; ils s'en aperçoivent et **s'empoisonnent ensemble**, sous les yeux de Mme Raquin."
+      ] },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "Thérèse", "definition": "Tempérament **nerveux**, longtemps étouffé par une éducation passive ; la passion libère en elle une énergie violente." },
+        { "term": "Laurent", "definition": "Tempérament **sanguin**, fils de paysan, paresseux, avide de plaisirs ; le meurtre le transforme en être nerveux, rongé par la peur." },
+        { "term": "Camille", "definition": "Faible, maladif, égoïste et flegmatique ; mort, il hante le couple." },
+        { "term": "Madame Raquin", "definition": "Mère de Camille, bonne et naïve ; paralysée, elle devient un témoin accusateur muet." },
+        { "term": "François", "definition": "Le chat de la maison, dont le regard fixe terrifie les meurtriers." },
+        { "term": "Les invités du jeudi", "definition": "Michaud, Olivier, Suzanne, Grivet : des petits-bourgeois aveugles et ridicules, incapables de voir le drame." }
+      ] },
+      { "type": "partie", "title": "Une anatomie des passions", "subtitle": "La méthode de Zola" },
+      { "type": "analyse", "title": "La préface de 1868 et le roman", "items": [
+        { "quote": "dominés par leurs nerfs et leur sang, dépourvus de libre arbitre, entraînés à chaque acte de leur vie par les fatalités de leur chair", "device": "Gradation, lexique physiologique (nerfs, sang, chair)", "meaning": "Zola remplace la fatalité des dieux de la tragédie par une **fatalité biologique** : le corps commande." },
+        { "quote": "sur deux corps vivants le travail analytique que les chirurgiens font sur des cadavres", "device": "Comparaison médicale, antithèse vivants / cadavres", "meaning": "Le romancier se présente comme un **médecin légiste** : il dissèque les passions avec froideur scientifique. C'est le sens du mot « anatomie »." },
+        { "quote": "une sorte de corridor étroit et sombre", "device": "Description réaliste, adjectifs dépréciatifs (incipit)", "meaning": "Le **milieu** est un piège : le passage humide et obscur annonce l'étouffement des personnages et le tombeau qu'est la boutique." }
+      ] },
+      { "type": "liste", "title": "Les grands thèmes", "items": [
+        "La **passion** charnelle, puis sa transformation en dégoût et en haine.",
+        "Le **remords** vécu comme une maladie nerveuse : hallucinations, insomnies, cicatrice de la morsure qui brûle.",
+        "Le **regard** : celui de Mme Raquin, du chat François, des portraits peints par Laurent, du noyé à la Morgue.",
+        "Le **fantastique** : le spectre de Camille, qui n'est peut-être qu'une hallucination, mais qui renforce l'horreur.",
+        "La **satire** des petits-bourgeois (les jeudis, les dominos), aveugles au drame qui se joue devant eux."
+      ] },
+      { "type": "partie", "title": "Le parcours : anatomie des passions", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "tableau", "title": "Des œuvres pour le parcours", "columns": ["Œuvre", "Passion étudiée"], "rows": [
+        ["Racine, Phèdre (1677)", "La passion interdite comme une maladie qui consume le corps."],
+        ["Laclos, Les Liaisons dangereuses (1782)", "Le désir, la manipulation et leurs ravages."],
+        ["Flaubert, Madame Bovary (1857)", "Le désir d'une autre vie, l'adultère, la mort par empoisonnement."],
+        ["Zola, La Curée (1871) ou L'Argent (1891)", "La passion amoureuse coupable, la cupidité, dans les Rougon-Macquart."],
+        ["Radiguet, Le Diable au corps (1923)", "La passion adolescente et adultère, racontée sans fard."],
+        ["Sagan, Bonjour tristesse (1954)", "Une jeune fille observe froidement les passions et provoque un drame."]
+      ] },
+      { "type": "plan", "title": "Piste de dissertation : « Thérèse Raquin est-il le roman d'une passion ou d'une punition ? »", "parts": [
+        { "title": "I. Le roman d'une passion dévorante", "points": ["L'attirance physique entre Thérèse et Laurent.", "Une passion qui pousse au crime.", "Des corps décrits dans leur violence."] },
+        { "title": "II. Le roman d'un châtiment", "points": ["Le remords physique : hallucinations, morsure, peur.", "Le regard accusateur de Mme Raquin et du chat.", "Le suicide final, sorte de justice."] },
+        { "title": "III. Une étude scientifique plus qu'une leçon morale", "points": ["Le châtiment vient des nerfs, pas de Dieu ni de la loi.", "La méthode de l'anatomiste (préface de 1868).", "Une tragédie moderne du tempérament."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Thérèse Raquin n'appartient **pas** aux Rougon-Macquart : il les précède (1867).",
+        "Les amants ne sont **jamais arrêtés** : la justice humaine n'intervient pas ; la punition vient de leur propre corps.",
+        "Ne dis pas que Zola fait de la morale : il prétend observer comme un savant, sans juger.",
+        "Œuvre de la **voie technologique** ; en voie générale, le roman de Zola au programme est Pot-Bouille."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Qu'entend Zola par « tempérament » ?", "answer": "Le tempérament est la constitution physique et nerveuse d'une personne, qui détermine selon Zola son comportement. Il oppose Thérèse, **nerveuse**, Laurent, **sanguin**, et Camille, faible et flegmatique : leurs actes viennent de leur corps plus que de leur volonté." },
+        { "question": "Quel rôle joue Mme Raquin après sa paralysie ?", "answer": "Muette et immobile, elle sait que son fils a été assassiné mais ne peut rien dire. Son **regard** devient une accusation permanente qui torture les meurtriers ; elle assiste à leur destruction et à leur suicide final. Elle incarne une justice silencieuse." },
+        { "question": "Pourquoi peut-on parler d'« anatomie des passions » ?", "answer": "L'anatomie est l'étude du corps par la dissection. Zola dit avoir travaillé sur deux corps vivants comme des chirurgiens sur des cadavres : il décrit la passion et le remords comme des **phénomènes physiques** (nerfs, sang, morsure, insomnie), étape par étape, avec une précision clinique." },
+        { "question": "Sujet : « Les personnages de Thérèse Raquin sont-ils responsables de leur destin ? » Propose un plan.", "answer": "I. Ils semblent déterminés : tempéraments, milieu étouffant, préface sur l'absence de libre arbitre. II. Pourtant ils choisissent et calculent : le meurtre prémédité, le mariage attendu, les projets de se tuer. III. Le roman montre une liberté prisonnière du corps : leur seule décision finale est le suicide, qui les délivre." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Où se trouve la mercerie des Raquin ?", "choix": ["Rue de Choiseul", "Passage du Pont-Neuf", "À Vernon", "À Saint-Ouen"], "reponse": 1, "explication": "Dans le passage du Pont-Neuf, étroit et sombre, entre la rue Mazarine et la rue de Seine." },
+    { "question": "Comment Camille meurt-il ?", "choix": ["Empoisonné", "Poignardé", "Noyé dans la Seine", "De maladie"], "reponse": 2, "explication": "Laurent le jette à l'eau lors d'une promenade en barque ; Camille le mord au cou." },
+    { "question": "Quel tempérament Zola donne-t-il à Laurent ?", "choix": ["Sanguin", "Nerveux", "Mélancolique", "Lymphatique et faible"], "reponse": 0, "explication": "Laurent est sanguin ; Thérèse est nerveuse." },
+    { "question": "Comment finit le roman ?", "choix": ["Les amants sont arrêtés", "Thérèse s'enfuit", "Mme Raquin les dénonce", "Les amants s'empoisonnent ensemble"], "reponse": 3, "explication": "Ils se suicident sous les yeux de Mme Raquin, paralysée." },
+    { "question": "À quoi Zola compare-t-il son travail dans la préface ?", "choix": ["À celui d'un juge", "À celui d'un chirurgien qui dissèque", "À celui d'un peintre", "À celui d'un prêtre"], "reponse": 1, "explication": "« Le travail analytique que les chirurgiens font sur des cadavres »." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Dévoiler les rouages de la société", "Héroïsme et amour", "Anatomie des passions", "Tisser les mémoires, habiter le monde"], "reponse": 2, "explication": "« Anatomie des passions », en voie technologique." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Thérèse Raquin : l'œuvre, le parcours (Éduscol, voie technologique)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra26lyceet1francaisemilezolaoeuvreparcourspdf-126005.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

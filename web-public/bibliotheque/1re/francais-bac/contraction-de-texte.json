@@ -1,0 +1,179 @@
+{
+  "format": 1,
+  "id": "francais-bac/contraction-de-texte",
+  "titre": "La contraction de texte (voie technologique)",
+  "theme": "L'écrit",
+  "resume": "Réduire au quart un texte argumentatif d'environ 750 mots en respectant sa thèse, son énonciation et sa progression : méthode en trois étapes, comptage des mots et exemple corrigé.",
+  "dureeMin": 40,
+  "motsCles": ["contraction de texte", "résumé", "voie technologique", "littérature d'idées", "reformulation", "nombre de mots", "énonciation", "thèse", "connecteurs logiques"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Tu réduis **au quart** un texte de littérature d'idées moderne ou contemporaine d'environ **750 mots**, avec une marge de **plus ou moins 10 %**.",
+          "Tu respectes **l'énonciation** (le « je », le « nous » de l'auteur), **la thèse**, **la composition** et **le mouvement** du texte.",
+          "Tu **reformules** : ni recopiage, ni montage de citations, ni avis personnel.",
+          "Tu indiques **à la fin le nombre de mots** utilisés : c'est obligatoire.",
+          "La contraction est notée **sur 10** ; elle est suivie d'un essai noté sur 10."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Calculer le nombre de mots attendu",
+        "columns": ["Texte source", "Le quart", "Fourchette autorisée (± 10 %)"],
+        "rows": [
+          ["700 mots", "175 mots", "de 158 à 192 mots environ"],
+          ["750 mots", "environ 188 mots", "de 169 à 206 mots environ"],
+          ["800 mots", "200 mots", "de 180 à 220 mots"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Comment compter les mots (repères d'Eduscol)",
+        "items": [
+          { "term": "Un mot", "definition": "Une unité typographique qui a un sens. « C'est-à-dire » compte donc pour quatre mots." },
+          { "term": "Mots composés", "definition": "Un mot composé dont les éléments n'ont pas de sens seuls compte pour un mot : « aujourd'hui », « socio-culturel »." },
+          { "term": "Dates, nombres, noms propres", "definition": "Une date, un chiffre, un nom propre ou un pourcentage comptent chacun pour un mot." },
+          { "term": "Le total", "definition": "Il est écrit à la fin de la contraction ; une barre oblique tous les 50 mots, par exemple, aide le correcteur à vérifier." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La méthode en trois étapes",
+        "subtitle": "Tout se prépare au brouillon"
+      },
+      {
+        "type": "methode",
+        "title": "Première étape : comprendre le texte",
+        "steps": [
+          "Lis le texte deux fois en entier, crayon à la main.",
+          "Repère la **thèse** de l'auteur (ce qu'il défend) et, s'il y en a une, la thèse qu'il combat.",
+          "Repère l'**énonciation** : l'auteur dit-il « je », « nous », « on » ? S'adresse-t-il au lecteur ?",
+          "Délimite les **mouvements** de l'argumentation (plusieurs paragraphes forment parfois un seul mouvement) et donne un titre à chacun.",
+          "Souligne les **connecteurs logiques** (mais, donc, car, en effet…) : ils montrent l'ossature du texte.",
+          "Distingue les **arguments**, qui portent le sens, des **exemples illustratifs**, que tu pourras supprimer ou regrouper."
+        ],
+        "example": ""
+      },
+      {
+        "type": "methode",
+        "title": "Deuxième étape : reformuler",
+        "steps": [
+          "Suis l'ordre du texte, mouvement par mouvement.",
+          "Reformule chaque idée avec tes mots : synonymes, mots englobants (« pommes, poires, cerises » devient « fruits »), nouvelles constructions.",
+          "Garde les liens logiques en les rendant plus concis : un deux-points peut remplacer « en effet ».",
+          "Écris comme si tu étais l'auteur obligé de dire la même chose plus brièvement : jamais « l'auteur pense que… ».",
+          "Organise ta contraction en paragraphes qui correspondent aux grandes étapes du texte.",
+          "Compte les mots seulement à la fin de cette étape."
+        ],
+        "example": ""
+      },
+      {
+        "type": "methode",
+        "title": "Troisième étape : réécrire et vérifier",
+        "steps": [
+          "Vérifie que toutes les idées majeures sont présentes, dans l'ordre et avec la même logique.",
+          "Vérifie que le ton est respecté : ironie, indignation ou enthousiasme doivent se sentir.",
+          "Ajuste la longueur : trop court, une idée manque sans doute ; trop long, regroupe ou condense.",
+          "Recopie au propre, en indiquant le nombre total de mots à la fin.",
+          "Relis-toi pour l'orthographe et la syntaxe."
+        ],
+        "example": ""
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple d'entraînement (texte court écrit pour cette fiche)",
+        "statement": "Texte source (151 mots) : « On croit souvent que voyager suffit à ouvrir l'esprit. Il suffirait de prendre l'avion, de traverser des frontières et de photographier des monuments pour comprendre les autres peuples. Je n'en suis pas si sûr. Combien de touristes parcourent le monde sans jamais parler à un habitant, enfermés dans des hôtels qui se ressemblent tous, de Lisbonne à Bangkok ? Ils reviennent avec des images, non avec des idées nouvelles. Ce n'est donc pas la distance parcourue qui compte, mais l'attention que l'on porte à ce qui nous est étranger. On peut d'ailleurs découvrir l'autre sans quitter sa ville : un voisin venu d'ailleurs, un livre traduit, une langue que l'on apprend sont parfois de plus grands voyages qu'un tour du monde. Voyager vraiment, c'est accepter d'être dérangé dans ses habitudes et de douter de ce que l'on croyait savoir. » Contracte ce texte au quart.",
+        "solution": "Calcul : 151 / 4 ≈ 38 mots ; avec la marge de 10 %, entre 34 et 41 mots.\n\nContraction proposée (40 mots) : « Voyager ouvrirait l'esprit ? J'en doute : bien des touristes ne rencontrent personne et rapportent des images, non des idées. Seule compte l'attention à l'autre, possible sans partir. Voyager, c'est accepter d'être bousculé et de douter. »\n\nCe qui a été fait : les quatre mouvements sont gardés dans l'ordre (l'idée reçue, la réfutation par l'exemple des touristes, la vraie condition de la découverte, la définition du vrai voyage). Le « je » de l'auteur est conservé (« J'en doute »). L'exemple « de Lisbonne à Bangkok » et l'énumération « un voisin, un livre, une langue » sont supprimés ou résumés (« possible sans partir »). Le connecteur « donc » est remplacé par l'organisation des phrases, et le vocabulaire est reformulé (« dérangé » devient « bousculé »)."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "**Commenter** (« l'auteur explique que… ») au lieu de contracter.",
+          "**Recopier** des phrases du texte ou coller des citations.",
+          "Ajouter **ton opinion** : elle a sa place dans l'essai, pas dans la contraction.",
+          "**Sacrifier la fin** du texte faute de place : chaque mouvement doit garder un volume proportionné.",
+          "Garder les exemples illustratifs et perdre un argument.",
+          "Oublier d'indiquer le nombre de mots, ou l'indiquer de façon inexacte."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pour gagner des mots, transforme une subordonnée en groupe nominal : « parce qu'il a peur » devient « par peur ».",
+          "Remplace une énumération par un mot englobant.",
+          "Supprime les répétitions, les exemples secondaires et les précautions oratoires.",
+          "Entraîne-toi d'abord sur des paragraphes courts, puis sur des textes entiers."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Le texte source compte 820 mots. Quelle fourchette dois-tu respecter ?",
+            "answer": "Le quart : 820 / 4 = 205 mots. 10 % de 205 font environ 20 mots : ta contraction doit compter environ entre 185 et 225 mots."
+          },
+          {
+            "question": "Réduis cette phrase : « Les ordinateurs, les tablettes, les téléphones et les consoles occupent une place croissante dans nos journées. »",
+            "answer": "« Les écrans envahissent nos journées. » : 5 mots au lieu de 16. L'énumération est remplacée par le mot englobant « écrans », et « occupent une place croissante » par le verbe « envahissent »."
+          },
+          {
+            "question": "Corrige cette phrase de contraction, pour un texte écrit à la première personne du pluriel : « Dans ce texte, l'auteur affirme que les réseaux sociaux nous isolent. »",
+            "answer": "La contraction garde l'énonciation de l'auteur : on écrit directement « Les réseaux sociaux nous isolent. », sans « dans ce texte » ni « l'auteur affirme que »."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "À quelle longueur faut-il réduire le texte de la contraction ?",
+      "choix": ["À la moitié", "Au tiers", "Au quart", "Au dixième"],
+      "reponse": 2,
+      "explication": "La note de service prévoit une contraction au quart, avec une marge de plus ou moins 10 %."
+    },
+    {
+      "question": "Quelle est la longueur approximative du texte source ?",
+      "choix": ["250 mots", "750 mots", "1 500 mots", "2 000 mots"],
+      "reponse": 1,
+      "explication": "La note de service de 2026 indique un texte d'environ 750 mots."
+    },
+    {
+      "question": "Quelle phrase est correcte dans une contraction ?",
+      "choix": ["L'auteur pense que l'école doit changer.", "Selon moi, l'école doit changer.", "Ce texte montre que l'école doit changer.", "L'école doit changer."],
+      "reponse": 3,
+      "explication": "On écrit à la place de l'auteur, en gardant son énonciation, sans commentaire ni avis personnel."
+    },
+    {
+      "question": "Combien de mots compte « c'est-à-dire » selon les repères d'Eduscol ?",
+      "choix": ["Un", "Quatre", "Deux", "Trois"],
+      "reponse": 1,
+      "explication": "« C'est-à-dire » compte pour quatre mots : c', est, à, dire."
+    },
+    {
+      "question": "Que faut-il obligatoirement indiquer à la fin de la contraction ?",
+      "choix": ["Le titre du texte", "Le nombre de mots utilisés", "Son avis", "Le nom de l'auteur"],
+      "reponse": 1,
+      "explication": "Le candidat indique à la fin de l'exercice le nombre de mots utilisés."
+    },
+    {
+      "question": "Que peux-tu supprimer en priorité pour respecter le nombre de mots ?",
+      "choix": ["La thèse", "Les connecteurs logiques", "La conclusion de l'auteur", "Les exemples illustratifs secondaires"],
+      "reponse": 3,
+      "explication": "Les exemples qui illustrent sans faire avancer l'argumentation peuvent être supprimés ou regroupés ; la thèse et la logique doivent rester."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "La contraction de texte (Eduscol, ressource pour le lycée)", "url": "https://eduscol.education.fr/document/24391/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

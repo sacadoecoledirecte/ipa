@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "id": "nsi/peripheriques-capteurs-actionneurs-et-ihm",
+  "titre": "Périphériques, capteurs, actionneurs et IHM",
+  "theme": "Architectures matérielles et systèmes d'exploitation",
+  "resume": "Périphériques d'entrée et de sortie, rôle des capteurs et des actionneurs dans les objets connectés et les systèmes embarqués, boucle acquisition-traitement-action, et réalisation d'une interface homme-machine par programmation (micro:bit et fenêtre Python).",
+  "dureeMin": 35,
+  "motsCles": ["périphérique", "capteur", "actionneur", "système embarqué", "objet connecté", "IHM", "interface homme-machine", "micro:bit", "tkinter", "cahier des charges", "robot"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Les **périphériques d'entrée** envoient des informations à la machine (clavier, souris, micro, caméra, capteurs) ; les **périphériques de sortie** agissent vers l'extérieur (écran, imprimante, haut-parleur, actionneurs). Certains font les deux (écran tactile, carte réseau, disque).",
+        "Un **capteur** mesure une **grandeur physique** (température, lumière, distance…) et la transforme en un **signal**, puis en **nombre** utilisable par le programme.",
+        "Un **actionneur** reçoit une **commande** du programme et **agit sur le monde physique** : moteur, LED, haut-parleur, relais, servomoteur.",
+        "Un **système embarqué** (robot, voiture, montre, objet connecté) répète une boucle : **acquérir** (capteurs) → **traiter** (programme) → **agir** (actionneurs).",
+        "Une **IHM** (interface homme-machine) est ce qui permet à une personne de commander la machine et de lire ses réponses : boutons, écran, voyants, fenêtres. La programmer, c'est faire réagir le système aux **actions de l'utilisateur** selon un **cahier des charges**."
+      ] },
+      { "type": "partie", "title": "Capteurs et actionneurs", "subtitle": "Entrées et sorties du monde physique" },
+      { "type": "tableau", "title": "Quelques capteurs", "columns": ["Capteur", "Grandeur mesurée", "Exemple d'usage"], "rows": [
+        ["Thermistance, sonde", "Température", "Thermostat, station météo"],
+        ["Photorésistance, photodiode", "Luminosité", "Éclairage automatique, écran qui s'adapte"],
+        ["Capteur à ultrasons", "Distance", "Aide au stationnement, robot qui évite les obstacles"],
+        ["Accéléromètre", "Accélération, orientation", "Rotation de l'écran d'un téléphone, podomètre"],
+        ["Bouton-poussoir", "Appui (0 ou 1)", "Commande d'un appareil"],
+        ["Microphone", "Son (pression de l'air)", "Assistant vocal"],
+        ["Récepteur GPS", "Position", "Navigation"]
+      ] },
+      { "type": "tableau", "title": "Quelques actionneurs", "columns": ["Actionneur", "Action", "Exemple d'usage"], "rows": [
+        ["Moteur", "Rotation continue", "Roues d'un robot, ventilateur"],
+        ["Servomoteur", "Rotation jusqu'à un angle précis", "Bras de robot, barrière de parking"],
+        ["LED, matrice de LED", "Lumière", "Voyant, affichage"],
+        ["Haut-parleur, buzzer", "Son", "Alarme, musique"],
+        ["Relais", "Ouvre ou ferme un circuit électrique", "Commander une lampe ou une pompe"],
+        ["Écran", "Affichage", "Interface de l'appareil"]
+      ] },
+      { "type": "etapes", "title": "La boucle d'un système embarqué", "steps": [
+        "Acquisition : le programme lit les valeurs des capteurs (le signal est converti en nombre).",
+        "Traitement : il compare ces valeurs à des seuils, calcule, décide.",
+        "Action : il envoie des commandes aux actionneurs.",
+        "Il attend un court instant, puis recommence, indéfiniment."
+      ] },
+      { "type": "code", "title": "Un thermostat sur carte micro:bit (MicroPython)", "language": "python", "code": "from microbit import *\n\nwhile True:\n    t = temperature()               # capteur de température (°C)\n    if t > 30:\n        pin0.write_digital(1)       # actionneur : module ventilateur sur la broche 0\n        display.show(Image.SAD)\n    else:\n        pin0.write_digital(0)\n        display.show(Image.HAPPY)\n    if button_a.was_pressed():      # capteur : bouton A\n        display.scroll(str(t))      # affiche la température\n    sleep(1000)                     # attend 1 seconde", "explanation": "Ce programme s'exécute sur la carte micro:bit, pas sur l'ordinateur. La boucle while True ne s'arrête jamais : c'est normal pour un système embarqué. À chaque tour, la carte lit la température (acquisition), la compare au seuil de 30 °C (traitement), puis met la broche 0 à 1 ou à 0 pour mettre en marche ou arrêter le ventilateur et affiche un visage sur l'écran de LED (action). Un appui sur le bouton A fait défiler la température : c'est une petite IHM." },
+      { "type": "partie", "title": "Programmer une IHM", "subtitle": "Répondre à un cahier des charges" },
+      { "type": "methode", "title": "Réaliser une IHM à partir d'un cahier des charges", "steps": [
+        "Je lis le cahier des charges et je liste les composants nécessaires : ce que l'utilisateur saisit ou actionne (entrées), ce qu'il doit voir (sorties).",
+        "Je crée ces composants (boutons, champs, zones d'affichage, voyants).",
+        "J'écris une fonction pour chaque action de l'utilisateur et je l'associe à l'événement correspondant (clic, appui).",
+        "Je teste chaque exigence du cahier des charges, y compris les cas limites."
+      ], "example": "Cahier des charges : « L'utilisateur saisit une température en degrés Celsius ; un clic sur Convertir affiche la température en degrés Fahrenheit, arrondie au dixième. » Composants : un champ de saisie, un bouton, une étiquette pour le résultat. Fonction : convertir, associée au clic sur le bouton." },
+      { "type": "code", "title": "Une fenêtre Python avec tkinter", "language": "python", "code": "import tkinter as tk\n\ndef convertir():\n    c = float(saisie.get())\n    f = c * 9 / 5 + 32\n    resultat.config(text=str(c) + \" °C = \" + str(round(f, 1)) + \" °F\")\n\nfenetre = tk.Tk()\nfenetre.title(\"Convertisseur\")\nsaisie = tk.Entry(fenetre)                 # champ de saisie\nsaisie.pack()\nbouton = tk.Button(fenetre, text=\"Convertir\", command=convertir)\nbouton.pack()\nresultat = tk.Label(fenetre, text=\"\")     # zone d'affichage\nresultat.pack()\nfenetre.mainloop()                         # attend les événements", "explanation": "tkinter est la bibliothèque d'interfaces graphiques fournie avec Python. On crée la fenêtre et trois composants ; pack les place les uns sous les autres. Le paramètre command associe la fonction convertir au clic sur le bouton (sans parenthèses). mainloop lance la boucle qui attend les événements. Avec 100 dans le champ, le clic affiche « 100.0 °C = 212.0 °F » ; avec 37, « 37.0 °C = 98.6 °F ». Si l'utilisateur tape un texte qui n'est pas un nombre, float provoque une erreur : une version complète devrait vérifier la saisie." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Un **capteur** est une **entrée** (il informe), un **actionneur** est une **sortie** (il agit) : un écran tactile est à la fois l'un et l'autre.",
+        "Un capteur donne une mesure **approchée** et parfois bruitée : on compare à un **seuil**, on évite les tests d'égalité.",
+        "La boucle infinie `while True` est normale sur un système embarqué, mais elle doit contenir une **pause** (`sleep`) pour ne pas occuper le processeur inutilement.",
+        "Dans `command=convertir`, on passe la fonction **sans parenthèses** : elle sera appelée au moment du clic.",
+        "Le code micro:bit utilise un module (`microbit`) qui n'existe que sur la carte ou dans son simulateur."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Classer en capteurs et actionneurs : moteur, accéléromètre, LED, microphone, servomoteur, capteur de distance.", "answer": "Capteurs : accéléromètre, microphone, capteur de distance. Actionneurs : moteur, LED, servomoteur." },
+        { "question": "Un aspirateur robot évite les murs. Décrire sa boucle acquisition, traitement, action.", "answer": "Acquisition : il mesure la distance devant lui (capteur à ultrasons ou infrarouge) et détecte les chocs. Traitement : si la distance est inférieure à un seuil, il décide de tourner. Action : il commande ses moteurs de roues (arrêt d'une roue pour pivoter, puis marche avant). Puis il recommence." },
+        { "question": "Dans le thermostat micro:bit, que se passe-t-il si la température vaut 33 °C et que l'utilisateur appuie sur A ?", "answer": "33 > 30 : la broche 0 passe à 1 (ventilateur en marche) et un visage triste s'affiche. Comme le bouton A a été pressé, la carte fait ensuite défiler 33 sur l'écran, puis attend 1 seconde." },
+        { "question": "Modifier le thermostat pour que le seuil passe à 25 °C et que le bouton B affiche le seuil.", "answer": "On remplace t > 30 par t > 25 (mieux : on crée une variable seuil = 25 avant la boucle et on écrit t > seuil). On ajoute dans la boucle : if button_b.was_pressed(): display.scroll(str(seuil))." },
+        { "question": "Cahier des charges : un bouton « + 1 » augmente un compteur affiché dans la fenêtre. Quels composants et quelle fonction faut-il ?", "answer": "Une étiquette qui affiche le compteur et un bouton. Une variable compteur qui commence à 0, et une fonction ajouter qui augmente compteur de 1 puis met à jour le texte de l'étiquette ; elle est associée au bouton par command=ajouter." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Lequel est un actionneur ?", "choix": ["Un thermomètre", "Un moteur", "Un microphone", "Un accéléromètre"], "reponse": 1, "explication": "Le moteur agit sur le monde physique à partir d'une commande." },
+    { "question": "Quel est le rôle d'un capteur ?", "choix": ["Mesurer une grandeur physique et la transmettre au programme", "Stocker des fichiers", "Exécuter les instructions", "Afficher des images"], "reponse": 0, "explication": "Le capteur transforme une grandeur physique en signal puis en nombre." },
+    { "question": "Dans quel ordre fonctionne un système embarqué ?", "choix": ["Agir, traiter, acquérir", "Traiter, acquérir, agir", "Acquérir, agir, traiter", "Acquérir, traiter, agir"], "reponse": 3, "explication": "On lit les capteurs, on décide, puis on commande les actionneurs." },
+    { "question": "Un écran tactile est :", "choix": ["un périphérique d'entrée seulement", "un périphérique de sortie seulement", "un périphérique d'entrée et de sortie", "un processeur"], "reponse": 2, "explication": "Il affiche (sortie) et détecte le toucher (entrée)." },
+    { "question": "Que signifie IHM ?", "choix": ["Interface homme-machine", "Internet haute mémoire", "Instruction hors mémoire", "Information hypertexte multimédia"], "reponse": 0, "explication": "C'est ce qui permet à l'utilisateur de dialoguer avec la machine." },
+    { "question": "Dans tkinter, comment associe-t-on la fonction f au clic sur un bouton ?", "choix": ["tk.Button(fenetre, text=\"OK\", command=f())", "f(tk.Button)", "tk.Button(fenetre, text=\"OK\", command=f)", "tk.Button(f)"], "reponse": 2, "explication": "On passe la fonction elle-même, sans parenthèses." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Actionneur (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Actionneur" },
+    { "titre": "tkinter : interface Python pour Tcl/Tk (documentation Python)", "url": "https://docs.python.org/fr/3/library/tkinter.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

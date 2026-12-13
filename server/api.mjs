@@ -13,6 +13,7 @@
 
 // Même nettoyage des fiches et même calcul de la date de suppression que dans l'appli.
 import { normalizeFiche, shareExpiry } from '../src/shared/fiche.ts'
+import { handleAuth, purgeAuth } from './accounts.mjs'
 import { ApiError, b64ToBytes, bump, clip, json, list, randomCode, rec } from './common.mjs'
 import { eraseAccountDrive, handleDrive, purgeDrive } from './drive.mjs'
 import { verifyPronote } from './pronote.mjs'
@@ -365,6 +366,10 @@ export async function handleApi(request, env) {
         throw new ApiError(400, 'Requête illisible.')
       }
     }
+
+    // Comptes Sacado du portail de révision (e-mail + mot de passe, cookie de session).
+    const authRes = await handleAuth(request, env, path, body, now)
+    if (authRes) return authRes
 
     // Inscription d'un appareil (au premier partage ou au premier code saisi).
     if (method === 'POST' && path === '/device') {
@@ -783,4 +788,5 @@ export async function purge(env) {
     db.prepare('DELETE FROM account_keys WHERE account_id NOT IN (SELECT id FROM accounts)'),
     db.prepare('DELETE FROM library WHERE deleted = 1 AND updated_at < ?').bind(now - 120 * DAY)
   ])
+  await purgeAuth(db, now)
 }

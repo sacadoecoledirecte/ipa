@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "id": "physique-chimie/titrage-colorimetrique",
+  "titre": "Le titrage avec suivi colorimétrique",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Principe d'un titrage direct par oxydo-réduction, équivalence et changement de réactif limitant, relation à l'équivalence, repérage par un changement de couleur et calcul d'une concentration.",
+  "dureeMin": 45,
+  "motsCles": ["titrage", "équivalence", "volume équivalent", "solution titrante", "solution titrée", "burette", "changement de couleur", "réactif limitant", "permanganate", "diiode"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Titrer** une espèce, c'est déterminer sa quantité de matière (ou sa concentration) en la faisant réagir avec une solution **titrante** de concentration connue, versée à la burette.",
+          "La réaction support du titrage doit être **totale**, **rapide** et **unique**. En 1re, ce sont des réactions d'oxydo-réduction.",
+          "À l'**équivalence**, les réactifs ont été introduits dans les **proportions stœchiométriques** : ils sont tous les deux entièrement consommés. C'est le moment où le **réactif limitant change**.",
+          "Pour a A (titré) + b B (titrant) → produits : **n₀(A) / a = n_E(B) / b**, soit C_A × V_A / a = C_B × V_E / b.",
+          "L'équivalence se repère par un **changement de couleur** lorsqu'un réactif ou un produit est coloré."
+        ]
+      },
+      { "type": "partie", "title": "Principe du titrage", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Solution titrée", "definition": "Solution contenant l'espèce dont on cherche la quantité. On en prélève un volume précis V_A avec une pipette jaugée, dans un bécher ou un erlenmeyer." },
+          { "term": "Solution titrante", "definition": "Solution de concentration connue C_B, versée progressivement avec une burette graduée." },
+          { "term": "Équivalence", "definition": "État du système pour lequel les réactifs ont été introduits dans les proportions stœchiométriques de l'équation du titrage." },
+          { "term": "Volume équivalent V_E", "definition": "Volume de solution titrante versé pour atteindre l'équivalence." },
+          { "term": "Titrage direct", "definition": "Titrage où l'espèce à doser réagit directement avec la solution titrante." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Le réactif limitant change à l'équivalence",
+        "columns": ["Moment", "Réactif limitant", "Ce qu'il y a dans le bécher"],
+        "rows": [
+          ["Avant l'équivalence", "le titrant B, consommé dès qu'il est versé", "A restant + produits ; pas de B"],
+          ["À l'équivalence", "A et B épuisés en même temps", "produits seulement"],
+          ["Après l'équivalence", "le titré A, entièrement consommé", "produits + B en excès, qui s'accumule"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Relation",
+        "title": "Relation à l'équivalence",
+        "text": "Pour la réaction de titrage a A + b B → produits, où A est l'espèce titrée et B l'espèce titrante : n₀(A) / a = n_E(B) / b, avec n₀(A) = C_A × V_A (quantité titrée) et n_E(B) = C_B × V_E (quantité de titrant versée à l'équivalence).",
+        "example": "Si a = 5 et b = 1 (ions fer(II) titrés par le permanganate), alors n₀(Fe²⁺) = 5 × n_E(MnO₄⁻)."
+      },
+      {
+        "type": "liste",
+        "title": "Repérer l'équivalence par un changement de couleur",
+        "items": [
+          "**Titrant coloré, autres espèces incolores** (permanganate violet versé sur des ions Fe²⁺) : avant l'équivalence, la couleur du titrant disparaît dès qu'il tombe dans le bécher ; juste après l'équivalence, le titrant en excès donne une **teinte rose persistante**.",
+          "**Titré coloré** (diiode brun-jaune titré par les ions thiosulfate incolores) : la couleur du titré s'atténue puis **disparaît** à l'équivalence. On ajoute souvent de l'empois d'amidon ou du thiodène près de la fin : la solution passe du bleu foncé à incolore, ce qui est plus net.",
+          "On fait d'abord un **titrage rapide** (repérage approximatif de V_E), puis un **titrage précis** goutte à goutte au voisinage de l'équivalence."
+        ]
+      },
+      { "type": "partie", "title": "Exploiter un titrage", "subtitle": "" },
+      {
+        "type": "methode",
+        "title": "Calculer une concentration à partir du volume équivalent",
+        "steps": [
+          "J'écris l'équation de la réaction de titrage et je repère les nombres stœchiométriques a (titré) et b (titrant).",
+          "Je calcule la quantité de titrant versée à l'équivalence : n_E(B) = C_B × V_E (V_E en L).",
+          "J'applique la relation à l'équivalence : n₀(A) = (a / b) × n_E(B).",
+          "Je calcule la concentration : C_A = n₀(A) / V_A.",
+          "Si la solution a été diluée ou si l'on a prélevé une partie seulement, je remonte à la solution ou à l'échantillon de départ."
+        ],
+        "example": "On titre V_A = 20,0 mL d'une solution d'ions Fe²⁺ par du permanganate à C_B = 2,00 × 10⁻² mol·L⁻¹ en milieu acide : MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O. La teinte rose persiste pour V_E = 14,2 mL. n_E(MnO₄⁻) = 2,00 × 10⁻² × 14,2 × 10⁻³ = 2,84 × 10⁻⁴ mol. n₀(Fe²⁺) = 5 × 2,84 × 10⁻⁴ = 1,42 × 10⁻³ mol. C_A = 1,42 × 10⁻³ / 20,0 × 10⁻³ = 7,10 × 10⁻² mol·L⁻¹."
+      },
+      {
+        "type": "exemple",
+        "title": "Titrage du diiode par les ions thiosulfate",
+        "statement": "On titre 10,0 mL d'une solution de diiode I₂ par une solution de thiosulfate de sodium à 1,00 × 10⁻² mol·L⁻¹. Équation : I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻. La solution se décolore pour V_E = 12,4 mL. Calculer la concentration du diiode et expliquer le changement de couleur.",
+        "solution": "À l'équivalence : n₀(I₂) / 1 = n_E(S₂O₃²⁻) / 2. n_E(S₂O₃²⁻) = 1,00 × 10⁻² × 12,4 × 10⁻³ = 1,24 × 10⁻⁴ mol, donc n₀(I₂) = 6,20 × 10⁻⁵ mol et C(I₂) = 6,20 × 10⁻⁵ / 10,0 × 10⁻³ = 6,20 × 10⁻³ mol·L⁻¹.\nCouleur : le diiode est la seule espèce colorée. Avant l'équivalence, il en reste (le thiosulfate est limitant) : la solution est jaune-brun, de plus en plus pâle. À l'équivalence, tout le diiode est consommé : la solution devient incolore."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "N'oublie pas les **nombres stœchiométriques** : la relation n'est C_A × V_A = C_B × V_E que si a = b.",
+          "Le volume équivalent se convertit en **litres** dans les calculs (12,4 mL = 12,4 × 10⁻³ L).",
+          "Le volume V_A est celui de la **prise d'essai** prélevée à la pipette, pas celui de l'eau éventuellement ajoutée dans le bécher (ajouter de l'eau ne change pas n₀(A)).",
+          "Un titrage détruit l'échantillon (l'espèce réagit) ; un dosage par étalonnage par absorbance ne la consomme pas.",
+          "Le changement de couleur doit **persister** : une teinte qui disparaît en agitant signifie qu'on n'a pas encore atteint l'équivalence."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Lors d'un titrage, comment évoluent les quantités de titré et de titrant dans le bécher avant et après l'équivalence ?", "answer": "Avant l'équivalence, le titrant versé est entièrement consommé (il est limitant) et la quantité de titré diminue. Après l'équivalence, le titré est épuisé : le titrant versé ne réagit plus et sa quantité augmente dans le bécher." },
+          { "question": "Un comprimé de vitamine C (acide ascorbique C₆H₈O₆, M = 176,0 g·mol⁻¹) est dissous dans de l'eau pour obtenir 200,0 mL de solution. On titre 10,0 mL de cette solution par du diiode à 1,00 × 10⁻² mol·L⁻¹ : C₆H₈O₆ + I₂ → C₆H₆O₆ + 2 I⁻ + 2 H⁺. V_E = 14,1 mL. Le comprimé contient-il bien 500 mg de vitamine C ?", "answer": "n_E(I₂) = 1,00 × 10⁻² × 14,1 × 10⁻³ = 1,41 × 10⁻⁴ mol. Nombres stœchiométriques 1 et 1 : n(C₆H₈O₆) = 1,41 × 10⁻⁴ mol dans 10,0 mL. Dans 200,0 mL (20 fois plus) : 2,82 × 10⁻³ mol. m = 2,82 × 10⁻³ × 176,0 ≈ 0,496 g ≈ 496 mg : c'est cohérent avec 500 mg." },
+          { "question": "Dans le titrage précédent, comment repère-t-on l'équivalence ? (Seul le diiode est coloré ; on a ajouté de l'empois d'amidon, qui devient bleu foncé en présence de diiode.)", "answer": "Avant l'équivalence, le diiode versé est consommé immédiatement : la solution reste incolore. Dès que la vitamine C est épuisée, la première goutte de diiode en excès colore la solution en bleu foncé (avec l'empois d'amidon) de façon persistante : c'est l'équivalence." },
+          { "question": "On titre 10,0 mL d'eau oxygénée H₂O₂ par du permanganate à 2,00 × 10⁻² mol·L⁻¹ en milieu acide : 2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O. V_E = 16,0 mL. Calculer la concentration en H₂O₂.", "answer": "Relation à l'équivalence : n₀(H₂O₂) / 5 = n_E(MnO₄⁻) / 2. n_E(MnO₄⁻) = 2,00 × 10⁻² × 16,0 × 10⁻³ = 3,20 × 10⁻⁴ mol. n₀(H₂O₂) = (5/2) × 3,20 × 10⁻⁴ = 8,00 × 10⁻⁴ mol. C = 8,00 × 10⁻⁴ / 10,0 × 10⁻³ = 8,00 × 10⁻² mol·L⁻¹." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "À l'équivalence d'un titrage :", "choix": ["le titrant est en excès", "les réactifs ont été introduits dans les proportions stœchiométriques", "le titré est en excès", "la réaction s'arrête parce qu'elle est non totale"], "reponse": 1, "explication": "C'est la définition de l'équivalence : titré et titrant sont épuisés en même temps." },
+    { "question": "Avant l'équivalence, le réactif limitant est :", "choix": ["l'espèce titrée", "l'eau", "aucun des deux", "l'espèce titrante versée"], "reponse": 3, "explication": "Le titrant versé est entièrement consommé tant que l'équivalence n'est pas atteinte." },
+    { "question": "Pour A + 2 B → produits (A titré, B titrant), la relation à l'équivalence est :", "choix": ["n₀(A) = n_E(B)", "n₀(A) = 2 n_E(B)", "2 n₀(A) = n_E(B)", "n₀(A) = n_E(B) / 4"], "reponse": 2, "explication": "n₀(A)/1 = n_E(B)/2, donc n_E(B) = 2 n₀(A)." },
+    { "question": "Dans un titrage d'ions Fe²⁺ par le permanganate (violet), l'équivalence est repérée par :", "choix": ["l'apparition d'une teinte rose persistante", "la décoloration de la solution", "un dégagement gazeux", "un précipité blanc"], "reponse": 0, "explication": "Après l'équivalence, le permanganate n'est plus consommé et colore la solution." },
+    { "question": "Quelle verrerie contient la solution titrante ?", "choix": ["Une fiole jaugée", "Une éprouvette graduée", "Une burette graduée", "Un erlenmeyer"], "reponse": 2, "explication": "La burette permet de verser progressivement la solution titrante et de lire le volume versé." },
+    { "question": "Une réaction support de titrage doit être :", "choix": ["lente et totale", "rapide, totale et unique", "non totale", "endothermique"], "reponse": 1, "explication": "Sinon, le volume équivalent ne correspondrait pas aux proportions stœchiométriques." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Titrage (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Titrage" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

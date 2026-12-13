@@ -1,0 +1,199 @@
+{
+  "format": 1,
+  "id": "hggsp/pouvoir-et-religion-des-liens-historiques",
+  "titre": "Pouvoir et religion : des liens historiques traditionnels",
+  "theme": "Thème 5 : Analyser les relations entre États et religions",
+  "resume": "Les relations entre États et religions aujourd'hui (séparation, religion officielle, libertés), puis deux études historiques : le couronnement de Charlemagne (800) et la comparaison entre le calife et l'empereur byzantin aux IXe-Xe siècles.",
+  "dureeMin": 50,
+  "motsCles": ["États et religions", "laïcité", "religion d'État", "liberté de conscience", "Charlemagne", "couronnement", "pape Léon III", "Empire carolingien", "calife", "Abbassides", "empereur byzantin", "basileus", "patriarche"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Aujourd'hui, les relations entre États et religions sont très **diverses** : **séparation** (France, États-Unis), **religion officielle** ou Église établie (Royaume-Uni, Danemark, Grèce), **régime religieux** (Iran), et des degrés très variables de **liberté de conscience** et de religion.",
+          "Ces relations sont anciennes : pendant des siècles, le **pouvoir politique** s'est appuyé sur la **religion** pour se légitimer, et les autorités religieuses sur le pouvoir politique pour se protéger.",
+          "Le **25 décembre 800**, à Rome, le pape **Léon III** couronne **Charlemagne** empereur : le pape tire sa protection de l'empereur, l'empereur tire du pape un prestige sacré. Mais qui est au-dessus de l'autre ? La question opposera papes et empereurs pendant des siècles.",
+          "Aux **IXe-Xe siècles**, le **calife** abbasside de Bagdad et l'**empereur byzantin** (basileus) de Constantinople sont deux souverains sacrés, mais aucun n'est le seul maître de la doctrine : le calife doit compter avec les **oulémas**, le basileus avec le **patriarche** et les **conciles**.",
+          "Dans les deux cas, le pouvoir politique protège la religion et s'en sert, sans pouvoir la dominer entièrement : c'est la **tension** entre pouvoir politique et **magistère religieux**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Quels liens unissent le pouvoir politique et le pouvoir religieux, hier et aujourd'hui ? Le souverain peut-il être aussi un chef religieux ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Laïcité", "definition": "Principe de séparation de l'État et des religions : l'État est neutre, garantit la liberté de conscience et le libre exercice des cultes, et ne reconnaît ni ne finance aucun culte (France, loi du 9 décembre 1905)." },
+          { "term": "Sécularisation", "definition": "Recul de l'influence de la religion sur la société et les institutions (lois, école, mœurs)." },
+          { "term": "Religion d'État ou Église établie", "definition": "Religion reconnue officiellement par l'État, qui lui donne une place particulière (Église d'Angleterre, Église luthérienne au Danemark)." },
+          { "term": "Théocratie", "definition": "Régime où le pouvoir politique est exercé au nom de Dieu, par des religieux ou selon la loi religieuse (Iran depuis 1979, en partie)." },
+          { "term": "Liberté de conscience", "definition": "Liberté de croire ou de ne pas croire, et de changer de religion (article 18 de la Déclaration universelle des droits de l'homme, 1948)." },
+          { "term": "Magistère religieux", "definition": "Autorité qui enseigne et définit la doctrine religieuse : le pape et les conciles chez les catholiques, le patriarche et les conciles chez les orthodoxes, les oulémas en islam sunnite." },
+          { "term": "Calife", "definition": "Du mot arabe khalifa, « successeur » : chef de la communauté des musulmans après Mahomet. Il est aussi « commandeur des croyants », mais il n'est pas prophète et ne peut pas changer la révélation." },
+          { "term": "Basileus", "definition": "Titre grec de l'empereur byzantin, considéré comme choisi par Dieu et protecteur de l'Église orthodoxe." },
+          { "term": "Oulémas", "definition": "Savants musulmans spécialistes du Coran, des hadiths et du droit, qui interprètent la loi religieuse." },
+          { "term": "Césaropapisme", "definition": "Situation où le souverain contrôle l'Église. Le terme a été appliqué à Byzance, mais les historiens le jugent excessif : l'empereur ne pouvait pas imposer seul la doctrine." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "États et religions aujourd'hui",
+        "subtitle": "Introduction du thème"
+      },
+      {
+        "type": "texte",
+        "title": "Des relations de natures différentes",
+        "text": "Sur le plan du **droit public**, les relations entre États et religions varient beaucoup. En **France**, la **loi du 9 décembre 1905** sépare les Églises et l'État : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte » (article 2) ; la Constitution de 1958 affirme que la France est une République **laïque**. L'Alsace-Moselle garde cependant un régime particulier issu du Concordat de 1801. Aux **États-Unis**, le premier amendement de la Constitution (1791) interdit au Congrès d'établir une religion, mais la religion tient une grande place dans la vie publique.\n\nD'autres États reconnaissent une **religion officielle** : au **Royaume-Uni**, le souverain est gouverneur suprême de l'Église d'Angleterre et des évêques siègent à la Chambre des lords ; au **Danemark**, l'Église luthérienne est l'Église nationale ; en **Grèce**, la Constitution fait de l'orthodoxie la « religion dominante ». Ces pays sont pourtant des démocraties qui garantissent la liberté religieuse. D'autres régimes fondent leur pouvoir sur la religion : en **Iran**, depuis la révolution de 1979, un Guide suprême religieux domine les institutions ; en **Arabie saoudite**, la loi religieuse sert de base au droit.\n\nLes **libertés de conscience et de religion** sont aussi très inégales. L'article 18 de la Déclaration universelle des droits de l'homme (1948) proclame la liberté de pensée, de conscience et de religion, y compris celle d'en **changer**. Mais dans plusieurs pays, l'apostasie (abandon de sa religion) ou le blasphème sont punis, parfois de mort ; certaines minorités religieuses sont persécutées (Ouïghours musulmans en Chine, Rohingyas en Birmanie)."
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques modèles de relations entre États et religions",
+        "columns": ["Modèle", "Exemples", "Caractéristiques"],
+        "rows": [
+          ["Séparation stricte (laïcité)", "France (1905)", "Neutralité de l'État, aucun culte reconnu ni financé, liberté de conscience"],
+          ["Séparation avec religion très présente", "États-Unis", "Pas de religion d'État, mais forte religiosité de la vie publique"],
+          ["Religion d'État ou Église établie", "Royaume-Uni, Danemark, Grèce", "Une Église reconnue, mais liberté religieuse garantie"],
+          ["Coopération", "Allemagne, Alsace-Moselle", "Cultes reconnus, impôt d'Église ou financement public"],
+          ["Pouvoir religieux", "Iran, Arabie saoudite", "Loi religieuse au cœur du droit, libertés limitées"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le pape et l'empereur, deux figures de pouvoir : le couronnement de Charlemagne",
+        "subtitle": "Partie 1 · 25 décembre 800"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "494", "event": "Le pape **Gélase Ier** écrit à l'empereur d'Orient que le monde est gouverné par deux pouvoirs : l'autorité sacrée des pontifes et le pouvoir royal." },
+          { "date": "751 et 754", "event": "**Pépin le Bref** devient roi des Francs avec l'accord du pape ; il est sacré par le pape Étienne II à Saint-Denis en 754." },
+          { "date": "756", "event": "Pépin donne au pape des territoires conquis en Italie : origine des **États pontificaux**." },
+          { "date": "768", "event": "**Charlemagne** devient roi des Francs (seul roi à partir de 771)." },
+          { "date": "774", "event": "Charlemagne devient roi des Lombards et protège la papauté." },
+          { "date": "799", "event": "Le pape **Léon III**, agressé par ses adversaires à Rome, se réfugie auprès de Charlemagne à Paderborn." },
+          { "date": "25 décembre 800", "event": "**Couronnement impérial** de Charlemagne par Léon III dans la basilique Saint-Pierre de Rome." },
+          { "date": "812", "event": "Byzance reconnaît à Charlemagne le titre d'empereur (basileus), sans le dire « des Romains »." },
+          { "date": "814", "event": "Mort de Charlemagne à Aix-la-Chapelle." },
+          { "date": "962", "event": "Le roi de Germanie **Otton Ier** est couronné empereur par le pape : naissance du Saint-Empire." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une alliance entre le pape et le roi des Francs",
+        "text": "Depuis la fin de l'Empire romain d'Occident (476), le **pape**, évêque de Rome, cherche un protecteur. L'empereur byzantin est loin, et les Lombards menacent Rome. Il se tourne vers les **Francs**, peuple catholique. En 751, **Pépin le Bref** devient roi avec l'accord du pape, puis il est **sacré** par le pape lui-même en 754 ; en échange, il donne au pape des territoires en Italie (**États pontificaux**, 756). C'est le début d'une **alliance** : le roi protège le pape, le pape légitime le roi.\n\nSon fils **Charlemagne** poursuit cette politique. Il conquiert un immense royaume (Saxe, Lombardie, Bavière, marche d'Espagne), impose le christianisme aux Saxons par la force et se pose en protecteur de l'Église. Dans une lettre au pape Léon III (796), il définit les rôles : au roi de défendre l'Église par les armes contre les païens, au pape de soutenir ce combat par la prière.\n\nEn **799**, Léon III, attaqué par des opposants romains, se réfugie auprès de Charlemagne. Celui-ci vient à Rome à la fin de l'an 800 pour rétablir le pape. Le **25 décembre 800**, pendant la messe de Noël à Saint-Pierre, Léon III pose une **couronne** sur la tête de Charlemagne ; le peuple romain l'acclame **empereur**, puis le pape se prosterne devant lui selon le rituel réservé aux empereurs antiques."
+      },
+      {
+        "type": "citation",
+        "text": "Carolo augusto, a Deo coronato magno et pacifico imperatori Romanorum, vita et victoria ! (À Charles auguste, couronné par Dieu, grand et pacifique empereur des Romains, vie et victoire !)",
+        "author": "Acclamation du peuple romain, rapportée par les Annales royales franques (texte latin et traduction)",
+        "comment": "L'empereur est « couronné par Dieu » : le pouvoir impérial est présenté comme d'origine divine, mais c'est le pape qui a posé la couronne. Les deux lectures nourriront les conflits futurs entre papes et empereurs."
+      },
+      {
+        "type": "texte",
+        "title": "Qui domine : le pape ou l'empereur ?",
+        "text": "Le couronnement renforce les deux figures. Charlemagne reçoit un titre prestigieux qui fait de lui l'héritier des empereurs romains d'Occident et le chef de la chrétienté latine ; il se veut un empereur **chrétien**, qui réforme l'Église, convoque des conciles, fait corriger les textes sacrés. Le pape, lui, gagne un protecteur puissant et affirme son rôle : c'est lui qui « fait » l'empereur.\n\nMais l'ambiguïté est réelle. Selon son biographe **Éginhard**, Charlemagne aurait affirmé qu'il ne serait pas entré dans l'église ce jour-là s'il avait connu le projet du pape : peut-être voulait-il éviter de paraître devoir sa couronne au pape, ou de froisser Byzance, dont l'empereur se considérait comme le seul empereur des Romains. En 813, Charlemagne fait couronner son fils Louis empereur à Aix-la-Chapelle, sans le pape.\n\nLa question de la **supériorité** entre pouvoir spirituel et pouvoir temporel traverse ensuite le Moyen Âge : querelle des Investitures entre le pape Grégoire VII et l'empereur Henri IV (épisode de **Canossa**, 1077), conflits entre Philippe le Bel et Boniface VIII (vers 1300). Le couronnement de 800 est le point de départ de ces relations faites d'**alliance** et de **rivalité**."
+      },
+      {
+        "type": "partie",
+        "title": "Pouvoir politique et magistère religieux : le calife et l'empereur byzantin aux IXe-Xe siècles",
+        "subtitle": "Partie 2 · approche comparée"
+      },
+      {
+        "type": "texte",
+        "title": "Le calife abbasside, commandeur des croyants",
+        "text": "Depuis 750, la dynastie des **Abbassides** gouverne le monde musulman ; elle fonde **Bagdad** en 762. Le **calife** est le successeur du Prophète à la tête de la **communauté des croyants** (oumma) : il porte le titre de « **commandeur des croyants** », dirige la prière, protège les lieux saints, mène le jihad et fait appliquer la loi religieuse. Son pouvoir est donc à la fois **politique** et **religieux**.\n\nMais le calife n'est pas un prophète : il ne peut pas modifier la révélation. L'interprétation du Coran et de la tradition revient aux **oulémas**, les savants religieux. Le calife **al-Ma'mun** tente de s'imposer comme autorité doctrinale : à partir de 833, il exige des oulémas qu'ils adhèrent à la thèse du Coran « créé » ; c'est la **mihna** (« épreuve »). Des savants résistent, comme **Ahmad ibn Hanbal**, emprisonné et fouetté. Vers 848-851, le calife al-Mutawakkil abandonne cette politique : le magistère religieux reste aux oulémas.\n\nAu **Xe siècle**, l'autorité du calife de Bagdad s'affaiblit encore. Des émirs prennent le pouvoir réel (les **Bouyides** entrent à Bagdad en 945) et laissent au calife un rôle surtout symbolique. Deux califats rivaux apparaissent : les **Fatimides**, chiites, en Ifriqiya (909) puis au Caire (fondée en 969), et les **Omeyyades de Cordoue** (929). L'unité politique et religieuse du monde musulman est brisée."
+      },
+      {
+        "type": "texte",
+        "title": "L'empereur byzantin, élu de Dieu et protecteur de l'Église",
+        "text": "À **Constantinople**, l'empereur (**basileus**) se considère comme l'héritier des empereurs romains chrétiens depuis Constantin. Il est choisi par Dieu, couronné par le **patriarche** de Constantinople à Sainte-Sophie, entouré d'un cérémonial sacré. Il **protège l'Église**, convoque les **conciles**, intervient dans la nomination et la déposition des patriarches. Les empereurs de la crise iconoclaste (qui interdisent puis restaurent le culte des images, de 726-730 à **843**) montrent leur poids dans les questions religieuses.\n\nMais l'empereur n'est pas prêtre : il ne célèbre pas la liturgie et ne peut pas imposer seul la doctrine, qui est définie par les conciles. La fin de l'iconoclasme en 843, décidée par l'impératrice Théodora avec l'appui de l'Église, montre que la doctrine finit par être fixée par l'Église. Certains patriarches s'opposent à l'empereur : vers 906-907, le patriarche Nicolas le Mystique refuse de reconnaître le quatrième mariage de l'empereur **Léon VI**, contraire au droit de l'Église ; l'empereur le dépose, mais l'Église fait ensuite condamner les quatrièmes mariages. On parle parfois de « césaropapisme », mais les historiens préfèrent parler d'une **collaboration** souvent conflictuelle entre l'empereur et l'Église."
+      },
+      {
+        "type": "tableau",
+        "title": "Le calife et le basileus aux IXe-Xe siècles : comparaison",
+        "columns": ["", "Calife abbasside (Bagdad)", "Empereur byzantin (Constantinople)"],
+        "rows": [
+          ["Origine du pouvoir", "Successeur du Prophète à la tête de la communauté", "Élu de Dieu, héritier des empereurs romains"],
+          ["Rôle religieux", "Commandeur des croyants, dirige la prière, protège l'islam", "Protecteur de l'Église, convoque les conciles"],
+          ["Qui définit la doctrine ?", "Les oulémas (échec de la mihna, 833-vers 850)", "Les conciles et le patriarche (fin de l'iconoclasme, 843)"],
+          ["Limites", "Pouvoir réel aux émirs (Bouyides, 945) ; califats rivaux (909, 929)", "Résistances de patriarches (Léon VI et Nicolas le Mystique)"],
+          ["Point commun", "Un souverain sacré qui ne détient pas seul le magistère religieux", "Un souverain sacré qui ne détient pas seul le magistère religieux"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Pouvoir politique et pouvoir religieux au Moyen Âge : alliance ou rivalité ? »",
+        "parts": [
+          { "title": "I. Une alliance nécessaire", "points": ["A. Le pape et les rois francs : protection contre légitimité (751-800)", "B. Le couronnement de Charlemagne, une consécration réciproque", "C. Le calife et le basileus, souverains sacrés protecteurs de la foi"] },
+          { "title": "II. Des souverains qui veulent contrôler la religion", "points": ["A. Charlemagne, empereur chrétien qui réforme l'Église", "B. Al-Ma'mun et la mihna (833)", "C. Le basileus, les conciles et l'iconoclasme"] },
+          { "title": "III. Des autorités religieuses qui gardent leur magistère", "points": ["A. Le pape « fait » l'empereur : une ambiguïté durable", "B. Les oulémas, gardiens de la doctrine en islam sunnite", "C. Patriarches et conciles face au basileus"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Étude critique : un récit médiéval",
+        "steps": [
+          "Je présente l'auteur : qui écrit, quand, pour qui ? (Éginhard, proche de Charlemagne, écrit après sa mort ; les Annales royales sont un récit officiel de la cour franque.)",
+          "Je relève ce que le texte dit des faits (date, lieu, gestes, paroles).",
+          "J'explique avec mes connaissances (alliance entre papes et Francs, situation de Léon III, existence de l'empereur byzantin).",
+          "Je repère le **point de vue** : un récit franc met en valeur Charlemagne ; un récit romain (le Liber pontificalis) met en valeur le pape.",
+          "Je conclus sur l'intérêt et les limites de la source."
+        ],
+        "example": "Les Annales royales franques décrivent le pape couronnant Charlemagne et le peuple l'acclamant « couronné par Dieu », puis le pape se prosternant devant lui. Ce récit officiel franc insiste sur l'acclamation et l'hommage du pape, ce qui grandit l'empereur. Une source pontificale insisterait davantage sur le geste du pape. Il faut donc croiser les sources pour comprendre l'événement."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Charlemagne n'est pas « sacré » roi en 800 : il est **couronné empereur** ; c'est son père Pépin qui a été sacré roi par le pape en 754.",
+          "Le calife n'est pas un « pape musulman » : il n'a pas le pouvoir de définir la doctrine, qui revient aux oulémas.",
+          "Ne parle pas d'une seule « Église » au IXe siècle sans précision : l'Église de Rome et celle de Constantinople sont encore unies (le schisme est daté de 1054), mais elles s'éloignent.",
+          "Religion officielle ne veut pas dire absence de liberté : le Royaume-Uni et le Danemark ont une Église d'État et sont des démocraties."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Noël 800 : un roi franc, un pape romain, un titre impérial, et une question sans fin (qui est au-dessus ?).",
+          "Bagdad 762, mihna 833, Bouyides 945 ; Constantinople : iconoclasme jusqu'en 843, Léon VI vers 906.",
+          "Le fil du thème : le pouvoir politique **utilise** la religion, mais ne la **contrôle** jamais complètement."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Présente trois façons différentes d'organiser les relations entre l'État et les religions aujourd'hui.", "answer": "La séparation : en France, la loi de 1905 sépare les Églises et l'État, qui ne reconnaît ni ne finance aucun culte et garantit la liberté de conscience. La religion d'État ou Église établie : au Royaume-Uni, le souverain est gouverneur suprême de l'Église d'Angleterre, tout en garantissant la liberté religieuse. Le pouvoir religieux : en Iran, depuis 1979, un Guide suprême religieux domine les institutions et la loi religieuse inspire le droit, avec des libertés limitées." },
+          { "question": "Pourquoi le pape et Charlemagne ont-ils intérêt à s'allier ?", "answer": "Le pape a besoin d'un protecteur militaire en Italie, contre les Lombards puis contre ses adversaires romains (Léon III est agressé en 799). Charlemagne, roi des Francs et des Lombards, a besoin d'une légitimité religieuse et d'un prestige supérieur à celui d'un roi. Le couronnement du 25 décembre 800 scelle cette alliance : le pape gagne un défenseur, Charlemagne devient empereur, héritier des empereurs romains et chef de la chrétienté occidentale." },
+          { "question": "Que montre l'épisode de la mihna sur le pouvoir du calife ?", "answer": "À partir de 833, le calife al-Ma'mun veut imposer aux oulémas sa doctrine sur le Coran créé, se posant en autorité religieuse. Des savants résistent, comme Ahmad ibn Hanbal, malgré la prison et les coups. Vers 848-851, le calife al-Mutawakkil abandonne cette politique. L'épisode montre que le calife, s'il est commandeur des croyants, ne détient pas le magistère religieux : l'interprétation de la religion reste aux oulémas." },
+          { "question": "Compare le pouvoir religieux du calife abbasside et celui de l'empereur byzantin.", "answer": "Points communs : tous deux sont des souverains sacrés (successeur du Prophète, élu de Dieu), protecteurs de la religion, qui interviennent dans les affaires religieuses (mihna d'al-Ma'mun ; conciles et iconoclasme à Byzance). Tous deux se heurtent à un magistère religieux qui leur échappe : les oulémas pour le calife, les conciles et les patriarches pour le basileus (Nicolas le Mystique face à Léon VI). Différences : le calife dirige lui-même la prière et la communauté des croyants, alors que l'empereur n'est pas prêtre ; au Xe siècle, le calife de Bagdad perd l'essentiel de son pouvoir politique au profit des émirs bouyides et voit naître des califats rivaux, alors que l'empereur byzantin reste un souverain puissant." },
+          { "question": "Question problématisée : au Moyen Âge, le pouvoir politique domine-t-il le pouvoir religieux ?", "answer": "Le pouvoir politique cherche à dominer la religion : Charlemagne réforme l'Église et convoque des conciles, al-Ma'mun impose la mihna, le basileus convoque les conciles et dépose des patriarches. Mais il ne la domine pas entièrement : le pape « fait » l'empereur en 800, ce qui crée une ambiguïté durable (querelle des Investitures) ; les oulémas font échouer la mihna ; les conciles et des patriarches résistent à l'empereur byzantin. Plutôt qu'une domination, il s'agit d'une alliance faite de rivalités, où chaque pouvoir a besoin de l'autre." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui couronne Charlemagne empereur le 25 décembre 800 ?", "choix": ["Le patriarche de Constantinople", "Le pape Étienne II", "Le pape Léon III", "Alcuin"], "reponse": 2, "explication": "Le pape Léon III, dans la basilique Saint-Pierre de Rome ; Étienne II avait sacré Pépin le Bref en 754." },
+    { "question": "Quelle loi sépare les Églises et l'État en France ?", "choix": ["La loi du 9 décembre 1905", "Le Concordat de 1801", "La loi du 29 juillet 1881", "La Constitution de 1791"], "reponse": 0, "explication": "Son article 2 : la République ne reconnaît, ne salarie ni ne subventionne aucun culte." },
+    { "question": "Que signifie le mot « calife » ?", "choix": ["Prophète", "Prêtre", "Roi des rois", "Successeur"], "reponse": 3, "explication": "Le calife est le successeur du Prophète à la tête de la communauté des croyants." },
+    { "question": "Qui détient le magistère religieux en islam sunnite aux IXe-Xe siècles ?", "choix": ["Le calife seul", "Les oulémas", "Les émirs bouyides", "Le patriarche"], "reponse": 1, "explication": "L'échec de la mihna (833 - vers 850) montre que les savants religieux gardent l'interprétation de la doctrine." },
+    { "question": "Dans quel pays le souverain est-il gouverneur suprême de l'Église nationale ?", "choix": ["Les États-Unis", "La France", "Le Royaume-Uni", "L'Inde"], "reponse": 2, "explication": "Le monarque britannique est gouverneur suprême de l'Église d'Angleterre, Église établie." },
+    { "question": "Que proclame l'article 18 de la Déclaration universelle des droits de l'homme (1948) ?", "choix": ["La liberté de pensée, de conscience et de religion, y compris celle d'en changer", "L'obligation d'avoir une religion", "La séparation des Églises et de l'État partout", "La supériorité du christianisme"], "reponse": 0, "explication": "Il garantit la liberté de croire, de ne pas croire et de changer de religion, inégalement respectée dans le monde." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Annales regni Francorum, texte latin (Wikisource latin)", "url": "https://la.wikisource.org/wiki/Annales_regni_Francorum" },
+    { "titre": "Couronnement de Charlemagne (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Couronnement_de_Charlemagne" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

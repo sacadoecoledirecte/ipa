@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "id": "espagnol/por-et-para",
+  "titre": "Por et para",
+  "theme": "Grammaire",
+  "resume": "Distinguer por (cause, passage, moyen, échange, durée approximative, agent du passif) et para (but, destination, destinataire, échéance, point de vue), avec les expressions figées, un tableau comparatif, une méthode et des exercices corrigés.",
+  "dureeMin": 30,
+  "motsCles": ["por", "para", "por et para", "prépositions", "cause", "but", "para que", "voix passive", "expressions"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Para** regarde **vers l'avant** : le **but**, la **destination**, le **destinataire**, l'**échéance**, le point de vue (para mí).",
+        "**Por** regarde **vers l'origine** ou le **chemin** : la **cause**, le **lieu de passage**, le **moyen**, l'**échange**, le temps ou le lieu approximatif, l'**agent** du passif.",
+        "Truc : si on peut dire « **afin de / à destination de / pour qui** » → **para** ; si on peut dire « **à cause de / à travers / par / en échange de** » → **por**.",
+        "**Para + infinitif** = pour (but) ; **para que + subjonctif** = pour que."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les emplois de PARA", "text": "Le **but** : Estudio **para** aprobar. Lo hago **para que** estés contenta.\nLa **destination** : Salgo **para** Lima mañana.\nLe **destinataire** : Este regalo es **para** ti.\nL'**échéance** (date limite) : El trabajo es **para** el lunes.\nLe **point de vue** : **Para** mí, es un error.\nLa **comparaison** (pour quelqu'un de…) : **Para** su edad, habla muy bien.\nL'**utilité** : una taza **para** el café.", "example": "Trabaja en Madrid para ganar dinero para su familia." },
+      { "type": "propriete", "label": "Règle", "title": "Les emplois de POR", "text": "La **cause**, le **motif** : Lo hizo **por** amor. Llegó tarde **por** la lluvia.\nLe **lieu de passage** : Paseamos **por** el parque. Entró **por** la ventana.\nLe **lieu ou le temps approximatif** : Vive **por** aquí. **Por** la mañana (le matin).\nLe **moyen** : Hablamos **por** teléfono. Lo envío **por** correo.\nL'**échange**, le prix : Lo compré **por** diez euros. Gracias **por** todo.\nL'**agent** du passif : El Guernica fue pintado **por** Picasso.\nLa **fréquence**, la **répartition** : dos veces **por** semana ; cien kilómetros **por** hora.\nEn faveur de : Luchan **por** sus derechos.", "example": "Gracias por tu mensaje: lo leí por la noche, por casualidad." },
+      { "type": "tableau", "title": "Por ou para : même phrase, sens différent", "columns": ["Avec POR", "Avec PARA"], "rows": [
+        ["Lo hago **por** ti. (à cause de toi, en ta faveur, à ta place)", "Lo hago **para** ti. (c'est destiné à toi)"],
+        ["Paso **por** Madrid. (je traverse Madrid)", "Voy **para** Madrid. (je vais vers Madrid)"],
+        ["Trabaja **por** dinero. (c'est son motif)", "Trabaja **para** una empresa. (pour le compte de)"],
+        ["Lo compré **por** cien euros. (prix, échange)", "Lo compré **para** mi hermano. (destinataire)"]
+      ] },
+      { "type": "definitions", "title": "Expressions à connaître", "items": [
+        { "term": "por eso / por lo tanto", "definition": "c'est pourquoi / par conséquent." },
+        { "term": "por ejemplo", "definition": "par exemple." },
+        { "term": "por fin / por último", "definition": "enfin (soulagement) / enfin, pour finir (énumération)." },
+        { "term": "por supuesto", "definition": "bien sûr." },
+        { "term": "por lo menos", "definition": "au moins." },
+        { "term": "por casualidad", "definition": "par hasard." },
+        { "term": "por culpa de", "definition": "à cause de (sens négatif)." },
+        { "term": "por un lado… por otro lado", "definition": "d'un côté… de l'autre." },
+        { "term": "para siempre", "definition": "pour toujours." },
+        { "term": "para colmo", "definition": "pour couronner le tout." },
+        { "term": "no estar para bromas", "definition": "ne pas être d'humeur à plaisanter." }
+      ] },
+      { "type": "methode", "title": "Choisir entre por et para", "steps": [
+        "Je cherche l'idée exprimée : un objectif, une destination, un destinataire, une échéance → para.",
+        "Une cause, un motif, un chemin, un moyen, un échange, un agent → por.",
+        "Je teste en français : « afin de » marche → para ; « à cause de », « à travers », « en échange de » marche → por.",
+        "Je vérifie s'il s'agit d'une expression figée (por eso, por fin, para siempre)."
+      ], "example": "« Merci pour ton aide » : merci en échange de ton aide → Gracias por tu ayuda. « Ce cadeau est pour ma mère » : destinataire → Este regalo es para mi madre." },
+      { "type": "attention", "title": "", "items": [
+        "**Gracias por** (jamais gracias para).",
+        "**Para + infinitif** ne prend jamais de « de » : **para aprender** (pour apprendre).",
+        "Le **matin, l'après-midi, le soir** : **por** la mañana, **por** la tarde, **por** la noche ; mais à une heure précise : **a** las ocho **de** la mañana.",
+        "**Por qué** (pourquoi, question) / **porque** (parce que) / **para qué** (dans quel but ?)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec por ou para : « Salimos … Quito mañana … la mañana. »", "answer": "**para** Quito (destination) ; **por** la mañana (moment de la journée)." },
+        { "question": "Complétez : « Muchos jóvenes emigran … encontrar trabajo; otros se van … la crisis. »", "answer": "**para** encontrar (but) ; **por** la crisis (cause)." },
+        { "question": "Complétez : « Este mural fue pintado … Diego Rivera … el Palacio Nacional. »", "answer": "**por** Diego Rivera (agent du passif) ; **para** el Palacio Nacional (destination de l'œuvre)." },
+        { "question": "Traduisez : « Pour moi, c'est un film à voir au moins une fois. Merci pour le conseil ! »", "answer": "**Para mí, es una película que hay que ver por lo menos una vez. ¡Gracias por el consejo!**" },
+        { "question": "Traduisez : « Les pèlerins passent par León pour arriver à Saint-Jacques. »", "answer": "**Los peregrinos pasan por León para llegar a Santiago.** (lieu de passage → por ; but → para.)" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Gracias … tu ayuda. »", "choix": ["para", "por", "de", "a"], "reponse": 1, "explication": "On remercie en échange de quelque chose : gracias por." },
+    { "question": "Complétez : « Este libro es … ti. »", "choix": ["por", "a", "para", "de"], "reponse": 2, "explication": "Destinataire : para." },
+    { "question": "Complétez : « Estudio … aprobar el examen. »", "choix": ["para", "por", "de", "a"], "reponse": 0, "explication": "But : para + infinitif." },
+    { "question": "Complétez : « El cuadro fue pintado … Goya. »", "choix": ["para", "de", "con", "por"], "reponse": 3, "explication": "L'agent du passif est introduit par por." },
+    { "question": "Que signifie « Lo hago por ti » ?", "choix": ["Je le fais pour te l'offrir", "Je le fais à cause de toi, en ta faveur", "Je le fais avant toi", "Je le fais contre toi"], "reponse": 1, "explication": "Por exprime le motif ou la faveur ; para ti voudrait dire « destiné à toi »." },
+    { "question": "Complétez : « Paseamos … el centro de Bogotá. »", "choix": ["para", "en", "por", "a"], "reponse": 2, "explication": "Lieu de passage, déplacement à travers : por." },
+    { "question": "Complétez : « El informe es … el viernes. »", "choix": ["para", "por", "a", "en"], "reponse": 0, "explication": "Échéance, date limite : para." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

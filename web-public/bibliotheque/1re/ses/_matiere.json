@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "ses",
+  "nom": "Sciences économiques et sociales (spécialité)",
+  "court": "SES",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "specialite",
+  "series": [],
+  "programme": {
+    "titre": "Programme de spécialité SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)",
+    "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm"
+  },
+  "chapitres": [
+    "marche-concurrentiel",
+    "marches-imparfaitement-concurrentiels",
+    "defaillances-du-marche",
+    "financement-des-agents-economiques",
+    "monnaie-et-creation-monetaire",
+    "socialisation-et-differences-de-comportement",
+    "liens-sociaux",
+    "deviance",
+    "opinion-publique",
+    "vote-affaire-individuelle-ou-collective",
+    "assurance-protection-sociale-et-risques",
+    "entreprises-organisation-et-gouvernance",
+    "donnees-quantitatives-et-graphiques"
+  ]
+}

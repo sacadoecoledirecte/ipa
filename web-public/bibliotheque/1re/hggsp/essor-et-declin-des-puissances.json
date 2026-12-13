@@ -1,0 +1,228 @@
+{
+  "format": 1,
+  "id": "hggsp/essor-et-declin-des-puissances",
+  "titre": "Essor et déclin des puissances : un regard historique",
+  "theme": "Thème 2 : Analyser les dynamiques des puissances internationales",
+  "resume": "Ce qu'est la puissance aujourd'hui (hard power, soft power, fondements), l'Empire ottoman de son essor à son déclin, et la Russie, puissance qui se reconstruit depuis l'éclatement de l'URSS en 1991.",
+  "dureeMin": 55,
+  "motsCles": ["puissance", "hard power", "soft power", "Empire ottoman", "Soliman le Magnifique", "Constantinople", "homme malade de l'Europe", "Tanzimat", "Russie", "Vladimir Poutine", "URSS", "déclin", "multipolarité"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **puissance** est la capacité d'un État à **imposer sa volonté** aux autres (définition de Raymond Aron) ou à les influencer. Elle repose sur des fondements **militaires, diplomatiques, économiques, financiers et culturels**.",
+          "On distingue le **hard power** (contraindre par la force ou la pression économique) et le **soft power** (attirer et convaincre, selon Joseph Nye) ; leur combinaison est le **smart power**.",
+          "La puissance n'est jamais acquise : elle connaît des phases d'**essor**, de **domination** et de **déclin**.",
+          "L'**Empire ottoman**, né vers 1300, devient une grande puissance avec la prise de **Constantinople (1453)** et atteint son apogée sous **Soliman le Magnifique** (1520-1566). Il recule à partir de la fin du XVIIe siècle face aux Habsburg et à la Russie, tente de se réformer (**Tanzimat**) et disparaît après la Première Guerre mondiale (1922).",
+          "La **Russie**, héritière de l'URSS en 1991, s'effondre dans les années 1990 puis se reconstruit sous **Vladimir Poutine** (depuis 2000) en misant sur le **hard power** : armée, arme nucléaire, hydrocarbures, siège permanent au Conseil de sécurité.",
+          "Sa puissance reste **incomplète** (économie dépendante des hydrocarbures, faible soft power) et sa guerre contre l'**Ukraine** depuis 2022 l'isole de l'Occident tout en la rapprochant de la Chine."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment une puissance s'affirme-t-elle, domine-t-elle puis décline-t-elle ? Peut-on reconstruire sa puissance après l'éclatement d'un empire ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Puissance", "definition": "Pour Raymond Aron (Paix et guerre entre les nations, 1962), capacité d'une unité politique à imposer sa volonté aux autres. C'est une **relation** : on est puissant par rapport à d'autres." },
+          { "term": "Hard power", "definition": "Puissance de contrainte : force militaire, sanctions et pressions économiques." },
+          { "term": "Soft power", "definition": "Notion forgée par l'Américain **Joseph Nye** (1990) : capacité à attirer et à convaincre sans contraindre, grâce à la culture, aux valeurs, à la langue, au prestige des universités." },
+          { "term": "Smart power", "definition": "Combinaison réfléchie du hard power et du soft power." },
+          { "term": "Influence", "definition": "Capacité à orienter les choix des autres acteurs sans les y obliger. Une puissance moyenne peut avoir une grande influence (diplomatie, culture)." },
+          { "term": "Superpuissance", "definition": "État dont la puissance s'exerce dans tous les domaines et à l'échelle mondiale (États-Unis et URSS pendant la guerre froide). Hubert Védrine a parlé d'**hyperpuissance** pour les États-Unis après 1991." },
+          { "term": "Puissance émergente", "definition": "État dont le poids économique et diplomatique augmente rapidement (Chine, Inde, Brésil…)." },
+          { "term": "Déclin", "definition": "Perte relative de puissance par rapport aux autres acteurs. Un déclin est souvent relatif : un État peut s'enrichir tout en perdant son rang." },
+          { "term": "Multipolarité", "definition": "Organisation du monde autour de plusieurs pôles de puissance, et non d'un seul (unipolarité) ou de deux (bipolarité de la guerre froide)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La puissance à l'échelle internationale aujourd'hui",
+        "subtitle": "Introduction du thème"
+      },
+      {
+        "type": "texte",
+        "title": "Les fondements et les manifestations de la puissance",
+        "text": "La puissance se mesure d'abord dans le champ **militaire** : budget de défense, arme nucléaire, capacité de **projection** (envoyer des troupes loin de son territoire grâce à des porte-avions, des bases, des avions de transport). En 2024, selon le SIPRI, les dépenses militaires mondiales atteignent environ 2 700 milliards de dollars, dont 37 % pour les seuls États-Unis, loin devant la Chine et la Russie.\n\nElle est aussi **diplomatique** : être membre permanent du **Conseil de sécurité de l'ONU** (États-Unis, Chine, Russie, France, Royaume-Uni) avec un droit de veto, peser dans les organisations internationales, avoir un vaste réseau d'ambassades, être médiateur dans les conflits.\n\nElle est **économique et financière** : poids du PIB, grandes entreprises, contrôle de ressources stratégiques, place de la monnaie dans les échanges (le dollar), capacité à imposer des sanctions. Elle est enfin **culturelle** : diffusion de la langue, du cinéma, des universités, des modes de vie, ce que Joseph Nye appelle le **soft power**.\n\nLes puissances ne réunissent pas toutes ces atouts : la Chine est une puissance économique majeure dont le soft power reste limité ; la Russie est une puissance militaire et énergétique, mais son économie pèse peu ; l'Allemagne ou le Japon sont des puissances économiques sans arme nucléaire. Le monde actuel est de plus en plus **multipolaire**."
+      },
+      {
+        "type": "tableau",
+        "title": "Les champs de la puissance",
+        "columns": ["Champ", "Critères", "Exemples"],
+        "rows": [
+          ["Militaire", "Budget, armée, arme nucléaire, capacité de projection, bases à l'étranger", "États-Unis (environ 997 milliards de dollars en 2024), Russie et États-Unis : premiers arsenaux nucléaires"],
+          ["Diplomatique", "Siège permanent au Conseil de sécurité, alliances, réseau d'ambassades, médiation", "Les cinq membres permanents (P5) et leur droit de veto"],
+          ["Économique et financier", "PIB, entreprises, ressources, monnaie, sanctions", "Dollar, sanctions américaines et européennes contre la Russie"],
+          ["Culturel (soft power)", "Langue, cinéma, universités, sport, valeurs", "Hollywood, universités américaines, K-pop sud-coréenne"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'Empire ottoman, de l'essor au déclin",
+        "subtitle": "Partie 1 · vers 1300-1923"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères ottomans",
+        "items": [
+          { "date": "Vers 1300", "event": "Osman fonde en Anatolie une principauté turque, à l'origine de la dynastie ottomane." },
+          { "date": "29 mai 1453", "event": "**Mehmed II** prend **Constantinople** : fin de l'Empire byzantin ; la ville, appelée aussi Istanbul, devient la capitale ottomane." },
+          { "date": "1516-1517", "event": "**Selim Ier** conquiert la Syrie et l'Égypte des Mamelouks ; le sultan devient protecteur des villes saintes de La Mecque et Médine." },
+          { "date": "1520-1566", "event": "Règne de **Soliman le Magnifique** : apogée de l'Empire." },
+          { "date": "1526 et 1529", "event": "Victoire de Mohács en Hongrie, puis premier **siège de Vienne**, qui échoue." },
+          { "date": "1571", "event": "Défaite navale de **Lépante** face à une coalition chrétienne." },
+          { "date": "1683", "event": "Échec du second **siège de Vienne**." },
+          { "date": "1699", "event": "**Traité de Karlowitz** : l'Empire cède la Hongrie aux Habsburg ; premier grand recul territorial." },
+          { "date": "1774", "event": "Traité de Küçük Kaynarca après une défaite face à la Russie, qui annexe la Crimée en 1783." },
+          { "date": "1830", "event": "Indépendance de la **Grèce** ; la France débarque à Alger." },
+          { "date": "1839-1876", "event": "Les **Tanzimat** : réformes de modernisation de l'État ; Constitution de 1876, suspendue en 1878." },
+          { "date": "1853", "event": "Le tsar Nicolas Ier qualifie l'Empire d'« **homme malade** » ; guerre de Crimée (1853-1856)." },
+          { "date": "1881", "event": "Création de l'Administration de la **dette publique ottomane**, contrôlée par les créanciers européens." },
+          { "date": "1908", "event": "Révolution des **Jeunes-Turcs**." },
+          { "date": "1914-1918", "event": "Entrée en guerre aux côtés de l'Allemagne ; **génocide des Arméniens** (1915-1916) ; défaite." },
+          { "date": "1920", "event": "**Traité de Sèvres** : démembrement de l'Empire." },
+          { "date": "1922-1923", "event": "Abolition du sultanat (1922) ; **traité de Lausanne** et proclamation de la **République de Turquie** (1923)." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "L'essor : une puissance entre Europe, Asie et Afrique",
+        "text": "Né vers 1300 en Anatolie, l'État ottoman s'étend rapidement dans les Balkans puis s'empare de **Constantinople en 1453**. Au XVIe siècle, il domine un immense espace autour de la Méditerranée orientale : Balkans, Anatolie, Proche-Orient, Égypte, Afrique du Nord (sauf le Maroc), Hongrie.\n\nCette puissance repose sur une **armée** redoutable, avec le corps d'élite des **janissaires** et une artillerie moderne, et sur une **flotte** qui dispute la Méditerranée aux puissances chrétiennes. Le sultan contrôle de grandes **routes commerciales** entre l'Asie et l'Europe. L'État est centralisé, avec une administration efficace. L'Empire gère sa diversité religieuse : les chrétiens et les juifs, protégés mais soumis à un impôt particulier, sont organisés en communautés qui gardent leurs chefs religieux. Le sultan est aussi un chef religieux prestigieux : depuis 1517, il protège les villes saintes de l'islam.\n\nSous **Soliman le Magnifique** (1520-1566), l'Empire atteint son apogée : conquête de la Hongrie, siège de Vienne (1529), alliance avec le roi de France **François Ier** contre Charles Quint. C'est une puissance européenne autant qu'asiatique, qui fait jeu égal avec les Habsburg."
+      },
+      {
+        "type": "texte",
+        "title": "Le déclin : un recul long et relatif",
+        "text": "À partir de l'échec du second siège de Vienne (**1683**) et du traité de **Karlowitz (1699)**, l'Empire recule face aux Habsburg puis à la **Russie**, qui atteint la mer Noire et annexe la Crimée (1783). Au XIXe siècle, les **nationalismes** des peuples des Balkans, soutenus par les puissances européennes, arrachent leur indépendance : Grèce (1830), puis Serbie, Monténégro et Roumanie (reconnues en 1878), Bulgarie (1908). En Afrique du Nord, la France prend l'Algérie (1830) et la Tunisie (1881), le Royaume-Uni occupe l'Égypte (1882).\n\nLe retard économique et militaire face à l'Europe industrielle s'accentue. Les sultans lancent les **Tanzimat** (1839-1876) : armée modernisée, égalité des sujets quelle que soit leur religion, Constitution en 1876. Mais l'Empire s'endette auprès des Européens et fait faillite (1875) : à partir de 1881, ses créanciers contrôlent une partie de ses revenus. Les puissances européennes parlent de l'« **homme malade de l'Europe** » et se disputent ses dépouilles : c'est la « **question d'Orient** ».\n\nAllié de l'Allemagne pendant la Première Guerre mondiale, l'Empire, dirigé par les Jeunes-Turcs, commet le **génocide des Arméniens** (1915-1916). Vaincu, il est démembré par le traité de Sèvres (1920). La résistance menée par **Mustafa Kemal** aboutit à l'abolition du sultanat (1922) et à la **République de Turquie** (1923). Les historiens nuancent aujourd'hui l'idée d'un déclin continu : l'Empire a su se réformer et a duré plus de six siècles."
+      },
+      {
+        "type": "etapes",
+        "title": "Les causes du déclin ottoman",
+        "steps": [
+          "Défaites militaires face aux Habsburg et à la Russie (1683, 1699, 1774).",
+          "Retard économique et technique face à l'Europe industrielle ; routes commerciales déplacées vers l'Atlantique.",
+          "Endettement, faillite (1875) et contrôle des finances par les créanciers européens (1881).",
+          "Montée des nationalismes dans les Balkans, soutenus par les grandes puissances.",
+          "Expansion coloniale européenne en Afrique du Nord et au Proche-Orient.",
+          "Défaite dans la Première Guerre mondiale : démembrement de l'Empire (1920-1923)."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une puissance qui se reconstruit après l'éclatement d'un empire : la Russie depuis 1991",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères russes",
+        "items": [
+          { "date": "Décembre 1991", "event": "Création de la **CEI** (8 décembre), démission de Gorbatchev (25 décembre) : l'**URSS disparaît**, quinze États indépendants naissent. La Russie hérite du siège permanent au Conseil de sécurité." },
+          { "date": "1991-1999", "event": "Présidence de **Boris Eltsine** : thérapie de choc libérale, appauvrissement, crise politique de 1993, première guerre de Tchétchénie (1994-1996), crise financière d'août 1998." },
+          { "date": "31 décembre 1999", "event": "Eltsine démissionne : **Vladimir Poutine** devient président par intérim, puis est élu en mars 2000." },
+          { "date": "1999-2009", "event": "Seconde guerre de Tchétchénie." },
+          { "date": "2007", "event": "Discours de Poutine à la conférence de Munich contre le monde « unipolaire » dominé par les États-Unis." },
+          { "date": "Août 2008", "event": "**Guerre contre la Géorgie** ; la Russie reconnaît l'Abkhazie et l'Ossétie du Sud." },
+          { "date": "Mars 2014", "event": "**Annexion de la Crimée** ; guerre dans le Donbass ; la Russie est exclue du G8 ; premières sanctions occidentales." },
+          { "date": "2015", "event": "Intervention militaire en **Syrie** pour soutenir Bachar al-Assad (à partir du 30 septembre) ; lancement de l'Union économique eurasiatique (1er janvier)." },
+          { "date": "24 février 2022", "event": "**Invasion de l'Ukraine** : sanctions massives, rupture avec l'Union européenne, rapprochement avec la Chine." },
+          { "date": "2023-2024", "event": "La Finlande (2023) puis la Suède (2024) entrent dans l'**OTAN** ; Poutine est réélu en mars 2024." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "De l'effondrement à la reconstruction",
+        "text": "En décembre 1991, l'**URSS éclate**. La Russie, État-continent de plus de 17 millions de km², hérite du siège permanent au Conseil de sécurité, de l'arsenal nucléaire soviétique et de l'essentiel de l'industrie. Mais les années 1990 sont celles d'un **effondrement** : chute de la production, pauvreté, privatisations qui enrichissent une poignée d'« oligarques », crise financière de 1998, armée humiliée en Tchétchénie. L'**OTAN** s'élargit à l'Est (Pologne, Hongrie et République tchèque en 1999, pays baltes en 2004), ce que Moscou vit comme une menace.\n\nÀ partir de 2000, **Vladimir Poutine** restaure l'autorité de l'État par un régime de plus en plus **autoritaire** (médias contrôlés, opposants emprisonnés ou tués, élections sans véritable concurrence). La hausse des prix du pétrole et du gaz finance le redressement de l'économie et la **modernisation de l'armée**. La Russie utilise l'**énergie** comme arme diplomatique, par exemple lors des coupures de gaz à l'Ukraine (2006, 2009).\n\nLa Russie veut retrouver son rang de grande puissance et dominer son « étranger proche » (les anciennes républiques soviétiques) : guerre en Géorgie (2008), annexion de la Crimée (2014), soutien aux séparatistes du Donbass. Elle se projette au-delà : intervention en **Syrie** (2015), présence en Afrique par l'intermédiaire de la société militaire privée **Wagner** (Centrafrique, Mali), alliance avec la Chine et rôle dans les **BRICS**. Elle se présente comme le champion d'un **monde multipolaire** opposé à l'Occident."
+      },
+      {
+        "type": "texte",
+        "title": "Une puissance incomplète et fragilisée par la guerre",
+        "text": "La puissance russe reste **déséquilibrée**. Son économie pèse peu par rapport à son territoire (un PIB du même ordre que celui de l'Italie, plus de dix fois inférieur à celui des États-Unis) et dépend fortement des **hydrocarbures** ; sa population vieillit et diminue. Son **soft power** est faible : ses médias internationaux (RT, Sputnik) sont interdits dans l'UE depuis 2022, et ses moyens d'influence reposent surtout sur la désinformation. L'historien Georges Sokoloff a qualifié la Russie de « puissance pauvre » (titre de son livre de 1993).\n\nL'**invasion de l'Ukraine** le 24 février 2022 devait être rapide ; elle se transforme en guerre longue et coûteuse. Elle provoque des **sanctions** occidentales massives, la rupture des liens gaziers avec l'Europe et pousse la Finlande et la Suède à rejoindre l'OTAN. La Russie réoriente ses échanges vers la **Chine**, l'Inde et les pays du « Sud global », mais devient dépendante de la Chine. Elle montre ainsi les limites d'une puissance fondée surtout sur la force militaire."
+      },
+      {
+        "type": "tableau",
+        "title": "La puissance russe : atouts et faiblesses",
+        "columns": ["Atouts", "Faiblesses"],
+        "rows": [
+          ["Plus grand État du monde, immenses ressources (gaz, pétrole, blé, métaux)", "Économie dépendante des hydrocarbures, peu diversifiée"],
+          ["Plus grand arsenal nucléaire du monde, armée capable de projection", "Armée en difficulté en Ukraine, lourdes pertes"],
+          ["Membre permanent du Conseil de sécurité (droit de veto)", "Isolement vis-à-vis des pays occidentaux, sanctions"],
+          ["Alliances : Chine, Iran, Biélorussie ; rôle dans les BRICS", "Dépendance croissante envers la Chine"],
+          ["Influence dans l'« étranger proche » et en Afrique", "Soft power faible, population en déclin et vieillissante"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Essor et déclin des puissances : l'Empire ottoman et la Russie »",
+        "parts": [
+          { "title": "I. Les ressorts de l'essor d'une puissance", "points": ["A. Une puissance militaire conquérante (Constantinople, 1453 ; Soliman)", "B. Le contrôle d'espaces et de ressources stratégiques (routes commerciales, hydrocarbures russes)", "C. Un pouvoir central fort (sultan ; Poutine depuis 2000)"] },
+          { "title": "II. Les facteurs du déclin", "points": ["A. Défaites militaires et pertes territoriales (Karlowitz, 1699 ; éclatement de l'URSS, 1991)", "B. Retard économique et dépendance financière (dette ottomane ; Russie des années 1990)", "C. Le rôle des nationalismes et des autres puissances (question d'Orient ; élargissement de l'OTAN)"] },
+          { "title": "III. Se réformer ou se reconstruire : un retour à la puissance ?", "points": ["A. Les Tanzimat, une modernisation inachevée", "B. La Russie de Poutine : retour du hard power", "C. Des puissances incomplètes : effondrement ottoman en 1922, Russie isolée depuis 2022"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Évaluer la puissance d'un État",
+        "steps": [
+          "Je passe en revue les **cinq champs** : militaire, diplomatique, économique, financier, culturel.",
+          "Pour chacun, je donne un **indicateur précis** (budget, siège à l'ONU, PIB, monnaie, médias, universités).",
+          "Je distingue ce qui relève du **hard power** et du **soft power**.",
+          "Je replace cette puissance dans le **temps** (essor, apogée, déclin, reconstruction) et par rapport aux **autres puissances**.",
+          "Je conclus sur le type de puissance : globale, régionale, incomplète, émergente."
+        ],
+        "example": "La Russie : militaire (plus grand arsenal nucléaire, interventions en Géorgie, en Syrie, en Ukraine), diplomatique (membre permanent du Conseil de sécurité, BRICS), économique (exportations de gaz et de pétrole, mais économie peu diversifiée), culturel (soft power faible, désinformation). Conclusion : une puissance qui s'est reconstruite par le hard power depuis 2000, mais qui reste incomplète et s'isole depuis 2022."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Puissance ne veut pas dire seulement force militaire : pense aux champs économique, diplomatique et culturel.",
+          "Le **déclin** est souvent **relatif** : l'Empire ottoman se modernise au XIXe siècle, mais moins vite que les puissances européennes.",
+          "Constantinople est prise en **1453** par Mehmed II, pas par Soliman (1520-1566).",
+          "La Russie n'est pas l'URSS : elle n'en est qu'un des quinze États héritiers, mais elle en a repris le siège à l'ONU et l'arsenal nucléaire.",
+          "Le soft power n'est pas un « pouvoir doux » au sens de faible : c'est une capacité d'**attraction** qui peut être très efficace."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Ottomans : 1453 (prise), 1529 et 1683 (Vienne), 1699 (premier recul), 1922-1923 (fin).",
+          "Russie : 1991 (effondrement), 2000 (Poutine), 2008 (Géorgie), 2014 (Crimée), 2022 (Ukraine).",
+          "Hard power = la carotte et le bâton ; soft power = donner envie."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Définis hard power et soft power, avec un exemple pour chacun.", "answer": "Le hard power est la puissance de contrainte, par la force militaire ou la pression économique : par exemple l'annexion de la Crimée par la Russie en 2014, ou les sanctions économiques contre un État. Le soft power, notion de Joseph Nye (1990), est la capacité à attirer et à convaincre sans contraindre : par exemple l'attraction exercée par le cinéma d'Hollywood ou les universités américaines." },
+          { "question": "Sur quoi repose la puissance de l'Empire ottoman à son apogée ?", "answer": "Sur une armée redoutable (janissaires, artillerie) et une flotte en Méditerranée ; sur un immense territoire entre Europe, Asie et Afrique, au carrefour de routes commerciales ; sur un État centralisé autour du sultan ; sur le prestige religieux du sultan, protecteur des villes saintes de l'islam depuis 1517 ; et sur une gestion de la diversité religieuse qui assure la stabilité. Sous Soliman le Magnifique (1520-1566), il fait jeu égal avec les Habsburg et assiège Vienne en 1529." },
+          { "question": "Pourquoi qualifie-t-on l'Empire ottoman d'« homme malade de l'Europe » au XIXe siècle ?", "answer": "L'expression, attribuée au tsar Nicolas Ier en 1853, souligne la faiblesse de l'Empire : défaites militaires face à la Russie, pertes territoriales dans les Balkans (indépendance grecque en 1830) et en Afrique du Nord, retard économique, endettement auprès des Européens jusqu'à la faillite de 1875. Les puissances européennes se disputent son héritage : c'est la question d'Orient. Mais l'Empire tente de se réformer (Tanzimat) et survit jusqu'en 1922." },
+          { "question": "Montre que la Russie se reconstruit comme puissance depuis 2000, mais qu'il s'agit d'une puissance incomplète.", "answer": "Reconstruction : après l'effondrement des années 1990, Vladimir Poutine restaure l'autorité de l'État, profite de la hausse des prix des hydrocarbures et modernise l'armée ; la Russie s'impose dans son étranger proche (Géorgie 2008, Crimée 2014), intervient en Syrie (2015) et en Afrique, et se pose en championne d'un monde multipolaire avec la Chine et les BRICS. Puissance incomplète : économie dépendante des hydrocarbures, soft power faible, démographie en déclin ; la guerre en Ukraine depuis 2022 entraîne sanctions, isolement vis-à-vis de l'Occident, élargissement de l'OTAN et dépendance envers la Chine." },
+          { "question": "Question problématisée : peut-on comparer le déclin de l'Empire ottoman et l'effondrement de l'URSS ?", "answer": "Points communs : deux empires multinationaux qui perdent des territoires sous l'effet des nationalismes ; un retard économique face à leurs rivaux ; un poids de la dette ou de la crise économique ; une fin brutale (1922 et 1991). Différences : le déclin ottoman est lent (de 1699 à 1922) et s'achève par une défaite militaire ; l'URSS s'effondre en quelques années, sans guerre, de l'intérieur. Surtout, la Russie, héritière principale de l'URSS, garde l'arme nucléaire et le siège au Conseil de sécurité, ce qui lui permet de se reconstruire comme puissance, alors que la Turquie de 1923 renonce à l'empire pour bâtir un État-nation." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui a forgé la notion de soft power ?", "choix": ["Raymond Aron", "Hubert Védrine", "Joseph Nye", "Henry Kissinger"], "reponse": 2, "explication": "L'Américain Joseph Nye l'utilise en 1990 ; Hubert Védrine a parlé d'« hyperpuissance » américaine." },
+    { "question": "En quelle année les Ottomans prennent-ils Constantinople ?", "choix": ["1299", "1453", "1529", "1683"], "reponse": 1, "explication": "Mehmed II prend la ville le 29 mai 1453 ; 1529 et 1683 sont les deux sièges de Vienne." },
+    { "question": "Quel traité marque le premier grand recul territorial ottoman ?", "choix": ["Le traité de Karlowitz (1699)", "Le traité de Sèvres (1920)", "Le traité de Lausanne (1923)", "Le congrès de Berlin (1878)"], "reponse": 0, "explication": "En 1699, l'Empire cède la Hongrie aux Habsburg, après l'échec devant Vienne en 1683." },
+    { "question": "Comment s'appellent les réformes de modernisation de l'Empire ottoman au XIXe siècle ?", "choix": ["La Perestroïka", "Le Kulturkampf", "La Reconquista", "Les Tanzimat"], "reponse": 3, "explication": "Les Tanzimat (1839-1876) modernisent l'armée et l'administration et proclament l'égalité des sujets." },
+    { "question": "Quel héritage de l'URSS permet à la Russie de rester une grande puissance diplomatique ?", "choix": ["Son siège de membre permanent au Conseil de sécurité de l'ONU", "Son appartenance à l'Union européenne", "Son siège au G8 depuis 2014", "Sa monnaie de réserve internationale"], "reponse": 0, "explication": "La Russie a repris en 1991 le siège de l'URSS, avec le droit de veto ; elle a été exclue du G8 en 2014." },
+    { "question": "Quel événement de 2014 marque l'affirmation brutale de la puissance russe ?", "choix": ["La guerre en Géorgie", "L'intervention en Syrie", "L'annexion de la Crimée", "L'invasion de toute l'Ukraine"], "reponse": 2, "explication": "La Crimée est annexée en mars 2014 ; la Géorgie date de 2008, la Syrie de 2015 et l'invasion de l'Ukraine de 2022." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "SIPRI, Trends in World Military Expenditure, 2024 (avril 2025)", "url": "https://sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf" },
+    { "titre": "Empire ottoman (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Empire_ottoman" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

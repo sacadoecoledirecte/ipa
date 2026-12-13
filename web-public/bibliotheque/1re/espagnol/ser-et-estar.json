@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "id": "espagnol/ser-et-estar",
+  "titre": "Ser et estar",
+  "theme": "Grammaire",
+  "resume": "Les deux verbes « être » : emplois de ser (identité, caractéristique, origine, heure, événement, passif) et de estar (lieu, état, résultat, action en cours), adjectifs qui changent de sens, conjugaisons et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["ser", "estar", "ser et estar", "être", "voix passive", "estar + gérondif", "adjectifs", "conjugaison"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Ser** dit ce qu'est une personne ou une chose : **identité, nature, caractéristique**, origine, profession, matière, possession, heure et date, lieu d'un **événement**, et il forme le **passif**.",
+        "**Estar** dit **où** se trouve quelqu'un ou quelque chose et **dans quel état** il est (souvent passager ou résultat d'un changement). Il forme aussi **estar + gérondif** (action en cours).",
+        "Quelques adjectifs **changent de sens** : ser listo (intelligent) / estar listo (prêt), ser rico (riche) / estar rico (délicieux)…",
+        "Devant un **nom**, un **pronom** ou un **infinitif**, c'est toujours **ser** : Es un problema. Soy yo. Lo importante es participar."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les emplois de SER", "text": "On emploie **ser** pour :\nl'identité et la définition : **Es** mi hermano. **Es** un cuadro de Goya.\nla caractéristique, la nature : Lima **es** grande. Ana **es** simpática.\nla nationalité, l'origine : **Somos** peruanos. **Soy de** Lyon.\nla profession : **Es** médica.\nla matière et la possession : La mesa **es de** madera. El libro **es de** Pablo.\nl'heure, la date, le moment : **Son** las tres. Hoy **es** lunes. **Es** tarde.\nle lieu où se déroule un événement : La fiesta **es** en mi casa.\nles jugements impersonnels : **Es** importante que vengas.\nle passif : El cuadro **fue pintado** por Picasso.", "example": "Frida Kahlo era mexicana, era pintora y su casa, la Casa Azul, es hoy un museo." },
+      { "type": "propriete", "label": "Règle", "title": "Les emplois de ESTAR", "text": "On emploie **estar** pour :\nla localisation d'une personne ou d'une chose : Cuzco **está** en Perú. **Estoy** en clase.\nl'état, souvent passager : **Estoy** cansado. El café **está** frío.\nle résultat d'une action : La puerta **está** abierta. La tienda **está** cerrada.\nl'action en cours (estar + gérondif) : **Estamos** estudiando.\nle temps qui passe ou la saison, avec a / en : **Estamos a** 5 de mayo. **Estamos en** invierno.\nles expressions avec de : **estar de** vacaciones, de pie, de moda, de buen humor.\nles expressions de prix variable : ¿A cuánto **está** el kilo?", "example": "Estoy en Madrid desde ayer; estoy muy contenta porque mi amiga está aquí también." },
+      { "type": "tableau", "title": "Conjugaisons à connaître", "columns": ["Temps", "SER", "ESTAR"], "rows": [
+        ["Présent", "soy, eres, es, somos, sois, son", "estoy, estás, está, estamos, estáis, están"],
+        ["Passé simple", "fui, fuiste, fue, fuimos, fuisteis, fueron", "estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron"],
+        ["Imparfait", "era, eras, era, éramos, erais, eran", "estaba, estabas, estaba, estábamos, estabais, estaban"],
+        ["Subjonctif présent", "sea, seas, sea, seamos, seáis, sean", "esté, estés, esté, estemos, estéis, estén"],
+        ["Subjonctif imparfait", "fuera, fueras, fuera, fuéramos, fuerais, fueran", "estuviera, estuvieras, estuviera, estuviéramos, estuvierais, estuvieran"]
+      ] },
+      { "type": "tableau", "title": "Adjectifs qui changent de sens", "columns": ["Adjectif", "Avec SER", "Avec ESTAR"], "rows": [
+        ["listo", "être intelligent, malin", "être prêt"],
+        ["malo", "être méchant, mauvais", "être malade (ou mauvais au goût)"],
+        ["rico", "être riche", "être délicieux"],
+        ["aburrido", "être ennuyeux", "s'ennuyer"],
+        ["verde", "être vert (couleur)", "ne pas être mûr, pas encore prêt"],
+        ["orgulloso", "être orgueilleux", "être fier (de)"],
+        ["atento", "être prévenant, aimable", "être attentif"],
+        ["vivo", "être vif, éveillé", "être vivant"]
+      ] },
+      { "type": "methode", "title": "Choisir entre ser et estar", "steps": [
+        "Ce qui suit est un nom, un pronom ou un infinitif ? Alors **ser**.",
+        "Il s'agit de situer une personne ou un objet dans l'espace ? Alors **estar** (mais **ser** pour un événement : la fiesta es en…).",
+        "C'est une heure, une date, une origine, une matière, une profession ? Alors **ser**.",
+        "C'est un état ou le résultat d'un changement (cansado, roto, abierto, muerto) ? Alors **estar**.",
+        "C'est une caractéristique qui définit la personne ou la chose ? Alors **ser**.",
+        "Il y a un gérondif après ? Alors **estar**. Un participe avec por (agent) ? Alors **ser** (passif)."
+      ], "example": "« Le musée est à Madrid ; il est très grand et aujourd'hui il est fermé. » → El museo está en Madrid (lieu) ; es muy grande (caractéristique) y hoy está cerrado (résultat, état du jour)." },
+      { "type": "attention", "title": "", "items": [
+        "**Estar muerto** : on emploie **estar** même si la mort est définitive (c'est le résultat d'un changement).",
+        "**Es camarero** (c'est son métier) mais **está de camarero** (il travaille comme serveur en ce moment).",
+        "Le lieu d'un **événement** prend **ser** : El concierto **es** en el estadio. Le lieu d'une **personne ou d'un objet** prend **estar** : Los músicos **están** en el estadio.",
+        "Ne dites jamais « estar + nom » pour identifier : **Es un buen profesor** (et non está un buen profesor).",
+        "**Estar bien / mal** : on emploie des adverbes avec estar (Estoy bien), pas avec ser."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "**Estar** ressemble à « **st**ation » et « **st**able dans un lieu » : il répond à **¿dónde?** et **¿cómo está?**",
+        "Pour l'heure et la date, pensez au tableau : **Son** las diez, **es** lunes ; mais **estamos a** lunes / **estamos en** diciembre."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec ser ou estar au présent : « Machu Picchu … en Perú y … una ciudad inca. »", "answer": "**está** (localisation) et **es** (identité, devant un nom)." },
+        { "question": "Complétez : « La sopa … muy rica, ¿quién la ha hecho? »", "answer": "**está** : estar rico = être délicieux (avec ser, rico voudrait dire riche)." },
+        { "question": "Complétez : « La reunión … en el salón de actos y los alumnos ya … allí. »", "answer": "**es** (lieu d'un événement) et **están** (lieu de personnes)." },
+        { "question": "Traduisez : « Je suis prêt, mais mon frère n'est pas encore habillé. »", "answer": "**Estoy listo, pero mi hermano todavía no está vestido.** (estar listo = être prêt ; estar vestido = résultat d'une action.)" },
+        { "question": "Traduisez : « Ce tableau a été peint par Goya et il est au musée du Prado. »", "answer": "**Este cuadro fue pintado por Goya y está en el Museo del Prado.** (passif avec ser ; localisation avec estar.)" },
+        { "question": "Corrigez les erreurs : « Mi madre está profesora y es en Sevilla esta semana. »", "answer": "**Mi madre es profesora y está en Sevilla esta semana.** La profession prend ser, la localisation d'une personne prend estar." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Hoy … martes. »", "choix": ["está", "es", "estamos", "son"], "reponse": 1, "explication": "Pour la date avec le nom du jour, on emploie ser : hoy es martes (mais estamos a martes)." },
+    { "question": "Complétez : « Las llaves … en la mesa. »", "choix": ["están", "son", "es", "está"], "reponse": 0, "explication": "Localisation d'objets : estar, accordé avec las llaves (pluriel)." },
+    { "question": "Que signifie « Mi abuelo está malo » ?", "choix": ["Mon grand-père est méchant", "Mon grand-père est pauvre", "Mon grand-père est malade", "Mon grand-père est mauvais en cuisine"], "reponse": 2, "explication": "Estar malo = être malade ; ser malo = être méchant." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Está un problema grave.", "Es muerto desde 1975.", "Son en la playa.", "Es importante participar."], "reponse": 3, "explication": "Devant un infinitif ou dans un jugement impersonnel, on emploie ser. Les autres phrases demandent es un problema, está muerto, están en la playa." },
+    { "question": "Complétez : « El concierto … en el parque. »", "choix": ["es", "está", "estará", "estuvo"], "reponse": 0, "explication": "Le lieu d'un événement s'exprime avec ser." },
+    { "question": "Complétez : « Ahora mismo … trabajando. »", "choix": ["soy", "fui", "estoy", "era"], "reponse": 2, "explication": "Action en cours : estar + gérondif." },
+    { "question": "Quelle est la 3e personne du singulier de estar au passé simple ?", "choix": ["estó", "estuvo", "estaba", "estuve"], "reponse": 1, "explication": "Estar est irrégulier au passé simple : estuve, estuviste, estuvo…" }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

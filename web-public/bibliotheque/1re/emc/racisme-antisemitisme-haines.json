@@ -1,0 +1,183 @@
+{
+  "format": 1,
+  "id": "emc/racisme-antisemitisme-haines",
+  "titre": "Racisme, antisémitisme, antitsiganisme, xénophobie, haine anti-LGBT : ce que punit la loi",
+  "theme": "Valeurs et principes de la République à l'épreuve de la cohésion sociale",
+  "resume": "Définir les différentes formes de haine, comprendre pourquoi elles menacent la cohésion d'une société démocratique et connaître les lois qui les punissent : loi de 1881, loi Pleven (1972), loi Gayssot (1990), loi du 30 décembre 2004.",
+  "dureeMin": 35,
+  "motsCles": ["racisme", "antisémitisme", "antitsiganisme", "xénophobie", "homophobie", "haine anti-LGBT", "loi Pleven", "loi Gayssot", "loi de 1881", "liberté d'expression", "négationnisme", "haine en ligne"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le **racisme**, l'**antisémitisme**, l'**antitsiganisme**, la **xénophobie** et la **haine anti-LGBT** consistent à rejeter, mépriser ou attaquer des personnes en raison de leur origine, de leur religion, de leur mode de vie ou de leur orientation sexuelle et identité de genre.",
+          "Ils **portent atteinte à la cohésion** d'une société démocratique : ils nient l'égale dignité des personnes proclamée par la DDHC (« Les hommes naissent et demeurent libres et égaux en droits »).",
+          "La **liberté d'expression** est garantie (DDHC, art. 11), mais chacun doit « répondre de l'abus de cette liberté dans les cas déterminés par la loi » : le racisme n'est pas une opinion, c'est un **délit**.",
+          "Trois lois sont à connaître : la **loi Pleven du 1er juillet 1972** (provocation à la haine raciale), la **loi Gayssot du 13 juillet 1990** (négationnisme), la **loi du 30 décembre 2004** (haine en raison du sexe, de l'orientation sexuelle ou du handicap).",
+          "Les peines sont **aggravées** quand une infraction (violence, menace, dégradation) est commise pour un motif raciste, antisémite, sexiste ou anti-LGBT."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Pourquoi et comment une société démocratique, attachée à la liberté d'expression, punit-elle les propos et les actes de haine ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Définir les formes de haine",
+        "items": [
+          { "term": "Racisme", "definition": "Idéologie qui divise l'humanité en prétendues « races » hiérarchisées et justifie le mépris ou la domination de certains groupes. La notion de race humaine n'a aucun fondement scientifique." },
+          { "term": "Antisémitisme", "definition": "Hostilité, préjugés et haine envers les Juifs en tant que tels. Ancien (antijudaïsme religieux), il prend une forme politique et prétendument raciale au XIXe siècle et aboutit au génocide des Juifs pendant la Seconde Guerre mondiale." },
+          { "term": "Antitsiganisme", "definition": "Hostilité et discriminations envers les Roms, les Tsiganes et les Gens du voyage, souvent fondées sur le rejet de leur mode de vie." },
+          { "term": "Xénophobie", "definition": "Peur ou rejet des étrangers, de ce qui vient d'ailleurs." },
+          { "term": "Haine anti-LGBT", "definition": "Hostilité envers les personnes lesbiennes, gays, bisexuelles et transgenres : homophobie, lesbophobie, biphobie, transphobie." },
+          { "term": "Négationnisme", "definition": "Fait de nier ou de minimiser des crimes contre l'humanité dont l'existence est établie, en particulier le génocide des Juifs (Shoah)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Ce que dit la loi",
+        "subtitle": "Les limites de la liberté d'expression"
+      },
+      {
+        "type": "extrait",
+        "title": "Liberté d'expression et ses limites",
+        "author": "DDHC (1789) et loi du 29 juillet 1881 sur la liberté de la presse (version en vigueur)",
+        "lines": [
+          "DDHC, article 11 : « La libre communication des pensées et des opinions est un des droits les plus précieux de l'homme : tout citoyen peut donc parler, écrire, imprimer librement, sauf à répondre de l'abus de cette liberté dans les cas déterminés par la loi. »"
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Loi du 29 juillet 1881, article 24 (alinéa issu de la loi Pleven)",
+        "text": "« Ceux qui, par l'un des moyens énoncés à l'article 23, auront provoqué à la discrimination, à la haine ou à la violence à l'égard d'une personne ou d'un groupe de personnes à raison de leur origine ou de leur appartenance ou de leur non-appartenance à une ethnie, une nation, une race ou une religion déterminée, seront punis d'un an d'emprisonnement et de 45 000 euros d'amende ou de l'une de ces deux peines seulement. »",
+        "example": "L'article 23 vise les moyens de diffusion publics : discours, écrits, images, publications en ligne. L'alinéa suivant punit des mêmes peines la provocation à la haine ou à la violence en raison du sexe, de l'orientation sexuelle ou identité de genre ou du handicap."
+      },
+      {
+        "type": "tableau",
+        "title": "Les grandes lois contre la haine",
+        "columns": ["Loi", "Contenu", "Objectif"],
+        "rows": [
+          ["Loi du 29 juillet 1881", "Liberté de la presse ; prévoit des délits de presse (diffamation, injure, provocation)", "Garantir la liberté d'expression tout en sanctionnant ses abus"],
+          ["Loi Pleven (1er juillet 1972)", "Crée les délits de provocation à la discrimination, à la haine ou à la violence raciale, et d'injure et de diffamation racistes ; permet aux associations antiracistes d'agir en justice", "Faire du racisme un délit et non une opinion"],
+          ["Loi Gayssot (13 juillet 1990)", "Punit la contestation des crimes contre l'humanité jugés à Nuremberg (article 24 bis de la loi de 1881)", "Lutter contre le négationnisme et l'antisémitisme"],
+          ["Loi du 30 décembre 2004", "Crée la Haute Autorité de lutte contre les discriminations (remplacée en 2011 par le Défenseur des droits) ; punit la provocation à la haine ou à la violence en raison du sexe, de l'orientation sexuelle ou du handicap", "Étendre la protection à d'autres victimes de haine"],
+          ["Code pénal (articles 132-76 et 132-77)", "Circonstances aggravantes quand une infraction est commise pour un motif raciste, religieux, sexiste ou anti-LGBT", "Punir plus sévèrement les crimes et délits de haine"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des atteintes à la cohésion de la société",
+        "subtitle": "Constats et réponses"
+      },
+      {
+        "type": "texte",
+        "title": "Une menace toujours présente",
+        "text": "Les préjugés racistes et antisémites ont des racines anciennes : esclavage et colonisation, antijudaïsme chrétien, théories pseudo-scientifiques des « races » au XIXe siècle, affaire Dreyfus, génocide des Juifs et des Tsiganes pendant la Seconde Guerre mondiale. En France, des nomades ont été internés dans des camps de 1940 à 1946 ; l'État a reconnu sa responsabilité en 2016.\n\nCes haines prennent aujourd'hui des formes variées : propos et insultes, harcèlement, dégradations de lieux de culte ou de cimetières, discriminations, violences et meurtres. En 2006, Ilan Halimi, jeune homme juif, est enlevé et torturé à mort ; en janvier 2015, un terroriste tue quatre personnes dans l'épicerie Hyper Cacher de la porte de Vincennes, à Paris. Les actes antisémites recensés par le ministère de l'Intérieur ont fortement augmenté après l'attaque terroriste du Hamas contre Israël le 7 octobre 2023.\n\nLes réseaux sociaux amplifient les **discours de haine** : anonymat apparent, rapidité de diffusion, effets de groupe. La plateforme **Pharos** permet de signaler les contenus illicites en ligne, et le **règlement européen sur les services numériques** oblige les grandes plateformes à les retirer rapidement.\n\nL'État coordonne la lutte par la **Dilcrah** (délégation interministérielle à la lutte contre le racisme, l'antisémitisme et la haine anti-LGBT) ; la **CNCDH** publie chaque année un rapport sur le racisme ; les associations (Licra, SOS Racisme, MRAP, SOS Homophobie...) accompagnent les victimes et peuvent se porter partie civile."
+      },
+      {
+        "type": "chronologie",
+        "title": "Quelques repères sur les droits des personnes LGBT et des Gens du voyage",
+        "items": [
+          { "date": "1982", "event": "Suppression de la dernière disposition pénale discriminant les homosexuels." },
+          { "date": "1999", "event": "Création du pacte civil de solidarité (Pacs), ouvert à tous les couples." },
+          { "date": "2004", "event": "La provocation à la haine en raison de l'orientation sexuelle devient un délit." },
+          { "date": "2013", "event": "Loi ouvrant le mariage aux couples de même sexe." },
+          { "date": "2017", "event": "Suppression des titres de circulation imposés aux Gens du voyage ; généralisation des circonstances aggravantes pour motif raciste ou anti-LGBT." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Réfléchir à partir d'une situation",
+        "statement": "Situation : dans un groupe de discussion de classe, un élève publie des « blagues » insultantes sur l'origine d'un camarade ; d'autres partagent et ajoutent des émojis moqueurs. Quelles règles s'appliquent ? Quelles valeurs sont en jeu ?",
+        "solution": "Analyse : il s'agit d'injures à caractère raciste, diffusées à plusieurs personnes ; répétées, elles peuvent constituer du cyberharcèlement. La liberté d'expression ne couvre pas ces propos : la loi de 1881 (depuis la loi Pleven de 1972) punit l'injure raciste, et le harcèlement scolaire est un délit depuis 2022. Ceux qui partagent participent à la diffusion. Réponses possibles : soutenir la victime, signaler au CPE ou au chef d'établissement, conserver des captures d'écran, contacter le 3018 (numéro national contre le cyberharcèlement), porter plainte. Valeurs en jeu : dignité de la personne, égalité, fraternité, respect d'autrui."
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**Liberté d'expression ou interdiction** : où placer la limite entre l'humour, la critique d'une religion (autorisée en France, le blasphème n'étant pas un délit) et l'appel à la haine contre des personnes (interdit) ?",
+          "**Lois mémorielles** : est-ce au législateur de dire l'histoire ? La loi Gayssot est critiquée par certains historiens mais défendue comme une arme contre l'antisémitisme.",
+          "**Réseaux sociaux** : qui doit retirer les contenus haineux, les plateformes, l'État ou le juge ? Faut-il interdire l'anonymat en ligne ?"
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Critiquer une **religion** n'est pas la même chose qu'appeler à la haine contre les **personnes** qui la pratiquent : la première est permise, la seconde est punie.",
+          "La loi Gayssot vise la contestation des **crimes contre l'humanité** (notamment la Shoah), pas les débats historiques en général.",
+          "Ne confonds pas **xénophobie** (rejet des étrangers) et **racisme** (hiérarchie entre prétendues races) : les deux sont souvent liés mais distincts."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Pourquoi le racisme est-il un délit et non une simple opinion ?",
+            "answer": "La liberté d'expression est garantie par l'article 11 de la DDHC, mais chacun doit répondre de ses abus dans les cas prévus par la loi. Depuis la loi Pleven de 1972, la provocation à la haine, à la discrimination ou à la violence raciale, l'injure et la diffamation racistes sont punies, car elles nient l'égale dignité des personnes et menacent la cohésion de la société."
+          },
+          {
+            "question": "Présentez les objectifs des lois Pleven, Gayssot et du 30 décembre 2004.",
+            "answer": "La loi Pleven (1972) fait du racisme un délit et permet aux associations antiracistes d'agir en justice. La loi Gayssot (1990) punit la contestation des crimes contre l'humanité, pour lutter contre le négationnisme et l'antisémitisme. La loi de 2004 crée la HALDE et étend la protection pénale à la haine en raison du sexe, de l'orientation sexuelle ou du handicap."
+          },
+          {
+            "question": "En quoi les réseaux sociaux posent-ils de nouveaux défis à la lutte contre la haine ?",
+            "answer": "Ils diffusent très vite et très largement des propos haineux, parfois sous pseudonyme, et favorisent les effets de groupe (harcèlement collectif). Les réponses passent par le signalement (Pharos), les obligations imposées aux plateformes par le règlement européen sur les services numériques et les poursuites judiciaires contre les auteurs."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle loi de 1972 fait de la provocation à la haine raciale un délit ?",
+      "choix": ["La loi Gayssot", "La loi Pleven", "La loi Veil", "La loi Falloux"],
+      "reponse": 1,
+      "explication": "La loi Pleven du 1er juillet 1972 relative à la lutte contre le racisme."
+    },
+    {
+      "question": "Que punit principalement la loi Gayssot de 1990 ?",
+      "choix": ["Les discriminations à l'embauche", "Le harcèlement scolaire", "La contestation des crimes contre l'humanité (négationnisme)", "La diffamation envers les élus"],
+      "reponse": 2,
+      "explication": "Elle a créé l'article 24 bis de la loi de 1881."
+    },
+    {
+      "question": "Quel article de la DDHC garantit la liberté d'expression tout en prévoyant de répondre de ses abus ?",
+      "choix": ["L'article 11", "L'article 1er", "L'article 3", "L'article 17"],
+      "reponse": 0,
+      "explication": "« ... sauf à répondre de l'abus de cette liberté dans les cas déterminés par la loi. »"
+    },
+    {
+      "question": "Qu'est-ce que l'antitsiganisme ?",
+      "choix": ["Le rejet des étrangers en général", "L'hostilité envers les Juifs", "L'hostilité envers les Roms, les Tsiganes et les Gens du voyage", "La haine envers les personnes homosexuelles"],
+      "reponse": 2,
+      "explication": "Il vise les Roms, les Tsiganes et les Gens du voyage."
+    },
+    {
+      "question": "Quelle loi de 2004 étend la répression de la provocation à la haine au sexe, à l'orientation sexuelle et au handicap ?",
+      "choix": ["La loi du 30 décembre 2004", "La loi du 15 mars 2004", "La loi Pleven", "La loi de 1905"],
+      "reponse": 0,
+      "explication": "Elle crée aussi la HALDE, remplacée en 2011 par le Défenseur des droits."
+    },
+    {
+      "question": "Quelle plateforme publique permet de signaler un contenu illicite en ligne, comme un appel à la haine ?",
+      "choix": ["Parcoursup", "Pronote", "France Travail", "Pharos"],
+      "reponse": 3,
+      "explication": "Pharos, gérée par la police et la gendarmerie, reçoit les signalements de contenus illicites sur Internet."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Loi du 29 juillet 1881 sur la liberté de la presse (Légifrance)", "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070722" },
+    { "titre": "Déclaration des droits de l'homme et du citoyen de 1789 (Conseil constitutionnel)", "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

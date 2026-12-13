@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "id": "svt/resistance-bacterienne-aux-antibiotiques",
+  "titre": "Variation génétique bactérienne et résistance aux antibiotiques",
+  "theme": "Variation génétique et santé",
+  "resume": "Mutations aléatoires des bactéries, sélection des mutants résistants par les antibiotiques, antibiogramme, calcul d'un taux de résistance, multirésistance et bonnes pratiques fondées sur le raisonnement évolutionniste.",
+  "dureeMin": 35,
+  "motsCles": ["antibiotique", "résistance aux antibiotiques", "bactérie", "mutation", "sélection naturelle", "antibiogramme", "multirésistance", "santé publique", "pression de sélection", "bon usage des antibiotiques"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Dans les populations de bactéries, des **mutations** spontanées ou induites se produisent **au hasard**. Certaines confèrent une **résistance** à un antibiotique.",
+          "Appliquer un antibiotique **sélectionne** les mutants résistants : il tue les bactéries sensibles, qui étaient leurs **compétitrices**, et laisse les résistantes se multiplier. C'est un cas concret de **sélection naturelle**.",
+          "L'usage systématique des antibiotiques, en santé humaine comme en élevage et en agriculture, **augmente la fréquence** des bactéries résistantes et fait apparaître des bactéries **résistantes à plusieurs antibiotiques**.",
+          "C'est un grave **problème de santé publique**, car le nombre de familles d'antibiotiques disponibles est **limité**.",
+          "Il faut donc des pratiques **plus responsables** : n'utiliser les antibiotiques que lorsqu'ils sont utiles, en tenant compte de l'**avantage compétitif** des résistants."
+        ]
+      },
+      { "type": "partie", "title": "Antibiotiques et bactéries", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Antibiotique", "definition": "Molécule qui tue les bactéries ou bloque leur multiplication. Les antibiotiques sont **sans effet sur les virus**. La pénicilline, découverte par Alexander Fleming en 1928, est utilisée comme médicament depuis les années 1940." },
+          { "term": "Bactérie sensible / résistante", "definition": "Une bactérie sensible est tuée ou bloquée par l'antibiotique ; une bactérie résistante survit et se multiplie malgré lui." },
+          { "term": "Bactérie multirésistante", "definition": "Bactérie résistante à plusieurs antibiotiques. Si elle résiste à presque tous, il n'existe plus de traitement efficace : c'est une impasse thérapeutique." },
+          { "term": "Pression de sélection", "definition": "Facteur du milieu (ici, l'antibiotique) qui favorise la survie et la reproduction de certains individus plutôt que d'autres." },
+          { "term": "Antibiogramme", "definition": "Test de laboratoire qui détermine à quels antibiotiques une bactérie est sensible ou résistante." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Lire un antibiogramme",
+        "steps": [
+          "Je repère le principe : la bactérie à tester est étalée sur toute la surface d'une gélose ; on y pose des disques imprégnés de différents antibiotiques ; on incube.",
+          "Autour de chaque disque, l'antibiotique diffuse : si la bactérie est sensible, elle ne pousse pas et une **zone claire** (zone d'inhibition) apparaît.",
+          "Je mesure le diamètre de chaque zone et je le compare aux valeurs de référence fournies.",
+          "Je conclus pour chaque antibiotique : bactérie **sensible** (grande zone) ou **résistante** (petite zone ou aucune), et je propose l'antibiotique le plus adapté."
+        ],
+        "example": "Autour du disque d'amoxicilline, aucune zone claire ; autour du disque de gentamicine, une zone de 22 mm, au-dessus du seuil de sensibilité. La bactérie est résistante à l'amoxicilline et sensible à la gentamicine : c'est ce dernier antibiotique qui sera efficace."
+      },
+      { "type": "partie", "title": "Comment les résistances apparaissent et se répandent", "subtitle": "Mutation au hasard, puis sélection" },
+      {
+        "type": "etapes",
+        "title": "La sélection de bactéries résistantes",
+        "steps": [
+          "Une population de bactéries est très nombreuse et se multiplie vite : des **mutations** apparaissent au hasard à chaque génération.",
+          "Par hasard, une mutation rend quelques bactéries **résistantes** à un antibiotique, **avant même** tout contact avec lui.",
+          "On applique l'antibiotique : les bactéries **sensibles** meurent.",
+          "Les bactéries **résistantes** survivent ; elles n'ont plus de compétitrices pour l'espace et les nutriments.",
+          "Elles se multiplient : la population devient majoritairement **résistante**. L'antibiotique n'a pas créé la mutation, il l'a **sélectionnée**."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des mutations qui préexistent",
+        "text": "En 1952, Joshua et Esther **Lederberg** ont réalisé une expérience célèbre. Ils ont fait pousser des bactéries sur une gélose sans antibiotique, puis ont reproduit exactement la disposition de leurs colonies sur une gélose avec antibiotique, grâce à un tampon de velours. Seules quelques colonies, toujours aux mêmes positions, poussaient en présence d'antibiotique. En revenant sur la boîte d'origine, ils ont montré que ces colonies étaient **déjà résistantes**, sans jamais avoir rencontré l'antibiotique. La résistance vient donc de mutations **aléatoires et préexistantes**.\n\nEn plus des mutations, les bactéries peuvent aussi **échanger** des gènes de résistance, par exemple portés par de petites molécules d'ADN circulaires (les plasmides) : les résistances se répandent alors encore plus vite. Le détail de ces mécanismes n'est pas au programme."
+      },
+      {
+        "type": "methode",
+        "title": "Étudier l'apparition de mutants résistants",
+        "steps": [
+          "Je cultive une souche de bactéries **sensibles** à un antibiotique et j'estime le nombre de bactéries dans la culture.",
+          "J'étale un volume connu de cette culture sur une gélose **contenant l'antibiotique**, et le même volume, dilué, sur une gélose **sans antibiotique** (témoin qui permet de compter les bactéries étalées).",
+          "Après incubation, je compte les colonies sur la gélose avec antibiotique : chacune provient d'une bactérie **mutante résistante**.",
+          "Je calcule le taux d'apparition des résistances : nombre de colonies résistantes / nombre de bactéries étalées.",
+          "Je respecte les règles de sécurité : souche non pathogène, gants, travail près d'une flamme, destruction de toutes les cultures en fin de séance."
+        ],
+        "example": "On étale 10⁹ bactéries sur une gélose avec streptomycine et on obtient 20 colonies. Taux = 20 / 10⁹ = 2 × 10⁻⁸ : environ 2 bactéries résistantes pour 100 millions."
+      },
+      { "type": "partie", "title": "Un problème de santé publique", "subtitle": "Raisonner en biologiste de l'évolution" },
+      {
+        "type": "texte",
+        "title": "Pourquoi c'est grave",
+        "text": "Chaque fois qu'on utilise un antibiotique, en médecine humaine, en élevage ou en agriculture, on exerce une **pression de sélection** qui favorise les bactéries résistantes. Un usage massif et systématique augmente donc la fréquence des résistances dans les populations naturelles de bactéries, et finit par produire des bactéries **multirésistantes**.\n\nOr le nombre de **familles** d'antibiotiques est limité, et très peu de nouvelles familles ont été découvertes depuis les années 1980. Des infections autrefois faciles à soigner deviennent difficiles, voire impossibles à traiter. Une étude publiée en 2022 a estimé qu'en 2019, plus d'un million de décès dans le monde étaient directement dus à des infections par des bactéries résistantes.\n\nEn élevage, l'utilisation d'antibiotiques comme facteurs de croissance est interdite dans l'Union européenne depuis 2006. En France, des campagnes comme « Les antibiotiques, c'est pas automatique » ont rappelé qu'ils ne servent à rien contre les virus (rhume, grippe, la plupart des angines chez l'adulte…)."
+      },
+      {
+        "type": "tableau",
+        "title": "De bonnes pratiques et leur justification",
+        "columns": ["Pratique", "Justification évolutionniste"],
+        "rows": [
+          ["Ne pas prendre d'antibiotique contre une infection virale (tests rapides pour les angines)", "Inutile contre le virus, il sélectionne quand même des résistances chez les bactéries de notre corps"],
+          ["Respecter le médicament, la dose et la durée prescrits ; ne pas réutiliser un reste d'antibiotique", "Un traitement inadapté peut laisser survivre des bactéries moins sensibles et favoriser leur sélection"],
+          ["Choisir l'antibiotique adapté grâce à l'antibiogramme", "On évite d'utiliser inutilement des antibiotiques à large spectre, qui sélectionnent des résistances chez de nombreuses espèces"],
+          ["Associer parfois plusieurs antibiotiques (tuberculose)", "Une bactérie doit porter plusieurs mutations à la fois pour survivre : c'est extrêmement improbable"],
+          ["Hygiène des mains, vaccination, usage réduit en élevage", "Moins d'infections, donc moins d'antibiotiques utilisés et moins de transmission des bactéries résistantes"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Pourquoi associer deux antibiotiques ?",
+        "statement": "La fréquence des mutants résistants à l'antibiotique A est de 10⁻⁷, celle des mutants résistants à l'antibiotique B de 10⁻⁸ (mutations indépendantes). Un patient héberge 10¹⁰ bactéries. Comparer un traitement par A seul et un traitement associant A et B.",
+        "solution": "Avec A seul : 10¹⁰ × 10⁻⁷ = 10³, soit environ 1 000 bactéries résistantes déjà présentes, qui seront sélectionnées. Avec A et B : il faut être résistant aux deux. Probabilité : 10⁻⁷ × 10⁻⁸ = 10⁻¹⁵. Nombre attendu : 10¹⁰ × 10⁻¹⁵ = 10⁻⁵, pratiquement aucune bactérie. L'association empêche la sélection de résistants."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ce n'est pas le patient qui devient résistant aux antibiotiques, ce sont les **bactéries**.",
+          "L'antibiotique ne **provoque** pas la mutation de résistance : il **sélectionne** des mutants qui existaient déjà par hasard.",
+          "Les antibiotiques n'agissent **pas sur les virus** : les prendre contre un rhume ou la grippe ne soigne pas et favorise les résistances.",
+          "Pour calculer un taux de mutants, je divise par le nombre de bactéries **étalées**, estimé grâce à la boîte témoin sans antibiotique."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "On étale 5 × 10⁸ bactéries sensibles sur une gélose contenant un antibiotique ; 15 colonies apparaissent. Calculer le taux de mutants résistants et expliquer l'origine de ces colonies.", "answer": "Taux = 15 / (5 × 10⁸) = 3 × 10⁻⁸. Chaque colonie provient d'une bactérie qui portait, par hasard, une mutation de résistance apparue avant l'étalement. L'antibiotique a tué toutes les bactéries sensibles et seules ces mutantes ont pu se multiplier pour former une colonie." },
+          { "question": "Expliquer pourquoi un usage massif d'antibiotiques en élevage peut poser un problème pour la santé humaine.", "answer": "Dans les élevages, l'antibiotique tue les bactéries sensibles et sélectionne les bactéries résistantes, qui se multiplient. Ces bactéries résistantes (ou leurs gènes de résistance) peuvent ensuite passer à l'être humain par contact avec les animaux, l'alimentation ou l'environnement. Les infections humaines qu'elles provoquent deviennent difficiles à traiter. C'est pourquoi on raisonne en « une seule santé » : santé humaine, animale et environnementale sont liées." },
+          { "question": "Un patient prend un antibiotique pour une grippe. Est-ce utile ? Quelles conséquences ?", "answer": "Ce n'est pas utile : la grippe est due à un virus, et les antibiotiques n'agissent que sur les bactéries. En revanche, l'antibiotique tue des bactéries sensibles de son corps (microbiote) et sélectionne les bactéries résistantes, qui peuvent se multiplier et se transmettre. Cet usage inutile augmente la fréquence des résistances." },
+          { "question": "Dans une population de bactéries sans antibiotique, les bactéries résistantes restent souvent rares. Proposer une explication évolutionniste.", "answer": "Sans antibiotique, la résistance ne procure aucun avantage. Elle peut même avoir un coût (par exemple une croissance un peu plus lente) : les bactéries résistantes sont alors désavantagées face aux bactéries sensibles, leurs compétitrices, et restent rares. Ce n'est qu'en présence de l'antibiotique que leur avantage compétitif apparaît." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Sur quoi agissent les antibiotiques ?", "choix": ["Sur les virus", "Sur les bactéries", "Sur toutes les cellules humaines", "Sur les anticorps"], "reponse": 1, "explication": "Ils tuent les bactéries ou bloquent leur multiplication ; ils n'ont aucun effet sur les virus." },
+    { "question": "Quel est le rôle de l'antibiotique dans l'apparition d'une population résistante ?", "choix": ["Il provoque les mutations de résistance", "Il renforce les bactéries sensibles", "Il sélectionne les mutants résistants déjà présents", "Il transforme les bactéries en virus"], "reponse": 2, "explication": "Les mutations apparaissent au hasard ; l'antibiotique élimine les sensibles et laisse les résistants se multiplier." },
+    { "question": "Sur un antibiogramme, une large zone claire autour d'un disque signifie que la bactérie est :", "choix": ["sensible à cet antibiotique", "résistante à cet antibiotique", "un virus", "multirésistante"], "reponse": 0, "explication": "La bactérie ne pousse pas là où l'antibiotique a diffusé : elle y est sensible." },
+    { "question": "On étale 10⁸ bactéries et on obtient 4 colonies résistantes. Quel est le taux de résistance ?", "choix": ["4 × 10⁸", "4 %", "4 × 10⁻⁶", "4 × 10⁻⁸"], "reponse": 3, "explication": "4 / 10⁸ = 4 × 10⁻⁸." },
+    { "question": "Pourquoi l'antibiorésistance est-elle un problème de santé publique ?", "choix": ["Les familles d'antibiotiques sont en nombre limité", "Les antibiotiques sont trop efficaces", "Les virus deviennent résistants", "Les bactéries disparaissent"], "reponse": 0, "explication": "Des bactéries multirésistantes peuvent rendre certaines infections impossibles à soigner." },
+    { "question": "Pourquoi associe-t-on plusieurs antibiotiques contre la tuberculose ?", "choix": ["Pour soigner aussi les virus", "Pour raccourcir la maladie à un jour", "Parce qu'il est très improbable qu'une bactérie soit résistante à tous à la fois", "Parce qu'un seul antibiotique est toxique"], "reponse": 2, "explication": "Les probabilités de résistance se multiplient : 10⁻⁷ × 10⁻⁸ = 10⁻¹⁵." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Résistance aux antibiotiques (Inserm)", "url": "https://www.inserm.fr/dossier/resistance-antibiotiques/" },
+    { "titre": "Résistance aux antibiotiques (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_aux_antibiotiques" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

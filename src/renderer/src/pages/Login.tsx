@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import {
   Building2,
   Check,
@@ -25,6 +25,7 @@ import { Segmented, Spinner } from '../components/ui'
 import { errorMessage } from '../lib/format'
 import { api } from '../lib/hooks'
 import { isDesktop, thisDevice } from '../lib/platform'
+import { portalEnabled } from '../portal/site'
 
 type Props = {
   status: Extract<AuthStatus, { state: 'logged-out' } | { state: 'needs-2fa' } | { state: 'needs-security' }>
@@ -32,6 +33,9 @@ type Props = {
 }
 
 const PROVIDER_KEY = 'sacado:login-provider'
+
+/** Formulaire placé dans une page (portail, « Mon compte ») : pas de focus automatique, qui ferait défiler la page. */
+const QuietFocus = createContext(false)
 
 /** Site web : l'extension Sacado est-elle installée ? (elle marque la page : src/web/extension.ts) */
 function hasExtension(): boolean {
@@ -51,6 +55,20 @@ function initialProvider(status: Props['status']): ProviderKind {
 }
 
 export function Login({ status, onStatus }: Props): ReactNode {
+  return (
+    <div className="login-screen">
+      <div className="login-drag drag" />
+      <SchoolLogin status={status} onStatus={onStatus} />
+    </div>
+  )
+}
+
+/**
+ * Le choix EcoleDirecte / Pronote et le formulaire de connexion. Écran de connexion de l'appli, ou, sur le site,
+ * la carte « EcoleDirecte · Pronote » de la page « Mon compte » du portail (embedded : sans logo ni bandeaux,
+ * et toujours « rester connecté », pour que la connexion tienne en ouvrant ensuite l'appli).
+ */
+export function SchoolLogin({ status, onStatus, embedded = false }: Props & { embedded?: boolean }): ReactNode {
   const [provider, setProvider] = useState<ProviderKind>(() => initialProvider(status))
   const qcm = status.state === 'needs-2fa'
   const security = status.state === 'needs-security'
@@ -74,16 +92,17 @@ export function Login({ status, onStatus }: Props): ReactNode {
     loggedOut?.error && (loggedOut.provider ?? 'ecoledirecte') === p ? loggedOut.error : undefined
 
   return (
-    <div className="login-screen">
-      <div className="login-drag drag" />
-      <div className="login-card" aria-hidden={qcm || security || undefined}>
-        <div className="login-brand">
-          <img src={logo} alt="" width={52} height={52} />
-          <div>
-            <div className="login-title">Sacado</div>
-            <div className="login-sub">Ton EcoleDirecte ou ton Pronote, en plus clair.</div>
+    <QuietFocus.Provider value={embedded}>
+      <div className={`login-card${embedded ? ' login-card-embedded' : ''}`} aria-hidden={qcm || security || undefined}>
+        {!embedded && (
+          <div className="login-brand">
+            <img src={logo} alt="" width={52} height={52} />
+            <div>
+              <div className="login-title">Sacado</div>
+              <div className="login-sub">Ton EcoleDirecte ou ton Pronote, en plus clair.</div>
+            </div>
           </div>
-        </div>
+        )}
         <div className="provider-switch">
           <Segmented
             value={provider}
@@ -95,9 +114,9 @@ export function Login({ status, onStatus }: Props): ReactNode {
           />
         </div>
         {provider === 'ecoledirecte' ? (
-          <Credentials savedUsername={loggedOut?.savedUsername} error={errorFor('ecoledirecte')} locked={qcm} onStatus={onStatus} />
+          <Credentials savedUsername={loggedOut?.savedUsername} error={errorFor('ecoledirecte')} locked={qcm} onStatus={onStatus} persist={embedded} />
         ) : (
-          <PronotePanel saved={loggedOut?.savedPronote} error={errorFor('pronote')} locked={security} onStatus={onStatus} />
+          <PronotePanel saved={loggedOut?.savedPronote} error={errorFor('pronote')} locked={security} onStatus={onStatus} persist={embedded} />
         )}
       </div>
       <p className="login-footnote">
@@ -105,23 +124,31 @@ export function Login({ status, onStatus }: Props): ReactNode {
         {provider === 'ecoledirecte' ? (
           <>
             Tes identifiants sont chiffrés sur {thisDevice()} et ne sont envoyés qu’à EcoleDirecte
-            {api().platform === 'web' && hasExtension() ? ', directement depuis ton navigateur (extension Sacado)' : ''}. Sacado n’est pas une
+            {api().platform === 'web' && hasExtension() ? ', directement depuis ton navigateur (extension Sacado)' : ''}
+            {embedded ? ' (et gardés chiffrés avec ton compte Sacado, illisibles pour nous, pour tes autres appareils)' : ''}. Sacado n’est pas une
             application officielle d’EcoleDirecte.
           </>
         ) : (
           <>
             Ton mot de passe n’est jamais enregistré : comme l’appli Pronote, Sacado garde seulement un jeton de connexion, chiffré sur {thisDevice()}
-            {api().platform === 'web' ? ' (les échanges passent par le relais du site, qui ne garde rien)' : ''}. Sacado n’est pas une application officielle
+            {api().platform === 'web' ? ' (les échanges passent par le relais du site, qui ne garde rien)' : ''}
+            {embedded ? ', et gardé chiffré avec ton compte Sacado (illisible pour nous) pour tes autres appareils' : ''}. Sacado n’est pas une application officielle
             de Pronote ni d’Index Éducation.
           </>
         )}
       </p>
+      {/* Site : la connexion est un plus, les fiches de révision marchent sans. */}
+      {portalEnabled() && !embedded && (
+        <p className="login-footnote">
+          <a href="/">← Retour aux fiches de révision</a>
+        </p>
+      )}
       {/* Site web : l'appli est proposée sous le formulaire, jamais par-dessus (onglet EcoleDirecte : déjà dans l'avertissement). */}
-      {api().platform === 'web' && !qcm && !security && provider === 'pronote' && <InstallBanner inline />}
+      {api().platform === 'web' && !embedded && !qcm && !security && provider === 'pronote' && <InstallBanner inline />}
       {/* Question de sécurité : une fenêtre par-dessus, toujours entière à l'écran (le bouton Valider reste visible). */}
       {qcm && <SecurityQuestion status={status} onStatus={onStatus} />}
       {security && <PronoteSecurity status={status} onStatus={onStatus} />}
-    </div>
+    </QuietFocus.Provider>
   )
 }
 
@@ -131,14 +158,18 @@ function Credentials({
   savedUsername,
   error: initialError,
   locked,
-  onStatus
+  onStatus,
+  persist = false
 }: {
   savedUsername?: string
   error?: string
   /** Question de sécurité affichée par-dessus : le formulaire reste visible mais inactif. */
   locked: boolean
   onStatus: (s: AuthStatus) => void
+  /** Toujours rester connecté (case cachée). */
+  persist?: boolean
 }): ReactNode {
+  const quiet = useContext(QuietFocus)
   const [username, setUsername] = useState(savedUsername ?? '')
   const [password, setPassword] = useState('')
   const [remember, setRemember] = useState(true)
@@ -186,7 +217,7 @@ function Credentials({
         <label className="field">
           <span>Identifiant</span>
           <input
-            autoFocus={!username}
+            autoFocus={!quiet && !username}
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             autoComplete="username"
@@ -194,11 +225,13 @@ function Credentials({
             placeholder="Ton identifiant EcoleDirecte"
           />
         </label>
-        <PasswordField value={password} onChange={setPassword} show={show} onToggle={() => setShow((v) => !v)} autoFocus={!!username} />
-        <label className="checkbox">
-          <input type="checkbox" checked={remember} onChange={(e) => setRemember(e.target.checked)} />
-          <span>Rester connecté sur {thisDevice()}</span>
-        </label>
+        <PasswordField value={password} onChange={setPassword} show={show} onToggle={() => setShow((v) => !v)} autoFocus={!quiet && !!username} />
+        {!persist && (
+          <label className="checkbox">
+            <input type="checkbox" checked={remember} onChange={(e) => setRemember(e.target.checked)} />
+            <span>Rester connecté sur {thisDevice()}</span>
+          </label>
+        )}
         {error && !locked && <div className="form-error">{error}</div>}
         <button className="btn btn-primary btn-block" disabled={busy || !username.trim() || !password}>
           {busy || locked ? <Spinner size={16} /> : 'Se connecter'}
@@ -242,14 +275,17 @@ function EdBlockedNotice({ onTry }: { onTry: () => void }): ReactNode {
       ) : (
         <>
           <div className="ed-blocked-actions">
-            <a className="btn btn-small btn-primary" href={`${INSTALL_PAGE}#extension`}>
+            <a className="btn btn-small btn-primary" href={DOWNLOADS.extension} target="_blank" rel="noopener">
               <Puzzle size={14} /> Installer l’extension Sacado
             </a>
             <a className="btn btn-small" href={DOWNLOADS.windows} rel="noopener">
               <Download size={14} /> Ou l’appli Windows
             </a>
           </div>
-          <p className="ed-blocked-note">Pour Chrome, Edge et Firefox. Une fois installée, actualise cette page. Pronote, lui, marche toujours sur le site.</p>
+          <p className="ed-blocked-note">
+            Sur le Chrome Web Store, pour Chrome et Edge : un clic, puis actualise cette page. <a href={`${INSTALL_PAGE}#extension`}>Autres navigateurs</a>. Pronote, lui, marche
+            toujours sur le site.
+          </p>
         </>
       )}
       <button type="button" className="link-btn" onClick={onTry}>
@@ -406,13 +442,16 @@ function PronotePanel({
   saved,
   error: initialError,
   locked,
-  onStatus
+  onStatus,
+  persist = false
 }: {
   saved?: SavedPronote
   error?: string
   locked: boolean
   onStatus: (s: AuthStatus) => void
+  persist?: boolean
 }): ReactNode {
+  const quiet = useContext(QuietFocus)
   const desktop = isDesktop() && !!api().pronote.ent
   const [method, setMethod] = useState<Method>('credentials')
   const [school, setSchool] = useState<School | null>(saved ? { url: saved.url, name: saved.school || saved.url } : null)
@@ -510,7 +549,7 @@ function PronotePanel({
             <label className="field">
               <span>Identifiant Pronote</span>
               <input
-                autoFocus={!username}
+                autoFocus={!quiet && !username}
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 autoComplete="username"
@@ -518,7 +557,7 @@ function PronotePanel({
                 placeholder="Ton identifiant Pronote"
               />
             </label>
-            <PasswordField value={password} onChange={setPassword} show={show} onToggle={() => setShow((v) => !v)} autoFocus={!!username} />
+            <PasswordField value={password} onChange={setPassword} show={show} onToggle={() => setShow((v) => !v)} autoFocus={!quiet && !!username} />
           </>
         )}
 
@@ -540,7 +579,7 @@ function PronotePanel({
                   className="pin-input"
                   inputMode="numeric"
                   autoComplete="one-time-code"
-                  autoFocus
+                  autoFocus={!quiet}
                   maxLength={4}
                   value={pin}
                   onChange={(e) => setPin(e.target.value.replace(/\D/g, '').slice(0, 4))}
@@ -572,7 +611,7 @@ function PronotePanel({
           </div>
         )}
 
-        {(method === 'qr' ? !!qr : !!school) && (
+        {!persist && (method === 'qr' ? !!qr : !!school) && (
           <label className="checkbox">
             <input type="checkbox" checked={remember} onChange={(e) => setRemember(e.target.checked)} />
             <span>Rester connecté sur {thisDevice()}</span>
@@ -612,6 +651,7 @@ function km(m?: number): string {
 
 /** Choix de l'établissement : recherche par nom, ville ou code postal, autour de soi, ou adresse collée. */
 function SchoolPicker({ school, onPick }: { school: School | null; onPick: (s: School | null) => void }): ReactNode {
+  const quiet = useContext(QuietFocus)
   const [query, setQuery] = useState('')
   const [results, setResults] = useState<PronoteSchool[] | null>(null)
   const [busy, setBusy] = useState<null | 'search' | 'near'>(null)
@@ -688,7 +728,7 @@ function SchoolPicker({ school, onPick }: { school: School | null; onPick: (s: S
             }}
             placeholder="Nom du lycée, ville, code postal ou adresse Pronote"
             spellCheck={false}
-            autoFocus
+            autoFocus={!quiet}
           />
           <button type="button" className="icon-btn" onClick={() => void search()} aria-label="Chercher" disabled={!!busy}>
             {busy === 'search' ? <Spinner size={14} /> : <Search size={16} />}

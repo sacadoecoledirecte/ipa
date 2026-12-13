@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "id": "francais/la-boetie-discours-de-la-servitude-volontaire",
+  "titre": "La Boétie, Discours de la servitude volontaire — parcours « Défendre » et « entretenir » la liberté",
+  "theme": "La littérature d'idées du XVIe au XVIIIe siècle",
+  "resume": "La Boétie et son contexte, la thèse et le mouvement du Discours (paradoxe, causes de la servitude, chaîne des complices, remède), citations clés, parcours et pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["La Boétie", "Discours de la servitude volontaire", "servitude volontaire", "tyran", "liberté", "coutume", "humanisme", "Montaigne", "Contr'un", "défendre et entretenir la liberté"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Étienne de La Boétie** (1530-1563), humaniste, magistrat à Bordeaux et ami de **Montaigne**, écrit très jeune (vers 16-18 ans) le **Discours de la servitude volontaire**.",
+        "Question centrale : **pourquoi tant d'hommes obéissent-ils à un seul tyran**, qui n'a de pouvoir que celui qu'ils lui donnent ?",
+        "Thèse : la servitude est **volontaire** ; il suffirait de **cesser de soutenir** le tyran pour qu'il tombe, sans violence : « Soyez résolus de ne servir plus, et vous voilà libres. »",
+        "Causes de la servitude : la **coutume** (on s'habitue à servir), l'**abrutissement** par les jeux et les plaisirs, le **prestige** quasi sacré du pouvoir, et surtout la **chaîne des complices** qui profitent du tyran.",
+        "Parcours **« Défendre » et « entretenir » la liberté** : protéger la liberté contre ceux qui l'attaquent, et la faire vivre par la mémoire, l'éducation et l'amitié."
+      ] },
+      { "type": "partie", "title": "L'auteur et le contexte", "subtitle": "Un texte humaniste" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1530", "event": "Naissance de La Boétie à **Sarlat** (Périgord)." },
+        { "date": "Vers 1546-1548", "event": "Rédaction du Discours ; selon Montaigne, son ami n'avait pas 18 ans. La date exacte est discutée." },
+        { "date": "1548", "event": "Révolte contre l'impôt sur le sel (la gabelle) en Guyenne, durement réprimée : un contexte souvent rapproché du Discours." },
+        { "date": "1554", "event": "La Boétie devient conseiller au **Parlement de Bordeaux**." },
+        { "date": "Vers 1558", "event": "Début de l'amitié avec **Montaigne**." },
+        { "date": "1562", "event": "Début des **guerres de Religion** entre catholiques et protestants." },
+        { "date": "1563", "event": "Mort de La Boétie, à 32 ans ; Montaigne hérite de ses papiers." },
+        { "date": "1574-1576", "event": "Des **protestants** publient le texte (un extrait en 1574, le texte complet en 1576) et l'utilisent contre le pouvoir royal ; on l'appelle aussi le « **Contr'un** »." },
+        { "date": "1580", "event": "Montaigne, dans « De l'amitié » (Essais, I, 28), rend hommage à son ami mais renonce à publier le Discours." }
+      ] },
+      { "type": "encadre", "label": "Contexte", "text": "La Boétie est un **humaniste** : il connaît parfaitement les auteurs grecs et latins et nourrit son texte d'exemples antiques (Sparte, Athènes, Rome, la Perse). Le Discours n'attaque pas un roi précis : il réfléchit à la **tyrannie en général** et à la responsabilité de ceux qui obéissent. C'est ce qui explique qu'il ait été relu à toutes les époques, des guerres de Religion jusqu'aux penseurs de la désobéissance civile." },
+      { "type": "partie", "title": "Le mouvement du Discours", "subtitle": "Suivre l'argumentation" },
+      { "type": "etapes", "title": "Les grandes étapes du raisonnement", "steps": [
+        "Le **paradoxe** de départ : des millions d'hommes supportent un seul tyran, souvent faible et lâche, qui ne tient sa puissance que d'eux.",
+        "Ce n'est ni de la lâcheté ni de la force : c'est un **malencontre**, un malheur qui a dénaturé l'homme, né libre.",
+        "Le **remède** est simple : ne plus soutenir le tyran. Comme un colosse dont on retire la base, il s'effondre de lui-même.",
+        "La **nature** a fait les hommes libres et égaux, comme des frères ; même les animaux résistent à la captivité.",
+        "Il y a **trois sortes de tyrans** : élus par le peuple, imposés par les armes, ou héritiers par succession ; tous se ressemblent.",
+        "Première cause de la servitude : la **coutume** ; ceux qui naissent esclaves ne connaissent pas la liberté et ne la regrettent pas.",
+        "Les tyrans **endorment** le peuple : jeux, spectacles, festins, distributions, et un prestige presque religieux.",
+        "Le **ressort secret** de la tyrannie : cinq ou six proches du tyran, qui en tiennent six cents, qui en tiennent six mille… Chacun obéit pour dominer les autres.",
+        "Le tyran n'a pas d'amis : l'**amitié** n'existe qu'entre gens de bien, égaux et libres. Le texte se termine en souhaitant le châtiment des tyrans."
+      ] },
+      { "type": "analyse", "title": "Citations clés et procédés", "items": [
+        { "quote": "Soyez résolus de ne servir plus, et vous voilà libres.", "device": "Impératif, phrase brève, présentatif « voilà »", "meaning": "La libération est présentée comme **immédiate** et à la portée de tous : il suffit d'une décision. C'est une idée de résistance **non violente**." },
+        { "quote": "c'est le peuple qui s'asservit, qui se coupe la gorge", "device": "Tournure emphatique « c'est… qui », métaphore violente", "meaning": "La Boétie renverse la responsabilité : ce n'est pas le tyran qui fait l'esclave, c'est le peuple qui se rend lui-même esclave." },
+        { "quote": "la première raison de la servitude volontaire, c'est la coutume", "device": "Définition, mise en relief", "meaning": "L'**habitude** fait paraître naturelle une situation qui ne l'est pas : on finit par croire qu'on a toujours servi." },
+        { "quote": "grand colosse", "device": "Image (le géant privé de sa base)", "meaning": "Le pouvoir du tyran est **impressionnant mais fragile** : il repose entièrement sur ceux qui le portent." },
+        { "quote": "cinq ou six", "device": "Gradation numérique (cinq ou six, six cents, six mille…)", "meaning": "La tyrannie est une **pyramide de complices** : chacun accepte d'obéir pour profiter et commander à plus faible." }
+      ] },
+      { "type": "definitions", "title": "Notions clés", "items": [
+        { "term": "Servitude volontaire", "definition": "Expression paradoxale (oxymore) : l'esclavage est normalement subi ; La Boétie montre qu'il est en partie **consenti**." },
+        { "term": "Tyran", "definition": "Celui qui gouverne seul, pour son intérêt, sans respecter les lois ni la liberté des autres." },
+        { "term": "Malencontre", "definition": "Mauvaise rencontre, accident malheureux : le moment où l'homme a perdu sa liberté naturelle." },
+        { "term": "Coutume", "definition": "Habitude transmise par l'éducation et le temps ; elle rend la servitude « normale »." },
+        { "term": "Franchise", "definition": "Au XVIe siècle, le mot signifie **liberté** (être franc = être libre)." }
+      ] },
+      { "type": "partie", "title": "Le parcours : « Défendre » et « entretenir » la liberté", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "texte", "title": "Deux verbes, deux manières d'agir", "text": "**Défendre** la liberté, c'est la protéger contre ce qui la menace : le tyran, mais aussi la peur, la flatterie, l'intérêt personnel. La Boétie propose une défense originale : non pas la révolte armée, mais le **refus d'obéir**.\n\n**Entretenir** la liberté, c'est la faire durer, comme on entretient un feu. Pour La Boétie, certains hommes « bien nés » ne l'oublient jamais : ceux qui ont l'esprit formé par l'**étude** et le **savoir**, qui gardent la mémoire des temps anciens. Les livres, l'éducation et l'**amitié** entre égaux entretiennent la liberté.\n\nTextes à rapprocher : Montaigne, « De l'amitié » (Essais, 1580) ; Montesquieu, De l'esprit des lois (1748) et la séparation des pouvoirs ; Rousseau, Du contrat social (1762) ; Olympe de Gouges, Déclaration des droits de la femme et de la citoyenne (1791) ; plus tard, Thoreau, La Désobéissance civile (1849), ou le roman 1984 d'Orwell (1949) sur la soumission des esprits." },
+      { "type": "citation", "text": "L'homme est né libre, et partout il est dans les fers.", "author": "Jean-Jacques Rousseau, Du contrat social (1762)", "comment": "Deux siècles après La Boétie, Rousseau part du même constat : la liberté est naturelle, la servitude est une construction sociale." },
+      { "type": "plan", "title": "Piste de dissertation : « Le Discours de la servitude volontaire est-il un appel à la révolte ? »", "parts": [
+        { "title": "I. Un texte qui dénonce violemment la tyrannie", "points": ["Le tyran présenté comme faible et méprisable.", "Une colère contre la lâcheté et l'aveuglement des peuples.", "Des formules frappantes qui appellent à réagir."] },
+        { "title": "II. Mais une révolte d'un genre particulier", "points": ["Pas d'appel aux armes : il suffit de ne plus servir.", "Une réflexion générale sur le pouvoir, sans cible précise.", "Une analyse des causes (coutume, jeux, complices) plus qu'un programme d'action."] },
+        { "title": "III. Un appel à la liberté de penser", "points": ["Réveiller la conscience par la raison et le savoir.", "Le rôle de l'amitié et des hommes « bien nés ».", "Un texte relu par les protestants, puis par les penseurs de la désobéissance civile."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Le texte est écrit en **français du XVIe siècle** : les éditions modernisent l'orthographe de façons différentes. Cite toujours l'édition de ta classe.",
+        "Ne dis pas que La Boétie appelle à tuer le tyran : il propose surtout de **cesser d'obéir**.",
+        "Le titre « Contr'un » n'est pas de La Boétie : il vient de lecteurs protestants.",
+        "Montaigne n'a **pas publié** le Discours dans les Essais, même s'il comptait le faire."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Expliquez le paradoxe contenu dans le titre.", "answer": "« Servitude » désigne un état d'esclavage normalement **imposé** ; « volontaire » signifie **choisi**. L'association des deux mots est paradoxale : La Boétie veut montrer que les peuples participent eux-mêmes à leur soumission, par habitude, intérêt ou aveuglement." },
+        { "question": "Quelles sont les causes de la servitude selon La Boétie ?", "answer": "La **coutume** (on s'habitue à servir dès la naissance) ; l'**abrutissement** du peuple par les jeux, les spectacles, les festins et les distributions ; le **prestige** que les tyrans se donnent, parfois religieux ; enfin la **chaîne des complices**, ces quelques proches qui en tiennent d'autres, jusqu'à des milliers d'hommes intéressés à la tyrannie." },
+        { "question": "Que propose La Boétie pour retrouver la liberté ?", "answer": "Simplement de **ne plus soutenir** le tyran : refuser de lui obéir, de lui donner ses biens et ses forces. Privé de ce soutien, il s'effondre comme un colosse dont on a retiré la base. C'est une forme de résistance passive, sans violence." },
+        { "question": "Sujet : « Selon vous, la liberté se défend-elle plus qu'elle ne s'entretient ? » Appuyez-vous sur le Discours et le parcours.", "answer": "On peut montrer d'abord que la liberté doit être **défendue** (refus d'obéir, dénonciation de la tyrannie, textes de combat comme ceux d'Olympe de Gouges). Puis qu'elle doit être **entretenue** au quotidien (éducation, savoir, mémoire, amitié chez La Boétie et Montaigne), sans quoi la coutume ramène la servitude. Conclusion : les deux sont liés, car on ne défend que la liberté qu'on a appris à aimer." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui était l'ami le plus célèbre de La Boétie ?", "choix": ["Rabelais", "Montaigne", "Érasme", "Ronsard"], "reponse": 1, "explication": "Montaigne lui rend hommage dans « De l'amitié » (Essais, I, 28)." },
+    { "question": "Selon La Boétie, quelle est la première raison de la servitude volontaire ?", "choix": ["La peur", "La pauvreté", "La coutume", "La religion"], "reponse": 2, "explication": "« La première raison de la servitude volontaire, c'est la coutume. »" },
+    { "question": "Que faut-il faire pour être libre selon le Discours ?", "choix": ["Assassiner le tyran", "Quitter le pays", "Prier", "Ne plus servir le tyran"], "reponse": 3, "explication": "« Soyez résolus de ne servir plus, et vous voilà libres. »" },
+    { "question": "Que signifie « franchise » au XVIe siècle ?", "choix": ["Liberté", "Honnêteté", "Franc-parler", "Impôt"], "reponse": 0, "explication": "Être franc, c'est être libre ; la franchise, c'est la liberté." },
+    { "question": "Qui a d'abord publié le Discours dans les années 1570 ?", "choix": ["Montaigne", "Des protestants", "Le roi Charles IX", "La Boétie lui-même"], "reponse": 1, "explication": "Des protestants l'ont publié (1574-1576) et l'ont surnommé « Contr'un »." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Le goût de la science", "Notre monde vient d'en trouver un autre", "« Défendre » et « entretenir » la liberté", "Écrire et combattre pour l'égalité"], "reponse": 2, "explication": "Parcours : « Défendre » et « entretenir » la liberté." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Discours de la servitude volontaire (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Discours_de_la_servitude_volontaire" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

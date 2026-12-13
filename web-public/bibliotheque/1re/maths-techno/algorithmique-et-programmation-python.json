@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "id": "maths-techno/algorithmique-et-programmation-python",
+  "titre": "Algorithmique et programmation en Python",
+  "theme": "Algorithmique et programmation",
+  "resume": "Variables et affectation, compteur et accumulateur, fonctions, boucles, listes (création, indices, parcours, compréhension), sélection de données et simulation d'une loi de Bernoulli, avec des programmes types expliqués.",
+  "dureeMin": 50,
+  "motsCles": ["algorithmique", "Python", "variable", "affectation", "boucle for", "boucle while", "fonction", "liste", "compteur", "accumulateur", "simulation", "random", "seuil"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **variable** stocke une valeur ; l'**affectation** s'écrit a ← 3 en langage naturel et a = 3 en Python.",
+        "Un **compteur** augmente de 1 à chaque événement ; un **accumulateur** additionne (ou multiplie) des valeurs au fil d'une boucle.",
+        "Une **fonction** a des **entrées** (paramètres) et une **sortie** (ce qu'elle renvoie avec return).",
+        "**for** répète un nombre de fois connu à l'avance ; **while** répète **tant qu'**une condition est vraie (utile pour les seuils).",
+        "Une **liste** regroupe des valeurs : L = [12, 15, 9]. Les indices commencent à **0** : L[0] vaut 12 ; len(L) donne le nombre d'éléments.",
+        "random() renvoie un nombre au hasard entre 0 et 1 : la condition random() < p est vraie avec la probabilité p."
+      ] },
+      { "type": "tableau", "title": "Mémo de syntaxe Python", "columns": ["Je veux…", "J'écris", "Remarque"], "rows": [
+        ["Affecter", "a = 5", "a prend la valeur 5"],
+        ["Tester une condition", "if a > 3: … else: …", "Comparaisons : ==, !=, <, <=, >, >= ; opérateurs and, or, not"],
+        ["Répéter n fois", "for i in range(n):", "i prend les valeurs 0, 1, …, n − 1"],
+        ["Répéter tant que", "while u <= 100:", "Penser à modifier u dans la boucle"],
+        ["Définir une fonction", "def f(x): return 3 * x + 1", "Les instructions de la fonction sont indentées"],
+        ["Créer une liste", "L = [] puis L.append(7)", "append ajoute à la fin"],
+        ["Puissance", "x ** 2", "La puissance s'écrit avec deux étoiles"]
+      ] },
+      { "type": "partie", "title": "Compteur, accumulateur, fonctions", "subtitle": "Les briques de base" },
+      { "type": "code", "title": "Un accumulateur : somme des carrés", "language": "python", "code": "def somme_carres(n):\n    s = 0\n    for k in range(1, n + 1):\n        s = s + k * k\n    return s\n\nprint(somme_carres(3))  # affiche 14", "explanation": "La variable s (l'accumulateur) part de 0 ; à chaque tour, on lui ajoute k fois k. Pour n = 3 : 1 + 4 + 9 = 14. range(1, n + 1) donne les entiers de 1 à n. Pour un produit, l'accumulateur part de 1 et on multiplie." },
+      { "type": "code", "title": "Une suite et un seuil avec while", "language": "python", "code": "def seuil(S):\n    n = 0\n    u = 500\n    while u <= S:\n        n = n + 1\n        u = u * 1.1\n    return n\n\nprint(seuil(1000))  # affiche 8", "explanation": "La suite est définie par u₀ = 500 et uₙ₊₁ = 1,1 × uₙ. Tant que u ne dépasse pas S, on passe au rang suivant. La fonction renvoie le premier rang n tel que uₙ > S : 1,1⁷ ≈ 1,95 et 1,1⁸ ≈ 2,14, donc u₇ ≈ 974 et u₈ ≈ 1 072 : le résultat est 8." },
+      { "type": "partie", "title": "Listes", "subtitle": "La seule notion nouvelle de l'année" },
+      { "type": "code", "title": "Créer et parcourir des listes", "language": "python", "code": "L = [12, 15, 9, 20, 14]\nprint(len(L))     # 5\nprint(L[0])       # 12 (premier élément)\nprint(L[-1])      # 14 (dernier élément)\nL.append(18)      # L vaut [12, 15, 9, 20, 14, 18]\n\ncarres = [k * k for k in range(6)]   # [0, 1, 4, 9, 16, 25]\ngrands = [x for x in L if x >= 14]   # [15, 20, 14, 18]\n\ntotal = 0\nfor x in L:\n    total = total + x\nprint(total / len(L))   # moyenne : 88 / 6", "explanation": "Une liste se crée en extension (on écrit ses éléments), par ajouts successifs (append) ou en compréhension ([expression for … in … if condition]). La condition dans une liste en compréhension sert de filtre. La boucle for x in L parcourt les éléments un par un ; ici elle calcule la somme 88, puis la moyenne." },
+      { "type": "code", "title": "Termes d'une suite dans une liste", "language": "python", "code": "def termes(n):\n    u = 2\n    liste = [u]\n    for k in range(n):\n        u = 3 * u - 1\n        liste.append(u)\n    return liste\n\nprint(termes(3))  # [2, 5, 14, 41]", "explanation": "On calcule les termes d'une suite définie par u₀ = 2 et uₙ₊₁ = 3uₙ − 1 et on les range dans une liste, pour les afficher ou les représenter. Cette suite n'est ni arithmétique ni géométrique." },
+      { "type": "partie", "title": "Données et hasard", "subtitle": "Sélectionner, compter, simuler" },
+      { "type": "code", "title": "Sélectionner des données et compter", "language": "python", "code": "eleves = [(\"F\", \"interne\"), (\"G\", \"externe\"), (\"F\", \"externe\"),\n          (\"F\", \"interne\"), (\"G\", \"interne\")]\n\ncompteur = 0\nfor (sexe, regime) in eleves:\n    if sexe == \"F\" and regime == \"interne\":\n        compteur = compteur + 1\nprint(compteur)   # 2", "explanation": "Chaque élève est un couple (sexe, régime). La condition avec and sélectionne les filles internes ; le compteur les compte. En faisant de même pour chaque case, on remplit un tableau croisé à partir de données brutes." },
+      { "type": "code", "title": "Simuler une loi de Bernoulli", "language": "python", "code": "from random import random\n\ndef bernoulli(p):\n    if random() < p:\n        return 1\n    return 0\n\ndef frequence(n, p):\n    total = 0\n    for i in range(n):\n        total = total + bernoulli(p)\n    return total / n\n\nprint(frequence(1000, 0.3))  # proche de 0.3", "explanation": "bernoulli(p) renvoie 1 (succès) avec la probabilité p et 0 sinon. frequence(n, p) simule un échantillon de taille n et renvoie la fréquence des 1. En répétant cette simulation, on observe la fluctuation d'échantillonnage autour de p." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "En Python, le test d'égalité s'écrit == ; un seul = est une affectation.",
+        "range(n) s'arrête à n − 1 : range(5) donne 0, 1, 2, 3, 4.",
+        "Le premier élément d'une liste a l'indice 0, pas 1.",
+        "Dans une boucle while, si la variable testée n'est jamais modifiée, la boucle ne s'arrête pas.",
+        "L'indentation (le décalage) fait partie du programme : elle indique ce qui est dans la boucle ou la fonction.",
+        "Les nombres décimaux s'écrivent avec un point : 1.1 et non 1,1."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Que renvoie f(4) si f est définie par : def f(n): p = 1, puis for k in range(1, n + 1): p = p * k, puis return p ?", "answer": "p est un accumulateur de produit : 1 × 1 × 2 × 3 × 4 = 24. f(4) renvoie 24." },
+        { "question": "Écrire une liste en compréhension contenant les nombres pairs de 0 à 20.", "answer": "[k for k in range(21) if k % 2 == 0] ou [2 * k for k in range(11)]. On obtient [0, 2, 4, …, 20]." },
+        { "question": "On place 1 000 € à 3 % par an. Écrire une fonction qui renvoie le nombre d'années nécessaires pour dépasser 1 500 €.", "answer": "def annees(): n = 0 ; c = 1000 ; while c <= 1500: (n = n + 1 ; c = c * 1.03) ; return n. Elle renvoie 14 car 1,03¹³ ≈ 1,469 et 1,03¹⁴ ≈ 1,513." },
+        { "question": "L = [4, 8, 15, 16, 23, 42]. Que valent L[2], len(L) et [x for x in L if x > 15] ?", "answer": "L[2] = 15 (troisième élément) ; len(L) = 6 ; la liste filtrée est [16, 23, 42]." },
+        { "question": "Écrire une fonction qui simule le lancer d'une pièce équilibrée et renvoie 1 pour pile et 0 pour face.", "answer": "from random import random puis def piece(): if random() < 0.5: return 1, sinon return 0. C'est une loi de Bernoulli de paramètre 0,5." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Après a = 5 puis a = a + 2, que vaut a ?", "choix": ["5", "2", "7", "10"], "reponse": 2, "explication": "On ajoute 2 à l'ancienne valeur 5." },
+    { "question": "Quelles valeurs prend i dans for i in range(4) ?", "choix": ["0, 1, 2, 3", "1, 2, 3, 4", "0, 1, 2, 3, 4", "4 seulement"], "reponse": 0, "explication": "range(4) va de 0 à 3." },
+    { "question": "L = [7, 3, 9]. Que vaut L[1] ?", "choix": ["7", "9", "1", "3"], "reponse": 3, "explication": "Les indices commencent à 0 : L[1] est le deuxième élément." },
+    { "question": "Quelle boucle convient pour chercher un seuil ?", "choix": ["for i in range(10)", "while", "if", "def"], "reponse": 1, "explication": "On ne sait pas à l'avance combien de tours il faut : on répète tant que le seuil n'est pas atteint." },
+    { "question": "[k * k for k in range(4)] vaut :", "choix": ["[1, 4, 9, 16]", "[0, 1, 4, 9]", "[0, 2, 4, 6]", "[0, 1, 2, 3]"], "reponse": 1, "explication": "k prend 0, 1, 2, 3 ; leurs carrés sont 0, 1, 4, 9." },
+    { "question": "La condition random() < 0.3 est vraie avec la probabilité :", "choix": ["0,7", "0,5", "0,3", "1"], "reponse": 2, "explication": "random() suit une loi uniforme entre 0 et 1." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

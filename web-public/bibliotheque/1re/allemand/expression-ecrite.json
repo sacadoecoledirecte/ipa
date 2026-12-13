@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "id": "allemand/expression-ecrite",
+  "titre": "Réussir l'expression écrite",
+  "theme": "Méthode",
+  "resume": "Rédiger en allemand au niveau B1-B1+ : comprendre le sujet, construire un plan, argumenter et nuancer avec les bons connecteurs, écrire une lettre ou un courrier des lecteurs, relire avec une liste de contrôle. Formules utiles, exemple rédigé et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["expression écrite", "EE", "argumentation", "connecteurs", "lettre formelle", "courrier des lecteurs", "Leserbrief", "essai", "plan", "relecture", "méthode"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En 1re, on vous demande des textes variés : **récit**, **lettre** ou **courriel**, **courrier des lecteurs** (Leserbrief), **critique** de film ou de livre, **texte argumentatif**, petite **note de synthèse**, **pétition** ou **éditorial**.",
+        "La grille nationale évalue quatre critères : la **qualité du contenu** (traiter le sujet, références culturelles), la **cohérence** (organisation, connecteurs), la **correction** de la langue et la **richesse** du lexique et des structures.",
+        "Un bon texte suit un **plan** clair : introduction, deux ou trois paragraphes (une idée par paragraphe, avec un exemple), conclusion.",
+        "Gardez **10 minutes** pour relire avec une **liste de contrôle** : place du verbe, cas, genres, majuscules des noms."
+      ] },
+      { "type": "methode", "title": "Écrire en cinq étapes", "steps": [
+        "**Je comprends le sujet** : type de texte (lettre, article, débat…), destinataire, ton (formel ou familier), longueur demandée, question posée.",
+        "**Je cherche des idées** en allemand, sous forme de mots-clés : arguments pour, contre, exemples tirés des axes étudiés (personnages, dates, lieux).",
+        "**Je fais un plan** : introduction (contexte + question), paragraphes (une idée + un exemple chacun), conclusion (réponse + ouverture ou avis).",
+        "**Je rédige** avec des phrases que je maîtrise, en variant les connecteurs et les structures (weil, obwohl, relative, passif, subjonctif II).",
+        "**Je relis** deux fois : une fois pour le sens et la logique, une fois pour la grammaire (liste de contrôle)."
+      ], "example": "" },
+      { "type": "tableau", "title": "Connecteurs pour argumenter", "columns": ["Pour…", "Formules", "Effet sur le verbe"], "rows": [
+        ["introduire", "Heutzutage … / Es stellt sich die Frage, ob … / Viele Menschen fragen sich, ob …", "ob : verbe à la fin"],
+        ["donner son avis", "Meiner Meinung nach … / Ich bin der Meinung, dass … / Ich finde, dass …", "meiner Meinung nach + verbe ; dass : verbe à la fin"],
+        ["énumérer", "Erstens … zweitens … / Zuerst … dann … / Außerdem … / Ein weiteres Argument ist, dass …", "inversion après erstens, außerdem"],
+        ["illustrer", "Zum Beispiel … / Das Beispiel von … zeigt, dass … / wie …", "zum Beispiel : inversion"],
+        ["nuancer, opposer", "Zwar …, aber … / Einerseits …, andererseits … / Trotzdem … / Dagegen spricht, dass …", "trotzdem : inversion"],
+        ["conclure", "Zusammenfassend kann man sagen, dass … / Abschließend … / Deshalb bin ich überzeugt, dass …", "deshalb, abschließend : inversion"]
+      ] },
+      { "type": "tableau", "title": "Écrire une lettre ou un courriel", "columns": ["Élément", "Formel (journal, institution, inconnu)", "Familier (ami, correspondant)"], "rows": [
+        ["Formule d'appel", "Sehr geehrte Frau Weber, / Sehr geehrter Herr Klein, / Sehr geehrte Damen und Herren,", "Liebe Anna, / Lieber Tom, / Hallo Leon,"],
+        ["Début", "ich schreibe Ihnen, weil … / mit großem Interesse habe ich Ihren Artikel gelesen.", "vielen Dank für deine Nachricht! Mir geht es gut …"],
+        ["Pronom", "Sie, Ihnen, Ihr (majuscule)", "du, dich, dir, dein ; ihr, euch, euer"],
+        ["Fin", "Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen", "Schreib mir bald! Viele Grüße / Liebe Grüße, dein / deine …"]
+      ] },
+      { "type": "plan", "title": "Exemple de plan : « Sollte man Autos aus den Innenstädten verbannen? »", "parts": [
+        { "title": "Einleitung", "points": ["Contexte : Stau, Lärm und Luftverschmutzung in deutschen Großstädten ; débat sur les zones sans voitures.", "Question : Es stellt sich die Frage, ob man Autos aus den Innenstädten verbannen sollte."] },
+        { "title": "Argumente dafür", "points": ["Gesundheit und Klima : weniger CO2 und Lärm.", "Mehr Platz für Fußgänger, Fahrräder und Grünflächen (exemple : Fahrradstraßen, Tempelhofer Feld)."] },
+        { "title": "Argumente dagegen", "points": ["Menschen mit Behinderung, ältere Leute, Handwerker brauchen das Auto.", "Die Geschäfte im Zentrum könnten Kunden verlieren ; die Autoindustrie ist wichtig für Deutschland."] },
+        { "title": "Schluss", "points": ["Avis nuancé : Zwar …, aber … ; proposition : mehr Busse und Bahnen, Ausnahmen für bestimmte Gruppen."] }
+      ] },
+      { "type": "exemple", "title": "Exemple rédigé : un courrier des lecteurs (environ 130 mots)", "statement": "Sujet : Dans un magazine pour jeunes, un article affirme : « Schrebergärten sind nur etwas für Rentner. » Écrivez un courrier des lecteurs pour réagir (120 à 150 mots).", "solution": "Sehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihren Artikel über Schrebergärten gelesen, aber ich bin mit Ihrer Meinung nicht einverstanden.\n\nErstens sind Kleingärten heute bei jungen Leuten sehr beliebt. In Berlin stehen zum Beispiel viele Studenten und junge Familien auf den Wartelisten. Außerdem ist ein Garten ein idealer Ort, um nach einem Tag vor dem Bildschirm abzuschalten. Man kann sein eigenes Gemüse anbauen und weiß endlich, woher das Essen kommt.\n\nZwar gibt es in manchen Vereinen strenge Regeln, aber viele Vereine haben sich modernisiert. Deshalb treffen sich dort heute Alt und Jung.\n\nZusammenfassend bin ich überzeugt, dass Schrebergärten nicht altmodisch sind, sondern eine Zukunft haben.\n\nMit freundlichen Grüßen\nLéa Martin, 17 Jahre" },
+      { "type": "attention", "title": "Liste de contrôle pour la relecture", "items": [
+        "**Verbe conjugué en 2e position** dans la principale, **à la fin** dans la subordonnée ; participe et infinitif à la fin.",
+        "**Majuscule à tous les noms** (die Umwelt, das Leben, beim Lesen) ; minuscule aux adjectifs (die deutsche Kultur).",
+        "**Genre et cas** : article correct après chaque préposition (mit dem, für den, wegen des) ; -n au datif pluriel.",
+        "**Accord** sujet-verbe (die Leute **sind**, das Problem **ist**) et terminaisons des adjectifs.",
+        "**Virgule** avant chaque subordonnée (…, dass / …, weil / …, die) et avant um … zu.",
+        "Après la formule d'appel suivie d'une virgule, la lettre commence par une **minuscule** (sauf nom ou Sie)."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Construisez-vous des **« îlots de sécurité »** : une dizaine de phrases que vous maîtrisez parfaitement (introduction, avis, conclusion) et que vous adaptez à chaque sujet.",
+        "Préférez une phrase **simple et juste** à une phrase longue et fausse, mais montrez au moins quelques structures complexes (weil, obwohl, relative, wenn + subjonctif II).",
+        "Citez des **références culturelles précises** vues en classe (une date, un nom, une œuvre) : c'est valorisé dans le critère « contenu »."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Corrigez les erreurs : « Ich denke dass die umwelt ist sehr wichtig, weil wir haben nur eine Erde. »", "answer": "**Ich denke, dass die Umwelt sehr wichtig ist, weil wir nur eine Erde haben.** Virgule avant dass ; majuscule à Umwelt ; verbe à la fin dans les deux subordonnées." },
+        { "question": "Reliez ces idées avec zwar … aber : « Das Auto ist praktisch. Es verschmutzt die Luft. »", "answer": "**Zwar ist das Auto praktisch, aber es verschmutzt die Luft.** (Inversion après zwar en 1re place ; aber ne change pas l'ordre.)" },
+        { "question": "Écrivez une introduction de deux phrases pour le sujet : « Sollen Jugendliche ein Jahr im Ausland verbringen? »", "answer": "Exemple : **Heutzutage verbringen viele Jugendliche ein Schuljahr im Ausland, zum Beispiel in Deutschland oder in Österreich. Es stellt sich die Frage, ob diese Erfahrung wirklich für alle sinnvoll ist.**" },
+        { "question": "Transformez en formule formelle : « Hallo Herr Schmidt, danke für deine Antwort! Tschüss »", "answer": "**Sehr geehrter Herr Schmidt, vielen Dank für Ihre Antwort. Mit freundlichen Grüßen** (vouvoiement : Ihre avec majuscule)." },
+        { "question": "Rédigez une conclusion nuancée (2 phrases) pour le sujet : « Ist das Internet gut für die Demokratie? »", "answer": "Exemple : **Zusammenfassend kann man sagen, dass das Internet zwar die Meinungsfreiheit fördert, aber auch die Verbreitung von Fake News erleichtert. Deshalb ist es wichtig, dass die Schule uns hilft, Informationen kritisch zu prüfen.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle formule ouvre une lettre formelle à une personne inconnue ?", "choix": ["Liebe Frau,", "Hallo zusammen,", "Sehr geehrte Damen und Herren,", "Lieber Herr,"], "reponse": 2, "explication": "Sehr geehrte Damen und Herren est la formule neutre et formelle." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Meiner Meinung nach das ist falsch.", "Meiner Meinung nach ist das falsch.", "Meiner Meinung nach das falsch ist.", "Meiner Meinung ist nach das falsch."], "reponse": 1, "explication": "Meiner Meinung nach occupe la 1re place : le verbe suit immédiatement." },
+    { "question": "Que vérifie le critère « cohérence » de la grille ?", "choix": ["L'orthographe", "La longueur du texte", "Le nombre de mots difficiles", "L'organisation du texte et les liens logiques"], "reponse": 3, "explication": "La cohérence porte sur la construction du discours : plan, enchaînements, connecteurs." },
+    { "question": "Quelle formule termine une lettre formelle ?", "choix": ["Mit freundlichen Grüßen", "Liebe Grüße", "Tschüss", "Bis bald"], "reponse": 0, "explication": "Mit freundlichen Grüßen, puis la signature." },
+    { "question": "Quel connecteur permet de nuancer ?", "choix": ["erstens", "zwar … aber", "zum Beispiel", "zuerst"], "reponse": 1, "explication": "Zwar … aber = certes … mais." },
+    { "question": "Quelle erreur faut-il chercher en priorité à la relecture ?", "choix": ["Les accents", "Les noms de famille", "La place du verbe conjugué", "La ponctuation finale"], "reponse": 2, "explication": "C'est l'erreur la plus fréquente et la plus visible : 2e position dans la principale, fin dans la subordonnée." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : expression écrite en 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Grilles d'évaluation pour l'attestation de langues vivantes, LVA et LVB (Eduscol)", "url": "https://eduscol.education.fr/document/46426/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

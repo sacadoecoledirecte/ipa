@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "id": "allemand/infinitives-et-expression-du-but",
+  "titre": "Les infinitives : zu, um … zu, damit, ohne … zu, anstatt … zu",
+  "theme": "Grammaire",
+  "resume": "Quand mettre zu devant l'infinitif et où le placer (anzurufen), exprimer le but avec um … zu ou damit, dire « sans » et « au lieu de » avec ohne … zu et anstatt … zu, zum et beim + infinitif. Règles, tableaux, pièges et exercices corrigés.",
+  "dureeMin": 30,
+  "motsCles": ["infinitive", "zu + infinitif", "um zu", "damit", "ohne zu", "anstatt zu", "expression du but", "ohne dass", "beim + infinitif"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Après la plupart des verbes, noms et adjectifs, l'infinitif complément est précédé de **zu** et placé **à la fin** : Ich versuche, mehr Deutsch **zu sprechen**. Avec une particule séparable, zu se glisse **à l'intérieur** : an**zu**rufen, aus**zu**wandern.",
+        "**Pas de zu** après les **verbes de modalité** (können, müssen…), **werden**, **lassen** et les verbes de perception (sehen, hören).",
+        "Le **but** : **um … zu** quand le sujet est **le même** dans les deux propositions ; **damit** + verbe à la fin quand les sujets sont **différents** (possible aussi avec le même sujet).",
+        "**Ohne … zu** = sans + infinitif ; **(an)statt … zu** = au lieu de + infinitif. Ces groupes sont toujours séparés par une **virgule**."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "L'infinitif avec zu", "text": "On emploie **zu + infinitif** après :\ndes **verbes** : versuchen, vergessen, beginnen / anfangen, aufhören, vorhaben, hoffen, beschließen, sich entscheiden, sich weigern, empfehlen, erlauben, verbieten…\ndes **noms** : Lust haben, Zeit haben, die Möglichkeit, das Recht, die Pflicht, die Angst…\ndes **adjectifs** : es ist wichtig, schwer, leicht, verboten, möglich…\nL'infinitif avec zu va **à la fin** du groupe ; à l'infinitif passé : gemacht **zu haben**, gekommen **zu sein**.", "example": "Wir haben vor, einen Schulgarten anzulegen. Es ist wichtig, die Natur zu schützen. Jeder sollte das Recht haben, seine Meinung frei zu sagen. Er erinnert sich, Berlin 1989 besucht zu haben." },
+      { "type": "tableau", "title": "Où placer zu ?", "columns": ["Verbe", "Infinitif avec zu", "Exemple"], "rows": [
+        ["verbe simple", "zu lesen", "Ich habe keine Zeit, den Roman **zu lesen**."],
+        ["particule séparable", "einzukaufen, auszuwandern", "Er hat beschlossen, nach Kanada **auszuwandern**."],
+        ["préfixe inséparable", "zu verstehen, zu erklären", "Es ist schwer, diesen Text **zu verstehen**."],
+        ["verbe pronominal", "sich … zu engagieren", "Sie hat angefangen, **sich** für die Umwelt **zu engagieren**."],
+        ["infinitif passé", "gesehen zu haben, gefahren zu sein", "Er behauptet, den Film nie **gesehen zu haben**."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Exprimer le but : um … zu ou damit ?", "text": "**Um … zu + infinitif** : le sujet de la principale fait aussi l'action du but. Er lernt Deutsch, **um** in Wien **zu** studieren.\n**Damit + verbe conjugué à la fin** : obligatoire quand le sujet **change**. Der Lehrer spricht langsam, **damit** die Schüler ihn **verstehen**.\nAvec le même sujet, damit est possible, mais um … zu est plus naturel. Les verbes de modalité **wollen / möchten** ne s'emploient pas dans le but (ils sont déjà contenus dans damit / um … zu).", "example": "Viele Geflüchtete besuchen Kurse, um schneller Arbeit zu finden. Der Staat bietet Kurse an, damit die Geflüchteten schneller Arbeit finden." },
+      { "type": "tableau", "title": "Ohne et (an)statt", "columns": ["Structure", "Sens", "Exemple"], "rows": [
+        ["ohne … zu + infinitif (même sujet)", "sans + infinitif", "Er ging weg, **ohne** sich **zu** verabschieden."],
+        ["ohne dass + verbe à la fin (sujets différents)", "sans que", "Er ging weg, **ohne dass** wir es **merkten**."],
+        ["(an)statt … zu + infinitif (même sujet)", "au lieu de + infinitif", "**Anstatt** mit dem Auto **zu** fahren, nehme ich das Fahrrad."],
+        ["(an)statt dass + verbe à la fin", "au lieu que", "**Statt dass** die Stadt Wohnungen **baut**, baut sie Büros."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Zum et beim + infinitif substantivé", "text": "Un infinitif employé comme nom est **neutre** et prend une majuscule. **Zum + infinitif** exprime le but ou l'usage (zum Lesen = pour lire) ; **beim + infinitif** exprime la simultanéité (beim Lesen = en lisant, pendant la lecture).", "example": "Ich brauche eine Brille zum Lesen. Beim Lesen höre ich gern Musik. Beim Überqueren der Straße muss man aufpassen." },
+      { "type": "methode", "title": "Choisir entre um … zu et damit", "steps": [
+        "Je repère le sujet de la principale et celui qui doit réaliser le but.",
+        "C'est le même sujet ? → **um … zu + infinitif** à la fin, sans sujet exprimé.",
+        "Ce n'est pas le même sujet ? → **damit + sujet + compléments + verbe conjugué**.",
+        "Je supprime wollen / möchten s'ils traduisent seulement l'intention.",
+        "Je n'oublie ni la virgule, ni zu à l'intérieur d'un verbe séparable."
+      ], "example": "« Mes parents travaillent beaucoup pour que je puisse faire des études. » → sujets différents (mes parents / je) → Meine Eltern arbeiten viel, damit ich studieren kann." },
+      { "type": "attention", "title": "", "items": [
+        "**Pas de zu** après les modaux : Ich muss arbeiten (et non « muss zu arbeiten »), ni après werden, lassen, sehen, hören : Ich lasse das Auto reparieren.",
+        "**Um … zu** n'a jamais de sujet propre : « pour que mes parents soient contents » se dit **damit meine Eltern zufrieden sind**, jamais avec um … zu.",
+        "« Avoir le temps de », « avoir le droit de », « il est important de » : simplement **zu** + infinitif, sans um (Ich habe keine Zeit, auszugehen). Mais « trop … pour » se dit **zu + adjectif, um … zu** : Es ist zu spät, um auszugehen.",
+        "**Brauchen** à la forme négative se construit avec zu : Du brauchst nicht **zu** kommen (tu n'as pas besoin de venir)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec zu si nécessaire : « Ich habe vergessen, dich an…rufen. » / « Wir müssen mehr Sport … treiben. » / « Es ist verboten, hier … rauchen. »", "answer": "**anzurufen** (particule séparable : zu à l'intérieur) ; **pas de zu** après müssen (Wir müssen mehr Sport treiben) ; **zu rauchen**." },
+        { "question": "Reliez avec um … zu : « Sie spart Geld. Sie will eine Reise nach Wien machen. »", "answer": "**Sie spart Geld, um eine Reise nach Wien zu machen.** Même sujet ; on supprime will." },
+        { "question": "Reliez avec damit : « Die Stadt baut Fahrradwege. Die Menschen sollen weniger Auto fahren. »", "answer": "**Die Stadt baut Fahrradwege, damit die Menschen weniger Auto fahren.** Sujets différents ; verbe conjugué à la fin." },
+        { "question": "Reliez avec ohne … zu : « Er hat das Formular unterschrieben. Er hat es nicht gelesen. »", "answer": "**Er hat das Formular unterschrieben, ohne es zu lesen.**" },
+        { "question": "Traduisez : « Au lieu de prendre l'avion, beaucoup de jeunes voyagent en train. »", "answer": "**Anstatt zu fliegen (ou : das Flugzeug zu nehmen), reisen viele Jugendliche mit dem Zug.** L'infinitive en tête compte comme 1re place : inversion reisen viele Jugendliche." },
+        { "question": "Corrigez : « Ich lerne Deutsch, damit ich will in Berlin arbeiten. »", "answer": "**Ich lerne Deutsch, um in Berlin zu arbeiten.** (ou : …, damit ich in Berlin arbeiten kann.) Même sujet → um … zu ; pas de wollen dans le but ; avec damit, verbe conjugué à la fin." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Er hat vor, nach Kanada … »", "choix": ["zu auswandern", "auszuwandern", "auswandern", "ausgewandert"], "reponse": 1, "explication": "Verbe à particule séparable : zu s'insère entre la particule et le verbe." },
+    { "question": "Complétez : « Der Lehrer wiederholt die Regel, … alle Schüler sie verstehen. »", "choix": ["um", "ohne", "damit", "anstatt"], "reponse": 2, "explication": "Sujets différents (der Lehrer / alle Schüler) : damit + verbe à la fin." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Ich kann gut Deutsch zu sprechen.", "Ich kann gut Deutsch sprechen.", "Ich kann gut zu Deutsch sprechen.", "Ich kann gut Deutsch sprechen zu."], "reponse": 1, "explication": "Pas de zu après un verbe de modalité." },
+    { "question": "Que signifie « ohne ein Wort zu sagen » ?", "choix": ["Sans dire un mot", "Au lieu de dire un mot", "Pour dire un mot", "En disant un mot"], "reponse": 0, "explication": "Ohne … zu + infinitif = sans + infinitif." },
+    { "question": "Complétez : « Sie arbeitet in den Ferien, … Geld zu verdienen. »", "choix": ["damit", "dass", "für", "um"], "reponse": 3, "explication": "Même sujet, infinitif avec zu : um … zu." },
+    { "question": "Que signifie « beim Lesen » ?", "choix": ["Pour lire", "En lisant, pendant la lecture", "Sans lire", "Après avoir lu"], "reponse": 1, "explication": "Beim + infinitif substantivé exprime la simultanéité." },
+    { "question": "Complétez : « Es ist wichtig, die Natur … »", "choix": ["schützen", "zu schützen", "geschützt", "schützt"], "reponse": 1, "explication": "Après es ist wichtig, l'infinitif complément prend zu." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Wörterbuch der Konnektoren (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/konnektoren" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

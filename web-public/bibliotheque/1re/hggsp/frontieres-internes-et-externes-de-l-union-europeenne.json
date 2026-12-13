@@ -1,0 +1,188 @@
+{
+  "format": 1,
+  "id": "hggsp/frontieres-internes-et-externes-de-l-union-europeenne",
+  "titre": "Les frontières internes et externes de l'Union européenne",
+  "theme": "Thème 3 : Étudier les divisions politiques du monde : les frontières",
+  "resume": "Objet de travail conclusif : l'espace Schengen et le contrôle des frontières extérieures (venir en Europe, passer la frontière), les frontières d'un État adhérent (la Pologne) et les espaces transfrontaliers intra-européens.",
+  "dureeMin": 50,
+  "motsCles": ["Union européenne", "espace Schengen", "frontières extérieures", "Frontex", "migrations", "droit d'asile", "Pologne", "Biélorussie", "espaces transfrontaliers", "travailleurs frontaliers", "Luxembourg", "Grand Genève", "Interreg"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'**espace Schengen** (accord de 1985, appliqué depuis 1995) supprime les contrôles aux **frontières intérieures** entre 29 États européens (25 de l'UE et 4 hors UE) et renforce les **frontières extérieures** communes.",
+          "Les frontières extérieures sont contrôlées par les États situés en première ligne, aidés par l'agence européenne **Frontex** (créée en 2004) : visas, fichiers, barrières, patrouilles en mer.",
+          "**Venir en Europe** est difficile pour beaucoup de migrants : la Méditerranée est la frontière la plus meurtrière du monde (plus de 30 000 morts et disparus depuis 2014 selon l'OIM). La crise de 2015 a montré les désaccords entre États sur l'accueil des demandeurs d'asile.",
+          "Les frontières d'un **État adhérent** comme la **Pologne** sont doubles : **frontières intérieures** ouvertes avec l'Allemagne, la Tchéquie, la Slovaquie et la Lituanie ; **frontières extérieures** très surveillées avec la Russie, la Biélorussie (mur construit en 2022) et l'Ukraine.",
+          "À l'intérieur de l'UE, la frontière devient une **ressource** : des **espaces transfrontaliers** se développent (Luxembourg et ses frontaliers, Grand Genève, Eurométropole Lille-Courtrai-Tournai), soutenus par les programmes européens **Interreg**.",
+          "Les frontières intérieures peuvent être **rétablies temporairement** (terrorisme, migrations, Covid-19) : l'ouverture n'est jamais définitive."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'Union européenne concilie-t-elle l'ouverture de ses frontières intérieures et le contrôle de ses frontières extérieures, et comment les Européens vivent-ils ces frontières au quotidien ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "14 juin 1985", "event": "**Accord de Schengen** signé par la France, la RFA, la Belgique, le Luxembourg et les Pays-Bas." },
+          { "date": "1990", "event": "Convention d'application de l'accord de Schengen ; lancement des programmes **Interreg** de coopération transfrontalière." },
+          { "date": "26 mars 1995", "event": "**Entrée en application** de l'espace Schengen." },
+          { "date": "1999", "event": "Le traité d'Amsterdam intègre Schengen au droit de l'Union européenne." },
+          { "date": "2004", "event": "Création de l'agence **Frontex** (siège à Varsovie) ; entrée de dix nouveaux États dans l'UE, dont la Pologne." },
+          { "date": "Décembre 2007", "event": "La Pologne, les pays baltes, la Tchéquie, la Slovaquie, la Hongrie, la Slovénie et Malte entrent dans l'espace Schengen pour les frontières terrestres et maritimes." },
+          { "date": "2015", "event": "**Crise migratoire** : environ 1,3 million de demandes d'asile dans l'UE ; plusieurs États rétablissent des contrôles intérieurs (la France depuis novembre 2015)." },
+          { "date": "2021", "event": "La Biélorussie organise l'arrivée de migrants à la frontière polonaise ; la Pologne construit un mur, achevé en juin 2022." },
+          { "date": "2022", "event": "Invasion de l'Ukraine : des millions d'Ukrainiens entrent dans l'UE, accueillis grâce à la **protection temporaire**." },
+          { "date": "2023-2025", "event": "Entrée de la **Croatie** (2023), puis de la **Bulgarie** et de la **Roumanie** (2024 pour l'air et la mer, 1er janvier 2025 pour la terre) : 29 États membres." },
+          { "date": "2024", "event": "Adoption du **pacte européen sur la migration et l'asile**, appliqué à partir de juin 2026." },
+          { "date": "12 octobre 2025", "event": "Mise en service progressive du **système d'entrée/sortie** (EES), qui enregistre les empreintes et le visage des voyageurs non européens." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Espace Schengen", "definition": "Espace de libre circulation des personnes sans contrôle aux frontières intérieures, avec des règles communes pour les frontières extérieures et les visas de court séjour." },
+          { "term": "Frontière intérieure", "definition": "Frontière entre deux États membres de l'espace Schengen, franchie sans contrôle systématique." },
+          { "term": "Frontière extérieure", "definition": "Frontière de l'espace Schengen avec un pays tiers, aux points de passage terrestres, dans les ports et les aéroports, où les contrôles sont obligatoires." },
+          { "term": "Frontex", "definition": "Agence européenne de garde-frontières et de garde-côtes, créée en 2004 et renforcée depuis 2016 : elle aide les États à surveiller les frontières extérieures." },
+          { "term": "Règlement de Dublin", "definition": "Règle européenne selon laquelle une demande d'asile est en principe examinée par le premier pays de l'UE où le migrant est entré : elle fait peser l'essentiel de l'accueil sur les pays du Sud." },
+          { "term": "Demandeur d'asile et réfugié", "definition": "Un demandeur d'asile demande une protection ; il devient **réfugié** si l'État reconnaît qu'il est persécuté dans son pays (convention de Genève de 1951)." },
+          { "term": "Travailleur frontalier", "definition": "Personne qui habite dans un pays et travaille dans un pays voisin, en traversant la frontière chaque jour ou chaque semaine." },
+          { "term": "Interreg", "definition": "Programmes européens qui financent depuis 1990 des projets de coopération entre régions frontalières (transports, santé, formation)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les enjeux de Schengen et du contrôle aux frontières : venir en Europe, passer la frontière",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "Ouvrir les frontières intérieures, renforcer les frontières extérieures",
+        "text": "En **1985**, cinq pays signent à Schengen, au Luxembourg, un accord pour supprimer progressivement les contrôles à leurs frontières communes. Appliqué depuis le **26 mars 1995**, intégré au droit de l'UE en 1999, l'espace Schengen compte aujourd'hui **29 États** : 25 membres de l'UE (sans l'Irlande et Chypre) et quatre États non membres (Islande, Norvège, Suisse, Liechtenstein). Plus de 400 millions de personnes peuvent y circuler sans passeport.\n\nEn contrepartie, les États doivent **contrôler ensemble les frontières extérieures** : visa de court séjour commun, fichiers partagés (système d'information Schengen), coopération policière. Les pays situés aux marges (Grèce, Italie, Espagne, Pologne, Finlande…) assument l'essentiel de cette surveillance, avec l'aide de **Frontex**. Les contrôles se renforcent : barrières à **Ceuta et Melilla** (enclaves espagnoles au Maroc), à la frontière gréco-turque, à la frontière polono-biélorusse ; système d'entrée/sortie (EES) depuis 2025.\n\nLes frontières intérieures ne sont pas totalement effacées : le **code frontières Schengen** permet de rétablir des contrôles en cas de menace grave. Depuis 2015, plusieurs États l'ont fait de façon presque continue (France, Allemagne, Autriche, pays scandinaves), au nom de la lutte contre le terrorisme ou de l'immigration irrégulière. En 2020, la pandémie de Covid-19 a même conduit à fermer des frontières intérieures."
+      },
+      {
+        "type": "texte",
+        "title": "Venir en Europe : une frontière meurtrière et un débat politique",
+        "text": "Pour de nombreux migrants venus d'Afrique, du Proche-Orient ou d'Asie, **entrer légalement** dans l'UE est presque impossible sans visa. Beaucoup tentent la traversée de la **Méditerranée** sur des embarcations dangereuses (route de la Libye vers l'île italienne de **Lampedusa**, route de la Turquie vers les îles grecques, route de l'Atlantique vers les **Canaries**). Selon l'Organisation internationale pour les migrations, plus de 30 000 personnes sont mortes ou ont disparu en Méditerranée depuis 2014.\n\nLa **crise de 2015**, avec environ 1,3 million de demandes d'asile, surtout de Syriens, d'Afghans et d'Irakiens, a divisé l'Europe : l'Allemagne a accueilli largement, tandis que la Hongrie construisait une clôture et que plusieurs États refusaient la **répartition** des demandeurs d'asile. En 2016, l'UE a conclu un accord avec la **Turquie** pour qu'elle retienne les migrants sur son sol. La question des frontières est devenue un enjeu électoral majeur.\n\nLe **pacte sur la migration et l'asile**, adopté en 2024 et appliqué à partir de juin 2026, cherche un compromis : procédures plus rapides aux frontières extérieures et « solidarité obligatoire » entre États, qui peuvent soit accueillir des demandeurs d'asile, soit payer une contribution. Les associations de défense des droits de l'homme dénoncent les refoulements illégaux et les conditions d'enfermement."
+      },
+      {
+        "type": "partie",
+        "title": "Les frontières d'un État adhérent : l'exemple de la Pologne",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Des frontières intérieures ouvertes, des frontières extérieures sous tension",
+        "text": "La **Pologne** entre dans l'UE en **2004** et dans l'espace Schengen en **décembre 2007**. Ses frontières avec l'**Allemagne**, la **Tchéquie**, la **Slovaquie** et la **Lituanie** deviennent des **frontières intérieures** : on les franchit sans contrôle. La frontière germano-polonaise de l'Oder-Neisse, longtemps conflictuelle, devient un espace d'échanges : villes jumelles comme Francfort-sur-l'Oder et Słubice, travailleurs polonais en Allemagne, achats transfrontaliers. Ces frontières restent cependant fragiles : l'Allemagne contrôle toutes ses frontières terrestres depuis septembre 2024, et la Pologne a répondu en 2025 par des contrôles à ses frontières avec l'Allemagne et la Lituanie.\n\nÀ l'est, la Pologne garde une **frontière extérieure** de l'UE avec la **Russie** (enclave de Kaliningrad), la **Biélorussie** et l'**Ukraine**. En **2021**, le régime biélorusse d'Alexandre Loukachenko fait venir des migrants du Moyen-Orient pour les pousser vers la Pologne : c'est une **instrumentalisation** des migrations pour faire pression sur l'UE. La Pologne déclare l'état d'urgence, refoule les migrants et construit un **mur** d'environ 186 km et 5,5 m de haut, achevé le 30 juin 2022.\n\nÀ l'inverse, en **2022**, la frontière polono-ukrainienne s'ouvre largement aux réfugiés fuyant l'invasion russe : des millions de passages ont lieu et près d'un million d'Ukrainiens restent durablement en Pologne. La même frontière est ainsi **fermée** ou **ouverte** selon les personnes et les choix politiques. La Pologne est devenue un pays clé de la défense des frontières orientales de l'UE et de l'OTAN."
+      },
+      {
+        "type": "tableau",
+        "title": "Les frontières de la Pologne",
+        "columns": ["Frontière", "Type", "Caractéristiques"],
+        "rows": [
+          ["Allemagne", "Intérieure (Schengen)", "Ancienne frontière de conflit devenue frontière d'échanges ; contrôles temporaires depuis 2024-2025"],
+          ["Tchéquie, Slovaquie, Lituanie", "Intérieures", "Libre circulation, coopérations transfrontalières"],
+          ["Russie (Kaliningrad)", "Extérieure", "Frontière militarisée, tensions avec la Russie"],
+          ["Biélorussie", "Extérieure", "Crise migratoire de 2021, mur achevé en 2022"],
+          ["Ukraine", "Extérieure", "Accueil massif de réfugiés depuis 2022, aide militaire à l'Ukraine"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les espaces transfrontaliers intra-européens : passer et dépasser la frontière au quotidien",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "La frontière comme ressource",
+        "text": "À l'intérieur de l'UE, la frontière n'est plus un obstacle : elle devient une **ressource**. Les différences de salaires, d'impôts, de prix des logements ou de réglementation de part et d'autre attirent des **flux quotidiens**. Le **Luxembourg** en est l'exemple le plus frappant : près de la moitié de ses salariés sont des **travailleurs frontaliers**, environ 230 000 personnes en 2024, dont plus de la moitié vivent en France (Lorraine). Autour de **Genève**, plus de 100 000 frontaliers venus de France travaillent en Suisse ; le **Léman Express**, train transfrontalier mis en service en 2019, relie l'agglomération du Grand Genève.\n\nCes flux posent des **problèmes** : embouteillages, prix du logement qui explosent côté français, inégalités entre habitants, communes françaises qui financent des services sans percevoir les impôts des travailleurs. D'où la naissance d'une **coopération transfrontalière**. L'**Eurométropole Lille-Courtrai-Tournai** a été en 2008 le premier groupement européen de coopération territoriale (GECT). L'**hôpital de Cerdagne**, ouvert en 2014 à Puigcerdà en Espagne, soigne des patients français et espagnols. Entre Strasbourg et Kehl, un tramway franchit le Rhin depuis 2017. Les programmes **Interreg** financent ces projets depuis 1990.\n\nLa frontière intérieure reste pourtant présente : langues, systèmes de santé, droit du travail, fiscalité diffèrent. Et elle peut **réapparaître** brutalement : pendant la pandémie de Covid-19, en 2020, des frontaliers ont été bloqués, montrant que l'Europe sans frontières dépend des décisions des États."
+      },
+      {
+        "type": "carte",
+        "center": "Les frontières de l'Union européenne",
+        "branches": [
+          { "title": "Frontières intérieures", "items": ["Schengen (1985, 1995)", "29 États", "Contrôles temporaires possibles"] },
+          { "title": "Frontières extérieures", "items": ["Frontex", "Visas, EES", "Murs (Ceuta, Grèce, Pologne)"] },
+          { "title": "Venir en Europe", "items": ["Méditerranée meurtrière", "Crise de 2015", "Pacte asile 2024"] },
+          { "title": "Un État adhérent", "items": ["Pologne : ouest ouvert", "Est fermé (Biélorussie)", "Ukraine : accueil 2022"] },
+          { "title": "Espaces transfrontaliers", "items": ["Luxembourg", "Grand Genève", "Lille-Courtrai-Tournai", "Interreg"] }
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Les frontières de l'Union européenne : ouverture ou fermeture ? »",
+        "parts": [
+          { "title": "I. Des frontières intérieures ouvertes", "points": ["A. L'espace Schengen, de 1985 à aujourd'hui", "B. Des espaces transfrontaliers dynamiques (Luxembourg, Grand Genève)", "C. Une coopération encouragée par l'UE (Interreg, GECT)"] },
+          { "title": "II. Des frontières extérieures de plus en plus contrôlées", "points": ["A. Une surveillance commune (Frontex, visas, EES)", "B. Venir en Europe : une frontière meurtrière en Méditerranée", "C. Des désaccords entre États sur l'accueil (2015, pacte de 2024)"] },
+          { "title": "III. Des frontières mouvantes selon les contextes : l'exemple polonais", "points": ["A. Une frontière intérieure apaisée à l'ouest", "B. Une frontière extérieure fermée face à la Biélorussie", "C. Une frontière ouverte aux réfugiés ukrainiens, et des contrôles intérieurs qui reviennent"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Construire un croquis sur les frontières de l'UE",
+        "steps": [
+          "Je choisis un **titre** qui pose le problème : « L'Union européenne, des frontières ouvertes à l'intérieur, contrôlées à l'extérieur ».",
+          "**Partie 1 de la légende** : l'espace Schengen (aplat de couleur), les États de l'UE hors Schengen (Irlande, Chypre), les États hors UE dans Schengen.",
+          "**Partie 2** : les frontières extérieures sous pression (trait épais) et les murs (figuré spécial), les routes migratoires (flèches), les points de passage (Lampedusa, Canaries, Ceuta, Evros, frontière polono-biélorusse).",
+          "**Partie 3** : les espaces transfrontaliers (cercles) et les flux de frontaliers (petites flèches).",
+          "Je vérifie que chaque figuré de la carte est dans la légende, et inversement."
+        ],
+        "example": ""
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Espace Schengen et Union européenne ne coïncident pas : l'**Irlande** et **Chypre** sont dans l'UE mais pas dans Schengen ; la **Suisse** et la **Norvège** sont dans Schengen mais pas dans l'UE.",
+          "Schengen ne supprime pas les frontières : il supprime les **contrôles systématiques** aux frontières intérieures, qui peuvent être rétablis.",
+          "Ne confonds pas **migrant**, **demandeur d'asile** et **réfugié** : ce sont trois statuts différents.",
+          "Frontex n'est pas une police européenne qui remplace les États : elle les **aide** ; les contrôles restent sous leur responsabilité."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Schengen : signé en **1985**, appliqué en **1995**, 29 États en **2025**.",
+          "Les trois jalons du programme = trois échelles : l'UE (Schengen), un État (la Pologne), le local (les espaces transfrontaliers).",
+          "Pour la Pologne, retiens le contraste : mur face à la Biélorussie (2022), accueil des Ukrainiens (2022)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Qu'est-ce que l'espace Schengen et quels en sont les principes ?", "answer": "C'est un espace de libre circulation des personnes créé par l'accord de 1985 (appliqué depuis 1995). Il supprime les contrôles systématiques aux frontières intérieures entre 29 États européens (25 de l'UE, plus l'Islande, la Norvège, la Suisse et le Liechtenstein). En contrepartie, les États contrôlent ensemble les frontières extérieures : visa commun de court séjour, fichiers partagés, coopération policière, agence Frontex. Les contrôles intérieurs peuvent être rétablis temporairement en cas de menace grave." },
+          { "question": "Pourquoi la Méditerranée est-elle qualifiée de frontière la plus meurtrière du monde ?", "answer": "Parce que, faute de voies légales d'entrée, de nombreux migrants tentent de la traverser sur des embarcations dangereuses, depuis la Libye, la Tunisie ou la Turquie. Naufrages, surcharge, absence de secours expliquent le nombre de victimes : plus de 30 000 morts et disparus depuis 2014 selon l'Organisation internationale pour les migrations." },
+          { "question": "Montre que les frontières de la Pologne sont à la fois intérieures et extérieures.", "answer": "Depuis son entrée dans Schengen (2007), la Pologne a des frontières intérieures avec l'Allemagne, la Tchéquie, la Slovaquie et la Lituanie : on les franchit sans contrôle et elles deviennent des espaces d'échanges, même si des contrôles temporaires y ont été rétablis en 2024-2025. Elle a aussi des frontières extérieures de l'UE avec la Russie (Kaliningrad), la Biélorussie et l'Ukraine. Face à la Biélorussie, qui a instrumentalisé les migrants en 2021, elle a construit un mur achevé en 2022 ; face à l'Ukraine, elle a ouvert sa frontière aux réfugiés de la guerre." },
+          { "question": "En quoi le Luxembourg illustre-t-il la notion d'espace transfrontalier ?", "answer": "Le Luxembourg attire environ 230 000 travailleurs frontaliers (2024), près de la moitié de ses salariés, dont plus de la moitié viennent de France, les autres de Belgique et d'Allemagne. Les salaires plus élevés et l'emploi abondant créent des flux quotidiens massifs. Ces flux entraînent des embouteillages, une hausse des prix du logement côté français et des déséquilibres fiscaux, ce qui pousse à coopérer (transports, aménagement). La frontière y est une ressource et une contrainte." },
+          { "question": "Question problématisée : l'Union européenne est-elle un espace sans frontières ?", "answer": "En partie : l'espace Schengen supprime depuis 1995 les contrôles aux frontières intérieures et des espaces transfrontaliers se développent (Luxembourg, Grand Genève, Eurométropole Lille-Courtrai-Tournai). Mais les frontières n'ont pas disparu : les contrôles intérieurs reviennent régulièrement (depuis 2015, pendant le Covid-19, en Allemagne et en Pologne en 2024-2025), et les frontières extérieures sont de plus en plus contrôlées (Frontex, murs, EES), au prix de drames en Méditerranée. L'UE est donc un espace ouvert à l'intérieur, mais entouré de frontières renforcées." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année l'accord de Schengen est-il signé ?", "choix": ["1957", "1985", "1995", "2004"], "reponse": 1, "explication": "Signé en 1985 par cinq États, il entre en application le 26 mars 1995." },
+    { "question": "Quel État de l'UE ne fait pas partie de l'espace Schengen ?", "choix": ["La Croatie", "La Pologne", "L'Irlande", "La Roumanie"], "reponse": 2, "explication": "L'Irlande et Chypre sont hors Schengen ; la Croatie est entrée en 2023, la Roumanie en 2024-2025." },
+    { "question": "Quel est le rôle de Frontex ?", "choix": ["Juger les demandes d'asile", "Aider les États à surveiller les frontières extérieures", "Délivrer les passeports européens", "Gérer les programmes Interreg"], "reponse": 1, "explication": "L'agence, créée en 2004 et installée à Varsovie, soutient les garde-frontières nationaux." },
+    { "question": "Avec quel pays la Pologne a-t-elle construit un mur en 2022 ?", "choix": ["La Biélorussie", "L'Ukraine", "L'Allemagne", "La Lituanie"], "reponse": 0, "explication": "Après l'instrumentalisation des migrants par le régime de Loukachenko en 2021." },
+    { "question": "Que dit le règlement de Dublin ?", "choix": ["Les migrants choisissent leur pays d'accueil", "Les demandes d'asile sont réparties à égalité entre les États", "La demande d'asile est en principe examinée par le premier pays d'entrée", "L'asile est accordé par la Commission européenne"], "reponse": 2, "explication": "Cette règle fait peser l'essentiel de l'accueil sur les pays de première entrée (Italie, Grèce, Espagne)." },
+    { "question": "Quel pays européen compte près de la moitié de salariés frontaliers ?", "choix": ["La Belgique", "La Suisse", "L'Allemagne", "Le Luxembourg"], "reponse": 3, "explication": "Environ 230 000 frontaliers en 2024, venus surtout de France, de Belgique et d'Allemagne." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Espace Schengen (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Espace_Schengen" },
+    { "titre": "STATEC, Emploi salarié au 4e trimestre 2024 (note n° 13, avril 2025)", "url": "https://statistiques.public.lu/dam-assets/actualite/2025/stn13-emploi-salarie/stn13-emploi-salarie-2024q4.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

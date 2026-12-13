@@ -1,0 +1,230 @@
+{
+  "format": 1,
+  "id": "francais-bac/figures-de-style-et-procedes",
+  "titre": "Figures de style et procédés d'écriture",
+  "theme": "Outils d'analyse",
+  "resume": "Les figures de style à connaître (analogie, substitution, opposition, insistance, atténuation, sonorités et construction), les principaux procédés d'écriture et les registres, avec des exemples tirés de textes célèbres et la méthode pour les analyser.",
+  "dureeMin": 50,
+  "motsCles": ["figures de style", "procédés d'écriture", "métaphore", "comparaison", "antithèse", "oxymore", "hyperbole", "litote", "anaphore", "champ lexical", "registres", "énonciation"],
+  "fiche": {
+    "label": "Fiche outil",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **figure de style** est une manière particulière de dire, qui produit un effet : image, insistance, contraste, atténuation…",
+          "Nommer la figure ne suffit pas : il faut toujours dire **ce qu'elle produit** et **ce qu'elle montre** dans le texte.",
+          "Les **procédés d'écriture** vont au-delà des figures : champs lexicaux, énonciation, temps verbaux, types de phrases, rythme, ponctuation, versification, registres.",
+          "Une bonne analyse tient en trois temps : **citation, procédé, interprétation**."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un procédé",
+        "steps": [
+          "Cite précisément le passage, entre guillemets.",
+          "Nomme le procédé avec le terme exact.",
+          "Explique comment il fonctionne : ce qui est comparé, opposé, répété…",
+          "Interprète : quel effet sur le lecteur, quel sens dans le texte ?"
+        ],
+        "example": "« Ma jeunesse ne fut qu'un ténébreux orage » (Baudelaire, « L'Ennemi ») : métaphore. La jeunesse est assimilée à un orage, sans outil de comparaison. L'image traduit la violence et l'obscurité de ces années ; la tournure « ne fut qu'un » insiste : rien d'autre ne les a remplies. Le vers suivant prolonge l'image en métaphore filée : « Traversé çà et là par de brillants soleils »."
+      },
+      {
+        "type": "definitions",
+        "title": "Figures d'analogie (les images)",
+        "items": [
+          { "term": "Comparaison", "definition": "Rapproche deux éléments grâce à un outil de comparaison (comme, tel, pareil à, semblable à, ressembler…). « Le Poëte est semblable au prince des nuées » (Baudelaire, « L'Albatros »)." },
+          { "term": "Métaphore", "definition": "Rapproche deux éléments sans outil de comparaison. « Ma jeunesse ne fut qu'un ténébreux orage » (Baudelaire)." },
+          { "term": "Métaphore filée", "definition": "Métaphore prolongée sur plusieurs mots ou plusieurs phrases, avec un même réseau d'images." },
+          { "term": "Personnification", "definition": "Attribue des caractères humains à une chose, un animal ou une idée. « La rue assourdissante autour de moi hurlait » (Baudelaire, « À une passante »)." },
+          { "term": "Allégorie", "definition": "Représente une idée abstraite par une figure concrète, souvent avec une majuscule : la Mort et sa faux, la Justice et sa balance." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Figures de substitution",
+        "items": [
+          { "term": "Métonymie", "definition": "Désigne une chose par une autre qui lui est liée (le contenant pour le contenu, le lieu pour ses habitants…) : boire un verre ; tout le village est venu." },
+          { "term": "Synecdoque", "definition": "Variété de métonymie qui désigne le tout par une partie (ou l'inverse) : « les voiles au loin » (Hugo) pour les bateaux." },
+          { "term": "Périphrase", "definition": "Remplace un mot par une expression plus longue qui le décrit : l'astre du jour (le soleil) ; « ces rois de l'azur » (Baudelaire) pour les albatros." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Figures d'opposition",
+        "items": [
+          { "term": "Antithèse", "definition": "Rapproche dans une même phrase deux mots ou deux idées opposés. « le jour pour moi sera comme la nuit » (Hugo)." },
+          { "term": "Oxymore", "definition": "Associe dans un même groupe deux termes contradictoires. « Cette obscure clarté qui tombe des étoiles » (Corneille, Le Cid) ; « cette boucherie héroïque » (Voltaire, Candide)." },
+          { "term": "Chiasme", "definition": "Construction croisée de type A-B / B-A. « il faut manger pour vivre, et non pas vivre pour manger » (Molière, L'Avare)." },
+          { "term": "Paradoxe", "definition": "Énoncé qui va contre l'opinion commune ou semble contradictoire. « Ses ailes de géant l'empêchent de marcher » (Baudelaire)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Figures d'insistance et d'amplification",
+        "items": [
+          { "term": "Anaphore", "definition": "Répétition d'un mot ou d'un groupe en tête de vers, de phrase ou de proposition. « J'irai par la forêt, j'irai par la montagne » (Hugo)." },
+          { "term": "Accumulation (énumération)", "definition": "Succession de termes de même nature ou de même fonction. « Seul, inconnu, le dos courbé, les mains croisées » (Hugo)." },
+          { "term": "Gradation", "definition": "Succession de termes d'intensité croissante (ou décroissante). « va, cours, vole, et nous venge » (Corneille, Le Cid)." },
+          { "term": "Hyperbole", "definition": "Exagération qui met en relief : je te l'ai dit mille fois ; mourir de rire." },
+          { "term": "Parallélisme", "definition": "Reprise d'une même construction. « L'un agace son bec avec un brûle-gueule, / L'autre mime, en boitant, l'infirme qui volait ! » (Baudelaire)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Figures d'atténuation et de détour",
+        "items": [
+          { "term": "Litote", "definition": "Dire moins pour faire entendre plus, souvent par une négation. « Va, je ne te hais point » (Corneille, Le Cid) : Chimène laisse entendre qu'elle aime Rodrigue." },
+          { "term": "Euphémisme", "definition": "Adoucit une réalité pénible ou choquante : il nous a quittés (il est mort)." },
+          { "term": "Ironie, antiphrase", "definition": "Dire le contraire de ce que l'on pense pour critiquer ou se moquer. « Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées » (Voltaire, Candide), juste avant le récit d'un massacre." },
+          { "term": "Prétérition", "definition": "Annoncer qu'on ne parlera pas d'une chose tout en en parlant : je ne vous dirai pas combien j'ai souffert." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Figures de sonorité et de construction",
+        "items": [
+          { "term": "Allitération", "definition": "Répétition d'un même son consonne. « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine, Andromaque) : le son [s] imite le sifflement des serpents." },
+          { "term": "Assonance", "definition": "Répétition d'un même son voyelle. « Les sanglots longs / Des violons / De l'automne » (Verlaine) : les sons « on » et « o » font entendre une plainte longue et sourde." },
+          { "term": "Paronomase", "definition": "Rapproche des mots aux sons proches mais de sens différents : qui se ressemble s'assemble." },
+          { "term": "Zeugma", "definition": "Rattache à un même mot deux éléments de nature différente, souvent concret et abstrait. « Vêtu de probité candide et de lin blanc » (Hugo, « Booz endormi »)." },
+          { "term": "Apostrophe", "definition": "Interpellation directe d'une personne ou d'une chose. « Nature, berce-le chaudement : il a froid » (Rimbaud, « Le Dormeur du val »)." },
+          { "term": "Question rhétorique", "definition": "Question qui n'attend pas de réponse et équivaut à une affirmation : qui pourrait accepter cela ?" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les procédés d'écriture à observer",
+        "columns": ["Procédé", "Ce qu'on observe", "Ce que cela peut montrer"],
+        "rows": [
+          ["Champ lexical", "Ensemble de mots liés à un même thème", "Le thème dominant, une atmosphère, une évolution"],
+          ["Énonciation", "Qui parle, à qui (je, tu, nous, on), où, quand", "L'engagement de celui qui parle, une adresse au lecteur, le lyrisme"],
+          ["Modalisation", "Mots qui montrent le degré de certitude ou le jugement : peut-être, sans doute, hélas, mots mélioratifs ou péjoratifs", "Le point de vue et les sentiments de celui qui parle"],
+          ["Point de vue (focalisation)", "Narrateur omniscient (focalisation zéro), interne (par un personnage) ou externe (de l'extérieur)", "Ce que le lecteur sait ou ignore, son rapport au personnage"],
+          ["Temps verbaux", "Alternance passé simple / imparfait, présent, futur", "Premier plan et arrière-plan, rupture, certitude"],
+          ["Types de phrases et ponctuation", "Phrases déclaratives, interrogatives, exclamatives, injonctives ; points de suspension", "Émotion, hésitation, interpellation"],
+          ["Rythme", "Longueur des phrases, rythme binaire ou ternaire, phrases brèves", "Accélération, solennité, effet de chute"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Les registres",
+        "items": [
+          { "term": "Lyrique", "definition": "Expression des sentiments personnels (amour, deuil, mélancolie), souvent à la 1re personne." },
+          { "term": "Épique", "definition": "Amplification d'exploits héroïques et de combats : hyperboles, pluriels, grandeur." },
+          { "term": "Tragique", "definition": "Le personnage est écrasé par une force (destin, dieux, passion) à laquelle il ne peut échapper." },
+          { "term": "Pathétique", "definition": "Cherche à émouvoir le lecteur par la souffrance d'un personnage, à susciter la pitié." },
+          { "term": "Comique", "definition": "Fait rire : comique de mots, de gestes, de situation, de caractère, de répétition." },
+          { "term": "Satirique, ironique", "definition": "Se moque pour critiquer des personnes, des institutions ou des mœurs." },
+          { "term": "Polémique", "definition": "Attaque vivement un adversaire ou une idée : ton virulent, interpellations." },
+          { "term": "Fantastique", "definition": "Fait surgir l'inexplicable dans un cadre réaliste et laisse hésiter entre explication rationnelle et surnaturelle." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Comparaison ou métaphore : la comparaison a un outil (comme, tel…), la métaphore n'en a pas.",
+          "Allitération = consonnes ; assonance = voyelles.",
+          "Antithèse : deux termes opposés dans une phrase ; oxymore : deux termes contradictoires réunis dans un même groupe.",
+          "Litote (dire moins pour suggérer plus) et euphémisme (adoucir) ne sont pas la même chose.",
+          "Ne fais pas la chasse aux figures : une figure n'a d'intérêt que si tu l'interprètes."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Classe les figures par familles (images, substitution, opposition, insistance, atténuation, sons et construction) : elles se retiennent mieux.",
+          "Apprends un exemple célèbre pour chaque figure : il te servira de modèle.",
+          "Varie les verbes d'analyse : souligne, met en relief, suggère, dramatise, crée un contraste, rend sensible."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "« Cette obscure clarté qui tombe des étoiles » (Corneille) : quelle figure ? Quel effet ?",
+            "answer": "Un oxymore : « obscure » et « clarté » sont contradictoires. Il rend la faible lumière de la nuit étoilée et crée une atmosphère à la fois belle et mystérieuse, au moment où Rodrigue raconte le combat nocturne contre les Maures."
+          },
+          {
+            "question": "« le jour pour moi sera comme la nuit » (Hugo) : comparaison ou métaphore ?",
+            "answer": "Comparaison, grâce à l'outil « comme » ; elle se double d'une antithèse entre « jour » et « nuit » : le deuil efface toute lumière."
+          },
+          {
+            "question": "Quelle figure dans « les voiles au loin descendant vers Harfleur » (Hugo) ?",
+            "answer": "Une synecdoque : la voile, partie du bateau, désigne le bateau tout entier."
+          },
+          {
+            "question": "Analyse le son dans « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine).",
+            "answer": "Allitération en [s] (sont, ces, serpents, sifflent, sur) : le son imite le sifflement des serpents. Oreste, saisi par la folie, croit voir les Furies, divinités de la vengeance à la chevelure de serpents : le vers rend son hallucination presque audible."
+          },
+          {
+            "question": "Pourquoi « Va, je ne te hais point » est-il une litote ?",
+            "answer": "Chimène dit seulement qu'elle ne hait pas Rodrigue, mais elle fait entendre beaucoup plus : qu'elle l'aime encore, alors qu'il a tué son père. La négation atténuée permet d'avouer un sentiment interdit."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle est la différence entre une comparaison et une métaphore ?",
+      "choix": ["La métaphore est plus longue", "La comparaison utilise un outil de comparaison", "La comparaison est toujours en vers", "Il n'y en a pas"],
+      "reponse": 1,
+      "explication": "La comparaison a un outil (comme, tel, semblable à…) ; la métaphore n'en a pas."
+    },
+    {
+      "question": "« Cette boucherie héroïque » (Voltaire) est…",
+      "choix": ["une litote", "une anaphore", "un oxymore", "une périphrase"],
+      "reponse": 2,
+      "explication": "« Boucherie » et « héroïque » sont contradictoires : l'oxymore dénonce ironiquement la guerre."
+    },
+    {
+      "question": "La répétition d'un son consonne s'appelle…",
+      "choix": ["une allitération", "une assonance", "une paronomase", "un chiasme"],
+      "reponse": 0,
+      "explication": "Allitération : consonnes ; assonance : voyelles."
+    },
+    {
+      "question": "« Va, cours, vole, et nous venge » (Corneille) contient…",
+      "choix": ["un euphémisme", "un chiasme", "une métonymie", "une gradation"],
+      "reponse": 3,
+      "explication": "Les verbes vont du moins rapide au plus rapide : c'est une gradation."
+    },
+    {
+      "question": "« Il faut manger pour vivre, et non pas vivre pour manger » est construit en…",
+      "choix": ["chiasme", "anaphore", "zeugma", "hyperbole"],
+      "reponse": 0,
+      "explication": "Structure croisée A-B / B-A : manger / vivre, vivre / manger."
+    },
+    {
+      "question": "« Il nous a quittés » pour « il est mort » est…",
+      "choix": ["une litote", "un euphémisme", "une hyperbole", "une antiphrase"],
+      "reponse": 1,
+      "explication": "L'euphémisme adoucit une réalité pénible."
+    },
+    {
+      "question": "Quel registre cherche à susciter la pitié du lecteur ?",
+      "choix": ["Épique", "Comique", "Pathétique", "Polémique"],
+      "reponse": 2,
+      "explication": "Le registre pathétique émeut le lecteur par la souffrance d'un personnage."
+    },
+    {
+      "question": "« Vêtu de probité candide et de lin blanc » (Hugo) est un exemple de…",
+      "choix": ["personnification", "litote", "allégorie", "zeugma"],
+      "reponse": 3,
+      "explication": "Le participe « vêtu » est relié à un élément abstrait (la probité) et à un élément concret (le lin) : c'est un zeugma."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Corneille, Le Cid, acte IV (Wikisource)", "url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Ginn/Acte_IV" },
+    { "titre": "Voltaire, Candide, chapitre III (Wikisource)", "url": "https://fr.wikisource.org/wiki/Candide,_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_3" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

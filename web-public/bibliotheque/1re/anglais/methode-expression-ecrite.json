@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "anglais/methode-expression-ecrite",
+  "titre": "Méthode : l'expression écrite",
+  "theme": "Méthode",
+  "resume": "Réussir un sujet d'expression écrite en anglais : critères de notation, analyse du sujet, plan, codes de l'essai, de la lettre, de l'article et du discours, connecteurs, relecture, copie modèle et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["expression écrite", "essay", "argumentation", "lettre", "article", "discours", "connecteurs", "plan", "relecture", "méthode", "évaluation", "bac"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le sujet d'expression écrite se fonde sur **une ou deux questions** liées à la thématique des documents étudiés ; il peut s'appuyer sur une **image**. On écrit **en anglais**.",
+          "La copie est notée sur quatre critères : la **qualité du contenu** (traiter le sujet, avec des références culturelles), la **cohérence** (organisation, connecteurs), la **correction** de la langue et la **richesse** (vocabulaire, structures variées).",
+          "Avant d'écrire : **analyser le sujet** (type de texte, destinataire, registre, point de vue), chercher des idées, faire un **plan**.",
+          "Après avoir écrit : **relire** avec une liste de vérification (temps, accords, -s de la 3e personne, prépositions, orthographe) et **compter les mots** demandés."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les quatre critères de la grille officielle",
+        "columns": ["Critère", "Niveau B1", "Niveau B2"],
+        "rows": [
+          ["Qualité du contenu", "Texte intelligible et assez développé, quelques références (inter)culturelles", "Texte clair, détaillé, efficace, appuyé sur des références (inter)culturelles pertinentes"],
+          ["Cohérence", "Point de vue exposé et illustré, récit cohérent", "Argumentation ou récit qui montre les liens entre faits et idées"],
+          ["Correction de la langue", "Bonne maîtrise des structures simples ; erreurs qui ne gênent pas la lecture", "Bonne maîtrise des structures courantes ; erreurs sur les structures complexes sans malentendu"],
+          ["Richesse de la langue", "Vocabulaire limité, avec périphrases et répétitions", "Lexique et structures assez étendus pour être précis et varié"]
+        ]
+      },
+      { "type": "partie", "title": "Avant d'écrire", "subtitle": "Analyser et planifier" },
+      {
+        "type": "methode",
+        "title": "De la consigne au plan",
+        "steps": [
+          "**Je lis la consigne deux fois** et j'entoure les mots-clés : le type de texte (essay, letter, article, speech, diary, dialogue, review, story), le **destinataire**, la **situation**, la **longueur** demandée, ce qu'il faut faire (describe, explain, argue, imagine).",
+          "**Je reformule la question** pour en faire une problématique : « Should… ? » → est-ce souhaitable, pour qui, à quelles conditions ?",
+          "**Je cherche des idées** pendant 5 minutes, au brouillon, en anglais si possible : arguments pour, arguments contre, exemples tirés des documents étudiés et des axes du programme.",
+          "**Je fais un plan** : introduction, deux ou trois paragraphes (une idée principale par paragraphe + un exemple), conclusion.",
+          "**Je prépare mes outils** : 5 ou 6 connecteurs, 5 mots de vocabulaire précis sur le thème, une ou deux structures riches (passif, conditionnel, comparatif, relative)."
+        ],
+        "example": "Sujet : « Your town wants to close its centre to cars. Write a letter to the local newspaper to give your opinion (150 words). » Type : lettre formelle à un journal ; destinataire : le rédacteur en chef et les lecteurs ; registre : soutenu ; il faut donner un avis argumenté. Plan : formule d'appel → présentation de la situation et de mon avis → deux arguments avec exemples → une concession (commerçants) → conclusion et formule finale."
+      },
+      { "type": "partie", "title": "Les codes de chaque type de texte", "subtitle": "À connaître" },
+      {
+        "type": "tableau",
+        "title": "Respecter le format demandé",
+        "columns": ["Type de texte", "Codes à respecter", "Formules utiles"],
+        "rows": [
+          ["Essay (texte argumentatif)", "Introduction qui pose le problème, paragraphes argumentés, conclusion qui répond à la question", "Nowadays… / It is often said that… / To conclude, …"],
+          ["Formal letter / email", "Formule d'appel et de fin adaptées, registre soutenu, pas de contractions", "Dear Sir or Madam, … Yours faithfully ; Dear Mr Smith, … Yours sincerely"],
+          ["Informal letter / email", "Ton amical, contractions possibles, questions au destinataire", "Hi Tom, / Dear Tom, … Best wishes, / Love, / Take care,"],
+          ["Article", "Titre accrocheur, introduction qui capte l'attention, paragraphes courts, faits et témoignages", "Have you ever wondered…? / According to…"],
+          ["Speech (discours)", "Interpeller le public, questions rhétoriques, répétitions, appel à l'action", "Ladies and gentlemen, / Let's imagine… / Together, we can…"],
+          ["Diary / story (récit)", "Première personne, temps du passé, sentiments, dialogues possibles", "Dear Diary, / I couldn't believe my eyes. / Suddenly…"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Connecteurs pour structurer",
+        "columns": ["Pour…", "Connecteurs"],
+        "rows": [
+          ["Introduire, ordonner", "First of all, to begin with, firstly, secondly, then, finally"],
+          ["Ajouter", "moreover, furthermore, in addition, besides, what's more"],
+          ["Opposer, nuancer", "however, yet, on the other hand, whereas, although + sujet-verbe, despite + nom ou V-ing"],
+          ["Exprimer la cause", "because, since, as, because of + nom, due to + nom"],
+          ["Exprimer la conséquence", "so, therefore, consequently, as a result, that is why"],
+          ["Illustrer", "for instance, for example, such as, like"],
+          ["Conclure", "to conclude, to sum up, all in all, in a nutshell"]
+        ]
+      },
+      { "type": "partie", "title": "Une copie modèle", "subtitle": "Essay" },
+      {
+        "type": "exemple",
+        "title": "Sujet : « Can art help change society? » (140 mots environ)",
+        "statement": "Rédige un essai argumenté. Le plan attendu : introduction, arguments en faveur, limite ou nuance, conclusion personnelle.",
+        "solution": "Throughout history, artists have tried to influence the world they live in. But can art really help change society?\n\nFirst of all, art can raise awareness. During the Great Depression, Dorothea Lange's photograph Migrant Mother showed the poverty of farm workers to millions of Americans. Similarly, songs like Strange Fruit, sung by Billie Holiday in 1939, denounced racism at a time when few people dared to speak out. Moreover, art touches our emotions, which makes a message more powerful than a speech.\n\nHowever, art alone cannot change laws. Paintings and songs do not vote, and official portraits or propaganda posters show that art can also serve those in power.\n\nTo conclude, I believe art is not a magic weapon, but it can be a catalyst: it makes people think, and thinking is the first step towards change.\n\n(137 mots. On remarque : une question dans l'introduction, un paragraphe par idée, des exemples précis tirés de l'axe Art et pouvoir, des connecteurs variés, une conclusion qui répond clairement.)"
+      },
+      {
+        "type": "liste",
+        "title": "Ma liste de relecture",
+        "items": [
+          "**Temps** : prétérit pour un fait daté (in 1939, last year), present perfect pour un bilan qui dure (since, for, ever, never).",
+          "**3e personne du singulier** au présent simple : she think**s**, it show**s**, everybody know**s**.",
+          "**Accords** : this / these, people **are**, the police **are**, information **is**, news **is**.",
+          "**Adjectifs invariables** et placés avant le nom : important problems (pas *importants problems*).",
+          "**Prépositions** : depend **on**, interested **in**, different **from**, look forward **to** + V-ing.",
+          "**Majuscules** : jours, mois, nationalités, langues (Monday, July, French, English).",
+          "**Pas de contractions** dans un texte formel : do not, cannot, it is."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Erreurs qui coûtent des points",
+        "items": [
+          "**Hors sujet** ou sujet traité à moitié : réponds à toutes les questions posées, et à la question exacte.",
+          "**Récitation** d'un texte appris par cœur sans rapport avec la consigne : le correcteur le voit tout de suite.",
+          "**Traduire du français** dans sa tête mot à mot : préfère des phrases simples et justes à des phrases longues et fausses.",
+          "**Oublier le type de texte** : pas de formule d'appel dans une lettre, pas de titre dans un article.",
+          "**Ignorer la longueur** : un texte trop court ne développe pas assez ; un texte beaucoup trop long multiplie les erreurs."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour enrichir sa copie",
+        "items": [
+          "Remplace les mots passe-partout : good → beneficial, valuable ; bad → harmful, damaging ; very big → huge, massive ; a lot of → plenty of, numerous.",
+          "Place une **structure riche** par paragraphe : passif (It is often said that…), conditionnel (If we did not act, …), relative (people who…), comparatif (the more…, the more…).",
+          "Cite une **référence culturelle précise** (œuvre, date, personne) vue en cours : c'est un critère de la grille.",
+          "Termine par une **ouverture** : une question, un souhait (I wish…), un appel à agir."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Analyse ce sujet : « You have just spent a week in Vancouver. Write an email to your English pen friend to tell him about your trip (120 words). »", "answer": "Type : email informel ; destinataire : un correspondant (ami) ; registre familier (contractions possibles) ; il faut raconter (temps du passé : prétérit) et exprimer des impressions. Plan : Hi…, / ce que j'ai fait (lieux, activités) / ce qui m'a surpris ou plu / question à l'ami / Best wishes, + prénom." },
+          { "question": "Améliore cette phrase avec un connecteur et un vocabulaire plus précis : « Tourism is good for the economy. Tourism is bad for the environment. »", "answer": "Exemple : Although tourism is beneficial to the economy, it can be extremely harmful to the environment. (ou : Tourism boosts the economy; however, it damages fragile ecosystems.)" },
+          { "question": "Corrige les erreurs : « Nowadays, the people thinks that the informations on Internet is always true, but it depend of the website. »", "answer": "Nowadays, people think that the information on the Internet is always true, but it depends on the website. (people sans the au sens général et verbe au pluriel ; information indénombrable ; the Internet ; depend on ; -s à la 3e personne.)" },
+          { "question": "Écris l'introduction (3 phrases) d'un essai sur : « Should space be open to private companies? »", "answer": "Exemple : Since SpaceX sent astronauts to the International Space Station in 2020, private companies have played a growing role in space exploration. Some people see it as a great opportunity for progress, while others fear that space will become a new Wild West. So, should space be open to private companies?" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle formule de fin convient à une lettre formelle commençant par « Dear Sir or Madam » ?", "choix": ["Love,", "Yours faithfully,", "See you soon,", "Cheers,"], "reponse": 1, "explication": "Dear Sir or Madam → Yours faithfully ; Dear Mr Smith → Yours sincerely." },
+    { "question": "Quel connecteur exprime une conséquence ?", "choix": ["However", "Although", "Therefore", "Moreover"], "reponse": 2, "explication": "Therefore = donc, par conséquent. However et although opposent, moreover ajoute." },
+    { "question": "Lequel de ces critères n'est PAS dans la grille de l'expression écrite ?", "choix": ["La qualité du contenu", "La cohérence", "La richesse de la langue", "La beauté de l'écriture manuscrite"], "reponse": 3, "explication": "La grille évalue le contenu, la cohérence, la correction et la richesse de la langue." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Despite the rain, they went out.", "Despite it was raining, they went out.", "Despite of the rain, they went out.", "Although the rain, they went out."], "reponse": 0, "explication": "Despite + nom ou V-ing ; although + sujet + verbe (Although it was raining…)." },
+    { "question": "Que faire en premier face à un sujet d'expression écrite ?", "choix": ["Écrire directement au propre", "Analyser la consigne : type de texte, destinataire, longueur", "Recopier un texte appris par cœur", "Traduire la consigne en français"], "reponse": 1, "explication": "L'analyse du sujet évite le hors-sujet et les erreurs de format." },
+    { "question": "Quelle forme est correcte ?", "choix": ["The informations are useful.", "An information is useful.", "The information is useful.", "Informations is useful."], "reponse": 2, "explication": "Information est indénombrable : pas de -s, pas d'article an, verbe au singulier." }
+  ],
+  "sources": [
+    { "titre": "Évaluations ponctuelles de langues vivantes A et B (note de service, BO n° 30 du 23 juillet 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo30/MENE2618195N" },
+    { "titre": "Éduscol : grilles d'évaluation des compétences en langues vivantes", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/grilles-d-evaluation-des-competences-en-lva-b-c-97680.pdf" },
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

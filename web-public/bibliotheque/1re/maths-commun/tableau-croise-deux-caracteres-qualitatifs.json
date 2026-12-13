@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "id": "maths-commun/tableau-croise-deux-caracteres-qualitatifs",
+  "titre": "Deux caractères qualitatifs : tableau croisé et fréquences",
+  "theme": "Analyse de l'information chiffrée",
+  "resume": "Croiser deux caractères qualitatifs dans un tableau d'effectifs, calculer et comparer fréquences marginales et conditionnelles, représenter et interpréter le croisement.",
+  "dureeMin": 35,
+  "motsCles": ["statistiques", "tableau croisé", "caractère qualitatif", "effectifs marginaux", "fréquence marginale", "fréquence conditionnelle", "analyse bivariée", "diagramme en barres", "tableur"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **caractère qualitatif** prend des valeurs non numériques (sexe, mode de transport, catégorie) ; un caractère **quantitatif** prend des valeurs numériques (âge, revenu).",
+        "Un **tableau croisé d'effectifs** répartit une population selon deux caractères : chaque case contient l'effectif des individus qui ont les deux modalités.",
+        "La dernière ligne et la dernière colonne donnent les **effectifs marginaux** ; leur somme est l'effectif total.",
+        "**Fréquence marginale** = effectif marginal / effectif total.",
+        "**Fréquence conditionnelle** = effectif d'une case / effectif marginal de la ligne (ou de la colonne) qui sert de référence.",
+        "Si les fréquences conditionnelles d'une modalité changent beaucoup d'un groupe à l'autre, les deux caractères semblent **liés**."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Population, individu", "definition": "Ensemble étudié (les habitants, les élèves…) et chacun de ses éléments." },
+        { "term": "Modalités", "definition": "Valeurs possibles d'un caractère : « ville » et « campagne » pour le lieu d'habitation." },
+        { "term": "Effectif marginal", "definition": "Total d'une ligne ou d'une colonne du tableau croisé." },
+        { "term": "Fréquence marginale", "definition": "Part d'une modalité dans toute la population : effectif marginal / effectif total." },
+        { "term": "Fréquence conditionnelle", "definition": "Part d'une modalité à l'intérieur d'un sous-groupe : « parmi les habitants de la campagne, la part qui utilise la voiture »." }
+      ] },
+      { "type": "tableau", "title": "Exemple : mode de transport et lieu d'habitation (400 personnes)", "columns": ["", "Ville", "Campagne", "Total"], "rows": [
+        ["Voiture", "60", "110", "170"],
+        ["Transports en commun", "120", "25", "145"],
+        ["Vélo ou marche", "70", "15", "85"],
+        ["Total", "250", "150", "400"]
+      ] },
+      { "type": "methode", "title": "Calculer une fréquence marginale ou conditionnelle", "steps": [
+        "Lire la phrase : le mot « parmi » (ou « chez », « dans le groupe des ») indique la population de référence, qui va au **dénominateur**.",
+        "Sans population de référence précisée, on divise par l'**effectif total**.",
+        "Écrire le quotient, puis le donner en décimal ou en pourcentage.",
+        "Interpréter par une phrase en français."
+      ], "example": "Fréquence marginale de la voiture : 170/400 = 0,425, soit 42,5 % des personnes. Parmi les habitants de la campagne, part des utilisateurs de la voiture : 110/150 ≈ 0,733, soit environ 73,3 %. Parmi les habitants de la ville : 60/250 = 0,24, soit 24 %. Parmi les utilisateurs de la voiture, part des habitants de la campagne : 110/170 ≈ 0,647, soit environ 64,7 %." },
+      { "type": "texte", "title": "Interpréter un tableau croisé", "text": "Dans l'exemple, 73,3 % des habitants de la campagne utilisent la voiture contre 24 % des habitants de la ville : la part de la voiture dépend nettement du lieu d'habitation. Les deux caractères sont liés.\n\nAttention : un lien statistique ne prouve pas qu'un caractère est la **cause** de l'autre. Ici, l'explication la plus probable est l'offre de transports en commun, plus faible à la campagne." },
+      { "type": "liste", "title": "Représenter un croisement", "items": [
+        "**Diagramme en barres groupées** : pour chaque modalité d'un caractère, une barre par modalité de l'autre caractère.",
+        "**Diagramme en barres empilées à 100 %** : une barre par groupe, découpée selon les fréquences conditionnelles ; idéal pour comparer des groupes de tailles différentes.",
+        "**Diagrammes circulaires** : un diagramme par groupe (un pour la ville, un pour la campagne), avec les fréquences conditionnelles.",
+        "Avec un **tableur**, un tableau croisé dynamique compte automatiquement les individus de chaque case à partir d'un fichier de données."
+      ] },
+      { "type": "methode", "title": "Compléter un tableau croisé à partir de pourcentages", "steps": [
+        "Construire le tableau vide avec les modalités en ligne et en colonne, et la case du total général.",
+        "Placer les données de l'énoncé, en transformant les pourcentages en effectifs (pourcentage × effectif de référence).",
+        "Compléter par additions et soustractions : chaque ligne et chaque colonne doit tomber juste.",
+        "Vérifier que la somme des totaux de lignes égale la somme des totaux de colonnes."
+      ], "example": "500 salariés, dont 60 % de femmes ; 30 % des femmes sont à temps partiel ; 40 hommes sont à temps partiel. Femmes : 0,6 × 500 = 300, dont 0,3 × 300 = 90 à temps partiel et 210 à temps plein. Hommes : 200, dont 40 à temps partiel et 160 à temps plein. Temps partiel : 130 ; temps plein : 370. Parmi les salariés à temps partiel, la part de femmes est 90/130 ≈ 69 %." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le **dénominateur** dépend de la phrase : « la part des femmes parmi les temps partiels » (90/130) n'est pas « la part des temps partiels parmi les femmes » (90/300).",
+        "On ne peut pas comparer des **effectifs** de groupes de tailles différentes : on compare des **fréquences**.",
+        "Les fréquences conditionnelles d'une même ligne (ou colonne) de référence ont une somme égale à 1.",
+        "Un lien statistique n'est pas une relation de cause à effet."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Avec le tableau des 400 personnes, calculer la fréquence des personnes qui habitent en ville et utilisent les transports en commun.", "answer": "Aucune population de référence : on divise par le total. 120/400 = 0,3, soit 30 % des personnes." },
+        { "question": "Toujours avec ce tableau, quelle part des habitants de la ville se déplace à vélo ou à pied ? Et quelle part des cyclistes et piétons habite en ville ?", "answer": "Parmi les habitants de la ville : 70/250 = 0,28, soit 28 %. Parmi les cyclistes et piétons : 70/85 ≈ 0,824, soit environ 82,4 %." },
+        { "question": "Une enquête porte sur 1 200 lycéens : 45 % sont en seconde, les autres en 1re ou en terminale. 30 % des secondes et 20 % des autres lycéens pratiquent un sport en club. Combien de lycéens pratiquent un sport en club ? Quelle part d'entre eux sont en seconde ?", "answer": "Secondes : 0,45 × 1 200 = 540, dont 0,3 × 540 = 162 sportifs. Autres : 660, dont 0,2 × 660 = 132 sportifs. Total : 162 + 132 = 294 sportifs. Parmi eux, part de secondes : 162/294 ≈ 0,551, soit environ 55 %." },
+        { "question": "Dans une classe, 12 filles sur 18 et 6 garçons sur 12 ont choisi l'option théâtre. Comparer et conclure.", "answer": "Fréquences conditionnelles : 12/18 ≈ 0,67 chez les filles, 6/12 = 0,5 chez les garçons. Les filles choisissent plus souvent le théâtre que les garçons dans cette classe (67 % contre 50 %), même si l'effectif est petit, ce qui invite à la prudence." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans un tableau croisé, l'effectif marginal d'une ligne est :", "choix": ["la plus grande case de la ligne", "le total de la ligne", "l'effectif total", "la case du coin"], "reponse": 1, "explication": "Les effectifs marginaux sont les totaux des lignes et des colonnes." },
+    { "question": "Sur 250 citadins, 60 utilisent la voiture. La fréquence conditionnelle de la voiture chez les citadins est :", "choix": ["0,24", "0,6", "0,15", "0,35"], "reponse": 0, "explication": "60 / 250 = 0,24, soit 24 %." },
+    { "question": "« Parmi les filles, 40 % font de la danse. » Le dénominateur du calcul est :", "choix": ["le nombre de danseurs", "l'effectif total", "le nombre de filles", "le nombre de garçons"], "reponse": 2, "explication": "« Parmi les filles » : la population de référence est celle des filles." },
+    { "question": "Les fréquences conditionnelles calculées dans une même ligne de référence ont pour somme :", "choix": ["100 fois l'effectif", "l'effectif marginal", "0", "1"], "reponse": 3, "explication": "Elles se partagent le groupe de référence : leur somme vaut 1 (100 %)." },
+    { "question": "Pour comparer deux groupes de tailles très différentes, on compare :", "choix": ["leurs effectifs", "leurs fréquences conditionnelles", "leurs totaux", "leurs effectifs marginaux"], "reponse": 1, "explication": "Les fréquences ramènent chaque groupe à une même base (100 %)." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

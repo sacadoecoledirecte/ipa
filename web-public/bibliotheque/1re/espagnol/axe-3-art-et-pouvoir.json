@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "id": "espagnol/axe-3-art-et-pouvoir",
+  "titre": "Axe 3 : Art et pouvoir",
+  "theme": "Axes culturels",
+  "resume": "L'art au service du pouvoir, l'art censuré, l'artiste engagé et le pouvoir émancipateur de l'art : vocabulaire traduit, œuvres clés (Velázquez, Goya, Guernica, muralisme, Víctor Jara), décrire une image, exercices.",
+  "dureeMin": 50,
+  "motsCles": ["art et pouvoir", "Guernica", "Picasso", "Goya", "Velázquez", "muralismo", "Diego Rivera", "Víctor Jara", "censura", "artista comprometido"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'art peut **servir le pouvoir** (portraits de cour, propagande), être **censuré** par lui, ou le **dénoncer** (artiste engagé). Il peut aussi être une force d'**émancipation** pour ceux qui le pratiquent.",
+        "Objets d'étude possibles : **l'art au service du pouvoir ou censuré**, **l'artiste engagé**, **le pouvoir de l'art**.",
+        "Œuvres à connaître : **Las Meninas** (Velázquez, 1656), **El 3 de mayo de 1808** (Goya, 1814), **Guernica** (Picasso, 1937), les **fresques murales mexicaines** (Diego Rivera), les chansons de **Víctor Jara**.",
+        "Pour analyser une œuvre : **en primer plano / al fondo / a la izquierda**, le **passif** (fue pintado por), **denunciar, criticar, hacer reflexionar**."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**¿Puede el arte cambiar la sociedad?** En Espagne comme en Amérique latine, les artistes ont tantôt glorifié les puissants, tantôt subi la censure ou la répression, tantôt dénoncé les injustices. Peinture, chanson, photographie, caricature et cinéma reflètent, contestent ou influencent le pouvoir." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Vocabulario" },
+      { "type": "definitions", "title": "Pouvoir et contestation", "items": [
+        { "term": "el poder / los poderosos", "definition": "le pouvoir / les puissants." },
+        { "term": "la censura / censurar", "definition": "la censure / censurer. **Prohibir** : interdire." },
+        { "term": "la propaganda", "definition": "la propagande. **Manipular** : manipuler ; **controlar** : contrôler." },
+        { "term": "la dictadura / el dictador", "definition": "la dictature / le dictateur. **El régimen franquista** : le régime de Franco." },
+        { "term": "la represión / reprimir", "definition": "la répression / réprimer. **Castigar** : punir ; **silenciar** : réduire au silence." },
+        { "term": "obedecer / desobedecer", "definition": "obéir / désobéir." },
+        { "term": "la rebelión / la resistencia", "definition": "la révolte / la résistance. **Luchar por** : lutter pour." },
+        { "term": "denunciar / criticar", "definition": "dénoncer / critiquer. **Defender una causa** : défendre une cause." },
+        { "term": "comprometerse / el compromiso", "definition": "s'engager / l'engagement. **Un artista comprometido** : un artiste engagé." },
+        { "term": "la reivindicación", "definition": "la revendication. **Reivindicar** : revendiquer." },
+        { "term": "arriesgarse / ser valiente", "definition": "prendre des risques / être courageux." }
+      ] },
+      { "type": "definitions", "title": "Parler d'une œuvre", "items": [
+        { "term": "el cuadro / la pintura / el pintor", "definition": "le tableau / la peinture / le peintre. **El retrato** : le portrait." },
+        { "term": "el mural / el muralismo", "definition": "la fresque murale / le muralisme." },
+        { "term": "el cartel", "definition": "l'affiche. **La viñeta** : le dessin de presse ; **la caricatura** : la caricature." },
+        { "term": "la canción protesta", "definition": "la chanson engagée. **El cantautor** : l'auteur-compositeur-interprète." },
+        { "term": "el arte callejero", "definition": "l'art de rue (graffiti, fresques)." },
+        { "term": "en primer plano / al fondo", "definition": "au premier plan / à l'arrière-plan." },
+        { "term": "a la izquierda / a la derecha / en el centro", "definition": "à gauche / à droite / au centre." },
+        { "term": "los colores vivos / oscuros", "definition": "les couleurs vives / sombres. **El contraste** : le contraste." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Obras y artistas" },
+      { "type": "definitions", "title": "L'art au service du pouvoir… et contre lui", "items": [
+        { "term": "Diego Velázquez, Las Meninas (1656)", "definition": "Peintre de la cour du roi **Felipe IV**. Dans ce tableau (musée du Prado), il se représente en train de peindre, à côté de l'infante Marguerite ; le couple royal apparaît dans un miroir. L'œuvre affirme le prestige du peintre au service de la monarchie." },
+        { "term": "Francisco de Goya", "definition": "Peintre de la cour de **Carlos IV** (La familia de Carlos IV), mais aussi critique de son temps : **Los Caprichos** (1799) se moquent des superstitions ; **El 3 de mayo de 1808 en Madrid** (1814) montre l'exécution d'Espagnols par les soldats de Napoléon ; **Los desastres de la guerra** dénoncent les horreurs de la guerre." },
+        { "term": "Pablo Picasso, Guernica (1937)", "definition": "Peint pour le pavillon de la République espagnole à l'**Exposition internationale de Paris de 1937**, après le bombardement de la ville basque de Guernica (26 avril 1937) par l'aviation allemande et italienne alliée de Franco. Picasso refuse qu'il entre en Espagne tant que la démocratie n'y est pas rétablie : le tableau arrive en **1981** et se trouve au **musée Reina Sofía** de Madrid depuis 1992." },
+        { "term": "La censura franquista (1939-1975)", "definition": "Sous la dictature de Franco, livres, films et chansons sont soumis à la **censure**. Le poète **Federico García Lorca** avait été assassiné par les franquistes dès août 1936." }
+      ] },
+      { "type": "definitions", "title": "Artistes engagés en Amérique latine", "items": [
+        { "term": "El muralismo mexicano", "definition": "Après la **Révolution mexicaine** (1910-1920), l'État commande de grandes fresques sur les murs des bâtiments publics pour raconter l'histoire du pays au peuple. **Diego Rivera**, **José Clemente Orozco** et **David Alfaro Siqueiros** en sont les « tres grandes ». À New York, une fresque de Rivera pour le Rockefeller Center est détruite en 1934 parce qu'elle représentait Lénine." },
+        { "term": "José Guadalupe Posada", "definition": "Graveur mexicain : sa **Calavera Garbancera**, squelette d'une dame élégante, se moque des Mexicains qui imitent les élites européennes. Rivera l'a rebaptisée **la Catrina**." },
+        { "term": "Víctor Jara (1932-1973)", "definition": "Chanteur chilien de la **Nueva Canción**, soutien du président Salvador Allende. Arrêté après le **coup d'État du 11 septembre 1973**, il est torturé et assassiné. Chansons : **Te recuerdo Amanda**, **El derecho de vivir en paz**." },
+        { "term": "Violeta Parra et Mercedes Sosa", "definition": "**Violeta Parra** (Chili) a composé **Gracias a la vida** ; l'Argentine **Mercedes Sosa**, qui l'a chantée dans le monde entier, a dû s'exiler sous la dictature militaire." },
+        { "term": "Quino, Mafalda", "definition": "Bande dessinée argentine (1964-1973) : une petite fille pose des questions impertinentes sur la guerre, la pauvreté et les adultes." },
+        { "term": "Ouka Leele", "definition": "Photographe espagnole de la **Movida madrileña** (années 1980) : des photos en noir et blanc coloriées à la main, symbole de la liberté retrouvée après la dictature." }
+      ] },
+      { "type": "definitions", "title": "Le pouvoir de l'art", "items": [
+        { "term": "El Sistema (Venezuela)", "definition": "Réseau d'orchestres de jeunes fondé en 1975 par **José Antonio Abreu** pour sortir des enfants pauvres de la violence par la musique. Le chef d'orchestre **Gustavo Dudamel** en est issu." },
+        { "term": "La Orquesta de Instrumentos Reciclados de Cateura", "definition": "Au **Paraguay**, des enfants d'un quartier construit près d'une décharge jouent sur des instruments fabriqués avec des déchets." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Estructuras útiles" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["situer dans l'image", "en primer plano, al fondo, a la izquierda", "**En primer plano** se ve a un soldado; **al fondo**, una iglesia."],
+        ["dire qui a fait l'œuvre", "passif : ser + participe + por", "El Guernica **fue pintado por** Picasso en 1937."],
+        ["mettre en relief", "fue… quien / donde / cuando", "**Fue** Goya **quien** pintó los horrores de la guerra."],
+        ["dire l'intention", "el artista quiere + infinitif", "El pintor **quiere denunciar** la violencia de la guerra."],
+        ["dire l'effet sur le spectateur", "hacer + infinitif", "Esta canción **hace reflexionar** al público."],
+        ["comparer deux œuvres", "mientras que, en cambio", "Velázquez sirve al rey, **mientras que** Picasso denuncia el poder."]
+      ] },
+      { "type": "methode", "title": "Commenter une œuvre engagée", "steps": [
+        "Je présente l'œuvre : titre, artiste, date, nature (cuadro, mural, canción, cartel).",
+        "Je décris en allant du général au détail, avec les repères d'espace (en el centro, a la derecha…).",
+        "Je replace l'œuvre dans son contexte historique (guerra, dictadura, revolución).",
+        "J'explique ce que l'artiste dénonce ou défend, en m'appuyant sur des détails précis (colores, gestos, palabras).",
+        "Je conclus sur la portée de l'œuvre : a-t-elle eu un effet ? me touche-t-elle encore aujourd'hui ?"
+      ], "example": "Se trata del Guernica, un cuadro pintado por Pablo Picasso en 1937, durante la Guerra Civil española. En el centro se ve un caballo herido; a la izquierda, una madre grita con su hijo muerto en los brazos. Los colores son oscuros: solo hay blanco, negro y gris, como en una foto de periódico. Picasso quiere denunciar el bombardeo de la ciudad de Guernica y el sufrimiento de los civiles. Hoy, este cuadro se ha convertido en un símbolo universal contra la guerra." },
+      { "type": "attention", "title": "", "items": [
+        "Au passif, le participe **s'accorde** avec le sujet : La fresca **fue pintada** por Rivera ; los murales **fueron pintados**.",
+        "**El cuadro** = le tableau (peinture) ; **el tablero** = le plateau ou le tableau d'affichage ; **la pizarra** = le tableau de la classe.",
+        "On écrit **el Guernica** (le tableau) mais **Guernica** sans article pour la ville.",
+        "Ne confondez pas **el compromiso** (l'engagement) et le « compromis » français, qui se dit plutôt **el acuerdo** ou **la solución intermedia**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au passif : « Diego Rivera pintó estos murales. »", "answer": "**Estos murales fueron pintados por Diego Rivera.** (ser au passé simple + participe accordé avec le sujet + por.)" },
+        { "question": "Traduisez : « C'est Víctor Jara qui a écrit cette chanson. »", "answer": "**Fue Víctor Jara quien escribió esta canción.** Au passé, l'espagnol met aussi ser au passé (fue) et emploie quien pour une personne." },
+        { "question": "Pourquoi le Guernica n'est-il arrivé en Espagne qu'en 1981 ?", "answer": "Picasso avait demandé que le tableau n'entre en Espagne qu'une fois la **démocratie rétablie**. Il était donc conservé à New York (MoMA) pendant la dictature de Franco (jusqu'en 1975) et les débuts de la transition démocratique." },
+        { "question": "Expliquez en espagnol ce qu'est le muralisme mexicain (3 phrases).", "answer": "Exemple : **El muralismo mexicano es un movimiento artístico que nació después de la Revolución mexicana. El Estado pidió a pintores como Diego Rivera pintar grandes frescos en los edificios públicos. Querían contar la historia de México al pueblo, que en gran parte no sabía leer.**" },
+        { "question": "Expression écrite (10 lignes) : ¿Un artista debe comprometerse? Appuyez-vous sur deux exemples.", "answer": "Plan possible : 1) oui, l'art peut dénoncer et réveiller les consciences (Goya, Picasso et le Guernica, Víctor Jara) ; 2) mais l'engagement est dangereux (censure franquiste, assassinat de Lorca et de Jara) et l'art peut aussi servir la propagande ; 3) l'art peut être engagé autrement, en émancipant (El Sistema). Conclusion personnelle avec creo que / no creo que + subjonctif." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Pour quel événement Picasso a-t-il peint le Guernica ?", "choix": ["L'Exposition internationale de Paris de 1937", "Les Jeux olympiques de Barcelone", "La mort de Franco", "La Révolution mexicaine"], "reponse": 0, "explication": "Le tableau a été peint pour le pavillon de la République espagnole à l'Exposition de Paris, en 1937." },
+    { "question": "Où peut-on voir le Guernica aujourd'hui ?", "choix": ["Au musée du Prado", "Au musée Reina Sofía, à Madrid", "Au MoMA, à New York", "Au musée Picasso de Barcelone"], "reponse": 1, "explication": "Arrivé en Espagne en 1981, il est au musée Reina Sofía depuis 1992." },
+    { "question": "Quel peintre fait partie des « tres grandes » du muralisme mexicain ?", "choix": ["Fernando Botero", "Salvador Dalí", "Diego Rivera", "Joan Miró"], "reponse": 2, "explication": "Rivera, Orozco et Siqueiros sont les trois grands muralistes mexicains." },
+    { "question": "Que dénonce Goya dans « El 3 de mayo de 1808 en Madrid » ?", "choix": ["La corruption de l'Église", "La pauvreté des paysans", "La conquête de l'Amérique", "L'exécution d'Espagnols par les troupes napoléoniennes"], "reponse": 3, "explication": "Le tableau montre la répression du soulèvement madrilène par l'armée française." },
+    { "question": "Que signifie « en primer plano » ?", "choix": ["Au premier plan", "En premier lieu", "Sur le plan politique", "Au début"], "reponse": 0, "explication": "En primer plano = au premier plan ; al fondo = à l'arrière-plan." },
+    { "question": "Qui était Víctor Jara ?", "choix": ["Un peintre muraliste mexicain", "Un chanteur chilien assassiné après le coup d'État de 1973", "Un dictateur argentin", "Un photographe de la Movida"], "reponse": 1, "explication": "Chanteur de la Nueva Canción, il a été tué quelques jours après le coup d'État de Pinochet." },
+    { "question": "Complétez au passif : « Estas obras … por Goya. »", "choix": ["fue pintado", "fueron pintados", "fueron pintadas", "fue pintada"], "reponse": 2, "explication": "Le sujet estas obras est féminin pluriel : fueron pintadas." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Espagnol, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65258/download" },
+    { "titre": "Guernica, Pablo Picasso (Museo Nacional Centro de Arte Reina Sofía)", "url": "https://www.museoreinasofia.es/coleccion/obra/guernica" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

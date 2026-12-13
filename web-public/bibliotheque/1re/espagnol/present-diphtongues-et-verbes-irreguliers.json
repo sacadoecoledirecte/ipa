@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "id": "espagnol/present-diphtongues-et-verbes-irreguliers",
+  "titre": "Le présent : diphtongues, affaiblissement et verbes irréguliers",
+  "theme": "Grammaire",
+  "resume": "Conjuguer au présent de l'indicatif : verbes réguliers, verbes à diphtongue (e → ie, o → ue), à affaiblissement (e → i), à alternance, verbes en -zco et -uir, changements orthographiques et grands irréguliers, avec tableaux et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["présent de l'indicatif", "diphtongue", "affaiblissement", "verbes irréguliers", "verbes à alternance", "conocer", "huir", "conjugaison", "ir a + infinitif"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Terminaisons régulières : **-ar** → o, as, a, amos, áis, an ; **-er** → o, es, e, emos, éis, en ; **-ir** → o, es, e, imos, ís, en.",
+        "**Diphtongue** : quand l'accent tombe sur le radical, **e → ie** (pienso) et **o → ue** (puedo), sauf aux personnes **nosotros** et **vosotros** (pensamos, podéis).",
+        "**Affaiblissement** (verbes en -ir) : **e → i** aux mêmes personnes (pido, pides, pide, pedimos, pedís, piden).",
+        "Les verbes en **-cer / -cir** précédés d'une voyelle font **-zco** à la 1re personne (conozco) ; les verbes en **-uir** prennent un **y** (huyo).",
+        "Beaucoup de verbes très courants sont irréguliers à la 1re personne : **tengo, hago, digo, pongo, salgo, traigo, sé, doy, voy**."
+      ] },
+      { "type": "tableau", "title": "Les verbes réguliers", "columns": ["Personne", "hablar", "comer", "vivir"], "rows": [
+        ["yo", "hablo", "como", "vivo"],
+        ["tú", "hablas", "comes", "vives"],
+        ["él, ella, usted", "habla", "come", "vive"],
+        ["nosotros, as", "hablamos", "comemos", "vivimos"],
+        ["vosotros, as", "habláis", "coméis", "vivís"],
+        ["ellos, ellas, ustedes", "hablan", "comen", "viven"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Diphtongue et affaiblissement : la « botte »", "text": "La modification touche les personnes où l'accent tombe sur le radical : **yo, tú, él, ellos** (si on les entoure dans le tableau, on dessine une botte). **Nosotros** et **vosotros** restent réguliers.\nDiphtongue **e → ie** : pensar, querer, empezar, entender, cerrar, perder, preferir, sentir.\nDiphtongue **o → ue** : poder, contar, encontrar, volver, recordar, soñar, costar, dormir, morir. **Jugar** fait **u → ue** (juego).\nAffaiblissement **e → i** (verbes en -ir) : pedir, repetir, servir, seguir, vestir(se), elegir, corregir.", "example": "Quiero viajar, pero no puedo: mis padres prefieren que me quede. Nosotros queremos y podemos (pas de changement)." },
+      { "type": "tableau", "title": "Trois modèles", "columns": ["Personne", "pensar (e → ie)", "poder (o → ue)", "pedir (e → i)"], "rows": [
+        ["yo", "pienso", "puedo", "pido"],
+        ["tú", "piensas", "puedes", "pides"],
+        ["él, ella, usted", "piensa", "puede", "pide"],
+        ["nosotros, as", "pensamos", "podemos", "pedimos"],
+        ["vosotros, as", "pensáis", "podéis", "pedís"],
+        ["ellos, ellas, ustedes", "piensan", "pueden", "piden"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les verbes à alternance", "text": "Des verbes en -ir comme **sentir, preferir, divertirse, dormir, morir** diphtonguent au présent (siento, duermo), mais s'**affaiblissent** (e → i, o → u) au **passé simple** aux 3es personnes, au **gérondif** et au subjonctif présent pour nosotros et vosotros.", "example": "Siento (présent) → sintió (passé simple) → sintiendo (gérondif). Duermo → durmió → durmiendo → durmamos." },
+      { "type": "tableau", "title": "Modifications régulières à la 1re personne", "columns": ["Cas", "Exemples", "Pourquoi"], "rows": [
+        ["voyelle + -cer / -cir → -zco", "conocer → conozco ; parecer → parezco ; conducir → conduzco ; traducir → traduzco ; ofrecer → ofrezco", "on ajoute un son k devant o (les autres personnes sont régulières : conoces)"],
+        ["-uir → y", "huir → huyo, huyes, huye, huimos, huis, huyen ; construir → construyo ; destruir → destruyo", "le y apparaît devant une voyelle autre que i"],
+        ["-ger / -gir → j", "coger → cojo ; proteger → protejo ; elegir → elijo ; dirigir → dirijo", "garder le son jota devant o"],
+        ["-guir → g", "seguir → sigo ; distinguir → distingo", "le u n'est plus nécessaire devant o"],
+        ["consonne + -cer → -zo", "vencer → venzo ; convencer → convenzo", "garder le son z devant o"]
+      ] },
+      { "type": "tableau", "title": "Les grands irréguliers", "columns": ["Verbe", "Présent complet"], "rows": [
+        ["ser", "soy, eres, es, somos, sois, son"],
+        ["estar", "estoy, estás, está, estamos, estáis, están"],
+        ["ir", "voy, vas, va, vamos, vais, van"],
+        ["tener", "tengo, tienes, tiene, tenemos, tenéis, tienen"],
+        ["venir", "vengo, vienes, viene, venimos, venís, vienen"],
+        ["decir", "digo, dices, dice, decimos, decís, dicen"],
+        ["hacer", "hago, haces, hace, hacemos, hacéis, hacen"],
+        ["poner", "pongo, pones, pone, ponemos, ponéis, ponen"],
+        ["salir", "salgo, sales, sale, salimos, salís, salen"],
+        ["traer", "traigo, traes, trae, traemos, traéis, traen"],
+        ["saber", "sé, sabes, sabe, sabemos, sabéis, saben"],
+        ["dar", "doy, das, da, damos, dais, dan"],
+        ["ver", "veo, ves, ve, vemos, veis, ven"],
+        ["oír", "oigo, oyes, oye, oímos, oís, oyen"],
+        ["querer", "quiero, quieres, quiere, queremos, queréis, quieren"]
+      ] },
+      { "type": "propriete", "label": "Emploi", "title": "Ir a + infinitif : le futur proche", "text": "Le présent de **ir** suivi de **a + infinitif** exprime un futur proche ou une intention, comme « aller + infinitif » en français. Le **a** est obligatoire.", "example": "Vamos a cantar una canción. Este verano voy a trabajar en un hotel." },
+      { "type": "methode", "title": "Conjuguer un verbe au présent sans se tromper", "steps": [
+        "Je repère le groupe (-ar, -er, -ir) pour choisir les terminaisons.",
+        "Je vérifie si c'est un grand irrégulier (tableau à connaître par cœur).",
+        "Je regarde la 1re personne : -zco, -go, -jo, -yo ?",
+        "Je vérifie si le radical diphtongue ou s'affaiblit (verbe de la liste ?) et j'applique la « botte » : jamais à nosotros ni vosotros.",
+        "Je relis l'accent écrit à vosotros (habláis, coméis, vivís)."
+      ], "example": "Encontrar, tú : verbe en -ar, diphtongue o → ue, personne de la botte → encuentras. Encontrar, nosotros : hors de la botte → encontramos." },
+      { "type": "attention", "title": "", "items": [
+        "Pas de diphtongue à **nosotros** et **vosotros** : **podemos**, **queréis** (et non puedemos, quieréis).",
+        "**Jugar** est le seul verbe en u → ue : juego, juegas, jugamos.",
+        "**Tener** et **venir** cumulent deux irrégularités : **tengo** mais **tienes** ; **vengo** mais **vienes**.",
+        "**Saber** fait **sé** à la 1re personne (avec accent, pour le distinguer du pronom se).",
+        "**Ir a + infinitif** : n'oubliez pas le **a** (Voy a salir)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Conjuguez au présent : yo (conocer), tú (volver), nosotros (pedir), ellos (preferir).", "answer": "**conozco** (-zco), **vuelves** (o → ue), **pedimos** (pas d'affaiblissement à nosotros), **prefieren** (e → ie)." },
+        { "question": "Conjuguez au présent : yo (hacer), yo (traer), yo (proteger), yo (seguir).", "answer": "**hago**, **traigo**, **protejo** (g → j), **sigo** (affaiblissement e → i et gu → g)." },
+        { "question": "Mettez au présent : « Los migrantes (huir) de la violencia y (construir) una nueva vida. »", "answer": "**huyen** et **construyen** (verbes en -uir : y devant e)." },
+        { "question": "Traduisez : « Nous ne pouvons pas venir, mais je te dis que nous allons essayer. »", "answer": "**No podemos venir, pero te digo que vamos a intentarlo.** (podemos sans diphtongue ; digo irrégulier ; ir a + infinitif ; pronom lo collé à l'infinitif.)" },
+        { "question": "Trouvez l'erreur et corrigez : « Mañana jugamos al fútbol y después dormimos en casa de Luis, que vive cerca; yo siempre duerme mucho. »", "answer": "**yo siempre duermo mucho** : à la 1re personne, dormir fait duermo (diphtongue o → ue et terminaison -o). Jugamos et dormimos sont corrects (pas de diphtongue à nosotros)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la forme correcte de « poder » avec nosotros ?", "choix": ["puedemos", "podemos", "pudemos", "podimos"], "reponse": 1, "explication": "Pas de diphtongue à nosotros et vosotros : podemos, podéis." },
+    { "question": "Quelle est la 1re personne du singulier de « conocer » ?", "choix": ["conoco", "conozo", "conozco", "conosco"], "reponse": 2, "explication": "Voyelle + -cer → -zco à la 1re personne : conozco." },
+    { "question": "Quelle forme correspond à « pedir » avec ellos ?", "choix": ["piden", "peden", "piiden", "pieden"], "reponse": 0, "explication": "Pedir s'affaiblit (e → i) : piden." },
+    { "question": "Complétez : « Yo … la verdad. » (decir)", "choix": ["deco", "dizo", "dico", "digo"], "reponse": 3, "explication": "Decir est irrégulier : digo, dices, dice…" },
+    { "question": "Quel verbe change u → ue ?", "choix": ["jugar", "usar", "subir", "cumplir"], "reponse": 0, "explication": "Jugar est le seul verbe à diphtonguer le u : juego, juegas, juega…" },
+    { "question": "Complétez : « Mañana … visitar Toledo. » (nous, futur proche)", "choix": ["vamos", "vamos de", "vamos a", "vamos en"], "reponse": 2, "explication": "Futur proche : ir (présent) + a + infinitif. La phrase complète est Mañana vamos a visitar Toledo." },
+    { "question": "Quelle est la 1re personne de « salir » ?", "choix": ["salo", "salgo", "saligo", "salio"], "reponse": 1, "explication": "Salir fait salgo à la 1re personne (comme tengo, pongo, vengo)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

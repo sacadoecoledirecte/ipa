@@ -1,0 +1,221 @@
+{
+  "format": 1,
+  "id": "geographie/france-la-metropolisation-et-ses-effets",
+  "titre": "La France : la métropolisation et ses effets",
+  "theme": "Thème 1 : La métropolisation : un processus mondial différencié",
+  "resume": "Le poids de Paris, ville primatiale, l'affirmation inégale des métropoles régionales et ultramarines, et l'évolution contrastée des villes petites et moyennes, entre dévitalisation et renouveau. Avec croquis et méthode de l'introduction.",
+  "dureeMin": 50,
+  "motsCles": ["métropolisation", "France", "Paris", "ville primatiale", "aire d'attraction des villes", "métropoles régionales", "villes moyennes", "Action cœur de ville", "Petites villes de demain", "Grand Paris"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "**Paris est une ville primatiale** : son aire d'attraction compte **13 millions** d'habitants, soit **19,5 %** de la population française (Insee, population de 2017), et l'Île-de-France produit environ **30 %** du PIB national (Insee, 2024).",
+          "La France est très urbaine : **93 %** de la population vit dans l'une des **699 aires d'attraction des villes** (Insee, 2020).",
+          "Les **métropoles régionales** se renforcent, mais de façon inégale : Lyon, Toulouse, Bordeaux, Nantes, Rennes ou Montpellier sont très dynamiques ; d'autres le sont moins. Elles sont aussi **en concurrence**.",
+          "Depuis les lois de 2010 et de 2014 (loi MAPTAM), **métropole** est aussi un **statut** d'intercommunalité : 21 métropoles en 2024, plus la Métropole de Lyon, collectivité à statut particulier.",
+          "Les **villes petites et moyennes** connaissent des évolutions opposées : **dévitalisation** des centres pour certaines, **renouveau** porté par l'économie locale et le cadre de vie pour d'autres.",
+          "L'État les soutient : **Action cœur de ville** (2018, plus de 200 villes moyennes) et **Petites villes de demain** (2020, environ 1 600 communes)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la métropolisation renforce-t-elle le poids de Paris et des grandes métropoles, et quels effets a-t-elle sur le reste du réseau urbain français, en métropole comme outre-mer ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Aire d'attraction des villes", "definition": "Zonage de l'Insee (2020) : un **pôle** de population et d'emplois et sa **couronne**, formée des communes dont au moins 15 % des actifs travaillent dans le pôle. Il mesure l'influence d'une ville sur les communes alentour." },
+          { "term": "Ville primatiale", "definition": "Ville qui domine très nettement le réseau urbain d'un pays par sa population, ses fonctions et sa richesse. On parle aussi de **macrocéphalie**." },
+          { "term": "Métropole (statut)", "definition": "Forme d'intercommunalité créée par la loi de 2010 et renforcée par la loi MAPTAM de 2014, qui donne de larges compétences (transports, urbanisme, développement économique) aux grandes agglomérations." },
+          { "term": "Réseau urbain", "definition": "Ensemble des villes d'un territoire, hiérarchisées et reliées entre elles par des flux." },
+          { "term": "Dévitalisation", "definition": "Perte d'activités et d'habitants d'un centre-ville : commerces fermés (vacance commerciale), départ de services publics, logements vides." },
+          { "term": "Périurbanisation", "definition": "Extension de l'urbanisation autour des villes, dans des communes en partie rurales dont les habitants travaillent souvent dans le pôle urbain." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Paris, une ville primatiale et mondiale",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Le poids écrasant de Paris",
+        "text": "Avec **13 millions d'habitants**, l'aire d'attraction de Paris regroupe près d'un Français sur cinq (Insee, population de 2017). Elle est environ cinq fois plus peuplée que celle de Lyon, la deuxième de France. L'Île-de-France produit environ **30 % du PIB** du pays (Insee, comptes régionaux de 2024).\n\nParis concentre les **fonctions de commandement** : pouvoir politique (Élysée, ministères, Parlement), sièges sociaux des grandes entreprises (quartier d'affaires de **La Défense**, l'un des plus grands d'Europe), Bourse, grandes écoles et universités, centres de recherche (plateau de Saclay), médias, grands musées. C'est aussi la porte d'entrée de la France avec les aéroports de Roissy-Charles-de-Gaulle et d'Orly et le réseau de lignes à grande vitesse en étoile.\n\nParis est une **ville mondiale** : le classement GaWC 2024 la place dans la catégorie Alpha+, juste derrière Londres et New York. Elle a accueilli les Jeux olympiques et paralympiques de 2024.\n\nPour rester compétitive, la région se transforme : la **Métropole du Grand Paris** (créée en 2016) et le **Grand Paris Express**, un réseau d'environ 200 km de métro automatique avec 68 gares, dont la première étape (prolongement de la ligne 14 jusqu'à Orly et Saint-Denis Pleyel) a ouvert en 2024."
+      },
+      {
+        "type": "partie",
+        "title": "Des métropoles régionales qui s'affirment inégalement",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Un réseau de métropoles en concurrence",
+        "text": "Derrière Paris, l'Insee compte **13 aires** de plus de 700 000 habitants qui rassemblent ensemble 19,7 % de la population : Lyon, Marseille-Aix-en-Provence, Lille, Toulouse, Bordeaux, Nantes, Strasbourg, Montpellier, Rennes, Grenoble, et trois aires de villes étrangères qui débordent sur la France (Genève-Annemasse, Luxembourg, Sarrebruck).\n\nCes **métropoles régionales** concentrent emplois qualifiés, universités, hôpitaux, sièges régionaux et services rares. Les plus dynamiques sont souvent à l'**Ouest et au Sud** (Toulouse, Bordeaux, Nantes, Rennes, Montpellier) : elles attirent grâce à leur cadre de vie, leurs filières innovantes (aéronautique à Toulouse, numérique à Rennes) et leur desserte par TGV. Lyon, deuxième métropole, rayonne en Europe (santé, chimie, quartier d'affaires de la Part-Dieu).\n\nLeur croissance est **différenciée** : certaines grandes villes du Nord et de l'Est, marquées par la désindustrialisation, grandissent moins. Les métropoles sont aussi **en concurrence** pour attirer entreprises, étudiants, événements et touristes.\n\n**Outre-mer**, la métropolisation existe aussi : Saint-Denis à La Réunion, Fort-de-France en Martinique, Pointe-à-Pitre et Baie-Mahault en Guadeloupe, Cayenne en Guyane ou Mamoudzou à Mayotte concentrent la population, les emplois, le port, l'aéroport et les services, avec des embouteillages, une forte pression foncière et des quartiers d'habitat précaire."
+      },
+      {
+        "type": "partie",
+        "title": "Les villes petites et moyennes : mise à l'écart ou renouveau ?",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "Des évolutions contrastées",
+        "items": [
+          "**Mise à l'écart** : certaines villes moyennes perdent des habitants et des emplois (fermeture d'usines, de casernes, de tribunaux ou de maternités) ; leurs centres-villes souffrent de **vacance commerciale**, concurrencés par les zones commerciales périphériques.",
+          "**Dévitalisation des centres** : logements anciens vides ou dégradés, population plus âgée et plus modeste.",
+          "**Renouveau** : d'autres villes petites et moyennes attirent grâce à une **économie locale dynamique** (une entreprise leader, le tourisme, une spécialité agricole ou industrielle) et à la **valorisation du cadre de vie** (prix du logement plus bas, nature, patrimoine).",
+          "Le **télétravail**, développé depuis la crise sanitaire de 2020, permet à certains actifs de s'installer loin des grandes métropoles, surtout dans les villes bien reliées par le train.",
+          "**Les politiques publiques** : le programme **Action cœur de ville** (2018) a démarré avec 222 villes moyennes et en concerne aujourd'hui environ 240 ; **Petites villes de demain** (2020) accompagne environ 1 600 communes de moins de 20 000 habitants qui jouent un rôle de centralité.",
+          "**Les services** : le réseau **France Services** rapproche les démarches administratives des habitants (environ 2 800 lieux labellisés en 2025)."
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : la métropolisation et ses effets en France (légende organisée)",
+        "parts": [
+          {
+            "title": "Paris, une ville primatiale et mondiale",
+            "points": [
+              "Grand carré rouge : Paris, ville mondiale (13 millions d'habitants dans son aire d'attraction).",
+              "Plage rouge clair : l'Île-de-France, région la plus riche (environ 30 % du PIB).",
+              "Traits rouges épais en étoile : les lignes à grande vitesse qui partent de Paris."
+            ]
+          },
+          {
+            "title": "Des métropoles régionales en concurrence",
+            "points": [
+              "Carrés orange : métropoles régionales dynamiques (Lyon, Toulouse, Bordeaux, Nantes, Rennes, Montpellier).",
+              "Carrés jaunes : métropoles au dynamisme plus modéré (Lille, Strasbourg, Marseille-Aix, Grenoble).",
+              "Flèches vers l'Ouest et le Sud : attractivité de ces régions.",
+              "Cercles hachurés aux frontières : aires de Genève, Luxembourg et Sarrebruck qui débordent en France."
+            ]
+          },
+          {
+            "title": "Des villes petites et moyennes aux trajectoires opposées",
+            "points": [
+              "Plage grise : espaces où des villes moyennes perdent des habitants et des emplois (diagonale du Centre, Nord-Est).",
+              "Petits ronds verts : villes petites et moyennes qui se renouvellent (cadre de vie, tourisme, littoral, proximité d'une métropole).",
+              "Cartouches : les territoires ultramarins avec leur ville principale (Saint-Denis, Fort-de-France, Pointe-à-Pitre, Cayenne, Mamoudzou)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger l'introduction d'une composition",
+        "steps": [
+          "**Accroche** : partir d'un fait précis et daté, d'un chiffre ou d'un événement en lien avec le sujet.",
+          "**Définir les termes** du sujet et préciser le cadre spatial (France métropolitaine et ultramarine ?) et parfois temporel.",
+          "**Poser la problématique** sous forme de question, qui montre l'enjeu du sujet (pas une simple reprise du sujet).",
+          "**Annoncer le plan** en deux ou trois parties, par une phrase claire.",
+          "Ne pas dépasser une quinzaine de lignes : l'introduction doit donner envie de lire, pas tout raconter."
+        ],
+        "example": "Sujet : « La métropolisation en France et ses effets ». Accroche : en 2024, le prolongement de la ligne 14 du métro jusqu'à Orly ouvre la première étape du Grand Paris Express. Définition : la métropolisation est la concentration des habitants, des activités et des fonctions de commandement dans les plus grandes villes. Problématique : comment la métropolisation renforce-t-elle Paris et les grandes métropoles, et que deviennent les autres villes ? Plan : nous verrons d'abord le poids de Paris, ville primatiale et mondiale, puis l'affirmation inégale des métropoles régionales, enfin les trajectoires contrastées des villes petites et moyennes."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre la **métropole au sens statistique ou géographique** (grande ville aux fonctions de commandement) et la **métropole au sens juridique** (intercommunalité créée par la loi).",
+          "Oublier l'**outre-mer** : le programme demande d'étudier les métropoles « métropolitaines et ultramarines ».",
+          "Présenter toutes les villes moyennes comme en déclin : certaines se renouvellent.",
+          "Confondre l'**aire d'attraction** de Paris (13 millions d'habitants) avec la commune de Paris (un peu plus de 2 millions) ou la région Île-de-France.",
+          "Donner un chiffre sans source ni date : « 93 % de la population vit dans une aire d'attraction des villes (Insee, 2020) »."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Retiens trois chiffres datés : **13 millions** (aire de Paris), **30 %** (part de l'Île-de-France dans le PIB), **93 %** (population dans une aire d'attraction).",
+          "Pense aux trois échelles de la question : Paris dans le monde, les métropoles régionales en France, les villes petites et moyennes dans leur territoire.",
+          "Pour les villes moyennes, cite toujours un exemple de politique publique : Action cœur de ville ou Petites villes de demain."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "La France : la métropolisation et ses effets",
+        "branches": [
+          { "title": "Paris", "items": ["Ville primatiale", "13 millions d'habitants (aire)", "30 % du PIB (Île-de-France)", "Grand Paris Express"] },
+          { "title": "Métropoles régionales", "items": ["13 aires de plus de 700 000 habitants", "Dynamisme de l'Ouest et du Sud", "Concurrence", "Statut juridique (2014)"] },
+          { "title": "Outre-mer", "items": ["Saint-Denis, Fort-de-France", "Pointe-à-Pitre, Cayenne, Mamoudzou", "Pression foncière"] },
+          { "title": "Villes petites et moyennes", "items": ["Dévitalisation", "Renouveau", "Action cœur de ville", "Petites villes de demain"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Pourquoi dit-on que Paris est une ville primatiale ? Donner deux arguments chiffrés.",
+            "answer": "Paris domine très nettement le réseau urbain français. Son aire d'attraction compte 13 millions d'habitants, soit 19,5 % de la population (Insee, population de 2017), environ cinq fois plus que celle de Lyon. L'Île-de-France produit environ 30 % du PIB national (Insee, 2024). Paris concentre aussi le pouvoir politique et la plupart des sièges sociaux."
+          },
+          {
+            "question": "Citer trois métropoles régionales dynamiques et expliquer leur attractivité.",
+            "answer": "Toulouse (aéronautique et spatial), Bordeaux et Nantes (cadre de vie, liaison TGV rapide avec Paris, services), Rennes (numérique) ou Montpellier. Elles attirent grâce à leur cadre de vie, leur climat, leurs universités, leurs filières innovantes et leur bonne desserte."
+          },
+          {
+            "question": "Expliquer pourquoi certaines villes moyennes connaissent une dévitalisation de leur centre.",
+            "answer": "La fermeture d'usines ou de services publics fait perdre des emplois et des habitants ; les commerces du centre souffrent de la concurrence des zones commerciales périphériques et du commerce en ligne ; les logements anciens se vident. La métropolisation concentre les fonctions rares dans les grandes villes, au détriment des villes plus petites."
+          },
+          {
+            "question": "Montrer, en un paragraphe, que la métropolisation existe aussi dans les territoires ultramarins.",
+            "answer": "Outre-mer, la population, les emplois, les administrations, le port et l'aéroport se concentrent dans quelques villes principales : Saint-Denis à La Réunion, Fort-de-France en Martinique, l'agglomération de Pointe-à-Pitre en Guadeloupe, Cayenne en Guyane ou Mamoudzou à Mayotte. Cette concentration provoque des embouteillages, une forte pression sur le foncier et le développement de quartiers d'habitat précaire, tandis que d'autres parties de ces territoires restent plus isolées."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien d'habitants compte l'aire d'attraction de Paris (Insee, population de 2017) ?",
+      "choix": ["2 millions", "7 millions", "13 millions", "20 millions"],
+      "reponse": 2,
+      "explication": "L'aire d'attraction de Paris compte environ 13 millions d'habitants, près d'un Français sur cinq."
+    },
+    {
+      "question": "Quelle part du PIB national l'Île-de-France produit-elle environ (Insee, 2024) ?",
+      "choix": ["10 %", "30 %", "50 %", "70 %"],
+      "reponse": 1,
+      "explication": "L'Île-de-France produit environ 30 % du PIB français."
+    },
+    {
+      "question": "Quelle part de la population française vit dans une aire d'attraction des villes (Insee, 2020) ?",
+      "choix": ["93 %", "50 %", "68 %", "33 %"],
+      "reponse": 0,
+      "explication": "93 % de la population vit dans l'une des 699 aires d'attraction des villes."
+    },
+    {
+      "question": "Quel programme lancé en 2018 aide à revitaliser les centres des villes moyennes ?",
+      "choix": ["Petites villes de demain", "France 2030", "Grand Paris Express", "Action cœur de ville"],
+      "reponse": 3,
+      "explication": "Action cœur de ville (2018) concerne les villes moyennes ; Petites villes de demain (2020) concerne les communes de moins de 20 000 habitants."
+    },
+    {
+      "question": "Qu'est-ce qu'une ville primatiale ?",
+      "choix": ["La plus ancienne ville d'un pays", "Une ville qui domine très nettement le réseau urbain d'un pays", "Une ville portuaire", "Une ville de plus de 10 millions d'habitants"],
+      "reponse": 1,
+      "explication": "La ville primatiale écrase les autres villes du pays par sa population, ses fonctions et sa richesse, comme Paris en France."
+    },
+    {
+      "question": "Quelle loi de 2014 a renforcé le statut de métropole ?",
+      "choix": ["La loi NOTRe", "La loi Climat et résilience", "La loi MAPTAM", "La loi SRU"],
+      "reponse": 2,
+      "explication": "La loi MAPTAM (modernisation de l'action publique territoriale et d'affirmation des métropoles) date de janvier 2014."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Insee Focus n° 211 : neuf personnes sur dix vivent dans l'aire d'attraction d'une ville (2020)", "url": "https://www.insee.fr/fr/statistiques/4806694" },
+    { "titre": "Insee Première : les PIB régionaux (Île-de-France, environ 30 % du PIB)", "url": "https://insee.fr/fr/statistiques/9129350" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

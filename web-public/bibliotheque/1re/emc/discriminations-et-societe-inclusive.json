@@ -1,0 +1,181 @@
+{
+  "format": 1,
+  "id": "emc/discriminations-et-societe-inclusive",
+  "titre": "Lutter contre les discriminations, construire une société inclusive",
+  "theme": "Valeurs et principes de la République à l'épreuve de la cohésion sociale",
+  "resume": "La définition juridique des discriminations (Code pénal, art. 225-1), leur mesure et leur ressenti, les institutions qui les combattent (Défenseur des droits), le traitement médiatique des minorités et l'inclusion des personnes en situation de handicap.",
+  "dureeMin": 35,
+  "motsCles": ["discrimination", "Code pénal 225-1", "Défenseur des droits", "égalité", "fraternité", "handicap", "société inclusive", "loi du 11 février 2005", "testing", "stéréotypes", "médias et minorités", "accessibilité"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **discrimination** est une **différence de traitement** fondée sur un critère interdit par la loi (origine, sexe, handicap, religion, orientation sexuelle, âge, lieu de résidence...) dans un domaine précis (emploi, logement, accès à un bien ou un service).",
+          "La lutte contre les discriminations, **appuyée par la loi**, se nourrit du principe d'**égalité** (DDHC, art. 1er et 6 ; Constitution, art. 1er) et de celui de **fraternité**.",
+          "Le **Code pénal** (articles 225-1 et suivants) définit plus de vingt critères ; une discrimination peut être punie de **3 ans de prison et 45 000 euros d'amende**.",
+          "Il faut distinguer la **définition juridique** des discriminations et la manière dont elles sont **ressenties** ; l'État les mesure par des enquêtes et des tests (testings). Le **Défenseur des droits** aide gratuitement les victimes.",
+          "La **société inclusive** adapte l'environnement aux personnes en situation de **handicap** pour leur permettre de participer pleinement : elle ajoute à l'égalité un impératif de **solidarité** (loi du 11 février 2005)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment la loi et les institutions luttent-elles contre les discriminations, et que faut-il changer pour construire une société réellement inclusive ?"
+      },
+      {
+        "type": "partie",
+        "title": "Ce que dit le droit",
+        "subtitle": "Définition juridique et sanctions"
+      },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Code pénal, article 225-1 (premier alinéa, en vigueur depuis 2022)",
+        "text": "« Constitue une discrimination toute distinction opérée entre les personnes physiques sur le fondement de leur origine, de leur sexe, de leur situation de famille, de leur grossesse, de leur apparence physique, de la particulière vulnérabilité résultant de leur situation économique, apparente ou connue de son auteur, de leur patronyme, de leur lieu de résidence, de leur état de santé, de leur perte d'autonomie, de leur handicap, de leurs caractéristiques génétiques, de leurs mœurs, de leur orientation sexuelle, de leur identité de genre, de leur âge, de leurs opinions politiques, de leurs activités syndicales, de leur qualité de lanceur d'alerte, [...] de leur capacité à s'exprimer dans une langue autre que le français, de leur appartenance ou de leur non-appartenance, vraie ou supposée, à une ethnie, une Nation, une prétendue race ou une religion déterminée. »",
+        "example": "Article 225-2 : la discrimination est punie de trois ans d'emprisonnement et de 45 000 euros d'amende lorsqu'elle consiste notamment à refuser un bien ou un service, à refuser d'embaucher, à sanctionner ou à licencier une personne. Lorsque le refus discriminatoire est commis dans un lieu accueillant du public (un restaurant, une discothèque), la peine monte à cinq ans et 75 000 euros."
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Discrimination", "definition": "Traitement défavorable d'une personne, par rapport à une autre placée dans une situation comparable, fondé sur un critère interdit par la loi et dans un domaine visé par la loi." },
+          { "term": "Discrimination directe / indirecte", "definition": "Directe : le critère est explicitement utilisé (« pas de candidats de plus de 50 ans »). Indirecte : une règle apparemment neutre désavantage en pratique un groupe (exiger une taille minimale sans raison peut écarter davantage de femmes)." },
+          { "term": "Préjugé", "definition": "Opinion préconçue, souvent négative, sur une personne ou un groupe, formée sans les connaître." },
+          { "term": "Stéréotype", "definition": "Image simplifiée et figée attribuée à tous les membres d'un groupe." },
+          { "term": "Testing", "definition": "Test de discrimination : on envoie deux candidatures identiques qui ne diffèrent que par un critère (nom, adresse) pour mesurer les différences de réponse. Il peut servir de preuve devant la justice." },
+          { "term": "Société inclusive", "definition": "Société qui adapte son organisation pour que chacun, quelles que soient ses différences (handicap, âge, origine), puisse participer pleinement à la vie collective." },
+          { "term": "Handicap", "definition": "Limitation d'activité ou restriction de participation à la vie en société subie dans son environnement par une personne en raison d'une altération durable de ses fonctions physiques, sensorielles, mentales, cognitives ou psychiques (d'après la loi du 11 février 2005)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Mesurer les discriminations et agir",
+        "subtitle": "Discriminations vécues, ressenties, prouvées"
+      },
+      {
+        "type": "texte",
+        "title": "Entre définition juridique et ressenti",
+        "text": "Une discrimination au sens de la loi doit être **prouvée** : il faut montrer qu'une personne a été moins bien traitée en raison d'un critère interdit. Or beaucoup de victimes ne portent pas plainte : elles ne connaissent pas leurs droits, craignent de ne pas être crues ou pensent que c'est inutile. À l'inverse, certaines situations vécues comme injustes ne sont pas des discriminations au sens juridique.\n\nPour **mesurer** les discriminations, l'État et les chercheurs utilisent plusieurs outils : les **enquêtes de victimation** qui interrogent les personnes sur les discriminations qu'elles ont ressenties ; les **testings**, qui montrent par exemple qu'à CV égal, certains noms ou certaines adresses reçoivent moins de réponses ; les **statistiques** sur l'emploi ou le logement. En France, les statistiques fondées sur une prétendue « race » ou « ethnie » sont en principe interdites, mais on peut étudier les discriminations à partir du pays de naissance ou de la nationalité des parents.\n\nLe **Défenseur des droits**, autorité indépendante inscrite dans la Constitution (article 71-1) et installée en 2011, peut être saisi **gratuitement** par toute personne qui s'estime discriminée : il enquête, propose une médiation, peut présenter des observations devant les tribunaux et publie des recommandations. D'autres acteurs agissent : la **Commission nationale consultative des droits de l'homme (CNCDH)**, la **Dilcrah** (délégation interministérielle contre le racisme, l'antisémitisme et la haine anti-LGBT), les syndicats et de nombreuses associations."
+      },
+      {
+        "type": "liste",
+        "title": "[EMI] Le traitement médiatique des minorités",
+        "items": [
+          "**Sous-représentation** : le baromètre de la diversité publié chaque année par l'**Arcom** montre que les personnes perçues comme non blanches, les personnes handicapées, les catégories populaires et les habitants d'outre-mer sont moins visibles à la télévision que dans la société.",
+          "**Représentations stéréotypées** : certaines minorités apparaissent surtout dans des sujets liés aux faits divers, à l'insécurité ou aux « quartiers sensibles ».",
+          "**Effets** : ces images renforcent les préjugés et peuvent nourrir les discriminations dans la vie réelle (emploi, logement).",
+          "**Réponses** : obligations de diversité inscrites dans les conventions des chaînes, chartes déontologiques des journalistes, médias qui diversifient leurs rédactions et leurs experts invités.",
+          "**Pour l'élève** : analyser une une de journal ou un reportage en se demandant qui parle, de qui on parle, avec quelles images et quels mots."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Vers une société inclusive",
+        "subtitle": "L'exemple des personnes en situation de handicap"
+      },
+      {
+        "type": "liste",
+        "title": "Les principaux outils",
+        "items": [
+          "**La loi du 11 février 2005** « pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées » : accessibilité des bâtiments publics et des transports, droit à la scolarisation dans l'école la plus proche du domicile, droit à compensation, création des **maisons départementales des personnes handicapées (MDPH)**.",
+          "**L'emploi** : depuis 1987, les entreprises d'au moins 20 salariés doivent employer **6 %** de travailleurs handicapés ou verser une contribution.",
+          "**L'école inclusive** : accompagnants des élèves en situation de handicap (AESH), aménagements des examens (temps supplémentaire, ordinateur), unités localisées pour l'inclusion scolaire (ULIS).",
+          "**Le droit international** : la Convention des Nations unies relative aux droits des personnes handicapées (2006), ratifiée par la France, impose des « aménagements raisonnables ».",
+          "**Les limites** : retards dans l'accessibilité des bâtiments et des transports, manque d'AESH, taux de chômage plus élevé des personnes handicapées : l'inclusion reste un objectif à atteindre."
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Étudier une situation de discrimination",
+        "statement": "Situation : Samia et Lucas envoient le même CV à une agence de location de voitures pour un job d'été ; seul Lucas est rappelé. Est-ce une discrimination ? Que peut faire Samia ?",
+        "solution": "Analyse juridique : si la seule différence entre les candidatures est le prénom, qui peut évoquer une origine, il peut s'agir d'une discrimination à l'embauche fondée sur l'origine (Code pénal, art. 225-1 et 225-2 : jusqu'à 3 ans d'emprisonnement et 45 000 euros d'amende). Preuve : la comparaison des deux candidatures fonctionne comme un testing, que la loi admet comme moyen de preuve. Recours : Samia peut saisir gratuitement le Défenseur des droits, s'adresser à une association ou à un syndicat, porter plainte. Valeurs en jeu : égalité devant la loi et dans l'accès à l'emploi, fraternité, dignité."
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**CV anonyme** : faut-il le généraliser pour éviter les discriminations à l'embauche, ou empêche-t-il de connaître le parcours réel des candidats ?",
+          "**Discrimination positive** : réserver des places à certains publics (boursiers, élèves de lycées de l'éducation prioritaire) respecte-t-il l'égalité républicaine ou la renforce-t-il ?",
+          "**Statistiques** : faut-il autoriser des statistiques sur l'origine pour mieux mesurer les discriminations, au risque d'enfermer les personnes dans des catégories ?",
+          "**Inclusion scolaire** : faut-il scolariser tous les élèves handicapés en classe ordinaire, et avec quels moyens ?"
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Toute différence de traitement n'est pas une discrimination : elle doit reposer sur un **critère interdit** et dans un **domaine visé par la loi** (refuser un candidat sans diplôme exigé pour le poste n'est pas discriminatoire).",
+          "Ne confonds pas **préjugé** (une opinion) et **discrimination** (un acte, puni par la loi).",
+          "Le Défenseur des droits n'est pas un tribunal : il ne prononce pas de peines, mais il enquête, conseille et peut intervenir en justice."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Pourquoi la lutte contre les discriminations s'appuie-t-elle à la fois sur l'égalité et sur la fraternité ?",
+            "answer": "L'égalité interdit de traiter différemment des personnes placées dans la même situation (DDHC, art. 1er ; Constitution, art. 1er) : la loi punit donc les discriminations. La fraternité invite à considérer chacun comme membre de la communauté et à agir pour son inclusion : c'est le sens des politiques en faveur des personnes handicapées, qui ajoutent un impératif de solidarité."
+          },
+          {
+            "question": "Citez trois outils qui permettent de mesurer les discriminations et expliquez leur intérêt.",
+            "answer": "Les enquêtes sur les discriminations ressenties révèlent l'expérience des victimes, même sans plainte. Les testings comparent des candidatures identiques sauf un critère et prouvent une différence de traitement. Les statistiques sur l'emploi, le logement ou le chômage mettent en évidence des écarts entre groupes. Ensemble, ils montrent l'ampleur du phénomène au-delà des seules plaintes."
+          },
+          {
+            "question": "Qu'apporte la loi du 11 février 2005 ? Quelles sont ses limites ?",
+            "answer": "Elle reconnaît les droits des personnes handicapées à l'égalité des chances et à la participation : accessibilité des bâtiments et transports, droit à la scolarisation en milieu ordinaire, droit à compensation, création des MDPH. Ses limites : l'accessibilité a pris du retard, les accompagnants (AESH) manquent, et le taux de chômage des personnes handicapées reste élevé."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel texte définit juridiquement les discriminations en France ?",
+      "choix": ["Le Code civil, article 9", "La loi de 1905", "Le Code pénal, article 225-1", "La Constitution, article 89"],
+      "reponse": 2,
+      "explication": "L'article 225-1 du Code pénal énumère les critères de discrimination interdits."
+    },
+    {
+      "question": "Quelle peine maximale encourt l'auteur d'un refus d'embauche discriminatoire ?",
+      "choix": ["Une simple amende de 150 euros", "3 ans d'emprisonnement et 45 000 euros d'amende", "10 ans d'emprisonnement", "Aucune, c'est seulement interdit moralement"],
+      "reponse": 1,
+      "explication": "Article 225-2 du Code pénal ; 5 ans et 75 000 euros si le refus a lieu dans un lieu accueillant du public."
+    },
+    {
+      "question": "Quelle autorité indépendante peut être saisie gratuitement par une victime de discrimination ?",
+      "choix": ["Le Défenseur des droits", "Le Conseil constitutionnel", "Le Sénat", "La Cour des comptes"],
+      "reponse": 0,
+      "explication": "Prévu par l'article 71-1 de la Constitution, il est installé depuis 2011."
+    },
+    {
+      "question": "Lequel de ces critères n'est PAS un critère de discrimination interdit par le Code pénal ?",
+      "choix": ["Le lieu de résidence", "L'apparence physique", "La capacité à s'exprimer dans une langue autre que le français", "L'absence du diplôme exigé pour un poste"],
+      "reponse": 3,
+      "explication": "Exiger un diplôme nécessaire au poste est une condition objective, pas une discrimination."
+    },
+    {
+      "question": "Quelle loi organise les droits des personnes handicapées (accessibilité, scolarisation, MDPH) ?",
+      "choix": ["La loi du 11 février 2005", "La loi Pleven de 1972", "La loi Gayssot de 1990", "La loi SRU de 2000"],
+      "reponse": 0,
+      "explication": "Loi « pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées »."
+    },
+    {
+      "question": "Qu'est-ce qu'un testing ?",
+      "choix": ["Un examen médical", "Un sondage d'opinion", "L'envoi de candidatures identiques qui ne diffèrent que par un critère", "Un contrôle de police"],
+      "reponse": 2,
+      "explication": "Il permet de mesurer et de prouver une différence de traitement."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Code pénal, article 225-1 (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417828" },
+    { "titre": "Le Défenseur des droits", "url": "https://www.defenseurdesdroits.fr/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

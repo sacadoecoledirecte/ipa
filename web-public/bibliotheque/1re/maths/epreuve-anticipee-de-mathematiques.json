@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "id": "maths/epreuve-anticipee-de-mathematiques",
+  "titre": "Épreuve anticipée de mathématiques (sujet de spécialité)",
+  "theme": "Épreuve anticipée",
+  "resume": "Format exact de l'épreuve anticipée de maths de fin de 1re pour les élèves de spécialité (2 h, sans calculatrice, automatismes en questions à réponses courtes puis exercices), programme, oral de contrôle, conseils, questions flash et exercices types corrigés.",
+  "dureeMin": 60,
+  "motsCles": ["épreuve anticipée de mathématiques", "bac", "spécialité mathématiques", "automatismes", "questions flash", "sans calculatrice", "questions à réponses courtes", "maîtrise de la langue", "oral de contrôle", "révisions", "première générale"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Tous les élèves de 1re générale et technologique passent en fin d'année une **épreuve écrite anticipée de mathématiques** : **2 heures**, **coefficient 2**, **calculatrice interdite** pendant toute l'épreuve.",
+        "Il existe trois sujets différents. Avec la spécialité maths, tu composes sur le sujet du **programme de l'enseignement de spécialité de mathématiques de 1re**.",
+        "**Première partie (6 points)** : les **automatismes**, sous forme d'une **liste de questions à réponses courtes**.",
+        "**Deuxième partie (14 points)** : **deux ou trois exercices indépendants** les uns des autres.",
+        "La **maîtrise de la langue** compte pour **2 points sur 20** : orthographe, construction des phrases, vocabulaire juste et adapté, raisonnement bien formulé.",
+        "En cas d'oral de contrôle (second groupe) : 20 minutes de préparation, 20 minutes d'entretien, au moins deux exercices, sans calculatrice."
+      ] },
+      { "type": "encadre", "label": "Texte officiel", "text": "L'épreuve est définie par la note de service du 11 septembre 2026, publiée au Bulletin officiel spécial n° 4 du 17 septembre 2026. Elle s'applique à partir de l'année scolaire 2026-2027, pour les épreuves présentées au titre de la session 2028 du baccalauréat : c'est l'épreuve des élèves de 1re de 2026-2027. Elle remplace la note du 10 juin 2025, qui prévoyait des automatismes sous forme de QCM : le sujet de juin 2026 était donc un QCM pour sa première partie." },
+      { "type": "tableau", "title": "Le sujet en un coup d'œil", "columns": ["Partie", "Contenu", "Points"], "rows": [
+        ["Première partie", "Automatismes : liste de questions à réponses courtes", "6"],
+        ["Deuxième partie", "Deux ou trois exercices indépendants, rédigés et justifiés", "14"],
+        ["Dans la note", "Maîtrise de la langue : orthographe, syntaxe, lexique, organisation du raisonnement", "2 points sur les 20"],
+        ["Oral de contrôle (second groupe)", "20 min de préparation, 20 min d'entretien ; au moins deux exercices sur des parties différentes du programme ; l'examinateur peut fournir certaines formules", "—"]
+      ] },
+      { "type": "carte", "center": "Le programme de ton sujet", "branches": [
+        { "title": "Automatismes", "items": ["Évolutions, pourcentages", "Calcul numérique et algébrique", "Fonctions et graphiques", "Statistiques", "Probabilités conditionnelles", "Automatismes de seconde"] },
+        { "title": "Algèbre", "items": ["Suites, modes de génération", "Suites arithmétiques et géométriques", "Second degré"] },
+        { "title": "Analyse", "items": ["Nombre dérivé, tangente", "Fonction dérivée", "Variations, extremums", "Exponentielle", "Trigonométrie"] },
+        { "title": "Géométrie", "items": ["Produit scalaire", "Al-Kashi", "Vecteur normal", "Projeté orthogonal", "Équation de cercle"] },
+        { "title": "Probabilités", "items": ["Probabilités conditionnelles", "Probabilités totales", "Indépendance", "Bernoulli (n ≤ 4)", "Variables aléatoires"] },
+        { "title": "Transversal", "items": ["Logique et ensembles", "Listes en Python", "Rédaction"] }
+      ] },
+      { "type": "encadre", "label": "À quoi ressemble un sujet", "text": "Le sujet de spécialité de la première session (vendredi 12 juin 2026) comportait 8 questions d'automatismes, alors en QCM, puis trois exercices de 5, 5 et 4 points : probabilités conditionnelles avec un arbre pondéré, vrai-faux à justifier (second degré, suites, tangente à une courbe), produit scalaire dans un repère. Les questions demandaient surtout des calculs exacts et des justifications courtes, faisables sans calculatrice." },
+      { "type": "partie", "title": "Réussir les automatismes", "subtitle": "6 points, sans calculatrice" },
+      { "type": "astuce", "title": "Les réflexes à avoir", "items": [
+        "Traduire tout pourcentage en coefficient multiplicateur : +5 % donne × 1,05, −20 % donne × 0,8 ; évolutions successives : on multiplie.",
+        "Connaître par cœur les identités remarquables, les dérivées usuelles, les valeurs remarquables de cos et sin et les formules des suites.",
+        "Simplifier avant de calculer (fractions, puissances de 10, exponentielles) et contrôler par un ordre de grandeur.",
+        "Sur un graphique, lire d'abord les unités et l'échelle ; ne pas confondre abscisses et ordonnées.",
+        "Avant d'écrire une probabilité conditionnelle, se demander : « parmi qui ? ».",
+        "Une réponse courte doit être exacte et complète : forme demandée (fraction, valeur exacte), unité, signe."
+      ] },
+      { "type": "exercices", "title": "Entraînement : 16 questions flash (sans calculatrice)", "items": [
+        { "question": "Calculer 15 % de 240.", "answer": "10 % font 24 et 5 % font 12 : 36." },
+        { "question": "Un prix de 120 € baisse de 25 %. Nouveau prix ?", "answer": "120 × 0,75 = 90 €." },
+        { "question": "Deux hausses successives de 20 % équivalent à quelle hausse ?", "answer": "1,2 × 1,2 = 1,44 : hausse de 44 %." },
+        { "question": "Après une hausse de 60 %, quelle baisse ramène au prix initial ?", "answer": "1/1,6 = 10/16 = 0,625 : baisse de 37,5 %." },
+        { "question": "Développer (2x − 1)².", "answer": "4x² − 4x + 1." },
+        { "question": "Factoriser x² − 49.", "answer": "(x − 7)(x + 7)." },
+        { "question": "Résoudre (3x + 6)(x − 5) = 0.", "answer": "x = −2 ou x = 5." },
+        { "question": "Combien de racines réelles a x² − 4x + 5 ?", "answer": "Δ = 16 − 20 = −4 < 0 : aucune." },
+        { "question": "Coefficient directeur de la droite passant par (1 ; 3) et (3 ; −1) ?", "answer": "(−1 − 3)/(3 − 1) = −4/2 = −2." },
+        { "question": "Dériver f(x) = 3x² − 2/x sur ]0 ; +∞[.", "answer": "f'(x) = 6x + 2/x²." },
+        { "question": "Simplifier e³ × e⁻⁵.", "answer": "e⁻² (soit 1/e²)." },
+        { "question": "Que vaut cos(2π/3) ?", "answer": "2π/3 = π − π/3, donc cos(2π/3) = −cos(π/3) = −1/2." },
+        { "question": "u→(2 ; −1) et v→(3 ; 4) dans une base orthonormée : calculer u→ · v→.", "answer": "2 × 3 + (−1) × 4 = 2." },
+        { "question": "(uₙ) est géométrique, u₀ = 3 et q = 2. Calculer u₄.", "answer": "3 × 2⁴ = 48." },
+        { "question": "P(A) = 0,4 et P_A(B) = 0,3. Calculer P(A ∩ B).", "answer": "0,4 × 0,3 = 0,12." },
+        { "question": "Calculer 1 + 2 + … + 20.", "answer": "20 × 21/2 = 210." }
+      ] },
+      { "type": "partie", "title": "Réussir les exercices", "subtitle": "14 points, rédaction comprise" },
+      { "type": "methode", "title": "Rédiger une réponse qui rapporte tous les points", "steps": [
+        "Lire tout l'exercice avant de commencer : les questions s'enchaînent et la suite donne souvent le résultat à retrouver (« montrer que… »).",
+        "Annoncer ce qu'on calcule et citer la propriété utilisée : « D'après la formule des probabilités totales… », « La tangente a pour équation… ».",
+        "Écrire le calcul avant le résultat, avec des valeurs exactes (fractions, √, e) : sans calculatrice, les sujets sont prévus pour cela.",
+        "Terminer chaque question par une phrase de conclusion qui répond dans le contexte.",
+        "Si une question bloque, admettre son résultat (souvent donné) et continuer : les exercices sont indépendants et les questions suivantes restent faisables.",
+        "Relire l'orthographe, les accords et le vocabulaire : 2 points sur 20 portent sur la langue."
+      ], "example": "Mauvaise réponse : « 0,12+0,28=0,4 ». Bonne réponse : « A et Ā forment une partition de l'univers, donc d'après la formule des probabilités totales, P(B) = P(A ∩ B) + P(Ā ∩ B) = 0,12 + 0,28 = 0,4. »" },
+      { "type": "exemple", "title": "Exercice type : étude de fonction", "statement": "f est définie sur [0 ; 5] par f(x) = x³ − 6x² + 9x + 1. a) Calculer f'(x) et montrer que f'(x) = 3(x − 1)(x − 3). b) Dresser le tableau de variations de f sur [0 ; 5]. c) Donner l'équation de la tangente à la courbe au point d'abscisse 0. d) Quels sont le maximum et le minimum de f sur [0 ; 5] ?", "solution": "a) f'(x) = 3x² − 12x + 9 = 3(x² − 4x + 3). Or (x − 1)(x − 3) = x² − 4x + 3, donc f'(x) = 3(x − 1)(x − 3). b) f' est positive à l'extérieur des racines 1 et 3, négative entre elles. f est croissante sur [0 ; 1], décroissante sur [1 ; 3], croissante sur [3 ; 5], avec f(0) = 1, f(1) = 1 − 6 + 9 + 1 = 5, f(3) = 27 − 54 + 27 + 1 = 1 et f(5) = 125 − 150 + 45 + 1 = 21. c) f(0) = 1 et f'(0) = 9 : y = 9x + 1. d) D'après le tableau, le maximum de f sur [0 ; 5] est 21, atteint en x = 5 ; le minimum est 1, atteint en x = 0 et en x = 3." },
+      { "type": "exemple", "title": "Exercice type : vrai ou faux, en justifiant", "statement": "Dire si chaque affirmation est vraie ou fausse, en justifiant. a) La suite définie par uₙ = 5 × 3ⁿ est arithmétique. b) La tangente à la courbe de f(x) = x² + 1 au point d'abscisse 1 passe par l'origine du repère. c) Si P(A) = 0,5, P(B) = 0,4 et P(A ∪ B) = 0,8, alors A et B sont indépendants.", "solution": "a) Faux : u₀ = 5, u₁ = 15, u₂ = 45 ; u₁ − u₀ = 10 mais u₂ − u₁ = 30, les différences ne sont pas constantes (la suite est géométrique de raison 3). b) Vrai : f(1) = 2 et f'(x) = 2x donc f'(1) = 2 ; la tangente a pour équation y = 2 + 2(x − 1) = 2x, et le point (0 ; 0) vérifie cette équation. c) Faux : P(A ∩ B) = P(A) + P(B) − P(A ∪ B) = 0,1, alors que P(A) × P(B) = 0,2. Pour un vrai-faux, un contre-exemple ou un calcul précis est exigé : « faux » sans justification ne rapporte rien." },
+      { "type": "attention", "title": "Erreurs qui coûtent cher le jour J", "items": [
+        "Additionner des pourcentages d'évolution au lieu de multiplier les coefficients.",
+        "Confondre P_A(B) et P_B(A), ou oublier qu'une branche du second niveau d'un arbre porte une probabilité conditionnelle.",
+        "Écrire (uv)' = u'v' ou oublier le signe moins dans (u/v)'.",
+        "Donner une valeur approchée quand la valeur exacte est demandée (√3/2, 1/e, 6/13).",
+        "Oublier la phrase de conclusion, ou l'unité dans un problème concret.",
+        "Rester bloqué sur une question : avancer, puis revenir."
+      ] },
+      { "type": "astuce", "title": "Plan de révision", "items": [
+        "Chaque jour, 5 à 10 minutes de questions flash sans calculatrice, sur tous les domaines d'automatismes.",
+        "Refaire en temps limité (2 h) le sujet de juin 2026 et les autres sujets publiés par le ministère, en ignorant les propositions des QCM pour s'entraîner aux réponses courtes.",
+        "Revoir une fiche de chapitre par séance, puis refaire ses exercices corrigés sans regarder la correction.",
+        "Préparer une page « formules » : dérivées, second degré, suites, exponentielle, valeurs remarquables, produit scalaire, probabilités.",
+        "S'entraîner à expliquer une démarche à voix haute : utile pour l'oral de contrôle."
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la durée de l'épreuve anticipée de mathématiques ?", "choix": ["1 heure", "2 heures", "3 heures", "4 heures"], "reponse": 1, "explication": "L'épreuve écrite dure 2 heures, coefficient 2." },
+    { "question": "La calculatrice est-elle autorisée ?", "choix": ["Oui, en mode examen", "Seulement en deuxième partie", "Seulement pour les automatismes", "Non, pour toute l'épreuve"], "reponse": 3, "explication": "L'usage de la calculatrice n'est pas autorisé pour l'ensemble de l'épreuve, ni à l'oral de contrôle." },
+    { "question": "Combien de points rapporte la première partie (automatismes) ?", "choix": ["6", "4", "10", "14"], "reponse": 0, "explication": "6 points pour les automatismes, 14 points pour les exercices." },
+    { "question": "Sous quelle forme sont posés les automatismes à partir de la session 2028 ?", "choix": ["QCM à quatre choix", "Un problème long", "Questions à réponses courtes", "Vrai ou faux sans justification"], "reponse": 2, "explication": "La note du 11 septembre 2026 prévoit une liste de questions à réponses courtes." },
+    { "question": "Combien d'exercices comporte la deuxième partie ?", "choix": ["Un seul", "Deux ou trois", "Quatre", "Cinq"], "reponse": 1, "explication": "Deux ou trois exercices indépendants les uns des autres." },
+    { "question": "Combien de points sur 20 sont consacrés à la maîtrise de la langue ?", "choix": ["0", "1", "2", "5"], "reponse": 2, "explication": "Deux points sur vingt : orthographe, syntaxe, vocabulaire, formulation du raisonnement." },
+    { "question": "Avec la spécialité maths, sur quel programme porte ton sujet ?", "choix": ["Le programme de spécialité de 1re", "Le programme de maths intégré à l'enseignement scientifique", "Le programme de terminale", "Le seul programme de seconde"], "reponse": 0, "explication": "Le candidat compose sur le sujet correspondant au programme qu'il a préparé : la spécialité mathématiques de 1re." }
+  ],
+  "sources": [
+    { "titre": "Épreuve terminale anticipée de mathématiques, note de service du 11 septembre 2026 (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N" },
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Épreuve anticipée de mathématiques en classe de première (ministère, sujets)", "url": "https://www.education.gouv.fr/reussir-au-lycee/epreuve-anticipee-de-mathematiques-en-classe-de-premiere-450607" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

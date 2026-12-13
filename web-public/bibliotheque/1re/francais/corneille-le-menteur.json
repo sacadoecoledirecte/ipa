@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "id": "francais/corneille-le-menteur",
+  "titre": "Corneille, Le Menteur — parcours « mensonge et comédie »",
+  "theme": "Le théâtre du XVIIe au XXIe siècle",
+  "resume": "Corneille et la comédie, le résumé acte par acte du Menteur, Dorante et les autres personnages, l'art du mensonge et le comique, le parcours « mensonge et comédie » et des pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["Corneille", "Le Menteur", "mensonge et comédie", "Dorante", "Cliton", "Géronte", "comédie", "quiproquo", "baroque", "XVIIe siècle"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Le Menteur** est une **comédie en cinq actes et en alexandrins** de **Pierre Corneille**, publiée en **1644** et jouée au **théâtre du Marais** ; elle adapte une comédie espagnole de Juan Ruiz de Alarcón, La Verdad sospechosa (« La Vérité suspecte »).",
+        "**Dorante**, jeune homme qui revient de Poitiers où il a étudié le droit, découvre Paris et **ment sans cesse** : pour séduire, pour briller, pour éviter un mariage arrangé par son père **Géronte**.",
+        "Ses mensonges, de plus en plus inventifs, provoquent **quiproquos** et complications (il confond les noms de Clarice et de Lucrèce), mais la pièce finit par un **mariage**.",
+        "Dorante est un **artiste du mensonge** : ses inventions ressemblent à celles du poète et du comédien ; la pièce interroge le lien entre **mensonge et théâtre**.",
+        "Parcours **« mensonge et comédie »** : comment la comédie fait du mensonge un ressort comique, une critique morale et une réflexion sur l'illusion théâtrale."
+      ] },
+      { "type": "partie", "title": "L'auteur et le contexte", "subtitle": "Corneille et la comédie" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1606", "event": "Naissance de Pierre Corneille à **Rouen**." },
+        { "date": "1629-1636", "event": "Premières comédies (Mélite, La Place Royale…) ; L'Illusion comique (1636), pièce sur le pouvoir du théâtre." },
+        { "date": "1637", "event": "**Le Cid** : triomphe et querelle." },
+        { "date": "1640-1643", "event": "Tragédies : Horace, Cinna, Polyeucte." },
+        { "date": "1643-1644", "event": "**Le Menteur**, créé au théâtre du Marais (la date exacte de la première est discutée), publié en 1644 ; grand succès." },
+        { "date": "1645", "event": "**La Suite du Menteur**." },
+        { "date": "1684", "event": "Mort de Corneille à Paris." }
+      ] },
+      { "type": "encadre", "label": "Contexte", "text": "Au milieu du XVIIe siècle, avant les grandes comédies de Molière, la comédie cherche un public élégant. Corneille situe la pièce dans le **Paris de son temps** (les Tuileries, la Place Royale), à la mode et plein de jeunes gens qui veulent briller. La pièce est souvent rapprochée de l'esthétique **baroque** : goût de l'illusion, du masque, des apparences changeantes, et du théâtre qui réfléchit sur lui-même." },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Personnages et résumé" },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "Dorante", "definition": "Jeune homme de bonne famille, brillant, séduisant, menteur virtuose ; il ment par plaisir autant que par intérêt." },
+        { "term": "Cliton", "definition": "Valet de Dorante, lucide et comique ; il commente les mensonges de son maître et sert d'intermédiaire avec le public." },
+        { "term": "Géronte", "definition": "Père de Dorante, vieillard crédule puis furieux ; il veut marier son fils et croit à tous ses mensonges." },
+        { "term": "Clarice", "definition": "Jeune femme que Dorante courtise en la prenant pour Lucrèce ; promise en secret à Alcippe." },
+        { "term": "Lucrèce", "definition": "Amie de Clarice, discrète ; c'est elle que Dorante épousera." },
+        { "term": "Alcippe", "definition": "Amant jaloux de Clarice ; les mensonges de Dorante le poussent au duel." },
+        { "term": "Philiste", "definition": "Ami de Dorante et d'Alcippe ; il démêle certains malentendus." }
+      ] },
+      { "type": "tableau", "title": "Résumé acte par acte", "columns": ["Acte", "Ce qui se passe"], "rows": [
+        ["**Acte I**", "Aux Tuileries, Dorante aborde Clarice et prétend revenir de **la guerre en Allemagne**. Il la prend pour Lucrèce. Devant Alcippe, il se vante d'avoir offert la veille une **fête sur l'eau** à une dame : Alcippe, jaloux, croit que c'était pour Clarice."],
+        ["**Acte II**", "Géronte veut marier son fils à **Clarice**. Dorante, qui croit aimer « Lucrèce », invente un **mariage secret à Poitiers** pour refuser. Alcippe le provoque en **duel**."],
+        ["**Acte III**", "La nuit, à la fenêtre de Lucrèce, Clarice parle à Dorante en se faisant passer pour son amie et lui reproche son prétendu mariage : les mensonges se retournent contre lui."],
+        ["**Acte IV**", "Dorante prétend avoir tué Alcippe en duel ; quand Alcippe reparaît bien vivant, il invente un remède miraculeux. Il ajoute à son père que sa femme imaginaire est enceinte."],
+        ["**Acte V**", "Géronte découvre que le mariage de Poitiers n'a jamais existé et accable son fils (« Êtes-vous gentilhomme ? »). Dorante, comprenant enfin sa confusion de noms, déclare aimer Lucrèce : la comédie se dénoue par le mariage."]
+      ] },
+      { "type": "partie", "title": "Comprendre l'œuvre", "subtitle": "L'art du mensonge" },
+      { "type": "analyse", "title": "Répliques et procédés à connaître", "items": [
+        { "quote": "Il faut bonne mémoire après qu'on a menti.", "device": "Maxime, alexandrin frappant (Cliton, acte IV)", "meaning": "Le valet tire la morale pratique de la pièce : un mensonge en entraîne d'autres, et le menteur risque de se contredire. C'est le **mécanisme comique** de la pièce." },
+        { "quote": "Êtes-vous gentilhomme ?", "device": "Question rhétorique, début de la scène de reproches du père (acte V, scène 3)", "meaning": "Pour Géronte, mentir est indigne d'un noble. La scène rappelle les confrontations père-fils de la tragédie (on y entend un écho du Cid), mais dans un registre de comédie." }
+      ] },
+      { "type": "liste", "title": "Pourquoi Dorante ment-il ?", "items": [
+        "Pour **séduire** : il se fabrique une image de héros militaire revenu des guerres d'Allemagne, une vraie **mise en scène de soi**.",
+        "Pour **briller** en société et humilier un rival (la fête sur l'eau).",
+        "Pour **échapper** à la volonté de son père (le faux mariage de Poitiers).",
+        "Par **plaisir de l'invention** : il improvise des récits détaillés et vivants, en vrai poète.",
+        "Les mensonges créent les **ressorts comiques** : quiproquos, contradictions, retournements, colère du père."
+      ] },
+      { "type": "texte", "title": "Mensonge et théâtre", "text": "Dorante ment comme un **auteur dramatique** invente : il crée des personnages (une épouse imaginaire), des décors (la fête sur l'eau), des péripéties (le duel mortel). Le public, qui sait la vérité, savoure la **double énonciation** : il admire la virtuosité du menteur tout en riant de ceux qu'il trompe.\n\nLa pièce n'est donc pas seulement une leçon de morale contre le mensonge. Elle montre aussi que le théâtre lui-même est une forme d'**illusion** acceptée : le spectateur sait qu'on lui « ment », et il y prend plaisir. Le dénouement est d'ailleurs ironique : Dorante n'est pas puni, il épouse Lucrèce en arrangeant la vérité une dernière fois." },
+      { "type": "partie", "title": "Le parcours : mensonge et comédie", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "tableau", "title": "Des pièces pour le parcours", "columns": ["Œuvre", "Mensonge et comédie"], "rows": [
+        ["Corneille, L'Illusion comique (1636)", "Le théâtre comme illusion qui trompe le spectateur lui-même."],
+        ["Molière, Tartuffe (1669)", "Le mensonge de l'hypocrite religieux, démasqué par un stratagème."],
+        ["Molière, Les Fourberies de Scapin (1671)", "Le valet menteur et rusé, roi de la comédie."],
+        ["Marivaux, Le Jeu de l'amour et du hasard (1730)", "Maîtres et valets échangent leurs rôles : le déguisement révèle la vérité des cœurs."],
+        ["Beaumarchais, Le Barbier de Séville (1775)", "Ruses et déguisements au service de l'amour."],
+        ["Nathalie Sarraute, Le Mensonge (1966)", "Au XXe siècle, une soirée bouleversée par un petit mensonge."]
+      ] },
+      { "type": "plan", "title": "Piste de dissertation : « Le Menteur condamne-t-il le mensonge ? »", "parts": [
+        { "title": "I. Une condamnation apparente", "points": ["Les mensonges entraînent confusion, duel, colère du père.", "Géronte rappelle la morale aristocratique : « Êtes-vous gentilhomme ? ».", "Cliton tire la leçon : il faut bonne mémoire après avoir menti."] },
+        { "title": "II. Mais une fascination pour le menteur", "points": ["Dorante est brillant, inventif, sympathique.", "Le public jouit de ses mensonges (double énonciation).", "Le dénouement ne le punit pas : il obtient le mariage."] },
+        { "title": "III. Une réflexion sur le théâtre comme mensonge", "points": ["Le menteur est un double de l'auteur et du comédien.", "La comédie est une illusion acceptée par le spectateur.", "Le mensonge révèle aussi des vérités : les désirs, les rapports de pouvoir."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Le Menteur est une **comédie**, même si Corneille est surtout connu pour ses tragédies.",
+        "Dorante ne ment pas seulement par intérêt : souvent il ment **gratuitement**, pour le plaisir.",
+        "Attention au quiproquo : Dorante courtise **Clarice** en la croyant **Lucrèce**, et finit par épouser Lucrèce.",
+        "Cite les vers exactement, d'après ton édition, et précise l'acte et la scène."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Quelle est la source de la pièce ?", "answer": "Corneille adapte une comédie espagnole de **Juan Ruiz de Alarcón**, La Verdad sospechosa (« La Vérité suspecte »). Il transpose l'action dans le **Paris** de son époque." },
+        { "question": "Sur quel quiproquo repose une grande partie de l'intrigue ?", "answer": "Dans la première scène, Dorante rencontre Clarice, accompagnée de Lucrèce, et croit que celle qui lui a parlé s'appelle **Lucrèce**. Il refuse donc d'épouser Clarice, que son père lui propose, alors que c'est elle qu'il a courtisée. Il ne découvre son erreur qu'au dernier acte." },
+        { "question": "Quel est le rôle de Cliton ?", "answer": "Valet de Dorante, il est le **témoin lucide** de ses mensonges : il s'en étonne, les commente avec humour et tire des leçons (« Il faut bonne mémoire après qu'on a menti »). Il fait le lien entre la scène et le public et ajoute un comique de caractère et de mots." },
+        { "question": "Sujet : « Le mensonge est-il seulement un ressort comique dans Le Menteur ? » Propose une problématique et trois axes.", "answer": "Problématique : au-delà du rire, que révèle le mensonge dans la comédie de Corneille ? Axe 1 : un ressort comique (quiproquos, contradictions, mensonges en cascade). Axe 2 : une question morale et sociale (honneur du gentilhomme, conflit père-fils, mariage arrangé). Axe 3 : une réflexion sur le théâtre (le menteur comme poète et comédien, l'illusion théâtrale)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui est le menteur de la pièce ?", "choix": ["Cliton", "Géronte", "Dorante", "Alcippe"], "reponse": 2, "explication": "Dorante, jeune homme qui revient de Poitiers." },
+    { "question": "D'après quelle œuvre Corneille écrit-il Le Menteur ?", "choix": ["Une comédie espagnole d'Alarcón", "Une farce italienne", "Une tragédie grecque", "Un roman de Scudéry"], "reponse": 0, "explication": "La Verdad sospechosa de Juan Ruiz de Alarcón." },
+    { "question": "Quel mensonge Dorante fait-il à son père pour éviter un mariage ?", "choix": ["Il est malade", "Il est déjà marié à Poitiers", "Il part à la guerre", "Il entre au couvent"], "reponse": 1, "explication": "Il invente un mariage secret à Poitiers." },
+    { "question": "Qui dit « Il faut bonne mémoire après qu'on a menti » ?", "choix": ["Géronte", "Clarice", "Philiste", "Cliton"], "reponse": 3, "explication": "Le valet Cliton, qui commente les mensonges de son maître." },
+    { "question": "Qui Dorante épouse-t-il à la fin ?", "choix": ["Lucrèce", "Clarice", "Personne", "Orphise"], "reponse": 0, "explication": "Lucrèce ; Clarice revient à Alcippe." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Théâtre et dispute", "Mensonge et comédie", "Les jeux du cœur et de la parole", "Théâtre et stratagème"], "reponse": 1, "explication": "« Mensonge et comédie »." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Le Menteur (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Le_Menteur" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

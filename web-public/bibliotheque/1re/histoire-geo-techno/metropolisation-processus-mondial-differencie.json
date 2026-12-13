@@ -1,0 +1,214 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno/metropolisation-processus-mondial-differencie",
+  "titre": "La métropolisation : un processus mondial différencié",
+  "theme": "Géographie · Thème 1 : La métropolisation, un processus mondial différencié",
+  "resume": "Le poids croissant des villes, des métropoles et des mégalopoles dans le monde, leur hiérarchie, leur concurrence et leurs inégalités internes. Sujets d'étude : Lyon, les mutations d'une métropole, et Londres, métropole de rang mondial.",
+  "dureeMin": 40,
+  "motsCles": ["métropolisation", "métropole", "mégalopole", "mégapole", "urbanisation", "agglomération urbaine", "centre-périphérie", "ville mondiale", "Lyon", "Londres", "étalement urbain", "gentrification"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le monde s'**urbanise** : selon l'ONU, plus de la moitié de l'humanité vit en ville depuis **2007**. Avec une nouvelle méthode harmonisée (2025), l'ONU compte **45 %** de la population mondiale dans les villes proprement dites, sans les petites villes.",
+          "La **métropolisation** est la **concentration** des populations, des activités et des **fonctions de commandement** (sièges d'entreprises, finance, pouvoir politique, recherche, culture) dans les plus grandes villes : les **métropoles**.",
+          "Les métropoles sont **hiérarchisées** : métropoles de rang **mondial** (New York, Londres, Tokyo, Paris), **national** ou **régional** (Lyon). Elles sont en **concurrence** pour attirer entreprises, talents, touristes et grands événements.",
+          "Certaines métropoles forment des **mégalopoles**, de vastes ensembles urbains reliés entre eux (de Boston à Washington, de Tokyo à Osaka, de Londres à Milan).",
+          "La métropolisation **accentue les contrastes** : quartiers d'affaires et quartiers rénovés d'un côté, quartiers pauvres, bidonvilles et ségrégation de l'autre ; les villes s'étalent et deviennent **polycentriques**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi les métropoles prennent-elles un poids croissant dans le monde, et en quoi ce processus produit-il des réalités très différentes d'une ville à l'autre et à l'intérieur de chaque ville ?"
+      },
+      {
+        "type": "partie",
+        "title": "Un monde de plus en plus urbain",
+        "subtitle": "Urbanisation et métropolisation"
+      },
+      {
+        "type": "texte",
+        "title": "Le poids croissant des villes",
+        "text": "En 1950, environ 20 % des 2,5 milliards d'habitants de la planète vivaient dans des villes. Aujourd'hui, la population urbaine a plus que doublé : selon le rapport de l'ONU de novembre 2025 (World Urbanization Prospects), les villes rassemblent **45 %** des **8,2 milliards** d'humains, et les deux tiers de la croissance démographique d'ici 2050 se feront dans les villes. Les chiffres varient selon les définitions : avec les définitions nationales utilisées auparavant, la population urbaine dépassait déjà la moitié de l'humanité depuis 2007.\n\nLe nombre de **mégapoles** (agglomérations de plus de 10 millions d'habitants) est passé de 8 en 1975 à **33 en 2025**, dont 19 en Asie. Selon l'ONU, **Jakarta** (Indonésie, près de 42 millions d'habitants) est désormais la plus peuplée, devant **Dacca** (Bangladesh) et **Tokyo** (Japon, 33 millions). Mais la majorité des citadins vit dans des villes petites et moyennes, qui grandissent plus vite, surtout en Afrique et en Asie.\n\nLa croissance urbaine s'accompagne d'une **métropolisation** : les fonctions les plus rares et les plus stratégiques se concentrent dans quelques grandes villes, bien reliées entre elles par les réseaux de transport et de communication."
+      },
+      {
+        "type": "liste",
+        "title": "Ce qui fait une métropole",
+        "items": [
+          "**Un quartier d'affaires** avec des sièges sociaux de grandes entreprises, des banques, une bourse.",
+          "**Des équipements culturels de premier plan** : musées, salles de spectacle, grands stades.",
+          "**Des nœuds de transport et de communication** : aéroports internationaux, gares à grande vitesse, ports, réseaux numériques.",
+          "**Des universités et des centres de recherche et d'innovation**.",
+          "**Des fonctions politiques** : capitale, institutions internationales.",
+          "**Un rayonnement** régional, national ou mondial : la métropole commande et organise un territoire plus ou moins vaste."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des métropoles inégales et en concurrence",
+        "subtitle": "Hiérarchie, mégalopoles, contrastes"
+      },
+      {
+        "type": "tableau",
+        "title": "La hiérarchie des métropoles",
+        "columns": ["Rang", "Exemples", "Caractéristiques"],
+        "rows": [
+          ["Mondial", "New York, Londres, Tokyo, Paris, Shanghai", "Concentrent les fonctions de commandement de l'économie mondiale (finance, sièges de firmes transnationales), rayonnent sur toute la planète"],
+          ["National ou continental", "Lyon, Barcelone, Milan, Lagos", "Dominent un pays ou une grande région du monde, avec quelques fonctions internationales"],
+          ["Régional", "Rennes, Bordeaux, Strasbourg", "Organisent une région, attirent populations et entreprises, cherchent à renforcer leur visibilité"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Mégalopoles, concurrence et contrastes",
+        "text": "Une **mégalopole** est un ensemble de métropoles et de villes proches, reliées par d'intenses flux, qui forment une immense région urbaine. Le géographe Jean Gottmann a forgé ce terme en 1961 pour la région allant de **Boston à Washington** (« BosWash »). On parle aussi de la mégalopole japonaise (de Tokyo à Osaka) et de la mégalopole européenne (de Londres à Milan, par la vallée du Rhin).\n\nLes métropoles sont en **concurrence** : elles investissent dans de grands équipements, des quartiers d'affaires, des musées, et cherchent à accueillir des événements internationaux (Jeux olympiques, expositions) pour attirer entreprises, cadres et touristes.\n\nÀ l'intérieur des métropoles, les **contrastes socio-spatiaux** s'accentuent. Les quartiers centraux rénovés attirent des habitants aisés et chassent les plus modestes (**gentrification**). Dans les pays pauvres et émergents, une partie de la population vit dans des **bidonvilles**. Les villes s'**étalent** vers des périphéries de plus en plus lointaines et deviennent **polycentriques**, avec plusieurs centres d'activités."
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : Lyon, les mutations d'une métropole",
+        "subtitle": "Une métropole de rang national à vocation européenne"
+      },
+      {
+        "type": "liste",
+        "title": "Lyon : affirmation métropolitaine et recompositions locales",
+        "items": [
+          "**Une collectivité unique** : depuis le 1er janvier 2015, la **Métropole de Lyon** remplace la communauté urbaine et le département du Rhône sur son territoire ; elle regroupe une soixantaine de communes et environ 1,4 million d'habitants.",
+          "**Des transports renforcés** : nœud ferroviaire (TGV Paris-Lyon depuis 1981), aéroport Lyon-Saint-Exupéry, métro et tramways reliant les différents pôles.",
+          "**Des quartiers d'affaires** : la **Part-Dieu**, deuxième quartier d'affaires de France après La Défense, autour de sa gare et de ses tours.",
+          "**La reconquête des friches et du front d'eau** : le quartier de la **Confluence**, ancien espace portuaire et industriel entre le Rhône et la Saône, transformé en quartier de bureaux, de logements et de commerces, avec le **musée des Confluences** (2014) ; les **berges du Rhône** aménagées en promenade.",
+          "**De grands équipements** : pôles de santé et de biotechnologies (Gerland), universités, stade de Décines (2016), siège d'**Interpol** ; le site historique de Lyon est inscrit au patrimoine mondial de l'Unesco (1998).",
+          "**Une métropole polycentrique et étalée** : plusieurs centres (Presqu'île, Part-Dieu, Confluence), et des périphéries qui s'étendent vers l'Ain et l'Isère.",
+          "**Des contrastes accentués** : les quartiers centraux rénovés contrastent avec des quartiers populaires de banlieue (à Vaulx-en-Velin ou Vénissieux) qui font l'objet de programmes de rénovation urbaine."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : Londres, une métropole de rang mondial",
+        "subtitle": "Aménagements d'envergure et recompositions territoriales"
+      },
+      {
+        "type": "liste",
+        "title": "Londres : une ville mondiale qui se transforme",
+        "items": [
+          "**Une ville mondiale** : avec New York, Londres est l'une des deux grandes places financières mondiales ; le Grand Londres compte près de 9 millions d'habitants.",
+          "**Deux pôles financiers** : la **City**, centre historique des affaires, et **Canary Wharf**, nouveau quartier de tours bâti sur les anciens docks à partir des années 1980 : c'est la **réhabilitation du secteur portuaire** des Docklands.",
+          "**Des connexions renforcées** : aéroports (Heathrow, l'un des plus fréquentés d'Europe, Gatwick, City Airport), Eurostar vers Paris et Bruxelles depuis la gare de Saint-Pancras, nouvelle ligne ferroviaire est-ouest (Elizabeth line, 2022).",
+          "**De grands équipements culturels** : Tate Modern installée dans une ancienne centrale électrique (2000), British Museum, tours emblématiques (The Shard).",
+          "**L'effet des Jeux olympiques de 2012** : ils ont permis de rénover l'est de Londres (Stratford), longtemps pauvre et industriel, avec un parc olympique, des logements et un centre commercial.",
+          "**Une concurrence mondiale** : Londres rivalise avec New York, Paris ou Singapour ; la sortie du Royaume-Uni de l'Union européenne (2020) a poussé certaines activités financières à se déplacer vers Paris, Francfort ou Dublin.",
+          "**Des contrastes socio-spatiaux** : quartiers très riches de l'ouest (Kensington, Chelsea) et quartiers populaires de l'est ; la **gentrification** de quartiers comme Shoreditch fait monter les loyers et repousse les habitants modestes."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions du programme",
+        "items": [
+          { "term": "Ville", "definition": "Espace où la population et les constructions sont concentrées, avec des activités surtout non agricoles. Les seuils statistiques varient selon les pays." },
+          { "term": "Agglomération urbaine", "definition": "Ensemble formé par une ville-centre et ses banlieues, avec un bâti continu." },
+          { "term": "Métropole", "definition": "Grande ville qui concentre population, activités et fonctions de commandement, et qui exerce son influence sur un vaste territoire." },
+          { "term": "Métropolisation", "definition": "Processus de concentration des populations, des activités et des fonctions de commandement dans les métropoles, et de mise en réseau de ces métropoles." },
+          { "term": "Centre-périphérie", "definition": "Modèle d'organisation de l'espace opposant un centre qui domine et concentre les richesses à des périphéries qui en dépendent." },
+          { "term": "Mégalopole", "definition": "Vaste région urbaine formée de plusieurs métropoles proches et reliées par d'intenses flux." },
+          { "term": "Mégapole", "definition": "Très grande agglomération de plus de 10 millions d'habitants (ne pas confondre avec mégalopole)." },
+          { "term": "Gentrification", "definition": "Arrivée de catégories sociales aisées dans un quartier populaire rénové, qui en chasse progressivement les habitants modestes." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser un schéma d'une métropole",
+        "steps": [
+          "Je donne un **titre** précis au schéma (exemple : « Lyon, une métropole en mutation »).",
+          "Je dessine des **formes simples** : un cercle pour le centre, des auréoles pour la banlieue et le périurbain, des flèches pour les flux et l'étalement.",
+          "Je choisis des **figurés** adaptés : surfaces de couleur pour les zones, points ou pictogrammes pour les équipements, lignes pour les axes de transport.",
+          "J'organise la **légende** en 2 ou 3 parties qui répondent au sujet (exemple : I. Une métropole qui s'affirme ; II. Des recompositions locales ; III. Des contrastes).",
+          "Je vérifie que chaque figuré du schéma est dans la légende et que le schéma reste **lisible**."
+        ],
+        "example": "Légende possible pour Lyon. I. Une métropole qui s'affirme : quartier d'affaires de la Part-Dieu (carré rouge), aéroport Saint-Exupéry et gares TGV (pictogrammes), autoroutes (lignes). II. Des recompositions locales : Confluence et Gerland, friches reconverties (hachures), berges aménagées (trait bleu). III. Des contrastes : quartiers centraux rénovés (orange), quartiers populaires de banlieue en rénovation (violet), étalement périurbain (flèches)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Mégapole** (plus de 10 millions d'habitants) n'est pas **mégalopole** (chaîne de métropoles reliées).",
+          "Une métropole ne se définit pas seulement par sa **taille** : Lagos ou Dacca sont immenses mais ont moins de fonctions de commandement que Londres.",
+          "Les chiffres de l'urbanisation dépendent des **définitions** : donne la source et la date de tes chiffres.",
+          "La métropolisation n'est pas seulement une réussite : elle **accentue les inégalités** entre territoires et à l'intérieur des villes."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Définissez la métropolisation et donnez deux exemples de fonctions de commandement.",
+            "answer": "La métropolisation est la concentration des populations, des activités et des fonctions de commandement dans les plus grandes villes, reliées entre elles en réseau. Exemples de fonctions de commandement : sièges sociaux de firmes transnationales, places financières (bourse), institutions politiques ou internationales."
+          },
+          {
+            "question": "Pourquoi peut-on dire que les métropoles sont en concurrence ? Appuyez-vous sur Londres ou Lyon.",
+            "answer": "Les métropoles cherchent à attirer les entreprises, les cadres et les touristes. Londres a accueilli les Jeux olympiques de 2012 pour rénover l'est de la ville et renforcer son image ; elle rivalise avec New York ou Paris, et la sortie de l'Union européenne a déplacé une partie de la finance vers d'autres métropoles. Lyon développe la Part-Dieu, la Confluence et ses grands équipements pour peser face aux autres métropoles européennes."
+          },
+          {
+            "question": "Montrez que la métropolisation accentue les contrastes à l'intérieur des villes.",
+            "answer": "Les quartiers d'affaires et les quartiers rénovés (Canary Wharf, Confluence) concentrent emplois qualifiés et habitants aisés ; la gentrification fait monter les prix et repousse les plus modestes en périphérie. D'autres quartiers restent pauvres (est de Londres avant les JO, banlieues populaires de Lyon) et, dans les pays du Sud, une partie des citadins vit dans des bidonvilles."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Qu'est-ce que la métropolisation ?",
+      "choix": ["L'exode des citadins vers les campagnes", "La concentration des populations, des activités et des fonctions de commandement dans les grandes villes", "La construction de nouvelles villes nouvelles", "La disparition des petites villes"],
+      "reponse": 1,
+      "explication": "La métropolisation concentre hommes, activités et pouvoirs de décision dans les métropoles, reliées en réseau."
+    },
+    {
+      "question": "Combien de mégapoles (plus de 10 millions d'habitants) l'ONU compte-t-elle en 2025 ?",
+      "choix": ["8", "15", "33", "100"],
+      "reponse": 2,
+      "explication": "Il y en avait 8 en 1975 et 33 en 2025, dont 19 en Asie."
+    },
+    {
+      "question": "Quelle ville est la plus peuplée du monde selon l'ONU en 2025 ?",
+      "choix": ["Tokyo", "New York", "Shanghai", "Jakarta"],
+      "reponse": 3,
+      "explication": "Avec sa nouvelle méthode de calcul, l'ONU place Jakarta en tête (près de 42 millions d'habitants), devant Dacca et Tokyo."
+    },
+    {
+      "question": "Comment s'appelle l'ensemble urbain qui s'étend de Boston à Washington ?",
+      "choix": ["Une mégalopole", "Une mégapole", "Une technopole", "Une conurbation rurale"],
+      "reponse": 0,
+      "explication": "Le géographe Jean Gottmann a forgé le mot « mégalopole » en 1961 à propos de cette région."
+    },
+    {
+      "question": "Quel ancien espace portuaire et industriel lyonnais a été transformé en nouveau quartier ?",
+      "choix": ["La Croix-Rousse", "La Confluence", "Fourvière", "Le Vieux-Lyon"],
+      "reponse": 1,
+      "explication": "Entre Rhône et Saône, la Confluence accueille bureaux, logements, commerces et le musée des Confluences."
+    },
+    {
+      "question": "Quel quartier de Londres illustre la réhabilitation des anciens docks ?",
+      "choix": ["Canary Wharf", "Kensington", "Westminster", "Soho"],
+      "reponse": 0,
+      "explication": "Canary Wharf, quartier de tours de bureaux, a été construit sur les Docklands à partir des années 1980."
+    },
+    {
+      "question": "Comment appelle-t-on l'installation de catégories aisées dans un quartier populaire rénové ?",
+      "choix": ["La périurbanisation", "La littoralisation", "La gentrification", "La désindustrialisation"],
+      "reponse": 2,
+      "explication": "La gentrification fait monter les prix et repousse les habitants modestes."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "ONU, World Urbanization Prospects 2025 : communiqué de presse (18 novembre 2025)", "url": "https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/" },
+    { "titre": "Métropolisation, glossaire (Géoconfluences, ENS de Lyon)", "url": "https://geoconfluences.ens-lyon.fr/glossaire/metropolisation" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

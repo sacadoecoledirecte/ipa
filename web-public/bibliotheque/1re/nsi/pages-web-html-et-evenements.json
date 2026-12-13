@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "id": "nsi/pages-web-html-et-evenements",
+  "titre": "Pages Web : composants graphiques et événements",
+  "theme": "Interactions entre l'homme et la machine sur le Web",
+  "resume": "Ce que décrivent HTML, CSS et JavaScript ; les composants graphiques d'une page (bouton, champ, case à cocher…) ; les événements (clic, saisie…) et les fonctions qui y réagissent ; analyser et modifier le code exécuté lors d'un clic.",
+  "dureeMin": 40,
+  "motsCles": ["HTML", "CSS", "JavaScript", "IHM", "événement", "click", "bouton", "formulaire", "addEventListener", "onclick", "DOM", "gestionnaire d'événement"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une page Web combine trois langages : **HTML** décrit le **contenu** et les **composants graphiques**, **CSS** leur **apparence**, **JavaScript** leur **comportement** (les réactions aux actions de l'utilisateur).",
+        "Les **composants graphiques** (bouton, champ de saisie, case à cocher, liste déroulante, curseur…) permettent à l'utilisateur d'agir sur la page : c'est l'**interface homme-machine** (IHM) du Web.",
+        "Une action de l'utilisateur (clic, saisie, survol, touche…) déclenche un **événement** sur un élément de la page.",
+        "On associe à un événement une **fonction** (gestionnaire d'événement) qui s'exécute quand il se produit : `bouton.addEventListener(\"click\", augmenter)`.",
+        "Le code JavaScript d'une page s'exécute **dans le navigateur**, sur la machine de l'utilisateur (côté **client**).",
+        "La fonction peut **modifier la page** : changer un texte (`textContent`), lire un champ (`value`), changer un style (`style.color`)."
+      ] },
+      { "type": "tableau", "title": "Qui fait quoi ?", "columns": ["Langage", "Rôle", "Exemple"], "rows": [
+        ["HTML", "Décrire la structure et le contenu : titres, paragraphes, images, liens, composants", "`<button id=\"bouton\">Cliquer</button>`"],
+        ["CSS", "Décrire la présentation : couleurs, polices, positions", "`button { color: white; background: navy; }`"],
+        ["JavaScript", "Programmer le comportement : réagir aux événements, calculer, modifier la page", "`bouton.addEventListener(\"click\", augmenter);`"]
+      ] },
+      { "type": "partie", "title": "Composants et événements", "subtitle": "Identifier ce qui permet d'interagir" },
+      { "type": "tableau", "title": "Composants graphiques courants", "columns": ["Composant", "Balise HTML", "Événements utiles"], "rows": [
+        ["Bouton", "`<button>`", "click"],
+        ["Champ de texte", "`<input type=\"text\">`", "input (à chaque frappe), change (à la validation)"],
+        ["Case à cocher", "`<input type=\"checkbox\">`", "change"],
+        ["Boutons radio (un choix parmi plusieurs)", "`<input type=\"radio\">`", "change"],
+        ["Liste déroulante", "`<select>` et `<option>`", "change"],
+        ["Curseur", "`<input type=\"range\">`", "input, change"],
+        ["Zone de texte sur plusieurs lignes", "`<textarea>`", "input"],
+        ["Lien", "`<a href=\"…\">`", "click"]
+      ] },
+      { "type": "definitions", "title": "Autres événements à connaître", "items": [
+        { "term": "mouseover", "definition": "Le pointeur de la souris passe au-dessus de l'élément." },
+        { "term": "dblclick", "definition": "Double clic sur l'élément." },
+        { "term": "keydown", "definition": "Une touche du clavier est enfoncée." },
+        { "term": "submit", "definition": "Un formulaire est envoyé." },
+        { "term": "load", "definition": "La page (ou une image) a fini de se charger." }
+      ] },
+      { "type": "partie", "title": "Réagir à un clic", "subtitle": "Analyser le code d'une page" },
+      { "type": "code", "title": "La page HTML (index.html)", "language": "html", "code": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Compteur</title>\n  </head>\n  <body>\n    <h1>Compteur de clics</h1>\n    <p id=\"affichage\">0 clic</p>\n    <button id=\"bouton\">Cliquer</button>\n    <button id=\"raz\">Remettre à zéro</button>\n    <script src=\"compteur.js\"></script>\n  </body>\n</html>", "explanation": "Le HTML décrit seulement les composants : un titre, un paragraphe et deux boutons. L'attribut id donne à chaque élément un nom unique, qui permettra au JavaScript de le retrouver. La balise script, placée à la fin du body, charge le programme une fois que les éléments existent." },
+      { "type": "code", "title": "Le comportement (compteur.js)", "language": "javascript", "code": "let compteur = 0;\nconst affichage = document.getElementById(\"affichage\");\nconst bouton = document.getElementById(\"bouton\");\nconst raz = document.getElementById(\"raz\");\n\nfunction augmenter() {\n  compteur = compteur + 1;\n  affichage.textContent = compteur + \" clic(s)\";\n}\n\nfunction remettreAZero() {\n  compteur = 0;\n  affichage.textContent = \"0 clic\";\n}\n\nbouton.addEventListener(\"click\", augmenter);\nraz.addEventListener(\"click\", remettreAZero);", "explanation": "getElementById récupère un élément de la page par son id. addEventListener associe l'événement click de chaque bouton à une fonction : on donne le nom de la fonction, sans parenthèses, car on ne l'appelle pas tout de suite. À chaque clic sur Cliquer, augmenter ajoute 1 au compteur et remplace le texte du paragraphe. Après trois clics, la page affiche « 3 clic(s) »." },
+      { "type": "etapes", "title": "Ce qui se passe lors d'un clic", "steps": [
+        "L'utilisateur clique sur le bouton.",
+        "Le navigateur détecte un événement click sur cet élément.",
+        "Il appelle la fonction associée à cet événement (augmenter).",
+        "La fonction modifie une variable et le contenu de la page.",
+        "Le navigateur affiche la page modifiée, sans la recharger ni contacter le serveur."
+      ] },
+      { "type": "code", "title": "Réagir à une saisie", "language": "javascript", "code": "// HTML : <input type=\"text\" id=\"prenom\"> <p id=\"message\"></p>\nconst champ = document.getElementById(\"prenom\");\nconst message = document.getElementById(\"message\");\n\nchamp.addEventListener(\"input\", function () {\n  message.textContent = \"Bonjour \" + champ.value + \" !\";\n});", "explanation": "L'événement input se produit à chaque modification du champ. La propriété value contient le texte saisi ; la fonction (ici sans nom, écrite directement) met à jour le message à chaque frappe : en tapant Léa, on lit « Bonjour Léa ! »." },
+      { "type": "methode", "title": "Analyser et modifier l'action d'un bouton", "steps": [
+        "Dans le HTML, je repère le bouton et son id (ou son attribut onclick).",
+        "Dans le JavaScript, je cherche l'instruction qui associe un événement à ce bouton, et donc le nom de la fonction appelée.",
+        "Je lis la fonction : quelles variables change-t-elle ? Quels éléments de la page modifie-t-elle ?",
+        "Je modifie la fonction (ou j'en écris une nouvelle et je l'associe au bouton), puis je recharge la page pour tester."
+      ], "example": "Pour que le texte devienne rouge quand le nombre de clics est pair, on ajoute à la fin de augmenter : if (compteur % 2 === 0) { affichage.style.color = \"red\"; } else { affichage.style.color = \"black\"; }. Après 2 clics, « 2 clic(s) » s'affiche en rouge." },
+      { "type": "astuce", "title": "Deux façons d'associer un clic", "items": [
+        "Dans le HTML : `<button onclick=\"augmenter()\">Cliquer</button>`. Simple, mais cela mélange description et comportement.",
+        "Dans le JavaScript : `bouton.addEventListener(\"click\", augmenter);`. C'est la méthode recommandée : le HTML reste une simple description.",
+        "Les outils de développement du navigateur (touche F12) montrent le code HTML de la page, la console JavaScript et les erreurs."
+      ] },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "`addEventListener(\"click\", augmenter())` appelle la fonction **tout de suite** et associe son résultat : il faut écrire `augmenter` sans parenthèses.",
+        "Un **id** doit être **unique** dans la page, sinon getElementById ne trouve que le premier élément.",
+        "Si le script s'exécute **avant** que les éléments soient créés, getElementById renvoie null : placer le script à la fin du body.",
+        "HTML et CSS ne sont pas des langages de programmation : ils **décrivent**. C'est JavaScript qui **programme** le comportement.",
+        "En JavaScript, le test d'égalité s'écrit `===` et les blocs sont entre accolades (l'indentation n'est pas obligatoire, contrairement à Python)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Dans la page du compteur, quels éléments relèvent de la description (HTML) et lesquels du comportement (JavaScript) ?", "answer": "Description (HTML) : le titre h1, le paragraphe affichage, les deux boutons et leur texte. Comportement (JavaScript) : la variable compteur, les fonctions augmenter et remettreAZero, et l'association des clics aux fonctions avec addEventListener." },
+        { "question": "L'utilisateur clique 3 fois sur Cliquer, puis une fois sur Remettre à zéro, puis 2 fois sur Cliquer. Qu'affiche le paragraphe ?", "answer": "Après 3 clics : « 3 clic(s) ». La remise à zéro remet compteur à 0 et affiche « 0 clic ». Après 2 nouveaux clics : « 2 clic(s) »." },
+        { "question": "Ajouter un bouton « − 1 » qui diminue le compteur sans descendre en dessous de 0.", "answer": "HTML : `<button id=\"moins\">− 1</button>`. JavaScript : function diminuer() { if (compteur > 0) { compteur = compteur - 1; } affichage.textContent = compteur + \" clic(s)\"; } puis document.getElementById(\"moins\").addEventListener(\"click\", diminuer);" },
+        { "question": "Quel événement utiliser pour réagir quand l'utilisateur coche une case ? Quand il survole une image ?", "answer": "Pour la case à cocher : change. Pour le survol : mouseover." },
+        { "question": "Le code `bouton.addEventListener(\"click\", augmenter());` ne fonctionne pas comme prévu. Pourquoi ?", "answer": "Les parenthèses appellent augmenter immédiatement, au chargement de la page (le compteur passe à 1), et c'est son résultat (undefined) qui est associé au clic : les clics suivants ne font rien. Il faut passer la fonction elle-même : addEventListener(\"click\", augmenter)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel langage décrit le comportement d'une page Web (réaction aux clics) ?", "choix": ["HTML", "CSS", "JavaScript", "HTTP"], "reponse": 2, "explication": "HTML décrit le contenu, CSS l'apparence, JavaScript le comportement." },
+    { "question": "Quel événement se produit quand on clique sur un bouton ?", "choix": ["click", "load", "submit", "keydown"], "reponse": 0, "explication": "click est l'événement du clic de souris (ou du toucher sur écran)." },
+    { "question": "Où s'exécute le code JavaScript d'une page Web ?", "choix": ["Sur le serveur", "Dans le navigateur de l'utilisateur", "Dans le routeur", "Dans la base de données"], "reponse": 1, "explication": "Le navigateur télécharge le script et l'exécute côté client." },
+    { "question": "Quelle balise crée un champ de saisie de texte ?", "choix": ["`<p>`", "`<button>`", "`<h1>`", "`<input type=\"text\">`"], "reponse": 3, "explication": "input avec type=\"text\" crée un champ de saisie sur une ligne." },
+    { "question": "Que fait `affichage.textContent = \"Bravo\"` ?", "choix": ["Remplace le texte de l'élément affichage par Bravo", "Affiche une fenêtre d'alerte", "Envoie Bravo au serveur", "Crée un nouveau bouton"], "reponse": 0, "explication": "textContent est le texte contenu dans l'élément." },
+    { "question": "Dans `bouton.addEventListener(\"click\", f)`, quand f est-elle exécutée ?", "choix": ["Au chargement de la page", "Jamais", "À chaque clic sur le bouton", "Une seule fois, au premier clic"], "reponse": 2, "explication": "f est le gestionnaire de l'événement click : elle est appelée à chaque clic." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Introduction aux évènements (MDN)", "url": "https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/Events" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

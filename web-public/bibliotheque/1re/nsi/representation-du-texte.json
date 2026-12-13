@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "nsi/representation-du-texte",
+  "titre": "Représentation d'un texte en machine",
+  "theme": "Représentation des données : types et valeurs de base",
+  "resume": "Comment un texte devient une suite d'octets : codes ASCII, ISO-8859-1 (Latin-1), Unicode et UTF-8, problèmes d'encodage (« Ã© »), fonctions ord et chr, encode et decode, et conversion d'un fichier texte en Python.",
+  "dureeMin": 40,
+  "motsCles": ["encodage", "ASCII", "ISO-8859-1", "Latin-1", "Unicode", "UTF-8", "point de code", "caractère", "ord", "chr", "encode", "decode"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un texte est une suite de **caractères** ; chaque caractère est associé à un **nombre**, puis écrit en **octets**. La règle de passage s'appelle un **encodage**.",
+        "**ASCII** (années 1960) code **128 caractères** sur **7 bits** : lettres anglaises sans accents, chiffres, ponctuation, caractères de contrôle. « A » = 65, « a » = 97, « 0 » = 48, espace = 32.",
+        "**ISO-8859-1** (ou **Latin-1**) code **256 caractères** sur **8 bits** : l'ASCII plus les lettres accentuées d'Europe de l'Ouest (é = 233). Il ne contient pas le symbole €.",
+        "**Unicode** donne un numéro unique, le **point de code** (noté U+00E9 pour é), à chaque caractère de toutes les écritures du monde : plus de 150 000 caractères.",
+        "**UTF-8** écrit un point de code Unicode sur **1 à 4 octets** ; un caractère ASCII y garde **1 octet** et la même valeur. C'est l'encodage du Web.",
+        "Un fichier lu avec le **mauvais encodage** affiche des caractères faux : « été » écrit en UTF-8 et lu en Latin-1 donne « Ã©tÃ© »."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Caractère", "definition": "Unité d'un texte : lettre, chiffre, signe de ponctuation, espace, emoji…" },
+        { "term": "Jeu de caractères", "definition": "Liste de caractères avec un numéro pour chacun (table ASCII, répertoire Unicode)." },
+        { "term": "Encodage", "definition": "Manière d'écrire ces numéros en octets dans la mémoire ou dans un fichier (ASCII, Latin-1, UTF-8…)." },
+        { "term": "Point de code", "definition": "Numéro d'un caractère dans Unicode, écrit en hexadécimal après U+ : U+0041 pour A, U+20AC pour €." }
+      ] },
+      { "type": "partie", "title": "Trois encodages", "subtitle": "ASCII, ISO-8859-1, UTF-8" },
+      { "type": "tableau", "title": "Comparaison des encodages", "columns": ["Encodage", "Taille d'un caractère", "Caractères", "Intérêt et limites"], "rows": [
+        ["ASCII", "7 bits (souvent rangés dans un octet)", "128", "Universel et simple, mais ni accents ni autres alphabets"],
+        ["ISO-8859-1 (Latin-1)", "8 bits (1 octet)", "256", "Accents français et d'Europe de l'Ouest ; ni €, ni œ, ni autres alphabets. Il existe d'autres variantes ISO-8859 incompatibles entre elles"],
+        ["UTF-8 (Unicode)", "1 à 4 octets", "Tous ceux d'Unicode", "Toutes les langues et les emojis dans un même texte ; compatible avec l'ASCII ; taille variable"]
+      ] },
+      { "type": "tableau", "title": "Quelques codes ASCII", "columns": ["Caractère", "Décimal", "Hexadécimal"], "rows": [
+        ["espace", "32", "20"],
+        ["0 à 9", "48 à 57", "30 à 39"],
+        ["A à Z", "65 à 90", "41 à 5A"],
+        ["a à z", "97 à 122", "61 à 7A"]
+      ] },
+      { "type": "tableau", "title": "Nombre d'octets en UTF-8", "columns": ["Points de code", "Octets", "Forme des octets"], "rows": [
+        ["U+0000 à U+007F (ASCII)", "1", "0xxxxxxx"],
+        ["U+0080 à U+07FF (é, ñ, grec, arabe…)", "2", "110xxxxx 10xxxxxx"],
+        ["U+0800 à U+FFFF (€, chinois…)", "3", "1110xxxx 10xxxxxx 10xxxxxx"],
+        ["U+10000 à U+10FFFF (emojis…)", "4", "11110xxx 10xxxxxx 10xxxxxx 10xxxxxx"]
+      ] },
+      { "type": "exemple", "title": "Encoder « é » en UTF-8", "statement": "Le point de code de « é » est U+00E9. Écrire ses octets en Latin-1 et en UTF-8.", "solution": "E9₁₆ = 233 = 11101001₂. En Latin-1, é occupe un octet : E9. En UTF-8, 233 est entre U+0080 et U+07FF : il faut 2 octets de la forme 110xxxxx 10xxxxxx, soit 11 bits utiles. On écrit 233 sur 11 bits : 00011101001, qu'on répartit en 00011 et 101001. On obtient 11000011 10101001, soit C3 A9. Lus en Latin-1, ces deux octets donnent les caractères Ã (C3) et © (A9) : c'est l'origine de « Ã© »." },
+      { "type": "partie", "title": "En Python", "subtitle": "Caractères, octets et fichiers" },
+      { "type": "code", "title": "Codes, octets et erreurs d'encodage", "language": "python", "code": "print(ord(\"A\"), ord(\"é\"))      # 65 233 (points de code)\nprint(chr(97), chr(8364))        # a €\n\nprint(\"é\".encode(\"utf-8\"))      # b'\\xc3\\xa9' : 2 octets\nprint(\"é\".encode(\"latin-1\"))    # b'\\xe9' : 1 octet\nprint(len(\"Noël\"), len(\"Noël\".encode(\"utf-8\")))   # 4 5\n\n# Octets UTF-8 relus en Latin-1 : texte abîmé\nprint(\"été\".encode(\"utf-8\").decode(\"latin-1\"))  # Ã©tÃ©\n\n# \"€\".encode(\"latin-1\")  -> UnicodeEncodeError : € n'existe pas en Latin-1", "explanation": "ord donne le point de code Unicode d'un caractère et chr fait l'inverse. Une chaîne Python (str) contient des caractères ; encode la transforme en octets (bytes) selon un encodage, decode fait l'inverse. « Noël » compte 4 caractères mais 5 octets en UTF-8, car ë en prend 2. Décoder avec le mauvais encodage ne provoque pas toujours d'erreur : le texte est simplement faux." },
+      { "type": "code", "title": "Convertir un fichier texte de Latin-1 en UTF-8", "language": "python", "code": "with open(\"ancien.txt\", \"r\", encoding=\"latin-1\") as f:\n    texte = f.read()\n\nwith open(\"nouveau.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(texte)", "explanation": "On lit le fichier en précisant l'encodage dans lequel il a été écrit : Python obtient une chaîne de caractères correcte. On l'écrit ensuite avec l'autre encodage. Le contenu est le même, mais les octets changent : chaque lettre accentuée passe de 1 à 2 octets, donc le nouveau fichier est plus gros. Il faut toujours préciser encoding : sans lui, Python utilise l'encodage par défaut du système, qui varie d'un ordinateur à l'autre." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Un **caractère** n'est pas toujours un **octet** : en UTF-8, é en prend 2, € en prend 3, un emoji en prend 4.",
+        "Les codes ASCII des majuscules sont **plus petits** que ceux des minuscules : en Python, `\"Z\" < \"a\"` vaut True (comparaison des codes).",
+        "Le **chiffre** « 7 » (code 55) n'est pas le **nombre** 7 : `int(\"7\")` convertit, `ord(\"7\")` donne 55.",
+        "Les accents ne sont **pas** dans l'ASCII : « é » ne peut pas être encodé en ASCII.",
+        "Aucune connaissance précise des normes d'encodage n'est exigée : il faut surtout comprendre **pourquoi** plusieurs encodages existent et comment convertir."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Écrire les codes ASCII de « NSI » en décimal et en hexadécimal.", "answer": "N = 78 = 4E₁₆, S = 83 = 53₁₆, I = 73 = 49₁₆. On retrouve ces valeurs à partir de A = 65 : N est la 14e lettre, donc 65 + 13 = 78." },
+        { "question": "Décoder les octets ASCII (en hexadécimal) 48 65 6C 6C 6F.", "answer": "48₁₆ = 72 = H, 65₁₆ = 101 = e, 6C₁₆ = 108 = l, 6F₁₆ = 111 = o : le mot est « Hello »." },
+        { "question": "Combien d'octets occupe le mot « café » en Latin-1 ? En UTF-8 ?", "answer": "En Latin-1, chaque caractère occupe un octet : 4 octets. En UTF-8, c, a, f prennent 1 octet chacun et é en prend 2 : 5 octets." },
+        { "question": "Un site affiche « dÃ©jÃ  vu » au lieu de « déjà vu ». Expliquer.", "answer": "Le texte a été enregistré en UTF-8 (é = C3 A9, à = C3 A0) mais il est lu comme du Latin-1 : chaque lettre accentuée devient deux caractères, Ã suivi d'un autre. Il faut lire le fichier en UTF-8 (ou indiquer le bon encodage dans la page)." },
+        { "question": "Écrire une fonction `majuscule(c)` qui transforme une lettre minuscule non accentuée en majuscule, en utilisant ord et chr.", "answer": "Dans la table ASCII, une minuscule a un code supérieur de 32 à sa majuscule (97 − 65 = 32). def majuscule(c): if \"a\" <= c <= \"z\": return chr(ord(c) - 32), sinon return c. Par exemple, majuscule(\"n\") renvoie \"N\"." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien de caractères compte la table ASCII ?", "choix": ["128", "256", "65 536", "26"], "reponse": 0, "explication": "ASCII utilise 7 bits : 2⁷ = 128 caractères." },
+    { "question": "Que renvoie `ord(\"A\")` ?", "choix": ["\"A\"", "1", "65", "97"], "reponse": 2, "explication": "Le code de A est 65 ; celui de a est 97." },
+    { "question": "Combien d'octets occupe « é » en UTF-8 ?", "choix": ["1", "2", "3", "4"], "reponse": 1, "explication": "U+00E9 est entre U+0080 et U+07FF : 2 octets (C3 A9)." },
+    { "question": "Quel encodage ne permet pas d'écrire « é » ?", "choix": ["UTF-8", "ISO-8859-1", "ASCII", "Latin-1"], "reponse": 2, "explication": "L'ASCII ne contient aucune lettre accentuée." },
+    { "question": "Un texte affiche « Ã© » à la place de « é ». Quelle est la cause la plus probable ?", "choix": ["Le fichier est vide", "Un texte UTF-8 lu comme du Latin-1", "Un texte ASCII lu comme de l'ASCII", "Une erreur du clavier"], "reponse": 1, "explication": "Les deux octets UTF-8 de é sont lus comme deux caractères Latin-1." },
+    { "question": "Quel est l'intérêt principal d'Unicode ?", "choix": ["Prendre moins de place que l'ASCII", "Donner un numéro unique à chaque caractère de toutes les écritures", "Chiffrer les textes", "Remplacer les octets par des bits"], "reponse": 1, "explication": "Unicode couvre toutes les écritures du monde dans un seul répertoire." },
+    { "question": "Que fait `\"été\".encode(\"utf-8\")` ?", "choix": ["Transforme la chaîne en octets", "Transforme des octets en chaîne", "Met le texte en majuscules", "Vérifie l'orthographe"], "reponse": 0, "explication": "encode passe des caractères aux octets ; decode fait l'inverse." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Guide Unicode (documentation Python)", "url": "https://docs.python.org/fr/3/howto/unicode.html" },
+    { "titre": "UTF-8 (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/UTF-8" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

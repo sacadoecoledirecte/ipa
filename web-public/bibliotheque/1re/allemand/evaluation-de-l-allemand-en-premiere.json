@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "id": "allemand/evaluation-de-l-allemand-en-premiere",
+  "titre": "Comment est évalué l'allemand en 1re (LVA et LVB)",
+  "theme": "Méthode",
+  "resume": "Les règles en vigueur en 2026-2027 : contrôle continu (moyenne annuelle de 1re coefficient 3), activités langagières évaluées, niveaux visés (B1+ en LVA, B1 en LVB), critères des grilles nationales, axes du programme et attestation de langues vivantes (note de service du 24 juillet 2026).",
+  "dureeMin": 20,
+  "motsCles": ["évaluation", "contrôle continu", "baccalauréat", "coefficient", "CECRL", "B1", "B2", "attestation de langues vivantes", "activités langagières", "LVA", "LVB", "ETLV", "grilles d'évaluation"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En 1re, l'allemand (LVA ou LVB) n'a **pas d'épreuve finale** pour les élèves scolarisés : il est évalué en **contrôle continu** par vos professeurs, tout au long de l'année.",
+        "La **moyenne annuelle de 1re** compte pour le bac avec un **coefficient 3**, celle de terminale aussi : **coefficient 6** au total pour chaque langue (LVA et LVB). L'ensemble du contrôle continu représente **40 %** de la note du bac.",
+        "Les **activités langagières** évaluées : **compréhension de l'oral (CO)**, **compréhension de l'écrit (CE)**, **expression écrite (EE)**, **expression orale** en continu et en interaction (EO), et la **médiation** travaillée en classe.",
+        "Niveaux visés en fin de 1re : **B1+ en LVA**, **B1 en LVB** ; en fin de terminale : **B2 en LVA**, **B1 en LVB**.",
+        "En fin de terminale, une **attestation de langues vivantes** indique votre niveau du CECRL dans chaque activité, d'après les résultats du contrôle continu (note de service du 24 juillet 2026, à partir de la session 2027)."
+      ] },
+      { "type": "tableau", "title": "L'essentiel en un tableau", "columns": ["Question", "Réponse"], "rows": [
+        ["Qui évalue ?", "Vos professeurs d'allemand, selon le **projet d'évaluation** de votre lycée."],
+        ["Sur quels supports ?", "Des **documents authentiques** du monde germanophone (articles, vidéos, extraits littéraires, affiches, chansons…) liés aux axes étudiés en classe."],
+        ["Sous quelle forme ?", "Des prestations variées, écrites et orales : devoirs sur table (parfois communs à plusieurs classes), exposés, projets individuels ou collectifs."],
+        ["Avec quels critères ?", "Les **grilles nationales** publiées sur Eduscol, adossées au CECRL : on évalue ce que vous savez faire, pas seulement vos erreurs."],
+        ["Quel poids au bac ?", "Coefficient 3 en 1re + 3 en terminale, pour la LVA comme pour la LVB."],
+        ["Et la voie technologique ?", "Même principe. Dans la langue où vous suivez l'**ETLV** (enseignement technologique en langue vivante), le professeur d'ETLV et le professeur de langue apprécient ensemble votre niveau à l'oral pour l'attestation."],
+        ["Et si je ne suis pas scolarisé ?", "Les candidats individuels passent en fin de cycle terminal des **évaluations ponctuelles** en quatre parties de poids égal (CO, CE, EE, oral de 10 minutes), sur des sujets d'une banque nationale."]
+      ] },
+      { "type": "definitions", "title": "Les niveaux du CECRL (Cadre européen commun de référence pour les langues)", "items": [
+        { "term": "A2", "definition": "Je comprends des phrases simples sur des sujets familiers et je peux décrire mon environnement et mes activités avec des moyens simples." },
+        { "term": "B1", "definition": "Je comprends les points principaux d'un document clair sur un sujet familier ; je peux raconter, décrire une expérience, donner mon avis et le justifier simplement." },
+        { "term": "B1+", "definition": "Je distingue les idées principales des détails, je repère le point de vue de l'auteur et je développe une argumentation compréhensible. Pour l'attestation, le « + » signifie qu'un niveau supérieur est atteint dans au moins une activité." },
+        { "term": "B2", "definition": "Je comprends des documents plus complexes, y compris l'implicite et le point de vue de l'auteur ; j'argumente de façon claire, détaillée et nuancée." }
+      ] },
+      { "type": "tableau", "title": "Ce que regardent les grilles nationales", "columns": ["Activité", "Critères évalués"], "rows": [
+        ["Compréhension (écrit et oral)", "identifier le **contexte** et la situation d'énonciation ; repérer les **réseaux de sens** (idées principales, liens logiques, chronologie) ; identifier les **stratégies de communication** (point de vue, intention, ton)."],
+        ["Expression écrite", "**qualité du contenu** (traiter le sujet, références culturelles) ; **cohérence** du discours (organisation, connecteurs) ; **correction** de la langue ; **richesse** du lexique et des structures."],
+        ["Expression orale", "**expression en continu** (développer un point de vue étayé) ; **interaction** (réagir, relancer, argumenter) ; **correction** de la langue orale (prononciation comprise) ; **richesse** de la langue."]
+      ] },
+      { "type": "liste", "title": "Le programme culturel de 1re (six axes)", "items": [
+        "**Axe 1** : Identités et échanges.",
+        "**Axe 2** : Diversité et inclusion.",
+        "**Axe 3** : Art et pouvoir.",
+        "**Axe 4** : Innovations scientifiques et responsabilité.",
+        "**Axe 5** : L'être humain et la nature.",
+        "**Axe 6** : L'Allemagne dans le monde (axe propre à l'allemand).",
+        "En **voie générale**, cinq axes sur six sont étudiés dans l'année, **dont obligatoirement l'axe 6** ; en **voie technologique**, au moins trois, l'axe 6 étant vivement recommandé. Chaque axe est abordé à travers au moins un objet d'étude."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Le calcul du niveau sur l'attestation", "text": "Vos professeurs indiquent en fin de terminale, dans le livret scolaire, votre niveau dans chaque activité langagière. Vous obtenez un **niveau global** (A2, B1, B2…) **si vous l'atteignez dans les quatre activités** ; si vous atteignez un niveau supérieur dans au moins une activité, le niveau global est suivi d'un **+**. Si une activité n'est pas évaluée (hors dispense), le niveau global n'est pas calculé. L'attestation est délivrée après les résultats du bac.", "example": "CO : B2, CE : B2, EE : B1, EO : B2 → niveau global B1+." },
+      { "type": "methode", "title": "S'organiser pour progresser toute l'année", "steps": [
+        "Je tiens un carnet de vocabulaire par axe (mot avec son genre et son pluriel, traduction, exemple) et je le révise plusieurs fois par semaine, un peu à chaque fois.",
+        "Je revois les points de grammaire au fur et à mesure (cas, place du verbe, prétérit) avec les fiches de grammaire.",
+        "Je m'expose à l'allemand chaque semaine : une courte vidéo ou un podcast (Deutsche Welle propose des nouvelles en allemand facile), une chanson, un article.",
+        "Je lis les grilles d'évaluation et les remarques de mes copies pour savoir sur quel critère progresser.",
+        "Avant une évaluation, je m'entraîne dans les conditions : prise de notes en CO, compte rendu en CE, prise de parole chronométrée en EO."
+      ], "example": "Semaine type : lundi 10 min de vocabulaire de l'axe en cours ; mercredi une vidéo de 3 min avec prise de notes ; vendredi 15 min de grammaire ; dimanche je m'enregistre 2 minutes en présentant un document vu en classe." },
+      { "type": "attention", "title": "", "items": [
+        "Chaque évaluation de l'année compte pour le bac : l'**assiduité** est essentielle. Si votre moyenne n'est pas représentative (absences nombreuses), vous pouvez être convoqué à une évaluation de remplacement.",
+        "Ne négligez pas l'**oral** : il compte autant que l'écrit dans l'attestation (deux activités sur quatre).",
+        "Les **grilles** valorisent la richesse et la cohérence autant que la correction : osez des phrases complexes (weil, obwohl, relatives), même avec quelques erreurs.",
+        "Les règles de calcul peuvent évoluer : en cas de doute, demandez le **projet d'évaluation** de votre lycée."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Quel coefficient a la moyenne annuelle d'allemand LVB de 1re dans le bac ?", "answer": "**Coefficient 3** (et 3 de plus en terminale, soit 6 au total pour la LVB)." },
+        { "question": "Un élève obtient B1 en CO, B1 en EO, A2 en EE et B2 en CE. Quel sera son niveau global ?", "answer": "**A2+** : le niveau global est celui atteint dans les quatre activités (A2, à cause de l'EE), avec un + car il dépasse ce niveau dans au moins une activité." },
+        { "question": "Quel axe est obligatoire en 1re en voie générale, et quel est son intitulé exact ?", "answer": "**L'axe 6 : L'Allemagne dans le monde.**" },
+        { "question": "Quels sont les quatre critères de la grille d'expression écrite ?", "answer": "**La qualité du contenu, la cohérence dans la construction du discours, la correction de la langue et la richesse de la langue.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment l'allemand est-il évalué en 1re pour un élève scolarisé ?", "choix": ["Par une épreuve finale en juin", "En contrôle continu, tout au long de l'année", "Uniquement à l'oral", "Il n'est pas évalué en 1re"], "reponse": 1, "explication": "La moyenne annuelle de 1re compte pour le bac (coefficient 3)." },
+    { "question": "Quel niveau est visé en fin de 1re en LVA ?", "choix": ["A2", "B1", "B2", "B1+"], "reponse": 3, "explication": "Le programme de 2025 vise B1+ en LVA et B1 en LVB en fin de 1re." },
+    { "question": "Que signifie le « + » dans « B1+ » sur l'attestation ?", "choix": ["Le niveau supérieur est atteint dans au moins une activité langagière", "L'élève a eu plus de 15/20", "L'élève est en LVA", "C'est un bonus de participation"], "reponse": 0, "explication": "B1 dans les quatre activités et au moins une activité au niveau B2." },
+    { "question": "Quel est le coefficient total de la LVB au bac (1re + terminale) ?", "choix": ["2", "6", "4", "8"], "reponse": 1, "explication": "3 en 1re + 3 en terminale." },
+    { "question": "Quel axe est propre à l'allemand en 1re ?", "choix": ["Art et pouvoir", "Identités et échanges", "L'Allemagne dans le monde", "L'être humain et la nature"], "reponse": 2, "explication": "Le 6e axe est spécifique à chaque langue ; pour l'allemand en 1re : L'Allemagne dans le monde." },
+    { "question": "Sur quoi repose le niveau indiqué dans l'attestation pour un élève scolarisé ?", "choix": ["Sur une épreuve spéciale en mai", "Sur les résultats du contrôle continu, appréciés par les professeurs en fin de terminale", "Sur la note du Grand oral", "Sur un test en ligne"], "reponse": 1, "explication": "Aucune épreuve supplémentaire : les professeurs renseignent le niveau dans le livret scolaire." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Modalités de délivrance de l'attestation de langues vivantes (note de service du 24-7-2026, BO n° 31 du 20 août 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo31/MENE2618128N" },
+    { "titre": "Mémento : modalités de l'évaluation en cycle terminal du lycée GT (Eduscol, septembre 2025)", "url": "https://eduscol.education.fr/document/67636/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

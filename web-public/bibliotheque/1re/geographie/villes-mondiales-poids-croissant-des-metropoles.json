@@ -1,0 +1,248 @@
+{
+  "format": 1,
+  "id": "geographie/villes-mondiales-poids-croissant-des-metropoles",
+  "titre": "Les villes à l'échelle mondiale : le poids croissant des métropoles",
+  "theme": "Thème 1 : La métropolisation : un processus mondial différencié",
+  "resume": "Urbanisation et métropolisation dans le monde : chiffres de l'ONU, fonctions métropolitaines, hiérarchie des villes mondiales, mégapoles et mégalopoles, avec les études de cas de Londres et de la mégalopole du Nord-Est des États-Unis.",
+  "dureeMin": 45,
+  "motsCles": ["métropolisation", "métropole", "urbanisation", "ville mondiale", "mégapole", "mégalopole", "centralité", "centre-périphérie", "Londres", "BosWash", "GaWC"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Le monde s'urbanise : selon l'ONU, **55 %** de l'humanité vivait en ville en 2018 (définitions de chaque pays). Avec une méthode harmonisée publiée en novembre 2025, l'ONU compte **45 %** des 8,2 milliards d'humains dans les villes proprement dites, et une grande partie du reste dans des petites villes.",
+          "La **métropolisation** est la concentration de la population, des activités et surtout des **fonctions de commandement** (sièges sociaux, finance, recherche, culture, pouvoir politique) dans les plus grandes villes.",
+          "Une **métropole** n'est pas seulement une grande ville : c'est une ville qui **commande et rayonne** bien au-delà de son territoire, parce qu'elle concentre des fonctions rares et qu'elle est connectée aux réseaux mondiaux.",
+          "Les métropoles forment une **hiérarchie** : au sommet du classement GaWC 2024, **Londres et New York** ; juste en dessous, Paris, Tokyo, Shanghai, Pékin, Hong Kong, Singapour, Dubaï et Sydney.",
+          "Le nombre de **mégapoles** (au moins 10 millions d'habitants) est passé de 8 en 1975 à **33 en 2025**, dont 19 en Asie. La plus peuplée est **Jakarta** (près de 42 millions d'habitants).",
+          "Taille et puissance ne vont pas toujours ensemble : une mégapole très peuplée n'est pas forcément une métropole très influente (Londres compte environ 9 millions d'habitants mais domine la finance mondiale)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi les métropoles concentrent-elles de plus en plus d'habitants, de richesses et de pouvoirs, et en quoi ce processus est-il mondial mais différencié selon les régions du monde ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Ville", "definition": "Espace bâti continu et dense, où vit une population nombreuse qui exerce surtout des activités non agricoles. Les seuils changent selon les pays : en France, l'Insee parle d'unité urbaine à partir de 2 000 habitants dans une zone de bâti continu." },
+          { "term": "Urbanisation", "definition": "Augmentation de la part de la population qui vit en ville (le **taux d'urbanisation**) et extension des espaces urbanisés." },
+          { "term": "Métropole", "definition": "Grande ville qui concentre des fonctions de commandement (politiques, économiques, financières, culturelles, d'innovation) et qui exerce une influence sur un vaste territoire, parfois sur le monde entier." },
+          { "term": "Métropolisation", "definition": "Processus de concentration des populations, des activités, des richesses et des fonctions de commandement dans les métropoles, souvent au détriment des villes plus petites. Il est lié à la mondialisation." },
+          { "term": "Centralité", "definition": "Capacité d'un lieu à attirer et à organiser des flux (personnes, marchandises, capitaux, informations) grâce aux fonctions et aux services qu'il concentre." },
+          { "term": "Centre-périphérie", "definition": "Modèle qui oppose un **centre** qui domine, concentre richesses et pouvoirs, et des **périphéries** qui en dépendent. Il s'applique à toutes les échelles : dans une ville, un pays ou le monde." },
+          { "term": "Mégapole", "definition": "Très grande agglomération ; l'ONU parle de **megacity** à partir de 10 millions d'habitants. Ce critère est seulement démographique." },
+          { "term": "Mégalopole", "definition": "Vaste région urbaine formée de plusieurs grandes métropoles reliées par des réseaux de transport denses et des échanges intenses. Le mot a été popularisé par le géographe Jean Gottmann en 1961 à propos du Nord-Est des États-Unis." },
+          { "term": "Ville mondiale (ou ville globale)", "definition": "Métropole qui exerce des fonctions de commandement à l'échelle de toute la planète. La sociologue Saskia Sassen a popularisé l'expression en 1991 avec New York, Londres et Tokyo." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une urbanisation mondiale qui se poursuit",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "De plus en plus de citadins",
+        "text": "En 1950, la Terre comptait environ 2,5 milliards d'habitants et une petite minorité vivait en ville. Aujourd'hui, la population mondiale atteint 8,2 milliards et la ville est devenue le cadre de vie le plus fréquent. Le programme rappelle que **depuis 2007**, plus de la moitié de l'humanité vit en ville. Selon les *World Urbanization Prospects* de l'ONU de 2018, ce taux atteignait **55 %** en 2018 et devrait monter à **68 % en 2050**.\n\n**Attention aux chiffres** : en novembre 2025, l'ONU a publié une nouvelle édition (*World Urbanization Prospects 2025*) avec une méthode identique pour tous les pays. Elle distingue les **villes** (cities), les **petites villes** (towns, au moins 5 000 habitants) et les **espaces ruraux**. Avec cette méthode, **45 %** de la population mondiale vit dans les villes. Les deux chiffres ne se contredisent pas : ils ne mesurent pas la même chose.\n\nLa croissance urbaine est surtout forte en **Asie** et en **Afrique**. D'ici 2050, l'ONU estime que les deux tiers de la croissance démographique mondiale se feront dans les villes. Dans les pays anciennement industrialisés (Europe, Amérique du Nord, Japon), l'urbanisation est déjà ancienne et très élevée.\n\nEnfin, la plupart des citadins ne vivent pas dans des géants urbains : sur environ 12 000 villes étudiées par l'ONU en 2025, **96 % ont moins d'un million d'habitants**."
+      },
+      {
+        "type": "tableau",
+        "title": "Taille et influence : quatre villes à comparer",
+        "columns": ["Ville", "Population", "Ce qu'elle montre"],
+        "rows": [
+          ["Jakarta (Indonésie)", "Près de 42 millions (ONU, 2025)", "Première ville du monde par la population : une mégapole n'est pas forcément au sommet de la hiérarchie mondiale."],
+          ["Tokyo (Japon)", "33 millions (ONU, 2025)", "Ville mondiale ancienne, troisième par la population ; elle devrait perdre des habitants d'ici 2050 (vieillissement)."],
+          ["Londres (Royaume-Uni)", "Environ 8,8 millions pour le Grand Londres (recensement de 2021)", "Moins peuplée, mais au sommet du classement GaWC 2024 avec New York : la puissance ne dépend pas de la taille."],
+          ["Singapour", "Environ 6 millions (2024)", "Petite cité-État, mais grand port, place financière et hub aérien : métropole de premier rang."]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La métropolisation : concentrer les fonctions de commandement",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "liste",
+        "title": "Les fonctions qui font une métropole",
+        "items": [
+          "Un **quartier d'affaires** (CBD) avec des tours de bureaux : Manhattan à New York, la City et Canary Wharf à Londres, La Défense près de Paris.",
+          "Les **sièges sociaux** des firmes multinationales et les **places financières** (bourses, banques, assurances).",
+          "Des **universités** et des **centres de recherche** qui attirent les talents et favorisent l'innovation.",
+          "Des **équipements culturels** de premier plan (grands musées, opéras, salles de spectacle) et de grands événements (Jeux olympiques, expositions universelles).",
+          "Des **nœuds de transport et de communication** : grands aéroports internationaux, gares à grande vitesse, ports, câbles et centres de données.",
+          "Des **fonctions politiques** : capitales, organisations internationales (siège de l'ONU à New York), ambassades.",
+          "Le **pouvoir médiatique** : grandes chaînes, agences de presse, industries du cinéma et de la musique."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi les activités se concentrent-elles dans les métropoles ?",
+        "text": "Les entreprises et les habitants gagnent à être proches les uns des autres : c'est ce que les économistes appellent les **économies d'agglomération**. Dans une métropole, une entreprise trouve une main-d'œuvre qualifiée, des sous-traitants, des clients, des banques, des avocats, des laboratoires et des liaisons rapides vers le reste du monde.\n\nLa **mondialisation** renforce ce mécanisme : les décisions qui organisent l'économie mondiale sont prises dans quelques grandes villes reliées entre elles par des flux de capitaux, d'informations et de personnes. Le géographe Olivier Dollfus a parlé d'un **archipel mégalopolitain mondial** : un ensemble de métropoles qui fonctionnent en réseau, parfois plus liées entre elles qu'avec leur propre arrière-pays.\n\nLa métropolisation renforce donc le **sommet de la hiérarchie urbaine** : les plus grandes villes attirent toujours plus de fonctions rares, tandis que des villes petites et moyennes peuvent perdre des activités."
+      },
+      {
+        "type": "partie",
+        "title": "Une hiérarchie mondiale et un processus différencié",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "Des métropoles inégalement puissantes",
+        "text": "Le réseau de recherche **GaWC** (université de Loughborough, Royaume-Uni) classe les villes selon la présence des grandes firmes de services aux entreprises (banque, assurance, droit, conseil, publicité). Son classement de **2024** porte sur **785 villes** et 175 firmes. Au sommet (catégorie Alpha++), on trouve seulement **Londres et New York**. Viennent ensuite (Alpha+) Pékin, Dubaï, Hong Kong, Paris, Shanghai, Singapour, Sydney et Tokyo.\n\nCe classement montre deux choses. D'abord, les vieilles métropoles du Nord gardent une place dominante. Ensuite, les métropoles d'**Asie orientale** et du **Golfe** (Shanghai, Pékin, Singapour, Dubaï) ont fortement progressé avec l'essor des pays émergents.\n\nLe processus est donc **différencié** : dans les pays du Sud, beaucoup de mégapoles grandissent surtout par la croissance démographique et l'exode rural, sans concentrer autant de fonctions de commandement. Dans les pays du Nord, les métropoles grandissent moins vite en population mais concentrent toujours plus de richesses et de pouvoirs."
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : Londres, une métropole de rang mondial",
+        "statement": "Montrer que Londres est une métropole de rang mondial, puis en indiquer les limites.",
+        "solution": "**Une place financière mondiale** : la **City** (le quartier historique des banques, de la Bourse de Londres et des assurances) et **Canary Wharf**, quartier d'affaires construit à partir des années 1980 sur d'anciens docks, concentrent banques et sièges sociaux.\n\n**Un nœud de transport** : l'aéroport d'**Heathrow** est l'un des plus fréquentés d'Europe ; l'**Eurostar** relie Londres au continent par le tunnel sous la Manche depuis 1994.\n\n**Un pôle de savoir et de culture** : grandes universités (Imperial College, University College London, London School of Economics), musées (British Museum), théâtres du West End, presse et médias internationaux.\n\n**Une ville qui se transforme** : les Jeux olympiques de **2012** ont servi à réaménager l'Est de Londres (Stratford).\n\n**Un rang confirmé** : avec environ 8,8 millions d'habitants dans le Grand Londres en 2021, Londres est classée avec New York au sommet du classement GaWC 2024.\n\n**Des limites** : le coût du logement repousse les ménages modestes loin du centre, les inégalités sont fortes, et la sortie du Royaume-Uni de l'Union européenne (2020) a fait craindre le départ de certaines activités financières."
+      },
+      {
+        "type": "texte",
+        "title": "Étude de cas : la mégalopole du Nord-Est des États-Unis, des synergies métropolitaines",
+        "text": "De **Boston à Washington**, sur environ 700 km, s'étend une suite de grandes métropoles : Boston, New York, Philadelphie, Baltimore et Washington. Jean Gottmann l'a décrite en 1961 sous le nom de **Megalopolis** ; on parle aussi de **BosWash**.\n\nCes villes sont **complémentaires** : Washington est la capitale politique, New York concentre la finance (Wall Street), les médias et le siège de l'ONU, Boston est un pôle universitaire et scientifique (Harvard, MIT), Philadelphie et Baltimore sont des ports et des centres industriels et tertiaires. Elles sont reliées par l'autoroute I-95 et le corridor ferroviaire Northeast Corridor, avec des trains rapides.\n\nCe sont ces **synergies** (échanges, complémentarités, réseaux) qui font de la mégalopole l'un des espaces les plus puissants du monde. Il existe d'autres mégalopoles : la mégalopole japonaise de Tokyo à Osaka et la mégalopole européenne de Londres à Milan."
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : le poids croissant des métropoles dans le monde (légende organisée)",
+        "parts": [
+          {
+            "title": "Une urbanisation mondiale inégale",
+            "points": [
+              "Plages de couleur (du plus foncé au plus clair) : pays très urbanisés (Amérique, Europe, Japon, Australie) ; pays en urbanisation rapide (Asie, Afrique).",
+              "Cercles proportionnels pour quelques mégapoles très peuplées : Jakarta, Dhaka, Tokyo, Le Caire, Mumbai, São Paulo, Mexico."
+            ]
+          },
+          {
+            "title": "Une hiérarchie des métropoles",
+            "points": [
+              "Grand carré : les deux villes mondiales au sommet (Londres, New York).",
+              "Carré moyen : les grandes métropoles mondiales (Paris, Tokyo, Shanghai, Pékin, Hong Kong, Singapour, Dubaï, Sydney).",
+              "Petit carré : quelques métropoles émergentes ou régionales (Mumbai, São Paulo, Johannesburg, Le Caire)."
+            ]
+          },
+          {
+            "title": "Des métropoles en réseau",
+            "points": [
+              "Ovales hachurés : les mégalopoles (Nord-Est des États-Unis, Japon de Tokyo à Osaka, Europe de Londres à Milan).",
+              "Flèches épaisses : les flux majeurs entre les pôles d'Amérique du Nord, d'Europe et d'Asie orientale (archipel mégalopolitain mondial)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser un croquis de géographie",
+        "steps": [
+          "Lire le sujet et repérer l'espace et l'idée centrale (ici : la hiérarchie des métropoles et le poids croissant des villes).",
+          "Trier ses connaissances en **deux ou trois grandes parties** : la légende est un plan, comme une composition.",
+          "Choisir les **figurés** adaptés : plages de couleur pour les surfaces, cercles ou carrés pour les lieux (de taille croissante si l'on hiérarchise), flèches pour les flux, hachures pour les ensembles.",
+          "Respecter les règles : couleurs chaudes pour ce qui est dynamique ou puissant, couleurs froides pour ce qui l'est moins ; même couleur plus ou moins foncée pour une hiérarchie.",
+          "Nommer les lieux importants (en noir, à l'horizontale, sans rature) et donner un **titre** précis au croquis.",
+          "Vérifier que chaque figuré de la carte est dans la légende, et inversement."
+        ],
+        "example": "Sujet : « Les métropoles dans le monde ». Partie I de la légende : une urbanisation inégale (plages de couleur). Partie II : la hiérarchie des métropoles (carrés de trois tailles). Partie III : un réseau mondial (ovales des mégalopoles et flèches entre l'Amérique du Nord, l'Europe et l'Asie orientale)."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **mégapole** (critère de population : plus de 10 millions d'habitants) et **mégalopole** (chapelet de métropoles reliées entre elles).",
+          "Confondre **métropole** et grande ville : Lagos ou Dhaka sont des mégapoles, mais leur rayonnement mondial reste moindre que celui de Londres ou de Singapour.",
+          "Écrire un chiffre sans sa date ni sa source : 55 % (ONU, 2018) et 45 % (ONU, 2025) ne mesurent pas la même chose.",
+          "Penser que la métropolisation ne concerne que les pays riches : elle touche toutes les régions du monde, mais pas de la même façon.",
+          "Oublier les échelles : la métropolisation s'observe à l'échelle mondiale (hiérarchie), nationale (poids de la capitale) et locale (transformation de l'espace urbain)."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Le poids croissant des métropoles",
+        "branches": [
+          { "title": "Urbanisation", "items": ["55 % de citadins en 2018 (ONU)", "45 % dans les villes en 2025 (nouvelle méthode)", "Croissance surtout en Asie et en Afrique"] },
+          { "title": "Métropolisation", "items": ["Concentration des fonctions de commandement", "Économies d'agglomération", "Mondialisation"] },
+          { "title": "Hiérarchie", "items": ["Londres, New York au sommet (GaWC 2024)", "Montée de l'Asie et du Golfe", "Taille différente de puissance"] },
+          { "title": "Formes urbaines", "items": ["Mégapoles : 33 en 2025", "Mégalopoles : BosWash, Japon, Europe", "Archipel mégalopolitain mondial"] },
+          { "title": "Études de cas", "items": ["Londres", "Mégalopole du Nord-Est des États-Unis"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Définir métropolisation en une phrase complète.",
+            "answer": "La métropolisation est le processus par lequel la population, les activités, les richesses et surtout les fonctions de commandement se concentrent dans les plus grandes villes, les métropoles, en lien avec la mondialisation."
+          },
+          {
+            "question": "Pourquoi peut-on dire que Jakarta est une mégapole mais pas la ville la plus puissante du monde ?",
+            "answer": "Jakarta est la ville la plus peuplée du monde selon l'ONU en 2025 (près de 42 millions d'habitants), donc c'est une mégapole. Mais sa puissance (finance, sièges sociaux, influence culturelle et politique) est bien moindre que celle de Londres ou de New York, classées au sommet de la hiérarchie mondiale par le GaWC en 2024. La puissance d'une métropole dépend de ses fonctions, pas seulement de sa population."
+          },
+          {
+            "question": "Citer quatre fonctions métropolitaines et donner un exemple de lieu pour chacune.",
+            "answer": "Fonction financière : la City de Londres ou Wall Street à New York. Fonction de transport : l'aéroport d'Heathrow. Fonction politique : le siège de l'ONU à New York. Fonction de recherche : Harvard et le MIT dans l'agglomération de Boston. On peut aussi citer la fonction culturelle (British Museum) ou les quartiers d'affaires (La Défense)."
+          },
+          {
+            "question": "Expliquer en quelques lignes pourquoi la métropolisation est un processus « mondial mais différencié ».",
+            "answer": "Mondial : toutes les régions du monde voient leurs grandes villes grandir et concentrer les activités. Différencié : dans les pays du Nord, les métropoles grandissent peu en population mais concentrent toujours plus de fonctions de commandement (Londres, New York) ; dans beaucoup de pays du Sud, les mégapoles grandissent très vite en population (Jakarta, Dhaka) sans avoir le même rayonnement, même si certaines métropoles émergentes montent dans la hiérarchie (Shanghai, Singapour, Dubaï)."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle est la différence entre une mégapole et une mégalopole ?",
+      "choix": ["Aucune, ce sont deux synonymes", "Une mégapole est une très grande ville ; une mégalopole est un ensemble de métropoles reliées entre elles", "Une mégalopole est une ville de plus de 10 millions d'habitants", "Une mégapole est forcément une ville mondiale"],
+      "reponse": 1,
+      "explication": "La mégapole se définit par sa population (plus de 10 millions d'habitants pour l'ONU). La mégalopole est une vaste région urbaine formée de plusieurs métropoles reliées, comme BosWash."
+    },
+    {
+      "question": "Selon l'ONU (2025), quelle est la ville la plus peuplée du monde ?",
+      "choix": ["Tokyo", "Shanghai", "Jakarta", "Mexico"],
+      "reponse": 2,
+      "explication": "Avec la nouvelle méthode de l'ONU (novembre 2025), Jakarta compte près de 42 millions d'habitants, devant Dhaka et Tokyo."
+    },
+    {
+      "question": "Quelles villes sont au sommet du classement GaWC 2024 ?",
+      "choix": ["Londres et New York", "Paris et Tokyo", "Shanghai et Pékin", "Dubaï et Singapour"],
+      "reponse": 0,
+      "explication": "Londres et New York sont les deux seules villes de la catégorie Alpha++ du classement GaWC 2024."
+    },
+    {
+      "question": "Qu'est-ce qui définit d'abord une métropole ?",
+      "choix": ["Une population de plus de 10 millions d'habitants", "Le fait d'être une capitale", "La présence d'un port", "La concentration de fonctions de commandement et un rayonnement étendu"],
+      "reponse": 3,
+      "explication": "Une métropole se définit par ses fonctions (finance, sièges sociaux, recherche, culture, pouvoir) et par son influence, pas seulement par sa taille."
+    },
+    {
+      "question": "Combien y avait-il de mégapoles (au moins 10 millions d'habitants) dans le monde en 2025 selon l'ONU ?",
+      "choix": ["8", "19", "33", "68"],
+      "reponse": 2,
+      "explication": "L'ONU en compte 33 en 2025, contre 8 en 1975 ; 19 d'entre elles sont en Asie."
+    },
+    {
+      "question": "Quelle ville de la mégalopole du Nord-Est des États-Unis est la capitale politique du pays ?",
+      "choix": ["New York", "Washington", "Boston", "Philadelphie"],
+      "reponse": 1,
+      "explication": "Washington est la capitale fédérale ; New York est la capitale financière et Boston un grand pôle universitaire."
+    },
+    {
+      "question": "Pourquoi les chiffres de 55 % (2018) et de 45 % (2025) de citadins ne se contredisent-ils pas ?",
+      "choix": ["Parce que la population urbaine a baissé", "Parce que l'un des deux chiffres est faux", "Parce qu'ils reposent sur des méthodes de calcul différentes", "Parce que l'un ne compte que l'Europe"],
+      "reponse": 2,
+      "explication": "En 2018, l'ONU utilisait les définitions de chaque pays ; en 2025, elle applique une méthode harmonisée qui sépare les villes, les petites villes et le rural."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "ONU Info : World Urbanization Prospects 2025 (18 novembre 2025)", "url": "https://news.un.org/en/story/2025/11/1166395" },
+    { "titre": "Géoconfluences, glossaire : Métropolisation", "url": "https://geoconfluences.ens-lyon.fr/glossaire/metropolisation" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

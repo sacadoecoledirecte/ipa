@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "id": "svt",
+  "nom": "Sciences de la vie et de la Terre (spécialité)",
+  "court": "SVT",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "specialite",
+  "series": [],
+  "programme": { "titre": "Programme de SVT de 1re générale, enseignement de spécialité (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+  "chapitres": [
+    "divisions-cellulaires-des-eucaryotes",
+    "replication-de-l-adn",
+    "mutations-de-l-adn-et-variabilite-genetique",
+    "histoire-humaine-lue-dans-son-genome",
+    "expression-du-patrimoine-genetique",
+    "enzymes-biomolecules-catalytiques",
+    "structure-du-globe-terrestre",
+    "mobilite-des-plaques-et-zones-de-divergence",
+    "zones-de-convergence-subduction-et-collision",
+    "ecosystemes-interactions-dynamiques",
+    "humanite-et-services-ecosystemiques",
+    "mutations-et-maladies-monogeniques",
+    "patrimoine-genetique-et-maladies-multifactorielles",
+    "alterations-du-genome-et-cancerisation",
+    "resistance-bacterienne-aux-antibiotiques",
+    "immunite-innee-et-reaction-inflammatoire",
+    "immunite-adaptative",
+    "vaccination-et-immunotherapie"
+  ]
+}

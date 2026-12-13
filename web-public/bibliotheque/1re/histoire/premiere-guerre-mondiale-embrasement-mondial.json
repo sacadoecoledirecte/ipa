@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "id": "histoire/premiere-guerre-mondiale-embrasement-mondial",
+  "titre": "Un embrasement mondial et ses grandes étapes",
+  "theme": "Thème 4 : La Première Guerre mondiale et la fin des empires européens",
+  "resume": "La Première Guerre mondiale de 1914 à 1918 : motivations et buts de guerre, extension du conflit, guerre de mouvement puis de position, formes terrestre, navale et aérienne, rôle des empires coloniaux et désintégration de l'empire russe.",
+  "dureeMin": 50,
+  "motsCles": ["Première Guerre mondiale", "1914-1918", "guerre de mouvement", "guerre de position", "tranchées", "Marne", "Tannenberg", "Dardanelles", "Somme", "Verdun", "révolution russe", "empires coloniaux", "armistice"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Après l'attentat de **Sarajevo** (28 juin 1914), le jeu des **alliances** transforme un conflit balkanique en **guerre européenne** (début août 1914), puis **mondiale** avec l'entrée en guerre de l'Empire ottoman, de l'Italie, des États-Unis…",
+          "Les belligérants ont des **motivations et des buts de guerre** différents (défendre son territoire, récupérer l'Alsace-Moselle, dominer l'Europe centrale, contrôler les Balkans ou les détroits).",
+          "En 1914, la **guerre de mouvement** échoue (bataille de la **Marne** à l'ouest, victoire allemande de **Tannenberg** à l'est) : de 1915 à 1917, c'est la **guerre de position** dans les **tranchées**.",
+          "La guerre est **terrestre**, **navale** (blocus, guerre sous-marine) et **aérienne** (reconnaissance, combats, bombardements).",
+          "Les **empires coloniaux** britannique et français fournissent soldats, travailleurs et ressources.",
+          "**1917** est une année tournant : entrée en guerre des **États-Unis**, révolutions en **Russie**, dont l'empire se désintègre. En **1918**, après la dernière offensive allemande (mars), les Alliés l'emportent : armistice du **11 novembre 1918**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment un conflit né dans les Balkans devient-il une guerre mondiale, et par quelles grandes étapes passe-t-il de 1914 à 1918 ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "28 juin 1914", "event": "**Attentat de Sarajevo** : l'archiduc François-Ferdinand, héritier d'Autriche-Hongrie, est assassiné par un nationaliste serbe de Bosnie." },
+          { "date": "28 juillet 1914", "event": "L'Autriche-Hongrie déclare la guerre à la Serbie." },
+          { "date": "1er-4 août 1914", "event": "L'Allemagne déclare la guerre à la Russie (1er) puis à la France (3) ; elle envahit la Belgique et le Royaume-Uni entre en guerre (4)." },
+          { "date": "26-30 août 1914", "event": "Victoire allemande de **Tannenberg** sur les Russes." },
+          { "date": "6-12 septembre 1914", "event": "Bataille de la **Marne** : l'avance allemande vers Paris est arrêtée." },
+          { "date": "Automne 1914", "event": "« Course à la mer » ; le front se fige ; l'**Empire ottoman** entre en guerre aux côtés de l'Allemagne." },
+          { "date": "1915", "event": "Échec de l'offensive des **Dardanelles** ; premiers gaz de combat (avril) ; l'**Italie** rejoint les Alliés (mai)." },
+          { "date": "21 février - 18 décembre 1916", "event": "Bataille de **Verdun**." },
+          { "date": "1er juillet - 18 novembre 1916", "event": "Bataille de la **Somme** ; premiers chars d'assaut (15 septembre)." },
+          { "date": "Février 1917", "event": "L'Allemagne reprend la **guerre sous-marine à outrance** ; en Russie, révolution et abdication du tsar." },
+          { "date": "6 avril 1917", "event": "Les **États-Unis** déclarent la guerre à l'Allemagne." },
+          { "date": "Avril-juin 1917", "event": "Échec de l'offensive du **Chemin des Dames** et **mutineries** dans l'armée française." },
+          { "date": "Octobre-novembre 1917", "event": "Les **bolcheviks** prennent le pouvoir en Russie et demandent la paix." },
+          { "date": "3 mars 1918", "event": "Traité de **Brest-Litovsk** : la Russie sort de la guerre." },
+          { "date": "21 mars 1918", "event": "**Dernière grande offensive allemande** ; Foch coordonne les armées alliées." },
+          { "date": "Juillet-novembre 1918", "event": "Contre-offensives alliées ; armistices de la Bulgarie, de l'Empire ottoman, de l'Autriche-Hongrie ; le Kaiser abdique (9 novembre)." },
+          { "date": "11 novembre 1918", "event": "**Armistice** signé à Rethondes entre les Alliés et l'Allemagne." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Triple-Entente / Alliés", "definition": "France, Royaume-Uni et Russie, rejoints par la Serbie, la Belgique, le Japon, l'Italie (1915), la Roumanie (1916), les États-Unis (1917, comme « associés »)…" },
+          { "term": "Puissances centrales", "definition": "Allemagne et Autriche-Hongrie, rejointes par l'Empire ottoman (1914) et la Bulgarie (1915)." },
+          { "term": "Buts de guerre", "definition": "Objectifs que chaque belligérant veut atteindre par la victoire : territoires, influence, sécurité." },
+          { "term": "Union sacrée", "definition": "Rassemblement de toutes les forces politiques et religieuses d'un pays pour la défense nationale, proclamé en France le 4 août 1914." },
+          { "term": "Guerre de mouvement", "definition": "Phase où les armées se déplacent rapidement et cherchent la bataille décisive (1914, 1918)." },
+          { "term": "Guerre de position", "definition": "Phase où le front est figé : les soldats s'enterrent dans les **tranchées** et les offensives gagnent peu de terrain (1915-1917)." },
+          { "term": "Guerre d'usure", "definition": "Stratégie qui vise à épuiser les forces humaines et matérielles de l'adversaire (Verdun, la Somme)." },
+          { "term": "Blocus", "definition": "Fermeture des accès maritimes d'un pays pour l'empêcher de commercer ; la Royal Navy impose un blocus à l'Allemagne." },
+          { "term": "Guerre sous-marine à outrance", "definition": "Décision allemande (1917) de couler sans avertissement tous les navires, même neutres, qui ravitaillent les Alliés." },
+          { "term": "Front", "definition": "Ligne de contact entre les armées ennemies : front ouest (de la mer du Nord à la Suisse), front est, front italien, fronts d'Orient." },
+          { "term": "Armistice", "definition": "Accord qui suspend les combats, en attendant un traité de paix." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "D'une guerre européenne à une guerre mondiale",
+        "subtitle": "1914-1917"
+      },
+      {
+        "type": "texte",
+        "title": "Motivations, buts de guerre et extension du conflit",
+        "text": "En 1914, l'Europe est divisée en deux systèmes d'alliances : la **Triple-Entente** (France, Russie, Royaume-Uni) et la **Triple-Alliance** (Allemagne, Autriche-Hongrie, Italie). Les tensions sont fortes : rivalités coloniales, course aux armements navals, nationalismes, crises dans les **Balkans**. Après l'**attentat de Sarajevo** (28 juin 1914), l'Autriche-Hongrie, soutenue par l'Allemagne, déclare la guerre à la Serbie (28 juillet). Par le jeu des alliances, la Russie mobilise, l'Allemagne déclare la guerre à la Russie puis à la France et envahit la **Belgique** neutre, ce qui entraîne l'entrée en guerre du Royaume-Uni (4 août).\n\nLes **motivations** et les **buts de guerre** diffèrent. L'Autriche-Hongrie veut écraser le nationalisme serbe qui menace son empire. L'Allemagne craint d'être encerclée et veut dominer l'Europe centrale. La Russie se pose en protectrice des Slaves et vise les détroits. La France se défend contre l'invasion et espère récupérer l'**Alsace-Moselle**. Le Royaume-Uni veut défendre la Belgique et sa suprématie maritime. Partout, on croit à une **guerre courte** ; les partis se rallient à l'**union sacrée**.\n\nLe conflit s'**étend progressivement** : le Japon (août 1914) et l'**Empire ottoman** (novembre 1914) entrent en guerre, puis l'**Italie** (mai 1915), qui rejoint les Alliés contre la promesse de territoires, la Bulgarie (1915), la Roumanie (1916), les **États-Unis** (avril 1917), la Grèce, la Chine, le Brésil… On combat en Europe, au Moyen-Orient, en Afrique, en Asie et sur toutes les mers : la guerre devient **mondiale**."
+      },
+      {
+        "type": "texte",
+        "title": "De la guerre de mouvement à la guerre de position",
+        "text": "En août 1914, l'Allemagne applique le **plan Schlieffen** : traverser la Belgique pour vaincre la France en quelques semaines, avant de se retourner contre la Russie. Les armées françaises subissent de très lourdes pertes dans la bataille des Frontières. Mais du **6 au 12 septembre 1914**, la contre-offensive de Joffre sur la **Marne** arrête les Allemands. À l'est, les Russes envahissent la Prusse-Orientale, mais sont écrasés à **Tannenberg** (fin août).\n\nAprès la « course à la mer », le front ouest se fige sur environ 700 km, de la mer du Nord à la Suisse : c'est la **guerre de position**. Les soldats vivent dans les **tranchées**, dans la boue, le froid et la peur, sous le feu de l'artillerie. Les états-majors cherchent à percer : offensive des **Dardanelles** contre l'Empire ottoman (1915), batailles d'usure de **Verdun** et de la **Somme** (1916), offensive du **Chemin des Dames** (1917), qui provoque des **mutineries**. Ces offensives font des centaines de milliers de victimes pour quelques kilomètres gagnés."
+      },
+      {
+        "type": "texte",
+        "title": "Une guerre terrestre, navale et aérienne",
+        "text": "Sur **terre**, l'artillerie cause la majorité des blessures ; de nouvelles armes apparaissent : mitrailleuses, **gaz de combat** (à partir d'avril 1915, près d'Ypres), lance-flammes, **chars d'assaut** (britanniques sur la Somme en 1916, français en 1917).\n\nSur **mer**, la Royal Navy impose un **blocus** à l'Allemagne, qui souffre de pénuries. L'Allemagne répond par la **guerre sous-marine** : le paquebot Lusitania est coulé en 1915 ; la reprise de la guerre sous-marine à outrance en février 1917 pousse les États-Unis à entrer en guerre. La seule grande bataille navale, celle du Jutland (1916), ne change pas l'équilibre.\n\nDans les **airs**, l'aviation sert d'abord à la **reconnaissance**, puis au combat (les « as » comme Guynemer) et au **bombardement** des villes, avec les avions et les dirigeables Zeppelin."
+      },
+      {
+        "type": "partie",
+        "title": "Empires coloniaux et désintégration de l'empire russe",
+        "subtitle": "Une guerre des empires"
+      },
+      {
+        "type": "texte",
+        "title": "L'implication des empires coloniaux britannique et français",
+        "text": "Le Royaume-Uni et la France mobilisent leurs **empires**. L'Empire britannique envoie des soldats de l'Inde (plus d'un million d'Indiens servent pendant la guerre) et des **dominions** (Canada, Australie, Nouvelle-Zélande, Afrique du Sud, Terre-Neuve). La France recrute dans toutes ses colonies : environ 200 000 **tirailleurs dits « sénégalais »** venus d'Afrique occidentale (dont plus de 135 000 servent en Europe et environ 30 000 meurent), mais aussi des soldats d'Afrique du Nord, de Madagascar, d'Indochine, et des **travailleurs coloniaux** pour les usines et les champs. En 1918, le député sénégalais Blaise Diagne mène une grande campagne de recrutement en Afrique contre la promesse de droits.\n\nLes colonies fournissent aussi des **matières premières** et des produits alimentaires. On combat dans les colonies allemandes d'Afrique et du Pacifique, et au Moyen-Orient, où les Britanniques soutiennent la **révolte arabe** contre les Ottomans (1916). Cette participation nourrira, après la guerre, les revendications des colonisés."
+      },
+      {
+        "type": "texte",
+        "title": "La désintégration de l'empire russe",
+        "text": "La Russie subit de lourdes défaites, d'énormes pertes et des pénuries. En **février 1917**, des grèves et des émeutes de la faim à Petrograd provoquent une révolution : le **tsar Nicolas II abdique**. Le gouvernement provisoire poursuit la guerre, ce qui le rend impopulaire. En **octobre 1917**, les **bolcheviks** de Lénine prennent le pouvoir et demandent la paix immédiate.\n\nPar le **traité de Brest-Litovsk** (3 mars 1918), la Russie sort de la guerre et abandonne d'immenses territoires (Pologne, pays baltes, Ukraine…). L'empire russe se **désintègre** : la Finlande, les pays baltes, la Pologne, l'Ukraine proclament leur indépendance, et une **guerre civile** commence entre les « rouges » bolcheviks et leurs adversaires « blancs »."
+      },
+      {
+        "type": "partie",
+        "title": "1918 : le retour de la guerre de mouvement et la victoire alliée",
+        "subtitle": "Mars - novembre 1918"
+      },
+      {
+        "type": "texte",
+        "title": "La dernière offensive allemande et la fin de la guerre",
+        "text": "Libérée du front russe, l'Allemagne transfère ses troupes à l'ouest et lance le **21 mars 1918** une grande offensive pour gagner la guerre avant l'arrivée massive des Américains. Elle perce le front britannique en Picardie et avance d'une soixantaine de kilomètres ; Paris est bombardée par des canons à très longue portée. Face au danger, les Alliés confient à **Foch** la coordination de leurs armées (fin mars). D'autres offensives allemandes suivent jusqu'en juillet, et les Allemands atteignent de nouveau la Marne, mais ils ne parviennent pas à percer.\n\nÀ partir de juillet 1918, les **contre-offensives alliées**, appuyées par les chars, l'aviation et des centaines de milliers de soldats américains, repoussent les Allemands. Les alliés de l'Allemagne cèdent les uns après les autres (Bulgarie, Empire ottoman, Autriche-Hongrie). En Allemagne, des mutineries et une révolution éclatent ; le Kaiser Guillaume II abdique le 9 novembre. L'**armistice** est signé à Rethondes le **11 novembre 1918**. La guerre a fait environ **10 millions de morts** parmi les soldats, dont environ 1,4 million de Français."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Causes profondes : alliances, rivalités coloniales et économiques, course aux armements, nationalismes, crises balkaniques.",
+          "Cause immédiate : l'attentat de Sarajevo (28 juin 1914) et l'engrenage des alliances (fin juillet - début août 1914).",
+          "1914 : échec de la guerre de mouvement (Marne, Tannenberg).",
+          "1915-1917 : guerre de position et batailles d'usure ; extension mondiale du conflit.",
+          "1917 : entrée en guerre des États-Unis, révolutions russes et sortie de la Russie (1918).",
+          "1918 : dernière offensive allemande, contre-offensives alliées, effondrement des puissances centrales et armistice.",
+          "Conséquences : environ 10 millions de soldats morts, chute des empires allemand, austro-hongrois, ottoman et russe."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["Août-septembre 1914 : Tannenberg et la Marne", "À l'est, fin août, les armées allemandes de Hindenburg et Ludendorff encerclent une armée russe à Tannenberg (Prusse-Orientale). À l'ouest, du 6 au 12 septembre, Joffre arrête les Allemands sur la Marne ; ils reculent sur l'Aisne.", "L'échec de la guerre courte et de la guerre de mouvement ; une guerre sur deux fronts ; l'entrée dans la guerre de position."],
+          ["1915 : l'offensive des Dardanelles", "Les Alliés veulent forcer les détroits pour prendre Constantinople et ravitailler la Russie. L'attaque navale échoue (18 mars), le débarquement de Gallipoli (25 avril), avec des Britanniques, des Australiens et Néo-Zélandais (ANZAC) et des Français, s'enlise. Les troupes sont évacuées fin 1915 - début 1916.", "L'extension de la guerre au Moyen-Orient contre l'Empire ottoman, le rôle des troupes des empires et l'échec des tentatives de contournement du front ouest."],
+          ["1916 : la bataille de la Somme", "Offensive franco-britannique du 1er juillet au 18 novembre 1916. Le 1er juillet, l'armée britannique perd environ 58 000 hommes (dont plus de 19 000 tués). Premiers chars (15 septembre). Environ un million de soldats tués, blessés ou disparus dans les deux camps, pour une avance alliée d'une douzaine de kilomètres au plus.", "La guerre d'usure et la puissance du feu ; la participation des troupes des dominions et des colonies ; l'impossibilité de percer."],
+          ["Mars 1918 : la dernière offensive allemande", "Le 21 mars 1918, l'Allemagne, libérée du front russe, attaque en Picardie et avance d'une soixantaine de kilomètres. Les Alliés unifient leur commandement sous Foch. Les offensives allemandes s'épuisent jusqu'en juillet.", "Le retour de la guerre de mouvement en 1918 et le tournant qui mène à la victoire alliée."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La Première Guerre mondiale : un embrasement mondial et ses grandes étapes »",
+        "parts": [
+          { "title": "I. 1914 : de la crise de juillet à l'échec de la guerre de mouvement", "points": ["A. L'engrenage des alliances et les buts de guerre", "B. Tannenberg et la Marne : la fin de l'espoir d'une guerre courte"] },
+          { "title": "II. 1915-1917 : une guerre de position qui devient mondiale", "points": ["A. Les tranchées et les batailles d'usure (Verdun, la Somme)", "B. Une guerre terrestre, navale et aérienne", "C. L'extension du conflit : Dardanelles, Italie, États-Unis, empires coloniaux"] },
+          { "title": "III. 1917-1918 : les tournants et la fin de la guerre", "points": ["A. La désintégration de l'empire russe", "B. La dernière offensive allemande (mars 1918) et les contre-offensives alliées", "C. Les armistices et l'effondrement des empires"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "L'Italie fait partie de la Triple-Alliance en 1914, mais elle reste neutre puis entre en guerre aux côtés des **Alliés** en 1915.",
+          "Ne confonds pas **Verdun** (février-décembre 1916, surtout française) et la **Somme** (juillet-novembre 1916, surtout britannique).",
+          "La guerre n'est pas immobile de 1914 à 1918 : mouvement en **1914** et en **1918**, position entre les deux.",
+          "La Russie sort de la guerre en **1918** (Brest-Litovsk), pas en 1917, même si les combats cessent dès décembre 1917.",
+          "L'armistice du 11 novembre 1918 n'est pas un traité de paix : les traités sont signés en 1919-1920."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Quatre étapes : **1914 mouvement**, **1915-1916 position et usure**, **1917 tournant** (États-Unis, Russie), **1918 victoire alliée**.",
+          "Les quatre repères du programme suivent l'ordre chronologique : Tannenberg-Marne (1914), Dardanelles (1915), Somme (1916), offensive allemande (1918).",
+          "Pour « mondiale », pense à trois critères : les **belligérants** de tous les continents, les **fronts** hors d'Europe, les **empires coloniaux** mobilisés."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Explique comment l'attentat de Sarajevo conduit à une guerre européenne.", "answer": "Le 28 juin 1914, l'héritier d'Autriche-Hongrie est assassiné à Sarajevo par un nationaliste serbe de Bosnie. Soutenue par l'Allemagne, l'Autriche-Hongrie déclare la guerre à la Serbie (28 juillet). La Russie, protectrice de la Serbie, mobilise ; l'Allemagne déclare la guerre à la Russie (1er août) puis à la France (3 août), alliée de la Russie. En envahissant la Belgique neutre, elle provoque l'entrée en guerre du Royaume-Uni (4 août). Le système des alliances transforme un conflit local en guerre européenne." },
+          { "question": "Pourquoi passe-t-on de la guerre de mouvement à la guerre de position à la fin de 1914 ?", "answer": "Le plan allemand de victoire rapide échoue sur la Marne (septembre 1914) ; les armées tentent ensuite de se déborder vers le nord (« course à la mer ») sans y parvenir. Épuisées et confrontées à la puissance de feu (artillerie, mitrailleuses), elles s'enterrent dans des tranchées sur environ 700 km, de la mer du Nord à la Suisse. La défense est plus forte que l'attaque : le front se fige jusqu'en 1918." },
+          { "question": "Montre que la guerre est aussi navale et aérienne.", "answer": "Navale : le blocus britannique prive l'Allemagne de ravitaillement ; l'Allemagne mène la guerre sous-marine (Lusitania, 1915 ; guerre sous-marine à outrance en 1917, qui provoque l'entrée en guerre des États-Unis) ; la bataille du Jutland a lieu en 1916. Aérienne : les avions servent à la reconnaissance, au combat (les as) et au bombardement, comme les dirigeables Zeppelin qui frappent les villes." },
+          { "question": "Quel rôle jouent les empires coloniaux dans la guerre ?", "answer": "Le Royaume-Uni et la France mobilisent des soldats de leurs empires : plus d'un million d'Indiens et des soldats des dominions pour l'Empire britannique ; des tirailleurs d'Afrique occidentale (environ 200 000 recrutés), d'Afrique du Nord, de Madagascar, d'Indochine pour la France. Les colonies fournissent aussi des travailleurs, des matières premières et des vivres. On combat dans les colonies allemandes et au Moyen-Orient (Dardanelles, révolte arabe). Cette contribution nourrit ensuite les revendications des colonisés." },
+          { "question": "Question problématisée : pourquoi peut-on parler d'un embrasement mondial entre 1914 et 1918 ?", "answer": "Introduction : rappeler Sarajevo et la guerre européenne d'août 1914. Partie 1, l'extension des belligérants : Empire ottoman, Japon, Italie, États-Unis, Amérique latine, Chine. Partie 2, l'extension des fronts et des formes de guerre : fronts européens, Dardanelles, Moyen-Orient, Afrique, guerre navale et aérienne. Partie 3, la mobilisation des empires : soldats et travailleurs coloniaux, dominions, effondrement de l'empire russe. Conclusion : une guerre mondiale par ses acteurs et ses espaces, qui fait environ 10 millions de morts parmi les soldats et entraîne la fin de plusieurs empires." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel événement déclenche la crise de juillet 1914 ?", "choix": ["L'invasion de la Belgique", "L'attentat de Sarajevo", "La révolution russe", "Le naufrage du Lusitania"], "reponse": 1, "explication": "L'archiduc François-Ferdinand est assassiné à Sarajevo le 28 juin 1914." },
+    { "question": "Quelle bataille arrête l'avance allemande vers Paris en septembre 1914 ?", "choix": ["La Marne", "Verdun", "La Somme", "Tannenberg"], "reponse": 0, "explication": "Du 6 au 12 septembre 1914, la contre-offensive de Joffre sur la Marne met fin au plan allemand." },
+    { "question": "Quel est l'objectif de l'offensive des Dardanelles (1915) ?", "choix": ["Libérer la Belgique", "Envahir l'Allemagne par le nord", "Forcer les détroits pour prendre Constantinople et ravitailler la Russie", "Protéger le canal de Suez"], "reponse": 2, "explication": "Lancée contre l'Empire ottoman, elle échoue et les troupes sont évacuées fin 1915 - début 1916." },
+    { "question": "Quelle nouveauté apparaît pendant la bataille de la Somme ?", "choix": ["Les gaz de combat", "Les sous-marins", "L'aviation", "Les chars d'assaut"], "reponse": 3, "explication": "Les Britanniques utilisent les premiers chars le 15 septembre 1916." },
+    { "question": "Quand les États-Unis entrent-ils en guerre ?", "choix": ["Août 1914", "Mai 1915", "Avril 1917", "Mars 1918"], "reponse": 2, "explication": "Le 6 avril 1917, notamment à cause de la guerre sous-marine à outrance." },
+    { "question": "Par quel traité la Russie sort-elle de la guerre ?", "choix": ["Le traité de Brest-Litovsk", "Le traité de Versailles", "Le traité de Londres", "Le traité de Sèvres"], "reponse": 0, "explication": "Signé le 3 mars 1918 par les bolcheviks, il fait perdre à la Russie d'immenses territoires." },
+    { "question": "Qui coordonne les armées alliées à partir de mars 1918 ?", "choix": ["Joffre", "Pétain", "Haig", "Foch"], "reponse": 3, "explication": "Face à l'offensive allemande du 21 mars, les Alliés confient à Foch la coordination de leurs armées." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La Première Guerre mondiale, le « suicide de l'Europe » et la fin des empires européens", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra21lyceeg1histtheme4premiere-gmfin-emp-euro-70665.pdf" },
+    { "titre": "Bataille de la Somme (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

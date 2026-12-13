@@ -1,0 +1,173 @@
+{
+  "format": 1,
+  "id": "francais-bac/oeuvre-choisie-et-entretien",
+  "titre": "L'œuvre choisie et l'entretien : la seconde partie de l'oral",
+  "theme": "L'oral",
+  "resume": "Préparer la présentation de l'œuvre que tu as choisie et l'entretien avec l'examinateur : choix de l'œuvre, structure de la présentation, questions possibles, conseils pour dialoguer. Exemple sur Le Dernier Jour d'un condamné de Victor Hugo.",
+  "dureeMin": 30,
+  "motsCles": ["œuvre choisie", "entretien", "seconde partie de l'oral", "lecture cursive", "présentation", "oral du bac de français", "Victor Hugo", "Le Dernier Jour d'un condamné"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La seconde partie dure **8 minutes** et vaut **8 points**.",
+          "Tu présentes **brièvement** l'œuvre que tu as choisie et **les raisons de ton choix** : ce n'est qu'un point de départ.",
+          "L'essentiel est l'**entretien** : l'examinateur rebondit sur ce que tu dis ; tu dois expliquer, nuancer et défendre ton point de vue grâce à ta connaissance de l'œuvre.",
+          "L'œuvre est choisie parmi celles **étudiées en classe** ou celles que ton professeur a proposées en **lectures cursives obligatoires** ; elle est indiquée dans ton récapitulatif.",
+          "L'examinateur **ne revient pas** sur la première partie de l'épreuve et évite les questions fermées."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Les critères d'évaluation",
+        "items": [
+          { "term": "Présenter l'œuvre et justifier son choix", "definition": "Une présentation étayée qui, au meilleur niveau, tisse des liens entre ta lecture et ton expérience du monde." },
+          { "term": "Proposer une interprétation personnelle", "definition": "Un trajet personnel dans l'œuvre, appuyé sur une connaissance précise du texte." },
+          { "term": "Dialoguer", "definition": "Entrer dans l'échange, écouter les questions, ajuster et enrichir tes réponses pour faire progresser le dialogue." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Choisir et préparer ton œuvre",
+        "steps": [
+          "Choisis une œuvre que tu as **vraiment lue en entier** et qui t'a fait réagir : plaisir, malaise, surprise, désaccord.",
+          "Vérifie qu'elle figure bien dans ton récapitulatif.",
+          "Relis-la dans les semaines qui précèdent l'épreuve.",
+          "Prépare ton exemplaire : quelques passages surlignés et des annotations limitées, non rédigées, sont tolérés."
+        ],
+        "example": ""
+      },
+      {
+        "type": "methode",
+        "title": "Construire la présentation",
+        "steps": [
+          "Présente l'œuvre en une ou deux phrases : auteur, titre, date, genre.",
+          "Résume l'essentiel en quelques phrases, sans raconter tout le détail.",
+          "Explique pourquoi tu l'as choisie : ce qui t'a touché, surpris ou fait réfléchir, avec un ou deux passages précis.",
+          "Relie l'œuvre à ton expérience du monde ou à d'autres œuvres (livres, films, tableaux, débats d'aujourd'hui).",
+          "Termine sur une question que l'œuvre t'a posée : elle lance naturellement l'échange."
+        ],
+        "example": ""
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple de présentation : Le Dernier Jour d'un condamné",
+        "statement": "Une élève a choisi le roman de Victor Hugo, que son professeur avait proposé en lecture cursive. Voici une présentation possible, de deux minutes environ.",
+        "solution": "J'ai choisi Le Dernier Jour d'un condamné, un court roman que Victor Hugo publie en 1829. Le narrateur est un homme condamné à mort qui écrit son journal en attendant son exécution. On ne connaît ni son nom ni son crime : cela empêche de le juger et fait de lui un condamné parmi d'autres.\n\nJ'ai choisi ce livre parce qu'il m'a mise mal à l'aise, et que ce malaise m'a fait réfléchir. Écrit à la première personne, il nous enferme dans la tête du personnage : on vit avec lui l'attente, la peur, l'espoir d'une grâce. Le passage qui m'a le plus marquée est la visite de sa petite fille, Marie, qui ne le reconnaît pas.\n\nCe roman est aussi un combat : Hugo s'y oppose à la peine de mort, combat qu'il mènera toute sa vie. En France, elle n'a été abolie qu'en 1981. Je me suis demandé si un roman pouvait être plus efficace qu'un discours pour faire changer les esprits."
+      },
+      {
+        "type": "liste",
+        "title": "Des questions que l'examinateur peut poser",
+        "items": [
+          "Pourquoi cette œuvre plutôt qu'une autre ?",
+          "Quel passage relirais-tu en premier ? Pourquoi ?",
+          "Quel personnage t'a le plus intéressé ? Comment évolue-t-il ?",
+          "Le titre te paraît-il bien choisi ?",
+          "Ton regard a-t-il changé entre le début et la fin de ta lecture ?",
+          "Quel lien fais-tu entre cette œuvre et l'objet d'étude ou le parcours ?",
+          "Cette œuvre te semble-t-elle encore actuelle ?",
+          "Que dirais-tu à quelqu'un pour lui donner envie de la lire ?"
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réussir l'entretien",
+        "steps": [
+          "Écoute toute la question ; prends deux secondes avant de répondre.",
+          "Réponds d'abord directement, puis justifie avec un passage précis de l'œuvre.",
+          "Nuance : « oui, mais… », « en partie… », « au début j'ai pensé que…, puis… ».",
+          "Si tu ne comprends pas une question, demande poliment qu'elle soit reformulée.",
+          "Accueille une objection : discute-la au lieu de te braquer, c'est ce qui fait avancer l'échange.",
+          "Développe tes réponses : évite les « oui » et les « non » secs."
+        ],
+        "example": ""
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Réciter une présentation apprise par cœur sans regarder l'examinateur.",
+          "Choisir une œuvre que tu n'as pas lue en entier : l'entretien le révèle vite.",
+          "Faire un long résumé : l'entretien est l'essentiel de cette partie.",
+          "Écrire des phrases dans les marges de ton exemplaire : seules des annotations limitées et non rédigées sont tolérées.",
+          "Répondre « je ne sais pas » sans chercher : propose une piste, même hésitante."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Repère 3 ou 4 passages clés que tu peux retrouver vite dans ton exemplaire.",
+          "Prépare une phrase qui dit ce que l'œuvre t'a appris ou fait comprendre.",
+          "Entraîne-toi avec quelqu'un qui te pose des questions inattendues."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Transforme cette justification vague en justification étayée : « J'ai choisi ce livre parce qu'il est bien. »",
+            "answer": "Par exemple : « J'ai choisi ce roman parce qu'il m'a fait changer d'avis. Au début, je trouvais le narrateur antipathique ; puis le passage où il pense à sa fille m'a fait comprendre qu'Hugo voulait montrer l'être humain derrière le condamné. »"
+          },
+          {
+            "question": "L'examinateur te dit : « Le narrateur ne révèle jamais son crime. N'est-ce pas un défaut du livre ? » Que peux-tu répondre ?",
+            "answer": "On peut nuancer : c'est frustrant pour le lecteur, mais c'est un choix. Sans nom ni crime, le condamné devient un homme quelconque, et la réflexion porte sur la peine de mort elle-même, non sur un cas particulier : le lecteur ne peut pas se rassurer en pensant que ce condamné l'a « bien mérité »."
+          },
+          {
+            "question": "Quelles sont les deux étapes de la seconde partie de l'oral ?",
+            "answer": "D'abord une brève présentation de l'œuvre choisie et des raisons de ce choix ; ensuite un entretien avec l'examinateur, qui constitue l'essentiel de cette partie."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien de points vaut la seconde partie de l'oral ?",
+      "choix": ["2", "8", "12", "20"],
+      "reponse": 1,
+      "explication": "La présentation de l'œuvre choisie et l'entretien sont notés sur 8 points."
+    },
+    {
+      "question": "Parmi quelles œuvres l'œuvre présentée est-elle choisie ?",
+      "choix": ["N'importe quel livre", "Les œuvres étudiées en classe ou proposées en lectures cursives obligatoires", "Uniquement les romans", "Une œuvre imposée par l'examinateur"],
+      "reponse": 1,
+      "explication": "Elle est choisie parmi les œuvres étudiées en classe ou proposées par l'enseignant au titre des lectures cursives obligatoires."
+    },
+    {
+      "question": "Quelle est la partie la plus importante de cette seconde partie ?",
+      "choix": ["Le résumé de l'œuvre", "La biographie de l'auteur", "L'entretien avec l'examinateur", "La lecture d'un extrait"],
+      "reponse": 2,
+      "explication": "La présentation n'est qu'un point de départ ; les échanges qui suivent constituent l'essentiel de l'épreuve."
+    },
+    {
+      "question": "Que peut contenir ton exemplaire de l'œuvre choisie ?",
+      "choix": ["Des passages surlignés et des annotations limitées non rédigées", "Une présentation entièrement rédigée", "Aucune marque", "Un résumé collé à la fin"],
+      "reponse": 0,
+      "explication": "Des passages surlignés ou des annotations limitées et non rédigées sont tolérés."
+    },
+    {
+      "question": "Quelle attitude adopter face à une objection de l'examinateur ?",
+      "choix": ["Se taire", "Changer d'avis aussitôt", "Répéter sa présentation", "Discuter l'objection en s'appuyant sur l'œuvre"],
+      "reponse": 3,
+      "explication": "L'examinateur évalue la capacité à dialoguer, nuancer et défendre son point de vue à partir de la connaissance de l'œuvre."
+    },
+    {
+      "question": "En quelle année la peine de mort a-t-elle été abolie en France ?",
+      "choix": ["1848", "1905", "1981", "1829"],
+      "reponse": 2,
+      "explication": "La peine de mort a été abolie en France en 1981 ; Hugo avait publié Le Dernier Jour d'un condamné en 1829."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "BO spécial n° 4 du 17 septembre 2026 (PDF complet avec la grille d'évaluation de l'entretien)", "url": "https://www.education.gouv.fr/sites/default/files/document/20260917boenjsspe4pdf-520753.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

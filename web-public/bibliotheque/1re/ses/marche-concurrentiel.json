@@ -1,0 +1,264 @@
+{
+  "format": 1,
+  "id": "ses/marche-concurrentiel",
+  "titre": "Comment un marché concurrentiel fonctionne-t-il ?",
+  "theme": "Science économique",
+  "resume": "Le marché comme institution, les degrés de concurrence, l'offre et la demande, l'équilibre, les déplacements de courbes (taxe forfaitaire), la règle coût marginal = prix et les surplus, avec exemples chiffrés.",
+  "dureeMin": 55,
+  "motsCles": ["marché concurrentiel", "offre et demande", "équilibre", "preneur de prix", "coût marginal", "maximisation du profit", "taxe forfaitaire", "surplus du consommateur", "surplus du producteur", "gains à l'échange", "concurrence parfaite"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Le **marché** est une **institution** : un lieu, réel ou virtuel, où se rencontrent offreurs et demandeurs, qui ne fonctionne que grâce à des règles (droits de propriété, contrats, monnaie, lois sur la concurrence).",
+          "Les marchés se distinguent par leur **degré de concurrence**, de la **concurrence parfaite** (beaucoup d'offreurs, aucun ne pèse sur le prix) au **monopole** (un seul offreur).",
+          "La **demande** diminue quand le prix augmente (courbe décroissante) ; l'**offre** augmente quand le prix augmente (courbe croissante). Leur rencontre fixe le **prix et la quantité d'équilibre**.",
+          "Sur un marché concurrentiel, les agents sont **preneurs de prix** : aucun ne peut fixer le prix seul.",
+          "Un changement de prix fait bouger **sur** la courbe ; un changement d'un autre déterminant (revenu, coûts, goûts, **taxe forfaitaire**…) **déplace** la courbe.",
+          "Le producteur maximise son profit en produisant la quantité pour laquelle le **coût marginal est égal au prix** : la courbe d'offre se déduit de la courbe de coût marginal croissant.",
+          "Les **surplus** du consommateur et du producteur mesurent les **gains à l'échange** ; leur somme est **maximale à l'équilibre** concurrentiel."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment, sur un marché où personne ne fixe seul le prix, la confrontation de l'offre et de la demande permet-elle d'aboutir à un prix d'équilibre qui maximise les gains de l'échange ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Marché", "definition": "Lieu, physique ou virtuel, de rencontre entre l'offre et la demande d'un bien, d'un service ou d'un actif, où se forme un prix." },
+          { "term": "Institution", "definition": "Ensemble de règles, formelles (lois, contrats) ou informelles (habitudes, confiance), qui encadrent les comportements. Le marché en est une : sans droits de propriété ni respect des contrats, pas d'échange." },
+          { "term": "Concurrence parfaite", "definition": "Situation idéale (un modèle) où de très nombreux offreurs et demandeurs échangent un produit identique, avec une information complète et une libre entrée sur le marché : personne ne peut influencer le prix." },
+          { "term": "Preneur de prix", "definition": "Agent trop petit par rapport au marché pour influencer le prix : il le considère comme une donnée et ne choisit que la quantité qu'il achète ou vend." },
+          { "term": "Demande", "definition": "Quantité d'un bien que les acheteurs sont prêts à acheter à chaque prix. Elle diminue en général quand le prix augmente." },
+          { "term": "Offre", "definition": "Quantité d'un bien que les vendeurs sont prêts à vendre à chaque prix. Elle augmente en général quand le prix augmente." },
+          { "term": "Équilibre", "definition": "Situation où la quantité offerte est égale à la quantité demandée ; le prix correspondant est le prix d'équilibre." },
+          { "term": "Coût marginal (Cm)", "definition": "Coût supplémentaire entraîné par la production d'une unité de plus." },
+          { "term": "Taxe forfaitaire", "definition": "Taxe d'un montant fixe par unité vendue (par exemple 3 € par unité), quel que soit le prix du produit." },
+          { "term": "Surplus du consommateur", "definition": "Différence entre le prix maximal qu'un acheteur était prêt à payer et le prix qu'il paie réellement ; c'est son gain à l'échange." },
+          { "term": "Surplus du producteur", "definition": "Différence entre le prix reçu par le vendeur et le prix minimal auquel il aurait accepté de vendre (son coût marginal)." },
+          { "term": "Gains à l'échange", "definition": "Somme des surplus du consommateur et du producteur : l'échange profite aux deux parties." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le marché, une institution plus ou moins concurrentielle",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Pas de marché sans règles",
+        "text": "Le marché n'est pas un phénomène « naturel ». Pour qu'un échange ait lieu, il faut que le vendeur soit bien **propriétaire** de ce qu'il vend (droits de propriété), que les **contrats** soient respectés, qu'il existe une **monnaie** acceptée par tous et un minimum de **confiance** entre les parties. Ces règles sont garanties par l'**État** (lois, tribunaux, police) mais aussi par des conventions privées (notes des vendeurs sur une plateforme, labels, garanties).\n\nC'est aussi l'État qui décide de ce qui peut être échangé ou non : la vente d'organes humains ou de drogues est interdite en France. Les marchés sont donc des **constructions sociales** encadrées par des institutions.\n\nIl existe des marchés très variés : marchés de biens (fruits, voitures), de services (coiffure), du travail, des capitaux (Bourse), des changes (devises)."
+      },
+      {
+        "type": "tableau",
+        "title": "Les marchés selon leur degré de concurrence",
+        "columns": ["Structure", "Nombre d'offreurs", "Pouvoir sur le prix", "Exemple"],
+        "rows": [
+          ["Concurrence parfaite (modèle)", "Très nombreux, produit identique", "Aucun : chacun est preneur de prix", "Approché par certains marchés de matières premières agricoles"],
+          ["Oligopole", "Quelques-uns", "Important, chaque firme surveille les autres", "Opérateurs de téléphonie mobile, constructeurs d'avions de ligne"],
+          ["Monopole", "Un seul", "Très fort : il est faiseur de prix", "Réseau ferré, brevet sur un médicament"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Offre, demande et équilibre",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Lire les courbes d'offre et de demande",
+        "text": "On représente le **prix en ordonnée** et la **quantité en abscisse**.\n\nLa **courbe de demande est décroissante** : quand le prix baisse, les consommateurs achètent davantage (le bien devient plus accessible et plus intéressant que les autres). Plus la pente est forte, moins la quantité demandée réagit au prix (bien difficile à remplacer, comme l'essence pour un automobiliste).\n\nLa **courbe d'offre est croissante** : quand le prix monte, produire devient plus rentable, les entreprises produisent plus et de nouveaux vendeurs arrivent.\n\nLes deux courbes se coupent au point d'**équilibre** (prix P*, quantité Q*). Si le prix est au-dessus de P*, l'offre dépasse la demande (**excès d'offre**, des invendus) et le prix tend à baisser. S'il est en dessous, la demande dépasse l'offre (**excès de demande**, pénurie) et le prix tend à monter. Le prix joue donc un rôle de **signal** qui coordonne les décisions de millions d'agents."
+      },
+      {
+        "type": "tableau",
+        "title": "Déplacement sur la courbe ou déplacement de la courbe ?",
+        "columns": ["Ce qui change", "Effet graphique", "Exemple"],
+        "rows": [
+          ["Le prix du bien lui-même", "On se déplace **sur** la courbe (la courbe ne bouge pas)", "Le prix des fraises baisse : la quantité demandée augmente"],
+          ["Revenu, goûts, prix des autres biens, nombre d'acheteurs", "La courbe de **demande se déplace** (à droite si la demande augmente)", "Une mode fait grimper la demande de baskets à tout prix"],
+          ["Coûts de production, technique, météo, nombre de vendeurs", "La courbe d'**offre se déplace** (à gauche si l'offre diminue)", "Une gelée détruit une partie des récoltes"],
+          ["Taxe forfaitaire payée par les vendeurs", "La courbe d'offre monte du montant de la taxe (déplacement vers le haut, donc à gauche)", "Taxe de 3 € par unité vendue"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Mécanisme : ce qui se passe quand la demande augmente",
+        "steps": [
+          "Un événement (hausse des revenus, nouvelle mode) augmente la demande : la courbe de demande se déplace vers la droite.",
+          "À l'ancien prix, la quantité demandée dépasse la quantité offerte : il y a un excès de demande.",
+          "Les acheteurs sont prêts à payer plus : le prix monte.",
+          "La hausse du prix incite les producteurs à offrir davantage (déplacement sur la courbe d'offre).",
+          "Un nouvel équilibre est atteint, avec un prix et une quantité plus élevés."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Trouver l'équilibre à partir des fonctions d'offre et de demande",
+        "steps": [
+          "J'écris l'égalité quantité demandée = quantité offerte.",
+          "Je résous l'équation pour trouver le prix d'équilibre P*.",
+          "Je remplace P* dans l'une des deux fonctions pour obtenir la quantité d'équilibre Q*, et je vérifie avec l'autre.",
+          "Je rédige une phrase avec les unités : « à l'équilibre, X unités s'échangent au prix de Y € »."
+        ],
+        "example": "Sur le marché d'un jus de fruit, la demande est Qd = 120 − 4P et l'offre Qo = 2P (P en euros, Q en milliers de bouteilles).\n120 − 4P = 2P, donc 6P = 120 et P* = 20 €.\nQd = 120 − 4 × 20 = 40 et Qo = 2 × 20 = 40 : les deux sont égales.\nÀ l'équilibre, 40 000 bouteilles s'échangent au prix de 20 €."
+      },
+      {
+        "type": "partie",
+        "title": "Du coût marginal à la courbe d'offre",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "formules",
+        "title": "Les formules du producteur",
+        "items": [
+          { "formula": "RT = P × Q", "legend": "Recette totale (chiffre d'affaires) = prix × quantité vendue, en euros." },
+          { "formula": "Profit = RT − CT", "legend": "CT = coût total (coûts fixes + coûts variables)." },
+          { "formula": "Cm = ΔCT / ΔQ", "legend": "Coût marginal : variation du coût total quand on produit une unité de plus." }
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Le producteur preneur de prix produit jusqu'à ce que Cm = P",
+        "text": "Sur un marché concurrentiel, chaque unité supplémentaire rapporte le prix P. Tant que le coût marginal est inférieur au prix, produire une unité de plus augmente le profit. Quand le coût marginal est croissant, le producteur s'arrête à la quantité où le **coût marginal est égal au prix**. Si le prix augmente, il produit davantage : la courbe d'offre se lit sur la **courbe de coût marginal croissant**.",
+        "example": "Si le coût marginal de la 5e unité est 12 € et celui de la 6e est 14 €, un producteur qui vend au prix de 13 € produit 5 unités."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple chiffré : combien produire ?",
+        "statement": "Une petite entreprise a les coûts totaux suivants (coûts fixes : 10 €) : 0 unité : 10 € ; 1 : 14 € ; 2 : 20 € ; 3 : 28 € ; 4 : 38 € ; 5 : 50 € ; 6 : 64 €. Le prix du marché est de 13 €. Quelle quantité maximise son profit ? Et si le prix tombe à 11 € ?",
+        "solution": "**Coûts marginaux** : 4 € (1re unité), 6 €, 8 €, 10 €, 12 €, 14 € (6e unité). Le coût marginal est croissant.\n\n**Au prix de 13 €** : la 5e unité coûte 12 € et rapporte 13 €, on la produit ; la 6e coûte 14 €, plus que le prix, on ne la produit pas. L'entreprise produit **5 unités**. Profit = 13 × 5 − 50 = **15 €** (contre 14 € avec 4 ou 6 unités).\n\n**Au prix de 11 €** : la 5e unité (12 €) coûte plus qu'elle ne rapporte. L'entreprise produit **4 unités**. Profit = 11 × 4 − 38 = **6 €**.\n\n**Conclusion** : quand le prix baisse, la quantité offerte baisse. On retrouve une courbe d'offre croissante, construite à partir du coût marginal."
+      },
+      {
+        "type": "partie",
+        "title": "Taxe forfaitaire, surplus et gains à l'échange",
+        "subtitle": "Partie IV"
+      },
+      {
+        "type": "texte",
+        "title": "Les surplus : mesurer les gains de l'échange",
+        "text": "Beaucoup d'acheteurs auraient accepté de payer plus que le prix d'équilibre : la différence est leur **surplus**. Sur le graphique, le **surplus du consommateur** est l'aire comprise entre la courbe de demande et la droite horizontale du prix, de 0 à Q*. De même, beaucoup de vendeurs auraient accepté de vendre moins cher : le **surplus du producteur** est l'aire entre la droite du prix et la courbe d'offre.\n\nLa somme des deux surplus mesure les **gains à l'échange** pour la société. Elle est **maximale à l'équilibre concurrentiel** : toutes les unités dont la valeur pour l'acheteur dépasse le coût pour le vendeur sont échangées. Si l'on échange moins (à cause d'un prix fixé trop haut ou d'une taxe), une partie des gains disparaît : c'est une **perte sèche**."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple chiffré : les effets d'une taxe forfaitaire",
+        "statement": "Reprenons le marché du jus de fruit : Qd = 120 − 4P et Qo = 2P (équilibre : P = 20 €, Q = 40 milliers). L'État instaure une taxe forfaitaire de 3 € par bouteille, versée par les vendeurs. Calculer le nouvel équilibre, la recette fiscale et l'évolution des surplus.",
+        "solution": "**Avant la taxe** : la demande s'annule pour P = 30 € (120 − 4 × 30 = 0). Surplus du consommateur = (30 − 20) × 40 / 2 = **200** ; surplus du producteur = 20 × 40 / 2 = **400** ; total = **600** (en milliers d'euros).\n\n**Avec la taxe** : le vendeur ne garde que P − 3, donc l'offre devient Qo = 2(P − 3) = 2P − 6. La courbe d'offre se déplace vers le haut de 3 €.\nÉquilibre : 120 − 4P = 2P − 6, donc 6P = 126 et **P = 21 €** payés par l'acheteur. Le vendeur garde 21 − 3 = **18 €**. Quantité : 120 − 4 × 21 = **36** milliers.\n\n**Qui paie la taxe ?** Le prix payé par l'acheteur augmente de 1 € et le prix reçu par le vendeur baisse de 2 € : la charge est partagée.\n\n**Recette fiscale** = 3 × 36 = **108**. Surplus du consommateur = (30 − 21) × 36 / 2 = **162** ; surplus du producteur = 18 × 36 / 2 = **324**.\nTotal surplus + taxe = 162 + 324 + 108 = 594 : il manque **6** par rapport à 600. C'est la **perte sèche** due aux 4 000 bouteilles qui ne sont plus échangées."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **demande** (toute la courbe) et **quantité demandée** (un point de la courbe) : une baisse du prix augmente la quantité demandée, pas la demande.",
+          "Dire qu'une hausse de prix déplace la courbe de demande : le prix du bien lui-même fait bouger **sur** la courbe.",
+          "Croire que la taxe forfaitaire est entièrement payée par celui qui la verse : son poids se partage entre acheteurs et vendeurs selon la pente des courbes.",
+          "Confondre **surplus du producteur** et **profit** : le surplus ne tient pas compte des coûts fixes.",
+          "Présenter la concurrence parfaite comme la réalité : c'est un **modèle** qui sert de référence, rarement observé tel quel."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Pour tout choc, fais un mini-graphique : quelle courbe bouge ? dans quel sens ? que deviennent P et Q ?",
+          "Repère : « D comme Décroissante, O comme Offre qui mOnte ».",
+          "Dans un exercice chiffré, vérifie toujours ton équilibre dans les deux fonctions (Qd = Qo)."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Le marché concurrentiel",
+        "branches": [
+          { "title": "Institution", "items": ["Droits de propriété", "Contrats, monnaie, confiance", "Règles fixées par l'État"] },
+          { "title": "Courbes", "items": ["Demande décroissante", "Offre croissante", "Équilibre : Qd = Qo"] },
+          { "title": "Déplacements", "items": ["Sur la courbe : le prix", "De la courbe : revenu, coûts, goûts", "Taxe forfaitaire : offre vers le haut"] },
+          { "title": "Producteur", "items": ["Preneur de prix", "Profit = RT − CT", "Cm = P"] },
+          { "title": "Surplus", "items": ["Consommateur et producteur", "Gains à l'échange", "Maximum à l'équilibre"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Montrez que le marché est une institution.",
+            "answer": "Un marché ne fonctionne que grâce à des règles : il faut définir qui possède quoi (droits de propriété), garantir le respect des contrats et disposer d'une monnaie acceptée par tous. Ces règles sont établies et protégées par l'État (lois, tribunaux) ou par des dispositifs privés (notation des vendeurs sur une plateforme). L'État décide aussi de ce qui ne peut pas être vendu, comme les organes humains. Le marché est donc une construction sociale encadrée par des règles : c'est une institution."
+          },
+          {
+            "question": "Une forte gelée détruit une partie de la récolte de pommes. Expliquez l'effet sur le marché des pommes.",
+            "answer": "La gelée réduit la quantité de pommes que les producteurs peuvent vendre, quel que soit le prix : la courbe d'offre se déplace vers la gauche. Au prix initial, la demande dépasse alors l'offre (excès de demande). Le prix monte, ce qui réduit la quantité demandée (déplacement sur la courbe de demande). Au nouvel équilibre, le prix est plus élevé et la quantité échangée plus faible."
+          },
+          {
+            "question": "La demande d'un bien est Qd = 200 − 5P et l'offre Qo = 5P − 20. Calculez le prix et la quantité d'équilibre.",
+            "answer": "200 − 5P = 5P − 20, donc 10P = 220 et P* = 22 €. Qd = 200 − 5 × 22 = 90 et Qo = 5 × 22 − 20 = 90. À l'équilibre, 90 unités s'échangent au prix de 22 €."
+          },
+          {
+            "question": "Pourquoi un producteur preneur de prix ne produit-il pas une unité dont le coût marginal dépasse le prix ?",
+            "answer": "Sur un marché concurrentiel, chaque unité vendue rapporte le prix du marché. Si le coût marginal d'une unité dépasse ce prix, la produire coûte plus que ce qu'elle rapporte : le profit diminuerait. Le producteur s'arrête donc à la quantité où le coût marginal égale le prix (quand le coût marginal est croissant)."
+          },
+          {
+            "question": "Montrez qu'une taxe forfaitaire réduit les gains à l'échange.",
+            "answer": "La taxe forfaitaire déplace la courbe d'offre vers le haut du montant de la taxe. Le prix payé par les acheteurs augmente, le prix gardé par les vendeurs baisse et la quantité échangée diminue. Les surplus du consommateur et du producteur diminuent ; une partie de cette baisse devient une recette fiscale pour l'État, mais une autre partie disparaît : ce sont les échanges qui auraient profité aux deux parties et qui n'ont plus lieu (perte sèche). Exemple : avec une taxe de 3 € sur le marché du jus de fruit étudié dans la fiche, la somme des surplus et de la taxe passe de 600 à 594."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Sur un marché concurrentiel, un agent « preneur de prix » :",
+      "choix": ["fixe le prix qui l'arrange", "considère le prix comme une donnée et choisit seulement sa quantité", "s'entend avec ses concurrents", "est forcément un consommateur"],
+      "reponse": 1,
+      "explication": "Trop petit pour influencer le marché, il accepte le prix et ne décide que de la quantité achetée ou vendue."
+    },
+    {
+      "question": "Le prix des places de cinéma augmente. Comment représenter la réaction des spectateurs sur le graphique ?",
+      "choix": ["La courbe de demande se déplace vers la gauche", "La courbe d'offre se déplace vers la droite", "On se déplace sur la courbe de demande : la quantité demandée baisse", "Rien ne change"],
+      "reponse": 2,
+      "explication": "Une variation du prix du bien lui-même fait bouger sur la courbe, pas la courbe."
+    },
+    {
+      "question": "Une hausse du prix de la farine (matière première) a quel effet sur le marché du pain ?",
+      "choix": ["L'offre de pain se déplace vers la gauche : prix en hausse, quantité en baisse", "La demande de pain se déplace vers la droite", "Le prix du pain baisse", "La quantité échangée augmente"],
+      "reponse": 0,
+      "explication": "La hausse des coûts de production réduit l'offre à chaque prix : la courbe d'offre se déplace vers la gauche."
+    },
+    {
+      "question": "Un producteur vend au prix de 15 €. Le coût marginal de la 7e unité est 14 €, celui de la 8e est 16 €. Combien produit-il ?",
+      "choix": ["6 unités", "8 unités", "15 unités", "7 unités"],
+      "reponse": 3,
+      "explication": "La 7e unité coûte 14 € et rapporte 15 € (profit en hausse) ; la 8e coûte 16 €, plus que le prix : il s'arrête à 7."
+    },
+    {
+      "question": "Le surplus du consommateur est :",
+      "choix": ["le profit des entreprises", "la différence entre le prix maximal qu'il acceptait de payer et le prix payé", "l'épargne des ménages", "la quantité achetée en trop"],
+      "reponse": 1,
+      "explication": "C'est le gain que l'acheteur retire de l'échange."
+    },
+    {
+      "question": "Une taxe forfaitaire de 2 € par unité, versée par les vendeurs :",
+      "choix": ["déplace la courbe de demande vers la droite", "fait toujours monter le prix payé de 2 € exactement", "déplace la courbe d'offre vers le haut de 2 € et réduit la quantité échangée", "augmente la somme des surplus"],
+      "reponse": 2,
+      "explication": "Le prix payé augmente en général de moins de 2 € : la charge est partagée entre acheteurs et vendeurs, et la quantité échangée baisse."
+    },
+    {
+      "question": "À quel moment la somme des surplus est-elle maximale ?",
+      "choix": ["À l'équilibre concurrentiel", "Quand le prix est le plus haut possible", "Quand l'État fixe un prix plancher", "Quand il y a une pénurie"],
+      "reponse": 0,
+      "explication": "À l'équilibre, tous les échanges qui profitent aux deux parties ont lieu : les gains à l'échange sont maximaux."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Campus de l'innovation pour les lycées (Collège de France) : Comment un marché concurrentiel fonctionne-t-il ?", "url": "https://campus-innovation-lycees.fr/comment-un-marche-concurrentiel-fonctionne-t-il/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

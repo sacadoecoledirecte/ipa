@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "id": "espagnol/periphrases-verbales-et-devenir",
+  "titre": "Les périphrases verbales et la traduction de « devenir »",
+  "theme": "Grammaire",
+  "resume": "Le gérondif et les périphrases qui disent où en est l'action (estar, seguir, llevar, ir + gérondif ; volver a, acabar de, soler, dejar de + infinitif), al + infinitif, et les six façons de traduire « devenir » (hacerse, volverse, ponerse, convertirse en…). Exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["périphrases verbales", "gérondif", "estar + gérondif", "seguir + gérondif", "llevar + gérondif", "volver a", "soler", "acabar de", "devenir", "al + infinitif"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le **gérondif** se forme avec **-ando** (verbes en -ar) et **-iendo** (verbes en -er, -ir) : hablando, comiendo, viviendo.",
+        "L'action **en cours** : **estar + gérondif** ; la **continuité** : **seguir + gérondif** ; la **durée** : **llevar + durée + gérondif** ; la **progression** : **ir + gérondif**.",
+        "La **répétition** : **volver a + infinitif** (Volvió a llamar = il a rappelé) ; le **passé récent** : **acabar de + infinitif** ; l'**habitude** : **soler + infinitif**.",
+        "**Al + infinitif** = au moment où, en (simultanéité) : **Al llegar**, vi a mi madre.",
+        "« Devenir » n'a pas de traduction unique : **hacerse, volverse, ponerse, convertirse en, llegar a ser, quedarse**."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Former le gérondif", "text": "Verbes en -ar → **-ando** (cantar → cantando) ; en -er et -ir → **-iendo** (beber → bebiendo, salir → saliendo).\nRadical terminé par une voyelle : **-yendo** : leer → **leyendo**, oír → **oyendo**, caer → **cayendo**, construir → **construyendo**, traer → **trayendo**, ir → **yendo**.\nVerbes à affaiblissement et à alternance : decir → **diciendo**, pedir → **pidiendo**, seguir → **siguiendo**, sentir → **sintiendo**, venir → **viniendo**, dormir → **durmiendo**, morir → **muriendo**, poder → **pudiendo**.", "example": "Estamos leyendo un poema de Neruda. Los niños siguen durmiendo." },
+      { "type": "tableau", "title": "Les périphrases à connaître", "columns": ["Périphrase", "Sens", "Exemple"], "rows": [
+        ["estar + gérondif", "être en train de", "**Estoy estudiando** para el examen."],
+        ["seguir + gérondif", "continuer à, être toujours en train de", "Muchos andinos **siguen hablando** quechua."],
+        ["llevar + durée + gérondif", "faire quelque chose depuis…", "**Llevo dos años aprendiendo** español."],
+        ["ir + gérondif", "progression (peu à peu)", "El glaciar **va desapareciendo**."],
+        ["volver a + infinitif", "refaire, re-", "**Volvió a leer** la carta (il relut la lettre)."],
+        ["acabar de + infinitif", "venir de", "**Acabo de llegar**."],
+        ["soler + infinitif", "avoir l'habitude de", "**Suelo levantarme** a las siete."],
+        ["dejar de + infinitif", "arrêter de, cesser de", "**Ha dejado de fumar**."],
+        ["empezar a / ponerse a + infinitif", "commencer à / se mettre à", "De repente **se puso a llorar**."],
+        ["estar a punto de + infinitif", "être sur le point de", "El tren **está a punto de salir**."],
+        ["ir a + infinitif", "futur proche", "**Voy a llamarte** esta noche."],
+        ["llegar a + infinitif", "finir par, aller jusqu'à", "**Llegó a ser** presidente."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Al + infinitif", "text": "**Al + infinitif** exprime une action **simultanée** à celle du verbe principal (au moment où, quand, en…). Le sujet est souvent le même que celui du verbe principal.", "example": "Al salir del museo, nos encontramos con Pablo (en sortant / quand nous sommes sortis du musée). Al ver la foto, se emocionó." },
+      { "type": "tableau", "title": "Traduire « devenir »", "columns": ["Verbe", "Quand l'employer", "Exemple"], "rows": [
+        ["hacerse", "changement voulu, par effort ou choix (profession, idée, richesse)", "**Se hizo** médico. **Se hizo** rico."],
+        ["volverse", "changement profond, souvent involontaire, de caractère", "**Se volvió** loco. **Se ha vuelto** muy egoísta."],
+        ["ponerse + adjectif", "changement passager (émotion, aspect, santé)", "**Se puso** rojo. **Me pongo** nervioso antes de un examen."],
+        ["convertirse en + nom", "transformation complète", "La ciudad **se convirtió en** un símbolo."],
+        ["llegar a ser", "aboutissement d'un long parcours", "**Llegó a ser** una gran científica."],
+        ["quedarse + adjectif", "état durable qui résulte d'un événement (souvent négatif)", "**Se quedó** ciego. **Se quedó** sin trabajo."]
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "**Seguir + gérondif** sans préposition : **sigue lloviendo** (et non sigue a llover).",
+        "**Volver a + infinitif** = refaire ; **volver** seul = revenir : Volvió a casa (il est rentré) / Volvió a salir (il est ressorti).",
+        "**Acabar de** = venir de ; **acabar por** = finir par.",
+        "**Soler** ne s'emploie qu'au présent et à l'imparfait : **suelo, solía**.",
+        "En espagnol, le gérondif ne sert pas d'adjectif : « une boîte contenant des livres » se dit **una caja que contiene libros**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Donnez le gérondif de : leer, pedir, dormir, ir, decir, construir.", "answer": "**leyendo, pidiendo, durmiendo, yendo, diciendo, construyendo.**" },
+        { "question": "Reformulez avec une périphrase : « Estudio español desde hace cinco años. » / « Ella leyó otra vez el poema. »", "answer": "**Llevo cinco años estudiando español.** / **Volvió a leer el poema.**" },
+        { "question": "Traduisez : « Il vient de partir et il pleut toujours. »", "answer": "**Acaba de irse y sigue lloviendo.**" },
+        { "question": "Choisissez la traduction de « devenir » : « Elle est devenue avocate. » / « Il est devenu tout pâle. » / « Madrid est devenue la capitale en 1561. »", "answer": "**Se hizo abogada** (choix, effort) / **Se puso muy pálido** (changement passager) / **Madrid se convirtió en la capital en 1561** (transformation)." },
+        { "question": "Traduisez avec al + infinitif : « En arrivant à Lima, nous avons cherché un hôtel. »", "answer": "**Al llegar a Lima, buscamos un hotel.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le gérondif de « leer » ?", "choix": ["leendo", "leiendo", "leyendo", "lendo"], "reponse": 2, "explication": "Le i entre deux voyelles devient y : leyendo." },
+    { "question": "Comment dit-on « je suis en train de manger » ?", "choix": ["Estoy comiendo.", "Soy comiendo.", "Sigo comer.", "Voy comer."], "reponse": 0, "explication": "Action en cours : estar + gérondif." },
+    { "question": "Que signifie « Volvió a llamar » ?", "choix": ["Il est rentré appeler", "Il a rappelé", "Il vient d'appeler", "Il a fini par appeler"], "reponse": 1, "explication": "Volver a + infinitif exprime la répétition." },
+    { "question": "Complétez : « … tres horas esperando el autobús. »", "choix": ["Hace", "Estoy", "Llevo", "Sigo"], "reponse": 2, "explication": "Llevar + durée + gérondif : je fais cela depuis trois heures." },
+    { "question": "Comment traduire « Il est devenu fou » ?", "choix": ["Se hizo loco.", "Se puso loco.", "Llegó a ser loco.", "Se volvió loco."], "reponse": 3, "explication": "Changement profond et involontaire : volverse." },
+    { "question": "Que signifie « Al salir de clase, vi a Marta » ?", "choix": ["En sortant de classe, j'ai vu Marta", "Avant de sortir de classe, j'ai vu Marta", "Pour sortir de classe, j'ai vu Marta", "Après être sorti, j'ai vu Marta le lendemain"], "reponse": 0, "explication": "Al + infinitif exprime la simultanéité." },
+    { "question": "Complétez : « Los precios van … cada año. »", "choix": ["subir", "subido", "a subir", "subiendo"], "reponse": 3, "explication": "Ir + gérondif exprime une progression : van subiendo." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

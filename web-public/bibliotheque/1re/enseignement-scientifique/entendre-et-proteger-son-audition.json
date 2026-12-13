@@ -1,0 +1,216 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/entendre-et-proteger-son-audition",
+  "titre": "Entendre et protéger son audition",
+  "theme": "Thème 4 : Son, musique et audition",
+  "resume": "Domaine audible, rôle de l'oreille externe, moyenne et interne, cellules ciliées et message nerveux, traitement du son par le cerveau, dangers du bruit selon le niveau et la durée, pathologies et protection.",
+  "dureeMin": 40,
+  "motsCles": ["audition", "oreille", "tympan", "osselets", "cochlée", "cellules ciliées", "message nerveux", "cortex auditif", "surdité", "protection auditive"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'être humain ne perçoit que les sons supérieurs à une **intensité seuil** et de fréquence comprise entre environ **20 Hz et 20 000 Hz**. Cette perception varie selon l'âge et l'état de l'audition.",
+          "L'**oreille externe** canalise les sons vers le **tympan**, membrane qui vibre ; l'**oreille moyenne** (chaîne des osselets) transmet ces vibrations à l'**oreille interne**.",
+          "Dans l'oreille interne (la **cochlée**), des **cellules ciliées** traduisent les vibrations en **message nerveux**, qui se propage vers des **aires cérébrales spécialisées** ; certaines permettent, après apprentissage, d'interpréter la parole, la voix, la musique.",
+          "Au-delà de **80 dB**, un son peut devenir nocif selon son intensité et sa **durée d'écoute**. Les cellules ciliées, en quantité limitée et fragiles, peuvent être détruites de façon **irréversible** : acouphènes, perte auditive, voire surdité.",
+          "Des mesures d'atténuation du bruit et des **protections individuelles** existent ; les appareils auditifs et les implants ne cessent d'évoluer."
+        ]
+      },
+      { "type": "partie", "title": "Ce que l'oreille perçoit", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Le domaine audible",
+        "text": "L'oreille humaine perçoit les sons de fréquence comprise entre environ 20 Hz et 20 000 Hz. En dessous, ce sont des **infrasons** (les éléphants s'en servent pour communiquer) ; au-dessus, des **ultrasons** (les chauves-souris et les dauphins en émettent et en perçoivent pour se repérer).\n\nUn son n'est entendu que si son intensité dépasse un **seuil**, qui dépend de la fréquence : l'oreille est la plus sensible entre environ 1 000 et 5 000 Hz ; il faut des sons beaucoup plus intenses pour entendre des sons très graves ou très aigus. C'est pourquoi les sonomètres utilisent souvent des **dB(A)**, une mesure qui tient compte de cette sensibilité de l'oreille.\n\nAvec l'âge, on perd d'abord les sons **aigus** : c'est la **presbyacousie**. Le seuil de douleur est atteint vers 120 dB, mais les sons deviennent dangereux bien avant."
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un audiogramme (anomalies et pathologies auditives)",
+        "steps": [
+          "Je repère les axes : en abscisse la fréquence (Hz), en ordonnée la perte auditive en dB (0 dB en haut correspond à une audition normale ; plus la courbe descend, plus la perte est grande).",
+          "Je compare chaque oreille à la normale : une perte de 0 à 20 dB est considérée comme normale.",
+          "Je repère les fréquences touchées et l'importance de la perte (légère jusqu'à 40 dB environ, puis moyenne, sévère, profonde).",
+          "J'interprète : une perte en « encoche » autour de 4 000 Hz est typique d'un traumatisme sonore ; une perte qui augmente progressivement vers les aigus évoque la presbyacousie (âge)."
+        ],
+        "example": "Audiogramme d'un jeune musicien : perte de 10 dB à 500 et 1 000 Hz, 45 dB à 4 000 Hz, 15 dB à 8 000 Hz. L'audition est normale sauf vers 4 000 Hz, où la perte est moyenne et forme une encoche : c'est le signe d'une exposition excessive au bruit. Des cellules ciliées sensibles à ces fréquences ont été détruites."
+      },
+      { "type": "partie", "title": "Le trajet du son dans l'oreille", "subtitle": "De la vibration au message nerveux" },
+      {
+        "type": "tableau",
+        "title": "Les trois parties de l'oreille",
+        "columns": ["Partie", "Structures", "Rôle"],
+        "rows": [
+          ["Oreille externe", "Pavillon, conduit auditif", "Capter les sons et les canaliser vers le tympan"],
+          ["Oreille moyenne", "Tympan (à la limite avec l'oreille externe), osselets (marteau, enclume, étrier), trompe d'Eustache", "Transmettre les vibrations à l'oreille interne en les amplifiant ; équilibrer les pressions"],
+          ["Oreille interne", "Cochlée (et vestibule, organe de l'équilibre)", "Transformer les vibrations en message nerveux"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Du son au cerveau",
+        "steps": [
+          "Le **pavillon** capte les sons ; le **conduit auditif** les dirige vers le **tympan**.",
+          "Le **tympan**, fine membrane, vibre au rythme de l'onde sonore.",
+          "Les trois **osselets** (marteau, enclume, étrier) transmettent ces vibrations à l'entrée de l'oreille interne (la fenêtre ovale) en augmentant la pression d'environ 20 fois.",
+          "Dans la **cochlée**, tube enroulé en escargot et rempli de liquide, la vibration fait onduler une membrane qui porte les **cellules ciliées**.",
+          "Les cils de ces cellules s'inclinent : les cellules ciliées produisent un signal électrique, transmis au **nerf auditif** sous forme de **message nerveux**.",
+          "Le message atteint les **aires auditives** du cortex cérébral (dans les lobes temporaux), puis d'autres aires qui permettent, après apprentissage, de reconnaître une voix, de comprendre la parole, d'apprécier une musique."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Cellules ciliées", "definition": "Cellules sensorielles de la cochlée (environ 15 000 par oreille) portant des cils (stéréocils). Chez l'être humain, elles ne se renouvellent pas : une cellule détruite est perdue définitivement." },
+          { "term": "Tonotopie", "definition": "Chaque région de la cochlée répond surtout à certaines fréquences : la base aux sons aigus, le sommet aux sons graves. Une zone abîmée entraîne une perte sur les fréquences correspondantes." },
+          { "term": "Message nerveux", "definition": "Signal électrique qui se propage le long des neurones, ici du nerf auditif jusqu'au cerveau." },
+          { "term": "Cortex auditif", "definition": "Aires du cortex cérébral, situées dans les lobes temporaux, qui reçoivent et traitent les messages nerveux venus des oreilles." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Interpréter des données de microscopie sur les cellules ciliées",
+        "steps": [
+          "Je repère sur l'image (souvent au microscope électronique à balayage) les rangées de cellules ciliées et leurs touffes de cils.",
+          "Je compare à une cochlée saine : les cils sont dressés et bien alignés (en V ou en W pour les cellules ciliées externes).",
+          "Je repère les anomalies : cils couchés, fusionnés, désorganisés ou absents.",
+          "Je relie ces dégâts à l'exposition au bruit et à une perte auditive, en rappelant que ces cellules ne se renouvellent pas."
+        ],
+        "example": "Deux images : cochlée d'un animal témoin (cils en rangées régulières) et cochlée d'un animal exposé plusieurs heures à 110 dB (nombreuses touffes de cils couchées ou absentes). Le bruit intense a détruit des cellules ciliées : l'animal a perdu une partie de son audition, de façon irréversible."
+      },
+      {
+        "type": "methode",
+        "title": "Interpréter des données d'imagerie cérébrale",
+        "steps": [
+          "Je repère la technique : l'IRM fonctionnelle montre les zones du cerveau où l'activité augmente (on mesure en fait une augmentation de l'afflux de sang).",
+          "Je compare les conditions : silence, sons quelconques, paroles, musique.",
+          "Je localise les zones activées (lobes temporaux pour le cortex auditif) et je relie chaque zone à un traitement de l'information sonore.",
+          "Je discute les limites : mesure indirecte, images souvent moyennées sur plusieurs personnes, couleurs issues d'un traitement statistique ; une zone activée n'est pas forcément la seule impliquée."
+        ],
+        "example": "Quand un sujet entend des sons quelconques, le cortex auditif des deux lobes temporaux s'active. Quand il écoute des phrases dans sa langue, d'autres aires s'activent en plus, souvent surtout dans l'hémisphère gauche : ce sont des aires du langage, qui permettent de comprendre les mots grâce à l'apprentissage."
+      },
+      { "type": "partie", "title": "Le bruit, un danger pour l'audition", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Intensité et durée : la règle des 3 dB",
+        "text": "Le risque pour l'oreille interne dépend à la fois du **niveau sonore** et de la **durée d'exposition**. Selon la règle utilisée en prévention, à partir de 80 dB pendant 8 h, chaque augmentation de **3 dB** (intensité sonore doublée) **divise par 2** la durée d'exposition à ne pas dépasser.",
+        "example": "Les valeurs de référence varient selon les textes (travail, loisirs) ; cette règle donne un ordre de grandeur. Exemple : à 92 dB, soit 80 + 4 × 3, la durée est divisée par 2⁴ = 16 : 8 h / 16 = 30 min."
+      },
+      {
+        "type": "tableau",
+        "title": "Niveau sonore et durée d'exposition à ne pas dépasser (règle des 3 dB)",
+        "columns": ["Niveau sonore", "Durée maximale par jour"],
+        "rows": [
+          ["80 dB", "8 h"],
+          ["83 dB", "4 h"],
+          ["86 dB", "2 h"],
+          ["89 dB", "1 h"],
+          ["92 dB", "30 min"],
+          ["95 dB", "15 min"],
+          ["98 dB", "7 min 30 s"],
+          ["101 dB", "environ 4 min"]
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "Distance × 2 → niveau sonore − 6 dB environ", "legend": "Pour une source ponctuelle en plein air, l'intensité diminue comme 1/d² : doubler la distance divise l'intensité par 4, soit 10 × log 4 ≈ 6 dB de moins." },
+          { "formula": "Niveau perçu = niveau ambiant − atténuation de la protection", "legend": "Exemple : des bouchons atténuant de 20 dB font passer un concert à 100 dB à 80 dB perçus." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Relier l'intensité du son et la durée d'écoute au risque encouru",
+        "steps": [
+          "Je relève le niveau sonore (en dB) et la durée d'écoute.",
+          "Je calcule de combien de fois 3 dB le niveau dépasse 80 dB, et je divise 8 h par 2 autant de fois.",
+          "Je compare cette durée maximale à la durée réelle.",
+          "Je propose des solutions : s'éloigner, réduire le volume, faire des pauses, porter des protections."
+        ],
+        "example": "Un concert dure 2 h à 101 dB. 101 = 80 + 7 × 3 : la durée maximale est 8 h / 2⁷ = 8 h / 128 ≈ 3,75 min, soit environ 4 min. Le spectateur dépasse très largement cette durée : risque important. Avec des bouchons atténuant 20 dB, il perçoit 81 dB, à peine plus que 80 dB : le risque devient faible."
+      },
+      {
+        "type": "liste",
+        "title": "Anomalies et pathologies auditives",
+        "items": [
+          "**Acouphènes** : perception d'un son (sifflement, bourdonnement) sans source extérieure, souvent après une exposition à un bruit trop fort ; ils peuvent devenir permanents.",
+          "**Hyperacousie** : intolérance à des sons ordinaires, ressentis comme trop forts ou douloureux.",
+          "**Surdité de transmission** : problème de l'oreille externe ou moyenne (bouchon de cérumen, otite, tympan percé, osselets bloqués) ; elle se soigne souvent.",
+          "**Surdité de perception** : atteinte de l'oreille interne ou du nerf auditif (traumatisme sonore, presbyacousie, certains médicaments) ; elle est en général définitive.",
+          "**Traumatisme sonore aigu** : après un bruit très intense (explosion, enceinte de concert à proximité), baisse brutale de l'audition et acouphènes."
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Se protéger",
+        "items": [
+          "**Réduire le bruit à la source** et isoler les locaux (matériaux absorbants, isolation phonique) ; en France, les lieux diffusant de la musique amplifiée sont limités à 102 dB(A) en moyenne sur 15 minutes.",
+          "**Protections individuelles** : bouchons d'oreille (ils atténuent d'environ 15 à 30 dB selon les modèles), casques antibruit.",
+          "**S'éloigner** des enceintes, **faire des pauses** dans un endroit calme pour laisser l'oreille récupérer.",
+          "Limiter le **volume** et la **durée** d'écoute au casque ou aux écouteurs.",
+          "Considérer des acouphènes après une soirée comme un **signal d'alarme** et consulter s'ils persistent."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des données épidémiologiques sur la santé auditive",
+        "text": "Selon l'Organisation mondiale de la santé (OMS), plus de 1,5 milliard de personnes vivent avec une perte d'audition, et plus d'un milliard de jeunes de 12 à 35 ans s'exposent à un risque de perte auditive à cause de leurs pratiques d'écoute (baladeurs, concerts, boîtes de nuit).\n\nCes données sont obtenues par des enquêtes sur des **échantillons** de population les plus représentatifs possible : questionnaires (habitudes d'écoute, gênes ressenties) et tests d'audition (audiogrammes). Pour les exploiter avec esprit critique, il faut regarder la taille de l'échantillon, la façon dont il a été choisi et la différence entre ce que les personnes déclarent et ce qui est réellement mesuré."
+      },
+      {
+        "type": "chronologie",
+        "title": "Histoire des sciences : du cornet acoustique à l'implant cochléaire",
+        "items": [
+          { "date": "XVIIe-XIXe siècles", "event": "Les **cornets acoustiques**, sortes d'entonnoirs placés contre l'oreille, concentrent les sons pour les personnes malentendantes." },
+          { "date": "Vers 1760", "event": "L'abbé de l'Épée ouvre à Paris une école pour enfants sourds, où l'enseignement s'appuie sur des signes." },
+          { "date": "Vers 1900", "event": "Premiers appareils auditifs électriques, encore lourds et encombrants." },
+          { "date": "Années 1950", "event": "Grâce au transistor, les appareils auditifs deviennent assez petits pour être portés derrière l'oreille." },
+          { "date": "1957", "event": "À Paris, André **Djourno** et Charles **Eyriès** redonnent une sensation auditive à un patient sourd en stimulant électriquement son nerf auditif : c'est l'ancêtre de l'**implant cochléaire**." },
+          { "date": "Fin des années 1970", "event": "Mise au point des implants cochléaires à plusieurs électrodes, qui permettent de comprendre la parole." },
+          { "date": "2005", "event": "En France, la loi reconnaît la langue des signes française (LSF) comme une langue à part entière." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un son peut abîmer l'oreille **sans faire mal** : la douleur n'apparaît que vers 120 dB, les dégâts commencent bien avant.",
+          "Les cellules ciliées détruites **ne repoussent pas** : la perte est définitive.",
+          "+3 dB, ce n'est pas « un peu plus fort » : l'intensité est **doublée** et la durée d'exposition à ne pas dépasser est divisée par 2.",
+          "Ne confonds pas surdité de **transmission** (oreille externe ou moyenne) et surdité de **perception** (oreille interne ou nerf)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Ranger dans l'ordre les structures traversées par le signal : nerf auditif, tympan, cochlée, pavillon, osselets, cortex auditif, conduit auditif.", "answer": "Pavillon → conduit auditif → tympan → osselets → cochlée (cellules ciliées) → nerf auditif → cortex auditif." },
+          { "question": "D'après la règle des 3 dB, quelle est la durée d'exposition à ne pas dépasser à 92 dB ?", "answer": "92 = 80 + 4 × 3 : on divise 8 h par 2⁴ = 16. Durée maximale : 8 h / 16 = 0,5 h = 30 min." },
+          { "question": "Un spectateur se trouve à 2 m d'une enceinte et mesure 100 dB. Quel niveau mesurerait-il à 8 m (source ponctuelle, plein air) ?", "answer": "De 2 m à 8 m, la distance est doublée deux fois (2 → 4 → 8 m) : le niveau baisse d'environ 2 × 6 = 12 dB. Il mesurerait environ 88 dB." },
+          { "question": "Lors d'un concert à 104 dB, quelle est la durée d'exposition à ne pas dépasser ? Et avec des bouchons qui atténuent de 25 dB ?", "answer": "104 = 80 + 8 × 3 : durée maximale = 8 h / 2⁸ = 480 min / 256 ≈ 1,9 min, soit environ 2 minutes. Avec les bouchons, le niveau perçu est 104 − 25 = 79 dB, en dessous de 80 dB : le risque devient faible même pour un long concert." },
+          { "question": "L'audiogramme d'un adolescent montre une audition normale, sauf une perte de 50 dB autour de 4 000 Hz à l'oreille droite. Proposer une explication et un conseil.", "answer": "Une perte en encoche autour de 4 000 Hz est typique d'un traumatisme sonore : des cellules ciliées de la région de la cochlée qui correspond à ces fréquences ont été détruites, par exemple par une écoute à fort volume avec un écouteur droit ou une exposition près d'une enceinte. Cette perte est irréversible ; il faut protéger l'audition restante (baisser le volume, limiter la durée, porter des bouchons) et consulter un médecin ORL." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le domaine des fréquences audibles par l'être humain ?", "choix": ["De 20 Hz à 20 000 Hz environ", "De 0 à 100 Hz", "De 20 kHz à 200 kHz", "De 1 Hz à 1 000 Hz"], "reponse": 0, "explication": "En dessous de 20 Hz : infrasons ; au-dessus de 20 000 Hz : ultrasons." },
+    { "question": "Quel est le rôle des osselets ?", "choix": ["Transformer le son en message nerveux", "Capter les sons", "Transmettre et amplifier les vibrations du tympan jusqu'à l'oreille interne", "Assurer l'équilibre"], "reponse": 2, "explication": "Marteau, enclume et étrier forment la chaîne de l'oreille moyenne." },
+    { "question": "Quelles cellules transforment les vibrations sonores en message nerveux ?", "choix": ["Les cellules du tympan", "Les cellules ciliées de la cochlée", "Les neurones du cortex auditif", "Les cellules du pavillon"], "reponse": 1, "explication": "Les cellules ciliées de l'oreille interne produisent un signal électrique transmis au nerf auditif." },
+    { "question": "Pourquoi une perte auditive due au bruit est-elle souvent irréversible ?", "choix": ["Parce que le tympan ne cicatrise jamais", "Parce que le nerf auditif est coupé", "Parce que les osselets se soudent", "Parce que les cellules ciliées détruites ne se renouvellent pas"], "reponse": 3, "explication": "Chez l'être humain, les cellules ciliées, en quantité limitée, ne sont pas remplacées." },
+    { "question": "Si le niveau sonore passe de 85 dB à 88 dB, la durée d'exposition à ne pas dépasser est :", "choix": ["divisée par 2", "multipliée par 2", "inchangée", "divisée par 3"], "reponse": 0, "explication": "+3 dB : l'intensité double, donc la durée tolérable est divisée par 2." },
+    { "question": "Lequel de ces gestes protège le mieux l'audition à un concert ?", "choix": ["Se placer près des enceintes pour mieux entendre", "Porter des bouchons d'oreille et faire des pauses au calme", "Boire de l'eau", "Augmenter le volume de ses écouteurs ensuite"], "reponse": 1, "explication": "Les bouchons atténuent de 15 à 30 dB et les pauses limitent la durée d'exposition." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Oreille (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Oreille" },
+    { "titre": "Implant cochléaire (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Implant_cochl%C3%A9aire" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

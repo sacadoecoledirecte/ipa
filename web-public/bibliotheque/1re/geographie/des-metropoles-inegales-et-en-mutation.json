@@ -1,0 +1,229 @@
+{
+  "format": 1,
+  "id": "geographie/des-metropoles-inegales-et-en-mutation",
+  "titre": "Des métropoles inégales et en mutation",
+  "theme": "Thème 1 : La métropolisation : un processus mondial différencié",
+  "resume": "Des métropoles inégalement attractives, des espaces urbains qui se recomposent (étalement, nouvelles centralités, friches) et des inégalités socio-spatiales fortes, avec l'étude de cas de Mumbai, métropole fragmentée.",
+  "dureeMin": 45,
+  "motsCles": ["métropoles", "inégalités socio-spatiales", "fragmentation urbaine", "gentrification", "étalement urbain", "périurbanisation", "bidonville", "nouvelles centralités", "Mumbai", "Dharavi"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Les métropoles sont **inégales entre elles** : elles n'ont ni la même attractivité ni la même influence, et certaines perdent des habitants (Detroit, aux États-Unis).",
+          "Elles sont **en mutation** : l'**étalement urbain** gagne les campagnes, de **nouvelles centralités** apparaissent (quartiers d'affaires, pôles commerciaux), les anciens espaces industriels et portuaires sont reconvertis.",
+          "Elles sont **inégales à l'intérieur** : quartiers riches et pauvres se juxtaposent. On parle de **fragmentation** et de **ségrégation socio-spatiale**.",
+          "Environ **1,12 milliard** de citadins vivaient dans des bidonvilles ou des quartiers informels en 2022, soit **24,8 %** de la population urbaine mondiale (ONU, rapport 2024 sur les objectifs de développement durable).",
+          "La **gentrification** transforme des quartiers populaires en quartiers aisés et repousse les ménages modestes.",
+          "**Mumbai** illustre ces contrastes : capitale économique de l'Inde, elle juxtapose un quartier d'affaires moderne et Dharavi, l'un des plus grands bidonvilles d'Asie."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la métropolisation transforme-t-elle l'organisation interne des grandes villes et pourquoi accentue-t-elle les contrastes, entre les métropoles comme en leur sein ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Étalement urbain", "definition": "Extension des surfaces urbanisées en périphérie des villes, souvent plus rapide que la croissance de la population, avec une faible densité (lotissements, zones commerciales)." },
+          { "term": "Périurbanisation", "definition": "Extension de l'urbanisation autour des agglomérations, dans des communes restées en partie rurales, dont les habitants travaillent surtout dans le pôle urbain." },
+          { "term": "Nouvelle centralité", "definition": "Lieu, hors du centre historique, qui attire à son tour des emplois, des commerces et des flux : quartier d'affaires périphérique, pôle autour d'un aéroport, grand centre commercial." },
+          { "term": "Fragmentation urbaine", "definition": "Division de la ville en morceaux qui se côtoient sans vraiment former un tout : quartiers riches fermés, quartiers pauvres isolés, coupures (autoroutes, voies ferrées, murs)." },
+          { "term": "Ségrégation socio-spatiale", "definition": "Séparation des groupes sociaux dans des quartiers différents, selon leurs revenus, parfois leur origine." },
+          { "term": "Gentrification", "definition": "Embourgeoisement d'un quartier populaire : la rénovation des logements, l'arrivée de nouveaux commerces et la hausse des prix attirent des ménages aisés et poussent les plus modestes à partir." },
+          { "term": "Bidonville", "definition": "Quartier d'habitat précaire, souvent construit sans autorisation, où les logements sont de mauvaise qualité et où l'accès à l'eau, à l'assainissement et aux services est insuffisant." },
+          { "term": "Quartier fermé (gated community)", "definition": "Ensemble résidentiel clos et gardé, réservé à des habitants aisés qui s'isolent du reste de la ville." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des métropoles inégalement attractives",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Des trajectoires différentes",
+        "text": "Toutes les métropoles n'ont pas la même **attractivité** : certaines attirent les sièges sociaux, les étudiants, les touristes et les investisseurs (Londres, New York, Singapour) ; d'autres ont un rayonnement surtout national ou régional.\n\nLes métropoles sont **en concurrence** : elles cherchent à attirer entreprises, talents et grands événements (Jeux olympiques, expositions universelles, sièges d'organisations internationales). Elles construisent des quartiers d'affaires, des musées signés par des architectes célèbres, des aéroports.\n\nCertaines métropoles connaissent au contraire un **déclin** : ce sont des **villes en décroissance** (shrinking cities), souvent d'anciennes villes industrielles. **Detroit**, capitale américaine de l'automobile, est passée d'environ 1,85 million d'habitants en 1950 à environ 640 000 au recensement de 2020, avec de nombreux logements abandonnés.\n\nEnfin, la croissance démographique ne suffit pas : beaucoup de mégapoles du Sud grandissent très vite sans concentrer autant de fonctions de commandement que les métropoles du Nord."
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces métropolitains qui se recomposent",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "liste",
+        "title": "Les grandes mutations des espaces métropolitains",
+        "items": [
+          "**L'étalement urbain** : lotissements, zones d'activités et centres commerciaux gagnent les campagnes, grâce à l'automobile et à des terrains moins chers.",
+          "**De nouvelles centralités** apparaissent en périphérie : quartiers d'affaires (La Défense près de Paris, Canary Wharf à Londres), pôles autour des aéroports, centres commerciaux géants. La métropole devient **polycentrique**.",
+          "**La reconversion des friches** : anciens docks, usines ou voies ferrées deviennent bureaux, logements et parcs (Docklands de Londres, HafenCity à Hambourg).",
+          "**La rénovation des centres anciens**, souvent accompagnée de gentrification et de tourisme.",
+          "**Les grands projets de transport** (métros, tramways, gares) qui relient les pôles et changent la valeur des quartiers desservis.",
+          "**La recherche de durabilité** : densifier, limiter l'usage de la voiture, végétaliser, mieux résister aux inondations et aux canicules."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des inégalités fortes au sein des métropoles",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "Une ville à plusieurs vitesses",
+        "text": "La métropolisation attire à la fois des cadres très qualifiés et des travailleurs peu payés (nettoyage, livraison, restauration, construction). Les écarts de revenus se lisent dans l'espace : c'est la **fragmentation socio-spatiale**.\n\nDans les métropoles du Sud, une part importante des habitants vit dans des **quartiers informels**. Selon le rapport 2024 de l'ONU sur les objectifs de développement durable, **1,12 milliard** de personnes vivaient en 2022 dans des bidonvilles ou des quartiers informels, soit **24,8 %** de la population urbaine mondiale, une part en légère hausse depuis 2020.\n\nÀ l'opposé, les plus riches s'isolent dans des **quartiers fermés** et gardés : Alphaville près de São Paulo en est un exemple célèbre. À São Paulo, la favela de Paraisópolis touche directement les immeubles de luxe du quartier de Morumbi : un mur suffit parfois à séparer deux mondes.\n\nDans les métropoles du Nord, les inégalités prennent d'autres formes : **gentrification** des quartiers centraux (Brooklyn à New York, Est de Londres), relégation de grands ensembles de banlieue, coût du logement qui éloigne les ménages modestes des emplois."
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : Mumbai, une métropole fragmentée",
+        "statement": "Montrer que Mumbai est à la fois une métropole intégrée à la mondialisation et une ville très fragmentée.",
+        "solution": "**Une métropole puissante** : Mumbai est la capitale économique et financière de l'Inde. Elle accueille la Bourse de Bombay (fondée en 1875, la plus ancienne d'Asie), les sièges de grandes entreprises indiennes, l'industrie du cinéma de Bollywood et l'un des principaux ports du pays. La ville de Greater Mumbai comptait **12,4 millions** d'habitants au recensement de 2011, et l'agglomération bien davantage.\n\n**Des quartiers modernes** : le quartier d'affaires de **Bandra-Kurla Complex** concentre banques et sièges sociaux. Les anciennes filatures de coton du centre (quartier de Lower Parel), fermées après la grande grève du textile de 1982-1983, ont été transformées en bureaux, centres commerciaux et logements de standing : c'est une forme de gentrification.\n\n**Une ville des bidonvilles** : au recensement de 2011, environ **41 %** des ménages de Greater Mumbai vivaient dans des bidonvilles. **Dharavi**, l'un des plus grands bidonvilles d'Asie, est situé juste à côté de Bandra-Kurla Complex. C'est aussi un quartier très actif (recyclage, poterie, travail du cuir).\n\n**Une ville en mutation** : le réaménagement de Dharavi a été confié en 2022 au groupe Adani ; il oppose ceux qui y voient une amélioration des conditions de vie et ceux qui craignent l'expulsion des habitants les plus pauvres.\n\n**Conclusion** : à Mumbai, la mondialisation enrichit une partie de la ville mais laisse de côté une grande partie des habitants ; les espaces riches et pauvres se touchent sans se mélanger."
+      },
+      {
+        "type": "plan",
+        "title": "Schéma : l'organisation d'une métropole fragmentée (légende organisée)",
+        "parts": [
+          {
+            "title": "Des centralités multiples",
+            "points": [
+              "Plage rouge foncé : le centre ancien et le quartier d'affaires principal.",
+              "Carrés rouges : les nouvelles centralités périphériques (quartier d'affaires secondaire, pôle aéroportuaire, grand centre commercial)."
+            ]
+          },
+          {
+            "title": "Une ville qui s'étend",
+            "points": [
+              "Plage orange clair : la périphérie urbanisée et les espaces périurbains.",
+              "Flèches orange : l'étalement urbain le long des axes de transport.",
+              "Traits noirs épais : autoroutes et voies rapides, qui relient mais aussi coupent la ville."
+            ]
+          },
+          {
+            "title": "Des espaces socialement séparés",
+            "points": [
+              "Plage violette : quartiers aisés et quartiers fermés.",
+              "Plage marron hachurée : bidonvilles ou quartiers informels, souvent sur des terrains à risque.",
+              "Petits triangles : quartiers en cours de gentrification."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une photographie de paysage urbain",
+        "steps": [
+          "Présenter le document : nature (photo aérienne, oblique, au sol), lieu, date, auteur, et le point de vue choisi.",
+          "Décrire en organisant : découper la photo en plans (premier plan, arrière-plan) ou en ensembles (gauche, droite), et nommer ce que l'on voit (types de bâtiments, densité, voies, végétation).",
+          "Expliquer : relier chaque élément au cours (gentrification, bidonville, nouvelle centralité, fragmentation) et chercher les acteurs (habitants, promoteurs, pouvoirs publics).",
+          "Prendre du recul : dire ce que la photo montre et ce qu'elle ne montre pas (cadrage, choix du photographe, date ancienne).",
+          "Conclure en répondant à la consigne, avec une phrase qui rappelle l'idée principale."
+        ],
+        "example": "Photo aérienne de São Paulo montrant Paraisópolis et Morumbi. Description : à gauche, des maisons en briques serrées, sans espaces verts, le long de ruelles étroites ; à droite, des tours d'habitation avec piscines sur les balcons et terrains de tennis. Un simple mur sépare les deux ensembles. Explication : c'est un exemple de fragmentation socio-spatiale : riches et pauvres sont voisins mais vivent séparés. Limite : la photo, très célèbre, a été cadrée pour accentuer le contraste."
+      },
+      {
+        "type": "tableau",
+        "title": "Comparer les formes d'inégalités dans les métropoles",
+        "columns": ["Forme", "Exemple", "Ce qu'elle montre"],
+        "rows": [
+          ["Bidonville", "Dharavi (Mumbai), favelas de São Paulo", "Une partie des citadins n'a pas accès à un logement digne."],
+          ["Quartier fermé", "Alphaville (São Paulo)", "Les plus riches s'isolent et se protègent du reste de la ville."],
+          ["Gentrification", "Lower Parel (Mumbai), Brooklyn (New York)", "Les quartiers populaires bien placés sont rachetés et rénovés : les habitants modestes partent."],
+          ["Ville en décroissance", "Detroit (États-Unis)", "La désindustrialisation peut vider une ville de ses habitants."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Réduire les métropoles du Sud aux bidonvilles : elles ont aussi des quartiers d'affaires, des universités, des classes moyennes en croissance.",
+          "Croire que les inégalités n'existent que dans les pays pauvres : gentrification et relégation touchent aussi Londres, Paris ou New York.",
+          "Confondre **périurbanisation** (urbanisation des campagnes autour des villes) et **gentrification** (embourgeoisement d'un quartier).",
+          "Oublier que les bidonvilles sont aussi des lieux de travail et d'entraide, pas seulement des espaces de pauvreté.",
+          "Donner un chiffre sur les bidonvilles sans l'année : 1,12 milliard de personnes, c'est la donnée de 2022."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Des métropoles inégales et en mutation",
+        "branches": [
+          { "title": "Inégales entre elles", "items": ["Attractivité différente", "Concurrence entre métropoles", "Villes en décroissance : Detroit"] },
+          { "title": "En mutation", "items": ["Étalement urbain", "Nouvelles centralités", "Reconversion des friches", "Grands projets de transport"] },
+          { "title": "Inégales à l'intérieur", "items": ["Fragmentation", "Gentrification", "Bidonvilles : 1,12 milliard (2022)", "Quartiers fermés"] },
+          { "title": "Mumbai", "items": ["Capitale économique de l'Inde", "Bandra-Kurla Complex", "Dharavi", "41 % des ménages en bidonvilles (2011)"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Définir gentrification et donner un exemple.",
+            "answer": "La gentrification est l'embourgeoisement d'un quartier populaire : rénovation, nouveaux commerces, hausse des loyers, arrivée de ménages aisés et départ des plus modestes. Exemple : à Mumbai, les anciennes filatures de Lower Parel ont été remplacées par des bureaux, des centres commerciaux et des logements de standing."
+          },
+          {
+            "question": "Qu'est-ce qu'une nouvelle centralité ? Donner deux exemples.",
+            "answer": "C'est un lieu situé hors du centre historique qui attire à son tour des emplois, des commerces et des flux. Exemples : le quartier d'affaires de La Défense près de Paris, Canary Wharf à Londres, ou Bandra-Kurla Complex à Mumbai."
+          },
+          {
+            "question": "Expliquer pourquoi on peut dire que Mumbai est une métropole fragmentée.",
+            "answer": "Mumbai est intégrée à la mondialisation : Bourse, sièges sociaux, quartier d'affaires de Bandra-Kurla Complex, port, cinéma. Mais une grande partie de la population vit dans des bidonvilles (environ 41 % des ménages de Greater Mumbai en 2011), comme Dharavi, situé juste à côté du quartier d'affaires. Les espaces riches et pauvres se touchent sans se mélanger, et les projets de réaménagement menacent de déplacer les habitants les plus modestes : c'est une fragmentation socio-spatiale."
+          },
+          {
+            "question": "Rédiger un paragraphe argumenté : les métropoles sont-elles toutes gagnantes de la métropolisation ?",
+            "answer": "Non. Certaines métropoles concentrent de plus en plus de richesses et de fonctions de commandement, comme Londres ou New York. Mais d'autres déclinent : Detroit, ancienne capitale de l'automobile, a perdu plus de la moitié de ses habitants depuis 1950. De plus, à l'intérieur même des métropoles gagnantes, tous les habitants ne profitent pas de la croissance : la gentrification repousse les ménages modestes et plus d'un milliard de citadins vivaient encore dans des quartiers informels en 2022. La métropolisation crée donc des gagnants et des perdants, entre les villes et en leur sein."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Comment appelle-t-on l'embourgeoisement d'un quartier populaire ?",
+      "choix": ["La périurbanisation", "La gentrification", "La littoralisation", "L'étalement urbain"],
+      "reponse": 1,
+      "explication": "La gentrification remplace peu à peu les habitants modestes par des ménages plus aisés."
+    },
+    {
+      "question": "Combien de personnes vivaient dans des bidonvilles ou quartiers informels en 2022 selon l'ONU ?",
+      "choix": ["Environ 120 millions", "Environ 500 millions", "Environ 1,12 milliard", "Environ 4 milliards"],
+      "reponse": 2,
+      "explication": "Le rapport 2024 de l'ONU sur les ODD indique 1,12 milliard de personnes, soit 24,8 % de la population urbaine."
+    },
+    {
+      "question": "Quel bidonville de Mumbai se trouve à côté du quartier d'affaires de Bandra-Kurla Complex ?",
+      "choix": ["Dharavi", "Paraisópolis", "Alphaville", "Soweto"],
+      "reponse": 0,
+      "explication": "Dharavi, l'un des plus grands bidonvilles d'Asie, touche le quartier d'affaires de Bandra-Kurla Complex."
+    },
+    {
+      "question": "Quelle ville est un exemple de ville en décroissance (shrinking city) ?",
+      "choix": ["Shanghai", "Londres", "Dubaï", "Detroit"],
+      "reponse": 3,
+      "explication": "Detroit est passée d'environ 1,85 million d'habitants en 1950 à environ 640 000 en 2020."
+    },
+    {
+      "question": "Qu'est-ce qu'une métropole polycentrique ?",
+      "choix": ["Une métropole qui a plusieurs centralités", "Une métropole sans quartier d'affaires", "Une métropole située sur un littoral", "Une métropole qui perd des habitants"],
+      "reponse": 0,
+      "explication": "Une métropole polycentrique compte, en plus de son centre historique, de nouvelles centralités en périphérie."
+    },
+    {
+      "question": "Qu'est-ce qu'un quartier fermé (gated community) ?",
+      "choix": ["Un bidonville entouré d'un mur", "Un quartier d'affaires interdit la nuit", "Un ensemble résidentiel clos et gardé pour des habitants aisés", "Une friche industrielle"],
+      "reponse": 2,
+      "explication": "Les quartiers fermés, comme Alphaville près de São Paulo, traduisent la volonté des plus riches de s'isoler."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "ONU, rapport 2024 sur les objectifs de développement durable : objectif 11", "url": "https://unstats.un.org/sdgs/report/2024/Goal-11" },
+    { "titre": "Géoconfluences, glossaire : Gentrification", "url": "https://geoconfluences.ens-lyon.fr/glossaire/gentrification" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

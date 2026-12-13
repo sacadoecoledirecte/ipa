@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "histoire",
+  "nom": "Histoire",
+  "court": "Hi",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": { "titre": "Programme d'histoire-géographie de première générale, partie histoire (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+  "chapitres": [
+    "revolution-francaise-et-empire",
+    "europe-entre-restauration-et-revolution",
+    "deuxieme-republique-et-second-empire",
+    "industrialisation-et-transformations-en-france",
+    "france-et-construction-de-nouveaux-etats",
+    "mise-en-oeuvre-du-projet-republicain",
+    "societe-francaise-jusqu-en-1914",
+    "metropole-et-colonies",
+    "premiere-guerre-mondiale-embrasement-mondial",
+    "societes-en-guerre-1914-1918",
+    "sortir-de-la-guerre-1918-1923"
+  ]
+}

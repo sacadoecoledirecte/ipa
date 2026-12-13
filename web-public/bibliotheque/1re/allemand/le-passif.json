@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "allemand/le-passif",
+  "titre": "Le passif",
+  "theme": "Grammaire",
+  "resume": "Le passif avec werden à tous les temps, le complément d'agent (von, durch), le passif impersonnel (Es wurde viel diskutiert), le passif avec un verbe de modalité (muss geschützt werden), le passif d'état avec sein, man, et les trois emplois de werden. Tableaux, pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["passif", "werden", "passif impersonnel", "passif avec modal", "complément d'agent", "von", "durch", "Zustandspassiv", "man", "Vorgangspassiv"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le passif allemand se forme avec **werden** conjugué + **participe II** à la fin : Das Haus **wird** **gebaut** (on construit la maison, elle est en train d'être construite).",
+        "Le **complément d'agent** est introduit par **von + datif** (une personne, un responsable) ; **durch + accusatif** indique plutôt le moyen ou la cause.",
+        "Le **passif impersonnel** n'a pas de sujet : **Es wurde** viel **diskutiert**. Si un autre élément occupe la 1re place, **es disparaît** : Darüber **wurde** heftig **diskutiert**.",
+        "Avec un **verbe de modalité** : modal conjugué + **participe II + werden** à la fin : Die Natur **muss** **geschützt werden**."
+      ] },
+      { "type": "tableau", "title": "Le passif à tous les temps (bauen)", "columns": ["Temps", "Forme", "Exemple"], "rows": [
+        ["Présent", "werden (présent) + participe II", "Die Brücke **wird gebaut**."],
+        ["Prétérit", "wurde + participe II", "Die Brücke **wurde** 1990 **gebaut**."],
+        ["Parfait (à reconnaître en 1re)", "ist + participe II + worden", "Die Brücke **ist** 1990 **gebaut worden**."],
+        ["Plus-que-parfait", "war + participe II + worden", "Die Brücke **war** schon **gebaut worden**."],
+        ["Futur", "wird + participe II + werden", "Die Brücke **wird** bald **gebaut werden**."],
+        ["Avec modal", "modal + participe II + werden", "Die Brücke **muss** **renoviert werden**. Sie **konnte** nicht **gebaut werden**."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Passer de l'actif au passif", "text": "Le **complément à l'accusatif** de la phrase active devient le **sujet** (nominatif) de la phrase passive. Le sujet actif devient, si on veut le garder, un complément avec **von + datif**. **Werden** s'accorde avec le nouveau sujet et prend le temps du verbe actif. Le participe II va à la fin.", "example": "Actif : Die Nazis verbrannten 1933 viele Bücher. → Passif : Viele Bücher wurden 1933 (von den Nazis) verbrannt." },
+      { "type": "propriete", "label": "Règle", "title": "Le passif impersonnel", "text": "On peut mettre au passif des verbes **sans complément à l'accusatif** (arbeiten, tanzen, diskutieren, rauchen, helfen…) pour insister sur l'**action** elle-même. Il n'y a pas de sujet : le verbe est à la **3e personne du singulier** et **es** occupe la 1re place seulement si rien d'autre ne la prend. Un **complément au datif reste au datif**.", "example": "Es wurde bis spät in die Nacht getanzt. → Bis spät in die Nacht wurde getanzt. In den 60er Jahren wurde viel demonstriert. Hier wird nicht geraucht. Den Geflüchteten wurde schnell geholfen." },
+      { "type": "propriete", "label": "Règle", "title": "Le passif d'état : sein + participe II", "text": "**Werden + participe** décrit une **action** en cours (Vorgangspassiv). **Sein + participe** décrit l'**état** qui en résulte (Zustandspassiv).", "example": "Das Museum wird um 18 Uhr geschlossen (on le ferme à 18 h). Das Museum ist montags geschlossen (il est fermé le lundi)." },
+      { "type": "tableau", "title": "Les trois emplois de werden (+ würde)", "columns": ["Emploi", "Construction", "Exemple"], "rows": [
+        ["verbe « devenir »", "werden + nom ou adjectif", "Sie **wird** Ärztin. Es **wird** kalt."],
+        ["futur", "werden + infinitif", "Morgen **wird** es **regnen**."],
+        ["passif", "werden + participe II", "Das Haus **wird** **renoviert**."],
+        ["subjonctif II (würde)", "würde + infinitif", "Ich **würde** gern in Wien **wohnen**."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Von ou durch ?", "text": "**Von + datif** : l'auteur de l'action, surtout une personne ou une institution. **Durch + accusatif** : l'intermédiaire, le moyen ou la cause (en 1re, à savoir reconnaître ; à employer en terminale).", "example": "Die Röntgenstrahlen wurden von Wilhelm Röntgen entdeckt. Die Stadt wurde durch einen Brand zerstört." },
+      { "type": "definitions", "title": "Les équivalents du passif", "items": [
+        { "term": "man + actif", "definition": "très fréquent, surtout à l'oral : **Man** baut hier ein Museum = Hier wird ein Museum gebaut." },
+        { "term": "sich lassen + infinitif", "definition": "possibilité : Das Problem **lässt sich** lösen = das Problem kann gelöst werden." },
+        { "term": "sein + zu + infinitif", "definition": "possibilité ou nécessité (à reconnaître) : Das Problem **ist** leicht **zu lösen** (il peut être résolu facilement)." }
+      ] },
+      { "type": "methode", "title": "Mettre une phrase au passif", "steps": [
+        "Je repère le verbe et son complément à l'accusatif : il devient le sujet.",
+        "Je repère le temps du verbe actif : présent → wird ; prétérit → wurde ; modal → modal + werden.",
+        "J'accorde werden (ou le modal) avec le nouveau sujet (singulier ou pluriel).",
+        "Je mets le participe II à la fin (suivi de werden avec un modal).",
+        "Je garde l'agent avec von + datif seulement s'il est important."
+      ], "example": "« Man muss die Wälder schützen. » → complément : die Wälder (pluriel) → modal müssen → Die Wälder müssen geschützt werden." },
+      { "type": "attention", "title": "", "items": [
+        "Ne confondez pas **wird gebaut** (passif présent) et **wird bauen** (futur actif) : le participe II signale le passif.",
+        "Au parfait passif, le participe de werden est **worden** (sans ge-) : Das Haus ist gebaut **worden** (et non « geworden »).",
+        "Le **datif ne devient pas sujet** : Man hilft den Kindern → **Den Kindern wird geholfen** (et non « Die Kinder werden geholfen »).",
+        "Avec un modal, l'ordre final est **participe II + werden** : muss geschützt werden (et non « muss werden geschützt »).",
+        "Dans une subordonnée, le verbe conjugué va tout à la fin : …, dass die Bücher 1933 verbrannt **wurden** ; …, dass die Natur geschützt werden **muss**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au passif présent : « Die Stadt baut ein neues Museum. »", "answer": "**Ein neues Museum wird (von der Stadt) gebaut.**" },
+        { "question": "Mettez au passif prétérit : « Bayer brachte das Aspirin 1899 auf den Markt. »", "answer": "**Das Aspirin wurde 1899 von Bayer auf den Markt gebracht.** Bringen est mixte : participe gebracht." },
+        { "question": "Mettez au passif avec le modal : « Man soll die Kolonialgeschichte im Unterricht behandeln. »", "answer": "**Die Kolonialgeschichte soll im Unterricht behandelt werden.**" },
+        { "question": "Mettez au passif impersonnel, en commençant par le complément de temps : « In den 60er Jahren demonstrierten die Studenten viel. »", "answer": "**In den 60er Jahren wurde viel demonstriert.** Pas de sujet, verbe au singulier, es disparaît car la 1re place est prise." },
+        { "question": "Werden : devenir, futur ou passif ? « Er wird Lehrer. » / « Das Problem wird diskutiert. » / « Wir werden morgen abfahren. »", "answer": "**Devenir** (werden + nom) ; **passif** (werden + participe II) ; **futur** (werden + infinitif)." },
+        { "question": "Traduisez : « On a beaucoup discuté de ce film. » (passif impersonnel au prétérit)", "answer": "**Über diesen Film wurde viel diskutiert.** (ou : Es wurde viel über diesen Film diskutiert.)" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Das Rathaus … 1905 gebaut. »", "choix": ["wird", "wurde", "würde", "worden"], "reponse": 1, "explication": "Passif prétérit (1905, action passée) : wurde + participe II." },
+    { "question": "Quel est le passif de « Man muss die Natur schützen » ?", "choix": ["Die Natur muss geschützt werden.", "Die Natur muss werden geschützt.", "Die Natur wird schützen müssen.", "Die Natur muss schützen werden."], "reponse": 0, "explication": "Modal conjugué + participe II + werden à la fin." },
+    { "question": "Que signifie « Hier wird nicht geraucht » ?", "choix": ["Ici, on fumera.", "Ici, on fumait.", "Ici, on ne fume pas.", "Ici, il y a de la fumée."], "reponse": 2, "explication": "Passif impersonnel au présent : il est interdit, on ne fume pas ici." },
+    { "question": "Quel est le participe II de « werden » dans le passif parfait ?", "choix": ["geworden", "gewerden", "werden", "worden"], "reponse": 3, "explication": "Dans le passif : ist gebaut worden ; geworden s'emploie pour « devenir » (Er ist Arzt geworden)." },
+    { "question": "Quel passif est correct pour « Man hilft den Flüchtlingen » ?", "choix": ["Die Flüchtlinge werden geholfen.", "Den Flüchtlingen wird geholfen.", "Den Flüchtlingen werden geholfen.", "Die Flüchtlinge wird geholfen."], "reponse": 1, "explication": "Helfen se construit avec le datif, qui reste au datif : passif impersonnel au singulier." },
+    { "question": "Dans « Sie wird Journalistin », werden signifie :", "choix": ["devenir", "le futur", "le passif", "le subjonctif"], "reponse": 0, "explication": "Werden + nom = devenir." },
+    { "question": "Quelle phrase décrit un ÉTAT ?", "choix": ["Die Tür wird geöffnet.", "Die Tür wurde geöffnet.", "Die Tür ist geöffnet.", "Die Tür wird öffnen."], "reponse": 2, "explication": "Sein + participe II = passif d'état (la porte est ouverte)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Propädeutische Grammatik ProGr@mm (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/progr@mm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

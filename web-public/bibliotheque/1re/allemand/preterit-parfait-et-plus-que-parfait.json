@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "id": "allemand/preterit-parfait-et-plus-que-parfait",
+  "titre": "Prétérit, parfait et plus-que-parfait",
+  "theme": "Grammaire",
+  "resume": "Raconter au passé : formation du prétérit (verbes faibles, forts, mixtes), du parfait (haben ou sein + participe II) et du plus-que-parfait, quand employer chaque temps, tableau des verbes forts à connaître, pièges et exercices corrigés.",
+  "dureeMin": 45,
+  "motsCles": ["prétérit", "parfait", "plus-que-parfait", "participe II", "verbes forts", "verbes faibles", "haben ou sein", "Präteritum", "Perfekt", "Plusquamperfekt", "récit au passé"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le **prétérit** est le temps du **récit écrit** (roman, article, histoire) : Er **kam** 1964 nach Köln. À l'oral, on l'emploie surtout pour **sein, haben**, les **verbes de modalité** et **es gab**.",
+        "Le **parfait** (haben ou sein au présent + **participe II** à la fin) est le passé de la **conversation** : Ich **habe** den Film **gesehen**. Er **ist** nach Berlin **gefahren**.",
+        "On emploie **sein** avec les verbes de **déplacement** (gehen, fahren, kommen, fliegen…), de **changement d'état** (werden, sterben, aufwachen, wachsen) et avec **sein, bleiben, passieren**.",
+        "Le **plus-que-parfait** (hatte / war + participe II) exprime une action **antérieure** à une autre action passée, notamment après **nachdem**."
+      ] },
+      { "type": "tableau", "title": "Le prétérit : terminaisons", "columns": ["Personne", "Faible : machen", "Fort : kommen", "Mixte : denken"], "rows": [
+        ["ich", "machte", "kam", "dachte"],
+        ["du", "machtest", "kamst", "dachtest"],
+        ["er / sie / es", "machte", "kam", "dachte"],
+        ["wir", "machten", "kamen", "dachten"],
+        ["ihr", "machtet", "kamt", "dachtet"],
+        ["sie / Sie", "machten", "kamen", "dachten"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Former le prétérit", "text": "**Verbes faibles** (réguliers) : radical + **-te** + terminaison (ich mach**te**, wir mach**ten**). Si le radical finit par -t ou -d : arbeit**ete**, red**ete**.\n**Verbes forts** : la **voyelle du radical change** et on ajoute les terminaisons -, -st, -, -en, -t, -en (ich kam, du kamst, er kam). Ces formes s'apprennent par cœur.\n**Verbes mixtes** (faibles irréguliers) : changement de voyelle **et** -te : bringen → brach**te**, denken → dach**te**, kennen → kann**te**, nennen → nann**te**, wissen → wuss**te**.\nAu prétérit, la **1re et la 3e personne du singulier sont identiques** et n'ont pas de -t ni de -e propre : ich war, er war ; ich kam, er kam.", "example": "Sein : war, warst, war, waren, wart, waren. Haben : hatte, hattest, hatte, hatten, hattet, hatten. Können : konnte ; müssen : musste ; dürfen : durfte ; wollen : wollte ; sollen : sollte ; mögen : mochte." },
+      { "type": "propriete", "label": "Règle", "title": "Former le participe II", "text": "**Verbes faibles** : **ge- + radical + -t** : gemacht, gewohnt, gearbeitet.\n**Verbes forts** : **ge- + radical (souvent modifié) + -en** : gekommen, geschrieben, getrunken.\n**Particule séparable** : ge- **entre** la particule et le verbe : **ein**ge**kauft**, **aus**ge**wandert**, **an**ge**kommen**.\n**Pas de ge-** avec les préfixes inséparables (be-, emp-, ent-, er-, ge-, miss-, ver-, zer-) et les verbes en **-ieren** : besucht, verloren, entdeckt, erfunden, studiert, diskutiert, emigriert.", "example": "Robert Koch hat den Tuberkulose-Erreger entdeckt. Viele Familien sind nach Amerika ausgewandert. Sie haben in Berlin studiert." },
+      { "type": "tableau", "title": "Verbes forts et mixtes à connaître (1)", "columns": ["Infinitif", "Prétérit", "Parfait", "Sens"], "rows": [
+        ["beginnen", "begann", "hat begonnen", "commencer"],
+        ["bleiben", "blieb", "ist geblieben", "rester"],
+        ["bringen", "brachte", "hat gebracht", "apporter"],
+        ["denken", "dachte", "hat gedacht", "penser"],
+        ["entscheiden", "entschied", "hat entschieden", "décider"],
+        ["fahren", "fuhr", "ist gefahren", "aller (en véhicule)"],
+        ["finden", "fand", "hat gefunden", "trouver"],
+        ["fliehen", "floh", "ist geflohen", "fuir"],
+        ["geben", "gab", "hat gegeben", "donner"],
+        ["gehen", "ging", "ist gegangen", "aller (à pied)"],
+        ["helfen", "half", "hat geholfen", "aider"],
+        ["kennen", "kannte", "hat gekannt", "connaître"],
+        ["kommen", "kam", "ist gekommen", "venir"],
+        ["lassen", "ließ", "hat gelassen", "laisser, faire faire"],
+        ["laufen", "lief", "ist gelaufen", "courir, marcher"],
+        ["lesen", "las", "hat gelesen", "lire"]
+      ] },
+      { "type": "tableau", "title": "Verbes forts et mixtes à connaître (2)", "columns": ["Infinitif", "Prétérit", "Parfait", "Sens"], "rows": [
+        ["nehmen", "nahm", "hat genommen", "prendre"],
+        ["schreiben", "schrieb", "hat geschrieben", "écrire"],
+        ["sehen", "sah", "hat gesehen", "voir"],
+        ["sein", "war", "ist gewesen", "être"],
+        ["sprechen", "sprach", "hat gesprochen", "parler"],
+        ["stehen", "stand", "hat gestanden", "être debout, se trouver"],
+        ["sterben", "starb", "ist gestorben", "mourir"],
+        ["tragen", "trug", "hat getragen", "porter"],
+        ["treffen", "traf", "hat getroffen", "rencontrer"],
+        ["tun", "tat", "hat getan", "faire"],
+        ["verlieren", "verlor", "hat verloren", "perdre"],
+        ["werden", "wurde", "ist geworden", "devenir"],
+        ["wissen", "wusste", "hat gewusst", "savoir"],
+        ["ziehen", "zog", "ist gezogen (déménager) / hat gezogen (tirer)", "déménager, tirer"],
+        ["haben", "hatte", "hat gehabt", "avoir"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Le plus-que-parfait", "text": "Il se forme avec **hatte / war** (prétérit de haben / sein) + **participe II** à la fin. Il exprime une action **terminée avant** une autre action passée. Il est obligatoire après **nachdem** quand la principale est au passé.", "example": "Nachdem die Mauer gefallen war, zogen viele Ostdeutsche in den Westen. Als ich ankam, hatte der Film schon begonnen." },
+      { "type": "methode", "title": "Raconter un parcours au passé", "steps": [
+        "Je choisis le temps de base : prétérit pour un récit écrit, parfait pour raconter à l'oral ou dans une lettre personnelle.",
+        "Je vérifie pour chaque verbe : fort, faible ou mixte ? Avec haben ou sein ?",
+        "Pour un fait antérieur, je passe au plus-que-parfait (hatte / war + participe).",
+        "J'ajoute des marqueurs de temps : damals, zuerst, dann, danach, später, schließlich, im Jahr 1961.",
+        "Je relis la place du verbe : auxiliaire en 2e position, participe à la fin."
+      ], "example": "Mein Großvater wurde 1940 in Anatolien geboren. 1964 kam er als Gastarbeiter nach Köln. Zuerst arbeitete er in einer Fabrik, dann holte er seine Familie nach. Nachdem er 30 Jahre in Deutschland gearbeitet hatte, ging er in Rente. Er ist nie in die Türkei zurückgekehrt." },
+      { "type": "attention", "title": "", "items": [
+        "**Sein** se conjugue avec **sein** au parfait : Ich **bin** in Wien **gewesen** (et non « habe gewesen »). De même : ich **bin** geblieben, er **ist** gestorben, es **ist** passiert.",
+        "**Geboren** : on dit **ich bin … geboren** (aujourd'hui vivant) et **er wurde … geboren** (personnage historique) : Goethe wurde 1749 in Frankfurt geboren.",
+        "Les verbes en **-ieren** n'ont pas de ge- : studiert, fotografiert, diskutiert (et non « gestudiert »).",
+        "**Fahren** prend sein (Ich bin nach Berlin gefahren), sauf s'il a un complément d'objet : Ich **habe** das Auto meines Vaters gefahren.",
+        "Au prétérit des verbes forts, la 1re et la 3e personne du singulier n'ont **pas de terminaison** : ich ging, er ging (et non « er ginge »)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au prétérit : « Brecht flieht 1933 aus Deutschland und lebt in Dänemark. Später geht er in die USA. »", "answer": "**Brecht floh 1933 aus Deutschland und lebte in Dänemark. Später ging er in die USA.** fliehen et gehen sont forts ; leben est faible." },
+        { "question": "Mettez au parfait : « Wir fahren nach Wien und besuchen das Belvedere. »", "answer": "**Wir sind nach Wien gefahren und haben das Belvedere besucht.** Fahren (déplacement) → sein ; besuchen (préfixe be-) → pas de ge-." },
+        { "question": "Donnez le participe II de : einkaufen, verlieren, studieren, ankommen, schreiben.", "answer": "**eingekauft, verloren, studiert, angekommen, geschrieben.**" },
+        { "question": "Reliez avec nachdem : « Lise Meitner floh nach Schweden. Hahn entdeckte die Kernspaltung. » (la fuite d'abord)", "answer": "**Nachdem Lise Meitner nach Schweden geflohen war, entdeckte Hahn die Kernspaltung.** Fliehen → war geflohen (sein)." },
+        { "question": "Complétez avec haben ou sein au parfait : « Der Zug … pünktlich angekommen. » / « Ich … gestern zu Hause geblieben. » / « Sie … mir sehr geholfen. »", "answer": "**ist** angekommen (déplacement) ; **bin** geblieben (bleiben → sein) ; **hat** geholfen (helfen → haben)." },
+        { "question": "Traduisez : « Quand il est arrivé à Berlin en 1990, le Mur était déjà tombé. »", "answer": "**Als er 1990 nach Berlin kam, war die Mauer schon gefallen.** Als (fait unique au passé) ; plus-que-parfait (war gefallen) pour l'action antérieure." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le prétérit de « gehen » à la 3e personne du singulier ?", "choix": ["gehte", "ging", "gang", "gegangen"], "reponse": 1, "explication": "Gehen est fort : ging, ist gegangen." },
+    { "question": "Complétez : « Ich … in Berlin gewesen. »", "choix": ["habe", "hatte", "bin", "wurde"], "reponse": 2, "explication": "Sein forme son parfait avec sein : ich bin gewesen." },
+    { "question": "Quel participe II est correct ?", "choix": ["gestudiert", "studiert", "gestudieren", "studieren"], "reponse": 1, "explication": "Les verbes en -ieren n'ont pas de ge- : studiert." },
+    { "question": "Quel est le prétérit de « denken » ?", "choix": ["dachte", "denkte", "dank", "gedacht"], "reponse": 0, "explication": "Denken est un verbe mixte : changement de voyelle + -te." },
+    { "question": "Quel temps emploie-t-on surtout dans un roman ou un article pour raconter ?", "choix": ["Le présent", "Le parfait", "Le futur", "Le prétérit"], "reponse": 3, "explication": "Le prétérit est le temps du récit écrit ; le parfait domine à l'oral." },
+    { "question": "Complétez : « Nachdem er das Buch gelesen …, schrieb er eine Kritik. »", "choix": ["hatte", "hat", "war", "ist"], "reponse": 0, "explication": "Plus-que-parfait avec haben (lesen) : gelesen hatte." },
+    { "question": "Quel est le participe II de « auswandern » ?", "choix": ["geauswandert", "ausgewandert", "auswandert", "ausgewandern"], "reponse": 1, "explication": "Particule séparable : aus-ge-wandert, et le parfait se fait avec sein (ist ausgewandert)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Wörterbuch zur Verbvalenz E-VALBU (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/verbvalenz" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

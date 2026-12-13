@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "nsi/tris-par-selection-et-par-insertion",
+  "titre": "Tri par sélection et tri par insertion",
+  "theme": "Algorithmique",
+  "resume": "Les deux tris au programme : principe, programme Python, déroulement sur un exemple, invariant de boucle qui prouve leur correction, terminaison, et coût quadratique dans le pire cas.",
+  "dureeMin": 50,
+  "motsCles": ["tri par sélection", "tri par insertion", "algorithme de tri", "invariant de boucle", "correction", "terminaison", "variant", "coût quadratique", "complexité", "échange"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Tri par sélection** : pour chaque position i, on **cherche le minimum** de la partie non triée (de i à la fin) et on l'**échange** avec l'élément d'indice i.",
+        "**Tri par insertion** : pour chaque élément à partir du deuxième, on l'**insère à sa place** dans la partie déjà triée à sa gauche, en **décalant** vers la droite les éléments plus grands.",
+        "Un **invariant de boucle** est une propriété vraie avant et après chaque tour ; elle permet de **prouver** que l'algorithme est correct. Pour les deux tris : après le tour i, le début du tableau `t[0..i]` est **trié**.",
+        "La **terminaison** est assurée : les boucles for sont bornées, et dans le tri par insertion la boucle while s'arrête car j diminue de 1 à chaque tour sans descendre sous 0 (**variant**).",
+        "Leur coût est **quadratique** dans le pire cas : environ n²/2 comparaisons pour n éléments. Si n double, le temps est multiplié par environ **4**.",
+        "Le tri par sélection fait **toujours** n(n − 1)/2 comparaisons ; le tri par insertion n'en fait que n − 1 sur un tableau **déjà trié** (meilleur cas)."
+      ] },
+      { "type": "partie", "title": "Le tri par sélection", "subtitle": "Chercher le minimum, l'échanger" },
+      { "type": "code", "title": "Tri par sélection en Python", "language": "python", "code": "def tri_selection(t):\n    \"\"\"Trie le tableau t dans l'ordre croissant (en place).\"\"\"\n    n = len(t)\n    for i in range(n - 1):\n        # recherche de l'indice du minimum de t[i], ..., t[n - 1]\n        i_min = i\n        for j in range(i + 1, n):\n            if t[j] < t[i_min]:\n                i_min = j\n        t[i], t[i_min] = t[i_min], t[i]    # échange\n        # invariant : t[0..i] est trié et contient les i + 1 plus petites valeurs\n\na = [5, 2, 4, 1, 3]\ntri_selection(a)\nprint(a)          # [1, 2, 3, 4, 5]", "explanation": "La boucle extérieure fixe la position i à remplir ; la boucle intérieure est une recherche de minimum dans la partie non triée. L'échange place ce minimum en position i. Après le passage i = n − 2, le dernier élément est forcément le plus grand : il n'y a pas besoin d'un dernier tour. La fonction modifie le tableau et ne renvoie rien." },
+      { "type": "tableau", "title": "Déroulement du tri par sélection sur [5, 2, 4, 1, 3]", "columns": ["Tour", "Minimum de la partie non triée", "Tableau après l'échange"], "rows": [
+        ["i = 0", "1 (indice 3)", "[1, 2, 4, 5, 3]"],
+        ["i = 1", "2 (indice 1, déjà en place)", "[1, 2, 4, 5, 3]"],
+        ["i = 2", "3 (indice 4)", "[1, 2, 3, 5, 4]"],
+        ["i = 3", "4 (indice 4)", "[1, 2, 3, 4, 5]"]
+      ] },
+      { "type": "partie", "title": "Le tri par insertion", "subtitle": "Insérer dans la partie triée" },
+      { "type": "code", "title": "Tri par insertion en Python", "language": "python", "code": "def tri_insertion(t):\n    \"\"\"Trie le tableau t dans l'ordre croissant (en place).\"\"\"\n    for i in range(1, len(t)):\n        x = t[i]                      # valeur à insérer\n        j = i\n        while j > 0 and t[j - 1] > x:\n            t[j] = t[j - 1]           # décalage vers la droite\n            j = j - 1\n        t[j] = x\n        # invariant : t[0..i] est trié\n\nb = [5, 2, 4, 1, 3]\ntri_insertion(b)\nprint(b)          # [1, 2, 3, 4, 5]", "explanation": "On met de côté la valeur x = t[i]. Tant que l'élément à gauche est plus grand que x, on le décale d'une case vers la droite. Quand on rencontre un élément plus petit ou égal, ou le début du tableau, on pose x dans la case libérée. L'ordre des tests j > 0 and t[j - 1] > x est important : si j vaut 0, Python n'évalue pas t[j - 1]." },
+      { "type": "tableau", "title": "Déroulement du tri par insertion sur [5, 2, 4, 1, 3]", "columns": ["Tour", "Valeur insérée", "Tableau après insertion"], "rows": [
+        ["i = 1", "2 : passe devant 5", "[2, 5, 4, 1, 3]"],
+        ["i = 2", "4 : passe devant 5", "[2, 4, 5, 1, 3]"],
+        ["i = 3", "1 : passe devant 5, 4 et 2", "[1, 2, 4, 5, 3]"],
+        ["i = 4", "3 : passe devant 5 et 4", "[1, 2, 3, 4, 5]"]
+      ] },
+      { "type": "partie", "title": "Correction, terminaison, coût", "subtitle": "Prouver et mesurer" },
+      { "type": "propriete", "label": "Invariants", "title": "Ce qui prouve que les tris sont corrects", "text": "Tri par sélection : à la fin du tour i, t[0..i] est trié et contient les i + 1 plus petites valeurs du tableau. Tri par insertion : à la fin du tour i, t[0..i] contient les i + 1 premières valeurs de départ, triées. Dans les deux cas, le tableau reste une permutation du tableau de départ (on ne fait qu'échanger ou décaler).", "example": "À la fin du dernier tour, l'invariant porte sur tout le tableau : il est trié. Pour la sélection, il suffit d'aller jusqu'à i = n − 2 : les n − 1 plus petites valeurs sont triées au début, donc la dernière case contient la plus grande." },
+      { "type": "methode", "title": "Prouver la correction avec un invariant", "steps": [
+        "J'énonce la propriété (l'invariant) que je veux vraie après chaque tour de boucle.",
+        "Initialisation : je vérifie qu'elle est vraie avant le premier tour (ou après le premier).",
+        "Conservation : je montre que si elle est vraie avant un tour, elle l'est encore après.",
+        "Conclusion : à la sortie de la boucle, l'invariant donne le résultat voulu (le tableau entier est trié)."
+      ], "example": "Insertion : avant le tour i = 1, t[0..0] (un seul élément) est trié. Si t[0..i − 1] est trié, le tour i décale vers la droite les éléments plus grands que x et pose x juste après le dernier élément inférieur ou égal : t[0..i] est trié. Après le dernier tour (i = n − 1), t[0..n − 1], c'est-à-dire tout le tableau, est trié." },
+      { "type": "tableau", "title": "Comparaison des deux tris (n éléments)", "columns": ["", "Tri par sélection", "Tri par insertion"], "rows": [
+        ["Principe", "Chercher le minimum et l'échanger", "Insérer chaque élément dans la partie triée"],
+        ["Comparaisons, pire cas", "n(n − 1)/2", "n(n − 1)/2 (tableau trié à l'envers)"],
+        ["Comparaisons, meilleur cas", "n(n − 1)/2 (toujours)", "n − 1 (tableau déjà trié)"],
+        ["Coût dans le pire cas", "Quadratique", "Quadratique"],
+        ["Pour n = 1 000", "499 500 comparaisons", "Entre 999 et 499 500 comparaisons"]
+      ] },
+      { "type": "texte", "title": "Pourquoi « quadratique » ?", "text": "Pour le tri par sélection, la recherche du minimum fait n − 1 comparaisons au premier tour, n − 2 au deuxième, …, 1 au dernier : en tout 1 + 2 + … + (n − 1) = n(n − 1)/2, soit environ n²/2. Le coût est proportionnel à n² : on dit qu'il est **quadratique**. Doubler la taille du tableau multiplie le temps par environ 4 ; le multiplier par 10 multiplie le temps par environ 100.\n\nPour de grands tableaux, on utilise des tris plus rapides : la fonction `sorted` de Python fait de l'ordre de n × log(n) comparaisons." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Dans la sélection, la boucle intérieure commence à **i + 1**, pas à 0 : le début du tableau est déjà trié.",
+        "L'échange s'écrit `t[i], t[i_min] = t[i_min], t[i]` ; écrire `t[i] = t[i_min]` puis `t[i_min] = t[i]` perd une valeur.",
+        "Dans l'insertion, il faut **mémoriser** `x = t[i]` avant de décaler, sinon la valeur est écrasée.",
+        "Ces fonctions trient **en place** : elles modifient le tableau et renvoient None (`a = tri_selection(a)` met None dans a).",
+        "Un tri par insertion sur un tableau presque trié est rapide ; un tri par sélection ne profite jamais d'un tableau déjà trié."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Dérouler le tri par insertion sur [3, 7, 1, 9] en donnant le tableau après chaque tour.", "answer": "i = 1 : 7 est déjà après 3, [3, 7, 1, 9]. i = 2 : 1 passe devant 7 et 3, [1, 3, 7, 9]. i = 3 : 9 est déjà en place, [1, 3, 7, 9]." },
+        { "question": "Dérouler le tri par sélection sur [3, 7, 1, 9].", "answer": "i = 0 : le minimum de tout le tableau est 1 (indice 2), échange avec 3 : [1, 7, 3, 9]. i = 1 : le minimum de [7, 3, 9] est 3 (indice 2), échange avec 7 : [1, 3, 7, 9]. i = 2 : le minimum de [7, 9] est 7, déjà en place : [1, 3, 7, 9]." },
+        { "question": "Combien de comparaisons fait le tri par sélection pour un tableau de 10 éléments ? Et de 1 000 ?", "answer": "n(n − 1)/2 : 10 × 9 / 2 = 45 pour 10 éléments ; 1 000 × 999 / 2 = 499 500 pour 1 000 éléments." },
+        { "question": "Le tri par insertion d'un tableau trié à l'envers de 2 000 éléments prend 0,15 s. Estimer le temps pour 4 000 éléments.", "answer": "Le coût est quadratique : en doublant n, le temps est multiplié par environ 2² = 4, soit environ 0,6 s." },
+        { "question": "Modifier le tri par insertion pour trier dans l'ordre décroissant.", "answer": "Il suffit de changer la comparaison de la boucle while : while j > 0 and t[j - 1] < x. Les éléments plus petits que x sont décalés vers la droite. Sur [4, 9, 1, 7], on obtient [9, 7, 4, 1]." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Le tri par sélection consiste à :", "choix": ["insérer chaque élément dans la partie triée", "chercher le minimum de la partie non triée et l'échanger avec le premier élément de cette partie", "comparer les éléments voisins et les échanger", "couper le tableau en deux"], "reponse": 1, "explication": "On sélectionne le minimum et on le met à sa place définitive." },
+    { "question": "Combien de comparaisons fait le tri par sélection sur 5 éléments ?", "choix": ["5", "25", "10", "4"], "reponse": 2, "explication": "4 + 3 + 2 + 1 = 10 = 5 × 4 / 2." },
+    { "question": "Quel est le meilleur cas du tri par insertion ?", "choix": ["Un tableau déjà trié", "Un tableau trié à l'envers", "Un tableau de valeurs négatives", "Il n'y en a pas"], "reponse": 0, "explication": "Chaque élément est comparé une seule fois à son voisin de gauche : n − 1 comparaisons." },
+    { "question": "Si on multiplie la taille du tableau par 10, le temps d'un tri quadratique est multiplié par environ :", "choix": ["10", "20", "1 000", "100"], "reponse": 3, "explication": "10² = 100." },
+    { "question": "Quel invariant prouve le tri par insertion ?", "choix": ["Le tableau ne change pas", "Après le tour i, le début t[0..i] est trié", "Le dernier élément est le plus petit", "j est toujours positif"], "reponse": 1, "explication": "À la fin, cet invariant porte sur tout le tableau." },
+    { "question": "Que vaut a après `a = [3, 1, 2]` puis `a = tri_insertion(a)` ?", "choix": ["[1, 2, 3]", "[3, 1, 2]", "None", "Une erreur"], "reponse": 2, "explication": "La fonction trie en place et renvoie None, qui est affecté à a." },
+    { "question": "Pourquoi la boucle while du tri par insertion se termine-t-elle ?", "choix": ["j diminue de 1 à chaque tour et la boucle s'arrête quand j vaut 0", "Parce que x augmente", "Parce que le tableau est trié", "Elle peut ne pas se terminer"], "reponse": 0, "explication": "j est un variant : entier positif qui diminue strictement." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Tri par sélection (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Tri_par_s%C3%A9lection" },
+    { "titre": "Tri par insertion (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Tri_par_insertion" }
+  ],
+  "videos": [
+    { "youtube": "jKEoj-sKvVQ", "titre": "Tri par sélection : principe, animation, Python, complexité", "chaine": "Cédric Gerland", "minutes": 15 },
+    { "youtube": "VHsxXqlzhd4", "titre": "Tri par insertion : principe, animation, Python, complexité", "chaine": "Cédric Gerland", "minutes": 15 }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

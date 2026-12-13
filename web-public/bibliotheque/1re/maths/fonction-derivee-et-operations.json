@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "id": "maths/fonction-derivee-et-operations",
+  "titre": "Fonction dérivée : dérivées usuelles et opérations",
+  "theme": "Analyse",
+  "resume": "Le point de vue global de la dérivation : fonction dérivée, dérivées des fonctions de référence (carré, cube, inverse, racine carrée, puissances entières) et règles de calcul pour une somme, un produit, un inverse et un quotient, avec les démonstrations au programme.",
+  "dureeMin": 45,
+  "motsCles": ["fonction dérivée", "dérivable sur un intervalle", "dérivées usuelles", "dérivée d'un produit", "dérivée d'un quotient", "dérivée de l'inverse", "dérivée de x puissance n", "racine carrée", "fonction inverse", "calcul de dérivées"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "f est **dérivable sur un intervalle I** si elle est dérivable en tout réel a de I. La **fonction dérivée** f' associe à chaque x de I le nombre dérivé f'(x).",
+        "Dérivées à connaître : (x²)' = 2x, (x³)' = 3x², (xⁿ)' = nxⁿ⁻¹ pour n entier relatif (avec x ≠ 0 si n < 0), (1/x)' = −1/x², (√x)' = 1/(2√x) sur ]0 ; +∞[.",
+        "Opérations : (u + v)' = u' + v' ; (ku)' = ku' ; **(uv)' = u'v + uv'** ; **(1/v)' = −v'/v²** ; **(u/v)' = (u'v − uv')/v²** (là où v ne s'annule pas).",
+        "Méthode : reconnaître la forme de l'expression (somme, produit, quotient), nommer u et v, calculer u' et v', appliquer la formule, puis simplifier ou factoriser.",
+        "La racine carrée est définie sur [0 ; +∞[ mais dérivable seulement sur ]0 ; +∞[."
+      ] },
+      { "type": "partie", "title": "Dérivées des fonctions de référence", "subtitle": "À connaître par cœur" },
+      { "type": "tableau", "title": "Dérivées usuelles", "columns": ["Fonction f(x)", "Dérivée f'(x)", "Dérivable sur"], "rows": [
+        ["k (constante)", "0", "ℝ"],
+        ["mx + p", "m", "ℝ"],
+        ["x²", "2x", "ℝ"],
+        ["x³", "3x²", "ℝ"],
+        ["xⁿ (n entier, n ≥ 1)", "nxⁿ⁻¹", "ℝ"],
+        ["1/x", "−1/x²", "]−∞ ; 0[ et ]0 ; +∞["],
+        ["1/xⁿ = x⁻ⁿ (n entier, n ≥ 1)", "−n/xⁿ⁺¹ = −nx⁻ⁿ⁻¹", "]−∞ ; 0[ et ]0 ; +∞["],
+        ["√x", "1/(2√x)", "]0 ; +∞["]
+      ] },
+      { "type": "propriete", "label": "Démonstration", "title": "Dérivée de la fonction carré", "text": "Pour tout réel x et h ≠ 0 : [(x + h)² − x²]/h = (2xh + h²)/h = 2x + h. Quand h tend vers 0, ce taux tend vers 2x. La fonction carré est dérivable sur ℝ et sa dérivée est x ↦ 2x.", "example": "" },
+      { "type": "propriete", "label": "Démonstration", "title": "Dérivée de la fonction inverse", "text": "Pour x ≠ 0 et h ≠ 0 assez petit pour que x + h ≠ 0 : [1/(x + h) − 1/x]/h = [x − (x + h)]/[x(x + h)h] = −1/[x(x + h)]. Quand h tend vers 0, x(x + h) tend vers x², donc le taux tend vers −1/x². La fonction inverse est dérivable sur ]−∞ ; 0[ et sur ]0 ; +∞[, de dérivée x ↦ −1/x².", "example": "" },
+      { "type": "partie", "title": "Opérations sur les fonctions dérivables", "subtitle": "Somme, produit, inverse, quotient" },
+      { "type": "formules", "title": "Règles de calcul (u et v dérivables sur I, k réel)", "items": [
+        { "formula": "(u + v)' = u' + v'", "legend": "La dérivée d'une somme est la somme des dérivées." },
+        { "formula": "(ku)' = ku'", "legend": "Un coefficient constant reste en facteur : (5x³)' = 15x²." },
+        { "formula": "(uv)' = u'v + uv'", "legend": "Dérivée d'un produit : surtout pas u'v'." },
+        { "formula": "(1/v)' = −v'/v²", "legend": "Sur un intervalle où v ne s'annule pas." },
+        { "formula": "(u/v)' = (u'v − uv')/v²", "legend": "Sur un intervalle où v ne s'annule pas. Attention à l'ordre au numérateur : u'v d'abord." }
+      ] },
+      { "type": "propriete", "label": "Démonstration", "title": "Dérivée d'un produit", "text": "On écrit u(x + h)v(x + h) − u(x)v(x) = [u(x + h) − u(x)] × v(x + h) + u(x) × [v(x + h) − v(x)]. En divisant par h : le premier crochet divisé par h tend vers u'(x) et v(x + h) tend vers v(x) (on l'admet pour une fonction dérivable) ; le second crochet divisé par h tend vers v'(x). Le taux tend donc vers u'(x)v(x) + u(x)v'(x).", "example": "Vérification sur un cas simple : p(x) = x²(x − 3). Avec la formule : 2x(x − 3) + x² × 1 = 3x² − 6x. En développant d'abord : p(x) = x³ − 3x², donc p'(x) = 3x² − 6x." },
+      { "type": "methode", "title": "Calculer une dérivée pas à pas", "steps": [
+        "Préciser l'intervalle où la fonction est dérivable (attention aux valeurs interdites et à la racine carrée en 0).",
+        "Reconnaître la forme : somme, produit k × u, produit u × v, inverse 1/v, quotient u/v.",
+        "Écrire u, u', v, v' sur une ligne à part.",
+        "Appliquer la formule sans rien développer d'abord.",
+        "Simplifier le numérateur ; garder le dénominateur v² sous forme de carré, utile pour étudier le signe."
+      ], "example": "h(x) = (x − 1)/(x + 2) sur ]−2 ; +∞[ : u = x − 1, u' = 1, v = x + 2, v' = 1. h'(x) = [1 × (x + 2) − (x − 1) × 1]/(x + 2)² = 3/(x + 2)²." },
+      { "type": "exemple", "title": "Quatre dérivées classiques", "statement": "Calculer la dérivée de : a) f(x) = 3x⁴ − 5x² + 2x − 7 sur ℝ ; b) g(x) = (2x + 1)√x sur ]0 ; +∞[ ; c) k(x) = 1/(x² + 1) sur ℝ ; d) m(x) = 5/x³ sur ]0 ; +∞[.", "solution": "a) f'(x) = 12x³ − 10x + 2. b) Produit avec u = 2x + 1, u' = 2, v = √x, v' = 1/(2√x) : g'(x) = 2√x + (2x + 1)/(2√x) = [4x + 2x + 1]/(2√x) = (6x + 1)/(2√x) (on a écrit 2√x = 4x/(2√x)). c) Inverse avec v = x² + 1, qui ne s'annule jamais, et v' = 2x : k'(x) = −2x/(x² + 1)². d) m(x) = 5x⁻³, donc m'(x) = 5 × (−3)x⁻⁴ = −15/x⁴." },
+      { "type": "exemple", "title": "Utiliser la dérivée pour une tangente", "statement": "f(x) = x³ − 2x. Déterminer l'équation de la tangente à la courbe de f au point d'abscisse 1.", "solution": "f'(x) = 3x² − 2, donc f'(1) = 1 et f(1) = 1 − 2 = −1. Tangente : y = f(1) + f'(1)(x − 1) = −1 + (x − 1), soit y = x − 2." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "(uv)' n'est pas u'v' : (x × x)' = 2x, alors que 1 × 1 = 1.",
+        "Dans (u/v)', le signe moins et l'ordre comptent : u'v − uv', pas uv' − u'v.",
+        "La dérivée de 1/x est −1/x² : ne pas oublier le signe moins.",
+        "(√x)' = 1/(2√x) n'existe pas en 0 : on dérive sur ]0 ; +∞[.",
+        "Une constante isolée disparaît à la dérivation, mais un coefficient multiplicatif reste : (7)' = 0 et (7x)' = 7.",
+        "Pour 5/x³, passer par 5x⁻³ ou par la formule de l'inverse : ne pas écrire 5/(3x²)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Dériver f(x) = −2x³ + 4x² − x + 5 sur ℝ.", "answer": "f'(x) = −6x² + 8x − 1." },
+        { "question": "Dériver g(x) = x√x sur ]0 ; +∞[.", "answer": "Produit : u = x, u' = 1, v = √x, v' = 1/(2√x). g'(x) = √x + x/(2√x) = √x + √x/2 = (3/2)√x (car x/√x = √x)." },
+        { "question": "Dériver h(x) = (3x − 1)/(2x + 4) sur ]−2 ; +∞[.", "answer": "u = 3x − 1, u' = 3, v = 2x + 4, v' = 2. h'(x) = [3(2x + 4) − 2(3x − 1)]/(2x + 4)² = (6x + 12 − 6x + 2)/(2x + 4)² = 14/(2x + 4)²." },
+        { "question": "Dériver k(x) = 4/x² sur ]0 ; +∞[.", "answer": "k(x) = 4x⁻², donc k'(x) = 4 × (−2)x⁻³ = −8/x³." },
+        { "question": "Dériver l(x) = (x² + 1)(1 − 2x) sur ℝ de deux façons.", "answer": "Produit : 2x(1 − 2x) + (x² + 1)(−2) = 2x − 4x² − 2x² − 2 = −6x² + 2x − 2. En développant : l(x) = −2x³ + x² − 2x + 1, donc l'(x) = −6x² + 2x − 2. Les deux calculs concordent." },
+        { "question": "f(x) = 1/x. En quels points de la courbe la tangente a-t-elle pour coefficient directeur −4 ?", "answer": "f'(x) = −1/x² = −4 ⇔ x² = 1/4 ⇔ x = 1/2 ou x = −1/2. Ce sont les points (1/2 ; 2) et (−1/2 ; −2)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la dérivée de x ↦ x⁵ ?", "choix": ["x⁴", "5x⁴", "5x⁵", "4x⁵"], "reponse": 1, "explication": "(xⁿ)' = nxⁿ⁻¹, donc (x⁵)' = 5x⁴." },
+    { "question": "Quelle est la dérivée de x ↦ √x sur ]0 ; +∞[ ?", "choix": ["1/(2√x)", "2√x", "√x/2", "1/√x"], "reponse": 0, "explication": "Formule à connaître : (√x)' = 1/(2√x)." },
+    { "question": "Si f(x) = x² × √x, on utilise la formule :", "choix": ["(u + v)' = u' + v'", "(u/v)' = (u'v − uv')/v²", "(uv)' = u'v + uv'", "(1/v)' = −v'/v²"], "reponse": 2, "explication": "C'est un produit de deux fonctions." },
+    { "question": "La dérivée de x ↦ 1/(3x + 1), là où elle est définie, est :", "choix": ["1/3", "−1/(3x + 1)²", "3/(3x + 1)²", "−3/(3x + 1)²"], "reponse": 3, "explication": "(1/v)' = −v'/v² avec v = 3x + 1 et v' = 3." },
+    { "question": "Quelle est la dérivée de x ↦ 4x³ − 2x + 9 ?", "choix": ["12x² − 2", "12x² − 2x", "4x² − 2", "12x² + 7"], "reponse": 0, "explication": "(4x³)' = 12x², (−2x)' = −2 et (9)' = 0." },
+    { "question": "Quelle est la dérivée de x ↦ 1/x² sur ]0 ; +∞[ ?", "choix": ["1/(2x)", "−1/x³", "−2/x³", "2/x³"], "reponse": 2, "explication": "1/x² = x⁻², de dérivée −2x⁻³ = −2/x³." },
+    { "question": "La fonction racine carrée est dérivable sur :", "choix": ["ℝ", "[0 ; +∞[", "]0 ; +∞[", "]−∞ ; 0["], "reponse": 2, "explication": "Elle est définie en 0 mais n'y est pas dérivable." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Dérivée (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/D%C3%A9riv%C3%A9e" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

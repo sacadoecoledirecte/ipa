@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "hggsp",
+  "nom": "HGGSP (histoire-géo, géopolitique, sciences politiques)",
+  "court": "HGSP",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "specialite",
+  "series": [],
+  "programme": { "titre": "Programme de spécialité histoire-géographie, géopolitique et sciences politiques de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+  "chapitres": [
+    "democratie-directe-et-democratie-representative",
+    "avancees-et-reculs-des-democraties",
+    "union-europeenne-et-democratie",
+    "essor-et-declin-des-puissances",
+    "formes-indirectes-de-la-puissance",
+    "puissance-des-etats-unis-aujourd-hui",
+    "tracer-des-frontieres",
+    "les-frontieres-en-debat",
+    "frontieres-internes-et-externes-de-l-union-europeenne",
+    "revolutions-techniques-de-l-information",
+    "liberte-ou-controle-de-l-information",
+    "l-information-a-l-heure-d-internet",
+    "pouvoir-et-religion-des-liens-historiques",
+    "etats-et-religions-une-inegale-secularisation",
+    "etat-et-religions-en-inde"
+  ]
+}

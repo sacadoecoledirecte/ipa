@@ -1,0 +1,167 @@
+{
+  "format": 1,
+  "id": "svt/zones-de-convergence-subduction-et-collision",
+  "titre": "Les zones de convergence : subduction et collision",
+  "theme": "La dynamique interne de la Terre",
+  "resume": "Subduction (plan de Wadati-Benioff, magmatisme hydraté, métamorphisme et déshydratation du panneau plongeant, moteur des plaques) puis collision continentale (raccourcissement, empilement, plis, failles, nappes de charriage).",
+  "dureeMin": 50,
+  "motsCles": ["subduction", "collision", "convergence", "plan de Wadati-Benioff", "andésite", "volcanisme explosif", "fusion partielle", "coin de manteau", "schiste bleu", "éclogite", "chevauchement", "nappe de charriage", "Himalaya"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Dans une **zone de subduction**, la lithosphère océanique, devenue dense en vieillissant, **plonge** dans le manteau sous une autre plaque (la plaque chevauchante). Les séismes dessinent le **plan de Wadati-Benioff**.",
+          "Sur la plaque chevauchante, un **magmatisme** produit un **volcanisme explosif** (andésites, rhyolites) et des **roches plutoniques** (granitoïdes). Leurs minéraux montrent que les magmas sont **riches en eau**.",
+          "Ces magmas viennent de la **fusion partielle du coin de manteau**, rendue possible par son **hydratation**. L'eau provient de la **déshydratation** des minéraux du panneau plongeant, hydratés à la dorsale.",
+          "La subduction est surtout entraînée par la **densité** de la lithosphère plongeante : c'est la branche descendante d'une **convection** qui implique les plaques et tout le manteau.",
+          "Dans une **zone de collision**, deux lithosphères continentales, peu denses, s'affrontent : la croûte **s'épaissit** par **raccourcissement** et **empilement**, attestés par des **plis, failles inverses, chevauchements et nappes de charriage**."
+        ]
+      },
+      { "type": "partie", "title": "Les zones de subduction", "subtitle": "Quand une plaque plonge sous une autre" },
+      {
+        "type": "texte",
+        "title": "Une zone de subduction décrite en coupe",
+        "text": "En partant de l'océan vers la plaque chevauchante, on rencontre : la plaine abyssale, puis une **fosse océanique** très profonde (jusqu'à environ 11 km dans le Pacifique), où la plaque océanique commence à plonger ; parfois un **prisme d'accrétion**, empilement de sédiments raclés sur la plaque plongeante ; puis, à une centaine de kilomètres ou plus de la fosse, un **arc volcanique** : chapelet d'îles (Japon, Antilles) ou chaîne de montagnes sur un continent (Andes).\n\nEn profondeur, la plaque plongeante (le **panneau plongeant**) s'enfonce en biais dans le manteau. Les foyers des séismes s'alignent le long de ce panneau jusqu'à environ 700 km : c'est le **plan de Wadati-Benioff**. Le **flux géothermique** est faible près de la fosse (la plaque plongeante est froide) et fort sous l'arc volcanique (arrivée de magmas)."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Subduction", "definition": "Plongement d'une lithosphère océanique sous une autre plaque, dans le manteau." },
+          { "term": "Plaque chevauchante", "definition": "Plaque sous laquelle plonge la lithosphère océanique ; elle porte l'arc volcanique." },
+          { "term": "Coin de manteau", "definition": "Partie du manteau située entre le panneau plongeant et la plaque chevauchante." },
+          { "term": "Minéral hydroxylé", "definition": "Minéral qui contient des groupements OH dans sa structure, comme les **amphiboles** (hornblende) et les **micas** (biotite). Sa présence indique un magma riche en eau." },
+          { "term": "Métamorphisme", "definition": "Transformation d'une roche à l'état solide, sous l'effet de changements de pression et de température : ses minéraux sont remplacés par d'autres, stables dans les nouvelles conditions." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les roches magmatiques des zones de subduction",
+        "columns": ["Roche", "Structure et mise en place", "Minéraux caractéristiques"],
+        "rows": [
+          ["Andésite", "Volcanique, microlitique : magma refroidi rapidement en surface", "Plagioclase, **amphibole**, pyroxène"],
+          ["Rhyolite", "Volcanique, souvent riche en verre", "Quartz, feldspaths, parfois **biotite**"],
+          ["Granitoïdes (granodiorite, granite)", "Plutoniques, grenues : magma cristallisé lentement en profondeur", "Quartz, feldspaths, **biotite**, **amphibole**"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "D'où viennent les magmas des zones de subduction ?",
+        "steps": [
+          "À la dorsale, l'hydrothermalisme a **hydraté** la croûte océanique et le haut du manteau (minéraux hydratés).",
+          "Pendant la subduction, la pression et la température augmentent : les roches du panneau plongeant subissent un **métamorphisme** et leurs minéraux hydratés se **déshydratent**.",
+          "L'eau libérée monte dans le **coin de manteau** situé au-dessus.",
+          "L'eau **abaisse la température de fusion** de la péridotite : vers 100 km de profondeur, le coin de manteau hydraté **fond partiellement**.",
+          "Les magmas formés, riches en eau, montent. Certains atteignent la surface : **volcanisme explosif** (l'eau et les gaz, piégés dans un magma visqueux, se libèrent brutalement). D'autres cristallisent en profondeur et forment des **massifs plutoniques**.",
+          "Pendant leur ascension, les magmas se modifient (cristallisation de certains minéraux, mélange avec la croûte) : d'où la **diversité** des roches (andésites, rhyolites…)."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Le métamorphisme du panneau plongeant",
+        "columns": ["Roche (de la moins à la plus profonde)", "Minéraux repères", "Teneur en eau"],
+        "rows": [
+          ["Métagabbro de la dorsale (gabbro hydraté)", "Plagioclase, **hornblende**, chlorite", "Minéraux très hydratés"],
+          ["Schiste bleu", "**Glaucophane** (amphibole bleue), plagioclase", "Moins d'eau"],
+          ["Éclogite", "**Grenat** (rouge) et **jadéite** (pyroxène vert)", "Presque plus d'eau : minéraux **anhydres**"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter le diagramme de phases de la péridotite",
+        "steps": [
+          "Je repère les axes : température en abscisse, profondeur (ou pression) en ordonnée, croissante vers le bas.",
+          "Je repère les deux courbes de début de fusion (**solidus**) : celle de la péridotite **sèche** et celle de la péridotite **hydratée**, située à plus basse température.",
+          "Je place le point qui correspond aux conditions du coin de manteau (profondeur et température données).",
+          "Si ce point est à droite d'un solidus (plus chaud), la péridotite correspondante fond partiellement ; s'il est à gauche, elle reste solide.",
+          "Je conclus sur le rôle de l'eau."
+        ],
+        "example": "Vers 100 km, le coin de manteau est à environ 1 100 °C (valeur du document). Le solidus de la péridotite sèche y est d'environ 1 500 °C et celui de la péridotite hydratée d'environ 1 000 °C. Le point est à gauche du solidus sec mais à droite du solidus hydraté : seule une péridotite hydratée fond. L'arrivée d'eau venue du panneau plongeant explique donc la fusion partielle."
+      },
+      {
+        "type": "texte",
+        "title": "Ce qui fait bouger les plaques",
+        "text": "En vieillissant, la lithosphère océanique se refroidit et devient **plus dense** que l'asthénosphère : elle est en **déséquilibre** et tend à s'enfoncer. Une fois la subduction amorcée, le panneau plongeant, de plus en plus dense en profondeur (formation d'éclogite), **tire** le reste de la plaque derrière lui.\n\nOn constate d'ailleurs que les plaques bordées sur une grande longueur par des zones de subduction (Pacifique, Nazca, Cocos) sont **les plus rapides** (plusieurs centimètres par an), alors que les plaques sans subduction notable sur leurs bords (Eurasie, Afrique) sont lentes.\n\nLes plaques font partie d'une **convection** qui implique tout le manteau : les panneaux plongeants, froids et denses, forment les **courants descendants** ; ils participent en retour à la mise en place de **courants ascendants** ailleurs."
+      },
+      { "type": "partie", "title": "Les zones de collision", "subtitle": "Quand deux continents s'affrontent" },
+      {
+        "type": "texte",
+        "title": "De la subduction à la collision",
+        "text": "Quand une lithosphère océanique a été entièrement engloutie par subduction, les deux continents qui la bordaient entrent en contact. La lithosphère continentale, **peu dense**, ne s'enfonce pas profondément dans le manteau : les deux blocs, de même densité, s'affrontent. C'est la **collision**.\n\nLa croûte est alors **raccourcie** horizontalement et ses roches sont **empilées** : elle **s'épaissit**, jusqu'à environ 70 km sous l'Himalaya et le Tibet. Une partie de cet épaississement forme les reliefs ; l'autre forme en profondeur une **racine crustale**, visible sur les profils sismiques (ECORS dans les Alpes et les Pyrénées) par un Moho plus profond.\n\nL'Himalaya résulte de la collision entre l'Inde et l'Asie, commencée il y a environ 50 millions d'années ; les Alpes et les Pyrénées sont aussi des chaînes de collision."
+      },
+      {
+        "type": "definitions",
+        "title": "Les marqueurs du raccourcissement et de l'empilement",
+        "items": [
+          { "term": "Pli", "definition": "Couches de roches courbées sous l'effet d'une compression, sans cassure. Un pli en forme d'arche est un anticlinal, en forme de cuvette un synclinal." },
+          { "term": "Faille inverse", "definition": "Cassure due à une **compression** : le bloc situé au-dessus du plan de faille **remonte** par rapport à l'autre. Elle raccourcit et épaissit les terrains." },
+          { "term": "Chevauchement", "definition": "Faille inverse peu inclinée sur laquelle un ensemble de roches glisse **par-dessus** un autre : on trouve alors des roches plus anciennes posées sur des roches plus récentes." },
+          { "term": "Nappe de charriage", "definition": "Vaste ensemble de roches déplacé sur des dizaines de kilomètres par un chevauchement, loin de son lieu d'origine." },
+          { "term": "Ophiolite", "definition": "Fragment de lithosphère océanique (péridotites, gabbros, basaltes) retrouvé dans une chaîne de montagnes : la trace d'un océan disparu (exemple : le Chenaillet, dans les Alpes)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer un raccourcissement",
+        "steps": [
+          "Je mesure ou je reconstitue la longueur initiale L₀ des couches, avant déformation (en « dépliant » les plis et en remettant les blocs en place).",
+          "Je mesure la longueur actuelle L de la même portion de terrain.",
+          "Je calcule le raccourcissement : L₀ − L (en km).",
+          "Je peux l'exprimer en pourcentage : (L₀ − L) / L₀ × 100."
+        ],
+        "example": "Une couche dépliée mesure 150 km ; elle n'occupe plus que 100 km aujourd'hui. Raccourcissement : 150 − 100 = 50 km, soit 50 / 150 × 100 ≈ 33 %."
+      },
+      {
+        "type": "carte",
+        "center": "Zones de convergence",
+        "branches": [
+          { "title": "Subduction", "items": ["Lithosphère océanique dense qui plonge", "Fosse, plan de Wadati-Benioff", "Moteur des plaques"] },
+          { "title": "Magmatisme", "items": ["Coin de manteau hydraté", "Fusion partielle vers 100 km", "Andésites, rhyolites, granitoïdes"] },
+          { "title": "Métamorphisme", "items": ["Schiste bleu puis éclogite", "Déshydratation du panneau", "Eau libérée vers le manteau"] },
+          { "title": "Collision", "items": ["Deux lithosphères continentales", "Raccourcissement et empilement", "Plis, failles inverses, nappes"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ce n'est pas la plaque plongeante qui fond : c'est le **coin de manteau** au-dessus d'elle, hydraté par l'eau qu'elle libère.",
+          "L'eau ne réchauffe pas le manteau : elle **abaisse sa température de fusion**.",
+          "Les volcans de subduction sont **explosifs** (magmas visqueux et riches en eau et en gaz), contrairement aux volcans de dorsale.",
+          "Une faille **normale** témoigne d'un étirement (dorsale), une faille **inverse** d'une compression (collision).",
+          "La croûte continentale n'entre pas en subduction profonde car elle est **trop peu dense** : c'est pourquoi la convergence de deux continents produit une collision."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un échantillon d'andésite contient des cristaux d'amphibole. Qu'en déduire sur le magma d'origine ?", "answer": "L'amphibole est un minéral hydroxylé : elle contient des groupements OH dans sa structure. Sa présence indique que le magma était riche en eau, ce qui est caractéristique des magmas des zones de subduction, issus de la fusion d'un manteau hydraté." },
+          { "question": "On observe dans les Alpes une roche à grenat et jadéite contenant des restes de glaucophane. Quelle histoire raconte-t-elle ?", "answer": "C'est une éclogite, roche formée à très haute pression. Les restes de glaucophane montrent qu'elle est passée par l'état de schiste bleu. Elle provient donc d'une croûte océanique (gabbro) entraînée en subduction, de plus en plus profondément, et qui s'est déshydratée en se transformant : schiste bleu puis éclogite. Elle témoigne d'une ancienne subduction, avant la collision alpine." },
+          { "question": "Expliquer pourquoi les plaques Pacifique et Nazca se déplacent plus vite que la plaque eurasienne.", "answer": "Les plaques Pacifique et Nazca sont bordées par de longues zones de subduction. Leur lithosphère océanique, ancienne et dense, plonge dans le manteau et tire le reste de la plaque : c'est un moteur puissant. La plaque eurasienne n'a pratiquement pas de bordure en subduction : elle ne bénéficie pas de cette traction et se déplace lentement." },
+          { "question": "Une série de couches sédimentaires montre des calcaires de 150 Ma posés sur des marnes de 50 Ma, séparés par une surface peu inclinée. Interpréter.", "answer": "Normalement, les couches les plus anciennes sont en dessous. Ici, des roches plus anciennes reposent sur des roches plus récentes : elles ont été déplacées par-dessus le long d'une faille inverse peu inclinée. C'est un chevauchement, marqueur de raccourcissement et d'empilement dans une zone de collision." },
+          { "question": "Lors d'une collision, une couche de 300 km de long est raccourcie à 180 km. Calculer le raccourcissement en km et en pourcentage.", "answer": "Raccourcissement : 300 − 180 = 120 km. En pourcentage : 120 / 300 × 100 = 40 %." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que dessinent les foyers des séismes dans une zone de subduction ?", "choix": ["Un plan horizontal à 10 km", "Un plan incliné plongeant sous la plaque chevauchante", "Un cercle autour du volcan", "Une ligne le long de la dorsale"], "reponse": 1, "explication": "C'est le plan de Wadati-Benioff, qui suit le panneau plongeant jusqu'à environ 700 km." },
+    { "question": "Quelle roche fond pour donner les magmas des zones de subduction ?", "choix": ["La croûte océanique plongeante", "Le granite de la plaque chevauchante", "La péridotite du coin de manteau hydraté", "Les sédiments de la fosse"], "reponse": 2, "explication": "L'eau libérée par le panneau plongeant hydrate le coin de manteau, qui fond partiellement." },
+    { "question": "Quel est le rôle de l'eau dans la fusion du coin de manteau ?", "choix": ["Elle abaisse la température de fusion de la péridotite", "Elle chauffe le manteau", "Elle refroidit le magma", "Elle augmente la pression"], "reponse": 0, "explication": "Une péridotite hydratée commence à fondre à une température bien plus basse qu'une péridotite sèche." },
+    { "question": "Dans quel ordre la croûte océanique se transforme-t-elle en s'enfonçant ?", "choix": ["Éclogite puis schiste bleu", "Granite puis basalte", "Schiste bleu puis métagabbro", "Métagabbro, schiste bleu, puis éclogite"], "reponse": 3, "explication": "Avec la profondeur, les minéraux hydratés sont remplacés par des minéraux de moins en moins hydratés." },
+    { "question": "Pourquoi deux continents qui se rencontrent ne passent-ils pas l'un sous l'autre en profondeur ?", "choix": ["Leur croûte est trop épaisse pour se déformer", "Leur lithosphère est trop peu dense pour s'enfoncer dans le manteau", "Ils sont soudés par des volcans", "Ils ne bougent plus"], "reponse": 1, "explication": "La croûte continentale (densité 2,7) est trop légère : les deux blocs s'affrontent et s'empilent." },
+    { "question": "Quelle structure témoigne d'une compression ?", "choix": ["Une faille normale", "Un rift", "Une faille inverse", "Une dorsale"], "reponse": 2, "explication": "Dans une faille inverse, le bloc supérieur remonte : les terrains sont raccourcis et épaissis." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Subduction (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Subduction" },
+    { "titre": "Collision continentale (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Collision_continentale" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

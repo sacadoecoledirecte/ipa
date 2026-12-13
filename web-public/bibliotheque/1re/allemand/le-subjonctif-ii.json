@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "id": "allemand/le-subjonctif-ii",
+  "titre": "Le subjonctif II (Konjunktiv II)",
+  "theme": "Grammaire",
+  "resume": "Exprimer l'irréel, l'hypothèse, le souhait, le regret, le conseil et la politesse : formes en würde + infinitif, formes simples (wäre, hätte, könnte, gäbe…), subjonctif II passé (hätte gewusst, wäre gekommen), als ob. Tableaux, pièges et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["subjonctif II", "Konjunktiv II", "würde", "wäre", "hätte", "hypothèse", "irréel", "wenn", "regret", "politesse", "als ob", "conditionnel"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le **subjonctif II** exprime ce qui n'est **pas réel** : hypothèse, souhait, regret, comparaison imaginaire. Il correspond à la fois au **conditionnel** et au **subjonctif imparfait** français : Wenn ich reich **wäre**, **würde** ich reisen (si j'étais riche, je voyagerais).",
+        "La forme la plus courante est **würde + infinitif** : ich würde fahren. Mais on emploie les **formes simples** pour **sein, haben**, les **modaux** et quelques verbes fréquents : **wäre, hätte, könnte, müsste, dürfte, sollte, wollte, möchte, wüsste, gäbe, käme, ginge**.",
+        "Au **passé** : **hätte / wäre + participe II** : Wenn ich das **gewusst hätte**, **wäre** ich **gekommen** (si j'avais su, je serais venu).",
+        "Il sert aussi à la **politesse** (Könnten Sie …? Ich hätte gern …), au **conseil** (Du solltest …) et à la **comparaison irréelle** (als ob er krank wäre)."
+      ] },
+      { "type": "tableau", "title": "Les formes simples à connaître", "columns": ["Infinitif", "Prétérit", "Subjonctif II", "Exemple"], "rows": [
+        ["sein", "war", "wäre", "Das **wäre** schön."],
+        ["haben", "hatte", "hätte", "Ich **hätte** gern einen Kaffee."],
+        ["werden", "wurde", "würde", "Ich **würde** gern helfen."],
+        ["können", "konnte", "könnte", "**Könntest** du mir helfen?"],
+        ["müssen", "musste", "müsste", "Man **müsste** mehr tun."],
+        ["dürfen", "durfte", "dürfte", "**Dürfte** ich etwas fragen?"],
+        ["sollen", "sollte", "sollte", "Du **solltest** weniger arbeiten."],
+        ["wollen", "wollte", "wollte", "Wenn er **wollte**, könnte er es schaffen."],
+        ["mögen", "mochte", "möchte", "Ich **möchte** in Wien studieren."],
+        ["wissen", "wusste", "wüsste", "Wenn ich das **wüsste**!"],
+        ["geben (es gibt)", "gab", "gäbe", "Ohne Bäume **gäbe** es kein Leben."],
+        ["kommen / gehen", "kam / ging", "käme / ginge", "Wenn er **käme**, … / Das **ginge** nicht."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Former le subjonctif II", "text": "**Würde + infinitif** à la fin : ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden.\n**Forme simple** : radical du **prétérit** + **inflexion** (a → ä, o → ö, u → ü) + terminaisons **-e, -est, -e, -en, -et, -en** : kam → ich käme, du kämest, er käme. Pour les verbes faibles, la forme simple est identique au prétérit (ich machte) : on emploie donc **würde + infinitif** (ich würde machen).\n**Passé** : **hätte** ou **wäre** (selon l'auxiliaire du parfait) + **participe II** : ich hätte gemacht, ich wäre gefahren.", "example": "Wenn ich Zeit hätte, würde ich einen Schrebergarten pachten. Wenn ich früher aufgestanden wäre, hätte ich den Zug nicht verpasst." },
+      { "type": "tableau", "title": "Les emplois", "columns": ["Emploi", "Structure", "Exemple"], "rows": [
+        ["hypothèse irréelle (présent)", "wenn + subj. II, subj. II", "**Wenn** es keine Grenzen **gäbe**, **würden** alle frei reisen."],
+        ["hypothèse irréelle (passé), regret", "wenn + hätte / wäre + part. II", "**Wenn** ich früher **gelernt hätte**, **hätte** ich eine bessere Note **bekommen**."],
+        ["souhait", "wenn … doch / nur ! ; ich wünschte, …", "**Wenn** ich **doch** in Berlin **wäre**! **Ich wünschte**, ich **könnte** fliegen."],
+        ["politesse", "könnten / würden / hätten Sie …", "**Würden** Sie bitte das Fenster zumachen? Ich **hätte** gern ein Ticket."],
+        ["conseil", "sollte / an deiner Stelle würde ich …", "Du **solltest** mehr schlafen. **An deiner Stelle würde** ich das Angebot annehmen."],
+        ["comparaison irréelle", "als ob + subj. II", "Er tut, **als ob** er alles **wüsste**."],
+        ["prudence, proposition", "subj. II", "Das **wäre** eine Lösung. Wir **könnten** einen Film drehen."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Si j'avais… : la concordance", "text": "En allemand, **les deux propositions** sont au subjonctif II, alors que le français met l'imparfait après « si » : Si j'**avais** le temps (wenn ich Zeit **hätte**), je **viendrais** (**würde** ich kommen). Au passé : si j'**avais su** (wenn ich es **gewusst hätte**), je **serais venu** (**wäre** ich **gekommen**).\nSi la subordonnée en wenn est en tête, la principale commence par le **verbe** : Wenn ich Zeit hätte, **würde** ich kommen. À l'écrit soutenu, wenn peut disparaître et le verbe passe en tête (à reconnaître) : **Hätte** ich Zeit, würde ich kommen.", "example": "Wenn Wolf Biermann sich mehr über die DDR informiert hätte, wäre er vielleicht nicht in den Osten gezogen." },
+      { "type": "methode", "title": "Formuler une hypothèse en allemand", "steps": [
+        "Je décide si l'hypothèse porte sur le présent ou l'avenir (subj. II présent) ou sur le passé (subj. II passé).",
+        "Dans la subordonnée en wenn, je mets le verbe conjugué à la fin : wäre, hätte, könnte, gäbe… ou hätte / wäre + participe.",
+        "Dans la principale, j'emploie würde + infinitif (ou une forme simple : wäre, hätte, könnte).",
+        "Si la subordonnée est en tête, je commence la principale par le verbe conjugué.",
+        "Je vérifie l'auxiliaire au passé : hätte (haben) ou wäre (verbes de déplacement, sein, bleiben, werden)."
+      ], "example": "« Si je pouvais vivre une année en Allemagne, j'irais à Leipzig. » → Wenn ich ein Jahr in Deutschland leben könnte, würde ich nach Leipzig gehen." },
+      { "type": "attention", "title": "", "items": [
+        "Ne mettez pas **würde** dans la proposition en wenn avec sein, haben et les modaux : **Wenn ich reich wäre** (et non « wenn ich reich sein würde »).",
+        "**Wäre** (subj. II de sein) ≠ **war** (prétérit) ; **hätte** ≠ **hatte** ; **könnte** ≠ **konnte** : l'**inflexion** fait toute la différence.",
+        "**Sollte** et **wollte** ont la même forme au prétérit et au subjonctif II : le contexte tranche (Du **solltest** = tu devrais).",
+        "Au passé, ne dites pas « würde gemacht haben » à l'oral : préférez **hätte gemacht**.",
+        "**Ich möchte** (je voudrais) est déjà un subjonctif II : pas besoin d'ajouter würde."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au subjonctif II (irréel du présent) : « Wenn ich Zeit habe, komme ich mit. »", "answer": "**Wenn ich Zeit hätte, würde ich mitkommen** (ou : käme ich mit)." },
+        { "question": "Mettez au subjonctif II passé : « Wenn er pünktlich ist, verpasst er den Zug nicht. »", "answer": "**Wenn er pünktlich gewesen wäre, hätte er den Zug nicht verpasst.** sein → wäre … gewesen ; verpassen → hätte … verpasst." },
+        { "question": "Formulez poliment : « Gib mir das Salz! »", "answer": "**Könntest du mir bitte das Salz geben?** (ou : Würdest du mir bitte das Salz geben?)" },
+        { "question": "Traduisez : « S'il n'y avait pas de voitures, l'air serait plus propre. »", "answer": "**Wenn es keine Autos gäbe, wäre die Luft sauberer.** Es gibt → es gäbe ; sein → wäre." },
+        { "question": "Exprimez un regret avec le subjonctif II passé : « Je n'ai pas visité Vienne. » (Wenn …!)", "answer": "**Wenn ich doch Wien besucht hätte!** (ou : Ich wünschte, ich hätte Wien besucht.)" },
+        { "question": "Complétez avec als ob : « Sie spricht, … sie die Chefin (sein). »", "answer": "**…, als ob sie die Chefin wäre.** Comparaison irréelle : subjonctif II, verbe à la fin." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le subjonctif II de « haben » à la 1re personne ?", "choix": ["hatte", "habe", "hätte", "würde haben"], "reponse": 2, "explication": "Hätte, avec inflexion ; hatte est le prétérit." },
+    { "question": "Complétez : « Wenn ich reich …, würde ich um die Welt reisen. »", "choix": ["wäre", "war", "bin", "würde sein"], "reponse": 0, "explication": "Irréel du présent : wenn + wäre ; on évite würde sein dans la proposition en wenn." },
+    { "question": "Que signifie « Du solltest mehr lesen » ?", "choix": ["Tu as dû lire plus", "Tu devrais lire davantage", "Tu dois lire plus", "Tu voulais lire plus"], "reponse": 1, "explication": "Sollte au subjonctif II = conseil (tu devrais)." },
+    { "question": "Complétez (irréel du passé) : « Wenn ich das gewusst …, wäre ich gekommen. »", "choix": ["habe", "hatte", "würde", "hätte"], "reponse": 3, "explication": "Wissen forme son parfait avec haben : hätte gewusst." },
+    { "question": "Quelle phrase est une formule de politesse ?", "choix": ["Können Sie das machen!", "Könnten Sie mir bitte helfen?", "Sie konnten mir helfen.", "Sie können helfen."], "reponse": 1, "explication": "Le subjonctif II (könnten) adoucit la demande." },
+    { "question": "Complétez : « Ohne Wasser … es kein Leben. »", "choix": ["gäbe", "gab", "gibt es", "gebe"], "reponse": 0, "explication": "Hypothèse irréelle : es gibt → es gäbe." },
+    { "question": "Complétez : « Wenn wir früher losgefahren …, wären wir pünktlich gewesen. »", "choix": ["hätten", "wären", "würden", "sind"], "reponse": 1, "explication": "Losfahren est un verbe de déplacement : parfait avec sein, donc subjonctif II passé avec wären." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Propädeutische Grammatik ProGr@mm (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/progr@mm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

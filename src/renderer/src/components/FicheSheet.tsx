@@ -546,8 +546,11 @@ function MarkdownBlocks({ md }: { md: string }): ReactNode {
   )
 }
 
-/** `compact` : version feuille A4 (impression). `live` : l'IA est en train d'écrire. */
-export function FicheSheet({ doc, live = false, compact = false }: { doc: SheetDoc; live?: boolean; compact?: boolean }): ReactNode {
+/**
+ * `compact` : version feuille A4 (impression). `live` : l'IA est en train d'écrire.
+ * `foot` : autre bas de fiche (fiches de la bibliothèque : leurs sources).
+ */
+export function FicheSheet({ doc, live = false, compact = false, foot }: { doc: SheetDoc; live?: boolean; compact?: boolean; foot?: ReactNode }): ReactNode {
   const made = new Date(doc.createdAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
   return (
     <article className={`fsheet${live ? ' fs-live' : ''}${compact ? ' fs-compact' : ''}`} style={subjectVars(doc.subject, doc.subjectCode)}>
@@ -563,7 +566,8 @@ export function FicheSheet({ doc, live = false, compact = false }: { doc: SheetD
       </div>
       <div className="fs-grid">{doc.fiche ? <Blocks f={doc.fiche} compact={compact} /> : doc.markdown ? <MarkdownBlocks md={doc.markdown} /> : null}</div>
       {doc.fiche?.beyondSources && <p className="fs-note">Hors des documents fournis : {doc.fiche.beyondSources}</p>}
-      {!live && (
+      {!live && foot}
+      {!live && !foot && (
         <footer className="fs-foot">
           <span>
             Fiche Sacado du {made}

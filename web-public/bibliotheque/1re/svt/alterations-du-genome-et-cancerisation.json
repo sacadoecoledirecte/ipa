@@ -1,0 +1,146 @@
+{
+  "format": 1,
+  "id": "svt/alterations-du-genome-et-cancerisation",
+  "titre": "Altérations du génome et cancérisation",
+  "theme": "Variation génétique et santé",
+  "resume": "Le cancer, prolifération incontrôlée de cellules au génome modifié : mutations spontanées ou induites, infections virales, susceptibilité héritée, puis prévention (éviter les mutagènes, dépistage, vaccination) et traitements.",
+  "dureeMin": 40,
+  "motsCles": ["cancer", "cancérisation", "tumeur", "métastase", "agent mutagène", "facteur de risque", "tabac", "UV", "papillomavirus", "hépatite B", "vaccination", "dépistage", "BRCA"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Au cours de la vie, le génome des **cellules somatiques** est modifié par des **mutations spontanées** ou **induites** par un agent mutagène, ou par **certaines infections virales**.",
+          "Ces modifications peuvent donner naissance à une **lignée de cellules** qui se divisent de façon **incontrôlée** : c'est l'origine d'un **cancer**.",
+          "Des **facteurs génétiques hérités** (par exemple certains allèles des gènes BRCA1 et BRCA2) augmentent la **susceptibilité** à certains cancers.",
+          "Connaître les causes d'un cancer permet la **prévention** (éviter les agents mutagènes, se faire dépister régulièrement selon l'âge, se faire vacciner) et oriente les **traitements**.",
+          "En France, environ **4 cancers sur 10** chez l'adulte sont attribuables à des facteurs liés au mode de vie et à l'environnement, au premier rang desquels le **tabac**."
+        ]
+      },
+      { "type": "partie", "title": "Qu'est-ce qu'un cancer ?", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Cancer", "definition": "Maladie due à la **prolifération incontrôlée** de cellules issues d'une même cellule dont le génome a été altéré. Les cellules cancéreuses forment un **clone**." },
+          { "term": "Tumeur", "definition": "Masse de cellules formée par une multiplication anormale. Elle est bénigne si elle reste localisée, maligne (cancéreuse) si elle envahit les tissus voisins." },
+          { "term": "Métastase", "definition": "Tumeur secondaire formée par des cellules cancéreuses qui ont quitté la tumeur d'origine par le sang ou la lymphe." },
+          { "term": "Agent cancérogène", "definition": "Facteur qui augmente le risque de cancer. Beaucoup sont des **agents mutagènes** (UV, fumée de tabac)." },
+          { "term": "Facteur de risque", "definition": "Exposition ou caractéristique qui augmente la probabilité de développer un cancer, sans le rendre certain." }
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "De la mutation au cancer",
+        "steps": [
+          "Une cellule somatique subit une **mutation** (erreur de réplication non réparée, agent mutagène, virus) qui touche un gène contrôlant la division cellulaire.",
+          "Par mitoses, elle donne un **clone** de cellules qui portent toutes cette mutation et se divisent un peu plus que la normale.",
+          "Au fil des années, d'autres mutations s'**accumulent** dans ce clone : les cellules échappent de plus en plus aux contrôles.",
+          "Les cellules se multiplient sans contrôle et forment une **tumeur maligne**, qui envahit les tissus voisins.",
+          "Certaines cellules migrent par le sang ou la lymphe et forment des **métastases** dans d'autres organes."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Pourquoi le risque augmente avec l'âge",
+        "text": "Il faut en général **plusieurs mutations** dans une même lignée de cellules pour qu'un cancer se développe. Plus on vit longtemps, plus les cellules se sont divisées et plus elles ont été exposées à des agents mutagènes : la probabilité qu'une lignée accumule les mutations nécessaires augmente. C'est pourquoi la plupart des cancers apparaissent après 50 ans. Les mécanismes moléculaires de la cancérisation ne sont pas au programme."
+      },
+      { "type": "partie", "title": "Les causes des cancers", "subtitle": "Souvent multiples" },
+      {
+        "type": "tableau",
+        "title": "Les facteurs de cancérisation",
+        "columns": ["Facteur", "Exemples", "Cancers associés"],
+        "rows": [
+          ["Mutations spontanées", "Erreurs de réplication non réparées, au hasard des divisions", "Tous types"],
+          ["Agents mutagènes chimiques", "Fumée de tabac (elle contient de nombreuses substances cancérogènes), alcool, aflatoxine des aliments moisis", "Poumon, bouche et gorge, vessie (tabac) ; bouche, œsophage, foie, sein (alcool) ; foie (aflatoxine)"],
+          ["Agents physiques", "UV (soleil, cabines de bronzage), rayonnements ionisants (radon, rayons X à forte dose), fibres d'amiante", "Peau (mélanome et carcinomes) ; poumon ; plèvre (amiante, interdit en France depuis 1997)"],
+          ["Infections virales", "Papillomavirus humains (HPV), virus des hépatites B et C", "Col de l'utérus, anus, gorge (HPV) ; foie (hépatites)"],
+          ["Susceptibilité héritée", "Allèles mutés hérités de BRCA1, BRCA2 ; syndrome de Lynch", "Sein et ovaire (BRCA) ; côlon (Lynch)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des causes multiples, souvent évitables",
+        "text": "Un même cancer résulte souvent de **plusieurs causes** qui s'additionnent. Le cancer du poumon est lié surtout au tabac, mais aussi au radon, à l'amiante ou à la pollution de l'air ; le cancer du foie peut être favorisé par l'alcool, les hépatites virales et l'aflatoxine ; le cancer de la peau dépend de l'exposition aux UV et du type de peau.\n\nUne étude publiée en 2018 a estimé qu'en France métropolitaine, en 2015, **41 % des nouveaux cancers** de l'adulte (environ 142 000 cas) étaient attribuables à des facteurs liés au mode de vie et à l'environnement : en tête, le **tabac** (20 % des cancers), puis l'**alcool** (8 %), suivis notamment de l'alimentation, du surpoids et de l'obésité. Ces cancers pourraient en grande partie être évités."
+      },
+      {
+        "type": "methode",
+        "title": "Estimer l'effet d'un agent mutagène",
+        "steps": [
+          "Je repère dans le document la fréquence des mutations (ou des cellules anormales) sans l'agent (témoin) et avec l'agent.",
+          "Je calcule le rapport : fréquence avec l'agent / fréquence sans l'agent.",
+          "J'interprète : le taux de mutation est multiplié par ce nombre.",
+          "Je relie au risque de cancer : plus le taux de mutation augmente, plus la probabilité qu'une cellule accumule les mutations menant au cancer augmente."
+        ],
+        "example": "Dans une culture de cellules, on compte 2 cellules mutantes pour 10⁷ sans exposition, et 1 pour 10⁵ après exposition à un composant de la fumée de tabac. Rapport : (1 / 10⁵) / (2 / 10⁷) = 10⁻⁵ / (2 × 10⁻⁷) = 50. Le taux de mutation est multiplié par 50."
+      },
+      { "type": "partie", "title": "Prévenir, dépister, soigner", "subtitle": "Des mesures de santé publique" },
+      {
+        "type": "tableau",
+        "title": "Les moyens de prévention",
+        "columns": ["Moyen", "Principe", "Exemples"],
+        "rows": [
+          ["Éviter les agents mutagènes", "Diminuer l'exposition aux facteurs de risque", "Ne pas fumer (politique antitabac : interdiction de fumer dans les lieux publics, hausse des prix) ; se protéger du soleil, éviter les cabines de bronzage ; limiter l'alcool ; protéger les travailleurs des produits cancérogènes"],
+          ["Surveillance régulière (dépistage)", "Détecter tôt un cancer, voire une lésion avant qu'elle ne devienne cancéreuse, quand les traitements sont les plus efficaces", "En France : dépistage organisé du cancer du sein (mammographie tous les 2 ans de 50 à 74 ans), du cancer colorectal (test tous les 2 ans de 50 à 74 ans), du cancer du col de l'utérus (de 25 à 65 ans) ; surveillance renforcée des personnes porteuses d'allèles de susceptibilité"],
+          ["Vaccination", "Empêcher l'infection par un virus qui favorise un cancer", "Vaccin contre l'hépatite B (nourrissons) ; vaccin contre les papillomavirus (filles et garçons à partir de 11 ans)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des vaccins contre des cancers",
+        "text": "Les **papillomavirus humains (HPV)** se transmettent lors des relations sexuelles. La plupart des infections disparaissent seules, mais certaines persistent et peuvent, après plusieurs années, provoquer des lésions puis des cancers (col de l'utérus, anus, gorge…). Les HPV sont en cause dans la quasi-totalité des cancers du col de l'utérus. La **vaccination**, recommandée en France pour les filles et les garçons entre 11 et 14 ans (avec un rattrapage possible ensuite), protège avant toute exposition au virus.\n\nDe même, le **virus de l'hépatite B** peut provoquer une infection chronique du foie, qui favorise le cancer du foie. Le vaccin contre l'hépatite B est ainsi considéré comme l'un des premiers vaccins capables de prévenir un cancer. Ces deux vaccins illustrent l'importance de ces virus en santé publique."
+      },
+      {
+        "type": "liste",
+        "title": "Les traitements",
+        "items": [
+          "La **chirurgie** retire la tumeur quand elle est localisée.",
+          "La **radiothérapie** détruit les cellules cancéreuses par des rayonnements ciblés.",
+          "La **chimiothérapie** utilise des médicaments qui bloquent la division des cellules (avec des effets sur les cellules saines qui se divisent beaucoup).",
+          "Les **thérapies ciblées** et l'**immunothérapie** (par exemple certains anticorps monoclonaux) agissent plus spécifiquement sur les cellules cancéreuses ou stimulent les défenses immunitaires.",
+          "Plus le cancer est détecté tôt, plus les chances de **guérison** sont grandes."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un cancer dû aux UV ou au tabac résulte de mutations **somatiques** : il n'est **pas héréditaire**. Seule la **susceptibilité** liée à certains allèles hérités se transmet.",
+          "Hériter d'un allèle de susceptibilité (BRCA par exemple) augmente le risque, mais ne rend pas le cancer certain.",
+          "Les virus comme les HPV ne causent pas directement et immédiatement un cancer : ce sont des **facteurs de risque**, qui agissent sur de longues années.",
+          "Un facteur de risque ne suffit pas toujours : un fumeur peut ne pas développer de cancer, mais son risque est fortement augmenté.",
+          "Dépister ne veut pas dire prévenir l'apparition : le dépistage repère tôt une lésion ou un cancer déjà présent."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Expliquer pourquoi un cancer du poumon dû au tabac n'est pas transmis aux enfants du fumeur.", "answer": "Les substances mutagènes de la fumée provoquent des mutations dans les cellules des bronches, qui sont des cellules somatiques. Ces mutations se retrouvent dans le clone de cellules cancéreuses, mais pas dans les cellules germinales qui forment les gamètes. Elles ne peuvent donc pas être transmises aux enfants." },
+          { "question": "On expose des levures aux UV : la fréquence des mutants passe de 3 × 10⁻⁷ à 1,5 × 10⁻⁵. Par combien est multiplié le taux de mutation ? Quel lien avec le cancer de la peau ?", "answer": "1,5 × 10⁻⁵ / 3 × 10⁻⁷ = 50 : le taux de mutation est multiplié par 50. Les UV sont mutagènes. Dans la peau exposée au soleil, ils augmentent de la même façon la fréquence des mutations des cellules somatiques, donc la probabilité qu'une cellule accumule les mutations menant à un cancer de la peau." },
+          { "question": "Pourquoi le vaccin contre les papillomavirus est-il proposé dès 11 ans ?", "answer": "Les papillomavirus se transmettent lors des relations sexuelles. Le vaccin est préventif : il permet au système immunitaire de produire des défenses avant toute exposition au virus. Il est donc plus efficace s'il est fait avant le début de la vie sexuelle. En empêchant l'infection persistante, il réduit le risque de cancers liés aux HPV, comme celui du col de l'utérus." },
+          { "question": "Proposer trois mesures de prévention du cancer du poumon, en précisant le facteur visé.", "answer": "Lutter contre le tabagisme (interdiction de fumer dans les lieux publics, hausse des prix, aide à l'arrêt) : facteur visé, les substances mutagènes de la fumée. Mesurer et réduire le radon dans les habitations des régions concernées (aération) : rayonnements ionisants. Protéger les travailleurs exposés et retirer l'amiante des bâtiments : fibres d'amiante." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est l'origine d'un cancer ?", "choix": ["Une infection bactérienne", "Une lignée de cellules au génome modifié qui prolifère sans contrôle", "Un manque de vitamines", "Une mutation des gamètes uniquement"], "reponse": 1, "explication": "Des mutations somatiques s'accumulent dans une lignée cellulaire, qui se multiplie de façon incontrôlée." },
+    { "question": "Lequel de ces virus est associé au cancer du col de l'utérus ?", "choix": ["Le virus de la grippe", "Le VIH", "Le papillomavirus humain", "Le virus de la rougeole"], "reponse": 2, "explication": "Les HPV sont en cause dans la quasi-totalité des cancers du col de l'utérus." },
+    { "question": "Pourquoi les cancers sont-ils plus fréquents chez les personnes âgées ?", "choix": ["Leurs cellules ne se divisent plus", "Les mutations nécessaires ont eu plus de temps pour s'accumuler", "Elles n'ont plus de système immunitaire", "Les cancers sont toujours héréditaires"], "reponse": 1, "explication": "Plusieurs mutations successives sont en général nécessaires dans une même lignée." },
+    { "question": "Quel est le premier facteur de cancers évitables en France ?", "choix": ["L'alcool", "Les UV", "Le tabac", "Les virus"], "reponse": 2, "explication": "Le tabac est en cause dans environ 20 % des cancers de l'adulte (étude publiée en 2018)." },
+    { "question": "Hériter d'un allèle muté du gène BRCA1 signifie :", "choix": ["un risque augmenté de cancer du sein et de l'ovaire", "un cancer certain", "une protection contre le cancer", "un cancer transmis par un virus"], "reponse": 0, "explication": "C'est une susceptibilité héritée : le risque augmente, d'où une surveillance renforcée." },
+    { "question": "Quel est le but du dépistage organisé du cancer du sein ?", "choix": ["Empêcher l'apparition de tout cancer", "Vacciner les femmes", "Détecter tôt un cancer pour mieux le soigner", "Supprimer les allèles de susceptibilité"], "reponse": 2, "explication": "Une mammographie tous les 2 ans entre 50 et 74 ans permet un diagnostic précoce." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Cancers attribuables au mode de vie et à l'environnement en France (Santé publique France, 2018)", "url": "https://www.santepubliquefrance.fr/docs/article/nombre-et-fractions-de-cancers-attribuables-au-mode-de-vie-et-a-lenvironnement-en-france" },
+    { "titre": "Papillomavirus humain (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Papillomavirus_humain" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

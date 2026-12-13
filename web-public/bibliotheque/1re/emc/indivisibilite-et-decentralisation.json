@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "id": "emc/indivisibilite-et-decentralisation",
+  "titre": "Une République indivisible à l'organisation décentralisée",
+  "theme": "La République et la Nation",
+  "resume": "L'équilibre entre l'unité de la Nation et la diversité des territoires : indivisibilité de la République, décentralisation depuis 1982 et compétences des collectivités, statuts des outre-mer, reconnaissance des langues régionales (art. 75-1).",
+  "dureeMin": 35,
+  "motsCles": ["indivisibilité", "décentralisation", "collectivités territoriales", "lois Defferre", "commune", "département", "région", "outre-mer", "article 73", "article 74", "langues régionales", "Nouvelle-Calédonie"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'article 1er de la Constitution dispose que la République est **« indivisible »** et que **« son organisation est décentralisée »** : elle cherche un **équilibre** entre l'**unité de la Nation** et la **diversité de ses territoires**.",
+          "**Indivisibilité** : un seul peuple français, une seule souveraineté, une même loi pour tous, une seule langue officielle (le français). Aucune partie du territoire ou du peuple ne peut s'attribuer la souveraineté.",
+          "**Décentralisation** : depuis les **lois Defferre de 1982**, l'État a transféré des **compétences** aux **collectivités territoriales** (communes, départements, régions), administrées par des conseils élus.",
+          "Les **territoires ultramarins** ont des statuts différents : départements et régions d'outre-mer (art. 73), collectivités d'outre-mer (art. 74), statut particulier de la **Nouvelle-Calédonie** (titre XIII).",
+          "Depuis 2008, la Constitution reconnaît que **« les langues régionales appartiennent au patrimoine de la France »** (art. 75-1), sans remettre en cause le français comme langue de la République (art. 2)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment la République peut-elle rester une et indivisible tout en reconnaissant la diversité de ses territoires et en leur confiant des pouvoirs ?"
+      },
+      {
+        "type": "extrait",
+        "title": "Ce que dit la Constitution de 1958",
+        "author": "Articles en vigueur",
+        "lines": [
+          "Article 1er : « La France est une République indivisible, laïque, démocratique et sociale. [...] Son organisation est décentralisée. »",
+          "Article 2 : « La langue de la République est le français. »",
+          "Article 3 : « Aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice. »",
+          "",
+          "Article 72 : « Les collectivités territoriales de la République sont les communes, les départements, les régions, les collectivités à statut particulier et les collectivités d'outre-mer régies par l'article 74. [...] »",
+          "Article 72-3 : « La République reconnaît, au sein du peuple français, les populations d'outre-mer, dans un idéal commun de liberté, d'égalité et de fraternité. »",
+          "Article 73 : « Dans les départements et les régions d'outre-mer, les lois et règlements sont applicables de plein droit. Ils peuvent faire l'objet d'adaptations tenant aux caractéristiques et contraintes particulières de ces collectivités. »",
+          "Article 75-1 : « Les langues régionales appartiennent au patrimoine de la France. »"
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Indivisibilité", "definition": "Principe selon lequel la République forme un tout : un seul peuple, une seule souveraineté, un territoire dont aucune partie ne peut faire sécession sans le consentement de la Nation, une loi commune." },
+          { "term": "Centralisation", "definition": "Organisation dans laquelle les décisions sont prises par l'État, à Paris, et appliquées partout par ses représentants (préfets)." },
+          { "term": "Déconcentration", "definition": "L'État confie des pouvoirs de décision à ses propres représentants dans les territoires (préfets, recteurs) : c'est toujours l'État qui décide." },
+          { "term": "Décentralisation", "definition": "L'État transfère des compétences et des moyens à des collectivités territoriales qui s'administrent librement par des conseils élus." },
+          { "term": "Collectivité territoriale", "definition": "Personne publique qui administre un territoire (commune, département, région, collectivité à statut particulier, collectivité d'outre-mer) par un conseil élu au suffrage universel." },
+          { "term": "Subsidiarité", "definition": "Principe selon lequel une compétence doit être exercée par l'échelon le plus proche des citoyens capable de l'exercer efficacement (art. 72 de la Constitution)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "D'une France centralisée à une République décentralisée",
+        "subtitle": "Les grandes étapes depuis 1982"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1790-1800", "event": "Création des départements (1790), puis des préfets (1800) : la France devient un État très centralisé." },
+          { "date": "1982-1983", "event": "Lois Defferre : fin de la tutelle a priori du préfet, exécutif confié aux présidents élus des conseils, les régions deviennent des collectivités territoriales ; transferts de compétences (collèges aux départements, lycées aux régions)." },
+          { "date": "2003", "event": "Révision constitutionnelle : « Son organisation est décentralisée » entre à l'article 1er ; subsidiarité, expérimentation, référendum local." },
+          { "date": "2008", "event": "Révision constitutionnelle : article 75-1 sur les langues régionales." },
+          { "date": "2014-2015", "event": "Loi MAPTAM (métropoles), passage de 22 à 13 régions métropolitaines (au 1er janvier 2016), loi NOTRe (intercommunalités renforcées, compétences précisées)." },
+          { "date": "2022", "event": "Loi 3DS : plus de souplesse pour adapter les règles aux spécificités locales." },
+          { "date": "Fin 2026", "event": "Le gouvernement annonce une nouvelle réforme territoriale ; un décret de simplification de l'action publique locale est publié en novembre 2026." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Qui fait quoi ? Exemples dans l'éducation, la santé et le travail",
+        "columns": ["Échelon", "Éducation", "Santé et action sociale", "Travail et économie"],
+        "rows": [
+          ["État", "Programmes, diplômes, recrutement et rémunération des enseignants", "Politique de santé, agences régionales de santé, hôpitaux publics", "Code du travail, France Travail, inspection du travail"],
+          ["Région", "Construction et entretien des lycées", "Formation des infirmiers et des travailleurs sociaux", "Développement économique, formation professionnelle, transports régionaux (TER)"],
+          ["Département", "Construction et entretien des collèges", "Action sociale : RSA, aide aux personnes âgées et handicapées, protection de l'enfance", "Insertion des bénéficiaires du RSA"],
+          ["Commune (et intercommunalité)", "Écoles maternelles et élémentaires, cantines", "Centres communaux d'action sociale", "Zones d'activités, urbanisme, aides aux commerces"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Atouts et limites de la décentralisation",
+        "text": "La décentralisation a **rapproché la décision des citoyens** : les élus locaux connaissent mieux les besoins de leur territoire, et de nombreux équipements (lycées, collèges, transports régionaux) ont été modernisés.\n\nMais elle est souvent critiquée pour sa complexité, le **« mille-feuille territorial »** : plusieurs échelons se partagent certaines compétences, ce qui rend difficile de savoir qui est responsable. Les collectivités dénoncent aussi le poids des normes et une **perte d'autonomie financière** (suppression de la taxe d'habitation sur les résidences principales, baisse d'impôts locaux compensée par l'État). Enfin, des **inégalités** de ressources existent entre territoires riches et pauvres, que l'État tente de corriger par la **péréquation**.\n\nL'indivisibilité fixe une limite : les collectivités s'administrent librement mais **dans le cadre de la loi**, sous le **contrôle de légalité** du préfet ; elles n'ont pas de pouvoir législatif propre, sauf exceptions prévues par la Constitution pour certaines collectivités d'outre-mer."
+      },
+      {
+        "type": "partie",
+        "title": "Les territoires ultramarins : unité et diversité",
+        "subtitle": "Des statuts qui ont évolué"
+      },
+      {
+        "type": "tableau",
+        "title": "Les statuts des outre-mer",
+        "columns": ["Statut", "Territoires", "Principe"],
+        "rows": [
+          ["Départements et régions d'outre-mer (art. 73)", "Guadeloupe, Guyane, Martinique, La Réunion, Mayotte (département depuis 2011) ; la Guyane et la Martinique sont des collectivités uniques depuis 2015-2016", "Identité législative : les lois nationales s'appliquent de plein droit, avec des adaptations possibles"],
+          ["Collectivités d'outre-mer (art. 74)", "Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin, Wallis-et-Futuna, Polynésie française", "Statut propre fixé par une loi organique ; autonomie plus ou moins grande (spécialité législative)"],
+          ["Statut particulier (titre XIII)", "Nouvelle-Calédonie", "Large autonomie issue de l'accord de Nouméa (1998) ; trois référendums (2018, 2020, 2021) ont rejeté l'indépendance ; son avenir institutionnel reste en discussion (accord de Bougival de juillet 2025)"],
+          ["Régime fixé par la loi", "Terres australes et antarctiques françaises, Clipperton", "Territoires sans population permanente, administrés par l'État"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les langues régionales : unité du territoire et diversité",
+        "subtitle": "Article 75-1"
+      },
+      {
+        "type": "liste",
+        "title": "Reconnaître sans diviser",
+        "items": [
+          "**Une reconnaissance** : breton, basque, occitan, alsacien, corse, catalan, créoles, langues kanak... appartiennent au **patrimoine de la France** (art. 75-1, depuis 2008). Elles peuvent être enseignées, et la loi de 2021 dite loi Molac a renforcé leur protection.",
+          "**Des limites** : le **français** reste la langue de la République (art. 2) : il s'impose dans l'administration, la justice et les services publics.",
+          "**Le Conseil constitutionnel veille** : en 1991, il a refusé la notion de « peuple corse », contraire à l'unicité du peuple français ; en 1999, il a jugé contraire à la Constitution la Charte européenne des langues régionales signée par la France ; en 2021, il a censuré l'enseignement « immersif » (presque entièrement en langue régionale) dans les écoles publiques.",
+          "**Un débat ouvert** : faut-il modifier la Constitution pour aller plus loin dans la reconnaissance des langues régionales, ou cela menacerait-il l'unité nationale ?"
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**Faut-il supprimer un échelon** (les départements ?) pour simplifier le « mille-feuille territorial » ?",
+          "**Différenciation** : faut-il permettre à chaque territoire d'adapter les lois à ses particularités, au risque de rompre l'égalité devant la loi ?",
+          "**Autonomie de la Corse** ou des outre-mer : jusqu'où peut-on aller sans remettre en cause l'indivisibilité ?"
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne confonds pas **décentralisation** (des élus locaux décident) et **déconcentration** (des représentants de l'État décident sur place, comme le préfet ou le recteur).",
+          "Indivisible ne veut pas dire uniforme : la Constitution elle-même prévoit des **statuts différents** (Corse, outre-mer).",
+          "Les intercommunalités (communautés de communes, métropoles) regroupent des communes, mais ce ne sont pas des collectivités territoriales au sens de l'article 72, sauf la Métropole de Lyon.",
+          "La décentralisation date de **1982** (lois Defferre), mais la phrase « Son organisation est décentralisée » n'entre dans la Constitution qu'en **2003**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Expliquez comment la Constitution concilie unité de la Nation et diversité des territoires.",
+            "answer": "L'article 1er affirme à la fois que la République est indivisible (un seul peuple, une même loi, la souveraineté nationale qui ne peut être exercée par une partie du peuple selon l'article 3) et que son organisation est décentralisée (les collectivités territoriales s'administrent librement, art. 72). Elle reconnaît aussi des statuts adaptés pour les outre-mer (art. 73 et 74, titre XIII) et le patrimoine que constituent les langues régionales (art. 75-1), tout en gardant le français comme langue de la République (art. 2)."
+          },
+          {
+            "question": "À partir de l'exemple de l'éducation, montrez la répartition des compétences entre l'État et les collectivités territoriales.",
+            "answer": "L'État fixe les programmes, délivre les diplômes, recrute et paie les enseignants. Les communes construisent et entretiennent les écoles maternelles et élémentaires, les départements les collèges, les régions les lycées. Chaque échelon gère donc les bâtiments et certains services (cantines, transports), tandis que l'État garantit l'égalité des élèves sur tout le territoire."
+          },
+          {
+            "question": "Quelle différence y a-t-il entre l'article 73 et l'article 74 de la Constitution ?",
+            "answer": "Dans les départements et régions d'outre-mer (art. 73 : Guadeloupe, Guyane, Martinique, La Réunion, Mayotte), les lois nationales s'appliquent de plein droit, avec des adaptations possibles. Les collectivités d'outre-mer (art. 74 : Polynésie française, Saint-Pierre-et-Miquelon, etc.) ont un statut propre défini par une loi organique et une autonomie plus grande ; les lois ne s'y appliquent que si elles le prévoient."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Depuis quand l'article 1er de la Constitution précise-t-il que l'organisation de la République est « décentralisée » ?",
+      "choix": ["1958", "1982", "2003", "2015"],
+      "reponse": 2,
+      "explication": "La décentralisation commence avec les lois Defferre de 1982, mais la formule entre dans la Constitution lors de la révision de 2003."
+    },
+    {
+      "question": "Quelle collectivité territoriale est chargée des lycées ?",
+      "choix": ["La région", "La commune", "Le département", "L'État"],
+      "reponse": 0,
+      "explication": "Les régions construisent et entretiennent les lycées ; les départements, les collèges ; les communes, les écoles."
+    },
+    {
+      "question": "Que dit l'article 75-1 de la Constitution ?",
+      "choix": ["Le français est la langue de la République", "Les langues régionales appartiennent au patrimoine de la France", "Chaque région choisit sa langue officielle", "L'anglais est la langue des affaires"],
+      "reponse": 1,
+      "explication": "Ajouté en 2008, il reconnaît les langues régionales sans modifier l'article 2."
+    },
+    {
+      "question": "Quel territoire relève de l'article 73 (département et région d'outre-mer) ?",
+      "choix": ["La Polynésie française", "La Nouvelle-Calédonie", "Saint-Pierre-et-Miquelon", "La Réunion"],
+      "reponse": 3,
+      "explication": "La Réunion, comme la Guadeloupe, la Guyane, la Martinique et Mayotte, relève de l'article 73."
+    },
+    {
+      "question": "Comment s'appelle le transfert de compétences de l'État vers des collectivités administrées par des élus ?",
+      "choix": ["La déconcentration", "La centralisation", "La décentralisation", "La nationalisation"],
+      "reponse": 2,
+      "explication": "Dans la déconcentration, au contraire, ce sont des représentants de l'État (préfets) qui décident sur place."
+    },
+    {
+      "question": "Pourquoi le Conseil constitutionnel a-t-il refusé en 1991 la notion de « peuple corse » ?",
+      "choix": ["Parce que la Corse n'est pas française", "Parce qu'elle était contraire à l'unicité du peuple français", "Parce que la Corse est une région d'outre-mer", "Parce que la langue corse est interdite"],
+      "reponse": 1,
+      "explication": "La Constitution ne connaît qu'un seul peuple, le peuple français : c'est une conséquence de l'indivisibilité."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Texte intégral de la Constitution du 4 octobre 1958 (Conseil constitutionnel)", "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur" },
+    { "titre": "Vie-publique, Décentralisation : vers une nouvelle réforme territoriale ? (décembre 2026)", "url": "https://www.vie-publique.fr/eclairage/302333-decentralisation-vers-une-nouvelle-reforme-territoriale" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

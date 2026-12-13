@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "maths/produit-scalaire",
+  "titre": "Calcul vectoriel et produit scalaire",
+  "theme": "Géométrie",
+  "resume": "Les quatre façons de calculer un produit scalaire (projection orthogonale, cosinus, normes, coordonnées), ses propriétés, la caractérisation de l'orthogonalité, la formule d'Al-Kashi et l'ensemble des points M tels que MA→ · MB→ = 0, avec démonstrations.",
+  "dureeMin": 55,
+  "motsCles": ["produit scalaire", "vecteurs", "projection orthogonale", "norme", "orthogonalité", "formule d'Al-Kashi", "bilinéarité", "base orthonormée", "angle", "cercle de diamètre", "géométrie plane"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "encadre", "label": "Notation", "text": "Dans cette fiche, un vecteur est noté avec une flèche après son nom : u→, AB→. Sur ta copie, écris la flèche au-dessus des lettres. ‖u→‖ désigne la norme (longueur) de u→ et ‖AB→‖ = AB." },
+      { "type": "retenir", "title": "", "items": [
+        "Le **produit scalaire** u→ · v→ est un **nombre réel** (pas un vecteur).",
+        "**Avec le cosinus** : u→ · v→ = ‖u→‖ × ‖v→‖ × cos(θ), où θ est l'angle entre les deux vecteurs (0 si l'un est nul).",
+        "**Avec la projection** : si H est le projeté orthogonal de C sur la droite (AB), AB→ · AC→ = AB→ · AH→, qui vaut AB × AH si AB→ et AH→ ont le même sens, −AB × AH sinon.",
+        "**Avec les coordonnées** en base orthonormée : si u→(x ; y) et v→(x' ; y'), u→ · v→ = xx' + yy' et ‖u→‖ = √(x² + y²).",
+        "**Orthogonalité** : u→ et v→ sont orthogonaux si et seulement si **u→ · v→ = 0**.",
+        "**Al-Kashi** : dans un triangle ABC, BC² = AB² + AC² − 2 × AB × AC × cos(Â). C'est un théorème de Pythagore généralisé."
+      ] },
+      { "type": "partie", "title": "Définitions et calculs", "subtitle": "Quatre méthodes à choisir selon les données" },
+      { "type": "definitions", "title": "Les expressions du produit scalaire", "items": [
+        { "term": "Avec le cosinus", "definition": "Si u→ et v→ sont non nuls et forment un angle géométrique θ (entre 0 et π), u→ · v→ = ‖u→‖ × ‖v→‖ × cos θ. Si l'un des vecteurs est nul, u→ · v→ = 0." },
+        { "term": "Avec la projection orthogonale", "definition": "Soit H le projeté orthogonal de C sur la droite (AB). Alors AB→ · AC→ = AB→ · AH→ = AB × AH si H est du même côté de A que B, et −AB × AH sinon. Seule compte la « composante » de AC→ dans la direction de AB→." },
+        { "term": "Avec les normes", "definition": "u→ · v→ = ½(‖u→ + v→‖² − ‖u→‖² − ‖v→‖²) = ½(‖u→‖² + ‖v→‖² − ‖u→ − v→‖²). Utile quand on ne connaît que des longueurs." },
+        { "term": "Avec les coordonnées", "definition": "Dans une base orthonormée (i→, j→), si u→(x ; y) et v→(x' ; y'), u→ · v→ = xx' + yy'. En particulier u→ · u→ = ‖u→‖² = x² + y²." },
+        { "term": "Vecteurs orthogonaux", "definition": "u→ et v→ sont orthogonaux si u→ · v→ = 0. Le vecteur nul est orthogonal à tout vecteur ; pour des vecteurs non nuls, cela signifie que leurs directions sont perpendiculaires." }
+      ] },
+      { "type": "propriete", "label": "Propriétés", "title": "Règles de calcul", "text": "Pour tous vecteurs u→, v→, w→ et tout réel k : u→ · v→ = v→ · u→ (symétrie) ; (u→ + v→) · w→ = u→ · w→ + v→ · w→ et (ku→) · v→ = k(u→ · v→) (bilinéarité). On calcule donc comme avec des nombres : ‖u→ + v→‖² = ‖u→‖² + 2u→ · v→ + ‖v→‖² ; ‖u→ − v→‖² = ‖u→‖² − 2u→ · v→ + ‖v→‖² ; (u→ + v→) · (u→ − v→) = ‖u→‖² − ‖v→‖².", "example": "En base orthonormée (i→, j→), les coordonnées d'un vecteur s'obtiennent par produits scalaires : u→ = (u→ · i→) i→ + (u→ · j→) j→. Par exemple, si u→(3 ; −2), u→ · i→ = 3 et u→ · j→ = −2." },
+      { "type": "tableau", "title": "Quelle méthode choisir ?", "columns": ["Données de l'énoncé", "Méthode", "Formule"], "rows": [
+        ["Figure avec angles droits (carré, rectangle, triangle rectangle)", "projection orthogonale", "AB→ · AC→ = AB→ · AH→"],
+        ["Deux longueurs et l'angle entre elles", "cosinus", "‖u→‖ × ‖v→‖ × cos θ"],
+        ["Seulement des longueurs", "normes (ou Al-Kashi)", "½(‖u→ + v→‖² − ‖u→‖² − ‖v→‖²)"],
+        ["Un repère orthonormé", "coordonnées", "xx' + yy'"]
+      ] },
+      { "type": "exemple", "title": "Calculer de plusieurs façons", "statement": "a) ABCD est un carré de côté 4. Calculer AB→ · AC→, AB→ · AD→ et AB→ · CD→. b) u→(2 ; −3) et v→(6 ; 4) dans une base orthonormée : sont-ils orthogonaux ? c) ‖u→‖ = 3, ‖v→‖ = 2 et ‖u→ + v→‖ = 4 : calculer u→ · v→.", "solution": "a) Le projeté orthogonal de C sur (AB) est B, donc AB→ · AC→ = AB→ · AB→ = AB² = 16. AB→ et AD→ sont orthogonaux : AB→ · AD→ = 0. CD→ = −AB→, donc AB→ · CD→ = −AB² = −16. b) u→ · v→ = 2 × 6 + (−3) × 4 = 12 − 12 = 0 : ils sont orthogonaux. c) u→ · v→ = ½(16 − 9 − 4) = 3/2." },
+      { "type": "methode", "title": "Calculer un angle avec le produit scalaire", "steps": [
+        "Calculer u→ · v→ par une autre méthode (souvent les coordonnées).",
+        "Calculer les normes ‖u→‖ et ‖v→‖.",
+        "En déduire cos θ = (u→ · v→)/(‖u→‖ × ‖v→‖).",
+        "Reconnaître une valeur remarquable ou donner une valeur approchée de θ à la calculatrice."
+      ], "example": "u→(1 ; 2) et v→(3 ; 1) : u→ · v→ = 3 + 2 = 5, ‖u→‖ = √5, ‖v→‖ = √10. cos θ = 5/√50 = 5/(5√2) = √2/2, donc θ = π/4, soit 45°." },
+      { "type": "partie", "title": "Théorèmes et démonstrations", "subtitle": "Al-Kashi et cercle de diamètre [AB]" },
+      { "type": "propriete", "label": "Théorème", "title": "Formule d'Al-Kashi", "text": "Dans un triangle ABC, avec a = BC, b = AC, c = AB : a² = b² + c² − 2bc × cos(Â). Démonstration : BC→ = AC→ − AB→, donc BC² = ‖AC→ − AB→‖² = AC² − 2 AC→ · AB→ + AB² = b² + c² − 2bc × cos(Â). Si Â est droit, cos(Â) = 0 et on retrouve le théorème de Pythagore.", "example": "AB = 5, AC = 7 et Â = 60° : BC² = 25 + 49 − 2 × 5 × 7 × 1/2 = 74 − 35 = 39, donc BC = √39 ≈ 6,24. Dans un triangle de côtés 3, 5 et 7, l'angle opposé au côté 7 vérifie cos = (9 + 25 − 49)/(2 × 3 × 5) = −15/30 = −1/2 : il mesure 120°." },
+      { "type": "propriete", "label": "Théorème", "title": "Ensemble des points M tels que MA→ · MB→ = 0", "text": "Soit I le milieu de [AB]. Pour tout point M : MA→ · MB→ = MI² − AB²/4. Démonstration : MA→ = MI→ + IA→ et MB→ = MI→ + IB→ = MI→ − IA→ (car I est le milieu). Donc MA→ · MB→ = (MI→ + IA→) · (MI→ − IA→) = MI² − IA² = MI² − AB²/4. Par conséquent, MA→ · MB→ = 0 ⇔ MI = AB/2 : l'ensemble des points M tels que MA→ · MB→ = 0 est le **cercle de diamètre [AB]**.", "example": "On retrouve un résultat du collège : si M est un point du cercle de diamètre [AB] distinct de A et B, le triangle AMB est rectangle en M." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Le produit scalaire est un nombre : écrire u→ · v→ = 12, jamais u→ · v→ = 12→.",
+        "Avec la projection, attention au signe : si le projeté H est du côté opposé à B par rapport à A, le produit scalaire est négatif.",
+        "Les formules xx' + yy' et √(x² + y²) ne valent que dans un repère orthonormé.",
+        "‖u→ + v→‖ n'est pas égal à ‖u→‖ + ‖v→‖ en général : il faut passer par les carrés.",
+        "Dans Al-Kashi, l'angle utilisé est celui qui est compris entre les deux côtés b et c, opposé au côté a.",
+        "u→ · v→ = 0 ne signifie pas que l'un des vecteurs est nul : ils peuvent être orthogonaux."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "ABC est un triangle rectangle en A avec AB = 3 et AC = 4. Calculer AB→ · AC→, BA→ · BC→ et CA→ · CB→.", "answer": "AB→ · AC→ = 0 (angle droit en A). Le projeté de C sur (BA) est A, donc BA→ · BC→ = BA→ · BA→ = BA² = 9. De même, le projeté de B sur (CA) est A : CA→ · CB→ = CA² = 16." },
+        { "question": "Dans un repère orthonormé, A(1 ; 2), B(4 ; 3) et C(2 ; −1). Calculer AB→ · AC→. Le triangle ABC est-il rectangle en A ?", "answer": "AB→(3 ; 1) et AC→(1 ; −3). AB→ · AC→ = 3 × 1 + 1 × (−3) = 0 : les vecteurs sont orthogonaux, le triangle est rectangle en A." },
+        { "question": "‖u→‖ = 2, ‖v→‖ = 5 et l'angle entre u→ et v→ mesure 2π/3. Calculer u→ · v→ puis ‖u→ + v→‖.", "answer": "u→ · v→ = 2 × 5 × cos(2π/3) = 10 × (−1/2) = −5. ‖u→ + v→‖² = 4 + 2 × (−5) + 25 = 19, donc ‖u→ + v→‖ = √19." },
+        { "question": "Un triangle a pour côtés AB = 4, AC = 6 et BC = 2√7. Calculer la mesure de l'angle Â.", "answer": "Al-Kashi : BC² = AB² + AC² − 2 × AB × AC × cos(Â), soit 28 = 16 + 36 − 48 cos(Â). Donc 48 cos(Â) = 24, cos(Â) = 1/2 et Â = 60° (π/3)." },
+        { "question": "u→(3 ; 4) et v→(−1 ; 7). Calculer l'angle entre u→ et v→.", "answer": "u→ · v→ = −3 + 28 = 25. ‖u→‖ = 5 et ‖v→‖ = √50 = 5√2. cos θ = 25/(25√2) = √2/2, donc θ = π/4 (45°)." },
+        { "question": "A et B sont deux points tels que AB = 6 et I est le milieu de [AB]. Déterminer l'ensemble des points M tels que MA→ · MB→ = 16.", "answer": "MA→ · MB→ = MI² − AB²/4 = MI² − 9. Donc MA→ · MB→ = 16 ⇔ MI² = 25 ⇔ MI = 5 : c'est le cercle de centre I et de rayon 5." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Le produit scalaire de deux vecteurs est :", "choix": ["un vecteur", "un nombre réel", "un angle", "toujours positif"], "reponse": 1, "explication": "C'est un réel, qui peut être positif, négatif ou nul." },
+    { "question": "u→(2 ; 5) et v→(−1 ; 3) dans une base orthonormée. u→ · v→ vaut :", "choix": ["13", "17", "−2", "15"], "reponse": 0, "explication": "2 × (−1) + 5 × 3 = −2 + 15 = 13." },
+    { "question": "‖u→‖ = 4, ‖v→‖ = 3 et l'angle entre eux mesure π/3. u→ · v→ vaut :", "choix": ["12", "6√3", "−6", "6"], "reponse": 3, "explication": "4 × 3 × cos(π/3) = 12 × 1/2 = 6." },
+    { "question": "Deux vecteurs non nuls sont orthogonaux si et seulement si :", "choix": ["leur produit scalaire vaut 1", "leurs normes sont égales", "leur produit scalaire est nul", "ils sont colinéaires"], "reponse": 2, "explication": "Caractérisation de l'orthogonalité : u→ · v→ = 0." },
+    { "question": "Dans un triangle, AB = 2, AC = 3 et Â = 90°. La formule d'Al-Kashi donne BC² = :", "choix": ["13", "1", "5", "25"], "reponse": 0, "explication": "cos 90° = 0, donc BC² = 4 + 9 = 13 : c'est Pythagore." },
+    { "question": "L'ensemble des points M tels que MA→ · MB→ = 0 est :", "choix": ["la médiatrice de [AB]", "la droite (AB)", "le cercle de diamètre [AB]", "le seul milieu de [AB]"], "reponse": 2, "explication": "MA→ · MB→ = MI² − AB²/4 = 0 ⇔ MI = AB/2." },
+    { "question": "‖u→ − v→‖² est égal à :", "choix": ["‖u→‖² − ‖v→‖²", "‖u→‖² − 2u→ · v→ + ‖v→‖²", "‖u→‖² + ‖v→‖²", "(‖u→‖ − ‖v→‖)²"], "reponse": 1, "explication": "Développement comme une identité remarquable, grâce à la bilinéarité." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Produit scalaire (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Produit_scalaire" },
+    { "titre": "Théorème d'Al-Kashi (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_d%27Al-Kashi" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

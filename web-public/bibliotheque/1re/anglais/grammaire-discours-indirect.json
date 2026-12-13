@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-discours-indirect",
+  "titre": "Grammaire : le discours indirect et les questions indirectes",
+  "theme": "Grammaire",
+  "resume": "Rapporter des paroles : say ou tell, concordance des temps, changements de pronoms et de repères de temps, questions et ordres rapportés, verbes introducteurs (claim, deny, warn, suggest…), questions indirectes polies : règles, tableaux, pièges et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["discours indirect", "discours rapporté", "reported speech", "say", "tell", "ask", "concordance des temps", "questions indirectes", "verbes introducteurs", "whether", "I wonder if", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Say** something (to somebody) ; **tell somebody** something : He said (that) he was tired. / He told me (that) he was tired.",
+          "Si le verbe introducteur est au **passé**, on recule en général les temps d'un cran : présent → prétérit, prétérit et present perfect → past perfect, will → would, can → could.",
+          "On adapte les **pronoms** et les **repères** de temps et de lieu : today → that day, tomorrow → the next day, here → there.",
+          "Question rapportée : **ordre sujet + verbe**, sans do / does / did, et **if / whether** pour les questions fermées : She asked me where I lived / if I was ready.",
+          "Ordre ou demande rapportés : **tell / ask somebody (not) to** + base verbale."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "La concordance des temps",
+        "columns": ["Discours direct", "Discours indirect (verbe introducteur au passé)", "Exemple"],
+        "rows": [
+          ["présent simple", "prétérit simple", "« I live in Leeds. » → She said she lived in Leeds."],
+          ["présent be+ing", "prétérit be+ing", "« We are leaving. » → They said they were leaving."],
+          ["prétérit / present perfect", "past perfect", "« I have finished. » → He said he had finished."],
+          ["will", "would", "« I will help you. » → She promised she would help me."],
+          ["can / may", "could / might", "« You can stay. » → He said I could stay."],
+          ["must (obligation)", "had to (ou must)", "« You must leave. » → They said we had to leave."]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Quand ne pas changer le temps",
+        "items": [
+          "Si le verbe introducteur est au **présent** (says, has said) : She says she is tired.",
+          "Si ce qui est dit est **toujours vrai** au moment où l'on parle : He said the Earth goes round the Sun. / She told me she lives in Leeds (elle y habite encore).",
+          "Would, could, should, might, ought to et le past perfect ne changent pas."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Repères de temps et de lieu",
+        "columns": ["Discours direct", "Discours indirect"],
+        "rows": [
+          ["now / today / tonight", "then / that day / that night"],
+          ["yesterday", "the day before, the previous day"],
+          ["tomorrow", "the next day, the following day"],
+          ["last week / next week", "the week before / the following week"],
+          ["two years ago", "two years before"],
+          ["here / this / these", "there / that / those"]
+        ]
+      },
+      { "type": "partie", "title": "Questions, ordres et verbes introducteurs", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Questions et ordres rapportés",
+        "text": "Dans une question rapportée, la phrase redevient **affirmative** : sujet + verbe, **sans auxiliaire do** et **sans point d'interrogation**. Pour une question fermée (réponse oui / non), on ajoute **if** ou **whether**. Pour un ordre, un conseil ou une demande : **tell / ask / advise / order + personne + (not) to + base verbale**.",
+        "example": "« Where do you live? » → She asked me where I lived.\n« Have you seen the news? » → He asked if (whether) I had seen the news.\n« Don't touch it! » → She told us not to touch it.\n« Could you help me? » → He asked me to help him."
+      },
+      {
+        "type": "tableau",
+        "title": "Verbes introducteurs pour éviter say et tell",
+        "columns": ["Verbe", "Construction", "Exemple"],
+        "rows": [
+          ["claim, admit, explain, add", "+ that + proposition", "The minister admitted that mistakes had been made."],
+          ["deny, admit", "+ V-ing", "He denied stealing the money."],
+          ["promise, refuse, agree, threaten", "+ to + base verbale", "She refused to answer."],
+          ["warn, advise, urge, remind", "+ personne + (not) to + base verbale", "Scientists warned us not to ignore the risks."],
+          ["suggest", "+ V-ing ou + that + sujet + (should) + base verbale", "He suggested taking the train. / He suggested that we (should) take the train."],
+          ["accuse of, apologise for, insist on", "+ V-ing", "They accused him of lying. / She apologised for being late."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Les questions indirectes polies",
+        "text": "Pour poser une question poliment, on l'enchâsse dans une formule : Could you tell me…?, Do you know…?, I wonder…, I'd like to know… Après ces formules, l'ordre est celui de l'**affirmation** (sujet + verbe).",
+        "example": "Where is the station? → Could you tell me where the station is?\nWhy did they close the library? → I wonder why they closed the library.\nIs the museum open? → Do you know if the museum is open?"
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*He said me* est faux → He **told** me ou He said **to** me.",
+          "*She asked me where did I live* est faux → She asked me where **I lived**.",
+          "*He told me to not go* est maladroit → He told me **not to go**.",
+          "*Could you tell me where is the station?* est faux → where **the station is**.",
+          "*I wonder if will he come* est faux → I wonder if **he will** come."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Mets au discours indirect (verbe introducteur au passé) : a) « I am working on a new project », she said. b) « We visited Seattle last year », they said. c) « I will call you tomorrow », he told me.", "answer": "a) She said (that) she was working on a new project. b) They said (that) they had visited Seattle the year before. c) He told me (that) he would call me the next day." },
+          { "question": "Rapporte les questions : a) « Do you speak Spanish? » she asked me. b) « Why did you choose this axis? » the examiner asked. c) « How long have you lived here? » he asked her.", "answer": "a) She asked me if (whether) I spoke Spanish. b) The examiner asked (me) why I had chosen that axis. c) He asked her how long she had lived there." },
+          { "question": "Rapporte avec le verbe indiqué : a) « I didn't take the money. » (deny) b) « Don't go out alone at night. » (warn) c) « Let's take the bus. » (suggest)", "answer": "a) He denied taking (ou having taken) the money. b) She warned me not to go out alone at night. c) He suggested taking the bus (ou suggested that we take the bus)." },
+          { "question": "Rends ces questions polies : a) What time does the museum close? b) Is there a bank near here?", "answer": "a) Could you tell me what time the museum closes? b) Do you know if there is a bank near here?" },
+          { "question": "Corrige : « The journalist asked to the president what did he think and the president said him that he will answer later. »", "answer": "The journalist asked the president what he thought, and the president told him (ou said) that he would answer later." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « She … me that she was tired. »", "choix": ["said", "told", "asked", "spoke"], "reponse": 1, "explication": "Tell + personne + (that) ; say ne se construit pas directement avec la personne." },
+    { "question": "« I'm hungry », he said. → He said that he …", "choix": ["is hungry", "has been hungry", "was hungry", "will be hungry"], "reponse": 2, "explication": "Verbe introducteur au passé : présent → prétérit." },
+    { "question": "Quelle question rapportée est correcte ?", "choix": ["She asked where did I go.", "She asked where I went.", "She asked where I did go.", "She asked where went I."], "reponse": 1, "explication": "Ordre sujet + verbe, sans auxiliaire do." },
+    { "question": "« Don't be late! » → She told us …", "choix": ["not to be late", "to not being late", "don't be late", "that not be late"], "reponse": 0, "explication": "Ordre négatif rapporté : tell + personne + not to + base verbale." },
+    { "question": "Au discours indirect, « tomorrow » devient :", "choix": ["yesterday", "the day before", "today", "the next day"], "reponse": 3, "explication": "Tomorrow → the next day (ou the following day)." },
+    { "question": "Complète : « He denied … the window. »", "choix": ["to break", "breaking", "that break", "broke"], "reponse": 1, "explication": "Deny + V-ing." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : reported speech, statements", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements" },
+    { "titre": "British Council LearnEnglish : reported speech, questions", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

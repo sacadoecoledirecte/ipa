@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "id": "allemand/comprehension-de-l-oral",
+  "titre": "Réussir la compréhension de l'oral",
+  "theme": "Méthode",
+  "resume": "Comprendre un document audio ou vidéo allemand au niveau B1-B1+ : anticiper, prendre des notes efficaces en trois écoutes, reconnaître nombres, dates et heures, distinguer informations et opinions, rendre compte en français. Méthode, exemple guidé sur un document inventé et exercices.",
+  "dureeMin": 30,
+  "motsCles": ["compréhension de l'oral", "CO", "écoute", "prise de notes", "compte rendu", "nombres en allemand", "dates", "podcast", "vidéo", "stratégies d'écoute", "méthode"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En 1re, on attend que vous compreniez les **points principaux** d'un document clair (reportage, interview, vidéo explicative, extrait de film) et, au niveau **B1+**, que vous **distinguiez les idées principales des détails** et l'**information** de l'**opinion**.",
+        "On écoute en général **plusieurs fois** : chaque écoute a un objectif (le thème, puis les informations, puis les détails et le point de vue).",
+        "La **prise de notes** est la clé : des mots-clés, des chiffres, des symboles, jamais de phrases entières.",
+        "Le compte rendu se fait le plus souvent **en français** : il doit être **organisé** (pas une liste de mots) et fidèle au document."
+      ] },
+      { "type": "methode", "title": "Les trois écoutes", "steps": [
+        "**Avant l'écoute** : je lis le titre et la consigne, j'observe l'image ; je devine le thème et l'axe, je note le vocabulaire que je m'attends à entendre (c'est mon « projet d'écoute »).",
+        "**1re écoute** : je repère le type de document (Nachrichten, Interview, Reportage…), qui parle, combien de voix, le thème général et le ton.",
+        "**2e écoute** : je note les mots-clés, les noms propres, les chiffres et les dates, en laissant de la place pour compléter ; je repère les mots de liaison (aber, deshalb, zum Beispiel).",
+        "**3e écoute** : je complète les détails, je vérifie les chiffres, je repère les opinions (ich finde, meiner Meinung nach, leider, zum Glück) et l'intention du document.",
+        "**Rédaction** : je classe mes notes (qui ? quoi ? pourquoi ? quel avis ?) et je rédige un compte rendu suivi en français, avec des connecteurs."
+      ], "example": "" },
+      { "type": "tableau", "title": "Prendre des notes vite", "columns": ["Symbole ou abréviation", "Sens"], "rows": [
+        ["→", "entraîne, conséquence (deshalb, so dass)"],
+        ["≠", "opposition (aber, dagegen)"],
+        ["+ / −", "avantage / inconvénient (Vorteil / Nachteil)"],
+        ["↑ / ↓", "augmente / diminue (steigen / sinken)"],
+        ["z. B. / d. h. / ca.", "zum Beispiel / das heißt / circa (environ)"],
+        ["J. / Mio. / Mrd.", "Jahre / Millionen / Milliarden"],
+        ["D / Ö / CH", "Deutschland / Österreich / die Schweiz"]
+      ] },
+      { "type": "tableau", "title": "Nombres, dates et heures : les pièges de l'oral", "columns": ["On entend", "On écrit", "Remarque"], "rows": [
+        ["vierundzwanzig", "24", "l'**unité avant la dizaine** : vier-und-zwanzig"],
+        ["neunzehnhundertneunundachtzig", "1989", "les années avant 2000 se disent par centaines : neunzehnhundert…"],
+        ["zweitausendfünfzehn", "2015", "après 2000 : zweitausend…"],
+        ["zwo", "2", "variante de zwei pour éviter la confusion avec drei (au téléphone, à la radio)"],
+        ["halb acht", "7 h 30", "« demi vers huit » : 30 minutes **avant** l'heure annoncée"],
+        ["Viertel nach drei / Viertel vor drei", "3 h 15 / 2 h 45", ""],
+        ["am dritten Oktober", "le 3 octobre", "date avec nombre ordinal : der dritte, am dritten"],
+        ["anderthalb Millionen", "1,5 million", "« un et demi »"]
+      ] },
+      { "type": "definitions", "title": "Les types de documents fréquents", "items": [
+        { "term": "die Nachrichten (pl.)", "definition": "le journal d'information : phrases courtes, faits, chiffres, ton neutre. Deutsche Welle propose des nouvelles **lues lentement**, idéales pour s'entraîner." },
+        { "term": "die Reportage / der Bericht", "definition": "le reportage : un journaliste sur le terrain, des témoignages, des bruits de fond." },
+        { "term": "das Interview / die Diskussion", "definition": "plusieurs voix : repérez **qui** dit **quoi** et qui est pour ou contre." },
+        { "term": "der Podcast / das Erklärvideo", "definition": "un sujet expliqué pas à pas : suivez les étapes (erstens, dann, zum Schluss)." },
+        { "term": "der Werbespot / der Filmausschnitt", "definition": "publicité, extrait de film : l'image, la musique et le ton comptent autant que les mots." }
+      ] },
+      { "type": "exemple", "title": "Exemple guidé (document d'entraînement inventé)", "statement": "Transcription d'un court reportage radio (inventé) :\n« Seit 2010 ist das Tempelhofer Feld in Berlin kein Flughafen mehr, sondern ein riesiger Park. Am Wochenende kommen tausende Menschen hierher: Sie fahren Fahrrad, lassen Drachen steigen oder grillen. Die Stadt wollte am Rand des Feldes Wohnungen bauen. Aber 2014 haben die Berliner in einem Volksentscheid Nein gesagt. „Wir brauchen diesen Freiraum“, sagt Jonas, 19. Seine Nachbarin sieht das anders: „Die Mieten steigen, wir brauchen dringend neue Wohnungen.“ Die Debatte geht weiter. »\n\nNotes possibles : Tempelhofer Feld → Park (Flughafen ≠) / WE: tausende, Fahrrad, Drachen, grillen / Stadt: Wohnungen am Rand ? → 2014 Volksentscheid: Nein / Jonas 19: + Freiraum / Nachbarin: − Mieten ↑ → neue Wohnungen / Debatte weiter.\n\nConsigne : rendez compte du document en français.", "solution": "Ce reportage présente le **Tempelhofer Feld**, à Berlin, un ancien aéroport devenu un immense parc. Le week-end, des milliers de personnes y font du vélo, du cerf-volant ou des barbecues. La ville voulait construire des logements en bordure du parc, mais les Berlinois ont refusé ce projet par **référendum en 2014**. Le document montre ensuite **deux points de vue** : Jonas, 19 ans, veut garder cet espace de liberté, tandis que sa voisine estime qu'il faut construire en urgence à cause de la hausse des loyers. Le débat **n'est donc pas terminé**.\n\nRemarque : le compte rendu reprend l'ordre logique du document, distingue les **faits** (ancien aéroport, référendum de 2014) des **opinions** (Jonas, la voisine) et n'invente rien." },
+      { "type": "attention", "title": "", "items": [
+        "N'essayez pas de **tout écrire** : vous perdriez la suite. Notez des mots-clés et complétez aux écoutes suivantes.",
+        "Méfiez-vous des **nombres** : 24 se dit vierundzwanzig (4 puis 20). Vérifiez-les à la dernière écoute.",
+        "La **négation** (nicht, kein, nie, kaum) arrive souvent tard dans la phrase : écoutez jusqu'au bout avant de noter.",
+        "Rapportez ce que dit **le document**, même si vous savez autre chose sur le sujet ; vos connaissances servent à comprendre, pas à remplacer le document."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Entraînez-vous **10 minutes, plusieurs fois par semaine** : nouvelles lues lentement de la Deutsche Welle, vidéos courtes de chaînes éducatives, chansons avec paroles.",
+        "Regardez des séries ou des films allemands avec les **sous-titres allemands** plutôt que français.",
+        "Le **verbe** est souvent à la fin de la subordonnée : retenez la phrase dans votre tête jusqu'à ce qu'il arrive."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Écrivez en chiffres : dreiundsechzig ; neunzehnhundertdreiunddreißig ; zweitausendzweiundzwanzig ; halb neun.", "answer": "**63 ; 1933 ; 2022 ; 8 h 30.**" },
+        { "question": "Vous entendez : « Leider haben nur wenige Schüler an dem Projekt teilgenommen. » Quelle information et quelle opinion repérez-vous ?", "answer": "**Information** : peu d'élèves ont participé au projet. **Opinion** : le locuteur le regrette (leider = malheureusement)." },
+        { "question": "Transformez ces notes en une phrase de compte rendu en français : « Mieten ↑ → viele Familien verlassen Kreuzberg ».", "answer": "**Les loyers augmentent, si bien que beaucoup de familles quittent Kreuzberg.**" },
+        { "question": "Quel est le rôle de chaque écoute ?", "answer": "**1re** : le thème, le type de document, qui parle ; **2e** : les informations principales, chiffres, noms ; **3e** : les détails, les opinions et l'intention, et la vérification." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment dit-on 47 en allemand ?", "choix": ["vierzigsieben", "siebenundvierzig", "vierundsiebzig", "siebzigvier"], "reponse": 1, "explication": "L'unité avant la dizaine : sieben-und-vierzig." },
+    { "question": "À quelle heure correspond « halb zehn » ?", "choix": ["10 h 30", "10 h 15", "9 h 45", "9 h 30"], "reponse": 3, "explication": "Halb zehn = la demie avant dix heures, donc 9 h 30." },
+    { "question": "Que faut-il surtout noter pendant l'écoute ?", "choix": ["Des phrases complètes", "Des mots-clés, chiffres et noms propres", "Uniquement les verbes", "Rien, il faut seulement écouter"], "reponse": 1, "explication": "Des notes courtes et des symboles, complétées aux écoutes suivantes." },
+    { "question": "Quel mot signale une opinion du locuteur ?", "choix": ["gestern", "zum Glück", "dann", "dort"], "reponse": 1, "explication": "Zum Glück (heureusement) exprime un jugement ; les autres sont des repères de temps ou de lieu." },
+    { "question": "Dans quelle langue fait-on le plus souvent le compte rendu d'une CO en contrôle ?", "choix": ["En français", "En anglais", "Uniquement en allemand", "On ne fait jamais de compte rendu"], "reponse": 0, "explication": "Le plus souvent en français, mais suivez toujours la consigne de votre professeur." },
+    { "question": "Que signifie « zwo » ?", "choix": ["deux", "douze", "vingt", "zéro"], "reponse": 0, "explication": "Zwo est une variante orale de zwei, pour éviter la confusion avec drei." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : compréhension de l'oral en 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Grilles d'évaluation pour l'attestation de langues vivantes, LVA et LVB (Eduscol)", "url": "https://eduscol.education.fr/document/46426/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,157 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/photosynthese-et-energie-du-vivant",
+  "titre": "De la photosynthèse à l'énergie des êtres vivants",
+  "theme": "Thème 2 : Le Soleil, notre source d'énergie",
+  "resume": "La photosynthèse convertit une infime partie de l'énergie solaire en matière organique qui nourrit presque tout le vivant ; respiration, bilan d'énergie de l'alimentation et équilibre alimentaire.",
+  "dureeMin": 40,
+  "motsCles": ["photosynthèse", "chlorophylle", "matière organique", "énergie solaire", "respiration", "chaîne alimentaire", "bilan énergétique", "équilibre alimentaire", "valeur énergétique", "phytoplancton"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les organismes **chlorophylliens** (plantes, algues, phytoplancton) utilisent une **infime partie** de l'énergie solaire reçue par la Terre (moins d'un millième) pour fabriquer de la **matière organique** à partir de **matière minérale** (eau, ions, dioxyde de carbone) : c'est la **photosynthèse**.",
+          "La photosynthèse permet la nutrition de **presque toutes les formes de vie** : les autres êtres vivants consomment, directement ou non, la matière organique qu'elle produit.",
+          "Les molécules organiques sont transformées par les cellules (respiration, fermentation) pour **libérer l'énergie** nécessaire à leur fonctionnement.",
+          "L'**alimentation** apporte ces molécules organiques. L'**équilibre alimentaire**, en quantité et en qualité, est essentiel à une bonne santé ; ses déséquilibres favorisent la dénutrition, l'obésité, le diabète et les maladies cardiovasculaires."
+        ]
+      },
+      { "type": "partie", "title": "La photosynthèse", "subtitle": "De l'énergie lumineuse à l'énergie chimique" },
+      {
+        "type": "propriete",
+        "label": "Bilan",
+        "title": "L'équation-bilan de la photosynthèse",
+        "text": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, en présence de **lumière** et de **chlorophylle**. L'énergie lumineuse est convertie en **énergie chimique**, stockée dans la matière organique (ici le glucose).",
+        "example": "Vérification : 6 atomes de carbone, 12 d'hydrogène et 18 d'oxygène de chaque côté. Le glucose sert ensuite à fabriquer les autres molécules de la plante (amidon, cellulose, lipides et, avec les ions azotés du sol, protéines)."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Matière minérale", "definition": "Eau, dioxyde de carbone, ions (nitrates, phosphates…) : elle n'est pas fabriquée par les êtres vivants." },
+          { "term": "Matière organique", "definition": "Molécules carbonées fabriquées par les êtres vivants : glucides, lipides, protéines, acides nucléiques." },
+          { "term": "Autotrophe", "definition": "Être vivant qui fabrique sa matière organique à partir de matière minérale ; les organismes chlorophylliens utilisent pour cela l'énergie de la lumière. Ce sont les **producteurs primaires**." },
+          { "term": "Hétérotrophe", "definition": "Être vivant qui doit consommer de la matière organique déjà fabriquée : animaux, champignons, la plupart des bactéries." },
+          { "term": "Chlorophylle", "definition": "Pigment vert des chloroplastes. Elle absorbe surtout la lumière bleue et rouge et renvoie le vert, d'où la couleur des feuilles." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une importance planétaire",
+        "text": "La photosynthèse capte en moyenne une puissance d'environ 130 térawatts (1,3 × 10¹⁴ W), soit moins d'un millième de la puissance solaire reçue par la Terre, mais environ six fois la consommation d'énergie de l'humanité.\n\nElle est réalisée par les végétaux terrestres et, pour une grande part (environ la moitié), par le **phytoplancton** des océans. Elle est à l'origine du **dioxygène** de l'atmosphère et des **combustibles fossiles** (charbon, pétrole, gaz), formés à partir de matière organique produite il y a des millions d'années.\n\nPresque toute la matière organique consommée par les êtres vivants, dont nous, provient donc de la photosynthèse."
+      },
+      { "type": "partie", "title": "De la matière organique à l'énergie des cellules", "subtitle": "" },
+      {
+        "type": "etapes",
+        "title": "Le parcours de l'énergie solaire dans le vivant",
+        "steps": [
+          "La lumière du Soleil est captée par la chlorophylle des producteurs (plantes, algues).",
+          "Les producteurs fabriquent de la matière organique : l'énergie est stockée sous forme chimique.",
+          "Les herbivores mangent les producteurs, puis les carnivores mangent les herbivores : la matière organique et son énergie passent d'un maillon à l'autre de la chaîne alimentaire.",
+          "À chaque maillon, la plus grande partie de l'énergie est utilisée pour vivre ou perdue sous forme de chaleur : en ordre de grandeur, seulement 10 % environ passe au maillon suivant.",
+          "Les décomposeurs (champignons, bactéries) transforment les restes et les déchets en matière minérale, réutilisée par les producteurs."
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Bilan",
+        "title": "La respiration cellulaire",
+        "text": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O, en libérant de l'énergie utilisable par la cellule. C'est l'inverse de la photosynthèse. Toutes les cellules, y compris celles des plantes, respirent, de jour comme de nuit.",
+        "example": "Sans dioxygène, certaines cellules réalisent une **fermentation**, qui libère beaucoup moins d'énergie. Exemple : la levure transforme le glucose en éthanol et en dioxyde de carbone (C₆H₁₂O₆ → 2 C₂H₆O + 2 CO₂)."
+      },
+      { "type": "partie", "title": "Alimentation et bilan d'énergie", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Calculer l'énergie apportée par un aliment",
+        "items": [
+          { "formula": "Glucides : 17 kJ/g ; protéines : 17 kJ/g ; lipides : 37 kJ/g ; alcool : 29 kJ/g", "legend": "Valeurs énergétiques utilisées pour les étiquettes en Europe (soit environ 4, 4, 9 et 7 kcal par gramme)." },
+          { "formula": "E = m × valeur énergétique", "legend": "E : énergie en kJ ; m : masse du nutriment en g ; valeur énergétique en kJ/g. On additionne ensuite les apports de chaque nutriment." },
+          { "formula": "1 kcal ≈ 4,18 kJ", "legend": "Les « calories » des étiquettes sont en réalité des kilocalories (kcal)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Utiliser des données sur les aliments dans un bilan d'énergie",
+        "steps": [
+          "Je lis sur l'étiquette la composition pour 100 g et je la ramène à la portion consommée (proportionnalité).",
+          "Je calcule l'énergie apportée par chaque nutriment, puis je fais la somme.",
+          "Je calcule l'énergie dépensée par l'activité à partir des données fournies (dépense par heure × durée).",
+          "Je compare apports et dépenses et je conclus : équilibre, excédent (stocké, surtout sous forme de graisses) ou déficit."
+        ],
+        "example": "Goûter : 50 g de biscuits. Pour 100 g : glucides 70 g, lipides 20 g, protéines 6 g. Pour 50 g : 35 g de glucides, 10 g de lipides, 3 g de protéines. E = 35 × 17 + 10 × 37 + 3 × 17 = 595 + 370 + 51 = 1 016 kJ (environ 243 kcal). Si une heure de vélo tranquille dépense 1 500 kJ (donnée), il faut 1 016 / 1 500 ≈ 0,68 h, soit environ 40 minutes de vélo pour dépenser ce goûter."
+      },
+      {
+        "type": "texte",
+        "title": "L'équilibre alimentaire : la quantité et la qualité",
+        "text": "Un adolescent a besoin, en ordre de grandeur, de 8 000 à 12 000 kJ par jour selon son sexe, sa taille et son activité physique. Si les apports dépassent durablement les dépenses, l'excédent est stocké, surtout sous forme de graisses ; s'ils sont insuffisants, l'organisme puise dans ses réserves.\n\nMais la quantité d'énergie ne suffit pas : il faut aussi des aliments **variés**. Les protéines apportent des acides aminés indispensables ; certains lipides sont indispensables, alors qu'il faut limiter les graisses saturées ; mieux vaut privilégier les glucides complexes (féculents, céréales complètes) et limiter les sucres ajoutés. Il faut aussi des fibres, des vitamines, des minéraux (calcium, fer…) et de l'eau. En France, il est recommandé de manger au moins cinq fruits et légumes par jour."
+      },
+      {
+        "type": "liste",
+        "title": "Déséquilibres alimentaires et santé dans le monde",
+        "items": [
+          "**Dénutrition** : apports insuffisants en énergie ou en nutriments, qui provoquent retards de croissance et défenses immunitaires affaiblies. Des centaines de millions de personnes souffrent de la faim dans le monde.",
+          "**Obésité** : excès de masse grasse. Selon l'OMS, en 2022, environ une personne sur huit dans le monde vivait avec l'obésité.",
+          "**Diabète de type 2** : il est favorisé par le surpoids et la sédentarité.",
+          "**Maladies cardiovasculaires** : première cause de mortalité dans le monde ; elles sont favorisées par l'excès de sel et de graisses saturées, le tabac et le manque d'activité physique."
+        ]
+      },
+      { "type": "partie", "title": "Histoire des sciences", "subtitle": "Pigments photosynthétiques et calorimétrie" },
+      {
+        "type": "chronologie",
+        "title": "",
+        "items": [
+          { "date": "1771", "event": "Joseph **Priestley** montre qu'une plante « régénère » l'air vicié par une bougie (on comprendra plus tard qu'elle rejette du dioxygène)." },
+          { "date": "1779", "event": "Jan **Ingenhousz** montre que seules les parties vertes des plantes, et seulement à la lumière, produisent ce gaz." },
+          { "date": "1782-1783", "event": "Antoine **Lavoisier** et Pierre-Simon **Laplace** mesurent avec un calorimètre à glace la chaleur dégagée par un cochon d'Inde : la respiration est une combustion lente." },
+          { "date": "1817", "event": "Pierre Joseph **Pelletier** et Joseph Bienaimé **Caventou** isolent le pigment vert des feuilles et le nomment **chlorophylle**." },
+          { "date": "1882", "event": "Theodor **Engelmann** éclaire une algue filamenteuse avec une lumière décomposée par un prisme : des bactéries attirées par le dioxygène se rassemblent dans le **rouge** et le **bleu**, les couleurs les plus efficaces pour la photosynthèse." },
+          { "date": "Fin du XIXe siècle", "event": "Wilbur **Atwater** mesure par calorimétrie l'énergie apportée par les aliments : environ 4, 9 et 4 kcal par gramme de glucides, de lipides et de protéines." }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Sciences et société",
+        "text": "Le **phytoplancton** est à la base des chaînes alimentaires marines et absorbe une grande partie du CO₂. Son déclin, observé dans certaines régions avec le réchauffement des océans, menace donc la vie marine et le climat. Nos choix alimentaires ont aussi des effets sur la planète : produire 1 kg de viande de bœuf demande beaucoup plus de végétaux, d'eau et de surface, et émet plus de gaz à effet de serre, que produire 1 kg de légumineuses."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Les plantes ne font pas que la photosynthèse : elles **respirent aussi**, jour et nuit. La photosynthèse n'a lieu qu'à la lumière.",
+          "L'essentiel de la masse d'une plante ne vient pas du sol, mais du **CO₂ de l'air** et de l'eau.",
+          "Les « calories » des étiquettes sont des **kilocalories** ; en sciences, on utilise le kilojoule (1 kcal ≈ 4,18 kJ).",
+          "À masse égale, les lipides apportent plus de deux fois plus d'énergie que les glucides (37 kJ/g contre 17 kJ/g)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un yaourt de 100 g contient 4 g de protéines, 13 g de glucides et 3 g de lipides. Calculer l'énergie qu'il apporte, en kJ puis en kcal.", "answer": "E = 4 × 17 + 13 × 17 + 3 × 37 = 68 + 221 + 111 = 400 kJ. En kcal : 400 / 4,18 ≈ 96 kcal." },
+          { "question": "Dans une prairie, l'herbe stocke 100 000 kJ par an dans sa matière organique. En admettant que 10 % de l'énergie passe d'un maillon au suivant, quelle énergie reçoit un renard qui mange des lapins nourris de cette herbe ?", "answer": "Lapins : 10 % de 100 000 = 10 000 kJ. Renard : 10 % de 10 000 = 1 000 kJ. Il ne reste que 1 % de l'énergie de départ au troisième maillon : c'est pourquoi les chaînes alimentaires sont courtes." },
+          { "question": "Expliquer pourquoi on peut dire que l'énergie de nos muscles vient du Soleil.", "answer": "Les plantes captent l'énergie lumineuse du Soleil par la photosynthèse et la stockent dans la matière organique. Nous consommons cette matière directement (végétaux) ou indirectement (animaux nourris de végétaux). Nos cellules libèrent ensuite cette énergie chimique par la respiration, ce qui permet notamment la contraction des muscles." },
+          { "question": "Un élève dépense en moyenne 9 600 kJ par jour mais en consomme 11 000. Que se passe-t-il si cette situation dure ?", "answer": "L'excédent est de 11 000 − 9 600 = 1 400 kJ par jour. Il est stocké, surtout sous forme de graisses : en ordre de grandeur, 1 400 / 37 ≈ 38 g de lipides par jour. À long terme, cela entraîne une prise de poids." },
+          { "question": "Vérifier que l'équation de la respiration C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O est équilibrée.", "answer": "Carbone : 6 à gauche, 6 à droite. Hydrogène : 12 à gauche, 6 × 2 = 12 à droite. Oxygène : 6 + 6 × 2 = 18 à gauche, 6 × 2 + 6 = 18 à droite. L'équation est équilibrée." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quels sont les réactifs de la photosynthèse ?", "choix": ["Glucose et dioxygène", "Dioxyde de carbone et eau", "Dioxygène et eau", "Glucose et dioxyde de carbone"], "reponse": 1, "explication": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ : la matière minérale devient matière organique grâce à la lumière." },
+    { "question": "Quelle part de l'énergie solaire reçue par la Terre est captée par la photosynthèse ?", "choix": ["Environ 30 %", "Environ la moitié", "Presque la totalité", "Moins d'un millième"], "reponse": 3, "explication": "Une infime partie : environ 130 TW, soit moins d'un millième de la puissance solaire reçue." },
+    { "question": "Quel nutriment apporte le plus d'énergie par gramme ?", "choix": ["Les lipides", "Les glucides", "Les protéines", "Les fibres"], "reponse": 0, "explication": "37 kJ/g pour les lipides, contre 17 kJ/g pour les glucides et les protéines." },
+    { "question": "Que fait la respiration cellulaire ?", "choix": ["Elle fabrique du glucose à partir de CO₂", "Elle capte la lumière", "Elle libère l'énergie contenue dans les molécules organiques en consommant du dioxygène", "Elle n'a lieu que chez les animaux"], "reponse": 2, "explication": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie ; toutes les cellules respirent, y compris celles des plantes." },
+    { "question": "Qu'a montré l'expérience d'Engelmann (1882) ?", "choix": ["Que les plantes absorbent l'eau par les racines", "Que la photosynthèse est surtout efficace en lumière rouge et bleue", "Que la chlorophylle est verte", "Que la respiration est une combustion lente"], "reponse": 1, "explication": "Les bactéries attirées par le dioxygène se regroupaient le long de l'algue dans les zones éclairées en rouge et en bleu." },
+    { "question": "L'équilibre alimentaire, c'est :", "choix": ["manger uniquement des aliments peu énergétiques", "supprimer tous les lipides", "manger le plus possible de protéines", "des apports adaptés aux dépenses, avec des aliments variés"], "reponse": 3, "explication": "Il faut à la fois la bonne quantité d'énergie et une alimentation variée (nutriments, fibres, vitamines, minéraux)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Photosynthèse (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

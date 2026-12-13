@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "id": "maths/fonction-exponentielle",
+  "titre": "La fonction exponentielle",
+  "theme": "Analyse",
+  "resume": "Définition de l'exponentielle par f' = f et f(0) = 1, propriétés algébriques, nombre e, signe, variations et courbe, dérivée de t ↦ e^(at), lien avec les suites géométriques et modélisation de croissances ou décroissances exponentielles ; méthode d'Euler.",
+  "dureeMin": 50,
+  "motsCles": ["fonction exponentielle", "exp", "nombre e", "propriétés algébriques", "dérivée de l'exponentielle", "croissance exponentielle", "décroissance exponentielle", "suite géométrique", "méthode d'Euler", "équation", "inéquation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **fonction exponentielle** est l'unique fonction f dérivable sur ℝ telle que **f' = f** et **f(0) = 1** (existence et unicité admises). On la note exp, et exp(x) = eˣ.",
+        "**Propriétés algébriques** : e^(x + y) = eˣ × eʸ ; e⁻ˣ = 1/eˣ ; e^(x − y) = eˣ/eʸ ; (eˣ)ⁿ = e^(nx) pour n entier. Les exposants se manipulent comme pour les puissances.",
+        "**e = exp(1) ≈ 2,718**. On a e⁰ = 1.",
+        "**eˣ > 0** pour tout réel x, et exp est **strictement croissante** sur ℝ (car sa dérivée est elle-même, strictement positive). Donc eᵃ = eᵇ ⇔ a = b et eᵃ < eᵇ ⇔ a < b.",
+        "Pour a réel, la dérivée de **t ↦ e^(at)** est **t ↦ a e^(at)**. Pour k > 0, t ↦ e^(kt) est croissante et t ↦ e^(−kt) décroissante.",
+        "Pour un réel a, la suite (e^(na)) est **géométrique** de raison eᵃ : l'exponentielle est la version « à temps continu » des suites géométriques."
+      ] },
+      { "type": "partie", "title": "Définition et propriétés algébriques", "subtitle": "Calculer avec eˣ" },
+      { "type": "propriete", "label": "Définition", "title": "La fonction exponentielle", "text": "Il existe une unique fonction f dérivable sur ℝ telle que f' = f et f(0) = 1 (admis). C'est la fonction exponentielle, notée exp. Le nombre e est son image en 1 : e = exp(1) ≈ 2,718 28. On note exp(x) = eˣ, notation cohérente avec les propriétés des puissances.", "example": "Conséquence immédiate : exp est dérivable sur ℝ et exp'(x) = exp(x)." },
+      { "type": "formules", "title": "Propriétés algébriques (x, y réels, n entier relatif)", "items": [
+        { "formula": "e^(x + y) = eˣ × eʸ", "legend": "Relation fondamentale : une somme dans l'exposant devient un produit." },
+        { "formula": "eˣ × e⁻ˣ = 1, donc e⁻ˣ = 1/eˣ", "legend": "En particulier eˣ ne s'annule jamais." },
+        { "formula": "e^(x − y) = eˣ/eʸ", "legend": "Une différence dans l'exposant devient un quotient." },
+        { "formula": "(eˣ)ⁿ = e^(nx)", "legend": "Par exemple (eˣ)² = e^(2x) et (eˣ)³ = e^(3x)." },
+        { "formula": "e⁰ = 1 ; e¹ = e ≈ 2,718", "legend": "Valeurs à connaître." }
+      ] },
+      { "type": "methode", "title": "Simplifier une expression avec des exponentielles", "steps": [
+        "Tout écrire comme des exponentielles (1/eˣ = e⁻ˣ, e = e¹).",
+        "Regrouper les produits et quotients en un seul exposant : on additionne ou on soustrait les exposants.",
+        "Réduire l'exposant, en faisant attention aux parenthèses et aux signes."
+      ], "example": "e^(2x) × e⁻ˣ / e^(x + 1) = e^(2x − x − (x + 1)) = e^(2x − x − x − 1) = e⁻¹ = 1/e. Et (eˣ)² × e^(3 − 2x) = e^(2x + 3 − 2x) = e³." },
+      { "type": "partie", "title": "Étude de la fonction exponentielle", "subtitle": "Signe, variations, courbe" },
+      { "type": "propriete", "label": "Propriété", "title": "Signe, variations et courbe", "text": "Pour tout réel x, eˣ > 0. La fonction exponentielle est strictement croissante sur ℝ, puisque exp' = exp > 0. Sa courbe passe par les points (0 ; 1) et (1 ; e) ; elle est toujours au-dessus de l'axe des abscisses, se rapproche de cet axe vers la gauche et monte très vite vers la droite. Sa tangente au point d'abscisse 0 a pour équation y = 1 + 1 × (x − 0), soit y = x + 1.", "example": "Comme exp est strictement croissante : e^(2x − 1) = e^(x + 3) ⇔ 2x − 1 = x + 3 ⇔ x = 4. Et e^(3x) ≤ e ⇔ e^(3x) ≤ e¹ ⇔ 3x ≤ 1 ⇔ x ≤ 1/3." },
+      { "type": "propriete", "label": "Propriété", "title": "Dérivée de t ↦ e^(at)", "text": "Pour tout réel a, la fonction t ↦ e^(at) est dérivable sur ℝ et sa dérivée est t ↦ a e^(at). Pour k > 0 : t ↦ e^(kt) a pour dérivée k e^(kt) > 0, elle est croissante (croissance exponentielle) ; t ↦ e^(−kt) a pour dérivée −k e^(−kt) < 0, elle est décroissante (décroissance exponentielle). Les deux courbes passent par (0 ; 1) et sont symétriques l'une de l'autre par rapport à l'axe des ordonnées.", "example": "g(t) = 5e^(−0,2t) : g'(t) = 5 × (−0,2) e^(−0,2t) = −e^(−0,2t) < 0, donc g est strictement décroissante sur ℝ." },
+      { "type": "exemple", "title": "Étudier une fonction contenant eˣ", "statement": "Étudier les variations de f(x) = (x − 1)eˣ sur ℝ.", "solution": "Produit avec u = x − 1, u' = 1, v = eˣ, v' = eˣ : f'(x) = eˣ + (x − 1)eˣ = x eˣ. Comme eˣ > 0, f'(x) a le signe de x. f est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[ ; elle admet un minimum f(0) = (0 − 1) × 1 = −1." },
+      { "type": "partie", "title": "Modéliser avec l'exponentielle", "subtitle": "Lien avec les suites géométriques" },
+      { "type": "texte", "title": "Évolution discrète, évolution continue", "text": "Une quantité qui est multipliée par le même nombre q à chaque période se modélise par une suite géométrique : uₙ = u₀ × qⁿ, définie seulement pour des entiers n. Si l'on veut décrire la quantité à tout instant t (même entre deux périodes), on utilise une fonction de la forme t ↦ C e^(kt) : pour les entiers n, C e^(kn) = C × (eᵏ)ⁿ, ce qui est bien une suite géométrique de raison eᵏ.\n\nSi k > 0, la quantité croît (placement d'un capital, population de bactéries) ; si k < 0, elle décroît (décroissance radioactive, élimination d'un médicament, dilution d'une solution). La dérivée vaut k fois la quantité : la vitesse de variation est proportionnelle à la quantité présente, c'est ce qui caractérise une évolution exponentielle." },
+      { "type": "exemple", "title": "Élimination d'un médicament", "statement": "La concentration d'un médicament dans le sang est C(t) = 10e^(−0,5t) mg/L, t en heures. a) Justifier que C est décroissante. b) Donner C(0) et C(2) (on donne e⁻¹ ≈ 0,368). c) Montrer que les valeurs C(0), C(1), C(2)… forment une suite géométrique ; interpréter (on donne e^(−0,5) ≈ 0,607).", "solution": "a) C'(t) = 10 × (−0,5)e^(−0,5t) = −5e^(−0,5t) < 0 : C est strictement décroissante. b) C(0) = 10 mg/L ; C(2) = 10e⁻¹ ≈ 3,68 mg/L. c) C(n) = 10 × (e^(−0,5))ⁿ : suite géométrique de raison e^(−0,5) ≈ 0,607. Chaque heure, la concentration est multipliée par environ 0,607 : elle baisse d'environ 39,3 % par heure." },
+      { "type": "code", "title": "Méthode d'Euler : construire l'exponentielle pas à pas", "language": "python", "code": "def euler(n):\n    h = 1 / n          # pas\n    y = 1              # f(0) = 1\n    for k in range(n):\n        y = y + h * y  # f(x + h) ≈ f(x) + h f'(x) avec f' = f\n    return y           # valeur approchée de f(1) = e\n\nprint(euler(10), euler(100), euler(1000))\n# 2.5937424601 2.704813829421526 2.716923932235896", "explanation": "On part de f(0) = 1 et on avance par petits pas h en remplaçant la courbe par sa tangente : f(x + h) ≈ f(x) + h f'(x) = (1 + h) f(x). Après n pas de longueur 1/n, on obtient (1 + 1/n)ⁿ, qui se rapproche de e ≈ 2,718 28 quand n grandit : c'est aussi une façon d'approcher e avec la suite ((1 + 1/n)ⁿ)." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "e^(x + y) n'est pas eˣ + eʸ : c'est un produit.",
+        "eˣ est toujours strictement positif : une équation comme eˣ = −2 n'a pas de solution.",
+        "La dérivée de e^(at) est a e^(at), pas e^(at) ni at e^(at − 1) : on ne dérive pas eˣ comme une puissance xⁿ.",
+        "e⁰ = 1 et non 0 ; e¹ = e et non 1.",
+        "Dans f(x) = (x − 1)eˣ, il y a un produit : utiliser (uv)' = u'v + uv'.",
+        "Pour étudier le signe de (expression) × eˣ, il suffit d'étudier le signe de l'expression, puisque eˣ > 0."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Simplifier A = e³ × e⁻⁵, B = (e²)³/e⁴ et C = eˣ × e^(1 − x).", "answer": "A = e^(3 − 5) = e⁻². B = e⁶/e⁴ = e². C = e^(x + 1 − x) = e¹ = e." },
+        { "question": "Résoudre dans ℝ : a) e^(x² − 1) = 1 ; b) e^(2x + 1) > e⁻ˣ ; c) e^(x²) = e^(4x − 3).", "answer": "a) 1 = e⁰, donc x² − 1 = 0 : x = −1 ou x = 1. b) exp est strictement croissante : 2x + 1 > −x ⇔ 3x > −1 ⇔ x > −1/3. c) x² = 4x − 3 ⇔ x² − 4x + 3 = 0 ⇔ (x − 1)(x − 3) = 0 : x = 1 ou x = 3." },
+        { "question": "Dériver : f(x) = 3eˣ − 2x ; g(x) = x²eˣ ; h(x) = eˣ/(x + 1) sur ]−1 ; +∞[ ; k(t) = 4e^(−0,5t).", "answer": "f'(x) = 3eˣ − 2. g'(x) = 2x eˣ + x²eˣ = x(x + 2)eˣ. h'(x) = [eˣ(x + 1) − eˣ × 1]/(x + 1)² = x eˣ/(x + 1)². k'(t) = 4 × (−0,5)e^(−0,5t) = −2e^(−0,5t)." },
+        { "question": "Étudier les variations de f(x) = (2 − x)eˣ sur ℝ.", "answer": "f'(x) = −eˣ + (2 − x)eˣ = (1 − x)eˣ, du signe de 1 − x. f est croissante sur ]−∞ ; 1] et décroissante sur [1 ; +∞[ ; maximum f(1) = e ≈ 2,718." },
+        { "question": "Donner l'équation de la tangente à la courbe de exp au point d'abscisse 0, puis une valeur approchée de e^(0,1).", "answer": "y = e⁰ + e⁰(x − 0) = x + 1. Approximation linéaire : e^(0,1) ≈ 1 + 0,1 = 1,1 (valeur exacte 1,105…)." },
+        { "question": "Montrer que la suite définie par uₙ = 3e^(2n) est géométrique et donner sa raison et son sens de variation.", "answer": "uₙ₊₁ = 3e^(2n + 2) = 3e^(2n) × e² = e² × uₙ : suite géométrique de raison e² ≈ 7,39 et de premier terme u₀ = 3. Comme u₀ > 0 et e² > 1, elle est strictement croissante." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que vaut e^(x + 2) ?", "choix": ["eˣ + e²", "eˣ × e²", "2eˣ", "e^(2x)"], "reponse": 1, "explication": "e^(x + y) = eˣ × eʸ." },
+    { "question": "Quelle est la dérivée de x ↦ eˣ ?", "choix": ["x eˣ⁻¹", "e", "eˣ", "1/eˣ"], "reponse": 2, "explication": "Par définition, exp' = exp." },
+    { "question": "Quelle est la dérivée de t ↦ e^(−3t) ?", "choix": ["−3e^(−3t)", "e^(−3t)", "3e^(−3t)", "−3t e^(−3t − 1)"], "reponse": 0, "explication": "(e^(at))' = a e^(at) avec a = −3." },
+    { "question": "L'équation eˣ = 0 :", "choix": ["a pour solution 0", "a pour solution 1", "a pour solution −1", "n'a pas de solution"], "reponse": 3, "explication": "eˣ > 0 pour tout réel x." },
+    { "question": "Simplifier e⁵ × e⁻²/e :", "choix": ["e²", "e³", "e⁴", "e⁻¹⁰"], "reponse": 0, "explication": "e^(5 − 2 − 1) = e²." },
+    { "question": "La suite uₙ = e^(−n) est :", "choix": ["arithmétique de raison −1", "géométrique de raison e", "géométrique de raison 1/e", "constante"], "reponse": 2, "explication": "uₙ₊₁ = e^(−n − 1) = e⁻¹ × uₙ : raison 1/e ≈ 0,368." },
+    { "question": "Les solutions de e^(2x) < e⁶ sont :", "choix": ["x < 6", "x < 3", "x > 3", "x < 12"], "reponse": 1, "explication": "exp est strictement croissante : 2x < 6, soit x < 3." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Fonction exponentielle (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Fonction_exponentielle" },
+    { "titre": "Méthode d'Euler (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_d%27Euler" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

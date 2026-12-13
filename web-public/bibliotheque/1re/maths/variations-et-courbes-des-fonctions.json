@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "id": "maths/variations-et-courbes-des-fonctions",
+  "titre": "Variations et courbes représentatives des fonctions",
+  "theme": "Analyse",
+  "resume": "Fonctions paires et impaires, lien entre le signe de la dérivée et le sens de variation, extremums, optimisation, inégalités, position relative de deux courbes et étude d'un polynôme du second degré par la dérivation ; méthode de Newton.",
+  "dureeMin": 50,
+  "motsCles": ["variations", "signe de la dérivée", "tableau de variations", "extremum", "maximum", "minimum", "optimisation", "fonction paire", "fonction impaire", "position relative", "inégalité", "méthode de Newton"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "f est **paire** si f(−x) = f(x) pour tout x de son ensemble de définition (symétrique par rapport à 0) : sa courbe est symétrique par rapport à l'**axe des ordonnées**. f est **impaire** si f(−x) = −f(x) : sa courbe est symétrique par rapport à l'**origine**.",
+        "Sur un intervalle I : si **f' ≥ 0**, f est **croissante** ; si **f' ≤ 0**, f est **décroissante** ; f' = 0 sur I si et seulement si f est **constante** sur I.",
+        "Si f' est strictement positive sur I, sauf peut-être en quelques points isolés où elle s'annule, f est strictement croissante sur I (de même pour décroissante).",
+        "Si f admet un **extremum** en un réel a intérieur à l'intervalle et est dérivable en a, alors **f'(a) = 0** et la tangente est horizontale. La réciproque est fausse ; mais si f' s'annule en a **en changeant de signe**, f a un extremum en a.",
+        "Méthode d'étude : calculer f'(x), étudier son signe (factoriser !), dresser le tableau de variations, calculer les valeurs aux bornes et aux extremums.",
+        "Pour comparer deux quantités ou deux courbes, on étudie le **signe d'une différence**, souvent à l'aide des variations d'une fonction."
+      ] },
+      { "type": "partie", "title": "Fonctions paires et impaires", "subtitle": "Traduction géométrique" },
+      { "type": "definitions", "title": "Parité", "items": [
+        { "term": "Fonction paire", "definition": "Son ensemble de définition D est symétrique par rapport à 0 et, pour tout x de D, f(−x) = f(x). Exemples : x ↦ x², x ↦ x⁴, x ↦ |x|. Courbe symétrique par rapport à l'axe des ordonnées." },
+        { "term": "Fonction impaire", "definition": "D est symétrique par rapport à 0 et, pour tout x de D, f(−x) = −f(x). Exemples : x ↦ x, x ↦ x³, x ↦ 1/x. Courbe symétrique par rapport à l'origine O du repère." },
+        { "term": "Ni paire ni impaire", "definition": "C'est le cas le plus fréquent. Pour le prouver, un contre-exemple suffit : h(x) = x² + x donne h(1) = 2 et h(−1) = 0, donc h(−1) ≠ h(1) et h(−1) ≠ −h(1)." }
+      ] },
+      { "type": "methode", "title": "Étudier la parité d'une fonction", "steps": [
+        "Vérifier que l'ensemble de définition est symétrique par rapport à 0 (sinon, f n'est ni paire ni impaire).",
+        "Calculer f(−x) en remplaçant chaque x par (−x), avec des parenthèses.",
+        "Comparer avec f(x) et avec −f(x).",
+        "Utiliser le résultat : il suffit d'étudier f sur [0 ; +∞[ et de compléter la courbe par symétrie."
+      ], "example": "f(x) = x³ − 3x sur ℝ : f(−x) = (−x)³ − 3(−x) = −x³ + 3x = −(x³ − 3x) = −f(x). f est impaire. g(x) = x⁴ − 2x² + 1 : g(−x) = x⁴ − 2x² + 1 = g(x), g est paire." },
+      { "type": "partie", "title": "Dérivée et sens de variation", "subtitle": "Le théorème central" },
+      { "type": "propriete", "label": "Théorème (admis)", "title": "Signe de la dérivée et sens de variation", "text": "Soit f dérivable sur un intervalle I. Si f'(x) ≥ 0 pour tout x de I, f est croissante sur I. Si f'(x) ≤ 0 pour tout x de I, f est décroissante sur I. Si f'(x) = 0 pour tout x de I, f est constante sur I (et réciproquement, la dérivée d'une fonction constante est nulle).", "example": "f(x) = x³ : f'(x) = 3x² ≥ 0 et ne s'annule qu'en 0, donc f est strictement croissante sur ℝ." },
+      { "type": "propriete", "label": "Propriété", "title": "Extremum et dérivée", "text": "Si f, dérivable sur un intervalle ouvert I, admet un maximum ou un minimum local en a ∈ I, alors f'(a) = 0 : la tangente au point d'abscisse a est horizontale. Inversement, si f' s'annule en a en changeant de signe, f admet un extremum local en a.", "example": "Contre-exemple à la réciproque de la première phrase : pour f(x) = x³, f'(0) = 0 mais f n'a pas d'extremum en 0, car f' ne change pas de signe." },
+      { "type": "methode", "title": "Étudier les variations d'une fonction", "steps": [
+        "Donner l'ensemble de dérivabilité et calculer f'(x).",
+        "Factoriser f'(x) au maximum (facteur commun, second degré, quotient dont le dénominateur est un carré positif).",
+        "Étudier le signe de f'(x) dans un tableau de signes.",
+        "En déduire le tableau de variations : flèche montante où f' > 0, descendante où f' < 0.",
+        "Compléter avec les valeurs de f aux bornes et aux extremums, puis conclure par une phrase."
+      ], "example": "f(x) = x³ − 3x + 1 sur ℝ : f'(x) = 3x² − 3 = 3(x − 1)(x + 1), positif à l'extérieur de [−1 ; 1], négatif entre. f est croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[. Maximum local f(−1) = −1 + 3 + 1 = 3 ; minimum local f(1) = 1 − 3 + 1 = −1." },
+      { "type": "propriete", "label": "Application", "title": "Polynôme du second degré étudié par la dérivation", "text": "f(x) = ax² + bx + c a pour dérivée f'(x) = 2ax + b, qui s'annule en α = −b/(2a). Si a > 0, f' est négative puis positive : f est décroissante sur ]−∞ ; α] puis croissante sur [α ; +∞[, avec un minimum en α (parabole « tournée vers le haut »). Si a < 0, f est croissante puis décroissante, avec un maximum en α (parabole « tournée vers le bas »).", "example": "f(x) = x² − 4x + 1 : f'(x) = 2x − 4 s'annule en 2. Minimum f(2) = 4 − 8 + 1 = −3, tangente horizontale au point (2 ; −3)." },
+      { "type": "partie", "title": "Applications", "subtitle": "Optimisation, inégalités, position de courbes" },
+      { "type": "exemple", "title": "Problème d'optimisation : la boîte de volume maximal", "statement": "Dans une plaque carrée de 12 cm de côté, on découpe aux quatre coins un carré de côté x cm, puis on relève les bords pour former une boîte sans couvercle. Pour quelle valeur de x le volume est-il maximal ?", "solution": "La base est un carré de côté 12 − 2x et la hauteur vaut x, avec x ∈ [0 ; 6]. V(x) = x(12 − 2x)² = 4x³ − 48x² + 144x. V'(x) = 12x² − 96x + 144 = 12(x² − 8x + 12) = 12(x − 2)(x − 6). Sur [0 ; 6], x − 6 ≤ 0, donc V'(x) est positif sur [0 ; 2] et négatif sur [2 ; 6]. V est croissante puis décroissante : le volume est maximal pour x = 2 cm et vaut V(2) = 2 × 8² = 128 cm³." },
+      { "type": "methode", "title": "Démontrer une inégalité ou comparer deux courbes", "steps": [
+        "Tout passer d'un côté : pour montrer A(x) ≥ B(x), on étudie d(x) = A(x) − B(x).",
+        "Étudier les variations de d pour trouver son minimum (ou étudier directement son signe si on peut factoriser).",
+        "Si le minimum de d est positif ou nul, alors d(x) ≥ 0 : l'inégalité est prouvée.",
+        "Pour deux courbes : là où f(x) − g(x) > 0, la courbe de f est au-dessus de celle de g ; là où c'est négatif, elle est en dessous ; les zéros donnent les points d'intersection."
+      ], "example": "Pour x > 0, montrer que x + 1/x ≥ 2. d(x) = x + 1/x, d'(x) = 1 − 1/x² = (x² − 1)/x². Sur ]0 ; +∞[, d' est négative sur ]0 ; 1[ et positive sur ]1 ; +∞[ : d a pour minimum d(1) = 2. Donc x + 1/x ≥ 2 pour tout x > 0." },
+      { "type": "exemple", "title": "Position d'une courbe par rapport à une tangente ou à une droite", "statement": "a) Position de la parabole y = x² par rapport à sa tangente au point d'abscisse 1. b) Position de la courbe de x ↦ x³ par rapport à la droite y = x.", "solution": "a) La tangente en 1 a pour équation y = 1 + 2(x − 1) = 2x − 1. x² − (2x − 1) = (x − 1)² ≥ 0 : la parabole est au-dessus de sa tangente, qu'elle touche seulement au point (1 ; 1). b) x³ − x = x(x − 1)(x + 1). Un tableau de signes donne : négatif sur ]−∞ ; −1[ et ]0 ; 1[, positif sur ]−1 ; 0[ et ]1 ; +∞[. La courbe est en dessous de la droite sur ]−∞ ; −1[ et ]0 ; 1[, au-dessus sur ]−1 ; 0[ et ]1 ; +∞[ ; elles se coupent en x = −1, 0 et 1." },
+      { "type": "code", "title": "Méthode de Newton pour approcher √2", "language": "python", "code": "def f(x):\n    return x ** 2 - 2\n\ndef df(x):             # dérivée de f\n    return 2 * x\n\ndef newton(x, n):\n    L = [x]\n    for k in range(n):\n        x = x - f(x) / df(x)   # abscisse où la tangente coupe l'axe\n        L.append(x)\n    return L\n\nprint(newton(1, 4))\n# [1, 1.5, 1.4166666666666667, 1.4142156862745099, 1.4142135623746899]", "explanation": "On cherche la solution positive de x² − 2 = 0. À partir d'une valeur x, on trace la tangente à la courbe de f et on prend le point où elle coupe l'axe des abscisses : x − f(x)/f'(x). En quatre étapes depuis 1, on obtient 1,41421356237…, dont les 11 premières décimales sont celles de √2. La méthode marche bien quand on part assez près de la solution et que f' ne s'annule pas." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Le signe de f' donne les variations de f : ne pas confondre le tableau de signes de f' et le tableau de variations de f.",
+        "Un théorème sur les variations s'applique sur un **intervalle** : 1/x est décroissante sur ]−∞ ; 0[ et sur ]0 ; +∞[, mais pas sur ℝ privé de 0 (−1 < 1 et pourtant 1/(−1) < 1/1).",
+        "f'(a) = 0 ne suffit pas pour un extremum : il faut un changement de signe de f'.",
+        "Dans un problème, l'extremum doit être cherché sur l'intervalle imposé par le contexte (x ∈ [0 ; 6] pour la boîte).",
+        "Pour prouver qu'une fonction n'est pas paire, un seul contre-exemple suffit ; pour prouver qu'elle l'est, il faut un calcul pour tout x."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Étudier les variations de f(x) = 2x³ − 9x² + 12x − 4 sur ℝ et donner ses extremums locaux.", "answer": "f'(x) = 6x² − 18x + 12 = 6(x² − 3x + 2) = 6(x − 1)(x − 2). f' est positive sur ]−∞ ; 1[ et ]2 ; +∞[, négative sur ]1 ; 2[. f est croissante sur ]−∞ ; 1], décroissante sur [1 ; 2], croissante sur [2 ; +∞[. Maximum local f(1) = 1 ; minimum local f(2) = 0." },
+        { "question": "g(x) = x/(x² + 1) sur ℝ. Montrer que g est impaire, étudier ses variations et en déduire que −1/2 ≤ g(x) ≤ 1/2 pour tout x.", "answer": "g(−x) = −x/(x² + 1) = −g(x) : g est impaire. g'(x) = [(x² + 1) − x × 2x]/(x² + 1)² = (1 − x²)/(x² + 1)², du signe de 1 − x² : g décroît sur ]−∞ ; −1], croît sur [−1 ; 1], décroît sur [1 ; +∞[. g(1) = 1/2. Sur [0 ; +∞[, g croît jusqu'à 1/2 puis décroît, donc g(x) ≤ 1/2 ; sur ]−∞ ; 0], g(x) ≤ 0 ≤ 1/2. Par imparité, g(x) = −g(−x) ≥ −1/2." },
+        { "question": "Une entreprise estime son bénéfice, en milliers d'euros, à B(x) = −x³ + 3x² + 9x − 5 pour x centaines d'objets vendus, avec x ∈ [0 ; 5]. Combien d'objets vendre pour un bénéfice maximal ?", "answer": "B'(x) = −3x² + 6x + 9 = −3(x² − 2x − 3) = −3(x − 3)(x + 1). Sur [0 ; 5], x + 1 > 0, donc B'(x) est du signe de −(x − 3) : positif sur [0 ; 3], négatif sur [3 ; 5]. Le bénéfice est maximal pour x = 3, soit 300 objets, et vaut B(3) = −27 + 27 + 27 − 5 = 22 milliers d'euros." },
+        { "question": "Montrer que pour tout x ≥ 0, x³ ≥ 3x − 2.", "answer": "h(x) = x³ − 3x + 2, h'(x) = 3x² − 3 = 3(x − 1)(x + 1). Sur [0 ; +∞[, h est décroissante sur [0 ; 1] et croissante sur [1 ; +∞[ : son minimum est h(1) = 1 − 3 + 2 = 0. Donc h(x) ≥ 0, c'est-à-dire x³ ≥ 3x − 2. (On peut vérifier que h(x) = (x − 1)²(x + 2).)" },
+        { "question": "Étudier la parité de f(x) = 3x² − |x| et de g(x) = x³ + 1.", "answer": "f(−x) = 3x² − |−x| = 3x² − |x| = f(x) : f est paire. g(1) = 2 et g(−1) = 0 : g(−1) ≠ g(1) et g(−1) ≠ −g(1), donc g n'est ni paire ni impaire." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Si f'(x) < 0 pour tout x de [2 ; 5], alors sur [2 ; 5] :", "choix": ["f est négative", "f est strictement décroissante", "f est strictement croissante", "f est constante"], "reponse": 1, "explication": "Le signe de f' donne le sens de variation de f, pas le signe de f." },
+    { "question": "La courbe d'une fonction paire est symétrique par rapport :", "choix": ["à l'origine", "à l'axe des abscisses", "à l'axe des ordonnées", "à la droite y = x"], "reponse": 2, "explication": "f(−x) = f(x) : les points (x ; y) et (−x ; y) sont symétriques par rapport à l'axe des ordonnées." },
+    { "question": "Quelle fonction est impaire ?", "choix": ["x ↦ x² + 1", "x ↦ |x|", "x ↦ x + 1", "x ↦ x³ − x"], "reponse": 3, "explication": "(−x)³ − (−x) = −x³ + x = −(x³ − x)." },
+    { "question": "f'(x) = (x − 3)(x + 2) avec un tableau de signes classique. f admet un minimum local en :", "choix": ["x = 3", "x = −2", "x = 0", "x = 1"], "reponse": 0, "explication": "f' est négative entre −2 et 3 puis positive après 3 : f décroît puis croît, minimum en 3 (maximum local en −2)." },
+    { "question": "f(x) = −2x² + 8x − 1 admet :", "choix": ["un minimum en x = 2", "un maximum en x = 2", "un maximum en x = −2", "un minimum en x = 4"], "reponse": 1, "explication": "f'(x) = −4x + 8 s'annule en 2 et passe du positif au négatif : maximum en 2 (a < 0)." },
+    { "question": "Pour f(x) = x³, on a f'(0) = 0. Alors :", "choix": ["f a un maximum en 0", "f a un minimum en 0", "f n'a pas d'extremum en 0", "f est constante"], "reponse": 2, "explication": "f'(x) = 3x² ne change pas de signe en 0 : f est strictement croissante, sans extremum." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Parité d'une fonction (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Parit%C3%A9_d%27une_fonction" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

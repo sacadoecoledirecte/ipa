@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "id": "allemand/subordonnees-et-connecteurs-logiques",
+  "titre": "Subordonnées et connecteurs logiques",
+  "theme": "Grammaire",
+  "resume": "Exprimer la cause, la conséquence, la concession, l'opposition, le temps (als, wenn, bevor, nachdem, während, seit), la condition, la comparaison irréelle (als ob), la corrélation (je … desto) et reformuler : conjonctions, adverbes de liaison et leur effet sur la place du verbe.",
+  "dureeMin": 40,
+  "motsCles": ["subordonnées", "connecteurs logiques", "weil", "obwohl", "als ou wenn", "nachdem", "bevor", "trotzdem", "deshalb", "als ob", "je desto", "so dass", "zwar aber"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Trois familles de mots de liaison : les **conjonctions de subordination** (weil, obwohl, nachdem…) rejettent le **verbe conjugué à la fin** ; les **adverbes de liaison** (deshalb, trotzdem, außerdem…) occupent la **1re place** et entraînent l'**inversion** ; les **conjonctions de coordination** (und, aber, oder, denn, sondern) **ne changent rien**.",
+        "**Als** = « quand » pour un fait **unique dans le passé** ; **wenn** = « quand » pour le présent, le futur, un fait **répété** dans le passé, ou « si » (condition). **Wann** est l'interrogatif.",
+        "**Nachdem** (après que) demande un temps **antérieur** : plus-que-parfait si la principale est au passé.",
+        "Pour argumenter au niveau B1+ : **zwar … aber**, **einerseits … andererseits**, **je … desto**, **so … dass**, **als ob + subjonctif II**, **das heißt**, **beziehungsweise**."
+      ] },
+      { "type": "tableau", "title": "Les conjonctions de subordination (verbe à la fin)", "columns": ["Sens", "Conjonctions", "Exemple"], "rows": [
+        ["cause", "weil (parce que), da (comme, puisque)", "Er bleibt zu Hause, **weil** er krank **ist**. **Da** es regnet, nehmen wir den Bus."],
+        ["conséquence", "so dass / sodass (si bien que), so + adjectif …, dass (si … que)", "Es regnete stark, **so dass** das Konzert ausfiel. Der Film war **so** spannend, **dass** niemand **schlief**."],
+        ["concession", "obwohl (bien que), auch wenn (même si)", "**Obwohl** sie wenig Geld **hatte**, studierte sie in Berlin."],
+        ["opposition", "während (tandis que)", "Die Großeltern lesen Zeitung, **während** die Jugendlichen online **sind**."],
+        ["condition", "wenn (si), falls (au cas où)", "**Falls** du Zeit **hast**, ruf mich an!"],
+        ["temps", "als, wenn, während, bevor, nachdem, seit(dem), bis, sobald", "**Bevor** er **auswanderte**, verkaufte er sein Haus."],
+        ["complétive", "dass (que), ob (si, question indirecte), w-Wörter", "Ich weiß nicht, **ob** er **kommt**. Sag mir, **wann** der Zug **ankommt**."],
+        ["comparaison irréelle", "als ob + subjonctif II (comme si)", "Er tut, **als ob** er nichts davon **wüsste**."],
+        ["but", "damit (pour que)", "Ich erkläre es noch einmal, **damit** alle es **verstehen**."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Als, wenn ou wann ?", "text": "**Als** : un événement **unique** (ou une période unique) dans le **passé** : **Als** die Mauer fiel, war ich zehn Jahre alt.\n**Wenn** : un événement **répété** dans le passé (« chaque fois que »), le **présent** ou le **futur**, et la **condition** : **Wenn** ich in Berlin war, besuchte ich immer meine Tante. **Wenn** du kommst, freue ich mich.\n**Wann** : le mot interrogatif, en question directe ou indirecte : **Wann** kommst du? Ich weiß nicht, **wann** er kommt.", "example": "Als ich klein war, wohnten wir in Köln. Immer wenn es schneite, fuhren wir Schlitten." },
+      { "type": "propriete", "label": "Règle", "title": "Bevor, nachdem, während, seit, bis", "text": "**Bevor** (avant que) : même temps dans les deux propositions. **Nachdem** (après que) : temps **antérieur** dans la subordonnée : plus-que-parfait + prétérit (ou parfait + présent). **Während** : pendant que (ou tandis que). **Seit / seitdem** : depuis que (souvent avec le présent). **Bis** : jusqu'à ce que. **Sobald** : dès que.", "example": "Nachdem Deutschland den Krieg verloren hatte, musste es seine Kolonien abgeben. Seit sie in Berlin wohnt, fährt sie Fahrrad." },
+      { "type": "tableau", "title": "Les adverbes de liaison (1re place, inversion)", "columns": ["Sens", "Adverbes", "Exemple"], "rows": [
+        ["conséquence", "deshalb, deswegen, darum, daher, also, infolgedessen", "Er war krank, **deshalb blieb er** zu Hause."],
+        ["concession", "trotzdem, dennoch", "Es regnete, **trotzdem gingen wir** spazieren."],
+        ["opposition", "dagegen, jedoch, im Gegensatz dazu", "In Berlin ist es laut, auf dem Land **dagegen ist** es ruhig."],
+        ["ajout", "außerdem, dazu, zudem, auch, ebenso, übrigens", "Das Fahrrad ist billig. **Außerdem schützt es** die Umwelt."],
+        ["temps, ordre", "zuerst, dann, danach, später, schließlich, zum Schluss", "**Zuerst lese ich** den Text, **dann beantworte ich** die Fragen."],
+        ["cause (jamais en 1re place)", "nämlich", "Er bleibt zu Hause. Er ist **nämlich** krank."]
+      ] },
+      { "type": "definitions", "title": "Les structures à deux éléments", "items": [
+        { "term": "zwar …, aber …", "definition": "certes …, mais … : **Zwar** ist das Auto praktisch, **aber** es verschmutzt die Luft." },
+        { "term": "einerseits …, andererseits …", "definition": "d'un côté …, de l'autre … : **Einerseits** bringt der Tourismus Geld, **andererseits** zerstört er die Natur." },
+        { "term": "je + comparatif …, desto / umso + comparatif …", "definition": "plus …, plus … : **Je** mehr man liest, **desto** besser schreibt man. (Verbe à la fin après je ; verbe conjugué juste après desto + comparatif.)" },
+        { "term": "entweder … oder …", "definition": "soit … soit … : **Entweder** wir fahren mit dem Zug **oder** wir bleiben hier." },
+        { "term": "weder … noch …", "definition": "ni … ni … : Er spricht **weder** Englisch **noch** Spanisch." },
+        { "term": "nicht nur …, sondern auch …", "definition": "non seulement …, mais aussi … : Sie ist **nicht nur** Ärztin, **sondern auch** Forscherin." }
+      ] },
+      { "type": "definitions", "title": "Reformuler et préciser", "items": [
+        { "term": "das heißt (d. h.)", "definition": "c'est-à-dire : Die Grenze ist offen, **das heißt**, man braucht keinen Pass." },
+        { "term": "anders gesagt / mit anderen Worten", "definition": "autrement dit." },
+        { "term": "beziehungsweise (bzw.)", "definition": "ou plutôt, ou bien, respectivement (surtout à l'écrit) : Die Kurse finden montags **bzw.** mittwochs statt." },
+        { "term": "zum Beispiel (z. B.) / und zwar", "definition": "par exemple / à savoir : Viele Erfindungen, **und zwar** das Auto und das Aspirin, kommen aus Deutschland." }
+      ] },
+      { "type": "methode", "title": "Articuler un paragraphe argumentatif", "steps": [
+        "J'annonce l'idée principale (Zuerst möchte ich zeigen, dass …).",
+        "Je l'appuie sur une cause ou un exemple (weil …, zum Beispiel …, nämlich …).",
+        "J'ajoute un second argument (außerdem, dazu kommt, dass …).",
+        "Je nuance (zwar … aber, trotzdem, einerseits … andererseits).",
+        "Je conclus et j'en tire la conséquence (deshalb, also, zusammenfassend kann man sagen, dass …)."
+      ], "example": "Zuerst möchte ich zeigen, dass das Fahrrad in der Stadt das beste Verkehrsmittel ist. Es ist nämlich schnell und billig. Außerdem schützt es die Umwelt, weil es kein CO2 ausstößt. Zwar ist es bei Regen unangenehm, aber man kann dann den Bus nehmen. Deshalb sollten die Städte mehr Fahrradwege bauen." },
+      { "type": "attention", "title": "", "items": [
+        "**Trotz** (préposition + génitif : trotz des Regens) ≠ **trotzdem** (adverbe, inversion : trotzdem gehe ich) ≠ **obwohl** (conjonction, verbe à la fin : obwohl es regnet).",
+        "**Wegen** (préposition + génitif) ≠ **weil** (conjonction) ≠ **deshalb** (adverbe de conséquence).",
+        "**Während** + génitif = pendant (während des Krieges) ; **während** + proposition = pendant que, tandis que.",
+        "**Ob** traduit « si » seulement dans une **question indirecte** (Ich frage mich, **ob** …). Pour la condition, c'est **wenn** ou **falls**.",
+        "**Nämlich** ne se met jamais en tête de phrase : il se glisse après le verbe (Er ist nämlich krank)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec als, wenn ou wann : « … ich 2019 in Wien war, habe ich das Belvedere besucht. » / « Immer … es regnet, lese ich. » / « Weißt du, … der Film beginnt? »", "answer": "**Als** (fait unique dans le passé) ; **wenn** (répétition) ; **wann** (question indirecte)." },
+        { "question": "Reliez avec nachdem : « Er beendete das Abitur. Er ging nach Berlin. »", "answer": "**Nachdem er das Abitur beendet hatte, ging er nach Berlin.** Plus-que-parfait dans la subordonnée, prétérit dans la principale." },
+        { "question": "Transformez avec obwohl puis avec trotzdem : « Es ist kalt. Wir gehen schwimmen. »", "answer": "**Obwohl es kalt ist, gehen wir schwimmen.** / **Es ist kalt, trotzdem gehen wir schwimmen.**" },
+        { "question": "Reliez avec je … desto : « Man übt oft. Man spricht flüssig. »", "answer": "**Je öfter man übt, desto flüssiger spricht man.**" },
+        { "question": "Complétez avec als ob et le subjonctif II : « Er spricht so gut Deutsch, … er in Deutschland aufgewachsen (sein). »", "answer": "**…, als ob er in Deutschland aufgewachsen wäre.** Comparaison irréelle au passé : als ob + participe + wäre (subjonctif II passé)." },
+        { "question": "Traduisez : « Il ne viendra pas car il est malade ; c'est pourquoi nous reportons la réunion. »", "answer": "**Er kommt nicht, weil er krank ist (ou : denn er ist krank); deshalb verschieben wir die Sitzung.** Attention à l'inversion après deshalb." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « … die Mauer 1989 fiel, war meine Mutter in Berlin. »", "choix": ["Wenn", "Wann", "Als", "Ob"], "reponse": 2, "explication": "Fait unique dans le passé : als." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Es regnet, trotzdem wir gehen spazieren.", "Es regnet, trotzdem gehen wir spazieren.", "Es regnet, trotzdem wir spazieren gehen.", "Trotzdem es regnet, gehen wir spazieren."], "reponse": 1, "explication": "Trotzdem est un adverbe en 1re place : le verbe conjugué suit immédiatement." },
+    { "question": "Complétez : « Nachdem er gegessen …, ging er ins Kino. »", "choix": ["hat", "hatte", "war", "ist"], "reponse": 1, "explication": "Nachdem + plus-que-parfait quand la principale est au prétérit : gegessen hatte." },
+    { "question": "Que signifie « je mehr …, desto besser … » ?", "choix": ["Plus …, mieux …", "Toujours plus …", "Moins …, plus …", "Ni … ni …"], "reponse": 0, "explication": "Je … desto exprime une corrélation : Je mehr man liest, desto besser schreibt man." },
+    { "question": "Quel connecteur ne peut jamais être en tête de phrase ?", "choix": ["deshalb", "außerdem", "trotzdem", "nämlich"], "reponse": 3, "explication": "Nämlich (en effet, car) se place après le verbe conjugué." },
+    { "question": "Complétez : « Ich frage mich, … er morgen kommt. »", "choix": ["ob", "wenn", "als", "dass ob"], "reponse": 0, "explication": "Question indirecte fermée : ob." },
+    { "question": "Complétez : « Er tut, als ob er krank … »", "choix": ["ist", "war", "sei gewesen", "wäre"], "reponse": 3, "explication": "Als ob introduit une comparaison irréelle : subjonctif II (wäre)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Wörterbuch der Konnektoren (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/konnektoren" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

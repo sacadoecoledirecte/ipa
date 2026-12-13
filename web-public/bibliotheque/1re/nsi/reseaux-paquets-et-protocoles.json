@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "id": "nsi/reseaux-paquets-et-protocoles",
+  "titre": "Réseaux : paquets, protocoles et bit alterné",
+  "theme": "Architectures matérielles et systèmes d'exploitation",
+  "resume": "Pourquoi découper les données en paquets, l'encapsulation dans les couches TCP/IP, les adresses IP et le rôle des équipements d'un réseau local (commutateur, routeur), et le déroulement du protocole du bit alterné quand une trame ou un accusé se perd.",
+  "dureeMin": 45,
+  "motsCles": ["réseau", "paquet", "encapsulation", "TCP/IP", "protocole", "adresse IP", "masque", "commutateur", "switch", "routeur", "bit alterné", "accusé de réception"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **protocole** est un ensemble de règles que deux machines suivent pour communiquer.",
+        "Les données sont **découpées en paquets** : chaque paquet circule indépendamment, les liaisons sont **partagées** entre de nombreux échanges, et un paquet perdu est **renvoyé seul**.",
+        "**Encapsulation** : chaque couche du modèle TCP/IP ajoute son **en-tête** au paquet (application, transport, Internet, accès au réseau) ; à l'arrivée, chaque couche retire le sien.",
+        "Une machine sur Internet a une **adresse IP** (IPv4 : 4 octets, comme 192.168.1.17). Le **commutateur** (switch) relie les machines d'un même réseau local ; le **routeur** relie des réseaux différents et fait suivre les paquets vers leur destination.",
+        "Le protocole du **bit alterné** garantit qu'aucun message n'est perdu ni reçu en double : chaque trame porte un **bit (0 ou 1)** qui alterne, le récepteur renvoie un **accusé de réception**, et l'émetteur **renvoie** la trame si l'accusé n'arrive pas avant un **délai**."
+      ] },
+      { "type": "partie", "title": "Paquets et encapsulation", "subtitle": "Le modèle TCP/IP" },
+      { "type": "texte", "title": "Pourquoi des paquets ?", "text": "Un fichier de plusieurs mégaoctets n'est pas envoyé d'un seul bloc : il est découpé en **paquets** de petite taille (de l'ordre de 1 500 octets sur un réseau Ethernet). Cela présente plusieurs avantages. Une même liaison peut transporter **en alternance** les paquets de nombreuses communications, au lieu d'être bloquée par un seul gros transfert. Si un paquet est perdu ou abîmé, on **ne renvoie que lui**. Enfin, les paquets peuvent emprunter des **chemins différents** si une route est encombrée ou coupée.\n\nPour que le destinataire puisse remettre les paquets dans l'ordre et repérer ceux qui manquent, chacun porte un **numéro** (dans l'en-tête TCP)." },
+      { "type": "tableau", "title": "Les couches du modèle TCP/IP", "columns": ["Couche", "Rôle", "Exemples", "Ce que l'en-tête contient"], "rows": [
+        ["Application", "Le service utilisé", "HTTP, DNS, SMTP (courriel)", "La requête elle-même"],
+        ["Transport", "Découper, numéroter, contrôler la bonne arrivée", "TCP (fiable), UDP (sans garantie)", "Ports, numéros de séquence, accusés"],
+        ["Internet (réseau)", "Acheminer de réseau en réseau", "IP", "Adresses IP source et destination"],
+        ["Accès au réseau (liaison)", "Transmettre sur un lien local", "Ethernet, Wi-Fi", "Adresses MAC des cartes réseau"]
+      ] },
+      { "type": "etapes", "title": "Encapsulation d'une requête Web", "steps": [
+        "Application : le navigateur écrit la requête HTTP.",
+        "Transport : TCP découpe et ajoute un en-tête (ports, numéro de séquence) : c'est un segment.",
+        "Internet : IP ajoute les adresses IP de départ et d'arrivée : c'est un paquet.",
+        "Accès au réseau : Ethernet ou Wi-Fi ajoute les adresses MAC du lien : c'est une trame, envoyée sous forme de signaux.",
+        "À l'arrivée, chaque couche lit et retire son en-tête, puis transmet le contenu à la couche du dessus (désencapsulation)."
+      ] },
+      { "type": "partie", "title": "Architecture d'un réseau", "subtitle": "Adresses et équipements" },
+      { "type": "definitions", "title": "Les constituants d'un réseau", "items": [
+        { "term": "Carte réseau et adresse MAC", "definition": "Chaque interface réseau (Ethernet, Wi-Fi) a une adresse physique, l'adresse MAC, utilisée sur le réseau local." },
+        { "term": "Adresse IPv4", "definition": "32 bits, écrits en 4 nombres de 0 à 255 : 192.168.1.17. Une partie identifie le réseau, l'autre la machine dans ce réseau." },
+        { "term": "Masque de sous-réseau", "definition": "Indique combien de bits forment la partie réseau. Avec 255.255.255.0 (noté /24), les machines 192.168.1.x sont dans le même réseau local." },
+        { "term": "Commutateur (switch)", "definition": "Relie les machines d'un même réseau local et transmet chaque trame seulement vers la machine destinataire, grâce aux adresses MAC." },
+        { "term": "Routeur", "definition": "Relie plusieurs réseaux ; il lit l'adresse IP de destination et envoie le paquet vers le réseau suivant (la box d'un foyer est un routeur)." },
+        { "term": "Serveur DNS", "definition": "Traduit un nom de domaine (www.exemple.fr) en adresse IP." },
+        { "term": "Point d'accès Wi-Fi", "definition": "Relie les appareils sans fil au réseau local filaire." }
+      ] },
+      { "type": "exemple", "title": "Même réseau ou pas ?", "statement": "Avec le masque 255.255.255.0, les machines 192.168.1.17 et 192.168.1.200 sont-elles dans le même réseau ? Et 192.168.1.17 et 192.168.2.5 ?", "solution": "Le masque /24 signifie que les 24 premiers bits, c'est-à-dire les trois premiers nombres, forment l'adresse du réseau. 192.168.1.17 et 192.168.1.200 commencent toutes deux par 192.168.1 : même réseau, un commutateur suffit pour qu'elles communiquent. 192.168.2.5 est dans le réseau 192.168.2 : il faut passer par un routeur. Dans le réseau 192.168.1.0/24, il reste 254 adresses pour les machines (2⁸ − 2 : l'adresse du réseau, qui finit par 0, et celle de diffusion, qui finit par 255, sont réservées)." },
+      { "type": "astuce", "title": "Simuler ou observer un réseau", "items": [
+        "Un logiciel libre comme **Filius** permet de construire un réseau (ordinateurs, switch, routeur), de configurer les adresses et de voir passer les paquets.",
+        "Commandes utiles : `ping 192.168.1.1` teste si une machine répond ; `ipconfig` (Windows) ou `ip addr` (Linux) affiche ses adresses ; `traceroute` (`tracert` sous Windows) montre les routeurs traversés."
+      ] },
+      { "type": "partie", "title": "Le protocole du bit alterné", "subtitle": "Récupérer les pertes de paquets" },
+      { "type": "etapes", "title": "Les règles du protocole", "steps": [
+        "L'émetteur envoie la trame avec un bit de contrôle (0 pour la première), garde une copie et lance un minuteur.",
+        "Le récepteur qui reçoit la trame portant le bit attendu l'accepte, puis renvoie un accusé de réception portant ce bit ; il attend ensuite l'autre bit.",
+        "S'il reçoit une trame portant l'ancien bit, c'est un doublon : il l'ignore mais renvoie l'accusé correspondant.",
+        "Si l'émetteur reçoit l'accusé portant le bit de sa trame, il passe au message suivant en inversant le bit (0 → 1 → 0…).",
+        "Si le délai expire sans accusé, l'émetteur renvoie la même trame avec le même bit."
+      ] },
+      { "type": "tableau", "title": "Déroulement avec une trame perdue puis un accusé perdu", "columns": ["Émetteur A", "Réseau", "Récepteur B"], "rows": [
+        ["Envoie M1 (bit 0)", "Transmis", "Attendait 0 : accepte M1, renvoie l'accusé 0, attend 1"],
+        ["Reçoit l'accusé 0 : passe à M2 (bit 1)", "", ""],
+        ["Envoie M2 (bit 1)", "Trame perdue", "Ne reçoit rien"],
+        ["Délai dépassé : renvoie M2 (bit 1)", "Transmis", "Attendait 1 : accepte M2, renvoie l'accusé 1, attend 0"],
+        ["Reçoit l'accusé 1 : passe à M3 (bit 0)", "", ""],
+        ["Envoie M3 (bit 0)", "Transmis", "Attendait 0 : accepte M3, renvoie l'accusé 0, attend 1"],
+        ["N'a pas d'accusé", "Accusé perdu", ""],
+        ["Délai dépassé : renvoie M3 (bit 0)", "Transmis", "Attendait 1, reçoit 0 : doublon ignoré, renvoie l'accusé 0"],
+        ["Reçoit l'accusé 0 : M3 est confirmé", "", "Bilan : M1, M2, M3 reçus une seule fois chacun"]
+      ] },
+      { "type": "code", "title": "Simuler le bit alterné en Python", "language": "python", "code": "def bit_alterne(messages, pertes):\n    \"\"\"Simule l'envoi des messages ; pertes : numéros des transmissions perdues.\"\"\"\n    recus = []      # messages acceptés par le récepteur\n    bit_a = 0       # bit de la trame envoyée par l'émetteur\n    bit_b = 0       # bit attendu par le récepteur\n    envoi = 0       # numéro de transmission (trames et accusés)\n    i = 0\n    while i < len(messages):\n        envoi = envoi + 1               # envoi de la trame\n        if envoi in pertes:\n            continue                    # délai dépassé : on renvoie\n        if bit_a == bit_b:              # trame attendue\n            recus.append(messages[i])\n            bit_b = 1 - bit_b\n        envoi = envoi + 1               # envoi de l'accusé (bit de la trame)\n        if envoi in pertes:\n            continue                    # délai dépassé : on renvoie\n        bit_a = 1 - bit_a               # accusé reçu : message suivant\n        i = i + 1\n    return recus\n\nprint(bit_alterne([\"M1\", \"M2\", \"M3\"], {3, 7}))   # ['M1', 'M2', 'M3']", "explanation": "On numérote les transmissions : 1 = M1, 2 = accusé de M1, 3 = M2 (perdue), 4 = M2 renvoyée, 5 = son accusé, 6 = M3, 7 = accusé de M3 (perdu), 8 = M3 renvoyée, 9 = son accusé. Grâce au bit, la deuxième copie de M3 est reconnue comme un doublon : la liste reçue contient chaque message une seule fois, dans l'ordre." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le bit alterné ne sert pas à numéroter tous les messages : **un seul bit** suffit parce que l'émetteur n'envoie qu'**une trame à la fois** et attend l'accusé.",
+        "Sans le bit, le récepteur ne pourrait pas distinguer une **nouvelle trame** d'une **copie renvoyée** après la perte d'un accusé.",
+        "Certains manuels font porter à l'accusé le bit de la **prochaine** trame attendue (l'inverse) : le principe reste le même.",
+        "Le **switch** travaille avec les adresses MAC à l'intérieur d'un réseau ; le **routeur** utilise les adresses IP pour passer d'un réseau à un autre.",
+        "Une adresse comme 192.168.1.17 est **privée** : elle n'est utilisable que dans le réseau local, la box la remplace par son adresse publique sur Internet."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Donner deux avantages du découpage des données en paquets.", "answer": "Si un paquet est perdu, seul ce paquet est renvoyé ; les liaisons sont partagées entre de nombreuses communications ; les paquets peuvent passer par des routes différentes en cas de panne ou d'encombrement (deux de ces réponses suffisent)." },
+        { "question": "Dans quel ordre les en-têtes sont-ils ajoutés quand on envoie une requête HTTP ?", "answer": "Le message HTTP (application) reçoit d'abord l'en-tête TCP (transport), puis l'en-tête IP (Internet), puis l'en-tête Ethernet ou Wi-Fi (accès au réseau). À l'arrivée, ils sont retirés dans l'ordre inverse." },
+        { "question": "Avec le masque 255.255.255.0, 10.0.3.12 et 10.0.3.250 sont-elles dans le même réseau ? Et 10.0.3.12 et 10.0.4.12 ?", "answer": "Les trois premiers nombres forment la partie réseau. 10.0.3.12 et 10.0.3.250 sont dans le réseau 10.0.3 : oui. 10.0.4.12 est dans le réseau 10.0.4 : non, il faut un routeur." },
+        { "question": "Avec le bit alterné, A envoie M1 (bit 0), puis l'accusé 0 est perdu. Décrire la suite.", "answer": "B a accepté M1 et attend maintenant le bit 1. A ne reçoit pas d'accusé : au bout du délai, il renvoie M1 avec le bit 0. B reçoit un bit 0 alors qu'il attend 1 : c'est un doublon, il l'ignore et renvoie l'accusé 0. A le reçoit et passe à M2 avec le bit 1. M1 n'a été accepté qu'une fois." },
+        { "question": "Quel équipement faut-il pour relier le réseau du lycée à Internet ? Et pour relier les ordinateurs d'une même salle ?", "answer": "Un routeur relie le réseau du lycée aux autres réseaux (Internet). Dans une même salle, les ordinateurs sont reliés par un commutateur (switch), éventuellement un point d'accès Wi-Fi." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est l'intérêt principal du découpage en paquets ?", "choix": ["Chiffrer les données", "Ne renvoyer que les paquets perdus et partager les liaisons", "Compresser les fichiers", "Éviter d'avoir des adresses"], "reponse": 1, "explication": "Chaque paquet voyage indépendamment ; seul un paquet perdu est renvoyé." },
+    { "question": "Quelle couche ajoute les adresses IP ?", "choix": ["Application", "Transport", "Internet (réseau)", "Aucune"], "reponse": 2, "explication": "Le protocole IP, couche Internet, ajoute les adresses source et destination." },
+    { "question": "Quel équipement relie deux réseaux différents ?", "choix": ["Le routeur", "Le switch", "La carte son", "Le câble"], "reponse": 0, "explication": "Le routeur fait passer les paquets d'un réseau à l'autre grâce aux adresses IP." },
+    { "question": "Dans le protocole du bit alterné, que fait l'émetteur si l'accusé n'arrive pas à temps ?", "choix": ["Il passe au message suivant", "Il abandonne", "Il inverse le bit", "Il renvoie la même trame avec le même bit"], "reponse": 3, "explication": "Le délai expiré déclenche le renvoi de la trame." },
+    { "question": "Le récepteur attend le bit 1 et reçoit une trame avec le bit 0. Que fait-il ?", "choix": ["Il l'accepte", "Il l'ignore (doublon) et renvoie l'accusé 0", "Il coupe la connexion", "Il attend le bit 0 suivant"], "reponse": 1, "explication": "C'est une copie d'une trame déjà acceptée : son accusé avait été perdu." },
+    { "question": "Combien d'octets compte une adresse IPv4 ?", "choix": ["2", "6", "4", "16"], "reponse": 2, "explication": "32 bits, soit 4 octets, écrits sous la forme 192.168.1.17." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Suite des protocoles Internet (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet" },
+    { "titre": "Alternating bit protocol (Wikipédia, en anglais)", "url": "https://en.wikipedia.org/wiki/Alternating_bit_protocol" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

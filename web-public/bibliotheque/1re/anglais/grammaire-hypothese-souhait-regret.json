@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-hypothese-souhait-regret",
+  "titre": "Grammaire : hypothèse et condition (if), souhait et regret (wish, if only)",
+  "theme": "Grammaire",
+  "resume": "Les quatre types de phrases en if, unless et les autres conjonctions de condition, l'inversion (Had she known…), le souhait et le regret avec wish, if only, it's time et I'd rather : règles, tableau des temps, pièges et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["conditionnel", "hypothèse", "if", "unless", "irréel", "would", "would have", "wish", "if only", "regret", "it's time", "I'd rather", "inversion", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Jamais de **will** ni de **would** juste après **if** (sauf cas rares de politesse) : le temps de la subordonnée en if dit si l'hypothèse est réelle ou imaginaire.",
+          "**Réel / probable** : If + présent, will + base verbale. **Imaginaire / peu probable** : If + prétérit, would + base verbale. **Irréel du passé** : If + past perfect, would have + participe passé.",
+          "**Unless** = if… not (à moins que, sauf si).",
+          "Souhait et regret : **I wish / If only** + **prétérit** (regret sur le présent), + **past perfect** (regret sur le passé), + **would** (souhait qu'une autre personne change).",
+          "Après **It's (high) time** et **I'd rather** + sujet, on emploie aussi le **prétérit** à valeur d'irréel : It's time we left."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les phrases en if",
+        "columns": ["Type", "Construction", "Exemple"],
+        "rows": [
+          ["Vérité générale", "If + présent, présent", "If you heat ice, it melts."],
+          ["Réel, possible dans le futur", "If + présent, will + base verbale", "If she goes to San Francisco, she will visit the Golden Gate Bridge."],
+          ["Imaginaire, peu probable (présent ou futur)", "If + prétérit, would + base verbale", "If I went to London, I would visit the Victoria and Albert Museum."],
+          ["Irréel du passé (ce qui ne s'est pas passé)", "If + past perfect, would have + participe passé", "If the levees had been stronger, the city would not have been flooded."],
+          ["Mixte : cause passée, conséquence présente", "If + past perfect, would + base verbale", "If I had studied medicine, I would be a doctor now."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Le prétérit et le past perfect de l'irréel",
+        "text": "Dans les hypothèses imaginaires, le **prétérit** ne parle pas du passé : il marque la **distance avec la réalité**. Avec be, on peut employer **were** à toutes les personnes, surtout à l'écrit soutenu (If I were you, …). Le **past perfect** marque l'irréel du passé : l'action ne s'est pas produite. Dans la principale, **would** peut être remplacé par **could** ou **might**.",
+        "example": "If I had more time, I would learn Japanese. (je n'ai pas le temps)\nIf I were you, I would apologise. (conseil)\nIf they had left earlier, they could have caught the train. (ils ne sont pas partis plus tôt)"
+      },
+      {
+        "type": "tableau",
+        "title": "Autres façons d'exprimer la condition",
+        "columns": ["Mot", "Sens", "Exemple"],
+        "rows": [
+          ["unless", "à moins que, sauf si (= if… not)", "You can't park here unless you have a permit."],
+          ["provided (that), providing, as long as", "à condition que, du moment que", "You can borrow my bike as long as you bring it back tonight."],
+          ["in case", "au cas où (précaution)", "Take an umbrella in case it rains."],
+          ["even if", "même si", "I'll go even if it rains."],
+          ["otherwise", "sinon", "Hurry up, otherwise we'll be late."],
+          ["suppose / supposing", "imaginons que, et si", "Suppose you won the lottery, what would you do?"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "L'inversion à la place de if (niveau soutenu)",
+        "text": "À l'écrit soutenu, on peut supprimer **if** et placer l'auxiliaire **avant le sujet** : Had + sujet + participe passé (irréel du passé), Were + sujet + to + base verbale ou Were + sujet (imaginaire), Should + sujet + base verbale (éventualité).",
+        "example": "Had she known, she would have stayed. (= If she had known…)\nWere I in your position, I would accept. (= If I were…)\nShould you need help, call this number. (= If you need help…)"
+      },
+      { "type": "partie", "title": "Souhait et regret", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Wish, if only, it's time, I'd rather",
+        "columns": ["Structure", "Sens", "Exemple"],
+        "rows": [
+          ["wish / if only + prétérit", "Regret sur le présent (la réalité est différente)", "I wish I knew the answer. / If only I had a car!"],
+          ["wish / if only + past perfect", "Regret sur le passé", "I wish I had listened to you. / If only they had acted earlier!"],
+          ["wish + would + base verbale", "Souhait qu'une personne ou une situation change (souvent agacement)", "I wish the media would talk more about this issue."],
+          ["It's (high) time + sujet + prétérit", "Il est (grand) temps que", "It's high time we took climate change seriously."],
+          ["I'd rather + base verbale", "Je préférerais (moi-même)", "I'd rather stay at home tonight."],
+          ["I'd rather + sujet + prétérit", "Je préférerais que (quelqu'un d'autre)", "I'd rather you didn't tell anyone."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*If it will rain, we will stay* est faux → **If it rains**, we will stay.",
+          "*If I would have known* est faux → **If I had known**, I would have come.",
+          "« J'aimerais que tu viennes » ne se traduit pas par *I wish you come* → **I wish you would come** ou **I'd like you to come**.",
+          "**Unless** contient déjà la négation : *unless you don't hurry* est faux → unless you hurry.",
+          "Le conditionnel français après « si » n'existe pas : « si j'aurais » est faux en français, et en anglais il faut le prétérit."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Recule d'un temps pour t'éloigner de la réalité : présent → prétérit (imaginaire), prétérit → past perfect (irréel du passé). Même logique après wish.",
+          "Phrases modèles à apprendre par cœur : If I were you, I would… / If I had known, I would have… / I wish I had…",
+          "À l'oral comme à l'écrit, une hypothèse bien construite montre un niveau B1+ : place-en une dans chaque production."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Conjugue : a) If you (mix) blue and yellow, you (get) green. b) If it (be) sunny tomorrow, we (go) to the beach. c) If I (be) the Prime Minister, I (ban) plastic. d) If they (listen) to the scientists, the disaster (not / happen).", "answer": "a) mix / get ; b) is / will go ; c) were (ou was) / would ban ; d) had listened / would not have happened." },
+          { "question": "Réécris avec unless : « If you don't apply before Friday, you will lose your place. »", "answer": "Unless you apply before Friday, you will lose your place." },
+          { "question": "Exprime le regret avec I wish : a) I don't speak Spanish. b) I didn't revise for the test. c) My brother keeps borrowing my clothes.", "answer": "a) I wish I spoke Spanish. b) I wish I had revised for the test. c) I wish my brother would stop borrowing my clothes." },
+          { "question": "Réécris avec une inversion : « If the government had known about the risk, it would have acted. »", "answer": "Had the government known about the risk, it would have acted." },
+          { "question": "Traduis : « Si j'avais su que c'était si dangereux, je ne serais pas venu. Il est grand temps qu'on parte. »", "answer": "If I had known it was so dangerous, I wouldn't have come. It's high time we left. (Irréel du passé : had known / would have + participe passé ; it's high time + prétérit.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « If it … tomorrow, the match will be cancelled. »", "choix": ["will rain", "rains", "would rain", "rained"], "reponse": 1, "explication": "Hypothèse réelle sur le futur : if + présent, will dans la principale." },
+    { "question": "Complète : « If I … rich, I would travel around the world. »", "choix": ["am", "will be", "were", "had been being"], "reponse": 2, "explication": "Hypothèse imaginaire : if + prétérit (were possible à toutes les personnes)." },
+    { "question": "Complète : « If she had studied, she … the exam. »", "choix": ["would have passed", "would pass", "will pass", "had passed"], "reponse": 0, "explication": "Irréel du passé : if + past perfect, would have + participe passé." },
+    { "question": "« I wish I had stayed » exprime :", "choix": ["Un souhait pour l'avenir", "Un regret sur le présent", "Une obligation", "Un regret sur le passé"], "reponse": 3, "explication": "Wish + past perfect : je regrette de ne pas être resté." },
+    { "question": "« Unless » signifie :", "choix": ["à moins que, sauf si", "parce que", "même si", "au cas où"], "reponse": 0, "explication": "Unless = if… not." },
+    { "question": "Complète : « It's high time we … something. »", "choix": ["do", "will do", "did", "have done"], "reponse": 2, "explication": "It's (high) time + sujet + prétérit." },
+    { "question": "« Had I known… » équivaut à :", "choix": ["If I know…", "If I had known…", "When I knew…", "I had known…"], "reponse": 1, "explication": "Inversion de l'auxiliaire à la place de if, à l'écrit soutenu." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : conditionals (zero, first and second)", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second" },
+    { "titre": "British Council LearnEnglish : wishes (I wish, if only)", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/wishes-wish-if-only" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,161 @@
+{
+  "format": 1,
+  "id": "francais-bac/interrogation",
+  "titre": "L'interrogation : directe, indirecte, totale, partielle",
+  "theme": "Grammaire",
+  "resume": "Interrogation totale et partielle, directe et indirecte : les constructions de la phrase interrogative et les niveaux de langue, la nature et la fonction des mots interrogatifs, la transformation en interrogative indirecte.",
+  "dureeMin": 30,
+  "motsCles": ["interrogation", "phrase interrogative", "interrogation totale", "interrogation partielle", "interrogative indirecte", "mot interrogatif", "inversion du sujet", "question rhétorique", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Interrogation totale** : elle porte sur toute la phrase ; on y répond par oui ou non (Viens-tu ?).",
+          "**Interrogation partielle** : elle porte sur un élément de la phrase et contient un **mot interrogatif** (Où vas-tu ?).",
+          "**Directe** : phrase interrogative autonome, terminée par un point d'interrogation. **Indirecte** : subordonnée qui dépend d'un verbe comme demander, savoir, ignorer, sans point d'interrogation ni inversion.",
+          "L'interrogation directe se construit par **intonation** (Tu viens ?), avec **est-ce que** (Est-ce que tu viens ?) ou par **inversion du sujet** (Viens-tu ?) : ces constructions correspondent souvent à des niveaux de langue différents.",
+          "L'interrogative indirecte **totale** est introduite par la conjonction **si**."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les constructions de l'interrogation directe",
+        "columns": ["Construction", "Niveau de langue", "Exemple"],
+        "rows": [
+          ["Intonation montante seule", "Courant à l'oral, familier", "Tu viens ce soir ?"],
+          ["« Est-ce que »", "Courant", "Est-ce que tu viens ce soir ?"],
+          ["Inversion du pronom sujet", "Soutenu", "Viens-tu ce soir ?"],
+          ["Inversion complexe : sujet nom repris par un pronom", "Soutenu", "Pierre vient-il ce soir ?"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les mots interrogatifs",
+        "columns": ["Mot", "Nature", "Exemple et fonction"],
+        "rows": [
+          ["qui", "Pronom interrogatif (personne)", "Qui parle ? (sujet) ; Qui vois-tu ? (COD)"],
+          ["que, quoi", "Pronom interrogatif (chose)", "Que veux-tu ? (COD) ; À quoi penses-tu ? (COI)"],
+          ["lequel, laquelle…", "Pronom interrogatif (choix)", "Lequel préfères-tu ? (COD)"],
+          ["quel, quelle…", "Déterminant interrogatif (ou attribut)", "Quel livre lis-tu ? (détermine « livre ») ; Quelle est ta réponse ? (attribut du sujet)"],
+          ["où, quand, comment, pourquoi, combien", "Adverbes interrogatifs", "Où vas-tu ? (lieu) ; Pourquoi pars-tu ? (cause)"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Passer de l'interrogation directe à l'indirecte",
+        "text": "La question devient une subordonnée interrogative indirecte, complément (le plus souvent COD) d'un verbe comme demander, se demander, savoir, ignorer. On supprime le point d'interrogation, l'inversion du sujet et « est-ce que ». Une interrogation totale est introduite par « si ». « Que » et « qu'est-ce que » deviennent « ce que » ; « qu'est-ce qui » devient « ce qui ». Les autres mots interrogatifs restent. Les pronoms personnels et les temps s'adaptent à la situation (concordance des temps).",
+        "example": "Viens-tu ? → Je te demande si tu viens. Que veux-tu ? → Je te demande ce que tu veux. Qu'est-ce qui te gêne ? → Je te demande ce qui te gêne. Où vas-tu ? → Il m'a demandé où j'allais."
+      },
+      {
+        "type": "tableau",
+        "title": "Directe ou indirecte ?",
+        "columns": ["Critère", "Interrogation directe", "Interrogation indirecte"],
+        "rows": [
+          ["Statut", "Phrase autonome", "Proposition subordonnée"],
+          ["Ponctuation", "Point d'interrogation", "Ponctuation de la phrase qui la contient (souvent un point)"],
+          ["Ordre des mots", "Inversion possible", "Sujet devant le verbe"],
+          ["Totale", "Viens-tu ?", "Je me demande si tu viens."],
+          ["Partielle", "Que dis-tu ?", "Je me demande ce que tu dis."]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une interrogation à l'oral",
+        "steps": [
+          "Dis si l'interrogation est directe ou indirecte.",
+          "Dis si elle est totale ou partielle.",
+          "Pour une partielle, donne la nature et la fonction du mot interrogatif.",
+          "Décris la construction : inversion du sujet, « est-ce que », intonation.",
+          "Pour une indirecte, nomme le verbe introducteur et la fonction de la subordonnée (souvent COD)."
+        ],
+        "example": "« Ils lui demandèrent s'il avait faim et ce qu'il voulait manger. » (phrase d'entraînement) : deux subordonnées interrogatives indirectes coordonnées par « et », compléments d'objet direct de « demandèrent ». La première est totale (introduite par la conjonction « si »), la seconde partielle (introduite par « ce que » ; « que » est COD de « manger »)."
+      },
+      {
+        "type": "encadre",
+        "label": "Pour l'analyse littéraire",
+        "text": "Dans un texte, l'interrogation produit des effets : la **question rhétorique** (ou oratoire) n'attend pas de réponse et équivaut à une affirmation renforcée (Qui pourrait accepter une telle injustice ? = personne ne le pourrait) ; la question peut aussi exprimer le doute, l'angoisse, ou impliquer le lecteur. Ces effets servent l'explication de texte, mais la question de grammaire de l'oral, elle, porte sur la syntaxe."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Mettre un point d'interrogation après une interrogative indirecte : on écrit « Je me demande où il va. »",
+          "Garder « est-ce que » ou « qu'est-ce que » dans l'indirecte : « Je me demande qu'est-ce qu'il veut » est fautif ; on dit « ce qu'il veut ».",
+          "Confondre « si » interrogatif (je me demande s'il vient) et « si » de condition (s'il vient, je partirai).",
+          "Confondre « qui » interrogatif, sans antécédent, et « qui » relatif, qui en a un."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Analyse l'interrogation : « Que veux-tu ? »",
+            "answer": "Interrogation directe partielle ; elle porte sur le COD du verbe, représenté par le pronom interrogatif « que » ; le sujet « tu » est inversé ; la phrase se termine par un point d'interrogation."
+          },
+          {
+            "question": "Transforme en interrogation indirecte introduite par « Il m'a demandé » : « Est-ce que tu as lu ce livre ? »",
+            "answer": "« Il m'a demandé si j'avais lu ce livre. » « Est-ce que » disparaît, « si » introduit l'interrogative totale ; « tu » devient « je » et le passé composé devient plus-que-parfait (concordance des temps après une principale au passé)."
+          },
+          {
+            "question": "Totale ou partielle ? « Pourquoi pleures-tu ? »",
+            "answer": "Partielle : elle porte sur la cause, exprimée par l'adverbe interrogatif « pourquoi » ; on ne peut pas y répondre par oui ou non."
+          },
+          {
+            "question": "Analyse : « J'ignore quel chemin il a pris. »",
+            "answer": "Subordonnée interrogative indirecte partielle, COD du verbe « ignore ». Elle est introduite par le déterminant interrogatif « quel », qui détermine le nom « chemin » ; le groupe « quel chemin » est COD de « a pris »."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "« Viens-tu demain ? » est une interrogation…",
+      "choix": ["directe totale", "directe partielle", "indirecte totale", "indirecte partielle"],
+      "reponse": 0,
+      "explication": "Phrase autonome avec point d'interrogation, à laquelle on répond par oui ou non."
+    },
+    {
+      "question": "Quel mot introduit une interrogative indirecte totale ?",
+      "choix": ["que", "si", "qui", "dont"],
+      "reponse": 1,
+      "explication": "« Je me demande si tu viens » : la conjonction « si » introduit l'interrogative indirecte totale."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "choix": ["Je me demande qu'est-ce qu'il veut.", "Je me demande ce qu'il veut ?", "Je me demande ce qu'il veut.", "Je me demande que veut-il."],
+      "reponse": 2,
+      "explication": "Dans l'indirecte : « ce que », pas d'inversion, pas de point d'interrogation."
+    },
+    {
+      "question": "Quelle construction relève du niveau de langue soutenu ?",
+      "choix": ["Tu viens ?", "Est-ce que tu viens ?", "Tu viens ou pas ?", "Viens-tu ?"],
+      "reponse": 3,
+      "explication": "L'inversion du sujet appartient à la langue soutenue."
+    },
+    {
+      "question": "Dans « Quel livre lis-tu ? », « quel » est…",
+      "choix": ["un pronom relatif", "un déterminant interrogatif", "un adverbe interrogatif", "une conjonction"],
+      "reponse": 1,
+      "explication": "« Quel » accompagne le nom « livre » : c'est un déterminant interrogatif."
+    },
+    {
+      "question": "Qu'est-ce qu'une question rhétorique ?",
+      "choix": ["Une question qui n'attend pas de réponse et équivaut à une affirmation", "Une question posée à l'oral", "Une question indirecte", "Une question avec « est-ce que »"],
+      "reponse": 0,
+      "explication": "La question rhétorique (ou oratoire) affirme en feignant d'interroger."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

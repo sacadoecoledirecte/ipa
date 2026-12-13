@@ -1,0 +1,335 @@
+{
+  "format": 1,
+  "id": "maths-techno/automatismes-pourcentages-et-evolutions",
+  "titre": "Automatismes : proportions, pourcentages et évolutions",
+  "theme": "Automatismes",
+  "resume": "Calculer et appliquer une proportion, un pourcentage, un coefficient multiplicateur, un taux d'évolution, des évolutions successives et une évolution réciproque, de tête et sans calculatrice.",
+  "dureeMin": 40,
+  "motsCles": [
+    "automatismes",
+    "pourcentage",
+    "proportion",
+    "taux d'évolution",
+    "coefficient multiplicateur",
+    "évolutions successives",
+    "évolution réciproque",
+    "hausse",
+    "baisse"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **proportion** est un quotient partie / tout : c'est un nombre entre 0 et 1, qu'on peut écrire en décimal, en fraction ou en pourcentage (0,25 = 1/4 = 25 %).",
+          "Prendre **t % d'une quantité A**, c'est calculer (t/100) × A.",
+          "**Augmenter de t %**, c'est multiplier par 1 + t/100 ; **diminuer de t %**, c'est multiplier par 1 − t/100. Ce nombre est le **coefficient multiplicateur** CM.",
+          "Le **taux d'évolution** entre une valeur initiale Vi et une valeur finale Vf est t = (Vf − Vi) / Vi = CM − 1.",
+          "Pour des **évolutions successives**, on **multiplie** les coefficients multiplicateurs (on n'additionne jamais les pourcentages).",
+          "L'**évolution réciproque** (celle qui ramène à la valeur de départ) a pour coefficient multiplicateur 1 / CM."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          {
+            "term": "Proportion",
+            "definition": "Part d'une sous-population dans une population : p = effectif de la partie / effectif total."
+          },
+          {
+            "term": "Coefficient multiplicateur (CM)",
+            "definition": "Nombre par lequel on multiplie la valeur initiale pour obtenir la valeur finale : CM = Vf / Vi. Il est toujours positif. CM > 1 : hausse ; CM < 1 : baisse."
+          },
+          {
+            "term": "Taux d'évolution",
+            "definition": "Variation relative t = (Vf − Vi) / Vi, souvent écrite en pourcentage. t > 0 : hausse ; t < 0 : baisse."
+          },
+          {
+            "term": "Évolution réciproque",
+            "definition": "Évolution qui annule une évolution donnée : si une valeur est multipliée par CM, l'évolution réciproque la multiplie par 1 / CM."
+          },
+          {
+            "term": "Point de pourcentage",
+            "definition": "Écart absolu entre deux pourcentages : passer de 8 % à 10 %, c'est une hausse de 2 points (mais une hausse relative de 25 %)."
+          }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Les formules à connaître",
+        "items": [
+          {
+            "formula": "p = partie / tout",
+            "legend": "Proportion. On en déduit partie = p × tout et tout = partie / p."
+          },
+          {
+            "formula": "t % de A = (t / 100) × A",
+            "legend": "Appliquer un pourcentage à une quantité A."
+          },
+          {
+            "formula": "Vf = Vi × CM",
+            "legend": "Valeur finale à partir de la valeur initiale Vi et du coefficient multiplicateur CM."
+          },
+          {
+            "formula": "Vi = Vf / CM",
+            "legend": "Retrouver la valeur initiale : on divise par le coefficient multiplicateur."
+          },
+          {
+            "formula": "CM = 1 + t (t écrit en décimal)",
+            "legend": "Hausse de 5 % : CM = 1,05. Baisse de 5 % : t = −0,05 et CM = 0,95."
+          },
+          {
+            "formula": "t = (Vf − Vi) / Vi = CM − 1",
+            "legend": "Taux d'évolution, à écrire ensuite en pourcentage."
+          },
+          {
+            "formula": "CM global = CM₁ × CM₂ × … × CMₙ",
+            "legend": "Évolutions successives."
+          },
+          {
+            "formula": "CM réciproque = 1 / CM",
+            "legend": "Évolution qui ramène à la valeur de départ."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Proportions et pourcentages",
+        "subtitle": "Partie, tout, proportion de proportion"
+      },
+      {
+        "type": "astuce",
+        "title": "Pourcentages de tête",
+        "items": [
+          "10 % = diviser par 10 ; 1 % = diviser par 100 ; 5 % = la moitié de 10 %.",
+          "50 % = la moitié ; 25 % = le quart ; 75 % = les trois quarts ; 20 % = le cinquième.",
+          "15 % de 80 : 10 % font 8, 5 % font 4, donc 15 % font 12.",
+          "t % de A = A % de t : 8 % de 50 = 50 % de 8 = 4."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une partie ou le tout avec une proportion",
+        "steps": [
+          "Repérer la population totale (le tout), la sous-population (la partie) et la proportion p.",
+          "Pour trouver la partie : partie = p × tout.",
+          "Pour trouver le tout : tout = partie / p.",
+          "Contrôler la cohérence : la partie est plus petite que le tout."
+        ],
+        "example": "18 élèves représentent 30 % d'une promotion. Le tout vaut 18 / 0,3 = 60 élèves. Vérification : 30 % de 60 = 0,3 × 60 = 18."
+      },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "Proportion d'une proportion",
+        "text": "Si une partie B représente une proportion p₁ d'un ensemble A, et que A représente une proportion p₂ d'un ensemble E, alors B représente la proportion **p₁ × p₂** de E.",
+        "example": "Dans un lycée, 40 % des élèves sont en 1re et 25 % des élèves de 1re font du théâtre. Les élèves de 1re qui font du théâtre représentent 0,25 × 0,4 = 0,1, soit 10 % des élèves du lycée."
+      },
+      {
+        "type": "partie",
+        "title": "Évolutions",
+        "subtitle": "Coefficient multiplicateur et taux"
+      },
+      {
+        "type": "tableau",
+        "title": "Du pourcentage au coefficient multiplicateur",
+        "columns": [
+          "Évolution",
+          "Coefficient multiplicateur"
+        ],
+        "rows": [
+          [
+            "Hausse de 5 %",
+            "1,05"
+          ],
+          [
+            "Hausse de 20 %",
+            "1,2"
+          ],
+          [
+            "Hausse de 100 % (doublement)",
+            "2"
+          ],
+          [
+            "Hausse de 150 %",
+            "2,5"
+          ],
+          [
+            "Baisse de 5 %",
+            "0,95"
+          ],
+          [
+            "Baisse de 20 %",
+            "0,8"
+          ],
+          [
+            "Baisse de 50 % (division par 2)",
+            "0,5"
+          ]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une valeur finale ou initiale",
+        "steps": [
+          "Écrire le coefficient multiplicateur : CM = 1 + t (hausse) ou 1 − t (baisse), t en décimal.",
+          "Valeur finale : multiplier la valeur initiale par CM.",
+          "Valeur initiale : diviser la valeur finale par CM (et non pas retrancher le pourcentage à la valeur finale)."
+        ],
+        "example": "Après une baisse de 30 %, un article coûte 42 €. CM = 0,7, donc le prix initial était 42 / 0,7 = 60 €. Vérification : 60 × 0,7 = 42."
+      },
+      {
+        "type": "methode",
+        "title": "Calculer un taux d'évolution",
+        "steps": [
+          "Calculer CM = Vf / Vi (ou la différence Vf − Vi).",
+          "En déduire t = CM − 1 (ou t = (Vf − Vi) / Vi).",
+          "Écrire t en pourcentage et dire s'il s'agit d'une hausse (t > 0) ou d'une baisse (t < 0)."
+        ],
+        "example": "Un prix passe de 250 € à 200 €. CM = 200 / 250 = 0,8, donc t = 0,8 − 1 = −0,2 : c'est une baisse de 20 %."
+      },
+      {
+        "type": "exemple",
+        "title": "Évolutions successives et réciproque",
+        "statement": "Un loyer augmente de 10 % une année puis de 10 % l'année suivante. Quel est le taux d'évolution global ? Quelle baisse ramènerait ensuite le loyer à sa valeur de départ ?",
+        "solution": "Coefficient global : 1,1 × 1,1 = 1,21, soit t = 1,21 − 1 = 0,21 : une hausse globale de **21 %** (et non 20 %). Évolution réciproque : CM = 1 / 1,21 ≈ 0,826, donc t ≈ −0,174 : il faudrait une baisse d'environ **17,4 %**."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges classiques",
+        "items": [
+          "Les pourcentages successifs **ne s'additionnent pas** : +20 % puis −20 % donne 1,2 × 0,8 = 0,96, soit une baisse de 4 %.",
+          "Une baisse de 50 % se compense par une hausse de **100 %** (1 / 0,5 = 2), pas de 50 %.",
+          "Pour retrouver une valeur initiale, on **divise** par le coefficient : après +20 %, un prix de 54 € valait 54 / 1,2 = 45 €, pas 54 − 20 % de 54.",
+          "Ne pas confondre points de pourcentage et pourcentage : de 8 % à 10 %, c'est +2 points mais +25 %.",
+          "Une proportion de proportion se calcule par un **produit**, pas par une soustraction."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Calculer de tête : 30 % de 250 ; 75 % de 48 ; 5 % de 360.",
+            "answer": "30 % de 250 = 3 × 25 = 75. 75 % de 48 = 3/4 de 48 = 36. 5 % de 360 = la moitié de 36 = 18."
+          },
+          {
+            "question": "Un pull à 80 € augmente de 15 %. Quel est son nouveau prix ?",
+            "answer": "CM = 1,15 ; 80 × 1,15 = 92. Le nouveau prix est 92 €."
+          },
+          {
+            "question": "Une ville passe de 50 000 à 46 000 habitants. Calculer le taux d'évolution.",
+            "answer": "CM = 46 000 / 50 000 = 0,92, donc t = 0,92 − 1 = −0,08 : baisse de 8 %."
+          },
+          {
+            "question": "Un prix augmente de 25 % puis baisse de 20 %. Quelle est l'évolution globale ?",
+            "answer": "CM global = 1,25 × 0,8 = 1. Le prix final est égal au prix initial : l'évolution globale est nulle (0 %)."
+          },
+          {
+            "question": "Un salaire a baissé de 20 %. Quel pourcentage de hausse permet de revenir au salaire de départ ?",
+            "answer": "CM de la baisse : 0,8. CM réciproque : 1 / 0,8 = 1,25. Il faut une hausse de 25 %."
+          },
+          {
+            "question": "Dans une entreprise, 60 % des salariés sont des femmes et 30 % d'entre elles travaillent à temps partiel. Quelle proportion des salariés sont des femmes à temps partiel ?",
+            "answer": "Proportion de proportion : 0,3 × 0,6 = 0,18. Ce sont 18 % des salariés."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Augmenter un prix de 5 %, c'est le multiplier par :",
+      "choix": [
+        "0,05",
+        "1,05",
+        "1,5",
+        "5"
+      ],
+      "reponse": 1,
+      "explication": "CM = 1 + 5/100 = 1,05."
+    },
+    {
+      "question": "Un article augmente de 10 % puis encore de 10 %. Au total, il a augmenté de :",
+      "choix": [
+        "20 %",
+        "21 %",
+        "11 %",
+        "100 %"
+      ],
+      "reponse": 1,
+      "explication": "1,1 × 1,1 = 1,21, soit une hausse de 21 %."
+    },
+    {
+      "question": "Un prix passe de 40 € à 50 €. Le taux d'évolution est :",
+      "choix": [
+        "+10 %",
+        "+20 %",
+        "+25 %",
+        "+80 %"
+      ],
+      "reponse": 2,
+      "explication": "(50 − 40) / 40 = 10 / 40 = 0,25, soit +25 %."
+    },
+    {
+      "question": "Après une hausse de 20 %, un objet coûte 60 €. Il coûtait avant :",
+      "choix": [
+        "48 €",
+        "40 €",
+        "50 €",
+        "72 €"
+      ],
+      "reponse": 2,
+      "explication": "On divise par le coefficient : 60 / 1,2 = 50 €."
+    },
+    {
+      "question": "Un prix baisse de 50 %. Pour revenir au prix de départ, il faut une hausse de :",
+      "choix": [
+        "50 %",
+        "150 %",
+        "200 %",
+        "100 %"
+      ],
+      "reponse": 3,
+      "explication": "CM réciproque = 1 / 0,5 = 2, soit une hausse de 100 %."
+    },
+    {
+      "question": "Le quart de 40 % d'une population représente :",
+      "choix": [
+        "10 %",
+        "36 %",
+        "44 %",
+        "4 %"
+      ],
+      "reponse": 0,
+      "explication": "Proportion de proportion : 0,25 × 0,4 = 0,1 = 10 %."
+    },
+    {
+      "question": "Un taux de chômage passe de 8 % à 10 %. Quelle phrase est juste ?",
+      "choix": [
+        "Il a augmenté de 2 %",
+        "Il a augmenté de 2 points, soit +25 %",
+        "Il a augmenté de 20 %",
+        "Il a augmenté de 10 points"
+      ],
+      "reponse": 1,
+      "explication": "L'écart est de 2 points ; en relatif : 2 / 8 = 0,25, soit +25 %."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+    },
+    {
+      "titre": "Programme de mathématiques de seconde générale et technologique, automatismes (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

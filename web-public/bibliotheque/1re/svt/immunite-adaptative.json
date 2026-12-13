@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "id": "svt/immunite-adaptative",
+  "titre": "L'immunité adaptative",
+  "theme": "Le fonctionnement du système immunitaire humain",
+  "resume": "Lymphocytes B et T, anticorps, diversité du répertoire et sélection contre le soi, sélection, amplification et différenciation clonales lors d'une infection virale, mémoire immunitaire et mode d'action du VIH.",
+  "dureeMin": 50,
+  "motsCles": ["immunité adaptative", "antigène", "anticorps", "immunoglobuline", "lymphocyte B", "plasmocyte", "lymphocyte T CD4", "lymphocyte T CD8", "lymphocyte T cytotoxique", "sélection clonale", "mémoire immunitaire", "VIH", "cellule présentatrice de l'antigène"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'**immunité adaptative**, propre aux **vertébrés**, complète l'immunité innée. Elle agit de façon **spécifique** contre des motifs moléculaires (les **antigènes**) portés par des agents infectieux ou des cellules anormales. Elle met en jeu les **lymphocytes** et les **anticorps**.",
+          "Des mécanismes **aléatoires** (recombinaison de segments de gènes, association de chaînes protéiques) produisent une **diversité immense** de récepteurs : en principe, tous les antigènes peuvent être reconnus.",
+          "Une **première sélection** élimine les lymphocytes dirigés contre le **soi**. Les autres circulent, dormants, dans le sang et la lymphe.",
+          "Lors d'une infection, les rares lymphocytes qui reconnaissent l'antigène sont **sélectionnés**, se **multiplient** (amplification clonale) et se **différencient** : plasmocytes producteurs d'anticorps, lymphocytes T auxiliaires et cytotoxiques. D'où un **délai de plusieurs jours**.",
+          "Il se forme des **cellules mémoire** à longue durée de vie : une deuxième rencontre déclenche une réponse **plus rapide et plus forte**. C'est le fondement de la **vaccination**."
+        ]
+      },
+      { "type": "partie", "title": "Les acteurs de l'immunité adaptative", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Antigène", "definition": "Molécule (ou partie de molécule) reconnue spécifiquement par un anticorps ou par un récepteur de lymphocyte." },
+          { "term": "Cellule présentatrice de l'antigène (CPA)", "definition": "Cellule, surtout la cellule dendritique, qui présente à sa surface des fragments d'antigène associés à des molécules du **CMH** (complexe majeur d'histocompatibilité), ce qui permet leur reconnaissance par les lymphocytes T." },
+          { "term": "Lymphocyte B (LB)", "definition": "Lymphocyte produit et devenu mature dans la moelle osseuse. Il porte à sa surface des anticorps membranaires, tous identiques, qui lui servent de récepteurs." },
+          { "term": "Plasmocyte", "definition": "Cellule issue de la différenciation d'un LB activé, spécialisée dans la **sécrétion d'anticorps** (son cytoplasme est rempli de réseaux de membranes qui fabriquent des protéines)." },
+          { "term": "Anticorps (immunoglobuline)", "definition": "Protéine qui se lie **spécifiquement** à un antigène. Elle est membranaire sur les LB, puis sécrétée dans le sang par les plasmocytes." },
+          { "term": "Lymphocyte T CD4", "definition": "Lymphocyte T (devenu mature dans le thymus) portant la molécule CD4. Activé, il devient **lymphocyte T auxiliaire** : il sécrète des **interleukines** qui stimulent les LB et les LT CD8." },
+          { "term": "Lymphocyte T CD8", "definition": "Lymphocyte T portant la molécule CD8. Activé, il devient **lymphocyte T cytotoxique** (LTc), qui **détruit les cellules infectées** ou cancéreuses." },
+          { "term": "Clone", "definition": "Ensemble de lymphocytes issus d'un même lymphocyte par mitoses : ils portent tous le même récepteur et reconnaissent le même antigène." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La structure d'un anticorps, décrite en mots",
+        "text": "Un anticorps a la forme d'un **Y**. Il est formé de **quatre chaînes** protéiques identiques deux à deux : deux **chaînes lourdes**, longues, qui forment le tronc et une partie des bras, et deux **chaînes légères**, courtes, qui complètent les bras. Les chaînes sont reliées par des liaisons chimiques solides (des ponts entre atomes de soufre).\n\nChaque chaîne a une **partie constante**, identique chez tous les anticorps d'une même catégorie, et une **partie variable**, au bout des bras, différente d'un anticorps à l'autre. Les parties variables d'une chaîne lourde et d'une chaîne légère forment ensemble un **site de fixation de l'antigène** : un anticorps en possède **deux**, identiques. La forme de ce site explique la **spécificité** : il ne se lie qu'à un antigène de forme complémentaire.\n\nEn se fixant, les anticorps forment avec les antigènes des **complexes immuns** : ils neutralisent les toxines et les virus libres, et la partie constante de l'anticorps est reconnue par les phagocytes, qui éliminent ces complexes."
+      },
+      { "type": "partie", "title": "Le paradoxe de la diversité", "subtitle": "Plus d'anticorps que de gènes" },
+      {
+        "type": "texte",
+        "title": "Comment produire des milliards de récepteurs différents ?",
+        "text": "Les agents pathogènes sont innombrables, variables et évoluent. Pour tous les reconnaître, il faudrait beaucoup plus de gènes que les quelque 20 000 gènes du génome humain. Le paradoxe est résolu par des mécanismes **aléatoires** qui se produisent dans chaque lymphocyte en cours de maturation :\n\nLa **recombinaison** de segments de gènes : l'ADN codant la partie variable de chaque chaîne est assemblé en choisissant **au hasard** un segment parmi plusieurs dizaines de segments possibles, puis en l'associant aux segments de la partie constante.\n\nL'**assemblage** d'une chaîne lourde et d'une chaîne légère, elles aussi choisies au hasard.\n\nChaque lymphocyte obtient ainsi un récepteur unique. La diversité est telle que **tous les antigènes possibles sont en principe reconnaissables**. Le détail moléculaire de ces recombinaisons n'est pas au programme."
+      },
+      {
+        "type": "exemple",
+        "title": "Estimer la diversité des anticorps",
+        "statement": "On admet (valeurs approximatives) que la partie variable d'une chaîne lourde est assemblée à partir d'un segment V parmi 40, d'un segment D parmi 25 et d'un segment J parmi 6, et celle d'une chaîne légère à partir d'un segment V parmi 40 et d'un segment J parmi 5. Calculer le nombre d'anticorps différents possibles.",
+        "solution": "Chaînes lourdes : 40 × 25 × 6 = 6 000. Chaînes légères : 40 × 5 = 200. Association d'une chaîne lourde et d'une chaîne légère : 6 000 × 200 = 1 200 000, soit environ 10⁶ anticorps différents, à partir de seulement 40 + 25 + 6 + 40 + 5 = 116 segments. C'est la **combinatoire**. Des imprécisions aléatoires lors de l'assemblage des segments multiplient encore cette diversité de façon considérable."
+      },
+      {
+        "type": "propriete",
+        "label": "À retenir",
+        "title": "Deux sélections successives",
+        "text": "**Première sélection**, pendant la maturation des lymphocytes (moelle osseuse pour les LB, thymus pour les LT) : les lymphocytes dont le récepteur reconnaît des molécules de l'organisme (le **soi**) sont éliminés. On évite ainsi des réactions contre les tissus sains. **Deuxième sélection**, lors d'une infection : seuls les quelques lymphocytes dont le récepteur reconnaît l'antigène rencontré sont **activés**.",
+        "example": "Parmi les millions de clones de LB qui circulent, seuls ceux dont les anticorps membranaires se fixent sur une protéine du virus de la grippe seront activés lors d'une grippe."
+      },
+      { "type": "partie", "title": "Une réponse adaptative : l'exemple de la grippe", "subtitle": "Sélection, amplification, différenciation" },
+      {
+        "type": "etapes",
+        "title": "Le déroulement de la réponse",
+        "steps": [
+          "Le virus de la grippe infecte des cellules des voies respiratoires et s'y multiplie. L'**immunité innée** réagit aussitôt (inflammation).",
+          "Des **cellules dendritiques** capturent des virus, migrent vers un **ganglion** et y présentent des fragments viraux associés au CMH.",
+          "**Sélection clonale** : les rares LT CD4, LT CD8 et LB dont le récepteur reconnaît un antigène du virus sont activés.",
+          "**Amplification clonale** : ces lymphocytes se multiplient par mitoses ; chacun donne un clone de milliers de cellules identiques.",
+          "**Différenciation** : les LT CD4 deviennent des **LT auxiliaires**, qui sécrètent des **interleukines** indispensables à l'activation des LB et des LT CD8 ; les LB deviennent des **plasmocytes** ; les LT CD8 deviennent des **LT cytotoxiques**.",
+          "Les plasmocytes sécrètent des **anticorps** qui neutralisent les virus libres dans les liquides du corps ; les complexes immuns sont phagocytés.",
+          "Les LT cytotoxiques reconnaissent les **cellules infectées** et provoquent leur mort, ce qui arrête la production de virus.",
+          "Le virus est éliminé, grâce à la collaboration des défenses innées et adaptatives. Des **cellules mémoire** (LB et LT) persistent."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Trois étapes clonales",
+        "columns": ["Étape", "Ce qui se passe", "Conséquence"],
+        "rows": [
+          ["Sélection clonale", "Seuls les lymphocytes dont le récepteur reconnaît l'antigène sont activés", "La réponse est **spécifique**"],
+          ["Amplification clonale", "Les lymphocytes sélectionnés se multiplient par mitoses", "La réponse devient **efficace** (assez de cellules)"],
+          ["Différenciation clonale", "Ils se transforment en cellules effectrices (plasmocytes, LT auxiliaires, LT cytotoxiques) et en cellules mémoire", "Élimination de l'antigène et **mémoire**"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La mémoire immunitaire",
+        "text": "Si l'on mesure la concentration d'anticorps dans le sang après un premier contact avec un antigène, on observe un **délai** de plusieurs jours, puis une augmentation modérée et une diminution : c'est la **réponse primaire**. Lors d'un **second contact** avec le même antigène, le délai est **beaucoup plus court**, la concentration d'anticorps monte **beaucoup plus haut** et reste élevée plus longtemps : c'est la **réponse secondaire**.\n\nElle s'explique par les **cellules mémoire** formées lors de la réponse primaire : plus nombreuses que les lymphocytes naïfs spécifiques de cet antigène et réagissant plus vite, elles protègent l'organisme, souvent sans que l'on tombe malade. C'est le principe de la **vaccination**. La réponse est spécifique : un contact avec un autre antigène déclenche une nouvelle réponse primaire.\n\nLe système immunitaire est **diffus** et interagit avec le reste du corps (cerveau, intestin et son microbiote…). Ses capacités évoluent au cours de la vie et faiblissent chez les personnes âgées."
+      },
+      {
+        "type": "texte",
+        "title": "Le mode d'action du VIH",
+        "text": "Le **VIH** (virus de l'immunodéficience humaine) infecte surtout les **lymphocytes T CD4** (il se fixe sur la molécule CD4) et se multiplie à l'intérieur, ce qui les détruit peu à peu. Or les LT CD4 sont indispensables : devenus LT auxiliaires, ils activent les LB et les LT CD8. Quand leur nombre s'effondre (en dessous de 200 par mm³ de sang, contre 500 à 1 500 normalement), l'immunité adaptative ne fonctionne plus : des infections habituellement bénignes deviennent graves (maladies opportunistes). C'est le stade **sida**. Les traitements antirétroviraux, combinés depuis 1996, bloquent la multiplication du virus et empêchent cette évolution."
+      },
+      {
+        "type": "methode",
+        "title": "Montrer la spécificité des anticorps (test d'Ouchterlony)",
+        "steps": [
+          "Je décris le dispositif : dans une gélose, on creuse un puits central où l'on place un sérum contenant des anticorps, et des puits autour où l'on place différents antigènes.",
+          "Anticorps et antigènes diffusent dans la gélose.",
+          "Là où un anticorps rencontre l'antigène qu'il reconnaît, ils forment des complexes immuns qui précipitent : un **arc blanc** apparaît entre les deux puits.",
+          "Je relève entre quels puits un arc apparaît et je conclus sur la présence et la spécificité des anticorps."
+        ],
+        "example": "Sérum d'une souris immunisée contre l'albumine de bœuf au centre. Un arc se forme seulement en face du puits contenant l'albumine de bœuf, pas en face de l'albumine humaine ni de l'ovalbumine (blanc d'œuf). Le sérum contient des anticorps spécifiques de l'albumine de bœuf."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Les **lymphocytes** ne sont pas « fabriqués » contre un microbe : ils existent avant l'infection, avec des récepteurs produits au hasard ; l'antigène **sélectionne** ceux qui le reconnaissent.",
+          "Les anticorps agissent sur les antigènes **libres** (virus, toxines, bactéries hors des cellules) ; les **LT cytotoxiques** détruisent les **cellules infectées**.",
+          "Un plasmocyte ne se divise plus : c'est le LB activé qui se multiplie, puis certains de ses descendants se différencient en plasmocytes.",
+          "Le VIH ne tue pas directement : il détruit les LT CD4, et ce sont les infections opportunistes qui deviennent graves.",
+          "Le CMH est à évoquer sans détail, et les classes d'anticorps ne sont pas au programme."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Expliquer pourquoi la réponse adaptative primaire demande plusieurs jours.", "answer": "Avant l'infection, seuls de très rares lymphocytes possèdent un récepteur qui reconnaît l'antigène. Il faut d'abord que ces lymphocytes rencontrent l'antigène et soient sélectionnés, puis qu'ils se multiplient par mitoses successives (amplification clonale) et se différencient en plasmocytes et en LT cytotoxiques. Ces étapes prennent plusieurs jours." },
+          { "question": "On injecte deux fois le même antigène à une souris, à un mois d'intervalle. Décrire et expliquer l'évolution attendue de la concentration d'anticorps.", "answer": "Après la première injection : délai de plusieurs jours, puis augmentation modérée de la concentration d'anticorps, qui diminue ensuite (réponse primaire). Après la seconde injection : délai très court, concentration beaucoup plus élevée et plus durable (réponse secondaire). La première réponse a laissé des cellules mémoire, plus nombreuses et plus réactives que les lymphocytes naïfs, qui répondent vite et fort au même antigène." },
+          { "question": "Un patient infecté par le VIH a 150 LT CD4 par mm³ de sang. Pourquoi est-il exposé à des infections graves ?", "answer": "150 par mm³ est très inférieur à la normale (500 à 1 500) et sous le seuil de 200 du stade sida. Les LT CD4, devenus LT auxiliaires, sécrètent les interleukines nécessaires à l'activation des LB et des LT CD8. Sans eux, ni les anticorps ni les LT cytotoxiques ne sont produits efficacement : des microbes habituellement bien contrôlés provoquent des infections opportunistes graves." },
+          { "question": "Comparer le mode d'action des anticorps et celui des LT cytotoxiques contre un virus.", "answer": "Les anticorps, sécrétés par les plasmocytes, se fixent spécifiquement sur les virus libres dans le sang et la lymphe : ils les neutralisent et forment des complexes immuns éliminés par phagocytose. Les LT cytotoxiques reconnaissent les cellules déjà infectées, qui présentent des fragments viraux, et provoquent leur mort, ce qui stoppe la production de nouveaux virus. Les deux actions sont complémentaires." },
+          { "question": "Pourquoi la diversité des lymphocytes pose-t-elle un risque, et comment est-il évité ?", "answer": "Les récepteurs sont produits au hasard : certains reconnaissent forcément des molécules de l'organisme lui-même, ce qui pourrait déclencher une réaction contre les tissus sains. Une première sélection, pendant la maturation des lymphocytes (moelle osseuse et thymus), élimine ces lymphocytes dirigés contre le soi." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelles cellules sécrètent les anticorps ?", "choix": ["Les macrophages", "Les LT cytotoxiques", "Les plasmocytes", "Les globules rouges"], "reponse": 2, "explication": "Les plasmocytes sont issus de la différenciation des LB activés." },
+    { "question": "Quel est le rôle des LT auxiliaires ?", "choix": ["Sécréter des interleukines qui activent les LB et les LT CD8", "Tuer les cellules infectées", "Produire des anticorps", "Phagocyter les virus"], "reponse": 0, "explication": "Issus des LT CD4, ils coordonnent la réponse adaptative." },
+    { "question": "Qu'est-ce que l'amplification clonale ?", "choix": ["L'élimination des lymphocytes dirigés contre le soi", "La multiplication des lymphocytes sélectionnés", "La fixation de l'anticorps sur l'antigène", "La migration des cellules dendritiques"], "reponse": 1, "explication": "Les lymphocytes activés se multiplient par mitoses et forment un clone." },
+    { "question": "Pourquoi la réponse secondaire est-elle plus rapide et plus forte ?", "choix": ["Grâce à l'inflammation", "Parce que l'antigène est différent", "Parce que les anticorps de la première réponse sont restés intacts pour toujours", "Grâce aux cellules mémoire"], "reponse": 3, "explication": "Les cellules mémoire, nombreuses et réactives, répondent vite au même antigène." },
+    { "question": "Quelles cellules le VIH infecte-t-il principalement ?", "choix": ["Les LT CD4", "Les globules rouges", "Les plasmocytes", "Les neurones"], "reponse": 0, "explication": "La destruction des LT CD4 prive l'immunité adaptative de ses coordinateurs." },
+    { "question": "Comment le système immunitaire produit-il une immense diversité d'anticorps ?", "choix": ["Chaque anticorps est codé par un gène différent", "Les microbes fournissent leurs gènes", "Par recombinaison aléatoire de segments de gènes et association de chaînes", "Par mutation des globules rouges"], "reponse": 2, "explication": "La combinatoire permet des millions de combinaisons à partir de quelques centaines de segments." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Immunité adaptative (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_adaptative" },
+    { "titre": "Anticorps (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Anticorps" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

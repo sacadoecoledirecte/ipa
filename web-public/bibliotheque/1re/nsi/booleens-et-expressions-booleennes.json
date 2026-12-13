@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "id": "nsi/booleens-et-expressions-booleennes",
+  "titre": "Booléens et expressions booléennes",
+  "theme": "Représentation des données : types et valeurs de base",
+  "resume": "Les valeurs booléennes, les opérateurs not, and, or et le ou exclusif (xor), les tables de vérité, les lois de De Morgan, l'évaluation séquentielle de and et or en Python et l'addition binaire avec des opérateurs booléens.",
+  "dureeMin": 40,
+  "motsCles": ["booléen", "table de vérité", "and", "or", "not", "xor", "ou exclusif", "De Morgan", "évaluation paresseuse", "demi-additionneur", "algèbre de Boole"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **booléen** ne prend que deux valeurs : **Vrai** ou **Faux**, notées aussi **1** et **0**, et `True` et `False` en Python.",
+        "Les opérateurs de base sont **not** (non), **and** (et), **or** (ou) ; on y ajoute le **ou exclusif** (**xor**), vrai quand **exactement un** des deux est vrai.",
+        "**a and b** est vrai seulement si a et b sont vrais ; **a or b** est vrai dès que l'un des deux est vrai (ou les deux).",
+        "Une **table de vérité** donne la valeur d'une expression pour toutes les valeurs des variables : **2ⁿ lignes** pour n variables.",
+        "En Python, `and` et `or` sont évalués **de gauche à droite** et s'arrêtent dès que le résultat est connu (évaluation **séquentielle** ou paresseuse).",
+        "L'**addition binaire** s'obtient avec des opérateurs booléens : bit de somme = a **xor** b, retenue = a **and** b."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Booléen", "definition": "Valeur de vérité, du nom du mathématicien George Boole. Une comparaison comme `3 < 5` donne un booléen (`True`)." },
+        { "term": "Expression booléenne", "definition": "Expression construite avec des variables booléennes, des comparaisons et des opérateurs not, and, or : par exemple `(a or b) and not c`." },
+        { "term": "Table de vérité", "definition": "Tableau qui donne la valeur d'une expression pour chaque combinaison des valeurs de ses variables." },
+        { "term": "Ou exclusif (xor)", "definition": "a xor b est vrai si a et b ont des valeurs différentes. En Python, avec des booléens : `a ^ b` ou `a != b`." }
+      ] },
+      { "type": "partie", "title": "Les opérateurs", "subtitle": "Tables de vérité à connaître" },
+      { "type": "tableau", "title": "Table de vérité de and et or", "columns": ["a", "b", "a and b", "a or b"], "rows": [
+        ["0", "0", "0", "0"],
+        ["0", "1", "0", "1"],
+        ["1", "0", "0", "1"],
+        ["1", "1", "1", "1"]
+      ] },
+      { "type": "tableau", "title": "Table de vérité de xor et not", "columns": ["a", "b", "a xor b", "not a"], "rows": [
+        ["0", "0", "0", "1"],
+        ["0", "1", "1", "1"],
+        ["1", "0", "1", "0"],
+        ["1", "1", "0", "0"]
+      ] },
+      { "type": "propriete", "label": "Propriété", "title": "Lois de De Morgan et ou exclusif", "text": "Pour tous booléens a et b : not (a and b) = (not a) or (not b) ; not (a or b) = (not a) and (not b). Le ou exclusif s'écrit avec les trois opérateurs de base : a xor b = (a and not b) or (not a and b).", "example": "« Il n'est pas vrai qu'il pleut et qu'il fait froid » signifie « il ne pleut pas, ou il ne fait pas froid »." },
+      { "type": "propriete", "label": "Règle", "title": "Priorité des opérateurs", "text": "En Python, **not** est prioritaire sur **and**, lui-même prioritaire sur **or**. Les parenthèses lèvent toute ambiguïté.", "example": "`True or False and False` se lit `True or (False and False)` et vaut True, alors que `(True or False) and False` vaut False." },
+      { "type": "methode", "title": "Dresser la table de vérité d'une expression", "steps": [
+        "Je compte les variables : n variables donnent 2ⁿ lignes.",
+        "J'écris toutes les combinaisons, dans l'ordre binaire (00, 01, 10, 11 pour deux variables).",
+        "J'ajoute une colonne par sous-expression, en respectant les parenthèses et les priorités.",
+        "Je termine par la colonne de l'expression complète."
+      ], "example": "E = (a or b) and not a. Ligne a = 0, b = 0 : a or b = 0, donc E = 0. Ligne 0, 1 : a or b = 1 et not a = 1, donc E = 1. Ligne 1, 0 : not a = 0, donc E = 0. Ligne 1, 1 : not a = 0, donc E = 0. E n'est vraie que pour a = 0 et b = 1 : E a la même table que (not a) and b." },
+      { "type": "partie", "title": "Les booléens en Python", "subtitle": "Évaluation séquentielle" },
+      { "type": "code", "title": "and et or s'arrêtent dès que possible", "language": "python", "code": "x = 0\nprint(x != 0 and 10 / x > 1)   # False, sans erreur\n\n# Dans l'autre ordre, la division est faite d'abord :\n# print(10 / x > 1 and x != 0)  -> ZeroDivisionError\n\n# Afficher une table de vérité\nfor a in (False, True):\n    for b in (False, True):\n        print(int(a), int(b), int((a or b) and not a))", "explanation": "Pour a and b, si a est faux, le résultat est faux quoi que vaille b : Python n'évalue pas b. Pour a or b, si a est vrai, b n'est pas évalué. Ici, x != 0 est faux, donc la division par zéro n'est jamais calculée. L'ordre des conditions compte. La double boucle parcourt les 4 combinaisons et affiche la table de (a or b) and not a : 0 0 0, 0 1 1, 1 0 0, 1 1 0." },
+      { "type": "partie", "title": "Application : l'addition binaire", "subtitle": "Des opérateurs booléens aux circuits" },
+      { "type": "tableau", "title": "Le demi-additionneur (addition de deux bits)", "columns": ["a", "b", "Somme s = a xor b", "Retenue r = a and b"], "rows": [
+        ["0", "0", "0", "0"],
+        ["0", "1", "1", "0"],
+        ["1", "0", "1", "0"],
+        ["1", "1", "0", "1"]
+      ] },
+      { "type": "code", "title": "Additionner trois bits (additionneur complet)", "language": "python", "code": "def additionneur(a, b, r):\n    \"\"\"a, b : bits à additionner ; r : retenue entrante.\"\"\"\n    s = a ^ b ^ r\n    retenue = (a & b) | (r & (a ^ b))\n    return s, retenue\n\nprint(additionneur(1, 1, 0))   # (0, 1) : 1 + 1 = 10 en binaire\nprint(additionneur(1, 1, 1))   # (1, 1) : 1 + 1 + 1 = 11 en binaire", "explanation": "Sur les entiers 0 et 1, les opérateurs ^ (xor), & (et) et | (ou) de Python agissent comme les opérateurs booléens. Le bit de somme vaut 1 quand un nombre impair de bits vaut 1 ; il y a une retenue quand au moins deux bits valent 1. En enchaînant un additionneur par rang, la retenue passant de l'un au suivant, on additionne des nombres de plusieurs bits : c'est ce que font les circuits du processeur." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le « ou » du langage courant est souvent **exclusif** (« fromage ou dessert ») ; le **or** informatique est **inclusif** : vrai aussi si les deux sont vrais.",
+        "`x == 1 or 2` ne teste pas si x vaut 1 ou 2 : Python lit `(x == 1) or 2`, qui n'est jamais faux. Il faut écrire `x == 1 or x == 2`.",
+        "Avec l'évaluation séquentielle, `a and b` et `b and a` peuvent ne pas se comporter pareil (erreur, effet de bord) : placer d'abord le test qui protège.",
+        "En Python, `True` et `False` prennent une majuscule ; `and`, `or`, `not` s'écrivent en minuscules."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Dresser la table de vérité de (a and b) or not c.", "answer": "3 variables, donc 8 lignes (a, b, c → résultat) : 000 → 1 ; 001 → 0 ; 010 → 1 ; 011 → 0 ; 100 → 1 ; 101 → 0 ; 110 → 1 ; 111 → 1. L'expression est vraie si c = 0, ou si a = b = 1." },
+        { "question": "Vérifier avec une table de vérité que not (a or b) = (not a) and (not b).", "answer": "Ligne a = 0, b = 0 : not (0 or 0) = not 0 = 1 et (not 0) and (not 0) = 1 and 1 = 1. Ligne 0, 1 : not (0 or 1) = 0 et 1 and 0 = 0. Ligne 1, 0 : not (1 or 0) = 0 et 0 and 1 = 0. Ligne 1, 1 : not (1 or 1) = 0 et 0 and 0 = 0. Les deux colonnes sont identiques (1, 0, 0, 0) : les deux expressions sont équivalentes." },
+        { "question": "Que vaut l'expression `n % 2 == 0 or n > 5` pour n = 7 ? Pour n = 3 ?", "answer": "Pour n = 7 : 7 % 2 == 0 est faux, mais 7 > 5 est vrai, donc True. Pour n = 3 : les deux conditions sont fausses, donc False." },
+        { "question": "Le code `x = 0` puis `print(10 / x > 1 and x != 0)` produit une erreur. Pourquoi ? Comment la corriger ?", "answer": "Python évalue de gauche à droite : il calcule d'abord 10 / x, une division par zéro (ZeroDivisionError). On inverse les conditions : `x != 0 and 10 / x > 1`. Comme x != 0 est faux, la division n'est pas évaluée et le résultat est False." },
+        { "question": "Additionner 1 + 1 + 1 (deux bits et une retenue) avec un additionneur complet.", "answer": "s = 1 xor 1 xor 1 = 1 ; retenue = (1 and 1) or (1 and (1 xor 1)) = 1. Résultat : retenue 1 et somme 1, soit 11₂ = 3." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que vaut `True and False` ?", "choix": ["True", "False", "1", "Une erreur"], "reponse": 1, "explication": "and n'est vrai que si les deux opérandes sont vrais." },
+    { "question": "Quand a xor b est-il vrai ?", "choix": ["Quand a et b sont vrais", "Quand a et b sont faux", "Quand a et b ont des valeurs différentes", "Toujours"], "reponse": 2, "explication": "Le ou exclusif est vrai si exactement un des deux est vrai." },
+    { "question": "Combien de lignes compte la table de vérité d'une expression à 3 variables ?", "choix": ["3", "6", "9", "8"], "reponse": 3, "explication": "2³ = 8 combinaisons." },
+    { "question": "not (a and b) est équivalent à :", "choix": ["(not a) or (not b)", "(not a) and (not b)", "a or b", "not a and b"], "reponse": 0, "explication": "C'est une des lois de De Morgan." },
+    { "question": "Avec x = 0, que fait `x != 0 and 10 / x > 1` ?", "choix": ["Une erreur de division par zéro", "Renvoie False sans calculer la division", "Renvoie True", "Une boucle infinie"], "reponse": 1, "explication": "x != 0 est faux : and s'arrête sans évaluer la suite." },
+    { "question": "Dans un demi-additionneur, la retenue de a + b vaut :", "choix": ["a or b", "a xor b", "a and b", "not a"], "reponse": 2, "explication": "Il y a une retenue seulement pour 1 + 1." },
+    { "question": "Que vaut `True or False and False` en Python ?", "choix": ["True", "False", "None", "Une erreur"], "reponse": 0, "explication": "and est prioritaire : True or (False and False) = True." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Types natifs : opérations booléennes (documentation Python)", "url": "https://docs.python.org/fr/3/library/stdtypes.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

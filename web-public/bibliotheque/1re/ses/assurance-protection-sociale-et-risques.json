@@ -1,0 +1,241 @@
+{
+  "format": 1,
+  "id": "ses/assurance-protection-sociale-et-risques",
+  "titre": "Comment l'assurance et la protection sociale contribuent-elles à la gestion des risques dans les sociétés développées ?",
+  "theme": "Regards croisés",
+  "resume": "Les risques économiques et sociaux, l'inégale exposition et attitude face au risque, effets positifs et négatifs du partage des risques, prévention, mutualisation, diversification, rôle de la famille, des assureurs, des mutuelles et de l'État, logiques d'assurance et d'assistance (Drees 2024).",
+  "dureeMin": 50,
+  "motsCles": ["risque", "assurance", "protection sociale", "mutualisation", "prévention", "diversification", "aversion au risque", "aléa moral", "Sécurité sociale", "mutuelle", "logique d'assurance", "logique d'assistance", "solidarité collective"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Les individus font face à des **risques économiques et sociaux** : **maladie**, **accident**, **perte d'emploi**, **vieillesse** (perte de revenus à l'âge de la retraite).",
+          "L'**exposition au risque** et l'**attitude face au risque** (perception, **aversion**, conduites à risque) varient selon les **individus**, les **groupes sociaux** et les **sociétés**.",
+          "**Partager les risques** augmente le **bien-être** (sécurité) et favorise l'**innovation** (on ose davantage entreprendre), mais peut provoquer de l'**aléa moral** (moins de prudence).",
+          "La gestion collective des risques repose sur trois principes : **prévention** (réduire la probabilité ou la gravité), **mutualisation** (les primes de tous paient les dommages de quelques-uns) et **diversification** (répartir les risques).",
+          "Plusieurs institutions y contribuent : la **famille**, les **sociétés d'assurance** et les **mutuelles**, les **pouvoirs publics**.",
+          "La **protection sociale** combine une **logique d'assurance** (cotisations ouvrant des droits) et une **logique d'assistance** (aide sous condition de ressources), fondées sur la **solidarité collective**. En 2024, les prestations sociales atteignent **932,5 milliards d'euros**, soit **31,9 % du PIB** (Drees)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les sociétés développées organisent-elles la prise en charge des risques que les individus ne peuvent pas supporter seuls, et avec quelles limites ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Risque", "definition": "Événement incertain dont on peut estimer la probabilité et qui provoque un dommage (perte de revenu, dépense imprévue)." },
+          { "term": "Aversion au risque", "definition": "Préférence pour une situation certaine plutôt qu'une situation risquée de même gain moyen : on accepte de payer pour réduire l'incertitude." },
+          { "term": "Assurance", "definition": "Contrat par lequel l'assuré paie une prime (ou cotisation) et reçoit une indemnité si le risque se réalise." },
+          { "term": "Prévention", "definition": "Actions qui réduisent la probabilité qu'un risque se réalise ou la gravité de ses conséquences (vaccination, port du casque, sécurité au travail)." },
+          { "term": "Mutualisation", "definition": "Mise en commun des risques d'un grand nombre de personnes : les cotisations de tous financent l'indemnisation des quelques-uns qui subissent un dommage." },
+          { "term": "Diversification", "definition": "Répartition des risques entre plusieurs placements, activités ou zones, pour qu'un seul événement ne provoque pas de perte totale." },
+          { "term": "Aléa moral", "definition": "Comportement moins prudent d'une personne assurée, qui sait qu'elle ne supportera pas seule les conséquences du risque." },
+          { "term": "Mutuelle", "definition": "Organisme à but non lucratif, appartenant à ses adhérents, qui couvre des risques (surtout la santé) selon un principe de solidarité." },
+          { "term": "Protection sociale", "definition": "Ensemble des mécanismes collectifs qui protègent les individus contre les conséquences financières des risques sociaux." },
+          { "term": "Logique d'assurance", "definition": "Prestations financées par des cotisations sociales et versées à ceux qui ont cotisé, souvent en proportion de leurs revenus passés (retraites, indemnités de chômage)." },
+          { "term": "Logique d'assistance", "definition": "Prestations versées sous condition de ressources aux personnes dans le besoin, sans cotisation préalable, financées par l'impôt (RSA, minimum vieillesse)." },
+          { "term": "Solidarité collective", "definition": "Principe selon lequel la société prend en charge collectivement les risques, des bien-portants vers les malades, des actifs vers les retraités, des plus aisés vers les plus modestes." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des risques inégalement répartis",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "tableau",
+        "title": "Les principaux risques économiques et sociaux",
+        "columns": ["Risque", "Conséquence", "Couverture en France"],
+        "rows": [
+          ["Maladie", "Frais de soins, perte de revenus pendant l'arrêt", "Assurance maladie de la Sécurité sociale, complémentaires santé (mutuelles, assureurs)"],
+          ["Accident", "Soins, invalidité, dommages causés à autrui", "Branche accidents du travail de la Sécurité sociale ; assurances obligatoires (responsabilité civile automobile)"],
+          ["Perte d'emploi", "Perte du salaire", "Assurance chômage (allocations versées par France Travail), puis minima sociaux"],
+          ["Vieillesse", "Fin des revenus d'activité, perte d'autonomie", "Retraites de base et complémentaires, minimum vieillesse, branche autonomie"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une exposition et une attitude face au risque qui varient",
+        "text": "**L'exposition** au risque n'est pas la même pour tous. Les ouvriers subissent plus d'accidents du travail et de maladies professionnelles que les cadres, et ils vivent en moyenne moins longtemps. Les salariés en contrat court sont plus exposés au chômage que les fonctionnaires. Certaines régions sont plus exposées aux inondations.\n\n**L'attitude** face au risque varie aussi. La **perception** du risque dépend de l'information et de l'expérience (on sous-estime souvent les risques familiers). L'**aversion au risque** diffère selon les ressources : une famille modeste ne peut pas se permettre de perdre ses économies. Les **conduites à risque** (vitesse au volant, tabac, sports extrêmes) sont plus fréquentes chez les jeunes hommes, ce qui renvoie à la socialisation de genre.\n\nEnfin, les **sociétés** n'ont pas la même culture du risque : certaines comptent surtout sur la famille, d'autres sur l'assurance privée, d'autres sur l'État."
+      },
+      {
+        "type": "partie",
+        "title": "Partager les risques : avantages et limites",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Les effets du partage des risques",
+        "columns": ["", "Pour les individus", "Pour la société"],
+        "rows": [
+          ["Effets positifs : bien-être", "Moins d'incertitude, protection du niveau de vie en cas de coup dur", "Cohésion sociale, soutien de la consommation pendant les crises"],
+          ["Effets positifs : innovation", "On ose créer une entreprise ou changer de métier si l'échec n'est pas catastrophique", "Plus d'innovations et de projets risqués mais utiles"],
+          ["Effets négatifs : aléa moral", "Un assuré peut devenir moins prudent ou consommer davantage le service couvert", "Hausse des coûts de l'assurance pour tous, prélèvements plus élevés"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Comment limiter l'aléa moral",
+        "items": [
+          "**La franchise** et le **reste à charge** : l'assuré supporte une partie du dommage (franchises médicales, ticket modérateur).",
+          "**Le bonus-malus** en assurance automobile : la prime augmente après un accident responsable.",
+          "**Les contrôles** : vérification des arrêts maladie, obligation de rechercher un emploi pour toucher l'allocation chômage.",
+          "**Les conditions** du contrat : exclusion des dommages causés volontairement ou par négligence grave."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les principes et les acteurs de la gestion collective des risques",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "tableau",
+        "title": "Trois principes de gestion des risques",
+        "columns": ["Principe", "Idée", "Exemple"],
+        "rows": [
+          ["Prévention", "Réduire la probabilité ou la gravité du risque", "Vaccination, dépistage du cancer, limitation de vitesse, équipements de sécurité au chantier"],
+          ["Mutualisation", "Mettre en commun un grand nombre de risques pour que les cotisations de tous paient les dommages de quelques-uns", "L'assurance habitation, l'assurance maladie"],
+          ["Diversification", "Répartir les risques pour qu'un seul événement ne ruine pas tout", "Un épargnant qui place son argent dans plusieurs entreprises ; un assureur qui couvre des risques variés dans plusieurs pays et se réassure"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple chiffré : comment fonctionne la mutualisation",
+        "statement": "1 000 propriétaires ont chacun une maison. Chaque année, chaque maison a 1 % de probabilité de subir un incendie causant 100 000 € de dégâts. Que se passe-t-il sans assurance, puis avec une assurance mutualisée ?",
+        "solution": "**Sans assurance** : en moyenne 1 000 × 1 / 100 = **10 maisons** brûlent chaque année. Pour ces 10 familles, la perte est de 100 000 € : beaucoup ne s'en remettraient pas. Les 990 autres ne perdent rien.\n\n**Avec une assurance** : le coût total moyen des sinistres est de 10 × 100 000 = **1 000 000 €** par an. Réparti entre les 1 000 assurés, il représente **1 000 € par an chacun** (la « prime pure », à laquelle l'assureur ajoute ses frais).\n\n**Conclusion** : chacun accepte une petite perte certaine (1 000 €) pour éviter une grosse perte incertaine (100 000 €). La mutualisation fonctionne grâce au **grand nombre** d'assurés : le nombre d'incendies devient prévisible pour l'assureur. Elle convient moins aux risques qui touchent tout le monde en même temps (catastrophe généralisée), d'où le rôle de l'État et de la **diversification**."
+      },
+      {
+        "type": "tableau",
+        "title": "Les institutions qui gèrent les risques",
+        "columns": ["Institution", "Fonctionnement", "Exemple"],
+        "rows": [
+          ["Famille", "Solidarité privée, informelle, fondée sur les liens affectifs", "Héberger un enfant au chômage, aider un parent âgé dépendant"],
+          ["Sociétés d'assurance", "Entreprises à but lucratif ; la prime dépend du niveau de risque de l'assuré", "Assurance automobile, assurance habitation"],
+          ["Mutuelles", "Organismes à but non lucratif appartenant à leurs adhérents, cotisations moins liées au risque individuel", "Complémentaire santé ; depuis 2016, les employeurs du privé doivent proposer une complémentaire santé collective à leurs salariés"],
+          ["Pouvoirs publics", "Sécurité sociale, assurance chômage, aide sociale, assurances rendues obligatoires, prévention", "Assurance maladie, retraites, RSA, obligation d'assurance automobile"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La protection sociale, une solidarité collective",
+        "subtitle": "Partie IV"
+      },
+      {
+        "type": "texte",
+        "title": "Assurance et assistance",
+        "text": "En France, la **Sécurité sociale** est créée par les ordonnances de **1945**. Elle comprend aujourd'hui cinq branches : **maladie**, **accidents du travail et maladies professionnelles**, **vieillesse**, **famille** et, depuis 2021, **autonomie**. L'assurance chômage est gérée à part par les partenaires sociaux et l'État.\n\nLa protection sociale combine deux logiques :\n\n**la logique d'assurance** (héritée du modèle créé par Bismarck en Allemagne dans les années 1880) : les travailleurs versent des **cotisations sociales** et ouvrent ainsi des droits à des prestations, souvent liées à leurs revenus passés (pension de retraite, allocation chômage, indemnités journalières) ;\n\n**la logique d'assistance** : la collectivité verse des **prestations sous condition de ressources**, sans cotisation préalable, financées par l'**impôt**, aux personnes qui n'ont pas ou plus de droits suffisants (revenu de solidarité active, minimum vieillesse, allocation aux adultes handicapés).\n\nCertaines prestations relèvent d'une logique **universelle**, inspirée du rapport Beveridge (Royaume-Uni, 1942) : elles sont versées à tous les résidents, comme la prise en charge des soins par l'assurance maladie.\n\nDans tous les cas, la protection sociale repose sur la **solidarité collective** : des bien-portants vers les malades, des actifs vers les retraités, des ménages sans enfants vers les familles, des plus aisés vers les plus modestes."
+      },
+      {
+        "type": "exemple",
+        "title": "Lire des données : le poids de la protection sociale en 2024 (Drees, édition 2025)",
+        "statement": "En 2024, les prestations de protection sociale atteignent 932,5 milliards d'euros, soit 31,9 % du PIB en France, contre 27,3 % en moyenne dans l'Union européenne. Le risque vieillesse-survie en représente 46 % ; avec la santé, environ 80 %. Interpréter ces données et calculer le montant consacré à la vieillesse-survie.",
+        "solution": "**Lecture** : en 2024, en France, les prestations sociales représentent près du tiers de la richesse produite (31,9 % du PIB), plus que la moyenne européenne (27,3 %) : la France est l'un des pays qui consacrent le plus à la protection sociale.\n\n**Calcul** : 932,5 × 46 / 100 ≈ **429 milliards d'euros** pour la vieillesse-survie (retraites et pensions de réversion surtout).\n\n**Interprétation** : la vieillesse et la santé concentrent l'essentiel des dépenses ; le vieillissement de la population pèse donc fortement sur l'évolution de la protection sociale."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **mutualisation** (mettre en commun beaucoup de risques) et **mutuelle** (un type d'organisme).",
+          "Confondre **logique d'assurance** (cotisations, droits liés au travail) et **logique d'assistance** (condition de ressources, financement par l'impôt).",
+          "Croire que tout le monde est également exposé au risque : l'exposition dépend de la profession, des revenus, du lieu de vie.",
+          "Présenter l'aléa moral comme une fraude : c'est un changement de comportement souvent involontaire, lié au fait d'être couvert.",
+          "Oublier la **famille**, première institution de gestion des risques, explicitement au programme."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Les trois principes : **P-M-D** (Prévention, Mutualisation, Diversification), chacun avec un exemple.",
+          "Les quatre risques du programme : **maladie, accident, perte d'emploi, vieillesse**.",
+          "Assurance = « j'ai cotisé, j'ai droit » ; assistance = « j'en ai besoin, j'ai droit »."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "La gestion des risques",
+        "branches": [
+          { "title": "Risques", "items": ["Maladie, accident", "Perte d'emploi", "Vieillesse"] },
+          { "title": "Inégalités", "items": ["Exposition variable", "Aversion au risque", "Conduites à risque"] },
+          { "title": "Effets du partage", "items": ["Bien-être", "Innovation", "Aléa moral"] },
+          { "title": "Principes", "items": ["Prévention", "Mutualisation", "Diversification"] },
+          { "title": "Protection sociale", "items": ["Assurance et assistance", "Solidarité collective", "31,9 % du PIB en 2024"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Montrez que l'exposition au risque diffère selon les groupes sociaux.",
+            "answer": "Les ouvriers et les salariés du bâtiment subissent plus souvent des accidents du travail et des maladies professionnelles que les cadres de bureau. Les salariés en contrat court sont plus exposés au chômage que les fonctionnaires, protégés par leur statut. Les cadres vivent en moyenne plus longtemps que les ouvriers, ce qui signifie aussi qu'ils sont moins exposés aux maladies graves avant la retraite. L'exposition au risque dépend donc de la profession, du statut d'emploi et des conditions de vie."
+          },
+          {
+            "question": "Expliquez le principe de mutualisation à l'aide d'un exemple chiffré.",
+            "answer": "Si 2 000 automobilistes ont chacun 5 % de risque par an de subir un accident coûtant 4 000 €, on compte en moyenne 2 000 × 5 / 100 = 100 accidents, soit 100 × 4 000 = 400 000 € de dommages. Réparti entre tous, cela fait 400 000 / 2 000 = 200 € par assuré (hors frais de l'assureur). Chacun paie une petite somme certaine pour être protégé contre une perte importante et incertaine : les cotisations de tous financent les dommages de quelques-uns."
+          },
+          {
+            "question": "Pourquoi le partage des risques peut-il favoriser l'innovation, mais aussi provoquer de l'aléa moral ?",
+            "answer": "Quand les conséquences d'un échec sont partagées (assurance, allocations chômage, responsabilité limitée de l'entrepreneur), les individus osent davantage prendre des risques : créer une entreprise, lancer un produit nouveau, changer de métier. Cela favorise l'innovation. Mais une personne protégée peut aussi devenir moins prudente, puisqu'elle ne supporte plus seule les conséquences de ses actes : c'est l'aléa moral, qui augmente le coût de la couverture pour tous. D'où les franchises, le bonus-malus et les contrôles."
+          },
+          {
+            "question": "Distinguez logique d'assurance et logique d'assistance en donnant un exemple de chacune.",
+            "answer": "La logique d'assurance repose sur des cotisations sociales prélevées sur les revenus du travail : elles ouvrent des droits à des prestations, souvent proportionnelles aux revenus passés. Exemple : la pension de retraite d'un salarié dépend de ses années de cotisation et de ses salaires. La logique d'assistance verse une aide aux personnes dont les ressources sont insuffisantes, sans cotisation préalable, financée par l'impôt. Exemple : le revenu de solidarité active (RSA). Les deux reposent sur la solidarité collective."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Les cotisations de tous les assurés financent l'indemnisation des quelques-uns qui subissent un dommage : c'est le principe de :",
+      "choix": ["prévention", "diversification", "mutualisation", "assistance"],
+      "reponse": 2,
+      "explication": "La mutualisation repose sur un grand nombre d'assurés, ce qui rend les sinistres prévisibles."
+    },
+    {
+      "question": "Placer son épargne dans plusieurs entreprises différentes relève de :",
+      "choix": ["la diversification", "la prévention", "l'aléa moral", "la logique d'assistance"],
+      "reponse": 0,
+      "explication": "Une seule faillite ne fait alors pas tout perdre."
+    },
+    {
+      "question": "Le revenu de solidarité active (RSA) relève de :",
+      "choix": ["la logique d'assurance", "l'assurance privée", "la prévention", "la logique d'assistance"],
+      "reponse": 3,
+      "explication": "Il est versé sous condition de ressources, sans cotisation préalable, et financé par l'impôt."
+    },
+    {
+      "question": "Un assuré qui devient moins prudent parce qu'il est couvert illustre :",
+      "choix": ["la mutualisation", "l'aléa moral", "l'aversion au risque", "la solidarité familiale"],
+      "reponse": 1,
+      "explication": "On le limite par la franchise, le bonus-malus ou des contrôles."
+    },
+    {
+      "question": "Selon la Drees, quelle part du PIB les prestations de protection sociale représentent-elles en France en 2024 ?",
+      "choix": ["5,1 %", "12,7 %", "31,9 %", "57,2 %"],
+      "reponse": 2,
+      "explication": "932,5 milliards d'euros, soit 31,9 % du PIB, contre 27,3 % en moyenne dans l'Union européenne."
+    },
+    {
+      "question": "Quelle est la différence entre une mutuelle et une société d'assurance ?",
+      "choix": ["La mutuelle est à but non lucratif et appartient à ses adhérents", "La mutuelle est une administration publique", "La société d'assurance ne couvre que la santé", "Il n'y en a aucune"],
+      "reponse": 0,
+      "explication": "Les sociétés d'assurance cherchent le profit et fixent souvent la prime selon le risque individuel."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Drees : La protection sociale en France et en Europe en 2024, édition 2025 (18 décembre 2025)", "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/251217-protection-sociale-france-europe-2024" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

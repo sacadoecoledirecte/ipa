@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/elements-chimiques-et-nucleosynthese",
+  "titre": "Les éléments chimiques : abondance et origine",
+  "theme": "Thème 1 : Une longue histoire de la matière",
+  "resume": "D'où viennent les éléments chimiques : leur abondance dans l'Univers, la Terre et les êtres vivants, la nucléosynthèse dans les étoiles, la fusion et la fission, l'écriture d'une réaction nucléaire.",
+  "dureeMin": 40,
+  "motsCles": ["éléments chimiques", "nucléosynthèse", "abondance des éléments", "fusion", "fission", "réaction nucléaire", "noyau atomique", "isotope", "étoiles", "Big Bang"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les noyaux de la **centaine d'éléments chimiques** stables ont été fabriqués par des **réactions nucléaires** au cœur des étoiles, à partir de l'**hydrogène** initial.",
+          "La matière connue de l'**Univers** est surtout de l'**hydrogène** et de l'**hélium**. La **Terre** est surtout faite de fer, d'oxygène, de silicium et de magnésium (le programme cite aussi l'hydrogène, très présent dans l'eau). Les **êtres vivants** sont surtout faits de **carbone, hydrogène, oxygène et azote**.",
+          "**Fusion** : deux noyaux légers s'unissent en un noyau plus lourd. **Fission** : un noyau lourd se casse en deux noyaux plus légers.",
+          "Dans toute réaction nucléaire, le **nombre de masse A** total et le **numéro atomique Z** total se conservent."
+        ]
+      },
+      { "type": "partie", "title": "Le noyau et l'élément chimique", "subtitle": "Rappels de seconde" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Noyau atomique", "definition": "Partie centrale de l'atome, formée de **nucléons** : Z protons et (A − Z) neutrons. On le note avec le symbole X de l'élément, A en haut à gauche et Z en bas à gauche, par exemple ¹²₆C pour le carbone 12." },
+          { "term": "Numéro atomique Z", "definition": "Nombre de protons du noyau. C'est lui qui définit l'élément : tous les noyaux de carbone ont Z = 6." },
+          { "term": "Nombre de masse A", "definition": "Nombre total de nucléons (protons + neutrons) du noyau." },
+          { "term": "Élément chimique", "definition": "Ensemble des atomes et des ions qui ont le même numéro atomique Z." },
+          { "term": "Isotopes", "definition": "Noyaux de même Z mais de A différents (ils n'ont pas le même nombre de neutrons). Exemple : ¹²₆C, ¹³₆C et ¹⁴₆C sont trois isotopes du carbone." },
+          { "term": "Réaction nucléaire", "definition": "Transformation qui modifie les **noyaux** : un élément peut devenir un autre élément. Une réaction chimique, elle, ne touche pas aux noyaux." },
+          { "term": "Nucléosynthèse", "definition": "Fabrication des noyaux atomiques par des réactions nucléaires (juste après le Big Bang, puis dans les étoiles)." }
+        ]
+      },
+      { "type": "partie", "title": "Quels éléments, et où ?", "subtitle": "Univers, Terre, êtres vivants" },
+      {
+        "type": "tableau",
+        "title": "Abondance des principaux éléments (en masse, valeurs arrondies)",
+        "columns": ["Milieu", "Éléments les plus abondants", "Remarque"],
+        "rows": [
+          ["Univers (matière connue)", "Hydrogène ≈ 74 %, hélium ≈ 24 %", "Tous les autres éléments ensemble : environ 2 %"],
+          ["Terre entière", "Fer ≈ 32 %, oxygène ≈ 30 %, silicium ≈ 15 %, magnésium ≈ 14 %", "Le fer est surtout dans le noyau terrestre"],
+          ["Croûte terrestre", "Oxygène ≈ 46 %, silicium ≈ 28 %, aluminium ≈ 8 %, fer ≈ 5 %", "Les roches sont surtout des silicates"],
+          ["Corps humain", "Oxygène ≈ 65 %, carbone ≈ 18 %, hydrogène ≈ 10 %, azote ≈ 3 %", "En nombre d'atomes, l'hydrogène est en tête (≈ 62 %)"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Lire et comparer des représentations de l'abondance des éléments",
+        "steps": [
+          "Je repère ce qui est représenté : proportions **en masse** ou **en nombre d'atomes**, et pour quel milieu (Univers, Terre, croûte, être vivant).",
+          "Je repère le type de graphique : diagramme circulaire (parts d'un tout), diagramme en barres (comparer), axe en échelle logarithmique (valeurs très différentes les unes des autres).",
+          "Je classe les éléments du plus abondant au moins abondant, puis je compare les milieux entre eux.",
+          "Je conclus en une phrase et je propose une explication."
+        ],
+        "example": "Un diagramme en barres donne, en masse : Univers : H 74 %, He 24 % ; corps humain : O 65 %, C 18 %, H 10 %. Conclusion : l'hydrogène, majoritaire dans l'Univers, n'est que le 3e élément en masse du corps humain ; le carbone, qui représente moins de 1 % de la masse de l'Univers, est le 2e élément du vivant. Les êtres vivants concentrent donc certains éléments (C, N) bien plus que leur abondance dans l'Univers."
+      },
+      { "type": "partie", "title": "La fabrication des éléments", "subtitle": "La nucléosynthèse" },
+      {
+        "type": "etapes",
+        "title": "De l'hydrogène aux éléments lourds",
+        "steps": [
+          "Dans les premières minutes après le **Big Bang** (il y a environ 13,8 milliards d'années) se forment les noyaux les plus légers : **hydrogène**, **hélium** et un peu de lithium.",
+          "Des nuages de gaz s'effondrent et forment les premières étoiles ; en leur cœur, la température dépasse 10 millions de kelvins.",
+          "Au cœur des étoiles, la **fusion de l'hydrogène** produit de l'**hélium** : c'est ce qui se passe aujourd'hui dans le Soleil.",
+          "Dans les étoiles plus évoluées, l'hélium fusionne à son tour en **carbone** et en **oxygène** ; dans les étoiles massives, la fusion continue jusqu'au **fer**.",
+          "Les éléments plus lourds que le fer se forment surtout lors d'événements violents (explosion d'une étoile massive en supernova, fusion d'étoiles à neutrons) et, pour une partie, dans des étoiles en fin de vie.",
+          "En fin de vie, les étoiles dispersent ces éléments dans l'espace : ils forment de nouvelles étoiles, des planètes… et les êtres vivants. Nous sommes faits de « poussières d'étoiles »."
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Conservation lors d'une réaction nucléaire (lois de Soddy)",
+        "text": "Au cours d'une réaction nucléaire, la somme des **nombres de masse A** se conserve et la somme des **numéros atomiques Z** (donc la charge électrique) se conserve.",
+        "example": "Fusion du deutérium et du tritium (celle du projet ITER) : ²₁H + ³₁H → ⁴₂He + ¹₀n. Vérification : pour A, 2 + 3 = 4 + 1 = 5 ; pour Z, 1 + 1 = 2 + 0 = 2."
+      },
+      {
+        "type": "tableau",
+        "title": "Fusion ou fission ?",
+        "columns": ["Critère", "Fusion", "Fission"],
+        "rows": [
+          ["Principe", "Deux noyaux légers s'unissent en un noyau plus lourd", "Un noyau lourd, frappé par un neutron, se casse en deux noyaux plus légers"],
+          ["Noyaux concernés", "Légers : hydrogène, hélium…", "Lourds : uranium 235, plutonium 239"],
+          ["Où ?", "Cœur des étoiles ; expériences comme ITER", "Réacteurs des centrales nucléaires"],
+          ["Exemple", "Bilan dans le Soleil : 4 ¹₁H → ⁴₂He + 2 ⁰₁e (⁰₁e : positon)", "²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Reconnaître une fusion ou une fission et compléter une équation",
+        "steps": [
+          "Je regarde les noyaux à gauche de la flèche (sans compter un neutron ¹₀n isolé).",
+          "Deux noyaux légers à gauche et un noyau plus lourd à droite : c'est une **fusion**.",
+          "Un gros noyau à gauche (souvent percuté par un neutron) et deux noyaux moyens à droite : c'est une **fission**.",
+          "Pour trouver une particule manquante, j'écris la conservation de A puis celle de Z ; Z me donne l'élément (tableau périodique)."
+        ],
+        "example": "Réaction : ¹²₆C + ⁴₂He → X. Conservation : A = 12 + 4 = 16 et Z = 6 + 2 = 8. L'élément de numéro atomique 8 est l'oxygène, donc X = ¹⁶₈O. Deux noyaux légers donnent un noyau plus lourd : c'est une fusion (elle a lieu dans les étoiles)."
+      },
+      { "type": "partie", "title": "Histoire des sciences", "subtitle": "De Fraunhofer à Bethe : les éléments dans les étoiles" },
+      {
+        "type": "chronologie",
+        "title": "Comment on a découvert de quoi sont faites les étoiles",
+        "items": [
+          { "date": "1814", "event": "Joseph von **Fraunhofer** observe des centaines de raies sombres dans le spectre de la lumière du Soleil." },
+          { "date": "1859-1860", "event": "Gustav **Kirchhoff** et Robert **Bunsen** montrent que chaque élément chimique a ses propres raies : le spectre d'une étoile révèle les éléments qu'elle contient. C'est la naissance de la spectroscopie." },
+          { "date": "1868", "event": "Une raie inconnue dans le spectre du Soleil (Jules Janssen, Norman Lockyer) conduit à un nouvel élément, l'**hélium** (du grec hélios, le Soleil). Il ne sera trouvé sur Terre qu'en 1895." },
+          { "date": "1925", "event": "Cecilia **Payne** montre dans sa thèse que les étoiles sont faites surtout d'**hydrogène** et d'**hélium**, contrairement à ce que l'on pensait." },
+          { "date": "1938-1939", "event": "Hans **Bethe** explique comment la fusion de l'hydrogène en hélium fournit l'énergie des étoiles (prix Nobel de physique 1967)." },
+          { "date": "1957", "event": "Margaret et Geoffrey Burbidge, William Fowler et Fred Hoyle décrivent comment les étoiles fabriquent les différents éléments : la nucléosynthèse stellaire." }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Sciences et société",
+        "text": "Le projet international **ITER**, en construction à Cadarache (Bouches-du-Rhône), cherche à maîtriser sur Terre la fusion du deutérium et du tritium pour produire un jour de l'électricité. Autre enjeu : les **terres rares** (néodyme, dysprosium…), présentes dans les aimants des éoliennes, les moteurs électriques et l'électronique ; leur extraction est polluante et très concentrée géographiquement."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas **réaction chimique** (les atomes se réarrangent, les éléments se conservent) et **réaction nucléaire** (les noyaux changent : un élément peut en devenir un autre).",
+          "Une abondance « en masse » et une abondance « en nombre d'atomes » ne donnent pas le même classement : l'hydrogène est très léger, il pèse peu même quand ses atomes sont très nombreux.",
+          "La « fusion » nucléaire n'a rien à voir avec la fusion d'un solide (changement d'état) : ici, ce sont des **noyaux** qui s'unissent.",
+          "N'oublie pas les particules dans les bilans : le neutron ¹₀n a A = 1 et Z = 0 ; le positon ⁰₁e a A = 0 et Z = 1."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Compléter l'équation ²₁H + ²₁H → ³₂He + ? et dire s'il s'agit d'une fusion ou d'une fission.", "answer": "Conservation de A : 2 + 2 = 3 + A, donc A = 1. Conservation de Z : 1 + 1 = 2 + Z, donc Z = 0. La particule est un neutron ¹₀n. Deux noyaux légers forment un noyau plus lourd : c'est une fusion." },
+          { "question": "Dans un réacteur : ²³⁵₉₂U + ¹₀n → ¹³⁹₅₄Xe + ⁹⁴₃₈Sr + x ¹₀n. Trouver x et nommer la réaction.", "answer": "Conservation de A : 235 + 1 = 139 + 94 + x, soit 236 = 233 + x, donc x = 3. Vérification de Z : 92 + 0 = 54 + 38 + 0 = 92. Un noyau lourd se casse en deux noyaux plus légers : c'est une fission." },
+          { "question": "La croûte terrestre contient environ 46 % d'oxygène en masse. Quelle masse d'oxygène contient une tonne de roche de la croûte ?", "answer": "46 % de 1 000 kg : 0,46 × 1 000 = 460 kg d'oxygène. Cet oxygène n'est pas du gaz : il est lié au silicium et à d'autres éléments dans les minéraux (silicates, oxydes)." },
+          { "question": "Expliquer pourquoi on peut dire que le carbone de notre corps a été fabriqué dans une étoile.", "answer": "Après le Big Bang, il ne s'est formé que des noyaux très légers (hydrogène, hélium, un peu de lithium). Le carbone (Z = 6) a été produit plus tard par la fusion de l'hélium au cœur d'étoiles évoluées. Ces étoiles, en fin de vie, ont dispersé ce carbone dans l'espace, où il a servi à former le Système solaire, la Terre puis les êtres vivants." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quels sont les deux éléments les plus abondants de l'Univers ?", "choix": ["Oxygène et carbone", "Hydrogène et hélium", "Fer et silicium", "Azote et oxygène"], "reponse": 1, "explication": "La matière connue de l'Univers est formée d'environ 74 % d'hydrogène et 24 % d'hélium (en masse)." },
+    { "question": "Quels éléments forment l'essentiel de la matière des êtres vivants ?", "choix": ["Fer, silicium, magnésium, oxygène", "Hydrogène et hélium", "Carbone, hydrogène, oxygène, azote", "Sodium, chlore, calcium, potassium"], "reponse": 2, "explication": "Le vivant est surtout fait de C, H, O et N : ce sont les éléments des molécules organiques et de l'eau." },
+    { "question": "Qu'est-ce qui se conserve au cours d'une réaction nucléaire ?", "choix": ["Le nombre de masse total et le numéro atomique total", "Uniquement les éléments chimiques", "Uniquement le nombre de neutrons", "Rien, tout change"], "reponse": 0, "explication": "Lois de Soddy : la somme des A et la somme des Z se conservent. Les éléments, eux, peuvent changer." },
+    { "question": "La réaction ¹²₆C + ⁴₂He → ¹⁶₈O est :", "choix": ["une fission", "une réaction chimique", "une désintégration radioactive", "une fusion"], "reponse": 3, "explication": "Deux noyaux légers s'unissent pour former un noyau plus lourd : c'est une fusion, qui a lieu dans les étoiles." },
+    { "question": "Où se forment les noyaux des éléments plus lourds que le fer ?", "choix": ["Uniquement au moment du Big Bang", "Surtout lors d'explosions d'étoiles massives ou de fusions d'étoiles à neutrons", "Dans le noyau de la Terre", "Dans les centrales nucléaires"], "reponse": 1, "explication": "La fusion dans le cœur des étoiles s'arrête au fer ; les éléments plus lourds naissent surtout lors d'événements violents (supernovae, fusions d'étoiles à neutrons)." },
+    { "question": "Qui a montré en 1925 que les étoiles sont surtout faites d'hydrogène et d'hélium ?", "choix": ["Cecilia Payne", "Marie Curie", "Joseph von Fraunhofer", "Albert Einstein"], "reponse": 0, "explication": "Dans sa thèse de 1925, Cecilia Payne a analysé les spectres des étoiles et montré l'importance de l'hydrogène et de l'hélium." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Nucléosynthèse (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Nucl%C3%A9osynth%C3%A8se" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

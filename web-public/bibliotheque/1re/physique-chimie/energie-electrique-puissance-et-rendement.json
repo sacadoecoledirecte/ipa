@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "id": "physique-chimie/energie-electrique-puissance-et-rendement",
+  "titre": "Aspects énergétiques des phénomènes électriques",
+  "theme": "L'énergie : conversions et transferts",
+  "resume": "Intensité et débit de charges, modèle d'une source réelle de tension, puissance et énergie électriques, effet Joule, bilan de puissance d'un circuit et rendement d'un convertisseur.",
+  "dureeMin": 45,
+  "motsCles": ["intensité", "débit de charges", "source réelle de tension", "résistance interne", "puissance électrique", "énergie électrique", "effet Joule", "bilan de puissance", "rendement", "convertisseur"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un courant électrique est un **déplacement d'ensemble de porteurs de charge** (électrons dans les métaux, ions dans les solutions). L'intensité est un **débit de charges** : **I = Q / Δt**.",
+          "Une **source réelle de tension** se modélise par une source idéale de tension E en série avec une résistance interne r : **U = E − r × I**. Sa tension diminue quand elle débite plus de courant.",
+          "Puissance électrique reçue ou fournie par un dipôle : **P = U × I** ; énergie transférée pendant Δt : **E = P × Δt**.",
+          "**Effet Joule** : un conducteur de résistance R parcouru par un courant I convertit de l'énergie électrique en énergie thermique avec la puissance **P_J = R × I²**.",
+          "Un convertisseur reçoit une puissance, en restitue une partie sous la forme voulue (puissance utile) et « perd » le reste. **Rendement : η = P_utile / P_reçue**, toujours inférieur à 1."
+        ]
+      },
+      { "type": "partie", "title": "Courant et source réelle de tension", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Charge, intensité et source réelle",
+        "items": [
+          { "formula": "I = Q / Δt", "legend": "I : intensité (A) ; Q : charge qui traverse une section du conducteur (C) ; Δt : durée (s). 1 A = 1 C·s⁻¹." },
+          { "formula": "Q = N × e", "legend": "N : nombre de porteurs de charge élémentaire ; e = 1,6 × 10⁻¹⁹ C." },
+          { "formula": "U = E − r × I", "legend": "Tension aux bornes d'une source réelle : E, tension à vide (V) ; r, résistance interne (Ω) ; I, intensité débitée (A)." },
+          { "formula": "U = R × I", "legend": "Loi d'Ohm pour un dipôle ohmique de résistance R (Ω)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Modéliser une source réelle à partir de sa caractéristique",
+        "steps": [
+          "Je mesure la tension U aux bornes de la source pour plusieurs intensités I (en changeant la résistance branchée à ses bornes).",
+          "Je trace U en fonction de I : j'obtiens une droite décroissante.",
+          "L'ordonnée à l'origine (I = 0) donne la tension à vide E.",
+          "Le coefficient directeur vaut −r : j'en déduis la résistance interne.",
+          "J'écris le modèle U = E − r × I."
+        ],
+        "example": "Mesures sur une pile : I = 0 A → U = 4,50 V ; I = 0,10 A → 4,35 V ; I = 0,20 A → 4,20 V ; I = 0,40 A → 3,90 V. La droite a pour ordonnée à l'origine E = 4,50 V et pour coefficient directeur (3,90 − 4,50) / (0,40 − 0) = −1,5 V·A⁻¹. Donc r = 1,5 Ω et U = 4,50 − 1,5 × I."
+      },
+      {
+        "type": "liste",
+        "title": "Conséquences pratiques de la résistance interne",
+        "items": [
+          "La tension disponible **baisse** quand l'appareil demande plus de courant (les phares d'une voiture faiblissent au démarrage du moteur).",
+          "Une partie de l'énergie est dissipée par effet Joule **dans la source elle-même**, qui s'échauffe.",
+          "Si on relie directement les bornes (court-circuit, U = 0), l'intensité vaut I = E / r : elle peut être très grande pour une batterie de faible r, d'où un risque d'échauffement, voire d'incendie.",
+          "Une source se rapproche d'une source **idéale** quand r est très petite devant la résistance du circuit qu'elle alimente."
+        ]
+      },
+      { "type": "partie", "title": "Puissance, énergie et rendement", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Puissance et énergie",
+        "items": [
+          { "formula": "P = U × I", "legend": "Puissance électrique (W) reçue par un récepteur ou fournie par un générateur ; U en V, I en A." },
+          { "formula": "E = P × Δt", "legend": "Énergie (J) avec P en W et Δt en s ; ou en kWh avec P en kW et Δt en h. 1 kWh = 3,6 × 10⁶ J." },
+          { "formula": "P_J = R × I²", "legend": "Puissance dissipée par effet Joule dans un dipôle ohmique (W)." },
+          { "formula": "η = P_utile / P_reçue = E_utile / E_reçue", "legend": "Rendement d'un convertisseur (sans unité, souvent en %). Pertes : P_reçue − P_utile." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Ordres de grandeur de puissances",
+        "columns": ["Dispositif", "Puissance (ordre de grandeur)"],
+        "rows": [
+          ["Lampe à DEL domestique", "5 à 10 W"],
+          ["Chargeur de smartphone", "5 à 30 W environ"],
+          ["Ordinateur portable", "quelques dizaines de watts"],
+          ["Bouilloire, four, radiateur", "1 à 3 kW"],
+          ["Moteur de voiture électrique", "environ 100 kW"],
+          ["Réacteur de centrale nucléaire (puissance électrique)", "environ 1 000 MW (1 GW)"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Bilan de puissance dans un circuit",
+        "statement": "La pile précédente (E = 4,5 V, r = 1,5 Ω) alimente un conducteur ohmique R = 7,5 Ω. Calculer l'intensité, la tension aux bornes de la pile, les puissances mises en jeu et le rendement de la pile.",
+        "solution": "La tension aux bornes de la pile est aussi celle aux bornes de R : E − r × I = R × I, donc I = E / (R + r) = 4,5 / 9,0 = 0,50 A. U = R × I = 7,5 × 0,50 = 3,75 V (on vérifie : 4,5 − 1,5 × 0,50 = 3,75 V).\nPuissance convertie par la pile (d'origine chimique) : E × I = 4,5 × 0,50 = 2,25 W.\nPuissance perdue par effet Joule dans la pile : r × I² = 1,5 × 0,50² = 0,375 W.\nPuissance fournie au circuit : U × I = 3,75 × 0,50 = 1,875 W, entièrement dissipée par effet Joule dans R (7,5 × 0,50² = 1,875 W).\nBilan : 2,25 = 0,375 + 1,875. Rendement de la pile : η = 1,875 / 2,25 ≈ 0,83 = 83 %."
+      },
+      {
+        "type": "methode",
+        "title": "Évaluer le rendement d'un dispositif",
+        "steps": [
+          "J'identifie la forme d'énergie reçue (électrique, chimique…) et la forme utile (mécanique, lumineuse, thermique…).",
+          "Je calcule la puissance reçue (souvent P = U × I) et la puissance utile (donnée ou mesurée).",
+          "Je calcule η = P_utile / P_reçue et je vérifie que η < 1.",
+          "J'identifie les pertes (effet Joule, frottements, rayonnement) : P_pertes = P_reçue − P_utile."
+        ],
+        "example": "Un petit moteur alimenté sous 12 V est traversé par 2,0 A et soulève une charge avec une puissance mécanique de 18 W. P_reçue = 12 × 2,0 = 24 W ; η = 18 / 24 = 0,75 = 75 %. Les 6,0 W restants sont perdus par effet Joule dans les bobinages et par frottements."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas **puissance** (W, une énergie par seconde) et **énergie** (J ou kWh) : une bouilloire de 2 000 W qui fonctionne 3 min consomme 3,6 × 10⁵ J, soit 0,10 kWh.",
+          "Dans P_J = R × I², l'intensité est **au carré** : si I double, les pertes sont multipliées par 4.",
+          "Le rendement d'un convertisseur réel est toujours **strictement inférieur à 1** : l'énergie n'est pas perdue, elle est convertie sous une forme non utile (souvent thermique).",
+          "La tension à vide E ne se mesure qu'**à courant nul** ; en fonctionnement, la tension aux bornes d'une source réelle est plus faible.",
+          "Électricité et énergie ne sont pas la même chose : le courant ne « s'use » pas, c'est l'énergie qui est transférée."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un courant de 0,50 A circule pendant 10 min dans un fil. Quelle charge a traversé une section du fil ? Combien d'électrons cela représente-t-il ?", "answer": "Q = I × Δt = 0,50 × 600 = 3,0 × 10² C. N = Q / e = 300 / 1,6 × 10⁻¹⁹ ≈ 1,9 × 10²¹ électrons." },
+          { "question": "Une batterie de smartphone a une capacité de 4 000 mAh sous 3,85 V. Calculer la charge qu'elle peut débiter (en C) et l'énergie stockée (en J et en Wh).", "answer": "4 000 mAh = 4,0 A × 3 600 s = 1,44 × 10⁴ C. Énergie : E = U × Q = 3,85 × 1,44 × 10⁴ ≈ 5,5 × 10⁴ J. En Wh : 3,85 V × 4,0 Ah ≈ 15 Wh (on vérifie : 5,5 × 10⁴ / 3 600 ≈ 15 Wh)." },
+          { "question": "Quelle est l'intensité de court-circuit de la pile E = 4,5 V, r = 1,5 Ω ? Pourquoi est-ce dangereux pour une batterie de voiture (E = 12 V, r ≈ 0,01 Ω) ?", "answer": "Pile : I_cc = E / r = 4,5 / 1,5 = 3,0 A. Batterie de voiture : I_cc = 12 / 0,01 ≈ 1,2 × 10³ A. Un courant aussi intense provoque un échauffement très important (P_J = r × I² ≈ 1,4 × 10⁴ W) : fils qui fondent, risque d'incendie ou d'explosion." },
+          { "question": "On remplace une lampe à incandescence de 60 W par une lampe à DEL de 8 W qui éclaire autant, allumée 5 h par jour. Calculer l'énergie économisée en un an (en kWh).", "answer": "Différence de puissance : 60 − 8 = 52 W = 0,052 kW. Durée annuelle : 5 × 365 = 1 825 h. Énergie économisée : 0,052 × 1 825 ≈ 95 kWh par an." },
+          { "question": "Pourquoi transporte-t-on l'électricité sous très haute tension dans les lignes ?", "answer": "Pour une même puissance transportée P = U × I, une tension plus grande permet une intensité plus faible. Or les pertes par effet Joule dans les câbles valent R × I² : diviser I par 10 divise les pertes par 100." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "L'intensité d'un courant électrique est :", "choix": ["une quantité d'énergie", "un débit de charges électriques", "une tension", "une résistance"], "reponse": 1, "explication": "I = Q / Δt : charge traversant une section par unité de temps." },
+    { "question": "Pour une source réelle de tension continue, quand l'intensité débitée augmente, la tension à ses bornes :", "choix": ["augmente", "reste égale à E", "diminue", "s'annule toujours"], "reponse": 2, "explication": "U = E − r × I : elle diminue à cause de la résistance interne." },
+    { "question": "Un appareil de 1 500 W fonctionne pendant 2,0 h. L'énergie consommée est :", "choix": ["3,0 kWh", "750 Wh", "3 000 J", "1,5 kWh"], "reponse": 0, "explication": "E = P × Δt = 1,5 kW × 2,0 h = 3,0 kWh." },
+    { "question": "Si l'intensité qui traverse un conducteur ohmique double, la puissance dissipée par effet Joule :", "choix": ["double", "ne change pas", "est divisée par 2", "est multipliée par 4"], "reponse": 3, "explication": "P_J = R × I² : (2I)² = 4I²." },
+    { "question": "Un moteur reçoit 200 W et fournit 150 W de puissance mécanique. Son rendement est :", "choix": ["75 %", "133 %", "50 W", "25 %"], "reponse": 0, "explication": "η = 150 / 200 = 0,75 ; les 50 W restants sont des pertes." },
+    { "question": "1 kWh correspond à :", "choix": ["1 000 J", "3 600 J", "3,6 × 10⁶ J", "3,6 × 10³ kJ·s"], "reponse": 2, "explication": "1 kWh = 1 000 W × 3 600 s = 3,6 × 10⁶ J." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Effet Joule (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Effet_Joule" },
+    { "titre": "Rendement énergétique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Rendement_%C3%A9nerg%C3%A9tique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

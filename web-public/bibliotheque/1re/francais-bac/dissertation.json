@@ -1,0 +1,221 @@
+{
+  "format": 1,
+  "id": "francais-bac/dissertation",
+  "titre": "La dissertation : méthode et exemple",
+  "theme": "L'écrit",
+  "resume": "Méthode de la dissertation littéraire (voie générale) : analyser le sujet, poser une problématique, choisir un plan, construire des paragraphes argumentés avec des exemples précis. Exemple sur Le Chevalier de la charrette de Chrétien de Troyes.",
+  "dureeMin": 50,
+  "motsCles": ["dissertation", "dissertation littéraire", "problématique", "plan dialectique", "plan thématique", "parcours associé", "œuvre intégrale", "Chrétien de Troyes", "Le Chevalier de la charrette", "Lancelot"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La dissertation est une **réflexion personnelle organisée** sur une question littéraire portant sur **une œuvre au programme et son parcours associé**.",
+          "Le jour de l'épreuve, tu choisis **un sujet parmi trois** ; chacun est en rapport avec une des œuvres du programme : prends celui de l'œuvre étudiée en classe.",
+          "Tes arguments s'appuient sur **l'œuvre** (passages précis, citations), sur les **textes étudiés dans l'objet d'étude** et sur tes lectures personnelles.",
+          "Un bon devoir : introduction avec problématique, **2 ou 3 parties** qui font avancer la réflexion, transitions, conclusion.",
+          "La dissertation n'existe qu'en **voie générale** ; elle est notée sur 20."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Ce que les correcteurs attendent",
+        "items": [
+          { "term": "Une lecture effective de l'œuvre", "definition": "Tu montres que tu as lu l'œuvre et que tu sais t'y repérer avec précision (épisodes, personnages, citations)." },
+          { "term": "Les enjeux du sujet et du parcours", "definition": "Tu explores ce que le sujet met en jeu et tu utilises ce que le parcours associé t'a appris." },
+          { "term": "Une réflexion organisée", "definition": "Tu relies, hiérarchises et classes tes idées ; ton raisonnement avance d'une partie à l'autre." },
+          { "term": "Une langue maîtrisée", "definition": "Orthographe, syntaxe, vocabulaire précis et cohérence de l'ensemble." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Analyser le sujet",
+        "subtitle": "L'étape la plus importante"
+      },
+      {
+        "type": "methode",
+        "title": "Comprendre et problématiser le sujet",
+        "steps": [
+          "Recopie le sujet et souligne **chaque mot important** : chacun compte.",
+          "Définis les termes clés, avec leurs sens possibles et leurs limites ; attention aux mots comme « seulement », « toujours », « vraiment ».",
+          "Repère la **forme du sujet** : question fermée (« … est-il … ? »), citation à discuter, question ouverte (« comment », « en quoi »).",
+          "Reformule le sujet avec tes mots pour vérifier que tu l'as compris.",
+          "Cherche ce qui **fait débat** : pourquoi la réponse n'est-elle pas évidente ? C'est de là que naît la **problématique**.",
+          "Liste tes exemples possibles : épisodes de l'œuvre, citations, textes du parcours, autres lectures."
+        ],
+        "example": "Sujet : « Dans Le Chevalier de la charrette, l'amour grandit-il le chevalier ou l'humilie-t-il ? » Mots clés : « l'amour » (celui de Lancelot pour la reine Guenièvre), « grandit » (rend meilleur, plus héroïque), « humilie » (abaisse, couvre de honte). Débat : l'amour pousse Lancelot à des exploits, mais il l'oblige aussi à accepter la honte. Problématique : l'humiliation acceptée par amour est-elle une faiblesse du héros ou la forme la plus haute de son héroïsme ?"
+      },
+      {
+        "type": "tableau",
+        "title": "Les trois types de plans",
+        "columns": ["Plan", "Quand l'utiliser", "Structure"],
+        "rows": [
+          ["Dialectique", "Sujet qui appelle un oui ou un non, ou citation à discuter", "I. Oui, on peut le dire… II. Mais… III. Une réponse plus juste, qui dépasse l'opposition"],
+          ["Analytique", "Sujet qui demande d'expliquer un phénomène (comment, pourquoi)", "I. Le constat : comment cela se manifeste II. Les causes ou les moyens III. Les effets, les enjeux"],
+          ["Thématique", "Sujet ouvert (« en quoi… ») qui invite à explorer plusieurs aspects", "I, II, III : trois aspects qui répondent chacun à la question, du plus évident au plus fin"]
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "L'œuvre de l'exemple",
+        "text": "Le Chevalier de la charrette, roman en vers de **Chrétien de Troyes** (vers 1180), est au programme 2026-2027 de la voie générale, avec le parcours « le roman et l'invention de l'amour ». Le chevalier Lancelot part délivrer la reine Guenièvre, enlevée par Méléagant. Pour la suivre, il accepte de monter dans une **charrette** qui, à l'époque, servait à exhiber les condamnés : y monter, c'est être déshonoré."
+      },
+      {
+        "type": "plan",
+        "title": "Plan dialectique pour le sujet",
+        "parts": [
+          {
+            "title": "I. L'amour humilie le chevalier",
+            "points": [
+              "A. Pour suivre la reine, Lancelot monte dans la charrette, signe d'infamie : partout, on le montre du doigt comme le chevalier de la charrette.",
+              "B. Il obéit aveuglément à Guenièvre : au tournoi, quand elle lui fait dire de combattre le plus mal possible, il se conduit comme un lâche sous les moqueries.",
+              "C. L'amour le rend vulnérable : il est saisi d'extase devant un peigne où restent des cheveux de la reine, et veut mourir quand il la croit morte."
+            ]
+          },
+          {
+            "title": "II. Mais l'amour le grandit",
+            "points": [
+              "A. Il le pousse aux plus grands exploits : la traversée du pont de l'Épée, les combats contre Méléagant.",
+              "B. Il fait de lui le meilleur des chevaliers : dès que la reine lui demande de faire de son mieux, il triomphe au tournoi.",
+              "C. L'amour est une force qui l'élève au-dessus de la peur, de la douleur et de l'opinion des autres."
+            ]
+          },
+          {
+            "title": "III. Le roman invente un héroïsme fondé sur l'amour",
+            "points": [
+              "A. L'humiliation acceptée devient la preuve suprême de l'amour : la reine reproche même à Lancelot d'avoir hésité deux pas avant de monter dans la charrette.",
+              "B. L'amour courtois (la fin'amor) renverse les valeurs : le chevalier se soumet à sa dame comme un vassal à son seigneur.",
+              "C. Cet amour est aussi un amour interdit, puisque Guenièvre est l'épouse du roi Arthur : sa force romanesque vient de cette tension."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Rédiger",
+        "subtitle": "Introduction, développement, conclusion"
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger l'introduction",
+        "steps": [
+          "**Amorce** liée au sujet : un fait littéraire, une remarque sur l'œuvre ou le genre.",
+          "**Présentation du sujet** : recopie-le ou cite-le exactement s'il est court.",
+          "**Analyse des termes** et formulation du problème.",
+          "**Problématique**, sous forme de question.",
+          "**Annonce du plan**."
+        ],
+        "example": "Au XIIe siècle, les romans de chevalerie célèbrent la prouesse guerrière. Avec Le Chevalier de la charrette, Chrétien de Troyes fait pourtant de l'amour le moteur de son héros : pour sauver la reine Guenièvre, Lancelot accepte de monter dans une charrette infamante. On peut donc se demander si, dans ce roman, l'amour grandit le chevalier ou s'il l'humilie. Si grandir, c'est devenir plus héroïque, humilier, c'est rabaisser et couvrir de honte. L'humiliation acceptée par amour est-elle une faiblesse du héros ou la forme la plus haute de son héroïsme ? Nous verrons d'abord que l'amour soumet Lancelot à la honte, puis qu'il le pousse aux plus grands exploits, avant de montrer que le roman invente un héroïsme nouveau, où l'humiliation devient une preuve d'amour."
+      },
+      {
+        "type": "methode",
+        "title": "Construire un paragraphe argumentatif",
+        "steps": [
+          "Énonce l'**argument** en une phrase.",
+          "Explique-le.",
+          "Donne un **exemple précis** : épisode situé, citation courte ou description exacte, puis analyse-le.",
+          "Montre le **lien avec le sujet** : en quoi cet exemple répond à la question.",
+          "Prépare la transition vers l'idée suivante."
+        ],
+        "example": "L'amour impose d'abord au chevalier une humiliation publique. Au début du roman, Lancelot, qui a perdu son cheval, ne peut suivre la reine qu'en montant dans la charrette conduite par un nain. Or le narrateur explique que ces charrettes servaient alors à exhiber les criminels : y monter, c'est perdre son honneur. Lancelot hésite un instant, puis l'Amour l'emporte sur la Raison et il monte. Dès lors, partout où il passe, on se moque de lui. L'épisode montre que l'amour exige du chevalier qu'il sacrifie ce qui compte le plus dans le monde chevaleresque : sa réputation."
+      },
+      {
+        "type": "methode",
+        "title": "Transitions et conclusion",
+        "steps": [
+          "**Transition** : résume la partie qui s'achève et montre la limite qui oblige à aller plus loin.",
+          "**Conclusion** : réponds nettement à la problématique en rappelant le chemin parcouru.",
+          "**Ouverture** (facultative et précise) : une autre œuvre ou un texte du parcours où l'amour transforme le héros."
+        ],
+        "example": "Transition de I vers II : « L'amour soumet donc Lancelot à la honte et à l'obéissance. Pourtant, cette soumission n'empêche pas les exploits : elle semble au contraire les rendre possibles. »"
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Le **hors-sujet** : réciter tout ce que tu sais sur l'œuvre au lieu de répondre à la question posée.",
+          "**Raconter** l'histoire au lieu d'argumenter : un exemple sert toujours une idée.",
+          "Oublier le **parcours associé**, qui éclaire souvent le sujet.",
+          "Écrire une troisième partie qui répète la deuxième.",
+          "Donner des exemples vagues (« dans le livre, il se passe des choses ») : situe l'épisode et décris-le précisément.",
+          "Citer de mémoire de façon inexacte : mieux vaut décrire précisément un passage que citer faux."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pendant l'année, prépare pour ton œuvre une dizaine d'épisodes clés, avec une ou deux citations courtes pour chacun.",
+          "Classe ces épisodes par grands thèmes liés au parcours (pour la charrette : amour, honte, prouesse, merveilleux…).",
+          "Écris ta problématique et ton plan avant de rédiger, et garde-les sous les yeux pendant toute la rédaction."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quel type de plan choisir pour le sujet : « En quoi Le Chevalier de la charrette invente-t-il une nouvelle image du héros ? »",
+            "answer": "Un plan thématique : la question « en quoi » demande d'explorer plusieurs aspects, par exemple un héros guidé par l'amour plus que par la gloire, un héros qui accepte la honte, un héros soumis à sa dame comme un vassal."
+          },
+          {
+            "question": "Pourquoi la problématique n'est-elle pas une simple reprise du sujet ?",
+            "answer": "Le sujet pose une question ; la problématique montre pourquoi cette question fait débat dans l'œuvre et oriente toute la réflexion. Ici, elle fait apparaître la tension : l'humiliation est-elle une faiblesse ou une forme supérieure d'héroïsme ?"
+          },
+          {
+            "question": "Transforme l'affirmation « Lancelot est obéissant » en paragraphe argumentatif.",
+            "answer": "L'amour fait de Lancelot un chevalier entièrement soumis à sa dame. Lors du tournoi, Guenièvre, qui veut vérifier qu'il s'agit bien de lui, lui fait dire de combattre le plus mal possible : le meilleur des chevaliers se conduit alors comme un lâche et devient la risée de tous. Quand elle lui demande ensuite de faire de son mieux, il redevient invincible. Cette obéissance montre que, dans le roman, la valeur du chevalier dépend de la volonté de la dame : l'amour courtois place le chevalier au service de celle qu'il aime."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Dans quelle voie la dissertation est-elle proposée à l'écrit ?",
+      "choix": ["Voie générale seulement", "Voie technologique seulement", "Les deux voies", "Aucune"],
+      "reponse": 0,
+      "explication": "La dissertation est propre à la voie générale ; la voie technologique a la contraction suivie d'un essai."
+    },
+    {
+      "question": "Sur quoi porte un sujet de dissertation ?",
+      "choix": ["Sur un texte inconnu", "Sur une question de grammaire", "Sur une œuvre au programme et son parcours associé", "Sur l'actualité"],
+      "reponse": 2,
+      "explication": "Chaque sujet est en rapport avec une des œuvres du programme et son parcours associé."
+    },
+    {
+      "question": "Quel plan convient à une citation que l'on doit discuter ?",
+      "choix": ["Thématique", "Dialectique", "Chronologique", "Analytique"],
+      "reponse": 1,
+      "explication": "Une citation à discuter appelle un plan dialectique : on examine ce qui la confirme, ce qui la limite, puis on dépasse l'opposition."
+    },
+    {
+      "question": "Dans un paragraphe argumentatif, quel est le rôle de l'exemple ?",
+      "choix": ["Remplacer l'argument", "Raconter l'œuvre", "Prouver ou illustrer l'argument", "Remplir la copie"],
+      "reponse": 2,
+      "explication": "L'exemple, précis et analysé, prouve ou illustre l'argument."
+    },
+    {
+      "question": "Pourquoi Lancelot est-il humilié quand il monte dans la charrette ?",
+      "choix": ["Parce qu'elle servait à exhiber les condamnés", "Parce qu'elle appartient à Méléagant", "Parce qu'elle est tirée par un âne", "Parce qu'il y monte sans armes"],
+      "reponse": 0,
+      "explication": "Le narrateur explique que ces charrettes servaient à exhiber les criminels : y monter, c'est perdre son honneur."
+    },
+    {
+      "question": "Que contient une bonne introduction de dissertation ?",
+      "choix": ["Un résumé de l'œuvre", "La conclusion du devoir", "Une amorce, le sujet, la problématique et l'annonce du plan", "La liste des citations"],
+      "reponse": 2,
+      "explication": "L'introduction mène du sujet à la problématique, puis annonce le plan."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "Programme d'œuvres de français de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

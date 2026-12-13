@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "id": "maths/variables-aleatoires-reelles",
+  "titre": "Variables aléatoires réelles : loi, espérance, variance, écart type",
+  "theme": "Probabilités et statistiques",
+  "resume": "Variable aléatoire sur un univers fini, loi de probabilité, espérance, variance et écart type, linéarité de l'espérance, formule de König-Huygens, jeu équitable et programmes Python de calcul.",
+  "dureeMin": 45,
+  "motsCles": ["variable aléatoire", "loi de probabilité", "espérance", "variance", "écart type", "linéarité de l'espérance", "formule de König-Huygens", "jeu équitable", "gain moyen", "modéliser"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **variable aléatoire réelle** X associe un nombre réel à chaque issue d'une expérience aléatoire : c'est une **fonction définie sur l'univers** Ω, à valeurs réelles.",
+        "Sa **loi de probabilité** donne chaque valeur xᵢ prise par X et sa probabilité pᵢ = P(X = xᵢ) ; la somme des pᵢ vaut 1.",
+        "**Espérance** : E(X) = p₁x₁ + p₂x₂ + … + pₙxₙ, la valeur moyenne de X sur un grand nombre de répétitions.",
+        "**Variance** : V(X) = p₁(x₁ − E(X))² + … + pₙ(xₙ − E(X))² ; **écart type** : σ(X) = √V(X), qui mesure la dispersion des valeurs autour de E(X).",
+        "**König-Huygens** : V(X) = E(X²) − (E(X))². **Linéarité** : E(aX + b) = aE(X) + b et E(X + Y) = E(X) + E(Y).",
+        "Un jeu est **équitable** quand l'espérance du gain (net) vaut 0."
+      ] },
+      { "type": "partie", "title": "Variable aléatoire et loi", "subtitle": "Modéliser un résultat numérique" },
+      { "type": "definitions", "title": "Définitions et notations", "items": [
+        { "term": "Variable aléatoire réelle", "definition": "Fonction X définie sur l'univers fini Ω et à valeurs dans ℝ. Exemple : on lance deux pièces, Ω = {PP ; PF ; FP ; FF} et X = nombre de « face » : X(PF) = 1, X(FF) = 2." },
+        { "term": "{X = a}, {X ≤ a}", "definition": "{X = a} est l'évènement formé des issues pour lesquelles X prend la valeur a ; {X ≤ a}, celles pour lesquelles X prend une valeur inférieure ou égale à a. On note P(X = a) et P(X ≤ a) leurs probabilités." },
+        { "term": "Loi de probabilité", "definition": "Tableau des valeurs x₁, …, xₙ de X avec les probabilités p₁, …, pₙ. Pour X = nombre de « face » avec deux pièces équilibrées : P(X = 0) = 1/4, P(X = 1) = 1/2, P(X = 2) = 1/4." }
+      ] },
+      { "type": "formules", "title": "Les formules", "items": [
+        { "formula": "E(X) = p₁x₁ + p₂x₂ + … + pₙxₙ", "legend": "Espérance : moyenne des valeurs pondérée par leurs probabilités." },
+        { "formula": "V(X) = p₁(x₁ − E(X))² + … + pₙ(xₙ − E(X))²", "legend": "Variance : moyenne des carrés des écarts à l'espérance ; elle est toujours positive ou nulle." },
+        { "formula": "V(X) = E(X²) − (E(X))²", "legend": "Formule de König-Huygens, souvent plus rapide ; E(X²) = p₁x₁² + … + pₙxₙ²." },
+        { "formula": "σ(X) = √V(X)", "legend": "Écart type, dans la même unité que X." },
+        { "formula": "E(aX + b) = aE(X) + b ; E(X + Y) = E(X) + E(Y)", "legend": "Linéarité de l'espérance (a et b réels, X et Y définies sur le même univers)." },
+        { "formula": "V(aX + b) = a²V(X) ; σ(aX + b) = |a| σ(X)", "legend": "Ajouter une constante ne change pas la dispersion ; multiplier par a multiplie l'écart type par |a|." }
+      ] },
+      { "type": "methode", "title": "Déterminer une loi et calculer E(X), V(X), σ(X)", "steps": [
+        "Dire ce que représente X et lister toutes ses valeurs possibles.",
+        "Calculer la probabilité de chaque valeur (dénombrement, arbre…) et vérifier que la somme vaut 1.",
+        "Présenter la loi dans un tableau.",
+        "Calculer E(X), puis E(X²) et V(X) = E(X²) − (E(X))², puis σ(X).",
+        "Interpréter E(X) en contexte : « en moyenne, sur un grand nombre de parties… »."
+      ], "example": "On lance un dé équilibré. On gagne 10 € pour un 6, 2 € pour un 4 ou un 5, et on perd 3 € sinon. X = gain : P(X = 10) = 1/6, P(X = 2) = 2/6, P(X = −3) = 3/6. E(X) = (10 + 4 − 9)/6 = 5/6 ≈ 0,83 €. E(X²) = (100 + 8 + 27)/6 = 22,5. V(X) = 22,5 − 25/36 = 785/36 ≈ 21,81 et σ(X) ≈ 4,67 €. En moyenne, sur un grand nombre de parties, on gagne environ 0,83 € par partie, avec des gains très dispersés." },
+      { "type": "partie", "title": "Utiliser l'espérance", "subtitle": "Jeux, décisions, lien avec les statistiques" },
+      { "type": "exemple", "title": "Rendre un jeu équitable", "statement": "Une urne contient 10 boules : 1 dorée, 3 argentées et 6 blanches. Pour jouer, on paie une mise de m euros, puis on tire une boule : une dorée rapporte 20 €, une argentée 5 €, une blanche rien. Quelle mise rend le jeu équitable ?", "solution": "Gain net G : 20 − m avec probabilité 0,1 ; 5 − m avec probabilité 0,3 ; −m avec probabilité 0,6. E(G) = 0,1(20 − m) + 0,3(5 − m) + 0,6(−m) = 2 + 1,5 − m = 3,5 − m. Le jeu est équitable si E(G) = 0, soit m = 3,50 €. Plus rapide : si X est la somme reçue, E(X) = 3,5 et G = X − m, donc E(G) = E(X) − m par linéarité." },
+      { "type": "texte", "title": "Lien avec les statistiques", "text": "Si l'on tire au sort, de façon équiprobable, un individu dans une population et que X est une de ses caractéristiques numériques (âge, taille, note…), alors la loi de X est donnée par les fréquences de la série statistique, E(X) est la moyenne de la série et σ(X) son écart type. Les notions se répondent : sous-population et évènement, proportion et probabilité, moyenne et espérance, fréquences conditionnelles et probabilités conditionnelles.\n\nPour aller plus loin : la fonction x ↦ E((X − x)²) est un polynôme du second degré en x, égal à V(X) + (x − E(X))². Elle est minimale pour x = E(X) : l'espérance est la valeur « la plus proche » de X en moyenne quadratique." },
+      { "type": "code", "title": "Calculer espérance, variance et écart type", "language": "python", "code": "from math import sqrt\n\ndef esperance(valeurs, probas):\n    e = 0\n    for i in range(len(valeurs)):\n        e = e + probas[i] * valeurs[i]\n    return e\n\ndef variance(valeurs, probas):\n    m = esperance(valeurs, probas)\n    carres = [x ** 2 for x in valeurs]\n    return esperance(carres, probas) - m ** 2   # König-Huygens\n\ndef ecart_type(valeurs, probas):\n    return sqrt(variance(valeurs, probas))\n\nprint(esperance([0, 1, 2], [0.25, 0.5, 0.25]))   # 1.0\nprint(variance([0, 1, 2], [0.25, 0.5, 0.25]))    # 0.5", "explanation": "La loi est donnée par deux listes de même longueur. La fonction variance réutilise esperance deux fois, pour E(X) et pour E(X²) : c'est de la programmation modulaire. Pour deux pièces, le nombre de « face » a pour espérance 1, pour variance 0,5 et pour écart type √0,5 ≈ 0,71." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Vérifier que la somme des probabilités vaut 1 avant tout calcul.",
+        "Ne pas confondre E(X²) (moyenne des carrés) et (E(X))² (carré de la moyenne).",
+        "V(aX + b) = a²V(X) : le b disparaît et le a est élevé au carré ; pour l'espérance, E(aX + b) = aE(X) + b.",
+        "L'espérance n'est pas forcément une valeur prise par X (0,83 € dans l'exemple du dé).",
+        "Dans un jeu, bien distinguer la somme reçue et le gain net (somme reçue moins la mise)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "X prend les valeurs −2, 0, 3 et 5 avec les probabilités 0,1 ; 0,4 ; a ; 0,2. Trouver a, puis calculer P(X ≤ 0) et E(X).", "answer": "0,1 + 0,4 + a + 0,2 = 1, donc a = 0,3. P(X ≤ 0) = P(X = −2) + P(X = 0) = 0,5. E(X) = −0,2 + 0 + 0,9 + 1 = 1,7." },
+        { "question": "Pour la même variable X, calculer V(X) avec la formule de König-Huygens, puis σ(X).", "answer": "E(X²) = 0,1 × 4 + 0 + 0,3 × 9 + 0,2 × 25 = 0,4 + 2,7 + 5 = 8,1. V(X) = 8,1 − 1,7² = 8,1 − 2,89 = 5,21. σ(X) = √5,21 ≈ 2,28." },
+        { "question": "On pose Y = 2X + 3 avec la variable X précédente. Calculer E(Y) et V(Y).", "answer": "E(Y) = 2 × 1,7 + 3 = 6,4. V(Y) = 2² × 5,21 = 20,84 (le + 3 ne change pas la variance)." },
+        { "question": "D est le résultat d'un dé équilibré. Calculer E(D) et V(D). En déduire l'espérance de la somme S de deux dés.", "answer": "E(D) = (1 + 2 + 3 + 4 + 5 + 6)/6 = 21/6 = 3,5. E(D²) = (1 + 4 + 9 + 16 + 25 + 36)/6 = 91/6, donc V(D) = 91/6 − 3,5² = 91/6 − 49/4 = 35/12 ≈ 2,92. Par linéarité, E(S) = 3,5 + 3,5 = 7." },
+        { "question": "Un jeu coûte 2 € : on lance un dé équilibré et on reçoit 9 € si on obtient 6, rien sinon. Le jeu est-il favorable au joueur ? Quelle somme faudrait-il recevoir pour un 6 pour qu'il soit équitable ?", "answer": "Gain net G : 7 € avec probabilité 1/6 et −2 € avec probabilité 5/6. E(G) = (7 − 10)/6 = −0,5 € : le jeu est défavorable. Si l'on reçoit r euros pour un 6 : E(G) = r/6 − 2 = 0 pour r = 12 €." },
+        { "question": "Écrire une fonction Python frequence(texte, lettre) qui renvoie la fréquence d'apparition d'une lettre parmi les lettres d'un texte écrit en minuscules sans accents.", "answer": "def frequence(texte, lettre): L = [c for c in texte if c in 'abcdefghijklmnopqrstuvwxyz'] ; return L.count(lettre) / len(L). Sur un long texte français, la lettre e est de loin la plus fréquente : c'est la base de la cryptanalyse par analyse des fréquences." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "X prend les valeurs 1, 2, 3 avec les probabilités 0,2 ; 0,5 ; 0,3. E(X) vaut :", "choix": ["2", "2,1", "1,9", "6"], "reponse": 1, "explication": "0,2 + 1 + 0,9 = 2,1." },
+    { "question": "La formule de König-Huygens s'écrit :", "choix": ["V(X) = E(X²) − (E(X))²", "V(X) = (E(X))² − E(X²)", "V(X) = E(X) − E(X)²", "V(X) = √E(X)"], "reponse": 0, "explication": "Variance = moyenne des carrés moins carré de la moyenne." },
+    { "question": "E(X) = 4. Que vaut E(3X − 5) ?", "choix": ["12", "−3", "7", "17"], "reponse": 2, "explication": "Linéarité : 3 × 4 − 5 = 7." },
+    { "question": "V(X) = 2. Que vaut V(3X − 5) ?", "choix": ["18", "6", "1", "13"], "reponse": 0, "explication": "V(aX + b) = a²V(X) = 9 × 2 = 18." },
+    { "question": "Un jeu est équitable lorsque :", "choix": ["on gagne une fois sur deux", "l'espérance du gain net est nulle", "la variance est nulle", "la mise est de 1 €"], "reponse": 1, "explication": "En moyenne, le joueur ne gagne ni ne perd." },
+    { "question": "La somme des probabilités d'une loi de probabilité vaut toujours :", "choix": ["0", "l'espérance", "le nombre de valeurs", "1"], "reponse": 3, "explication": "Les évènements {X = xᵢ} forment une partition de l'univers." },
+    { "question": "Une variable de variance 9 a pour écart type :", "choix": ["81", "4,5", "3", "9"], "reponse": 2, "explication": "σ = √9 = 3." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Espérance mathématique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Esp%C3%A9rance_math%C3%A9matique" },
+    { "titre": "Théorème de König-Huygens (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_K%C3%B6nig-Huygens" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

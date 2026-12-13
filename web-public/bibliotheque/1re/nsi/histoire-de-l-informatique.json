@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "id": "nsi/histoire-de-l-informatique",
+  "titre": "Histoire de l'informatique",
+  "theme": "Histoire de l'informatique",
+  "resume": "Les grands repères de l'histoire de l'informatique, des algorithmes de l'Antiquité au Web : machines à calculer, machine de Turing, architecture de von Neumann, transistor, réseaux, et les personnes qui ont forgé ces idées.",
+  "dureeMin": 35,
+  "motsCles": ["histoire de l'informatique", "Turing", "von Neumann", "Ada Lovelace", "Boole", "Pascaline", "ENIAC", "transistor", "loi de Moore", "ARPANET", "Web", "Tim Berners-Lee"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'informatique repose sur quatre concepts : les **données**, les **algorithmes**, les **langages** et les **machines**. Chacun a une histoire et a été forgé par des personnes.",
+        "Les **algorithmes** existent depuis l'**Antiquité** (algorithme d'Euclide) ; les **machines à calculer** apparaissent au **XVIIe siècle** (Pascaline) ; les sciences de l'information se construisent au **XIXe siècle** (Babbage, Lovelace, Boole).",
+        "**1936** : Alan **Turing** décrit une machine abstraite et la notion de **machine universelle**, capable d'exécuter tous les algorithmes.",
+        "**1945** : John **von Neumann** décrit l'architecture où **programme et données sont rangés dans la même mémoire** ; les premiers ordinateurs de ce type fonctionnent en **1948**.",
+        "Ensuite, la puissance des machines croît de façon **exponentielle** (transistor, circuit intégré, microprocesseur, loi de Moore) et les ordinateurs se diversifient : serveurs, PC, téléphones, objets connectés.",
+        "**Internet** (le réseau, à partir d'**ARPANET** en **1969**) n'est pas le **Web** (un service d'Internet inventé par Tim **Berners-Lee** au CERN en **1989-1991**)."
+      ] },
+      { "type": "partie", "title": "Avant l'ordinateur", "subtitle": "De l'Antiquité au XIXe siècle" },
+      { "type": "chronologie", "title": "Algorithmes et machines à calculer", "items": [
+        { "date": "Vers −300", "event": "**Euclide** décrit dans les *Éléments* un procédé pour calculer le **PGCD** de deux entiers : un des plus anciens algorithmes connus." },
+        { "date": "IXe siècle", "event": "Le savant persan **Al-Khwârizmî**, à Bagdad, écrit des traités de calcul ; son nom latinisé a donné le mot **algorithme**." },
+        { "date": "1642-1645", "event": "**Blaise Pascal** conçoit puis présente la **Pascaline**, une machine mécanique qui fait des additions et des soustractions." },
+        { "date": "1703", "event": "**Leibniz**, qui a aussi construit une machine à multiplier, publie un exposé de l'**arithmétique binaire** (calcul avec seulement 0 et 1)." },
+        { "date": "1801", "event": "Le **métier à tisser de Jacquard** est piloté par des **cartes perforées** : le motif est un « programme » qu'on peut changer sans modifier la machine." },
+        { "date": "Années 1830", "event": "**Charles Babbage** conçoit la **machine analytique**, mécanique et programmable par cartes perforées, avec une mémoire et une unité de calcul ; elle ne sera jamais achevée." },
+        { "date": "1843", "event": "**Ada Lovelace** publie des notes sur la machine analytique avec un algorithme de calcul des nombres de Bernoulli, souvent considéré comme le **premier programme**." },
+        { "date": "1854", "event": "**George Boole** publie *Les Lois de la pensée* : la logique devient un calcul sur deux valeurs, vrai et faux (l'**algèbre de Boole**)." },
+        { "date": "1890", "event": "**Herman Hollerith** traite le recensement des États-Unis avec des machines à **cartes perforées** ; son entreprise deviendra **IBM**." }
+      ] },
+      { "type": "partie", "title": "Naissance de l'ordinateur", "subtitle": "1936-1958" },
+      { "type": "chronologie", "title": "Des idées aux premières machines", "items": [
+        { "date": "1936", "event": "**Alan Turing** définit la **machine de Turing**, modèle abstrait de tout calcul, et la **machine universelle** qui peut simuler n'importe quelle autre machine : c'est l'idée de l'ordinateur programmable." },
+        { "date": "1938", "event": "**Claude Shannon** montre que l'algèbre de Boole permet de concevoir des **circuits électriques** à relais : logique et calcul s'unifient." },
+        { "date": "1941", "event": "**Konrad Zuse** termine le **Z3** en Allemagne, calculateur programmable électromécanique (à relais)." },
+        { "date": "1945", "event": "**John von Neumann** rédige le rapport sur l'EDVAC : la machine range **le programme et les données dans la même mémoire** (architecture de von Neumann)." },
+        { "date": "1946", "event": "L'**ENIAC**, calculateur électronique à tubes à vide, est présenté aux États-Unis ; on le programme en changeant des câbles et des commutateurs, travail mené notamment par six programmeuses." },
+        { "date": "1947", "event": "Invention du **transistor** aux laboratoires Bell (Bardeen, Brattain, Shockley) : il remplacera les tubes à vide." },
+        { "date": "1948", "event": "À Manchester, la **Small-Scale Experimental Machine** (« Baby ») exécute le premier programme **enregistré dans sa mémoire**. La même année, Shannon fonde la **théorie de l'information** (le bit comme unité d'information)." },
+        { "date": "1952", "event": "**Grace Hopper** réalise un des premiers **compilateurs** : on peut écrire des programmes dans un langage plus proche de l'humain." },
+        { "date": "1957", "event": "**FORTRAN** (John Backus, IBM), un des premiers langages de programmation de haut niveau, est livré avec son compilateur." },
+        { "date": "1958", "event": "**Jack Kilby** (Texas Instruments) réalise le premier **circuit intégré** : plusieurs composants sur une même puce." }
+      ] },
+      { "type": "partie", "title": "L'informatique partout", "subtitle": "Depuis les années 1960" },
+      { "type": "chronologie", "title": "Miniaturisation, réseaux, Web", "items": [
+        { "date": "1962", "event": "**Philippe Dreyfus** propose le mot **informatique** (information + automatique)." },
+        { "date": "1965", "event": "**Gordon Moore** remarque que le nombre de transistors sur une puce double à intervalle régulier : c'est la **loi de Moore** (doublement environ tous les deux ans, selon sa version de 1975)." },
+        { "date": "1969", "event": "Premières liaisons du réseau **ARPANET**, ancêtre d'Internet. Naissance du système d'exploitation **UNIX** (Ken Thompson et Dennis Ritchie). Les programmes d'Apollo 11, dirigés par **Margaret Hamilton**, guident l'alunissage." },
+        { "date": "1971", "event": "**Intel 4004** : premier **microprocesseur** commercialisé, tout le processeur sur une seule puce." },
+        { "date": "1972", "event": "**Dennis Ritchie** crée le langage **C**." },
+        { "date": "1974-1983", "event": "**Vint Cerf** et **Bob Kahn** décrivent le protocole TCP (1974), en s'inspirant notamment du réseau français **Cyclades** de **Louis Pouzin** ; ARPANET passe à **TCP/IP** en 1983." },
+        { "date": "1981-1984", "event": "L'**IBM PC** (1981) et l'**Apple Macintosh** (1984, interface graphique et souris) diffusent l'ordinateur personnel." },
+        { "date": "1989-1991", "event": "Au **CERN**, **Tim Berners-Lee** invente le **World Wide Web** : pages en HTML, liens hypertextes, adresses (URL) et protocole HTTP." },
+        { "date": "1991", "event": "Premières versions du langage **Python** (Guido van Rossum) et du noyau **Linux** (Linus Torvalds), libres." },
+        { "date": "2007", "event": "Lancement de l'**iPhone** : les **smartphones** tactiles se généralisent ; aujourd'hui, montres, voitures et objets connectés sont aussi des ordinateurs." }
+      ] },
+      { "type": "tableau", "title": "Les grandes étapes du matériel", "columns": ["Technologie", "Époque", "Ce qui change"], "rows": [
+        ["Mécanique (engrenages)", "XVIIe au XIXe siècle", "Calcul automatisé mais lent ; machine de Babbage jamais terminée"],
+        ["Électromécanique (relais)", "Années 1930-1940", "Machines programmables (Z3), mais bruyantes et lentes"],
+        ["Électronique à tubes à vide", "Années 1940-1950", "Beaucoup plus rapide (ENIAC), mais énorme et fragile"],
+        ["Transistors", "Années 1950-1960", "Plus petit, plus fiable, consomme moins"],
+        ["Circuits intégrés puis microprocesseurs", "Depuis 1958 et 1971", "Miniaturisation, puissance qui croît de façon exponentielle (loi de Moore)"]
+      ] },
+      { "type": "definitions", "title": "Personnages clés", "items": [
+        { "term": "Ada Lovelace (1815-1852)", "definition": "Mathématicienne britannique ; elle comprend que la machine analytique pourrait manipuler autre chose que des nombres et écrit ce qu'on considère comme le premier programme." },
+        { "term": "George Boole (1815-1864)", "definition": "Mathématicien britannique ; il fait de la logique un calcul sur vrai/faux. Les **booléens** portent son nom." },
+        { "term": "Alan Turing (1912-1954)", "definition": "Mathématicien britannique ; machine de Turing (1936), déchiffrement d'Enigma pendant la Seconde Guerre mondiale, réflexion sur l'intelligence des machines (test de Turing, 1950)." },
+        { "term": "John von Neumann (1903-1957)", "definition": "Mathématicien américain d'origine hongroise ; il décrit en 1945 l'architecture à programme enregistré utilisée par presque tous les ordinateurs." },
+        { "term": "Claude Shannon (1916-2001)", "definition": "Ingénieur américain ; il relie l'algèbre de Boole aux circuits et fonde la théorie de l'information (1948)." },
+        { "term": "Grace Hopper (1906-1992)", "definition": "Informaticienne américaine ; pionnière des compilateurs et du langage COBOL." },
+        { "term": "Tim Berners-Lee (né en 1955)", "definition": "Informaticien britannique ; inventeur du Web au CERN, près de Genève." }
+      ] },
+      { "type": "attention", "title": "Confusions à éviter", "items": [
+        "**Internet** est le réseau mondial qui relie les machines ; le **Web** est un service qui utilise Internet (comme le courrier électronique). Internet est né avant le Web.",
+        "La **machine de Turing** n'est pas un ordinateur construit : c'est un **modèle mathématique** du calcul.",
+        "L'**ENIAC** (1946) n'enregistrait pas son programme en mémoire : on le recâblait. Les premiers ordinateurs à **programme enregistré** datent de **1948-1949**.",
+        "La **loi de Moore** est une observation sur l'évolution des puces, pas une loi de la physique."
+      ] },
+      { "type": "astuce", "title": "Pour retenir les dates", "items": [
+        "Retiens l'axe **1936 → 1945 → 1948** : l'idée (Turing), le plan (von Neumann), la machine (Manchester).",
+        "**1969** est l'année d'ARPANET, d'UNIX et des premiers pas sur la Lune : une année clé pour l'informatique.",
+        "Le **Web** a l'âge de la fin de la guerre froide : **1989-1991**."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Classer dans l'ordre chronologique : le Web, la machine de Turing, la Pascaline, ARPANET, le transistor.", "answer": "Pascaline (1642-1645), machine de Turing (1936), transistor (1947), ARPANET (1969), Web (1989-1991)." },
+        { "question": "Expliquer la différence entre Internet et le Web.", "answer": "Internet est l'infrastructure : un réseau de réseaux qui relie les machines grâce aux protocoles TCP/IP. Le Web est un des services qui fonctionnent sur Internet : des pages reliées par des liens hypertextes, consultées avec un navigateur grâce au protocole HTTP." },
+        { "question": "Qu'apporte l'architecture de von Neumann par rapport à l'ENIAC ?", "answer": "Le programme est rangé dans la mémoire comme les données. Pour changer de programme, il suffit de charger d'autres instructions en mémoire, au lieu de recâbler la machine." },
+        { "question": "Selon la loi de Moore (doublement tous les deux ans), par combien est multiplié le nombre de transistors sur une puce en 20 ans ?", "answer": "20 ans correspondent à 10 doublements : le nombre est multiplié par 2¹⁰ = 1 024, soit environ mille." },
+        { "question": "Associer chaque personne à son apport : Boole, Lovelace, Berners-Lee, Hopper.", "answer": "Boole : la logique comme calcul sur vrai et faux (algèbre de Boole). Lovelace : le premier programme, pour la machine analytique de Babbage. Berners-Lee : le Web. Hopper : les premiers compilateurs et le langage COBOL." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année Alan Turing décrit-il sa machine abstraite ?", "choix": ["1854", "1936", "1948", "1969"], "reponse": 1, "explication": "L'article de Turing sur les nombres calculables date de 1936." },
+    { "question": "Que range une machine de von Neumann dans la même mémoire ?", "choix": ["Le processeur et les périphériques", "Les cartes perforées et les câbles", "Le programme et les données", "Le système d'exploitation seulement"], "reponse": 2, "explication": "C'est le principe du programme enregistré, décrit en 1945." },
+    { "question": "Qui est souvent considérée comme l'autrice du premier programme ?", "choix": ["Ada Lovelace", "Grace Hopper", "Margaret Hamilton", "Marie Curie"], "reponse": 0, "explication": "En 1843, ses notes sur la machine analytique de Babbage contiennent un algorithme de calcul des nombres de Bernoulli." },
+    { "question": "Quel composant inventé en 1947 a remplacé les tubes à vide ?", "choix": ["Le microprocesseur", "Le relais", "Le disque dur", "Le transistor"], "reponse": 3, "explication": "Le transistor, inventé aux laboratoires Bell, est plus petit, plus fiable et consomme moins." },
+    { "question": "Qui a inventé le Web ?", "choix": ["Vint Cerf", "Tim Berners-Lee", "Linus Torvalds", "Bill Gates"], "reponse": 1, "explication": "Tim Berners-Lee, au CERN, entre 1989 et 1991. Vint Cerf est l'un des auteurs de TCP/IP." },
+    { "question": "ARPANET, l'ancêtre d'Internet, date de :", "choix": ["1936", "1958", "1969", "1991"], "reponse": 2, "explication": "Les premières liaisons d'ARPANET datent de 1969." },
+    { "question": "Que dit la loi de Moore ?", "choix": ["La vitesse de la lumière limite les processeurs", "Le nombre de transistors sur une puce double à intervalle régulier", "Un programme a toujours un bug", "Le prix des ordinateurs double tous les deux ans"], "reponse": 1, "explication": "Observation de Gordon Moore (1965), révisée en 1975 : doublement environ tous les deux ans." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Chronologie de l'informatique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Chronologie_de_l%27informatique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

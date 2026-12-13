@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "maths/suites-numeriques-generalites",
+  "titre": "Suites numériques : modes de génération, variations, limites",
+  "theme": "Algèbre",
+  "resume": "Qu'est-ce qu'une suite, comment la définir (formule explicite, récurrence, algorithme, motif), étudier son sens de variation, conjecturer sa limite et programmer termes, sommes et seuils en Python.",
+  "dureeMin": 45,
+  "motsCles": ["suites numériques", "suite définie par récurrence", "formule explicite", "terme général", "sens de variation", "suite croissante", "limite d'une suite", "algorithme de seuil", "factorielle", "suite de Fibonacci", "suite de Syracuse"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **suite** (uₙ) associe à chaque entier naturel n (à partir d'un certain rang) un réel uₙ, appelé **terme de rang n** ou terme d'indice n.",
+        "Une suite peut être définie **explicitement** (uₙ = f(n) : on calcule directement n'importe quel terme), **par récurrence** (u₀ donné et uₙ₊₁ = f(uₙ) : chaque terme se calcule à partir du précédent), par un **algorithme** ou par un **motif** géométrique.",
+        "(uₙ) est **croissante** si uₙ₊₁ ≥ uₙ pour tout n, **décroissante** si uₙ₊₁ ≤ uₙ pour tout n. On étudie le plus souvent le **signe de uₙ₊₁ − uₙ**.",
+        "Une suite peut se rapprocher d'un réel (**limite finie**), devenir aussi grande qu'on veut (limite +∞ ou −∞) ou n'avoir **aucune limite** ; en 1re, on **conjecture** la limite à l'aide de calculs ou d'un algorithme.",
+        "Un **algorithme de seuil** cherche le premier rang n à partir duquel uₙ dépasse une valeur donnée : boucle while."
+      ] },
+      { "type": "partie", "title": "Définir une suite", "subtitle": "Notations et modes de génération" },
+      { "type": "definitions", "title": "Vocabulaire et notations", "items": [
+        { "term": "Suite (uₙ)", "definition": "Liste infinie et ordonnée de nombres u₀, u₁, u₂… On note aussi u(n) le terme de rang n et (u(n)) la suite. Attention : (uₙ) désigne la suite entière, uₙ un seul nombre." },
+        { "term": "Formule explicite", "definition": "uₙ = f(n) pour une fonction f. Exemple : uₙ = n² − 1 donne u₀ = −1, u₁ = 0, u₂ = 3, u₃ = 8, et directement u₁₀ = 99." },
+        { "term": "Relation de récurrence", "definition": "Le premier terme et une règle qui donne chaque terme à partir du précédent : u₀ = 2 et uₙ₊₁ = 3uₙ − 1 donnent u₁ = 5, u₂ = 14, u₃ = 41. Pour u₁₀, il faut calculer tous les termes avant." },
+        { "term": "Motif géométrique", "definition": "La suite compte des objets dans une figure qui grandit avec n. Exemple : une rangée de n carrés accolés construits avec des allumettes en demande aₙ = 3n + 1 (4, 7, 10…), car chaque nouveau carré ajoute 3 allumettes : aₙ₊₁ = aₙ + 3." },
+        { "term": "Représentation graphique", "definition": "Nuage des points de coordonnées (n ; uₙ). On ne relie pas les points : la suite n'est définie que pour des entiers." }
+      ] },
+      { "type": "exemple", "title": "Passer d'un mode de génération à un autre", "statement": "Les nombres triangulaires comptent les points d'un triangle formé de 1, 2, 3, …, n points par ligne : T₁ = 1, T₂ = 3, T₃ = 6. Trouver une relation de récurrence, puis une formule explicite.", "solution": "Pour passer du triangle n au triangle n + 1, on ajoute une ligne de n + 1 points : Tₙ₊₁ = Tₙ + (n + 1). Ainsi T₄ = 6 + 4 = 10. Comme Tₙ = 1 + 2 + … + n, la formule de la somme des entiers donne Tₙ = n(n + 1)/2. Vérification : T₄ = 4 × 5/2 = 10." },
+      { "type": "partie", "title": "Sens de variation", "subtitle": "Croissante, décroissante, ni l'une ni l'autre" },
+      { "type": "propriete", "label": "Définition", "title": "Suite croissante, décroissante", "text": "(uₙ) est croissante si, pour tout entier n, uₙ₊₁ ≥ uₙ ; strictement croissante si uₙ₊₁ > uₙ. Elle est décroissante si, pour tout n, uₙ₊₁ ≤ uₙ. Une suite qui n'est ni croissante ni décroissante est dite non monotone. On peut aussi dire « croissante à partir du rang p ».", "example": "uₙ = (−1)ⁿ vaut 1, −1, 1, −1… : elle n'est ni croissante ni décroissante." },
+      { "type": "methode", "title": "Étudier le sens de variation d'une suite", "steps": [
+        "Méthode générale : calculer uₙ₊₁ − uₙ, simplifier, puis étudier son signe pour tout entier n.",
+        "Si uₙ = f(n) et si f est croissante (ou décroissante) sur [0 ; +∞[, alors (uₙ) est croissante (ou décroissante).",
+        "Si tous les termes sont strictement positifs, on peut comparer le quotient uₙ₊₁/uₙ à 1 : supérieur ou égal à 1 pour une suite croissante, inférieur ou égal à 1 pour une suite décroissante.",
+        "Conclure par une phrase : « pour tout n, uₙ₊₁ − uₙ > 0, donc la suite est strictement croissante »."
+      ], "example": "uₙ = 3 − 2/(n + 1). uₙ₊₁ − uₙ = 2/(n + 1) − 2/(n + 2) = [2(n + 2) − 2(n + 1)]/[(n + 1)(n + 2)] = 2/[(n + 1)(n + 2)] > 0. La suite est strictement croissante : 1 ; 2 ; 2,33… ; 2,5 ; 2,6…" },
+      { "type": "exemple", "title": "Une suite qui change de sens", "statement": "Étudier le sens de variation de la suite définie par uₙ = n² − 4n.", "solution": "uₙ₊₁ − uₙ = (n + 1)² − 4(n + 1) − n² + 4n = n² + 2n + 1 − 4n − 4 − n² + 4n = 2n − 3. Pour n = 0 et n = 1, 2n − 3 < 0 ; pour n ≥ 2, 2n − 3 > 0. La suite décroît de u₀ = 0 à u₂ = −4 (u₁ = −3), puis elle est strictement croissante à partir du rang 2 : u₃ = −3, u₄ = 0, u₅ = 5." },
+      { "type": "partie", "title": "Limites et algorithmes", "subtitle": "Conjecturer, programmer" },
+      { "type": "tableau", "title": "Les comportements possibles (conjecturés sur des exemples)", "columns": ["Suite", "Premiers termes", "Comportement"], "rows": [
+        ["uₙ = 1/n (n ≥ 1)", "1 ; 0,5 ; 0,33… ; 0,25 ; 0,2", "se rapproche de 0 : limite 0"],
+        ["uₙ = 3 − 2/(n + 1)", "1 ; 2 ; 2,33… ; 2,5 ; 2,6", "se rapproche de 3 : limite 3"],
+        ["uₙ = n²", "0 ; 1 ; 4 ; 9 ; 16", "dépasse n'importe quel nombre : limite +∞"],
+        ["uₙ = (−1)ⁿ/n (n ≥ 1)", "−1 ; 0,5 ; −0,33… ; 0,25", "oscille mais se rapproche de 0 : limite 0"],
+        ["uₙ = (−1)ⁿ", "1 ; −1 ; 1 ; −1", "oscille sans se rapprocher d'un nombre : pas de limite"]
+      ] },
+      { "type": "code", "title": "Algorithme de seuil", "language": "python", "code": "def seuil(A):\n    n = 0\n    u = 2                 # u0\n    while u <= A:         # tant que le seuil n'est pas dépassé\n        u = 3 * u - 1     # terme suivant\n        n = n + 1         # son rang\n    return n\n\nprint(seuil(1000))   # 6", "explanation": "Pour u₀ = 2 et uₙ₊₁ = 3uₙ − 1, les termes sont 2, 5, 14, 41, 122, 365, 1094 : le premier terme strictement supérieur à 1 000 est u₆. On ne sait pas à l'avance combien de tours faire : c'est une boucle while. Il faut augmenter n à chaque calcul de terme." },
+      { "type": "code", "title": "Somme de termes, factorielle, Syracuse", "language": "python", "code": "def somme(n):              # u0 + u1 + ... + un\n    s = 0\n    u = 2\n    for k in range(n + 1):\n        s = s + u\n        u = 3 * u - 1\n    return s\n\ndef factorielle(n):        # 1 x 2 x ... x n\n    p = 1\n    for k in range(1, n + 1):\n        p = p * k\n    return p\n\ndef syracuse(a):           # liste des termes jusqu'à 1\n    L = [a]\n    while a != 1:\n        if a % 2 == 0:\n            a = a // 2\n        else:\n            a = 3 * a + 1\n        L.append(a)\n    return L\n\nprint(somme(3), factorielle(5))   # 62 120\nprint(syracuse(7))", "explanation": "somme(3) = 2 + 5 + 14 + 41 = 62. factorielle(5) = 5! = 120 (par convention 0! = 1, ce que renvoie aussi la fonction). La suite de Syracuse divise par 2 un terme pair et remplace un terme impair a par 3a + 1 ; en partant de 7, on obtient 17 termes : 7, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1. Qu'elle atteigne toujours 1 est une conjecture célèbre, jamais démontrée." },
+      { "type": "encadre", "label": "Suite de Fibonacci", "text": "F₀ = 0, F₁ = 1 et Fₙ₊₂ = Fₙ₊₁ + Fₙ : chaque terme est la somme des deux précédents, ce qui donne 0, 1, 1, 2, 3, 5, 8, 13, 21, 34… Elle vient d'un problème de lapins posé par Fibonacci au XIIIe siècle. En Python, on part de L = [0, 1] et on ajoute L[-1] + L[-2] à chaque tour." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne pas confondre uₙ₊₁ (terme suivant) et uₙ + 1 (terme augmenté de 1).",
+        "Le premier terme peut être u₀ ou u₁ : le terme de rang 5 est le 6e terme si l'on commence à u₀.",
+        "Pour une suite définie par uₙ₊₁ = f(uₙ), le sens de variation de f ne donne pas celui de la suite : seule la règle uₙ = f(n) le permet.",
+        "Quelques termes qui augmentent ne prouvent pas qu'une suite est croissante : il faut un calcul valable pour tout n.",
+        "Dans un algorithme de seuil, vérifier que le rang renvoyé correspond bien au terme qui dépasse le seuil (n augmente en même temps que u)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "uₙ = 2n² − 3n. Calculer u₀, u₁, u₂, u₃ puis exprimer uₙ₊₁ en fonction de n.", "answer": "u₀ = 0, u₁ = −1, u₂ = 2, u₃ = 9. uₙ₊₁ = 2(n + 1)² − 3(n + 1) = 2n² + 4n + 2 − 3n − 3 = 2n² + n − 1." },
+        { "question": "u₀ = 4 et uₙ₊₁ = 2uₙ − 3. Calculer u₁ à u₄. La suite semble-t-elle avoir une limite ?", "answer": "u₁ = 5, u₂ = 7, u₃ = 11, u₄ = 19. Les écarts doublent (1, 2, 4, 8) : la suite semble tendre vers +∞." },
+        { "question": "On dessine un carré de n × n points (n ≥ 2). Combien de points bₙ sont sur le bord ? Donner une formule explicite et une relation de récurrence.", "answer": "Chaque côté a n points, mais les 4 coins sont comptés deux fois : bₙ = 4n − 4. On a b₂ = 4, b₃ = 8, b₄ = 12 et bₙ₊₁ = bₙ + 4." },
+        { "question": "Montrer que la suite définie par vₙ = (n + 1)/2ⁿ est décroissante (on admet que ses termes sont strictement positifs).", "answer": "vₙ₊₁/vₙ = [(n + 2)/2ⁿ⁺¹] × [2ⁿ/(n + 1)] = (n + 2)/[2(n + 1)]. Or n + 2 ≤ 2n + 2 pour tout n ≥ 0, donc ce quotient est inférieur ou égal à 1 : vₙ₊₁ ≤ vₙ, la suite est décroissante (v₀ = v₁ = 1, puis v₂ = 0,75, v₃ = 0,5)." },
+        { "question": "Tours de Hanoï : il faut h₁ = 1 déplacement pour 1 disque et hₙ₊₁ = 2hₙ + 1 pour n + 1 disques. Calculer h₂ à h₅, conjecturer une formule explicite et vérifier qu'elle est compatible avec la relation de récurrence.", "answer": "h₂ = 3, h₃ = 7, h₄ = 15, h₅ = 31. Conjecture : hₙ = 2ⁿ − 1. Vérification : 2(2ⁿ − 1) + 1 = 2ⁿ⁺¹ − 2 + 1 = 2ⁿ⁺¹ − 1, ce qui est bien la formule au rang n + 1 (et h₁ = 2 − 1 = 1)." },
+        { "question": "Modifier la fonction seuil pour qu'elle renvoie le premier rang n tel que uₙ < 0,01 pour la suite u₀ = 1 et uₙ₊₁ = 0,5uₙ. Quel résultat obtient-on ?", "answer": "On remplace la condition par while u >= 0.01 et le calcul par u = 0.5 * u. Les termes sont 1, 0,5, 0,25, …, 1/2ⁿ ; 1/64 ≈ 0,0156 et 1/128 ≈ 0,0078 : la fonction renvoie 7." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "uₙ = 3n + 2. Que vaut u₄ ?", "choix": ["14", "12", "17", "5"], "reponse": 0, "explication": "u₄ = 3 × 4 + 2 = 14." },
+    { "question": "u₀ = 1 et uₙ₊₁ = 2uₙ + 1. Que vaut u₂ ?", "choix": ["3", "5", "7", "4"], "reponse": 2, "explication": "u₁ = 2 × 1 + 1 = 3, puis u₂ = 2 × 3 + 1 = 7." },
+    { "question": "Pour montrer qu'une suite est croissante, on étudie en général :", "choix": ["le signe de u₀", "le signe de uₙ₊₁ − uₙ", "la valeur de u₁₀₀", "le signe de uₙ + 1"], "reponse": 1, "explication": "(uₙ) est croissante si uₙ₊₁ − uₙ ≥ 0 pour tout n." },
+    { "question": "La suite uₙ = (−1)ⁿ :", "choix": ["tend vers 0", "tend vers 1", "tend vers +∞", "n'a pas de limite"], "reponse": 3, "explication": "Elle vaut alternativement 1 et −1 sans se rapprocher d'un nombre." },
+    { "question": "Que vaut 4! (factorielle 4) ?", "choix": ["24", "16", "10", "4"], "reponse": 0, "explication": "4! = 1 × 2 × 3 × 4 = 24." },
+    { "question": "Dans la suite de Fibonacci 0, 1, 1, 2, 3, 5, 8, …, quel est le terme qui suit 8 ?", "choix": ["11", "16", "13", "12"], "reponse": 2, "explication": "Chaque terme est la somme des deux précédents : 5 + 8 = 13." },
+    { "question": "Pour trouver le premier rang où uₙ dépasse 1 000, on utilise plutôt :", "choix": ["une boucle for avec 1 000 tours", "une boucle while", "une liste en compréhension", "aucune boucle"], "reponse": 1, "explication": "On ne connaît pas le nombre de tours à l'avance : boucle « tant que »." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Suite (mathématiques) (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Suite_(math%C3%A9matiques)" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

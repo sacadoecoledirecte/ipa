@@ -1,0 +1,166 @@
+{
+  "format": 1,
+  "id": "anglais/innovations-scientifiques-et-responsabilite",
+  "titre": "Axe 4 : Innovations scientifiques et responsabilité",
+  "theme": "Axes culturels",
+  "resume": "Conquête et privatisation de l'espace, énergies en Écosse, bioéthique et quête de l'homme parfait, révolutions industrielles et numériques : repères vérifiés, vocabulaire traduit, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["innovations scientifiques", "responsabilité", "conquête spatiale", "Apollo 11", "space debris", "Écosse", "énergies renouvelables", "éolien", "bioéthique", "eugénisme", "Frankenstein", "révolution industrielle", "intelligence artificielle"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Axe 4 du programme de **1re** : comment concilier **progrès scientifique** et **éthique** ? Toute innovation améliore-t-elle le respect de l'être humain et de l'environnement ?",
+          "**Espace** : après la course à l'espace (Apollo 11, 1969), les entreprises privées (SpaceX, Blue Origin) s'y installent. Le **traité de l'espace** (1967) interdit à un État de s'approprier l'espace, mais l'exploitation des ressources et les **débris spatiaux** posent problème.",
+          "**Écosse** : passée du charbon au **pétrole de la mer du Nord** (années 1970), elle mise sur l'**éolien** (Hywind, premier parc éolien flottant au monde en 2017) et vise la neutralité carbone en 2045.",
+          "**Homme parfait** : de l'**eugénisme** (XIXe-XXe siècles) aux manipulations génétiques (**CRISPR**), la science peut menacer la dignité humaine ; la fiction (**Frankenstein**, **Brave New World**, **Gattaca**) nous alerte.",
+          "**Révolutions** : la révolution industrielle naît en Grande-Bretagne au XVIIIe siècle ; chaque révolution (industrielle, numérique, IA) provoque des résistances, comme les **luddites**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "How can we reconcile ethics and scientific progress? Do all scientific and technological breakthroughs improve respect for human beings and the environment?\n\nAstuce : sur cet axe, présente toujours les deux faces d'une innovation (benefits / risks) avant de donner ton avis."
+      },
+      { "type": "partie", "title": "À qui appartient l'espace ?", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "De la course à l'espace au « New Space »",
+        "text": "La conquête spatiale commence en pleine **guerre froide** : l'URSS lance **Spoutnik**, premier satellite artificiel, le 4 octobre 1957 ; les États-Unis créent la **NASA** en 1958. Le **20 juillet 1969**, Neil Armstrong et Buzz Aldrin marchent sur la Lune (mission **Apollo 11**, avec Michael Collins resté en orbite). En **1967**, le **traité de l'espace** (Outer Space Treaty) pose que l'espace ne peut faire l'objet d'aucune appropriation nationale et doit servir toute l'humanité.\n\nDepuis les années 2000, des **entreprises privées** fondées par des milliardaires (billionaire entrepreneurs) bouleversent le secteur : **SpaceX** (Elon Musk, 2002) développe des fusées réutilisables et envoie en 2020 des astronautes vers la Station spatiale internationale ; **Blue Origin** (Jeff Bezos) et **Virgin Galactic** (Richard Branson) proposent le **tourisme spatial** (vols de juillet 2021). En 2015, une loi américaine autorise les citoyens des États-Unis à posséder les ressources qu'ils extraient dans l'espace (space mining), ce qui interroge l'esprit du traité de 1967.\n\nLes risques sont réels : les **débris spatiaux** (space debris, space junk) se multiplient, et des collisions en chaîne pourraient rendre certaines orbites inutilisables (syndrome de Kessler, décrit en 1978). L'espace est aussi un enjeu **militaire** (armes antisatellites). Question clé : l'espace est-il un bien commun ou un nouveau Far West ?"
+      },
+      {
+        "type": "citation",
+        "text": "That's one small step for man, one giant leap for mankind.",
+        "author": "Neil Armstrong, en posant le pied sur la Lune, 20 juillet 1969",
+        "comment": "La phrase oppose l'individu (man) et l'humanité (mankind) : l'exploit d'un homme est présenté comme une victoire collective, alors qu'il s'inscrit dans la rivalité entre les États-Unis et l'URSS."
+      },
+      { "type": "partie", "title": "Énergies d'hier et de demain : l'exemple de l'Écosse", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Du charbon au vent",
+        "text": "L'Écosse a participé à la **révolution industrielle** grâce au **charbon** et à l'ingénieur **James Watt**, né à Greenock, qui perfectionne la machine à vapeur (brevet de 1769). Au XXe siècle, les mines ferment ; la grande grève des mineurs britanniques (1984-1985) marque la fin d'une époque. La dernière centrale électrique au charbon d'Écosse, **Longannet**, ferme en 2016.\n\nÀ partir de **1970**, la découverte du **pétrole de la mer du Nord** transforme l'économie : **Aberdeen** devient la capitale européenne du pétrole. Mais ces énergies fossiles (fossil fuels) émettent des gaz à effet de serre et finiront par s'épuiser.\n\nL'Écosse, très ventée et entourée de mers, mise désormais sur les **renouvelables** : le parc éolien terrestre de **Whitelee**, près de Glasgow, est le plus grand du Royaume-Uni ; **Hywind Scotland**, au large de Peterhead, est en 2017 le **premier parc éolien flottant** au monde ; **Seagreen**, à environ 27 km des côtes, est le plus grand parc éolien en mer d'Écosse. Le pays s'est fixé par la loi un objectif de **neutralité carbone en 2045**. Les défis : moderniser le réseau électrique (energy grid), stocker l'énergie quand le vent tombe, et assurer une **transition juste** (just transition) pour les travailleurs du pétrole."
+      },
+      { "type": "partie", "title": "La science et la quête de l'homme parfait", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Améliorer l'humain : jusqu'où ?",
+        "text": "Le mot **eugenics** (eugénisme) est inventé en 1883 par le Britannique **Francis Galton** : il s'agit d'« améliorer » l'espèce humaine en contrôlant la reproduction. Au début du XXe siècle, des dizaines d'États américains pratiquent la **stérilisation forcée** de personnes jugées « inaptes », validée par la Cour suprême en 1927 (Buck v. Bell). Les crimes nazis ont ensuite discrédité l'eugénisme.\n\nLa médecine a fait d'immenses progrès : **Louise Brown**, premier « bébé-éprouvette » (fécondation in vitro), naît en Angleterre en 1978 ; la brebis **Dolly**, premier mammifère cloné à partir d'une cellule adulte, naît en Écosse en 1996 ; le **génome humain** est séquencé en 2003 ; les ciseaux génétiques **CRISPR-Cas9** valent le prix Nobel de chimie 2020 à Emmanuelle Charpentier et Jennifer Doudna. Mais en 2018, un chercheur chinois annonce la naissance de jumelles génétiquement modifiées, ce qui choque la communauté scientifique.\n\nLes **bioéthiciens** (bioethicists) posent les questions : soigner une maladie (gene therapy) ou « augmenter » l'humain (human enhancement) ? Peut-on concevoir un **bébé-médicament** (saviour sibling) pour soigner un frère ou une sœur ? La fiction anticipe ces dérives : **Frankenstein** (Mary Shelley, 1818), **Brave New World** (Aldous Huxley, 1932), **Gattaca** (film d'Andrew Niccol, 1997), **Never Let Me Go** (Kazuo Ishiguro, 2005) ou **My Sister's Keeper** (Jodi Picoult, 2004)."
+      },
+      { "type": "partie", "title": "Révolutions et contre-révolutions", "subtitle": "Objet d'étude" },
+      {
+        "type": "chronologie",
+        "title": "Des révolutions industrielles à l'IA",
+        "items": [
+          { "date": "Années 1760", "event": "Début de la **révolution industrielle** en Grande-Bretagne : mécanisation du textile, machine à vapeur." },
+          { "date": "1811-1816", "event": "Les **luddites** brisent les machines textiles qui menacent leurs emplois." },
+          { "date": "1830", "event": "Ligne de chemin de fer **Liverpool-Manchester**, l'une des premières lignes de voyageurs." },
+          { "date": "1843", "event": "**Ada Lovelace** publie des notes sur la machine analytique de Babbage, souvent vues comme le premier programme informatique." },
+          { "date": "1913", "event": "**Henry Ford** installe la chaîne de montage (assembly line) pour produire la Ford T." },
+          { "date": "1950", "event": "**Alan Turing** se demande si les machines peuvent penser (test de Turing)." },
+          { "date": "1989", "event": "**Tim Berners-Lee** propose le **World Wide Web** au CERN." },
+          { "date": "2022", "event": "Lancement de **ChatGPT** : l'IA générative arrive dans la vie quotidienne." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Toute révolution a ses résistances",
+        "text": "Chaque révolution technique transforme le travail : on passe d'une société artisanale (crafts-based society) à une économie dominée par l'industrie (manufacturing-dominated economy), puis par les services et le numérique. Elle crée des richesses, mais aussi des perdants. Les **luddites** au début du XIXe siècle, le mouvement **Arts and Crafts** de William Morris à la fin du XIXe siècle (retour au travail artisanal), ou aujourd'hui les inquiétudes face à l'**automatisation** et à l'**intelligence artificielle** (emplois menacés, désinformation, surveillance) sont autant de « contre-révolutions ». La question n'est pas d'arrêter le progrès, mais de le rendre **centré sur l'humain** (human-centred)."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : science, espace, énergie",
+        "items": [
+          { "term": "a breakthrough / an advance", "definition": "une percée, une découverte majeure / un progrès" },
+          { "term": "a knock-on effect", "definition": "une répercussion, un effet domino" },
+          { "term": "to be worth the cost", "definition": "valoir le coût" },
+          { "term": "aerospace engineering", "definition": "l'ingénierie aérospatiale" },
+          { "term": "a reusable rocket", "definition": "une fusée réutilisable" },
+          { "term": "space tourism / commercial space travel", "definition": "le tourisme spatial / les vols spatiaux commerciaux" },
+          { "term": "space debris / space junk", "definition": "les débris spatiaux" },
+          { "term": "a (un)manned mission", "definition": "une mission habitée (non habitée)" },
+          { "term": "to dock", "definition": "s'amarrer (à une station spatiale)" },
+          { "term": "a (non-)binding agreement", "definition": "un accord (non) contraignant" },
+          { "term": "fossil fuels / renewable energy", "definition": "les énergies fossiles / les énergies renouvelables" },
+          { "term": "an offshore wind farm", "definition": "un parc éolien en mer" },
+          { "term": "to decarbonise", "definition": "décarboner" },
+          { "term": "the energy grid", "definition": "le réseau électrique" },
+          { "term": "nuclear waste", "definition": "les déchets nucléaires" },
+          { "term": "to soar / to plummet", "definition": "monter en flèche / chuter brutalement" }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : bioéthique et révolutions",
+        "items": [
+          { "term": "eugenics", "definition": "l'eugénisme" },
+          { "term": "gene therapy / gene editing", "definition": "la thérapie génique / la modification du génome" },
+          { "term": "to clone / cloning", "definition": "cloner / le clonage" },
+          { "term": "a saviour sibling", "definition": "un « bébé-médicament »" },
+          { "term": "human enhancement", "definition": "l'amélioration, l'« augmentation » de l'être humain" },
+          { "term": "a bioethicist", "definition": "un spécialiste de bioéthique" },
+          { "term": "human / humane", "definition": "humain (de l'espèce humaine) / humain, plein d'humanité" },
+          { "term": "to play God", "definition": "se prendre pour Dieu" },
+          { "term": "tech-savvy", "definition": "à l'aise avec la technologie" },
+          { "term": "to upgrade", "definition": "améliorer, mettre à niveau" },
+          { "term": "a trailblazer / a forerunner", "definition": "un pionnier / un précurseur" },
+          { "term": "the dawn of", "definition": "l'aube de, le début de" },
+          { "term": "a catalyst for", "definition": "un catalyseur de, un déclencheur" },
+          { "term": "a caveat", "definition": "une réserve, une mise en garde" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Structures utiles pour en parler",
+        "columns": ["Pour…", "Structure", "Exemple"],
+        "rows": [
+          ["Peser le pour et le contre", "On the one hand… on the other hand…", "On the one hand, gene editing could cure diseases; on the other hand, it could be used to design babies."],
+          ["Exprimer une hypothèse", "If + prétérit, would + base verbale", "If space mining became common, conflicts might break out."],
+          ["Exprimer une obligation morale", "should / ought to / must", "Scientists ought to respect human dignity."],
+          ["Exprimer la probabilité dans le futur", "be likely to / may / might", "Space debris is likely to increase in the coming years."],
+          ["Mettre en garde", "unless / provided that", "Progress is useful provided that it respects the planet."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Human** (humain, de l'espèce) ≠ **humane** (humain au sens de bienveillant) : a humane treatment.",
+          "**Progress** et **research** sont indénombrables : *a progress*, *researches* sont faux. Dis **progress is**, **a piece of research**, **an advance**.",
+          "**Energy** se prononce /ˈenədʒi/ (le g est doux, accent sur la première syllabe).",
+          "**Technology** : la technologie ; **technique** : une méthode, un savoir-faire. Ne traduis pas « une technologie » par *a technic*.",
+          "**Scientist** = un scientifique ; **scientific** = l'adjectif. Ne dis pas *a scientific* pour une personne."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Corrige les erreurs : « Science made a big progress and the researches on genes give hopes for human treatments. »", "answer": "Science has made great progress (ou a major advance) and research on genes gives hope for humane (ou medical) treatments. Progress et research sont indénombrables ; « des traitements humains » au sens de bienveillants = humane." },
+          { "question": "Traduis : « Si les débris spatiaux continuaient à augmenter, certaines orbites deviendraient inutilisables. »", "answer": "If space debris kept increasing, some orbits would become unusable. (Hypothèse peu probable ou imaginaire : if + prétérit, would + base verbale. Space debris est indénombrable : le verbe est au singulier.)" },
+          { "question": "Complète avec : offshore, decarbonise, fossil, grid. a) Scotland wants to … its economy. b) Hywind is a floating … wind farm. c) Oil and coal are … fuels. d) The electricity … must be modernised.", "answer": "a) decarbonise ; b) offshore ; c) fossil ; d) grid." },
+          { "question": "Explique en anglais, en 3 ou 4 phrases, pourquoi on parle d'un « New Space ».", "answer": "Exemple : During the Cold War, space exploration was led by states, such as the USA and the USSR. Today, private companies founded by billionaires, like SpaceX or Blue Origin, build reusable rockets and sell space tourism. This is called the « New Space ». It raises the question of who owns space, since the Outer Space Treaty of 1967 says that no nation can claim it." },
+          { "question": "Expression (100 à 120 mots) : « Should scientists be allowed to edit human genes? »", "answer": "Exemple : Gene editing is one of the greatest breakthroughs of our time. On the one hand, it could cure serious genetic diseases and save thousands of lives. On the other hand, it could lead to « designer babies » chosen for their intelligence or their appearance, which reminds us of eugenics. In 2018, the birth of genetically modified twins in China shocked scientists all over the world. In my opinion, gene editing should be allowed only to treat diseases, and it should be strictly controlled by international rules. As Mary Shelley showed in Frankenstein, scientists must take responsibility for what they create." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que dit le traité de l'espace de 1967 ?", "choix": ["Les entreprises privées sont propriétaires de la Lune", "Aucun État ne peut s'approprier l'espace", "Seuls les États-Unis peuvent explorer l'espace", "Le tourisme spatial est interdit"], "reponse": 1, "explication": "L'Outer Space Treaty interdit toute appropriation nationale de l'espace, qui doit profiter à toute l'humanité." },
+    { "question": "Quelle est la particularité de Hywind Scotland (2017) ?", "choix": ["C'est la première centrale nucléaire écossaise", "C'est un gisement de pétrole", "C'est le premier parc éolien flottant au monde", "C'est une centrale à charbon"], "reponse": 2, "explication": "Hywind, au large de Peterhead, est le premier parc éolien commercial à turbines flottantes." },
+    { "question": "Qui a inventé le mot « eugenics » en 1883 ?", "choix": ["Charles Darwin", "Alan Turing", "Mary Shelley", "Francis Galton"], "reponse": 3, "explication": "Francis Galton, cousin de Darwin, voulait « améliorer » l'espèce humaine en contrôlant la reproduction." },
+    { "question": "Que signifie « space debris » ?", "choix": ["Les débris spatiaux", "La conquête spatiale", "Une station spatiale", "Un lancement raté"], "reponse": 0, "explication": "Debris (indénombrable) = débris ; on dit aussi space junk." },
+    { "question": "Qui étaient les luddites ?", "choix": ["Des inventeurs de machines à vapeur", "Des ouvriers qui brisaient les machines textiles", "Des astronautes britanniques", "Des défenseurs de l'eugénisme"], "reponse": 1, "explication": "Entre 1811 et 1816, ces ouvriers anglais détruisent les machines qui menacent leurs emplois." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Science has made a great progress.", "Science has made great progresses.", "Science has made many progress.", "Science has made great progress."], "reponse": 3, "explication": "Progress est indénombrable : ni a, ni pluriel." },
+    { "question": "Dans quel roman de 1818 un savant crée-t-il une créature qui lui échappe ?", "choix": ["Frankenstein", "Brave New World", "Never Let Me Go", "Animal Farm"], "reponse": 0, "explication": "Frankenstein; or, The Modern Prometheus, de Mary Shelley, sur la responsabilité du savant." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "NASA : la mission Apollo 11", "url": "https://www.nasa.gov/mission/apollo-11/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

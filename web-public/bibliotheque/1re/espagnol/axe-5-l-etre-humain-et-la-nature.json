@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "id": "espagnol/axe-5-l-etre-humain-et-la-nature",
+  "titre": "Axe 5 : L'être humain et la nature",
+  "theme": "Axes culturels",
+  "resume": "La nature dans la culture hispanique, sa préservation et les effets de sa surexploitation (Doñana, Mar Menor, Amazonie, lithium) : vocabulaire traduit, repères culturels, structures pour alerter et proposer, exercices.",
+  "dureeMin": 45,
+  "motsCles": ["l'être humain et la nature", "medio ambiente", "biodiversidad", "Pachamama", "Doñana", "Mar Menor", "Horacio Quiroga", "deforestación", "litio", "sequía"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Des forêts tropicales aux déserts, les paysages du monde hispanique façonnent les **modes de vie**, les **croyances** et les **œuvres d'art**. L'être humain cherche à vivre en harmonie avec la nature, mais aussi à l'exploiter, parfois jusqu'à la détruire.",
+        "Objets d'étude possibles : **la nature au cœur de la culture hispanique**, **la préservation du milieu naturel**, **les conséquences de la surexploitation**.",
+        "Repères : la **Pachamama** andine, les contes de **Horacio Quiroga**, l'Équateur qui reconnaît les **droits de la nature** (2008), **Doñana** et le **Mar Menor** en Espagne, la **déforestation** amazonienne, le **triangle du lithium**.",
+        "Pour alerter et proposer : **hay que + infinitif**, **es urgente que + subjonctif**, **si seguimos así + futur**, l'**impératif** des campagnes de sensibilisation."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**¿Cómo conciliar desarrollo económico y respeto de la naturaleza?** Mère nourricière ou force hostile, la nature est au cœur des mythes et de la littérature hispaniques. Aujourd'hui, sécheresse, déforestation et course aux minerais rappellent que l'homme peut détruire ce qui le fait vivre." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Vocabulario" },
+      { "type": "definitions", "title": "Paysages et culture", "items": [
+        { "term": "la naturaleza", "definition": "la nature. **El paisaje** : le paysage." },
+        { "term": "la selva / el bosque", "definition": "la forêt tropicale, la jungle / la forêt, le bois." },
+        { "term": "el desierto / el volcán / el río", "definition": "le désert / le volcan / le fleuve, la rivière." },
+        { "term": "el océano / la costa", "definition": "l'océan / la côte." },
+        { "term": "las creencias / la mitología", "definition": "les croyances / la mythologie." },
+        { "term": "las leyendas / los relatos", "definition": "les légendes / les récits." },
+        { "term": "la Pachamama / la Madre Tierra", "definition": "la Terre-Mère, divinité des peuples andins." }
+      ] },
+      { "type": "definitions", "title": "Environnement et menaces", "items": [
+        { "term": "el medio ambiente", "definition": "l'environnement. **Medioambiental** : environnemental." },
+        { "term": "la biodiversidad / un ecosistema", "definition": "la biodiversité / un écosystème." },
+        { "term": "la contaminación / contaminar", "definition": "la pollution / polluer." },
+        { "term": "la amenaza / amenazar", "definition": "la menace / menacer." },
+        { "term": "la deforestación / talar", "definition": "la déforestation / abattre des arbres." },
+        { "term": "los recursos naturales / agotar", "definition": "les ressources naturelles / épuiser." },
+        { "term": "la escasez / la sequía", "definition": "la pénurie / la sécheresse." },
+        { "term": "el calentamiento climático / el cambio climático", "definition": "le réchauffement climatique / le changement climatique." },
+        { "term": "la extinción de las especies", "definition": "l'extinction des espèces. **Una especie en peligro de extinción** : une espèce menacée." },
+        { "term": "el incendio forestal", "definition": "le feu de forêt." },
+        { "term": "la minería / la extracción", "definition": "l'exploitation minière / l'extraction (del oro, del litio, del petróleo)." },
+        { "term": "los residuos / la basura", "definition": "les déchets / les ordures. **Tirar basura** : jeter des ordures." }
+      ] },
+      { "type": "definitions", "title": "Agir", "items": [
+        { "term": "proteger / preservar / conservar", "definition": "protéger / préserver / conserver (attention : **protejo**, avec j)." },
+        { "term": "ahorrar agua / energía", "definition": "économiser l'eau / l'énergie." },
+        { "term": "reciclar / el reciclaje", "definition": "recycler / le recyclage." },
+        { "term": "el turismo responsable", "definition": "le tourisme responsable. **El ecoturismo** : l'écotourisme." },
+        { "term": "un ecologista / un activista", "definition": "un écologiste / un militant." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Lo que hay que saber" },
+      { "type": "definitions", "title": "La nature dans la culture", "items": [
+        { "term": "La Pachamama", "definition": "Dans les Andes, la **Terre-Mère** qui nourrit les hommes : on lui fait des offrandes, notamment au mois d'août. Cette vision du monde inspire les lois sur les droits de la nature." },
+        { "term": "Horacio Quiroga (1878-1937)", "definition": "Écrivain uruguayen installé dans la jungle de **Misiones** (Argentine) : ses **Cuentos de la selva** (1918) mettent en scène des animaux ; dans ses récits pour adultes, la nature est souvent hostile et mortelle." },
+        { "term": "Popocatépetl e Iztaccíhuatl", "definition": "Selon une légende mexicaine, ces deux volcans voisins sont un guerrier veillant sur sa bien-aimée endormie." },
+        { "term": "Joaquín Sorolla et Frida Kahlo", "definition": "Le Valencien **Sorolla** peint la lumière de la mer Méditerranée ; la Mexicaine **Frida Kahlo** entoure ses autoportraits de plantes et d'animaux." },
+        { "term": "Las islas Galápagos", "definition": "Archipel de l'**Équateur** à la faune unique (tortues géantes, iguanes marins) : leur observation par **Charles Darwin** en 1835 a nourri sa théorie de l'évolution." }
+      ] },
+      { "type": "definitions", "title": "Protéger ou surexploiter ?", "items": [
+        { "term": "Los derechos de la naturaleza", "definition": "La **Constitution de l'Équateur (2008)** est la première au monde à reconnaître des droits à la nature (Pacha Mama). La Bolivie adopte en 2010 une loi sur les droits de la **Madre Tierra**." },
+        { "term": "Doñana (Andalucía)", "definition": "Parc national et zone humide, patrimoine mondial de l'Unesco, refuge pour les oiseaux migrateurs. Il est menacé par l'assèchement de sa nappe d'eau, pompée notamment par des **puits illégaux** pour l'irrigation des cultures de fraises." },
+        { "term": "El Mar Menor (Murcia)", "definition": "Lagune salée polluée par les engrais agricoles (poissons morts). En **2022**, une loi lui reconnaît une **personnalité juridique** : une première en Europe pour un écosystème." },
+        { "term": "La Amazonía", "definition": "La forêt amazonienne s'étend aussi au Pérou, en Colombie, en Bolivie, en Équateur et au Venezuela. Déforestation, braconnage et **orpaillage illégal** (pollution au mercure, au Pérou par exemple) la menacent." },
+        { "term": "Berta Cáceres", "definition": "Militante écologiste autochtone (lenca) du **Honduras**, opposée à un projet de barrage sur un fleuve sacré ; elle est assassinée en 2016." },
+        { "term": "El Yasuní (Ecuador)", "definition": "Parc amazonien d'une biodiversité exceptionnelle. En **2023**, les Équatoriens votent par référendum pour arrêter l'exploitation pétrolière dans une partie du parc." },
+        { "term": "El triángulo del litio", "definition": "Les **salares** d'Argentine, de Bolivie et du Chili contiennent une grande partie des réserves de lithium, indispensable aux batteries : une richesse qui consomme beaucoup d'eau dans des régions arides." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Estructuras útiles" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["dire ce qu'il faut faire", "hay que + infinitif", "**Hay que** proteger los humedales."],
+        ["exprimer l'urgence", "es urgente que + subjonctif", "**Es urgente que** los gobiernos **actúen**."],
+        ["prévoir une conséquence", "si + présent, futur", "**Si seguimos** así, el Mar Menor **morirá**."],
+        ["conseiller", "deberíamos + infinitif", "**Deberíamos** consumir menos agua."],
+        ["lancer un slogan", "impératif / no + subjonctif", "**¡Ahorra** agua! **¡No tires** basura en la playa!"],
+        ["exprimer l'indignation", "me indigna que + subjonctif", "**Me indigna que** se **destruya** la selva."],
+        ["proposer une solución", "haría falta que + subjonctif imparfait", "**Haría falta que** los turistas **respetaran** las playas."]
+      ] },
+      { "type": "methode", "title": "Rédiger un appel ou un slogan pour l'environnement", "steps": [
+        "Je choisis un problème précis et un lieu (la sequía en Andalucía, la deforestación en la Amazonía).",
+        "J'interpelle le lecteur avec une question ou une exclamation (¿Sabías que…? ¡Basta ya!).",
+        "Je donne un ou deux faits pour convaincre.",
+        "Je propose des gestes concrets à l'impératif (tú ou vosotros).",
+        "Je termine par un slogan court et rythmé."
+      ], "example": "¿Sabías que en Doñana el agua desaparece? Cada año, pozos ilegales vacían el acuífero para regar los campos de fresas y las lagunas se secan. ¡Actúa! Infórmate sobre el origen de lo que compras, ahorra agua en casa y no olvides que los pájaros no tienen otro refugio. Doñana es de todos: ¡protégela!" },
+      { "type": "attention", "title": "", "items": [
+        "**Proteger**, **coger**, **escoger** : g devient j devant a et o (**protejo**, **proteja**).",
+        "**El agua** prend l'article masculin au singulier car le mot commence par un a tonique, mais reste **féminin** : el agua **limpia**, las aguas.",
+        "À l'impératif affirmatif, les pronoms se collent au verbe : **protégela** (accent écrit pour garder l'accent tonique) ; à la défense, ils se placent avant : **no la destruyas**.",
+        "**Talar** = abattre des arbres ; **tallar** = sculpter, tailler."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez à la défense (no + subjonctif) : « ¡Tira la basura al río! »", "answer": "**¡No tires la basura al río!**" },
+        { "question": "Complétez au subjonctif : « Es urgente que nosotros (ahorrar) agua. »", "answer": "**ahorremos** (subjonctif présent de ahorrar, 1re personne du pluriel)." },
+        { "question": "Traduisez : « Si nous continuons ainsi, beaucoup d'espèces disparaîtront. »", "answer": "**Si seguimos así, muchas especies desaparecerán.** (si + présent de l'indicatif, puis futur.)" },
+        { "question": "Expliquez en espagnol ce qui menace Doñana (2 phrases).", "answer": "Exemple : **Doñana es un parque nacional de Andalucía con muchas aves. Está amenazado por la sequía y por los pozos ilegales que sacan el agua para regar los cultivos de fresas.**" },
+        { "question": "Expression écrite (10 lignes) : ¿Hay que dar derechos a la naturaleza? Appuyez-vous sur des exemples.", "answer": "Plan possible : 1) oui : c'est une façon de la protéger juridiquement (Constitution de l'Équateur en 2008, Mar Menor en 2022) et cela rejoint la vision andine de la Pachamama ; 2) limites : une loi ne suffit pas si personne ne la fait respecter (puits illégaux de Doñana) ; 3) il faut aussi changer nos habitudes. Utilisez hay que, es necesario que + subjonctif, aunque, si + présent + futur." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel pays a été le premier à reconnaître des droits à la nature dans sa Constitution (2008) ?", "choix": ["L'Espagne", "Le Mexique", "Le Chili", "L'Équateur"], "reponse": 3, "explication": "La Constitution équatorienne de 2008 reconnaît les droits de la nature (Pacha Mama)." },
+    { "question": "Que signifie « la sequía » ?", "choix": ["La sécheresse", "La forêt", "La pénurie de nourriture", "La récolte"], "reponse": 0, "explication": "La sequía = la sécheresse ; la escasez = la pénurie." },
+    { "question": "Qu'est-ce que la Pachamama ?", "choix": ["Une danse mexicaine", "La Terre-Mère des peuples andins", "Un volcan de l'Équateur", "Une réserve naturelle chilienne"], "reponse": 1, "explication": "C'est la Terre-Mère nourricière dans la culture andine." },
+    { "question": "Pourquoi le Mar Menor est-il célèbre depuis 2022 ?", "choix": ["C'est devenu un parc national", "Il a été asséché", "Une loi lui a reconnu une personnalité juridique", "On y a découvert du lithium"], "reponse": 2, "explication": "C'est le premier écosystème européen doté d'une personnalité juridique." },
+    { "question": "Complétez : « ¡No … basura en el bosque! »", "choix": ["tira", "tires", "tiras", "tirar"], "reponse": 1, "explication": "La défense se forme avec no + subjonctif présent : no tires." },
+    { "question": "Quel écrivain uruguayen a écrit les « Cuentos de la selva » ?", "choix": ["Mario Benedetti", "Jorge Luis Borges", "Horacio Quiroga", "Pablo Neruda"], "reponse": 2, "explication": "Horacio Quiroga vivait dans la jungle de Misiones, en Argentine." },
+    { "question": "Quels pays forment le « triangle du lithium » ?", "choix": ["Argentine, Bolivie, Chili", "Pérou, Équateur, Colombie", "Mexique, Guatemala, Honduras", "Espagne, Portugal, Maroc"], "reponse": 0, "explication": "Leurs salares d'altitude contiennent une grande partie des réserves mondiales de lithium." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Espagnol, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65258/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

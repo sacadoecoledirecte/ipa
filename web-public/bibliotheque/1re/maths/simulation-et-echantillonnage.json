@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "id": "maths/simulation-et-echantillonnage",
+  "titre": "Expérimentations : simuler une variable aléatoire, moyenne d'un échantillon",
+  "theme": "Probabilités et statistiques",
+  "resume": "Simuler une variable aléatoire avec Python ou un tableur, calculer la moyenne d'un échantillon de taille n, observer sa fluctuation autour de l'espérance et la proportion d'échantillons pour lesquels l'écart est au plus 2σ/√n.",
+  "dureeMin": 35,
+  "motsCles": ["simulation", "échantillon", "moyenne d'un échantillon", "fluctuation d'échantillonnage", "espérance", "écart type", "2σ/√n", "Python", "random", "tableur", "estimation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Simuler** une variable aléatoire X, c'est produire avec un ordinateur des valeurs qui suivent la loi de X (avec random() ou randint en Python, ALEA() dans un tableur).",
+        "Un **échantillon de taille n** de X est une liste de n valeurs obtenues en répétant n fois l'expérience de façon indépendante. Sa **moyenne m** est la moyenne de ces n valeurs.",
+        "La moyenne m **change d'un échantillon à l'autre** : c'est la fluctuation d'échantillonnage. Plus n est grand, plus m a tendance à être proche de l'**espérance μ = E(X)**.",
+        "Avec σ l'écart type de X, on observe en simulant que, pour n assez grand, **environ 95 %** des échantillons de taille n vérifient **|m − μ| ≤ 2σ/√n**.",
+        "Quand n est multiplié par 4, l'écart 2σ/√n est divisé par 2 : la précision progresse lentement.",
+        "C'est le principe de l'**estimation** : on estime une espérance inconnue (ou la moyenne d'une population) par la moyenne observée sur un échantillon."
+      ] },
+      { "type": "partie", "title": "Simuler", "subtitle": "Python et tableur" },
+      { "type": "tableau", "title": "Les outils de simulation", "columns": ["Outil", "Instruction", "Résultat"], "rows": [
+        ["Python (from random import random)", "random()", "nombre décimal au hasard dans [0 ; 1["],
+        ["Python (from random import randint)", "randint(1, 6)", "entier au hasard entre 1 et 6, bornes comprises"],
+        ["Python", "1 if random() < p else 0", "1 avec probabilité p, 0 sinon : épreuve de Bernoulli"],
+        ["Tableur", "=ALEA()", "nombre au hasard dans [0 ; 1["],
+        ["Tableur", "=ALEA.ENTRE.BORNES(1;6)", "entier au hasard entre 1 et 6"],
+        ["Tableur", "=SI(ALEA()<0,3;1;0)", "1 avec probabilité 0,3, 0 sinon"]
+      ] },
+      { "type": "code", "title": "Simuler une variable aléatoire et la moyenne d'un échantillon", "language": "python", "code": "from random import randint\n\ndef X():                 # gain au jeu : 10 € pour un 6, 2 € pour 4 ou 5, -3 € sinon\n    d = randint(1, 6)\n    if d == 6:\n        return 10\n    elif d >= 4:\n        return 2\n    else:\n        return -3\n\ndef moyenne_echantillon(n):\n    s = 0\n    for k in range(n):\n        s = s + X()\n    return s / n\n\nprint(moyenne_echantillon(100))     # par exemple 0.93, puis 0.07, puis 1.06...\nprint(moyenne_echantillon(10000))   # par exemple 0.846, toujours proche de 0.83", "explanation": "La fonction X simule une partie du jeu de dé étudié dans la fiche sur les variables aléatoires, d'espérance μ = 5/6 ≈ 0,83 et d'écart type σ ≈ 4,67. Avec n = 100, les moyennes obtenues varient beaucoup d'un échantillon à l'autre ; avec n = 10 000, elles restent très proches de 0,83." },
+      { "type": "code", "title": "Proportion d'échantillons tels que |m − μ| ≤ 2σ/√n", "language": "python", "code": "from math import sqrt\n\ndef proportion(N, n, mu, sigma):\n    c = 0\n    for k in range(N):                    # N échantillons\n        m = moyenne_echantillon(n)        # de taille n\n        if abs(m - mu) <= 2 * sigma / sqrt(n):\n            c = c + 1\n    return c / N\n\nmu = 5 / 6\nsigma = sqrt(785 / 36)\nprint(proportion(2000, 100, mu, sigma))   # par exemple 0.9605", "explanation": "On simule N = 2 000 échantillons de taille n = 100 et on compte ceux dont la moyenne est à une distance au plus 2σ/√n ≈ 0,93 de μ. Dans nos essais, on a obtenu des proportions entre 0,95 et 0,965 pour n = 10, 25, 100 et 400 : environ 95 % des échantillons. abs calcule la valeur absolue." },
+      { "type": "partie", "title": "Interpréter", "subtitle": "Fluctuation et estimation" },
+      { "type": "methode", "title": "Exploiter le critère 2σ/√n", "steps": [
+        "Calculer (ou lire) μ = E(X) et σ = σ(X).",
+        "Calculer 2σ/√n pour la taille d'échantillon n considérée.",
+        "En déduire l'intervalle [μ − 2σ/√n ; μ + 2σ/√n], qui contient la moyenne d'environ 95 % des échantillons de taille n.",
+        "Si une moyenne observée tombe loin en dehors, se demander si le modèle (la loi supposée de X) est le bon."
+      ], "example": "Pour le jeu de dé avec n = 100 : 2σ/√n ≈ 2 × 4,67/10 ≈ 0,93. Environ 95 % des moyennes d'échantillons de 100 parties sont dans [0,83 − 0,93 ; 0,83 + 0,93] ≈ [−0,10 ; 1,77]. Avec n = 400, l'écart devient environ 0,47 : deux fois plus petit." },
+      { "type": "texte", "title": "Pourquoi c'est important", "text": "En pratique, on ne connaît souvent pas l'espérance : durée de vie moyenne d'une ampoule, taille moyenne des adolescents d'un pays, gain moyen d'un jeu. On observe alors un échantillon et on utilise sa moyenne comme estimation. Les simulations montrent que cette estimation est d'autant plus fiable que l'échantillon est grand, et que l'erreur typique est de l'ordre de σ/√n.\n\nLe même travail peut être fait sur une population statistique : tirer au hasard n individus et calculer la moyenne observée d'une variable donne une estimation de la moyenne de toute la population." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "La proportion d'environ 95 % est une observation faite par simulation (pour n assez grand), pas une certitude pour chaque échantillon.",
+        "Deux exécutions d'un programme de simulation ne donnent pas les mêmes résultats : c'est normal.",
+        "randint(1, 6) inclut 6 ; random() ne prend jamais la valeur 1.",
+        "La précision dépend de √n : passer de 100 à 200 valeurs ne divise pas l'écart par 2, il faut passer à 400.",
+        "Ne pas confondre N (nombre d'échantillons simulés) et n (taille de chaque échantillon)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Écrire une fonction bernoulli(p) qui renvoie 1 avec la probabilité p et 0 sinon, puis une fonction frequence(n, p) qui renvoie la moyenne d'un échantillon de taille n de cette variable.", "answer": "def bernoulli(p): if random() < p: return 1 ; return 0. def frequence(n, p): s = 0 ; pour k dans range(n) : s = s + bernoulli(p) ; return s / n. La moyenne de l'échantillon est la fréquence des succès ; avec n = 10 000 et p = 0,3, on obtient par exemple 0,3074." },
+        { "question": "Une variable X a pour espérance 50 et pour écart type 10. Calculer 2σ/√n pour n = 25, puis pour n = 100. Interpréter.", "answer": "n = 25 : 2 × 10/5 = 4 ; n = 100 : 2 × 10/10 = 2. Environ 95 % des échantillons de taille 25 ont une moyenne dans [46 ; 54], et environ 95 % de ceux de taille 100 dans [48 ; 52]." },
+        { "question": "Quelle taille d'échantillon faut-il pour que 2σ/√n soit 3 fois plus petit qu'avec n = 50 ?", "answer": "Il faut multiplier √n par 3, donc n par 9 : n = 450." },
+        { "question": "On lance 1 000 fois une pièce supposée équilibrée et on obtient 580 « pile ». Pour X qui vaut 1 pour pile et 0 sinon, μ = 0,5 et σ = 0,5. Ce résultat est-il surprenant ?", "answer": "2σ/√n = 2 × 0,5/√1000 ≈ 0,032. Environ 95 % des échantillons ont une fréquence dans [0,468 ; 0,532]. La fréquence observée 0,58 est nettement en dehors : on peut douter que la pièce soit équilibrée." },
+        { "question": "Que fait l'instruction Python abs(m - mu) <= 2 * sigma / sqrt(n) ?", "answer": "Elle teste si la distance entre la moyenne m de l'échantillon et l'espérance mu est inférieure ou égale à 2σ/√n. Elle vaut True ou False (un booléen)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En Python, randint(1, 4) renvoie :", "choix": ["un entier entre 1 et 3", "un décimal entre 1 et 4", "un entier entre 1 et 4, bornes comprises", "toujours 1 ou 4"], "reponse": 2, "explication": "randint(a, b) renvoie un entier au hasard de a à b inclus." },
+    { "question": "Quand la taille n de l'échantillon augmente, la moyenne de l'échantillon :", "choix": ["a tendance à se rapprocher de l'espérance", "s'éloigne de l'espérance", "devient égale à 0", "ne change jamais"], "reponse": 0, "explication": "C'est l'idée de la loi des grands nombres, observée par simulation." },
+    { "question": "Avec σ = 6 et n = 36, que vaut 2σ/√n ?", "choix": ["1", "12", "1/3", "2"], "reponse": 3, "explication": "2 × 6/√36 = 12/6 = 2." },
+    { "question": "Pour diviser par 2 l'écart 2σ/√n, il faut :", "choix": ["doubler n", "multiplier n par 4", "diviser n par 2", "doubler σ"], "reponse": 1, "explication": "√(4n) = 2√n." },
+    { "question": "Environ quelle proportion des échantillons vérifient |m − μ| ≤ 2σ/√n, d'après les simulations ?", "choix": ["50 %", "68 %", "95 %", "100 %"], "reponse": 2, "explication": "On observe environ 95 % pour n assez grand." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Loi des grands nombres (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_des_grands_nombres" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

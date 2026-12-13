@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "id": "maths-commun/automatismes-calcul-numerique-et-algebrique",
+  "titre": "Automatismes : calcul numérique et algébrique",
+  "theme": "Automatismes",
+  "resume": "Fractions, puissances, écriture scientifique, ordres de grandeur, conversions, développer et factoriser, résoudre une équation simple et trouver le signe d'une expression : les réflexes de calcul sans calculatrice.",
+  "dureeMin": 50,
+  "motsCles": ["automatismes", "fractions", "puissances", "écriture scientifique", "ordre de grandeur", "conversions", "développer", "factoriser", "identités remarquables", "équation", "équation produit nul", "tableau de signes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Pour **additionner** deux fractions, on les met au même dénominateur ; pour **multiplier**, on multiplie numérateurs et dénominateurs ; pour **diviser**, on multiplie par l'inverse.",
+        "Puissances : aⁿ × aᵐ = aⁿ⁺ᵐ, aⁿ / aᵐ = aⁿ⁻ᵐ, (aⁿ)ᵐ = aⁿˣᵐ, a⁰ = 1 et a⁻ⁿ = 1 / aⁿ (a non nul).",
+        "Les trois **identités remarquables** : (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², (a + b)(a − b) = a² − b².",
+        "Un **produit est nul** si et seulement si l'un de ses facteurs est nul.",
+        "x² = a a deux solutions √a et −√a si a > 0, une seule (0) si a = 0, aucune si a < 0.",
+        "ax + b (a non nul) s'annule en x = −b/a et a **le signe de a à droite** de cette valeur."
+      ] },
+      { "type": "partie", "title": "Calcul numérique", "subtitle": "Fractions, puissances, écritures d'un nombre" },
+      { "type": "formules", "title": "Fractions", "items": [
+        { "formula": "a/b + c/b = (a + c)/b", "legend": "Même dénominateur : on additionne les numérateurs. Sinon, on réduit d'abord au même dénominateur." },
+        { "formula": "(a/b) × (c/d) = (a × c)/(b × d)", "legend": "Produit de deux fractions. Simplifier avant de multiplier quand c'est possible." },
+        { "formula": "(a/b) ÷ (c/d) = (a/b) × (d/c)", "legend": "Diviser par une fraction, c'est multiplier par son inverse (c et d non nuls)." }
+      ] },
+      { "type": "exemple", "title": "Trois calculs de fractions", "statement": "Calculer A = 2/3 + 1/4, B = (3/4) × (2/9) et C = (5/6) ÷ (10/3).", "solution": "A = 8/12 + 3/12 = **11/12**. B = 6/36 = **1/6**. C = (5/6) × (3/10) = 15/60 = **1/4**." },
+      { "type": "tableau", "title": "Écritures d'un même nombre à connaître", "columns": ["Fraction", "Décimal", "Pourcentage"], "rows": [
+        ["1/2", "0,5", "50 %"],
+        ["1/4", "0,25", "25 %"],
+        ["3/4", "0,75", "75 %"],
+        ["1/5", "0,2", "20 %"],
+        ["1/8", "0,125", "12,5 %"],
+        ["1/10", "0,1", "10 %"],
+        ["1/3", "environ 0,333", "environ 33,3 %"]
+      ] },
+      { "type": "liste", "title": "Puissances de 10 et écriture scientifique", "items": [
+        "10³ = 1 000 ; 10⁻³ = 0,001 ; 10⁰ = 1.",
+        "10⁵ × 10⁻³ = 10² ; 10⁷ / 10⁻² = 10⁹ ; (10³)² = 10⁶.",
+        "L'**écriture scientifique** d'un nombre positif est a × 10ⁿ avec 1 ≤ a < 10 et n entier : 35 000 = 3,5 × 10⁴ et 0,00042 = 4,2 × 10⁻⁴.",
+        "Pour comparer deux nombres en écriture scientifique, on compare d'abord les puissances de 10, puis les nombres a."
+      ] },
+      { "type": "liste", "title": "Ordres de grandeur, vraisemblance et conversions", "items": [
+        "Un **ordre de grandeur** s'obtient en arrondissant grossièrement : 49,8 × 201 ≈ 50 × 200 = 10 000. Il sert à contrôler un résultat.",
+        "Comparer deux nombres : on étudie le signe de leur **différence**, ou, s'ils sont strictement positifs, on compare leur **quotient** à 1.",
+        "Longueurs : 1 km = 1 000 m ; aires : 1 m² = 10 000 cm² ; volumes : 1 m³ = 1 000 dm³ = 1 000 L et 1 dm³ = 1 L.",
+        "Durées : 1 h = 60 min ; 2,5 h = 2 h 30 min ; 100 min = 1 h 40 min = 5/3 h.",
+        "Vitesses : 1 m/s = 3,6 km/h, donc 90 km/h = 90 / 3,6 = 25 m/s."
+      ] },
+      { "type": "partie", "title": "Calcul algébrique", "subtitle": "Développer, factoriser, isoler une variable" },
+      { "type": "propriete", "label": "Règles", "title": "Signes et identités", "text": "−(a + b) = −a − b et −(a − b) = b − a. Identités remarquables : (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Lues de gauche à droite, elles **développent** ; lues de droite à gauche, elles **factorisent**.", "example": "(x − 3)² = x² − 6x + 9 ; (2x + 1)(2x − 1) = 4x² − 1 ; x² − 9 = (x − 3)(x + 3) ; x² − 10x + 25 = (x − 5)²." },
+      { "type": "methode", "title": "Factoriser par un facteur commun", "steps": [
+        "Repérer le facteur présent dans chaque terme (un nombre, x, une parenthèse).",
+        "Le mettre devant une parenthèse.",
+        "Écrire dans la parenthèse ce qui reste de chaque terme, puis vérifier en redéveloppant."
+      ], "example": "4x² + 6x = 2x × 2x + 2x × 3 = 2x(2x + 3). Vérification : 2x(2x + 3) = 4x² + 6x." },
+      { "type": "methode", "title": "Isoler une variable dans une formule", "steps": [
+        "Repérer la lettre à isoler.",
+        "Faire la même opération des deux côtés de l'égalité pour « défaire » ce qui l'entoure (addition, multiplication…).",
+        "Vérifier avec des valeurs simples."
+      ], "example": "Vitesse moyenne v = d / t. On multiplie par t : d = v × t, puis on divise par v : t = d / v. Avec d = 150 km et v = 100 km/h, t = 1,5 h." },
+      { "type": "partie", "title": "Équations et signes", "subtitle": "Résoudre, puis étudier un signe" },
+      { "type": "tableau", "title": "Les équations à résoudre de tête", "columns": ["Type", "Méthode", "Exemple"], "rows": [
+        ["ax + b = cx + d", "Regrouper les x d'un côté, les nombres de l'autre", "3x − 5 = x + 7 donne 2x = 12, donc x = 6"],
+        ["x² = a", "Deux solutions ±√a si a > 0 ; 0 si a = 0 ; aucune si a < 0", "x² = 16 : x = −4 ou x = 4 ; x² = −4 : aucune solution"],
+        ["a / x = b", "x non nul ; on obtient x = a / b (b non nul)", "12 / x = 3 donne x = 4"],
+        ["(ax + b)(cx + d) = 0", "Produit nul : ax + b = 0 ou cx + d = 0", "(x − 2)(3x + 6) = 0 : x = 2 ou x = −2"]
+      ] },
+      { "type": "methode", "title": "Dresser le signe d'une expression factorisée", "steps": [
+        "Trouver la valeur qui annule chaque facteur du premier degré.",
+        "Pour chaque facteur ax + b : signe de a à droite de −b/a, signe contraire à gauche.",
+        "Dans un tableau de signes, appliquer la règle des signes colonne par colonne (produit ou quotient).",
+        "Conclure en donnant les intervalles où l'expression est positive ou négative."
+      ], "example": "Signe de (x − 1)(x + 3). x − 1 s'annule en 1, x + 3 en −3. Pour x < −3 : (−) × (−) = + ; entre −3 et 1 : (−) × (+) = − ; pour x > 1 : (+) × (+) = +. Le produit est positif sur ]−∞ ; −3] et sur [1 ; +∞[, négatif sur [−3 ; 1]." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "(a + b)² n'est pas égal à a² + b² : il manque le double produit 2ab.",
+        "Quand on multiplie ou divise une inéquation par un nombre **négatif**, on **change le sens** : −2x > −6 donne x < 3.",
+        "x² = 9 a **deux** solutions : 3 et −3.",
+        "1/3 n'est pas égal à 0,33 : c'est une valeur approchée.",
+        "Pour simplifier une fraction, on divise par un **facteur** commun, jamais par un terme : (x + 6)/2 n'est pas égal à x + 3."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Écrire en écriture scientifique : 0,0075 et 48 × 10³.", "answer": "0,0075 = 7,5 × 10⁻³. 48 × 10³ = 4,8 × 10 × 10³ = 4,8 × 10⁴." },
+        { "question": "Comparer 7/9 et 0,78.", "answer": "0,78 = 39/50. 39/50 − 7/9 = (351 − 350)/450 = 1/450 > 0, donc 0,78 > 7/9." },
+        { "question": "Développer et réduire (x + 5)² − (x − 1)(x + 1).", "answer": "(x + 5)² = x² + 10x + 25 et (x − 1)(x + 1) = x² − 1. La différence vaut x² + 10x + 25 − x² + 1 = 10x + 26." },
+        { "question": "Résoudre 5x + 4 = 2x − 11, puis x² − 49 = 0.", "answer": "5x − 2x = −11 − 4, donc 3x = −15 et x = −5. Ensuite x² = 49, donc x = −7 ou x = 7 (ou bien (x − 7)(x + 7) = 0)." },
+        { "question": "Résoudre l'inéquation 4 − 2x ≥ 0 et en déduire le signe de 4 − 2x.", "answer": "−2x ≥ −4 donne x ≤ 2 (on divise par −2, le sens change). Donc 4 − 2x est positif pour x ≤ 2, nul en 2, négatif pour x > 2 (a = −2 est négatif : signe de a à droite de 2)." },
+        { "question": "L'aire d'un triangle est A = b × h / 2. Exprimer h en fonction de A et b, puis calculer h pour A = 24 cm² et b = 8 cm.", "answer": "2A = b × h donc h = 2A / b. Avec les valeurs : h = 48 / 8 = 6 cm." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien vaut 2/3 + 1/6 ?", "choix": ["3/9", "5/6", "1/2", "3/18"], "reponse": 1, "explication": "2/3 = 4/6, donc 4/6 + 1/6 = 5/6." },
+    { "question": "Combien vaut 10⁵ × 10⁻²?", "choix": ["10⁻¹⁰", "10⁷", "10³", "10²"], "reponse": 2, "explication": "On additionne les exposants : 5 + (−2) = 3." },
+    { "question": "Le développement de (x − 4)² est :", "choix": ["x² − 16", "x² + 16", "x² − 8x + 16", "x² − 4x + 16"], "reponse": 2, "explication": "(a − b)² = a² − 2ab + b² avec a = x et b = 4." },
+    { "question": "Les solutions de (x + 1)(2x − 6) = 0 sont :", "choix": ["−1 et 3", "1 et −3", "−1 et 6", "1 et 3"], "reponse": 0, "explication": "x + 1 = 0 donne x = −1 ; 2x − 6 = 0 donne x = 3." },
+    { "question": "L'équation x² = −9 a :", "choix": ["deux solutions, 3 et −3", "une solution, −3", "aucune solution", "une solution, 3"], "reponse": 2, "explication": "Un carré est toujours positif ou nul : il ne peut pas valoir −9." },
+    { "question": "−3x + 6 est positif pour :", "choix": ["x ≥ 2", "x ≤ 2", "x ≥ −2", "x ≤ −2"], "reponse": 1, "explication": "−3x + 6 ≥ 0 donne −3x ≥ −6, donc x ≤ 2 (on divise par −3 : le sens change)." },
+    { "question": "Une vitesse de 72 km/h correspond à :", "choix": ["7,2 m/s", "20 m/s", "259,2 m/s", "36 m/s"], "reponse": 1, "explication": "On divise par 3,6 : 72 / 3,6 = 20 m/s." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" },
+    { "titre": "Programme de mathématiques de seconde générale et technologique, automatismes (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602914A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

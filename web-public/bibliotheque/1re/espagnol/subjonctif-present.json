@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "id": "espagnol/subjonctif-present",
+  "titre": "Le subjonctif présent : formation et emplois",
+  "theme": "Grammaire",
+  "resume": "Former le subjonctif présent (règle de la 1re personne, verbes à diphtongue, affaiblissement, alternance, six irréguliers) et savoir quand l'employer : volonté, sentiment, jugement, doute, souhait, but, futur après cuando, hypothèse. Exercices corrigés.",
+  "dureeMin": 45,
+  "motsCles": ["subjonctif présent", "presente de subjuntivo", "ojalá", "no creo que", "para que", "cuando + subjonctif", "quizás", "volonté", "sea", "vaya"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Formation : on part de la **1re personne du présent de l'indicatif**, on enlève le **-o** et on met la **voyelle « inverse »** : -ar → **e** (hable) ; -er / -ir → **a** (coma, viva). Ainsi tengo → **tenga**, conozco → **conozca**.",
+        "Six irréguliers à savoir par cœur : **ser (sea), estar (esté), ir (vaya), saber (sepa), dar (dé), haber (haya)**.",
+        "On l'emploie après les verbes de **volonté**, de **sentiment**, les **jugements** (es importante que), le **doute** et les opinions **niées** (no creo que), **ojalá**, **para que**, et après **cuando** pour une action **future**.",
+        "Il sert aussi à la **défense** (no hables) et à l'impératif de politesse (hable usted)."
+      ] },
+      { "type": "tableau", "title": "Verbes réguliers", "columns": ["Personne", "hablar", "comer", "vivir"], "rows": [
+        ["yo", "hable", "coma", "viva"],
+        ["tú", "hables", "comas", "vivas"],
+        ["él, ella, usted", "hable", "coma", "viva"],
+        ["nosotros, as", "hablemos", "comamos", "vivamos"],
+        ["vosotros, as", "habléis", "comáis", "viváis"],
+        ["ellos, ellas, ustedes", "hablen", "coman", "vivan"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les verbes à modification", "text": "Irrégularité de la 1re personne conservée partout : tener → **tenga**, hacer → **haga**, decir → **diga**, poner → **ponga**, salir → **salga**, venir → **venga**, traer → **traiga**, conocer → **conozca**, oír → **oiga**, ver → **vea**, huir → **huya**.\nDiphtongue (« botte » comme au présent) : piense, pienses, piense, **pensemos, penséis**, piensen ; pueda… **podamos**.\nAffaiblissement à **toutes** les personnes : pida, pidas, pida, **pidamos, pidáis**, pidan.\nAlternance : sienta… **sintamos, sintáis** ; duerma… **durmamos, durmáis**.\nOrthographe : explicar → **explique**, llegar → **llegue**, empezar → **empiece**, coger → **coja**, seguir → **siga**.", "example": "Es necesario que conozcas a mis amigos y que vengas a la fiesta, aunque no duermas mucho." },
+      { "type": "tableau", "title": "Les six irréguliers", "columns": ["Verbe", "Subjonctif présent"], "rows": [
+        ["ser", "sea, seas, sea, seamos, seáis, sean"],
+        ["estar", "esté, estés, esté, estemos, estéis, estén"],
+        ["ir", "vaya, vayas, vaya, vayamos, vayáis, vayan"],
+        ["saber", "sepa, sepas, sepa, sepamos, sepáis, sepan"],
+        ["dar", "dé, des, dé, demos, deis, den"],
+        ["haber", "haya, hayas, haya, hayamos, hayáis, hayan"]
+      ] },
+      { "type": "tableau", "title": "Quand employer le subjonctif ?", "columns": ["Situation", "Déclencheurs", "Exemple"], "rows": [
+        ["volonté, ordre, demande, conseil", "querer que, pedir que, decir que (ordre), aconsejar que, prohibir que", "Quiero que **vengas**. Te pido que me **ayudes**."],
+        ["sentiment", "me alegra que, me molesta que, me da miedo que, me indigna que", "Me alegra que **estés** aquí."],
+        ["jugement impersonnel", "es importante / necesario / normal / una pena que", "Es importante que todos **voten**."],
+        ["opinion niée, doute", "no creo que, no pienso que, dudo que", "No creo que **sea** verdad."],
+        ["souhait", "ojalá, esperar que", "¡Ojalá **haga** buen tiempo!"],
+        ["but", "para que, a fin de que", "Te lo explico para que lo **entiendas**."],
+        ["action future (temps)", "cuando, en cuanto, hasta que, antes de que", "Cuando **llegues**, llámame."],
+        ["probabilité", "quizás, tal vez, puede que, es posible que", "Puede que **llueva** mañana."],
+        ["antécédent inconnu", "relative après un nom indéfini", "Busco a alguien que **hable** quechua."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Indicatif ou subjonctif : même mot, sens différent", "text": "**Creo que** + indicatif (j'affirme) / **No creo que** + subjonctif (je doute).\n**Cuando** + indicatif (habitude, passé) / **Cuando** + subjonctif (futur).\n**Aunque** + indicatif (fait réel : bien que) / **Aunque** + subjonctif (hypothèse : même si).\n**Decir que** + indicatif (rapporter) / **Decir que** + subjonctif (ordonner).", "example": "Creo que viene. / No creo que venga. Cuando llego, ceno. / Cuando llegue, cenaré. Aunque llueve, salgo. / Aunque llueva, saldré. Dice que estudia. / Me dice que estudie." },
+      { "type": "methode", "title": "Conjuguer un verbe au subjonctif présent", "steps": [
+        "Je vérifie si c'est un des six irréguliers (ser, estar, ir, saber, dar, haber).",
+        "Sinon, je conjugue la 1re personne du présent de l'indicatif (tengo, pienso, pido).",
+        "J'enlève le -o et j'ajoute les terminaisons inverses (-e pour -ar ; -a pour -er / -ir).",
+        "Pour nosotros et vosotros, je reviens au radical de l'infinitif si le verbe diphtongue (pensemos), mais je garde l'affaiblissement (pidamos).",
+        "Je vérifie l'orthographe (c → qu, g → gu, z → c devant e)."
+      ], "example": "Volver, ellos : vuelvo → vuelv- + an → vuelvan. Volver, nosotros : volvamos. Buscar, yo : busco → busqu- + e → busque." },
+      { "type": "attention", "title": "", "items": [
+        "**Es verdad que, es cierto que, está claro que** + **indicatif** (on affirme) ; **no es verdad que** + subjonctif.",
+        "**Ojalá** est toujours suivi du subjonctif : ¡Ojalá **puedas** venir!",
+        "**A lo mejor** (peut-être) est toujours suivi de l'**indicatif** : A lo mejor **viene**. Avec **quizás / tal vez**, les deux modes sont possibles.",
+        "« Il faut que je travaille » se dit **Tengo que trabajar** (obligation personnelle) ou **Es necesario que trabaje**, jamais « hay que que ».",
+        "**Esperar que** (souhaiter) + subjonctif : Espero que te **guste**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Conjuguez au subjonctif présent : yo (tener), tú (ir), nosotros (pedir), ellos (saber), usted (empezar).", "answer": "**tenga**, **vayas**, **pidamos**, **sepan**, **empiece**." },
+        { "question": "Complétez : « Mis padres quieren que yo (estudiar) medicina, pero no creo que (ser) mi vocación. »", "answer": "**estudie** (volonté) et **sea** (opinion niée)." },
+        { "question": "Indicatif ou subjonctif ? « Cuando (llegar) a Lima, te llamaré. » / « Cuando (llegar) a casa, siempre ceno. »", "answer": "**llegue** (action future → subjonctif) ; **llego** (habitude → indicatif)." },
+        { "question": "Traduisez : « J'espère que tu vas bien et que tu viendras cet été. »", "answer": "**Espero que estés bien y que vengas este verano.** (esperar que + subjonctif ; estar → estés ; venir → vengas.)" },
+        { "question": "Traduisez : « Je cherche un appartement qui ait une terrasse. » puis « J'ai trouvé un appartement qui a une terrasse. »", "answer": "**Busco un piso que tenga terraza.** (antécédent inconnu → subjonctif) / **He encontrado un piso que tiene terraza.** (antécédent connu → indicatif)." },
+        { "question": "Rédigez trois souhaits pour l'environnement avec ojalá, es necesario que et para que.", "answer": "Exemple : **¡Ojalá los gobiernos protejan la selva amazónica! Es necesario que consumamos menos agua. Hay que reciclar para que los océanos estén más limpios.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le subjonctif présent de « hacer » à la 1re personne ?", "choix": ["hace", "hago", "haga", "hiciera"], "reponse": 2, "explication": "On part de hago, on enlève -o et on ajoute -a : haga." },
+    { "question": "Complétez : « ¡Ojalá … sol mañana! »", "choix": ["hace", "haga", "hará", "hacía"], "reponse": 1, "explication": "Ojalá est toujours suivi du subjonctif." },
+    { "question": "Quelle est la forme de « ir » au subjonctif présent avec nosotros ?", "choix": ["vayamos", "vamos", "iramos", "vayemos"], "reponse": 0, "explication": "Ir est irrégulier : vaya, vayas, vaya, vayamos, vayáis, vayan." },
+    { "question": "Complétez : « Creo que Marta … razón. »", "choix": ["tenga", "tuviera", "tenía razón que", "tiene"], "reponse": 3, "explication": "Creo que affirmatif → indicatif. Avec no creo que, on aurait tenga." },
+    { "question": "Complétez : « Te lo digo para que lo … »", "choix": ["sabes", "sepas", "sabrás", "supiste"], "reponse": 1, "explication": "Para que + subjonctif ; saber → sepas." },
+    { "question": "Quelle est la forme de « dormir » au subjonctif présent avec nosotros ?", "choix": ["dormamos", "duermamos", "durmamos", "dormimos"], "reponse": 2, "explication": "Dormir est un verbe à alternance : o → u à nosotros et vosotros (durmamos, durmáis)." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["A lo mejor venga mañana.", "Cuando tendrás tiempo, llámame.", "Es verdad que sea difícil.", "No pienso que sea fácil."], "reponse": 3, "explication": "Opinion niée → subjonctif. A lo mejor + indicatif (viene), cuando + subjonctif (tengas), es verdad que + indicatif (es)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

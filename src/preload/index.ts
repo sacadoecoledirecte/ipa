@@ -24,6 +24,9 @@ const api: EdApi = {
     cancel: () => invoke('auth:cancel'),
     logout: () => invoke('auth:logout')
   },
+  schoolLink: {
+    setKey: (v) => invoke('link:setKey', v)
+  },
   pronote: {
     search: (query) => invoke('pronote:search', query),
     nearby: (latitude, longitude) => invoke('pronote:nearby', latitude, longitude),

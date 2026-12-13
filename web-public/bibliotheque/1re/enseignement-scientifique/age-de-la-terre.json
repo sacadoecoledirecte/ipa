@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/age-de-la-terre",
+  "titre": "L'histoire de l'âge de la Terre",
+  "theme": "Thème 3 : La Terre, un astre singulier",
+  "resume": "Comment on a estimé l'âge de la Terre : refroidissement (Buffon, Kelvin), sédimentation, évolution biologique (Darwin), puis radioactivité (Rutherford, Patterson). Aujourd'hui : 4,57 milliards d'années.",
+  "dureeMin": 35,
+  "motsCles": ["âge de la Terre", "Buffon", "Kelvin", "Darwin", "Rutherford", "datation radiométrique", "sédimentation", "météorites", "controverse scientifique", "temps géologiques"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'âge de la Terre est d'un ordre de grandeur sans rapport avec une vie humaine : **4,57 milliards d'années** (4,57 × 10⁹ ans).",
+          "Au cours de l'histoire des sciences, plusieurs arguments ont été utilisés : le **temps de refroidissement**, les **empilements sédimentaires**, l'**évolution biologique**, puis la **radioactivité**.",
+          "Ces arguments ont donné des résultats très différents : ils ont alimenté une longue **controverse scientifique**, du XVIIIe au début du XXe siècle.",
+          "Grâce à certains **noyaux radioactifs** contenus dans les minéraux des roches et des météorites, l'âge de la Terre est aujourd'hui déterminé avec précision.",
+          "Un savoir scientifique repose sur des arguments vérifiables et se corrige avec de nouvelles données : il se distingue d'une croyance."
+        ]
+      },
+      { "type": "partie", "title": "Des arguments successifs", "subtitle": "Une pluralité de démarches" },
+      {
+        "type": "tableau",
+        "title": "Les arguments historiques",
+        "columns": ["Argument", "Principe", "Exemple de résultat", "Limite"],
+        "rows": [
+          ["Refroidissement", "La Terre était très chaude au départ et se refroidit : on calcule le temps qu'il lui a fallu pour atteindre sa température actuelle", "Buffon (vers 1770) : environ 75 000 ans. Kelvin (1862) : entre 20 et 400 millions d'années", "Ignore la chaleur produite par la radioactivité et le transport de chaleur par les mouvements du manteau"],
+          ["Empilements sédimentaires", "On divise l'épaisseur totale des couches de sédiments par leur vitesse de dépôt", "Fin du XIXe siècle : quelques dizaines à quelques centaines de millions d'années", "Vitesse de dépôt variable ; des couches ont été érodées ou manquent"],
+          ["Évolution biologique", "L'évolution des espèces par sélection naturelle demande des durées immenses", "Darwin (1859) : l'érosion d'une région du sud de l'Angleterre aurait demandé environ 300 millions d'années", "Argument surtout qualitatif ; la vitesse de l'évolution était mal connue"],
+          ["Radioactivité", "La désintégration de noyaux de demi-vie connue sert d'horloge", "Patterson (1956) : 4,55 milliards d'années ; aujourd'hui 4,57 milliards d'années", "Il faut des échantillons qui n'ont pas été transformés depuis leur formation"]
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Quelques étapes de l'étude de l'âge de la Terre",
+        "items": [
+          { "date": "1650", "event": "L'archevêque James **Ussher**, à partir d'une lecture de la Bible, date la création du monde de 4004 av. J.-C." },
+          { "date": "1778", "event": "**Buffon** publie Les Époques de la nature. Il a fait refroidir des boulets de fer de tailles différentes et extrapolé à la taille de la Terre : environ 75 000 ans (il envisageait en privé des durées bien plus longues)." },
+          { "date": "Fin du XVIIIe siècle", "event": "James **Hutton** montre que l'érosion et la sédimentation, très lentes, demandent des durées immenses : c'est l'idée du « temps profond »." },
+          { "date": "1859", "event": "Charles **Darwin** publie L'Origine des espèces : l'évolution par sélection naturelle exige des centaines de millions d'années." },
+          { "date": "1862", "event": "Lord **Kelvin**, à partir des lois de la conduction de la chaleur, estime l'âge de la Terre entre 20 et 400 millions d'années ; il réduira encore cette estimation par la suite." },
+          { "date": "1903-1905", "event": "On découvre que la radioactivité dégage de la chaleur (Pierre Curie et Albert Laborde, 1903). Ernest **Rutherford** propose d'utiliser la radioactivité pour dater les roches." },
+          { "date": "1907", "event": "Bertram Boltwood date des minéraux grâce au couple uranium-plomb : certains ont plus d'un milliard d'années." },
+          { "date": "1953-1956", "event": "Clair **Patterson** mesure les isotopes du plomb d'une météorite (Canyon Diablo) et obtient 4,55 milliards d'années pour la Terre et le Système solaire." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La controverse de Kelvin",
+        "text": "Au XIXe siècle, Kelvin, physicien très respecté, applique les lois de la conduction de la chaleur à une Terre qui se refroidit : elle ne peut pas avoir plus de quelques dizaines à quelques centaines de millions d'années. Les géologues, qui observent d'énormes épaisseurs de sédiments, et Darwin, pour qui l'évolution exige beaucoup de temps, réclament des durées bien plus longues. Le désaccord dure des décennies.\n\nIl est résolu au début du XXe siècle. La **radioactivité**, inconnue de Kelvin, produit de la chaleur à l'intérieur de la Terre ; de plus, le manteau transporte la chaleur par des mouvements lents (convection), ce que son modèle ne prenait pas en compte. Les calculs de Kelvin n'étaient pas faux : ce sont les **hypothèses de son modèle** qui étaient incomplètes.\n\nCette controverse montre que la science progresse par la confrontation de disciplines différentes (physique, géologie, biologie) et par la prise en compte de faits nouveaux."
+      },
+      { "type": "partie", "title": "La datation par la radioactivité", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Le principe",
+        "text": "Quand un minéral se forme, il peut contenir des noyaux radioactifs, par exemple de l'**uranium 238** (demi-vie d'environ 4,5 milliards d'années). Ces noyaux « pères » se transforment peu à peu en noyaux « fils » stables, ici du **plomb 206**. Avec le temps, la quantité de noyaux pères diminue et celle des noyaux fils augmente : leur proportion indique depuis combien de temps le minéral s'est formé.\n\nOn choisit un noyau dont la demi-vie est adaptée : pour des roches de plusieurs milliards d'années, il faut une demi-vie très longue (le carbone 14, de demi-vie 5 730 ans, ne convient pas).\n\nLes roches terrestres les plus anciennes ont environ 4 milliards d'années et les plus vieux minéraux (des zircons d'Australie) environ 4,4 milliards d'années : la surface de la Terre est sans cesse recyclée par la tectonique et l'érosion. Pour dater la formation de la Terre, on utilise donc les **météorites**, formées en même temps que le Système solaire et jamais refondues : elles donnent 4,57 milliards d'années."
+      },
+      {
+        "type": "methode",
+        "title": "Dater un minéral avec un couple père-fils (cas simplifié)",
+        "steps": [
+          "Je suppose qu'il n'y avait aucun noyau fils au départ et qu'aucun noyau ne s'est échappé du minéral.",
+          "Le nombre initial de noyaux pères vaut alors N₀ = N(père) + N(fils).",
+          "Je calcule la fraction restante N(père) / N₀ et je cherche n tel que 1/2ⁿ = N(père) / N₀.",
+          "L'âge vaut t = n × t½. Je vérifie que le résultat est vraisemblable."
+        ],
+        "example": "Un minéral contient autant de noyaux de plomb 206 que d'uranium 238. Alors N₀ = 2 × N(père), donc N(père) / N₀ = 1/2 : une demi-vie s'est écoulée. Âge : t ≈ 4,5 milliards d'années. Si l'on trouvait trois fois plus de plomb que d'uranium, on obtiendrait 2 demi-vies, soit 9 milliards d'années, plus que l'âge du Système solaire : cela montrerait qu'une hypothèse est fausse (du plomb était déjà présent au départ)."
+      },
+      {
+        "type": "methode",
+        "title": "Interpréter un document présentant un argument historique",
+        "steps": [
+          "Je repère l'auteur, la date et le contexte (ce que l'on savait à l'époque).",
+          "J'identifie le type d'argument : physique (refroidissement), géologique (sédiments), biologique (évolution) ou radioactif.",
+          "Je relève les hypothèses du raisonnement et le résultat obtenu, avec son ordre de grandeur.",
+          "Je compare à la valeur actuelle et j'explique l'écart par les hypothèses ou les connaissances manquantes."
+        ],
+        "example": "Document : en 1862, Kelvin calcule le temps de refroidissement d'une Terre d'abord fondue, en supposant qu'elle ne perd sa chaleur que par conduction et qu'elle n'a pas de source de chaleur interne. Il trouve au plus quelques centaines de millions d'années, soit au moins dix fois moins que 4,57 milliards. L'écart vient de ses hypothèses : il ignorait la chaleur produite par la radioactivité et le transport de chaleur par convection dans le manteau."
+      },
+      {
+        "type": "exemple",
+        "title": "Ordres de grandeur : l'histoire de la Terre ramenée à une journée",
+        "statement": "On représente les 4,57 milliards d'années de l'histoire de la Terre par une journée de 24 h : la Terre se forme à 0 h et nous sommes à minuit. À quelle heure apparaissent quelques grands événements ?",
+        "solution": "Une heure représente 4,57 × 10⁹ / 24 ≈ 1,9 × 10⁸ ans, soit environ 190 millions d'années.\nPremières traces de vie connues (il y a au moins 3,5 milliards d'années) : (4,57 − 3,5) / 4,57 × 24 ≈ 5,6 h, soit vers 5 h 40 au plus tard.\nDisparition des dinosaures non aviens (il y a 66 millions d'années) : 66 × 10⁶ / 4,57 × 10⁹ × 1 440 min ≈ 21 min avant minuit, soit vers 23 h 39.\nApparition d'Homo sapiens (il y a environ 300 000 ans) : 3 × 10⁵ / 4,57 × 10⁹ × 86 400 s ≈ 6 s avant minuit.\nL'histoire humaine n'occupe que les toutes dernières secondes."
+      },
+      {
+        "type": "encadre",
+        "label": "Faits et croyances",
+        "text": "Certaines personnes croient encore que la Terre n'a que quelques milliers d'années, d'après une lecture littérale de textes religieux. La science ne s'appuie pas sur une autorité mais sur des mesures que chacun peut vérifier : de nombreuses méthodes indépendantes (différents couples radioactifs, météorites, roches lunaires) donnent toutes environ 4,5 milliards d'années. Une croyance ne se teste pas ; un savoir scientifique peut être vérifié et corrigé."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "4,57 × 10⁹ ans, ce sont 4,57 **milliards** d'années, pas millions.",
+          "Kelvin n'a pas fait d'erreur de calcul : c'est son **modèle** qui était incomplet.",
+          "On ne date pas la Terre au carbone 14 : sa demi-vie (5 730 ans) est beaucoup trop courte.",
+          "Les plus vieilles roches terrestres sont plus jeunes que la Terre : c'est pourquoi on date les **météorites**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Combien de vies humaines de 80 ans faut-il mettre bout à bout pour atteindre l'âge de la Terre ?", "answer": "4,57 × 10⁹ / 80 ≈ 5,7 × 10⁷, soit environ 57 millions de vies humaines." },
+          { "question": "Une série de couches sédimentaires mesure 15 km d'épaisseur. La vitesse moyenne de dépôt est estimée à 0,1 mm par an. Quelle durée en déduire ? Pourquoi est-ce seulement un minimum ?", "answer": "15 km = 15 000 m et 0,1 mm = 1 × 10⁻⁴ m. Durée : 15 000 / 10⁻⁴ = 1,5 × 10⁸ ans, soit 150 millions d'années. C'est un minimum car des couches ont pu être érodées ou ne jamais s'être déposées (lacunes), et la vitesse de dépôt varie selon les époques et les lieux." },
+          { "question": "Un minéral ne contient plus que 25 % du potassium 40 qu'il contenait à sa formation (demi-vie ≈ 1,25 milliard d'années). Quel est son âge ?", "answer": "25 % = 1/4 = 1/2², donc 2 demi-vies se sont écoulées : t = 2 × 1,25 = 2,5 milliards d'années." },
+          { "question": "Expliquer pourquoi l'estimation de Kelvin était beaucoup trop faible.", "answer": "Kelvin supposait une Terre sans source de chaleur interne qui se refroidit seulement par conduction. Or la radioactivité des roches produit de la chaleur, et le manteau transporte la chaleur par convection. La Terre se refroidit donc beaucoup plus lentement que dans son modèle : elle est beaucoup plus âgée." },
+          { "question": "Pourquoi utilise-t-on des météorites pour connaître l'âge de la Terre ?", "answer": "Les météorites se sont formées en même temps que le Système solaire, donc que la Terre, et n'ont pas été refondues ni transformées depuis. Sur Terre, les roches les plus anciennes ont été recyclées par la tectonique et l'érosion : aucune ne date de la formation de la planète." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est l'âge de la Terre admis aujourd'hui ?", "choix": ["4,57 millions d'années", "6 000 ans", "13,8 milliards d'années", "4,57 milliards d'années"], "reponse": 3, "explication": "4,57 × 10⁹ ans ; 13,8 milliards d'années est l'âge de l'Univers." },
+    { "question": "Sur quel argument reposait l'estimation de Kelvin ?", "choix": ["Le refroidissement de la Terre", "L'évolution des espèces", "La radioactivité", "Les textes anciens"], "reponse": 0, "explication": "Kelvin calculait le temps de refroidissement d'une Terre d'abord très chaude, par conduction de la chaleur." },
+    { "question": "Pourquoi l'estimation de Kelvin était-elle trop faible ?", "choix": ["Il s'était trompé dans ses calculs", "Il ignorait la chaleur produite par la radioactivité et la convection du manteau", "Il avait mal mesuré la température du Soleil", "Il croyait que la Terre était plate"], "reponse": 1, "explication": "Ses hypothèses étaient incomplètes : une source de chaleur interne et un transport de chaleur plus efficace ralentissent le refroidissement." },
+    { "question": "Quel scientifique a obtenu en 1956, grâce à une météorite, un âge de 4,55 milliards d'années ?", "choix": ["Charles Darwin", "Buffon", "Clair Patterson", "Henri Becquerel"], "reponse": 2, "explication": "Clair Patterson a mesuré les isotopes du plomb d'une météorite (Canyon Diablo)." },
+    { "question": "Pourquoi Darwin avait-il besoin d'une Terre très âgée ?", "choix": ["Pour expliquer le refroidissement du Soleil", "Pour que la radioactivité ait le temps d'agir", "Parce que l'évolution des espèces par sélection naturelle demande des durées immenses", "Pour expliquer les marées"], "reponse": 2, "explication": "La transformation des espèces par petites variations successives exige des centaines de millions d'années." },
+    { "question": "Quel noyau radioactif convient pour dater des roches de plusieurs milliards d'années ?", "choix": ["L'uranium 238 (demi-vie ≈ 4,5 milliards d'années)", "Le carbone 14 (demi-vie ≈ 5 730 ans)", "L'iode 131 (demi-vie ≈ 8 jours)", "Le fluor 18 (demi-vie ≈ 110 min)"], "reponse": 0, "explication": "Il faut une demi-vie du même ordre de grandeur que l'âge cherché." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Âge de la Terre (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%82ge_de_la_Terre" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

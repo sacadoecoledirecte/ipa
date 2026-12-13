@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "id": "maths-commun/variation-exponentielle-suites-geometriques",
+  "titre": "Variation exponentielle : suites géométriques",
+  "theme": "Phénomènes d'évolution",
+  "resume": "Reconnaître une croissance ou une décroissance exponentielle, définir une suite géométrique, calculer un terme, étudier son sens de variation, la comparer à une croissance linéaire et résoudre un problème de seuil.",
+  "dureeMin": 45,
+  "motsCles": ["suites", "suite géométrique", "raison", "croissance exponentielle", "décroissance exponentielle", "intérêts composés", "taux d'évolution constant", "problème de seuil", "doublement", "demi-vie"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **variation exponentielle** multiplie toujours la grandeur par le **même nombre** à chaque étape : c'est une évolution à **taux constant**.",
+        "Une suite (uₙ) de termes strictement positifs est **géométrique de raison q** (q > 0) si, pour tout n, **uₙ₊₁ = q × uₙ**.",
+        "Forme explicite : **uₙ = u₀ × qⁿ** (ou uₙ = u₁ × qⁿ⁻¹).",
+        "Une hausse de t % par période donne q = 1 + t/100 ; une baisse de t % donne q = 1 − t/100.",
+        "Si q > 1 la suite est croissante, si 0 < q < 1 elle est décroissante, si q = 1 elle est constante.",
+        "À long terme, une croissance exponentielle finit toujours par dépasser une croissance linéaire."
+      ] },
+      { "type": "formules", "title": "Formules", "items": [
+        { "formula": "uₙ₊₁ = q × uₙ", "legend": "Définition par récurrence (q > 0, u₀ > 0)." },
+        { "formula": "uₙ = u₀ × qⁿ", "legend": "Terme de rang n quand la suite commence à u₀." },
+        { "formula": "uₙ = u₁ × qⁿ⁻¹", "legend": "Quand la suite commence à u₁." },
+        { "formula": "q = 1 + t", "legend": "t est le taux d'évolution par période, écrit en décimal (t = −0,3 pour une baisse de 30 %)." },
+        { "formula": "q = uₙ₊₁ / uₙ", "legend": "Pour reconnaître une suite géométrique : ce quotient doit être le même pour tous les n." }
+      ] },
+      { "type": "methode", "title": "Reconnaître et modéliser une croissance exponentielle", "steps": [
+        "Calculer les quotients de termes consécutifs : s'ils sont tous égaux, la suite est géométrique et ce quotient est la raison.",
+        "Si l'énoncé parle d'un pourcentage constant (« augmente de 2 % par an »), écrire q = 1 + t.",
+        "Préciser le premier terme et ce que représente n.",
+        "Écrire la forme explicite uₙ = u₀ × qⁿ."
+      ], "example": "Intérêts composés : 1 000 € placés à 2 % par an. Chaque année le capital est multiplié par 1,02 : Cₙ = 1 000 × 1,02ⁿ. C₁ = 1 020 € ; C₂ = 1 040,40 € ; C₁₀ ≈ 1 218,99 €." },
+      { "type": "exemple", "title": "Décroissance exponentielle : un médicament", "statement": "On injecte 80 mg d'un médicament. Chaque heure, l'organisme en élimine 30 %. On note uₙ la quantité (en mg) restant après n heures. Exprimer uₙ, puis déterminer au bout de combien d'heures il reste moins de 10 mg.", "solution": "Baisse de 30 % : q = 0,7 et u₀ = 80, donc **uₙ = 80 × 0,7ⁿ**. u₁ = 56 ; u₂ = 39,2 ; u₃ = 27,44 ; u₄ ≈ 19,21 ; u₅ ≈ 13,45 ; u₆ ≈ 9,41. Il reste moins de 10 mg pour la première fois au bout de **6 heures**." },
+      { "type": "methode", "title": "Résoudre un problème de seuil", "steps": [
+        "Écrire la condition : uₙ > S (ou uₙ < S).",
+        "Calculer les termes successifs à la calculatrice (mode suite ou tableau), au tableur (on étire la formule) ou avec un petit programme.",
+        "Repérer le premier rang n qui vérifie la condition, en vérifiant aussi le rang précédent.",
+        "On peut aussi lire le seuil sur la représentation graphique des termes."
+      ], "example": "500 bactéries doublent chaque heure : uₙ = 500 × 2ⁿ. Pour dépasser 100 000 : 2ⁿ > 200. Or 2⁷ = 128 et 2⁸ = 256, donc il faut **8 heures**." },
+      { "type": "tableau", "title": "Linéaire ou exponentielle ? (départ 500)", "columns": ["n", "Linéaire : + 50 par an", "Exponentielle : + 10 % par an"], "rows": [
+        ["0", "500", "500"],
+        ["1", "550", "550"],
+        ["2", "600", "605"],
+        ["5", "750", "environ 805,26"],
+        ["10", "1 000", "environ 1 296,87"]
+      ] },
+      { "type": "texte", "title": "Ordres de grandeur", "text": "Une croissance exponentielle devient vite énorme : doubler 10 fois, c'est multiplier par 2¹⁰ = 1 024, soit environ 1 000. Doubler 20 fois, c'est multiplier par environ un million.\n\nÀ l'inverse, une décroissance exponentielle se rapproche de 0 sans jamais l'atteindre. Pour un noyau radioactif, la **demi-vie** est la durée au bout de laquelle la moitié des noyaux s'est désintégrée : après 1 demi-vie il en reste 1/2, après 2 demi-vies 1/4, après 3 demi-vies 1/8, après 10 demi-vies environ 1/1 000." },
+      { "type": "propriete", "label": "Propriété", "title": "Sens de variation", "text": "Soit (uₙ) géométrique de raison q > 0 et de premier terme u₀ > 0. Si q > 1, la suite est strictement croissante ; si 0 < q < 1, elle est strictement décroissante ; si q = 1, elle est constante. Les points (n ; uₙ) ne sont pas alignés : ils dessinent une courbe de plus en plus pentue (q > 1) ou qui s'aplatit vers 0 (q < 1).", "example": "uₙ = 3 × 1,5ⁿ est croissante ; vₙ = 200 × 0,9ⁿ est décroissante." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Une hausse de 3 % donne q = **1,03**, pas 3 ni 0,03.",
+        "uₙ = u₀ × qⁿ : on élève **seulement q** à la puissance n, pas le produit u₀ × q.",
+        "Augmenter de 10 % chaque année pendant 5 ans ne fait pas + 50 % : 1,1⁵ ≈ 1,61, soit environ + 61 %.",
+        "Pour une suite qui commence à u₁, l'exposant est n − 1."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "(uₙ) est géométrique avec u₀ = 3 et q = 2. Calculer u₁, u₂ et u₅.", "answer": "u₁ = 6 ; u₂ = 12 ; u₅ = 3 × 2⁵ = 3 × 32 = 96." },
+        { "question": "La suite 5 ; 15 ; 45 ; 135 est-elle géométrique ? Et 2 ; 4 ; 8 ; 14 ?", "answer": "15/5 = 45/15 = 135/45 = 3 : géométrique de raison 3. Pour la seconde, 4/2 = 2 et 8/4 = 2 mais 14/8 = 1,75 : elle n'est pas géométrique." },
+        { "question": "Une voiture achetée 20 000 € perd 15 % de sa valeur chaque année. Exprimer sa valeur Vₙ après n années et calculer V₂.", "answer": "q = 0,85 : Vₙ = 20 000 × 0,85ⁿ. V₂ = 20 000 × 0,7225 = 14 450 €." },
+        { "question": "(uₙ) est géométrique, u₁ = 200 et q = 1,5. Calculer u₄.", "answer": "u₄ = u₁ × q³ = 200 × 3,375 = 675." },
+        { "question": "Une population de 2 000 habitants augmente de 5 % par an. Sachant que 1,05¹⁴ ≈ 1,98 et 1,05¹⁵ ≈ 2,08, au bout de combien d'années aura-t-elle doublé ?", "answer": "uₙ = 2 000 × 1,05ⁿ ; on cherche 1,05ⁿ ≥ 2. Après 14 ans, le facteur vaut environ 1,98 (pas encore doublé) ; après 15 ans, environ 2,08. La population aura doublé au bout de 15 ans." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Une quantité baisse de 20 % par an. La raison de la suite géométrique est :", "choix": ["−0,2", "0,8", "1,2", "0,2"], "reponse": 1, "explication": "q = 1 − 0,2 = 0,8." },
+    { "question": "u₀ = 5 et q = 3. Combien vaut u₃ ?", "choix": ["45", "14", "135", "15"], "reponse": 2, "explication": "u₃ = 5 × 3³ = 5 × 27 = 135." },
+    { "question": "La suite uₙ = 100 × 0,95ⁿ est :", "choix": ["croissante", "constante", "arithmétique", "décroissante"], "reponse": 3, "explication": "0 < q = 0,95 < 1 et u₀ > 0 : décroissante." },
+    { "question": "Une population double chaque année pendant 10 ans. Elle est multipliée par environ :", "choix": ["1 000", "20", "100", "10"], "reponse": 0, "explication": "2¹⁰ = 1 024, environ 1 000." },
+    { "question": "Les quotients uₙ₊₁ / uₙ sont tous égaux à 1,04. La suite modélise :", "choix": ["une hausse de 4 unités par étape", "une hausse de 4 % par étape", "une baisse de 4 %", "une hausse de 104 %"], "reponse": 1, "explication": "q = 1,04 = 1 + 0,04 : hausse de 4 % à chaque étape." },
+    { "question": "Après 3 demi-vies, la proportion de noyaux restants est :", "choix": ["1/3", "1/6", "1/8", "3/8"], "reponse": 2, "explication": "(1/2)³ = 1/8." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

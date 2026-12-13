@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "espagnol/expression-ecrite",
+  "titre": "Réussir l'expression écrite (EE)",
+  "theme": "Méthode",
+  "resume": "Les types de sujets (argumentation, récit, lettre, article, critique), la méthode du brouillon à la relecture, les formules d'introduction, de lettre et de conclusion, une liste de relecture et un sujet corrigé, pour viser B1 à B2.",
+  "dureeMin": 35,
+  "motsCles": ["expression écrite", "EE", "argumentation", "lettre", "récit", "plan", "connecteurs", "relecture", "méthode", "essai"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "On attend un texte qui **répond à la consigne** (type de texte, destinataire, longueur), **organisé** (introduction, paragraphes, conclusion) et **riche** (vocabulaire de l'axe, temps variés, connecteurs).",
+        "Pour viser **B1+ ou B2** : argumenter avec des **exemples précis** (culturels de préférence), **nuancer** (aunque, sin embargo) et employer des structures plus complexes (subjonctif, hypothèse, mise en relief).",
+        "On écrit **directement en espagnol** avec des phrases que l'on maîtrise ; traduire du français mot à mot produit des erreurs.",
+        "On garde **cinq minutes** pour relire : accords, conjugaisons, ser / estar, accents, subjonctif."
+      ] },
+      { "type": "tableau", "title": "Les principaux types de sujets", "columns": ["Type", "Ce qu'on attend", "Outils clés"], "rows": [
+        ["argumentation (¿Estás de acuerdo…?)", "une opinion claire, deux ou trois arguments illustrés, une nuance", "connecteurs, creo que / no creo que + subjonctif, es importante que"],
+        ["récit, suite d'une histoire", "cohérence avec le texte de départ, actions et description", "passé simple + imparfait, plus-que-parfait, connecteurs de temps"],
+        ["lettre, mail, message", "formules d'appel et de fin adaptées au destinataire (tú ou usted)", "Querido/a…, Estimado/a…, Un abrazo, Atentamente"],
+        ["dialogue", "des répliques naturelles, des réactions", "questions, exclamations, impératif, a mí también / tampoco"],
+        ["article, critique", "titre, présentation de l'œuvre ou du fait, avis argumenté", "me ha parecido…, lo que más me gusta…, te la recomiendo"]
+      ] },
+      { "type": "methode", "title": "Du sujet à la copie", "steps": [
+        "J'**analyse la consigne** : type de texte, destinataire, point de vue (je / il), temps, nombre de mots ; je souligne les mots-clés.",
+        "Je fais un **remue-méninges** en espagnol : idées, exemples culturels de l'axe, vocabulaire.",
+        "Je fais un **plan** au brouillon (pas de rédaction complète) : introduction, deux ou trois paragraphes, conclusion.",
+        "Je **rédige** au propre en soignant les transitions (además, sin embargo, por eso).",
+        "Je **relis** avec ma liste de vérification et je compte les mots si une longueur est demandée."
+      ], "example": "Sujet : « ¿Hay que prohibir los coches en el centro de las ciudades? (150 palabras) ». Plan : introduction (la contaminación en Madrid o en Bogotá) ; 1) oui : salud, ruido, espacio para peatones (ejemplo: centros peatonales) ; 2) mais : personnes âgées, commerçants, transports publics insuffisants ; conclusion nuancée : limiter plutôt qu'interdire." },
+      { "type": "definitions", "title": "Formules utiles", "items": [
+        { "term": "Introduire le sujet", "definition": "Hoy en día… / En la actualidad… / Es un tema muy polémico… / Mucha gente se pregunta si…" },
+        { "term": "Donner son avis", "definition": "En mi opinión… / Desde mi punto de vista… / Estoy convencido de que… / No creo que + subjonctif" },
+        { "term": "Ajouter un argument", "definition": "En primer lugar… / Además… / Por otra parte… / No solo… sino que también…" },
+        { "term": "Illustrer", "definition": "Por ejemplo… / Es el caso de… / Basta con pensar en…" },
+        { "term": "Nuancer, s'opposer", "definition": "Sin embargo… / No obstante… / Es cierto que…, pero… / Aunque…" },
+        { "term": "Conclure", "definition": "En conclusión… / En resumen… / Para terminar… / Por todo ello, pienso que…" },
+        { "term": "Commencer une lettre", "definition": "**Querido Pablo:** (ami) / **Estimada señora López:** (formel). En espagnol, on met deux points après la formule d'appel." },
+        { "term": "Finir une lettre", "definition": "**Un abrazo / Besos / Hasta pronto** (ami) ; **Atentamente / Un cordial saludo** (formel)." }
+      ] },
+      { "type": "exemple", "title": "Un sujet corrigé (environ 120 mots)", "statement": "Sujet : « Un amigo español te escribe porque duda entre pasar un año en Bolivia como voluntario o empezar la universidad. Contéstale y dale tu opinión. »", "solution": "**Querido Javier:**\n¡Qué alegría recibir tu correo! Entiendo que dudes, porque es una decisión importante.\nEn mi opinión, deberías irte a Bolivia. En primer lugar, es una oportunidad única para conocer otra cultura: podrías descubrir las tradiciones andinas, aprender algunas palabras de quechua y visitar el lago Titicaca. Además, ser voluntario te hará más autónomo y más maduro.\nEs cierto que perderás un año de estudios, pero la universidad no va a desaparecer. Y si un día buscas trabajo, esta experiencia será un punto fuerte en tu currículum.\nSi yo fuera tú, no lo dudaría ni un segundo. ¡Escríbeme cuando decidas!\n**Un abrazo,**\nLéa\n\nPoints forts : formules de lettre, conseil au conditionnel (deberías), connecteurs, exemples culturels (axe 6), subjonctif (que dudes, cuando decidas), hypothèse (si yo fuera tú)." },
+      { "type": "liste", "title": "Liste de relecture", "items": [
+        "Les **accords** : genre et nombre des noms, adjectifs et participes (las ciudades modernas).",
+        "Les **conjugaisons** : personne, temps, diphtongues (puedo), irréguliers (hizo, dijeron, tuve).",
+        "**Ser ou estar** à chaque « être ».",
+        "Le **subjonctif** après quiero que, es importante que, no creo que, para que, cuando (futur).",
+        "Les **accents écrits** (está / esta, él / el, más, también, pasó).",
+        "Les **prépositions** : a devant un complément de personne (Veo a mi hermano), por / para.",
+        "Les gallicismes : l'espagnol n'a pas d'équivalent de « en » et « y » (il y en a trois → hay tres) ; on met l'article devant un pourcentage (el 20 % de los jóvenes)."
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "**Hors sujet** = gros risque : répondez exactement à la question posée et respectez le destinataire (tú ou usted).",
+        "Évitez les phrases trop longues que vous ne maîtrisez pas : mieux vaut des phrases courtes et justes, reliées par des connecteurs.",
+        "Ne recopiez pas des passages du document support : reformulez.",
+        "Un texte trop court ne permet pas de valider un niveau : respectez la longueur demandée."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Corrigez : « Es importante que los jóvenes son más responsables con el medio ambiente. »", "answer": "**Es importante que los jóvenes sean más responsables con el medio ambiente.** (es importante que + subjonctif.)" },
+        { "question": "Corrigez : « Hay muchas personas qui pensan que el turismo es bueno. »", "answer": "**Hay muchas personas que piensan que el turismo es bueno.** (que, pas qui ; pensar diphtongue : piensan.)" },
+        { "question": "Écrivez une introduction (3 phrases) pour le sujet : « ¿Las redes sociales acercan o alejan a las personas? »", "answer": "Exemple : **Hoy en día, casi todos los jóvenes usan las redes sociales varias horas al día. Nos permiten hablar con amigos que viven lejos, pero también pueden aislarnos. Por eso, cabe preguntarse si las redes sociales acercan o alejan a las personas.**" },
+        { "question": "Rédigez un paragraphe argumenté (5 lignes) avec un exemple culturel : « El arte puede cambiar la sociedad. »", "answer": "Exemple : **En primer lugar, el arte puede denunciar las injusticias. Por ejemplo, con el Guernica, Picasso mostró al mundo el horror del bombardeo de 1937. Este cuadro se ha convertido en un símbolo contra la guerra. Sin embargo, aunque una obra hace reflexionar, no basta para cambiar la política. Por eso, el arte necesita también el compromiso de los ciudadanos.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle formule convient pour commencer une lettre formelle ?", "choix": ["¡Hola, tío!", "Estimada señora Ruiz:", "Querido amigo,", "Besos,"], "reponse": 1, "explication": "Estimado/a + nom suivi de deux points pour une lettre formelle." },
+    { "question": "Quel connecteur sert à nuancer ?", "choix": ["además", "por ejemplo", "sin embargo", "en primer lugar"], "reponse": 2, "explication": "Sin embargo = cependant." },
+    { "question": "Que faire en premier face à un sujet d'expression écrite ?", "choix": ["Rédiger directement au propre", "Analyser la consigne (type de texte, destinataire, longueur)", "Traduire mon texte français", "Compter les mots"], "reponse": 1, "explication": "Bien lire la consigne évite le hors sujet." },
+    { "question": "Complétez : « No creo que la solución … prohibir. »", "choix": ["es", "será", "sea", "está"], "reponse": 2, "explication": "No creo que + subjonctif." },
+    { "question": "Comment finir un message à un ami ?", "choix": ["Un abrazo", "Atentamente", "Le saluda cordialmente", "Muy señor mío"], "reponse": 0, "explication": "Un abrazo, besos, hasta pronto : formules familières." },
+    { "question": "Pour viser B2 dans une argumentation, il faut surtout :", "choix": ["Écrire très long", "Utiliser beaucoup de mots compliqués sans les maîtriser", "Recopier le document", "Des arguments illustrés d'exemples précis et une nuance"], "reponse": 3, "explication": "B2 = argumentation claire et détaillée, exemples, nuances." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Guide de l'évaluation des apprentissages au lycée général et technologique (Eduscol, novembre 2023)", "url": "https://eduscol.education.fr/document/5470/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,230 @@
+{
+  "format": 1,
+  "id": "geographie/metropolisation-littoralisation-et-flux",
+  "titre": "Métropolisation, littoralisation des espaces productifs et accroissement des flux",
+  "theme": "Thème 2 : Une diversification des espaces et des acteurs de la production",
+  "resume": "Pourquoi la production se concentre dans les métropoles et sur les littoraux, comment les flux matériels et immatériels explosent (conteneurs, détroits, câbles), avec l'étude de cas de Singapour et un croquis des façades maritimes.",
+  "dureeMin": 45,
+  "motsCles": ["littoralisation", "maritimisation", "flux", "conteneur", "façade maritime", "zone industrialo-portuaire", "hub", "Singapour", "détroit de Malacca", "métropolisation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Les espaces productifs se concentrent dans les **métropoles** (commandement, services, innovation) et sur les **littoraux** (industrie, logistique, énergie) : c'est la **métropolisation** et la **littoralisation** des espaces productifs.",
+          "La mondialisation repose sur la mer : selon la CNUCED, **plus de 80 %** du volume des marchandises échangées dans le monde voyage par bateau. On parle de **maritimisation**.",
+          "Le **conteneur**, inventé aux États-Unis en 1956, a fait baisser le coût du transport et rendu possibles les chaînes de valeur mondiales.",
+          "Les plus grands ports sont en **Asie orientale** : en 2024, **Shanghai** a traité environ **51,5 millions d'EVP** (conteneurs équivalents vingt pieds), devant **Singapour** (41,1 millions) ; Rotterdam, premier port d'Europe, en a traité 13,8 millions.",
+          "Les **flux** augmentent : marchandises, personnes, capitaux et données. Les flux immatériels passent surtout par les **câbles sous-marins**.",
+          "Ces flux passent par quelques **points de passage stratégiques** (détroits de Malacca, d'Ormuz, canaux de Suez et de Panama), vulnérables aux crises."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi les espaces productifs se concentrent-ils dans les métropoles et sur les littoraux, et comment l'accroissement des flux renforce-t-il cette organisation du monde ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Littoralisation", "definition": "Concentration des hommes et des activités sur les littoraux." },
+          { "term": "Maritimisation", "definition": "Hausse de la part des échanges mondiaux transportés par la mer et, plus largement, place croissante des mers et océans dans l'organisation du monde. C'est un stade avancé de la littoralisation." },
+          { "term": "Interface", "definition": "Zone de contact entre deux espaces différents, qui permet des échanges (un port est une interface entre la terre et la mer)." },
+          { "term": "Façade maritime", "definition": "Littoral qui aligne plusieurs grands ports reliés à un même arrière-pays et ouverts sur le monde (Northern Range en Europe, façade de l'Asie orientale)." },
+          { "term": "Zone industrialo-portuaire (ZIP)", "definition": "Vaste espace portuaire où des industries (sidérurgie, raffinage, chimie) sont installées au bord des quais pour recevoir directement les matières premières." },
+          { "term": "Hub", "definition": "Plateforme où convergent et se redistribuent les flux (port, aéroport). Un port hub transborde les conteneurs des grands navires vers des navires plus petits." },
+          { "term": "EVP", "definition": "Équivalent vingt pieds : unité de mesure des conteneurs (un conteneur standard de 20 pieds, environ 6 mètres de long)." },
+          { "term": "Flux immatériels", "definition": "Échanges qui ne se voient pas : capitaux, informations, données numériques." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La métropolisation des espaces productifs",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Les métropoles, centres de commandement de la production",
+        "text": "Les activités qui créent le plus de valeur se concentrent dans les **métropoles** : sièges sociaux, banques, recherche, conception, services aux entreprises. Les firmes y trouvent une main-d'œuvre très qualifiée, des universités, des investisseurs et une connexion directe au monde (grands aéroports, gares, réseaux numériques).\n\nLes métropoles sont aussi des **hubs** : les grands aéroports (Dubaï, Londres, Paris, Singapour, Hong Kong) font transiter voyageurs et marchandises de grande valeur ; les **centres de données** s'installent près des grandes villes pour être proches des utilisateurs.\n\nLes métropoles commandent ainsi des espaces productifs parfois très lointains : une décision prise à New York, Paris ou Tokyo peut ouvrir ou fermer une usine en Asie ou en Afrique."
+      },
+      {
+        "type": "partie",
+        "title": "La littoralisation des espaces productifs",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi produire au bord de la mer ?",
+        "text": "Depuis les années 1950-1960, beaucoup d'industries lourdes se sont installées **sur les littoraux**, au bord de grands ports : c'est là qu'arrivent le pétrole, le minerai de fer et le charbon importés, et que partent les produits finis. Des **zones industrialo-portuaires** sont nées : Rotterdam (Pays-Bas), Dunkerque et Fos-sur-Mer (France), ou les grands ports de la baie de Tokyo.\n\nAujourd'hui, la littoralisation est surtout portée par l'**Asie orientale** : en Chine, les zones économiques spéciales ouvertes à partir de 1980 étaient toutes sur la côte, et les usines se sont concentrées près des ports (delta de la rivière des Perles, delta du Yangzi autour de Shanghai). Les plus grandes métropoles du monde sont souvent littorales.\n\nLes grands ports s'alignent en **façades maritimes** : la façade de l'Asie orientale (de Busan à Singapour), la **Northern Range** en Europe (du Havre à Hambourg, avec Rotterdam et Anvers), les façades atlantique et pacifique des États-Unis.\n\nLa littoralisation a des **limites** : manque de place, pollution, conflits avec le tourisme et l'habitat, et risques liés à la montée du niveau de la mer."
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques grands ports à conteneurs en 2024",
+        "columns": ["Port", "Pays", "Trafic en 2024 (millions d'EVP)"],
+        "rows": [
+          ["Shanghai", "Chine", "Environ 51,5 (premier port mondial)"],
+          ["Singapour", "Singapour", "Environ 41,1"],
+          ["Ningbo-Zhoushan", "Chine", "Environ 39,3"],
+          ["Rotterdam", "Pays-Bas", "Environ 13,8 (premier port européen)"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Un accroissement des flux",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "Des flux plus nombreux et plus variés",
+        "items": [
+          "**Flux de marchandises** : la conteneurisation et le gigantisme des navires (porte-conteneurs de plus de 20 000 EVP) font baisser les coûts ; l'essentiel du commerce mondial passe par la mer.",
+          "**Flux de personnes** : voyageurs d'affaires, touristes, travailleurs migrants, surtout par avion entre métropoles.",
+          "**Flux de capitaux** : investissements des firmes à l'étranger, échanges financiers entre places boursières (New York, Londres, Hong Kong, Singapour).",
+          "**Flux de données** : la quasi-totalité des communications numériques entre continents passe par des **câbles sous-marins**, qui suivent souvent les grandes routes maritimes.",
+          "**Des points de passage stratégiques** : détroit de Malacca, détroit d'Ormuz, canal de Suez, canal de Panama (agrandi en 2016), détroit de Gibraltar.",
+          "**Des flux vulnérables** : en mars 2021, le porte-conteneurs Ever Given a bloqué le canal de Suez pendant six jours ; depuis la fin de 2023, les attaques de navires en mer Rouge obligent de nombreux armateurs à contourner l'Afrique par le cap de Bonne-Espérance."
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : Singapour, l'articulation de la finance, de la production et des flux",
+        "statement": "Montrer que Singapour articule la finance, la production et les flux, et expliquer pourquoi.",
+        "solution": "**Une situation exceptionnelle** : la cité-État est située au sud de la péninsule malaise, sur le **détroit de Malacca**, l'un des passages maritimes les plus fréquentés du monde, entre l'océan Indien et la mer de Chine méridionale.\n\n**Les flux** : Singapour est le **deuxième port à conteneurs du monde** (environ 41,1 millions d'EVP en 2024), surtout un port de **transbordement** (hub). Son aéroport de Changi est un grand hub d'Asie. La ville est aussi un nœud des câbles sous-marins.\n\n**La production** : l'île de **Jurong**, construite en partie sur la mer, accueille raffineries et industries pétrochimiques ; Singapour produit aussi des composants électroniques et des médicaments.\n\n**La finance** : c'est l'une des premières places financières d'Asie, classée Alpha+ par le GaWC en 2024, avec de nombreux sièges régionaux de firmes multinationales.\n\n**Le rôle de l'État** : depuis l'indépendance (1965), l'État aménage le territoire, attire les firmes par une fiscalité favorable et gagne de la place sur la mer (son territoire est passé d'environ 581 km² en 1960 à environ 744 km² fin 2025, soit plus d'un quart en plus). Il construit le méga-port de **Tuas**, à l'ouest de l'île, qui doit regrouper les terminaux à conteneurs.\n\n**Bilan** : avec environ 6 millions d'habitants, Singapour montre qu'un petit territoire peut devenir une grande métropole mondiale grâce à sa position sur les flux."
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : façades maritimes et grands flux de la production mondiale (légende organisée)",
+        "parts": [
+          {
+            "title": "Des métropoles qui commandent la production",
+            "points": [
+              "Carrés rouges : les grandes métropoles de commandement (New York, Londres, Paris, Tokyo, Shanghai, Singapour).",
+              "Plages rouges claires : les trois grands pôles de production (Amérique du Nord, Europe de l'Ouest, Asie orientale)."
+            ]
+          },
+          {
+            "title": "Des littoraux qui concentrent les activités",
+            "points": [
+              "Traits bleus épais le long des côtes : les grandes façades maritimes (Asie orientale, Northern Range, côtes est et ouest des États-Unis).",
+              "Ronds bleus : les grands ports (Shanghai, Singapour, Ningbo, Shenzhen, Busan, Rotterdam, Anvers, Los Angeles)."
+            ]
+          },
+          {
+            "title": "Des flux en forte croissance",
+            "points": [
+              "Flèches épaisses : la route maritime principale (Asie orientale, Malacca, Suez, Méditerranée, Europe) et la route transpacifique.",
+              "Étoiles noires : les points de passage stratégiques (Malacca, Ormuz, Bab el-Mandeb, Suez, Panama, Gibraltar).",
+              "Pointillés : les grands axes de câbles sous-marins (flux immatériels)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser un schéma (exemple : Singapour)",
+        "steps": [
+          "Un schéma simplifie un espace : formes géométriques simples, pas de détails inutiles.",
+          "Choisir trois ou quatre idées à montrer (par exemple : la position, les flux, la production, la finance).",
+          "Placer les figurés : une forme simple pour l'île, des flèches pour les routes maritimes, des symboles pour les ports, les industries, le quartier d'affaires.",
+          "Construire une légende organisée en parties qui correspondent aux idées choisies.",
+          "Donner un titre qui exprime l'idée principale."
+        ],
+        "example": "Schéma de Singapour : un ovale pour l'île au sud d'un rectangle représentant la Malaisie ; une large flèche entre l'océan Indien et la mer de Chine pour le détroit de Malacca ; un rond bleu pour les terminaux à conteneurs et un pour le futur port de Tuas à l'ouest ; un triangle violet pour Jurong (pétrochimie) ; un carré rouge pour le quartier d'affaires au sud ; un avion pour Changi à l'est. Titre : « Singapour, un hub au cœur des flux mondiaux »."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **littoralisation** (concentration sur les côtes) et **maritimisation** (rôle croissant de la mer dans les échanges).",
+          "Oublier les **flux immatériels** : capitaux et données sont aussi des flux, et ils passent par des infrastructures bien matérielles (câbles, centres de données).",
+          "Écrire que les plus grands ports sont européens : les premiers ports à conteneurs du monde sont chinois et singapourien ; Rotterdam est le premier d'Europe.",
+          "Présenter les flux comme sans risque : crises, blocages et conflits peuvent les interrompre (Suez en 2021, mer Rouge depuis 2023)."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Métropolisation, littoralisation et flux",
+        "branches": [
+          { "title": "Métropoles", "items": ["Sièges sociaux, finance, recherche", "Hubs aériens", "Centres de données"] },
+          { "title": "Littoraux", "items": ["Zones industrialo-portuaires", "Façades maritimes", "Asie orientale en tête"] },
+          { "title": "Flux", "items": ["Plus de 80 % des marchandises par mer", "Conteneur (1956)", "Capitaux, données, câbles"] },
+          { "title": "Points de passage", "items": ["Malacca, Ormuz", "Suez, Panama", "Vulnérabilité"] },
+          { "title": "Singapour", "items": ["2e port mondial (2024)", "Jurong, finance", "Rôle de l'État"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Expliquer pourquoi de nombreuses industries se sont installées sur les littoraux.",
+            "answer": "Les littoraux sont des interfaces entre la terre et la mer : les industries y reçoivent directement les matières premières importées par bateau (pétrole, minerai, charbon) et exportent leurs produits sans transport terrestre coûteux. C'est l'origine des zones industrialo-portuaires comme Rotterdam, Dunkerque ou Fos-sur-Mer. En Asie, les zones économiques spéciales chinoises ont été ouvertes sur la côte pour attirer les investissements étrangers."
+          },
+          {
+            "question": "Citer trois points de passage stratégiques et expliquer pourquoi ils sont vulnérables.",
+            "answer": "Le détroit de Malacca, le canal de Suez et le détroit d'Ormuz. Ce sont des passages étroits par lesquels transite une grande partie du commerce mondial : un accident (l'Ever Given dans le canal de Suez en mars 2021) ou un conflit (attaques en mer Rouge depuis la fin de 2023) suffit à bloquer ou détourner les flux, ce qui allonge les trajets et fait monter les prix."
+          },
+          {
+            "question": "Montrer que Singapour articule la finance, la production et les flux (cinq lignes).",
+            "answer": "Singapour profite de sa position sur le détroit de Malacca pour être le deuxième port à conteneurs du monde (environ 41,1 millions d'EVP en 2024) et un grand hub aérien. Elle produit (pétrochimie sur l'île de Jurong, électronique, pharmacie) et c'est une grande place financière d'Asie, classée Alpha+ par le GaWC. L'État a rendu cela possible : aménagements, fiscalité attractive, terres gagnées sur la mer, nouveau port de Tuas."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel est le premier port à conteneurs du monde en 2024 ?",
+      "choix": ["Rotterdam", "Singapour", "Los Angeles", "Shanghai"],
+      "reponse": 3,
+      "explication": "Shanghai a traité environ 51,5 millions d'EVP en 2024, devant Singapour (41,1 millions)."
+    },
+    {
+      "question": "Quelle part environ du volume du commerce mondial de marchandises passe par la mer ?",
+      "choix": ["Plus de 80 %", "Environ 50 %", "Environ 30 %", "Moins de 10 %"],
+      "reponse": 0,
+      "explication": "La CNUCED estime que plus de 80 % du volume des échanges de marchandises se fait par voie maritime."
+    },
+    {
+      "question": "Que désigne la Northern Range ?",
+      "choix": ["Une chaîne de montagnes du Canada", "La façade maritime de l'Europe du Nord-Ouest, du Havre à Hambourg", "Une route maritime arctique", "Un câble sous-marin transatlantique"],
+      "reponse": 1,
+      "explication": "La Northern Range aligne les grands ports européens : Le Havre, Anvers, Rotterdam, Brême, Hambourg."
+    },
+    {
+      "question": "Sur quel détroit Singapour est-il situé ?",
+      "choix": ["Ormuz", "Gibraltar", "Malacca", "Bab el-Mandeb"],
+      "reponse": 2,
+      "explication": "Singapour contrôle l'entrée sud du détroit de Malacca, entre l'océan Indien et la mer de Chine méridionale."
+    },
+    {
+      "question": "Qu'est-ce qu'une zone industrialo-portuaire ?",
+      "choix": ["Un espace où des industries sont installées au bord des quais d'un port", "Un quartier d'affaires près d'un aéroport", "Une zone de pêche protégée", "Un port de plaisance"],
+      "reponse": 0,
+      "explication": "Dans une ZIP (Rotterdam, Dunkerque, Fos), sidérurgie, raffineries et chimie reçoivent directement les matières premières par bateau."
+    },
+    {
+      "question": "Par où passe la quasi-totalité des données numériques entre les continents ?",
+      "choix": ["Par les satellites", "Par les câbles sous-marins", "Par les ondes radio", "Par les lignes à haute tension"],
+      "reponse": 1,
+      "explication": "Les câbles sous-marins transportent l'immense majorité des flux de données intercontinentaux."
+    },
+    {
+      "question": "Quel événement a bloqué le canal de Suez pendant six jours en mars 2021 ?",
+      "choix": ["Une grève des dockers", "Une tempête de sable", "L'échouement du porte-conteneurs Ever Given", "Une guerre entre l'Égypte et Israël"],
+      "reponse": 2,
+      "explication": "L'Ever Given s'est mis en travers du canal, montrant la vulnérabilité des flux mondiaux."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Géoconfluences, glossaire : Maritimisation", "url": "https://geoconfluences.ens-lyon.fr/glossaire/maritimisation" },
+    { "titre": "Wikipédia : List of busiest container ports (trafic 2024)", "url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

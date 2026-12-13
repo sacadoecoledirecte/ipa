@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "id": "nsi/dictionnaires",
+  "titre": "Les dictionnaires",
+  "theme": "Représentation des données : types construits",
+  "resume": "Le type dict de Python : couples clé-valeur, lire, ajouter et modifier une entrée, tester une clé, parcourir avec keys(), values() et items(), compter des occurrences, et représenter un enregistrement (données EXIF d'une photo).",
+  "dureeMin": 40,
+  "motsCles": ["dictionnaire", "dict", "clé", "valeur", "keys", "values", "items", "KeyError", "enregistrement", "EXIF", "compter les occurrences"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **dictionnaire** associe des **clés** à des **valeurs** : `age = {\"Léa\": 16, \"Tom\": 17}`. On n'accède pas aux valeurs par un indice mais **par leur clé** : `age[\"Tom\"]` vaut 17.",
+        "`d[cle] = valeur` **ajoute** une entrée si la clé n'existe pas, et **remplace** la valeur sinon : chaque clé est **unique**.",
+        "Lire une clé absente provoque une erreur **KeyError** : on teste d'abord avec `cle in d` (qui porte sur les **clés**).",
+        "On parcourt un dictionnaire avec `d.keys()` (les clés), `d.values()` (les valeurs) et `d.items()` (les couples clé, valeur) ; `for cle in d` parcourt les clés.",
+        "Les clés doivent être **non modifiables** : chaînes, nombres, tuples (pas de liste).",
+        "Un dictionnaire représente bien un **enregistrement** (p-uplet nommé) : chaque champ a un nom, comme les informations EXIF d'une photo."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Clé", "definition": "Ce qui sert à retrouver une valeur, comme un mot dans un dictionnaire papier. Elle est unique et non modifiable." },
+        { "term": "Valeur", "definition": "Ce qui est associé à une clé ; elle peut être de n'importe quel type (nombre, chaîne, liste, autre dictionnaire)." },
+        { "term": "Entrée", "definition": "Un couple clé : valeur du dictionnaire." },
+        { "term": "Données EXIF", "definition": "Informations enregistrées dans une photo par l'appareil : date de prise de vue, modèle, dimensions, réglages, parfois position GPS." }
+      ] },
+      { "type": "partie", "title": "Créer et modifier", "subtitle": "Construire une entrée" },
+      { "type": "code", "title": "Les opérations de base", "language": "python", "code": "age = {\"Léa\": 16, \"Tom\": 17}\nprint(age[\"Tom\"])        # 17\n\nage[\"Inès\"] = 15          # nouvelle entrée\nage[\"Léa\"] = 17           # la valeur de Léa est remplacée\nprint(age, len(age))      # {'Léa': 17, 'Tom': 17, 'Inès': 15} 3\n\nprint(\"Tom\" in age)       # True : Tom est une clé\nprint(17 in age)          # False : in ne regarde pas les valeurs\n\ndel age[\"Tom\"]            # suppression d'une entrée\n# age[\"Zoé\"]  -> KeyError : cette clé n'existe pas\nprint(age.get(\"Zoé\", 0))  # 0 : valeur par défaut si la clé manque", "explanation": "Un dictionnaire s'écrit entre accolades, chaque entrée sous la forme clé: valeur. L'affectation d[cle] = valeur sert à la fois à ajouter et à modifier. Le test in porte uniquement sur les clés. La méthode get renvoie la valeur si la clé existe, et sinon la valeur par défaut donnée, sans erreur." },
+      { "type": "partie", "title": "Parcourir un dictionnaire", "subtitle": "keys(), values(), items()" },
+      { "type": "code", "title": "Trois façons de parcourir", "language": "python", "code": "stock = {\"pommes\": 12, \"poires\": 5, \"kiwis\": 0}\n\nfor fruit in stock.keys():      # pommes, poires, kiwis\n    print(fruit)\n\nprint(sum(stock.values()))      # 17 : total des quantités\n\nfor fruit, q in stock.items():  # couples (clé, valeur)\n    if q == 0:\n        print(\"Rupture :\", fruit)   # Rupture : kiwis", "explanation": "keys() donne les clés, values() les valeurs et items() les couples (clé, valeur), qu'on décompose directement dans la boucle avec deux variables. Les entrées sont parcourues dans l'ordre où elles ont été ajoutées." },
+      { "type": "methode", "title": "Compter des occurrences avec un dictionnaire", "steps": [
+        "Je crée un dictionnaire vide : il associera chaque élément à son nombre d'apparitions.",
+        "Je parcours les données. Si l'élément est déjà une clé, j'ajoute 1 à sa valeur.",
+        "Sinon, je crée l'entrée avec la valeur 1.",
+        "Je renvoie le dictionnaire."
+      ], "example": "Pour « abracadabra », on obtient {'a': 5, 'b': 2, 'r': 2, 'c': 1, 'd': 1}." },
+      { "type": "code", "title": "Compter les lettres d'un texte", "language": "python", "code": "def compter(texte):\n    occ = {}\n    for c in texte:\n        if c in occ:\n            occ[c] = occ[c] + 1\n        else:\n            occ[c] = 1\n    return occ\n\nprint(compter(\"abracadabra\"))\n# {'a': 5, 'b': 2, 'r': 2, 'c': 1, 'd': 1}", "explanation": "Le test c in occ évite l'erreur KeyError la première fois qu'une lettre apparaît. Ce schéma sert pour compter des votes, des mots, des notes… Un seul parcours du texte suffit." },
+      { "type": "partie", "title": "Un dictionnaire comme enregistrement", "subtitle": "Exemple des données EXIF" },
+      { "type": "code", "title": "Les informations d'une photo", "language": "python", "code": "photo = {\"appareil\": \"smartphone\", \"date\": \"2026:06:14 10:32:05\",\n         \"largeur\": 4000, \"hauteur\": 3000, \"iso\": 100}\n\nprint(photo[\"largeur\"] * photo[\"hauteur\"])   # 12000000 pixels\nfor champ, valeur in photo.items():\n    print(champ, \"=\", valeur)", "explanation": "Chaque champ de l'enregistrement est une clé : le programme est plus lisible qu'avec un tuple où il faudrait retenir que la largeur est à l'indice 2. Dans les vraies données EXIF, les champs ont des noms anglais (Make, Model, DateTimeOriginal…). Ces données peuvent révéler où et quand une photo a été prise : attention avant de la publier." },
+      { "type": "tableau", "title": "Tableau ou dictionnaire ?", "columns": ["", "Tableau (list)", "Dictionnaire (dict)"], "rows": [
+        ["Accès", "Par indice entier : t[2]", "Par clé : d[\"Léa\"]"],
+        ["Repérage", "Position de 0 à len(t) − 1", "Clé unique, non modifiable"],
+        ["Test x in …", "Parcourt les éléments un par un", "Très rapide : il cherche directement la clé"],
+        ["Usage", "Suite de valeurs du même type", "Associer des informations à des noms"]
+      ] },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "`d[cle]` avec une clé absente provoque **KeyError** : tester `cle in d` ou utiliser `d.get(cle, defaut)`.",
+        "`x in d` teste les **clés**, pas les valeurs : pour les valeurs, écrire `x in d.values()`.",
+        "Une clé est unique : `{\"a\": 1, \"a\": 2}` donne `{'a': 2}`.",
+        "Une liste ne peut pas être une clé (TypeError) ; un tuple peut l'être.",
+        "On ne doit pas ajouter ou supprimer d'entrée pendant qu'on parcourt le dictionnaire (RuntimeError)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "d = {\"x\": 3, \"y\": 5}. Que vaut d après d[\"x\"] = d[\"x\"] + d[\"y\"] puis d[\"z\"] = 0 ?", "answer": "d[\"x\"] devient 3 + 5 = 8, puis une entrée z est ajoutée : {'x': 8, 'y': 5, 'z': 0}." },
+        { "question": "On a noms = [\"Léa\", \"Tom\", \"Inès\"] et notes = [15, 11, 17]. Construire le dictionnaire qui associe à chaque nom sa note.", "answer": "carnet = {} puis for i in range(len(noms)): carnet[noms[i]] = notes[i]. En compréhension : {noms[i]: notes[i] for i in range(len(noms))}. On obtient {'Léa': 15, 'Tom': 11, 'Inès': 17}." },
+        { "question": "Avec ce carnet, écrire la liste des élèves qui ont au moins 12.", "answer": "[nom for nom, note in carnet.items() if note >= 12] donne ['Léa', 'Inès']." },
+        { "question": "Écrire une fonction `plus_frequent(occ)` qui renvoie la clé de plus grande valeur d'un dictionnaire non vide de compteurs.", "answer": "def plus_frequent(occ): meilleur = None ; for cle, n in occ.items(): if meilleur is None or n > occ[meilleur]: meilleur = cle ; return meilleur. Avec compter(\"abracadabra\"), elle renvoie 'a' (5 occurrences)." },
+        { "question": "traduction = {\"chat\": \"cat\", \"chien\": \"dog\"}. Construire le dictionnaire inverse (anglais vers français).", "answer": "{v: k for k, v in traduction.items()} donne {'cat': 'chat', 'dog': 'chien'}. Cela marche parce que les valeurs sont toutes différentes ; sinon, des entrées seraient écrasées." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "d = {\"a\": 1, \"b\": 2}. Que vaut d[\"b\"] ?", "choix": ["1", "\"b\"", "2", "Une erreur"], "reponse": 2, "explication": "On accède à la valeur par sa clé." },
+    { "question": "Que fait `d[\"c\"] = 3` si la clé \"c\" n'existe pas ?", "choix": ["Une erreur KeyError", "Ajoute l'entrée \"c\": 3", "Remplace toutes les valeurs par 3", "Rien"], "reponse": 1, "explication": "L'affectation ajoute la clé si elle est absente." },
+    { "question": "Quelle méthode donne les couples (clé, valeur) ?", "choix": ["keys()", "values()", "get()", "items()"], "reponse": 3, "explication": "items() donne les couples, qu'on décompose dans la boucle for." },
+    { "question": "d = {\"Léa\": 16}. Que vaut `16 in d` ?", "choix": ["False", "True", "16", "Une erreur"], "reponse": 0, "explication": "in teste les clés, et 16 est une valeur." },
+    { "question": "Lequel ne peut pas être une clé de dictionnaire ?", "choix": ["\"nom\"", "42", "(1, 2)", "[1, 2]"], "reponse": 3, "explication": "Une liste est modifiable, elle ne peut pas servir de clé." },
+    { "question": "Que vaut `len({\"x\": 1, \"y\": 2, \"x\": 3})` ?", "choix": ["3", "2", "1", "6"], "reponse": 1, "explication": "La clé x n'est gardée qu'une fois (avec la valeur 3)." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Structures de données : dictionnaires (documentation Python)", "url": "https://docs.python.org/fr/3/tutorial/datastructures.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "id": "physique-chimie/energie-potentielle-et-energie-mecanique",
+  "titre": "Énergie potentielle de pesanteur et énergie mécanique",
+  "theme": "L'énergie : conversions et transferts",
+  "resume": "Forces conservatives et non conservatives, énergie potentielle de pesanteur, énergie mécanique, situations de conservation (chute libre, pendule) et de non-conservation (frottements), bilan énergétique avec Python.",
+  "dureeMin": 50,
+  "motsCles": ["énergie mécanique", "énergie potentielle de pesanteur", "énergie cinétique", "force conservative", "frottements", "conservation de l'énergie", "dissipation", "pendule", "chute libre", "bilan énergétique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une force est **conservative** si son travail entre A et B ne dépend pas du chemin suivi (poids, force électrostatique). Les **frottements** sont des forces **non conservatives**.",
+          "**Énergie potentielle de pesanteur** (axe z vers le haut) : **Epp = m × g × z**, à une constante près (on choisit l'origine des altitudes). Le travail du poids vaut W_AB(P⃗) = Epp(A) − Epp(B).",
+          "**Énergie mécanique** : **Em = Ec + Epp**.",
+          "Si seules des forces conservatives travaillent (chute libre, pendule sans frottement), **l'énergie mécanique se conserve** : Ec et Epp s'échangent.",
+          "Sinon, **ΔEm = somme des travaux des forces non conservatives**. Avec des frottements, Em diminue : de l'énergie est **dissipée** (transférée sous forme thermique au système et à l'extérieur)."
+        ]
+      },
+      { "type": "partie", "title": "Énergie potentielle de pesanteur", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Force conservative", "definition": "Force dont le travail entre deux points ne dépend que de ces points, pas du chemin suivi. On peut lui associer une énergie potentielle. Exemples : poids, force électrostatique." },
+          { "term": "Force non conservative", "definition": "Force dont le travail dépend du chemin suivi. Exemple : les frottements, dont le travail résistant est d'autant plus grand que le chemin est long." },
+          { "term": "Énergie potentielle de pesanteur", "definition": "Énergie que possède un système du fait de sa position (son altitude) dans le champ de pesanteur terrestre." },
+          { "term": "Énergie mécanique", "definition": "Somme de l'énergie cinétique et de l'énergie potentielle du système." },
+          { "term": "Dissipation", "definition": "Perte d'énergie mécanique due aux forces non conservatives : l'énergie n'est pas détruite, elle est convertie en énergie thermique (échauffement), sonore…" }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Établir l'expression de Epp",
+        "text": "Au voisinage de la Terre, le poids P⃗ = m × g⃗ est une force constante. Son travail entre A et B vaut W_AB(P⃗) = m × g × (z_A − z_B) = m g z_A − m g z_B, avec un axe z vertical orienté vers le haut.\n\nCe travail s'écrit comme la différence d'une même grandeur prise en A et en B. On appelle cette grandeur énergie potentielle de pesanteur : Epp = m × g × z (+ une constante, que l'on prend nulle en choisissant l'origine des altitudes). Ainsi W_AB(P⃗) = Epp(A) − Epp(B) = −ΔEpp : quand le système descend, son énergie potentielle diminue et le poids effectue un travail moteur."
+      },
+      {
+        "type": "formules",
+        "title": "Formules",
+        "items": [
+          { "formula": "Epp = m × g × z", "legend": "Epp en J ; m en kg ; g = 9,81 N·kg⁻¹ ; z : altitude en m sur un axe orienté vers le haut, mesurée depuis l'origine choisie." },
+          { "formula": "Em = Ec + Epp = ½ m v² + m g z", "legend": "Énergie mécanique (J)." },
+          { "formula": "Em(B) = Em(A)", "legend": "Conservation de l'énergie mécanique quand seules des forces conservatives travaillent (les autres forces ont un travail nul)." },
+          { "formula": "Em(B) − Em(A) = Σ W_AB(forces non conservatives)", "legend": "Cas général : la variation d'énergie mécanique est égale au travail des forces non conservatives (négatif pour des frottements)." }
+        ]
+      },
+      { "type": "partie", "title": "Conservation ou non de l'énergie mécanique", "subtitle": "" },
+      {
+        "type": "methode",
+        "title": "Exploiter la conservation de l'énergie mécanique",
+        "steps": [
+          "Je définis le système, le référentiel terrestre, l'axe z vers le haut et l'origine des altitudes.",
+          "Je fais le bilan des forces et je justifie que seules des forces conservatives travaillent (frottements négligés, réaction perpendiculaire au mouvement, tension d'un fil perpendiculaire à la trajectoire).",
+          "J'écris Em(A) = Em(B) : ½ m v_A² + m g z_A = ½ m v_B² + m g z_B.",
+          "Je résous pour l'inconnue (souvent une vitesse ou une hauteur) ; la masse se simplifie."
+        ],
+        "example": "Un pendule de longueur L = 1,0 m est lâché sans vitesse, fil tendu, à 30° de la verticale. Hauteur du point de départ au-dessus du point le plus bas : h = L × (1 − cos 30°) ≈ 0,134 m. La tension du fil est perpendiculaire à la trajectoire (travail nul) et on néglige les frottements : m g h = ½ m v², donc v = √(2 g h) = √(2 × 9,81 × 0,134) ≈ 1,6 m·s⁻¹ au point le plus bas."
+      },
+      {
+        "type": "tableau",
+        "title": "Conservation ou dissipation ?",
+        "columns": ["Situation", "Forces qui travaillent", "Énergie mécanique"],
+        "rows": [
+          ["Chute libre (frottements négligés)", "le poids seulement", "conservée : Epp se convertit en Ec"],
+          ["Pendule sans frottement", "le poids (la tension du fil ne travaille pas)", "conservée : oscillations de même amplitude"],
+          ["Chute avec frottements de l'air", "poids et frottements", "diminue"],
+          ["Balle qui rebondit", "poids, et action du sol lors du choc", "diminue à chaque rebond (la balle remonte moins haut)"],
+          ["Remontée mécanique, moteur", "poids et force de traction", "augmente (gain d'énergie apporté par le moteur)"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer le travail des forces non conservatives",
+        "steps": [
+          "Je calcule Em(A) et Em(B) à partir des vitesses et des altitudes.",
+          "Je calcule ΔEm = Em(B) − Em(A).",
+          "J'en déduis le travail des forces non conservatives : W = ΔEm (négatif s'il y a dissipation).",
+          "Si les frottements sont constants sur un trajet rectiligne de longueur d, j'en déduis leur valeur : f = −W / d."
+        ],
+        "example": "Une skieuse de 70 kg part sans vitesse d'un point situé 50 m plus haut que l'arrivée, où elle passe à 20 m·s⁻¹. Origine des altitudes à l'arrivée : Em(A) = 70 × 9,81 × 50 ≈ 3,43 × 10⁴ J ; Em(B) = ½ × 70 × 20² = 1,40 × 10⁴ J. W(frottements) = ΔEm ≈ −2,03 × 10⁴ J. Si la piste mesure 400 m, f ≈ 2,03 × 10⁴ / 400 ≈ 51 N."
+      },
+      {
+        "type": "code",
+        "title": "Capacité numérique : bilan énergétique d'une chute",
+        "language": "python",
+        "code": "# Chute d'une balle : altitudes mesurées (en m) toutes les 0,050 s\ndt = 0.050\nz = [2.000, 1.988, 1.951, 1.890, 1.804, 1.693, 1.559, 1.399]\nm = 0.10          # masse (kg)\ng = 9.81          # intensité de la pesanteur (N/kg)\n\nfor i in range(1, len(z) - 1):\n    v = (z[i+1] - z[i-1]) / (2 * dt)     # vitesse au point i (m/s)\n    Ec = 0.5 * m * v**2\n    Epp = m * g * z[i]                   # origine des altitudes au sol\n    Em = Ec + Epp\n    print(\"t =\", round(i * dt, 2), \"s : Ec =\", round(Ec, 3), \"J ; Epp =\", round(Epp, 3), \"J ; Em =\", round(Em, 3), \"J\")",
+        "explanation": "La vitesse au point i est estimée avec les points qui l'encadrent. Le programme affiche Ec qui augmente (de 0,012 J à 0,432 J), Epp qui diminue (de 1,95 J à 1,529 J) et Em qui reste égale à 1,96 J à quelques millijoules près : l'énergie mécanique se conserve, les frottements de l'air sont négligeables. Avec une balle très légère (volant de badminton), on verrait Em diminuer."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "La valeur de Epp dépend de l'**origine** choisie pour les altitudes, mais ses **variations** n'en dépendent pas : précise toujours ton origine.",
+          "L'énergie mécanique se conserve seulement si **les forces non conservatives ne travaillent pas** (ou sont négligées) : justifie-le.",
+          "Une énergie « dissipée » n'a pas disparu : elle a été convertie en énergie thermique (échauffement des surfaces et de l'air).",
+          "La réaction d'un support sans frottement et la tension d'un fil sont **perpendiculaires** au mouvement : elles ne travaillent pas, donc ne modifient pas Em.",
+          "Dans Epp = m g z, z est une **altitude** (axe vers le haut), pas une distance parcourue le long d'une pente."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un plongeur saute d'un plongeoir de 10 m sans vitesse initiale. En négligeant les frottements, avec quelle vitesse entre-t-il dans l'eau ?", "answer": "Conservation de Em (origine à la surface de l'eau) : m g × 10 = ½ m v², donc v = √(2 × 9,81 × 10) ≈ 14 m·s⁻¹ (environ 50 km·h⁻¹)." },
+          { "question": "Une balle de 58 g lâchée de 1,20 m remonte à 0,90 m après un rebond. Calculer l'énergie mécanique perdue et la fraction perdue.", "answer": "Aux deux sommets, v = 0 : Em = Epp. ΔEm = m g (0,90 − 1,20) = 0,058 × 9,81 × (−0,30) ≈ −0,17 J. Fraction perdue : 0,30 / 1,20 = 25 %. Cette énergie est dissipée lors du choc (déformation et échauffement de la balle et du sol, son)." },
+          { "question": "Un chariot de montagnes russes passe en bas d'une bosse à 5,0 m·s⁻¹. En négligeant les frottements, quelle hauteur maximale peut-il atteindre au-dessus de ce point ?", "answer": "Em conservée, avec v = 0 au sommet : ½ m × 5,0² = m g h, donc h = 5,0² / (2 × 9,81) ≈ 1,3 m." },
+          { "question": "Pourquoi les oscillations d'un pendule réel finissent-elles par s'arrêter ?", "answer": "Les frottements de l'air (et au point d'attache) sont des forces non conservatives : leur travail est négatif. L'énergie mécanique diminue à chaque oscillation, donc la hauteur atteinte aux extrémités diminue, jusqu'à l'arrêt. L'énergie a été convertie en énergie thermique." },
+          { "question": "Dans le programme Python de la fiche, comment verrait-on que des frottements agissent ?", "answer": "Les valeurs de Em affichées diminueraient nettement au cours du temps, au lieu de rester constantes. La diminution entre deux instants serait égale au travail des frottements pendant cet intervalle." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "L'énergie mécanique d'un système est :", "choix": ["Ec × Epp", "Ec − Epp", "Ec + Epp", "½ m v"], "reponse": 2, "explication": "Em = Ec + Epp." },
+    { "question": "Un objet de 2,0 kg est à 5,0 m au-dessus du sol (origine des altitudes). Son énergie potentielle de pesanteur vaut environ :", "choix": ["98 J", "10 J", "49 J", "20 J"], "reponse": 0, "explication": "Epp = m g z = 2,0 × 9,81 × 5,0 ≈ 98 J." },
+    { "question": "L'énergie mécanique se conserve lorsque :", "choix": ["le système monte", "il y a des frottements", "un moteur agit", "seules des forces conservatives travaillent"], "reponse": 3, "explication": "Le travail des forces non conservatives est alors nul : ΔEm = 0." },
+    { "question": "Pendant une chute libre, quand l'objet descend :", "choix": ["Ec et Epp augmentent", "Epp diminue et Ec augmente", "Ec diminue et Epp augmente", "Ec et Epp restent constantes"], "reponse": 1, "explication": "L'énergie potentielle se convertit en énergie cinétique, Em restant constante." },
+    { "question": "Les frottements sont des forces :", "choix": ["conservatives", "dont le travail est toujours nul", "non conservatives", "qui augmentent l'énergie mécanique"], "reponse": 2, "explication": "Leur travail dépend du chemin et il est négatif : Em diminue." },
+    { "question": "Un skieur perd 2,0 × 10⁴ J d'énergie mécanique sur une piste rectiligne de 400 m. La force de frottement moyenne vaut :", "choix": ["8,0 × 10⁶ N", "20 N", "500 N", "50 N"], "reponse": 3, "explication": "W = −f × d, donc f = 2,0 × 10⁴ / 400 = 50 N." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Énergie mécanique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_m%C3%A9canique" },
+    { "titre": "Énergie potentielle de pesanteur (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_potentielle_de_pesanteur" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

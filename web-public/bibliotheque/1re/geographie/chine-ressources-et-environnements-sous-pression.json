@@ -1,0 +1,235 @@
+{
+  "format": 1,
+  "id": "geographie/chine-ressources-et-environnements-sous-pression",
+  "titre": "La Chine : des ressources et des environnements sous pression",
+  "theme": "Thème conclusif : La Chine : des recompositions spatiales multiples",
+  "resume": "Nourrir 1,4 milliard d'habitants, alimenter l'atelier du monde en énergie, partager une eau rare : la Chine surexploite ses ressources et pollue, mais devient aussi le premier investisseur dans les énergies renouvelables. Chiffres officiels de 2025.",
+  "dureeMin": 45,
+  "motsCles": ["Chine", "ressources", "environnement", "charbon", "pollution", "eau", "Trois-Gorges", "énergies renouvelables", "désertification", "transition énergétique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "La croissance chinoise a fait exploser les **besoins** en énergie, en eau, en terres et en matières premières : en 2025, la Chine consomme **6,17 milliards de tonnes équivalent charbon** d'énergie (+3,5 %).",
+          "Le **charbon** reste la première source d'énergie : **51,4 %** de la consommation en 2025. La Chine est le premier émetteur de CO₂ du monde (environ **31 %** des émissions fossiles mondiales en 2023, selon le Global Carbon Project).",
+          "Les **environnements sont sous pression** : pollution de l'air, de l'eau et des sols, manque d'eau dans le Nord, désertification, inondations.",
+          "La Chine est aussi devenue le **géant des énergies renouvelables** : fin 2025, **1 202 GW** de capacité solaire et **640 GW** d'éolien installés. Les énergies propres font **30,4 %** de sa consommation.",
+          "Pour sécuriser ses ressources, elle réalise de **grands aménagements** (barrage des Trois-Gorges, transferts d'eau du Sud vers le Nord) et s'approvisionne dans le monde entier (soja, pétrole, minerais).",
+          "Objectifs officiels : **pic des émissions de CO₂ avant 2030** et **neutralité carbone avant 2060** (annoncés en 2020)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la Chine cherche-t-elle à satisfaire les immenses besoins de sa population et de son économie, et quelles pressions ce développement exerce-t-il sur ses ressources et ses environnements ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Ressource", "definition": "Élément (eau, sol, énergie, minerai, paysage) que les sociétés exploitent pour satisfaire leurs besoins ; une ressource dépend des techniques et des besoins d'une époque." },
+          { "term": "Surexploitation", "definition": "Exploitation d'une ressource plus rapide que sa capacité à se renouveler (nappes d'eau, sols, forêts, poissons)." },
+          { "term": "Transition énergétique", "definition": "Passage d'un système énergétique fondé sur les énergies fossiles (charbon, pétrole, gaz) à un système fondé sur des énergies bas carbone (renouvelables, nucléaire)." },
+          { "term": "Stress hydrique", "definition": "Situation où les besoins en eau dépassent ou approchent les ressources disponibles." },
+          { "term": "Désertification", "definition": "Dégradation des terres dans les régions sèches, sous l'effet du climat et des activités humaines (surpâturage, déboisement)." },
+          { "term": "Sécurité alimentaire", "definition": "Situation où toute la population a accès à une nourriture suffisante et saine. Pour la Chine, c'est une priorité politique." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des besoins immenses",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Nourrir, loger, alimenter l'atelier du monde",
+        "text": "Avec environ **1,4 milliard d'habitants**, soit près d'un humain sur six, la Chine doit nourrir une population immense avec une part bien plus faible des terres cultivables et de l'eau douce de la planète. Ses ressources sont en outre **inégalement réparties** : le Sud est humide, le Nord et l'Ouest sont secs ; la plupart des terres agricoles et des habitants sont à l'est.\n\n**L'alimentation** : la Chine a produit **714,88 millions de tonnes** de céréales en 2025, un record. Le gouvernement protège une « ligne rouge » de terres cultivables pour garantir l'autosuffisance en céréales. Mais la hausse de la consommation de viande oblige le pays à importer massivement : c'est le **premier importateur mondial de soja**, surtout pour nourrir les porcs.\n\n**L'énergie** : l'industrialisation et l'urbanisation ont fait exploser la consommation (6,17 milliards de tonnes équivalent charbon en 2025). La Chine produit beaucoup de charbon mais importe du pétrole et du gaz.\n\n**Les matières premières** : la construction et l'industrie consomment acier, ciment, cuivre, lithium. La Chine importe du minerai de fer d'Australie et du Brésil, du cobalt de République démocratique du Congo. Elle domine en revanche l'extraction et le raffinage des **terres rares**, indispensables aux technologies modernes."
+      },
+      {
+        "type": "partie",
+        "title": "Des environnements dégradés",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "liste",
+        "title": "Les grandes pressions environnementales",
+        "items": [
+          "**La pollution de l'air** : centrales à charbon, industries et voitures ont provoqué de graves épisodes de smog, notamment à Pékin en 2013 ; un plan national contre la pollution de l'air a été lancé la même année.",
+          "**Le climat** : la Chine émet environ 31 % du CO₂ fossile mondial (2023), même si ses émissions par habitant restent inférieures à celles des États-Unis.",
+          "**L'eau** : le Nord (Pékin, plaine du fleuve Jaune) manque d'eau, les nappes phréatiques baissent, des rivières sont polluées par l'industrie et l'agriculture.",
+          "**Les sols** : pollution par les métaux lourds et les engrais, érosion, perte de terres agricoles avec l'urbanisation.",
+          "**La désertification** : dans le Nord et le Nord-Ouest, l'avancée des déserts (Gobi) et les tempêtes de sable menacent les terres ; depuis 1978, un immense programme de plantation d'arbres (la « grande muraille verte ») tente de la freiner.",
+          "**Les risques** : inondations du Yangzi, séismes (Sichuan en 2008), typhons sur la côte, montée du niveau de la mer qui menace les grands deltas."
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : le barrage des Trois-Gorges, ressource et pression",
+        "statement": "Montrer que le barrage des Trois-Gorges répond à des besoins mais crée de nouvelles pressions.",
+        "solution": "**Un aménagement géant** : construit sur le **Yangzi**, dans la province du Hubei, le barrage a été achevé en 2006 et sa centrale fonctionne entièrement depuis 2012. Avec une puissance d'environ **22 500 mégawatts**, c'est la plus grande centrale hydroélectrique du monde.\n\n**Des objectifs** : produire une électricité sans charbon, réguler les crues du Yangzi, améliorer la navigation jusqu'à Chongqing.\n\n**Des coûts humains et environnementaux** : plus d'un million de personnes ont été déplacées ; des villes, des terres et des sites archéologiques ont été noyés ; le barrage retient les sédiments et modifie les écosystèmes du fleuve, et l'on surveille les risques de glissements de terrain sur les rives.\n\n**Bilan** : les Trois-Gorges montrent la capacité de l'État chinois à aménager le territoire, mais aussi le prix environnemental et social de ses choix."
+      },
+      {
+        "type": "partie",
+        "title": "Des réponses à plusieurs échelles",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "Aménager, verdir, sécuriser",
+        "text": "**Grands aménagements** : pour transférer l'eau du Sud humide vers le Nord sec, la Chine a construit le **projet de transfert d'eau Sud-Nord** : la route est est entrée en service en 2013 et la route centrale, qui alimente notamment Pékin, fin 2014.\n\n**Transition énergétique** : la Chine est devenue le premier investisseur mondial dans les énergies renouvelables. Fin 2025, elle dispose de **1 202 GW** de capacité solaire (+35,4 % en un an) et de **640 GW** d'éolien (+22,9 %), installés surtout dans les régions de l'Ouest et du Nord ensoleillées et ventées, puis l'électricité est transportée par des lignes à très haute tension vers l'Est. Elle domine aussi la fabrication mondiale de panneaux solaires, de batteries et de voitures électriques. Mais le charbon fournit encore 51,4 % de l'énergie consommée en 2025.\n\n**Engagements climatiques** : en 2020, la Chine a annoncé un **pic de ses émissions de CO₂ avant 2030** et la **neutralité carbone avant 2060**.\n\n**Sécurisation à l'échelle mondiale** : achats de terres, de mines et de participations dans des ports à l'étranger, notamment par les **nouvelles routes de la soie** lancées en 2013, pour garantir l'accès au pétrole, au gaz, aux minerais et aux produits agricoles."
+      },
+      {
+        "type": "tableau",
+        "title": "L'énergie en Chine en 2025 (Bureau national des statistiques de Chine)",
+        "columns": ["Indicateur", "Valeur en 2025", "Ce que cela montre"],
+        "rows": [
+          ["Consommation totale d'énergie", "6,17 milliards de tonnes équivalent charbon (+3,5 %)", "Des besoins toujours en hausse."],
+          ["Part du charbon", "51,4 %", "Une dépendance forte à l'énergie la plus polluante."],
+          ["Part des énergies propres (gaz, hydraulique, nucléaire, éolien, solaire)", "30,4 %", "Une transition en cours mais incomplète."],
+          ["Capacité solaire installée", "1 201,73 GW (+35,4 %)", "Un développement très rapide des renouvelables."],
+          ["Capacité éolienne installée", "640,01 GW (+22,9 %)", "La Chine est le leader mondial de l'éolien."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : ressources et environnements sous pression en Chine (légende organisée)",
+        "parts": [
+          {
+            "title": "Des ressources inégalement réparties",
+            "points": [
+              "Plage verte : la Chine humide de l'Est et du Sud, avec les grandes plaines agricoles (plaine du Nord, bassin du Yangzi, Sichuan).",
+              "Plage beige : la Chine sèche du Nord et de l'Ouest (déserts du Gobi et du Taklamakan, plateau tibétain).",
+              "Triangles noirs : grands bassins charbonniers du Nord (Shanxi, Mongolie-Intérieure)."
+            ]
+          },
+          {
+            "title": "Des environnements sous pression",
+            "points": [
+              "Plage grise hachurée : grandes régions polluées (Pékin-Tianjin-Hebei, deltas du Yangzi et de la rivière des Perles).",
+              "Hachures orange : stress hydrique dans le Nord.",
+              "Flèches beiges : avancée de la désertification et tempêtes de sable."
+            ]
+          },
+          {
+            "title": "Des aménagements et des réponses",
+            "points": [
+              "Symbole de barrage : les Trois-Gorges sur le Yangzi.",
+              "Flèches bleues du Sud vers le Nord : transferts d'eau Sud-Nord.",
+              "Soleils et éoliennes à l'Ouest et au Nord, avec flèches vers l'Est : production renouvelable transportée vers les régions consommatrices.",
+              "Flèches venant de l'extérieur : importations de soja, de pétrole et de minerais."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan de composition : « La Chine, des ressources et des environnements sous pression »",
+        "parts": [
+          {
+            "title": "Partie I – Des besoins immenses et croissants",
+            "points": ["Nourrir 1,4 milliard d'habitants", "Une énergie dominée par le charbon", "Des matières premières importées du monde entier"]
+          },
+          {
+            "title": "Partie II – Des environnements dégradés",
+            "points": ["Pollution de l'air, de l'eau, des sols", "Manque d'eau et désertification dans le Nord", "Premier émetteur de CO₂ du monde"]
+          },
+          {
+            "title": "Partie III – Des réponses à plusieurs échelles",
+            "points": ["Grands aménagements (Trois-Gorges, transferts d'eau)", "Essor des énergies renouvelables et objectifs climatiques", "Sécurisation des approvisionnements dans le monde"]
+          }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Présenter la Chine seulement comme un pollueur : c'est aussi le premier pays pour l'installation d'énergies renouvelables.",
+          "Inversement, croire que la transition est faite : le charbon fournit encore plus de la moitié de l'énergie consommée (51,4 % en 2025).",
+          "Confondre émissions totales (la Chine est première) et émissions par habitant (plus faibles que celles des États-Unis).",
+          "Oublier les inégalités de répartition des ressources : eau au Sud, besoins au Nord ; soleil et vent à l'Ouest, consommation à l'Est."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Ressources et environnements sous pression",
+        "branches": [
+          { "title": "Besoins", "items": ["1,4 milliard d'habitants", "6,17 milliards de tec d'énergie (2025)", "Premier importateur de soja"] },
+          { "title": "Énergie", "items": ["Charbon : 51,4 % (2025)", "Solaire : 1 202 GW", "Éolien : 640 GW"] },
+          { "title": "Pressions", "items": ["Air, eau, sols", "Stress hydrique au Nord", "Désertification", "31 % du CO₂ fossile mondial (2023)"] },
+          { "title": "Aménagements", "items": ["Trois-Gorges", "Transferts d'eau Sud-Nord", "Grande muraille verte"] },
+          { "title": "Objectifs", "items": ["Pic avant 2030", "Neutralité avant 2060", "Routes de la soie (2013)"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Pourquoi la Chine dépend-elle encore beaucoup du charbon ?",
+            "answer": "Le charbon est abondant en Chine (Shanxi, Mongolie-Intérieure), bon marché et a permis d'alimenter rapidement l'industrialisation et l'urbanisation. Les centrales existantes sont nombreuses et récentes. Même si les renouvelables progressent très vite, le charbon fournit encore 51,4 % de l'énergie consommée en 2025."
+          },
+          {
+            "question": "Expliquer pourquoi le Nord de la Chine manque d'eau et ce que fait l'État.",
+            "answer": "Le Nord reçoit peu de pluies alors qu'il concentre une grande partie de la population, des terres agricoles et des industries (Pékin, plaine du fleuve Jaune). Les nappes sont surexploitées et des rivières polluées. L'État a construit le projet de transfert d'eau Sud-Nord (route est en 2013, route centrale fin 2014) pour acheminer l'eau du bassin du Yangzi vers le Nord, et cherche à économiser l'eau."
+          },
+          {
+            "question": "Montrer que le barrage des Trois-Gorges est à la fois une réponse et une source de pressions.",
+            "answer": "C'est une réponse aux besoins : la plus grande centrale hydroélectrique du monde (environ 22 500 MW) produit une électricité sans charbon, régule les crues du Yangzi et facilite la navigation. Mais il a déplacé plus d'un million de personnes, noyé terres et sites historiques, perturbé l'écosystème du fleuve et le transport des sédiments, et nécessite une surveillance des glissements de terrain."
+          },
+          {
+            "question": "La Chine est-elle engagée dans une transition énergétique ? Argumenter.",
+            "answer": "Oui en partie : fin 2025, elle a installé 1 202 GW de solaire et 640 GW d'éolien, les énergies propres représentent 30,4 % de sa consommation et elle s'est fixé un pic des émissions avant 2030 et la neutralité carbone avant 2060. Mais la transition est inachevée : le charbon fournit encore 51,4 % de l'énergie et la consommation totale continue d'augmenter (+3,5 % en 2025)."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle part de la consommation d'énergie de la Chine le charbon représentait-il en 2025 ?",
+      "choix": ["Environ 10 %", "Environ 25 %", "Environ 51 %", "Environ 90 %"],
+      "reponse": 2,
+      "explication": "Selon le Bureau national des statistiques de Chine, le charbon représente 51,4 % de la consommation d'énergie en 2025."
+    },
+    {
+      "question": "Sur quel fleuve se trouve le barrage des Trois-Gorges ?",
+      "choix": ["Le fleuve Jaune", "Le Yangzi", "La rivière des Perles", "Le Mékong"],
+      "reponse": 1,
+      "explication": "Le barrage est construit sur le Yangzi, dans la province du Hubei."
+    },
+    {
+      "question": "Quelle région chinoise souffre le plus du manque d'eau ?",
+      "choix": ["Le Nord", "Le Sud", "Le delta de la rivière des Perles", "Le Sichuan"],
+      "reponse": 0,
+      "explication": "Le Nord, peuplé et agricole mais sec, souffre d'un fort stress hydrique."
+    },
+    {
+      "question": "Quels objectifs climatiques la Chine a-t-elle annoncés en 2020 ?",
+      "choix": ["Sortir du charbon en 2025", "Diviser ses émissions par deux en 2030", "Atteindre la neutralité dès 2035", "Pic des émissions avant 2030 et neutralité carbone avant 2060"],
+      "reponse": 3,
+      "explication": "La Chine vise un pic de ses émissions de CO₂ avant 2030 et la neutralité carbone avant 2060."
+    },
+    {
+      "question": "Quelle capacité solaire la Chine avait-elle installée fin 2025 ?",
+      "choix": ["Environ 12 GW", "Environ 120 GW", "Environ 1 200 GW", "Environ 12 000 GW"],
+      "reponse": 2,
+      "explication": "Fin 2025, la Chine dispose d'environ 1 202 GW de capacité solaire installée, en hausse de 35,4 % sur un an."
+    },
+    {
+      "question": "Quelle part environ des émissions mondiales de CO₂ fossile la Chine représentait-elle en 2023 ?",
+      "choix": ["Environ 31 %", "Environ 5 %", "Environ 13 %", "Environ 60 %"],
+      "reponse": 0,
+      "explication": "Selon le Global Carbon Project, la Chine émet environ 31 % du CO₂ fossile mondial en 2023, devant les États-Unis (environ 13 %)."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Bureau national des statistiques de Chine : communiqué statistique 2025 (février 2026)", "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

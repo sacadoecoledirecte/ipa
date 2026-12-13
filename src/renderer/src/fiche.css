@@ -353,6 +353,14 @@
 }
 
 /* Tableau « à connaître par cœur » : lignes alternées */
+/* Tableau trop large pour un téléphone (déclinaisons à 5 colonnes…) : il défile seul, pas toute la page. */
+.fs-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.fs-compact .fs-table-wrap {
+  overflow: visible;
+}
 .fs-table {
   width: 100%;
   border-collapse: separate;

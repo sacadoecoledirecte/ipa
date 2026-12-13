@@ -1,0 +1,238 @@
+{
+  "format": 1,
+  "id": "maths-techno/series-statistiques-a-deux-variables",
+  "titre": "Deux variables quantitatives : nuage de points et ajustement affine",
+  "theme": "Statistiques et probabilités",
+  "resume": "Représenter une série à deux variables quantitatives par un nuage de points, calculer le point moyen, choisir un ajustement affine (au jugé, Mayer, moindres carrés) et l'utiliser pour interpoler ou extrapoler.",
+  "dureeMin": 40,
+  "motsCles": [
+    "statistiques à deux variables",
+    "nuage de points",
+    "point moyen",
+    "ajustement affine",
+    "droite de Mayer",
+    "moindres carrés",
+    "interpolation",
+    "extrapolation",
+    "droite d'ajustement"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une série statistique à **deux variables quantitatives** est une liste de couples (xᵢ ; yᵢ) ; on la représente par un **nuage de points** dans un repère.",
+          "Le **point moyen** G a pour coordonnées (x̄ ; ȳ) : la moyenne des xᵢ et la moyenne des yᵢ.",
+          "Si les points sont à peu près alignés, on fait un **ajustement affine** : on remplace le nuage par une droite y = ax + b qui passe au plus près des points.",
+          "Trois méthodes : **au jugé** (en passant par G), **droite de Mayer** (par deux points moyens partiels), **moindres carrés** (donnée par la calculatrice ou le tableur).",
+          "**Interpoler**, c'est estimer une valeur à l'intérieur de la plage des données ; **extrapoler**, c'est prévoir en dehors, ce qui est plus risqué."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Exemple : chiffre d'affaires d'une boutique",
+        "columns": [
+          "Rang de l'année xᵢ (1 pour 2020)",
+          "Chiffre d'affaires yᵢ (milliers d'euros)"
+        ],
+        "rows": [
+          [
+            "1",
+            "12"
+          ],
+          [
+            "2",
+            "15"
+          ],
+          [
+            "3",
+            "18"
+          ],
+          [
+            "4",
+            "20"
+          ],
+          [
+            "5",
+            "24"
+          ],
+          [
+            "6",
+            "28"
+          ]
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Point moyen",
+        "items": [
+          {
+            "formula": "x̄ = (x₁ + x₂ + … + xₙ) / n",
+            "legend": "Moyenne des abscisses."
+          },
+          {
+            "formula": "ȳ = (y₁ + y₂ + … + yₙ) / n",
+            "legend": "Moyenne des ordonnées."
+          },
+          {
+            "formula": "G(x̄ ; ȳ)",
+            "legend": "Point moyen du nuage. Exemple : x̄ = 21/6 = 3,5 et ȳ = 117/6 = 19,5, donc G(3,5 ; 19,5)."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Trois façons d'ajuster",
+        "subtitle": "Aucune connaissance théorique n'est exigée"
+      },
+      {
+        "type": "methode",
+        "title": "Droite de Mayer",
+        "steps": [
+          "Ranger les points par abscisses croissantes et les partager en deux groupes de même taille (ou presque).",
+          "Calculer le point moyen G₁ du premier groupe et le point moyen G₂ du second.",
+          "La droite de Mayer est la droite (G₁G₂) : calculer son coefficient directeur puis son ordonnée à l'origine.",
+          "Contrôle : elle passe aussi par le point moyen G de tout le nuage."
+        ],
+        "example": "Groupe 1 (x = 1, 2, 3) : G₁(2 ; 15) car (12 + 15 + 18)/3 = 15. Groupe 2 (x = 4, 5, 6) : G₂(5 ; 24) car (20 + 24 + 28)/3 = 24. Coefficient directeur : (24 − 15)/(5 − 2) = 3. Avec G₁ : 15 = 3 × 2 + b, donc b = 9. Droite de Mayer : y = 3x + 9. Contrôle avec G : 3 × 3,5 + 9 = 19,5."
+      },
+      {
+        "type": "texte",
+        "title": "Ajustement au jugé et moindres carrés",
+        "text": "Au jugé, on trace à la règle une droite qui passe par G et laisse à peu près autant de points de chaque côté. C'est rapide mais chacun obtient une droite un peu différente.\n\nLa méthode des **moindres carrés** cherche la droite y = ax + b qui rend la plus petite possible la somme des carrés des écarts verticaux entre les points et la droite, c'est-à-dire la somme des (yᵢ − (axᵢ + b))². On obtient a et b avec la calculatrice (régression linéaire) ou le tableur (courbe de tendance linéaire, fonctions DROITEREG ou PENTE et ORDONNEE.ORIGINE). Elle passe elle aussi par G.\n\nSur l'exemple, la calculatrice donne y ≈ 3,11x + 8,6, très proche de la droite de Mayer."
+      },
+      {
+        "type": "methode",
+        "title": "Interpoler ou extrapoler avec la droite",
+        "steps": [
+          "Choisir la droite d'ajustement donnée ou trouvée.",
+          "Pour estimer y connaissant x : remplacer x dans y = ax + b.",
+          "Pour trouver x tel que y atteigne une valeur : résoudre ax + b = valeur (ou ≥ pour un seuil).",
+          "Préciser s'il s'agit d'une interpolation ou d'une extrapolation, et discuter la fiabilité."
+        ],
+        "example": "Avec y = 3x + 9 : en 2028 (x = 9), y = 3 × 9 + 9 = 36 milliers d'euros (extrapolation). Le chiffre d'affaires dépasse 40 milliers d'euros quand 3x + 9 > 40, soit x > 31/3 ≈ 10,3, donc à partir de x = 11, en 2030, si la tendance se maintient."
+      },
+      {
+        "type": "liste",
+        "title": "Garder un esprit critique",
+        "items": [
+          "Un ajustement affine n'a de sens que si le nuage a une forme **allongée** à peu près rectiligne.",
+          "Plus on extrapole loin des données, moins la prévision est fiable : la tendance peut changer.",
+          "Une droite d'ajustement décrit une tendance, elle ne prouve pas qu'une variable **cause** l'autre.",
+          "En sciences, un ajustement affine sert par exemple à tracer une droite d'étalonnage ou à vérifier une loi linéaire entre deux grandeurs mesurées."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges classiques",
+        "items": [
+          "Le point moyen se calcule avec les **moyennes**, pas avec le milieu du premier et du dernier point.",
+          "Pour Mayer, on partage le nuage selon l'ordre des **abscisses**, pas selon l'ordre du tableau s'il n'est pas rangé.",
+          "Bien remplacer x par le **rang** (et non par l'année 2028) quand les années sont codées par des rangs.",
+          "Une valeur lue sur la droite est une **estimation**, à présenter avec prudence."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Série : x = 2 ; 4 ; 6 ; 8 et y = 5 ; 9 ; 10 ; 16. Calculer les coordonnées du point moyen G.",
+            "answer": "x̄ = (2 + 4 + 6 + 8)/4 = 20/4 = 5 ; ȳ = (5 + 9 + 10 + 16)/4 = 40/4 = 10. G(5 ; 10)."
+          },
+          {
+            "question": "La calculatrice donne pour cette série la droite des moindres carrés y = 1,7x + 1,5. Vérifier qu'elle passe par G, puis estimer y pour x = 5,5 et pour x = 12. Préciser la nature de chaque estimation.",
+            "answer": "1,7 × 5 + 1,5 = 8,5 + 1,5 = 10 : G est bien sur la droite. Pour x = 5,5 : y = 9,35 + 1,5 = 10,85 (interpolation, car 5,5 est entre 2 et 8). Pour x = 12 : y = 20,4 + 1,5 = 21,9 (extrapolation, moins fiable)."
+          },
+          {
+            "question": "Un ajustement donne y = 2,5x + 40, où x est le rang de l'année (x = 0 en 2020) et y le nombre d'adhérents d'un club. En quelle année le club dépassera-t-il 60 adhérents selon ce modèle ?",
+            "answer": "2,5x + 40 > 60 donne 2,5x > 20, donc x > 8. Le premier rang entier qui convient est x = 9 : en 2029 (en 2028, x = 8 donne exactement 60)."
+          },
+          {
+            "question": "Série : x = 1 ; 2 ; 3 ; 4 et y = 3 ; 5 ; 8 ; 10. Déterminer la droite de Mayer.",
+            "answer": "Groupe 1 : G₁(1,5 ; 4). Groupe 2 : G₂(3,5 ; 9). Coefficient directeur : (9 − 4)/(3,5 − 1,5) = 5/2 = 2,5. Avec G₁ : 4 = 2,5 × 1,5 + b = 3,75 + b, donc b = 0,25. Droite de Mayer : y = 2,5x + 0,25."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Le point moyen d'un nuage a pour coordonnées :",
+      "choix": [
+        "(x̄ ; ȳ)",
+        "le premier et le dernier point",
+        "(médiane des x ; médiane des y)",
+        "(0 ; ȳ)"
+      ],
+      "reponse": 0,
+      "explication": "G(x̄ ; ȳ) : moyenne des abscisses et moyenne des ordonnées."
+    },
+    {
+      "question": "Estimer une valeur en dehors de la plage des données, c'est :",
+      "choix": [
+        "interpoler",
+        "ajuster",
+        "extrapoler",
+        "moyenner"
+      ],
+      "reponse": 2,
+      "explication": "Extrapoler = prévoir hors des données ; c'est moins fiable."
+    },
+    {
+      "question": "Avec y = 4x + 3, pour x = 2,5 on estime :",
+      "choix": [
+        "10",
+        "13",
+        "11,5",
+        "9,5"
+      ],
+      "reponse": 1,
+      "explication": "4 × 2,5 + 3 = 10 + 3 = 13."
+    },
+    {
+      "question": "La droite de Mayer passe par :",
+      "choix": [
+        "l'origine du repère",
+        "le premier et le dernier point",
+        "seulement G₁",
+        "les deux points moyens partiels G₁ et G₂"
+      ],
+      "reponse": 3,
+      "explication": "C'est la droite (G₁G₂) ; elle passe aussi par G."
+    },
+    {
+      "question": "La méthode des moindres carrés rend minimale :",
+      "choix": [
+        "la somme des carrés des écarts verticaux entre les points et la droite",
+        "la distance entre G₁ et G₂",
+        "le nombre de points au-dessus de la droite",
+        "le coefficient directeur"
+      ],
+      "reponse": 0,
+      "explication": "Elle minimise la somme des (yᵢ − (axᵢ + b))²."
+    },
+    {
+      "question": "Un ajustement affine est pertinent quand le nuage :",
+      "choix": [
+        "est arrondi",
+        "est à peu près rectiligne et allongé",
+        "a beaucoup de points",
+        "commence à l'origine"
+      ],
+      "reponse": 1,
+      "explication": "On remplace le nuage par une droite seulement s'il a une forme proche d'une droite."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "geographie",
+  "nom": "Géographie",
+  "court": "Gé",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": {
+    "titre": "Programme d'histoire-géographie de 1re générale, partie géographie (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)",
+    "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm"
+  },
+  "chapitres": [
+    "villes-mondiales-poids-croissant-des-metropoles",
+    "des-metropoles-inegales-et-en-mutation",
+    "france-la-metropolisation-et-ses-effets",
+    "espaces-de-production-une-diversite-croissante",
+    "metropolisation-littoralisation-et-flux",
+    "france-systemes-productifs",
+    "la-fragmentation-des-espaces-ruraux",
+    "fonctions-non-agricoles-et-conflits-d-usages",
+    "france-des-espaces-ruraux-multifonctionnels",
+    "chine-developpement-et-inegalites",
+    "chine-ressources-et-environnements-sous-pression",
+    "chine-recompositions-spatiales"
+  ]
+}

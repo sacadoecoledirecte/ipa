@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "id": "anglais/etre-humain-et-nature",
+  "titre": "Axe 5 : L'être humain et la nature",
+  "theme": "Axes culturels",
+  "resume": "Parcs nationaux, vivre avec et de la nature, catastrophes météorologiques, nature sacrée dans l'art et la fiction (Wordsworth, Thoreau) : repères vérifiés, vocabulaire traduit, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["être humain et nature", "environnement", "parcs nationaux", "Yellowstone", "John Muir", "wilderness", "biodiversité", "catastrophes naturelles", "Hurricane Katrina", "Dust Bowl", "Wordsworth", "Thoreau", "réchauffement climatique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Axe 5 du programme de **1re** : comment l'être humain peut-il vivre en **harmonie** avec la nature, la **préserver**, l'**exploiter** et s'y **adapter** ?",
+          "**Parcs nationaux** : invention américaine avec **Yellowstone** (1872), premier parc national au monde ; modèle repris au Canada, en Australie, au Royaume-Uni.",
+          "**Vivre de la nature** : agriculture, pêche, tourisme… mais la surexploitation peut tout détruire, comme la morue de Terre-Neuve (moratoire de 1992). Les peuples autochtones défendent un lien sacré à la terre.",
+          "**Événements météorologiques** : le **Dust Bowl** (années 1930), l'ouragan **Katrina** (2005) ou les incendies australiens (2019-2020) montrent la vulnérabilité des sociétés, aggravée par le **changement climatique**.",
+          "**Nature sacrée** : les romantiques (Wordsworth), les transcendantalistes américains (**Emerson**, **Thoreau**) et des films comme **Avatar** font de la nature un lieu spirituel."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "How can human beings live in harmony with nature? How do English-speaking societies protect, exploit and adapt to their environment?\n\nOppose souvent deux attitudes : dominer la nature (to tame, to exploit) ou la respecter (to protect, to coexist with)."
+      },
+      { "type": "partie", "title": "Les parcs nationaux, outils de préservation", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Protéger la « wilderness »",
+        "text": "Au XIXe siècle, les Américains découvrent avec émerveillement les paysages de l'Ouest. En 1864, Abraham Lincoln protège la vallée de **Yosemite** ; en **1872**, **Yellowstone** devient le **premier parc national au monde**. Le naturaliste d'origine écossaise **John Muir** milite pour la protection de la nature sauvage (wilderness) et cofonde le **Sierra Club** en 1892 ; le président **Theodore Roosevelt** protège d'immenses territoires. En 1916 est créé le **National Park Service**, chargé de gérer les parcs.\n\nLe modèle s'exporte : **Banff** au Canada (1885), puis les parcs britanniques à partir de 1951 (**Peak District**, **Lake District**) et écossais en 2002-2003 (**Loch Lomond and the Trossachs**, **Cairngorms**). En Australie, le parc d'**Uluru-Kata Tjuta** est cogéré avec ses propriétaires aborigènes, les Anangu ; depuis octobre 2019, il est interdit d'escalader ce rocher sacré.\n\nLes parcs protègent les **espèces menacées** (endangered species) et les **habitats**. La réintroduction des **loups** à Yellowstone en 1995 a rééquilibré tout l'écosystème. Mais ils posent aussi des questions : les peuples autochtones en ont parfois été chassés, et le **surtourisme** (overtourism) menace les sites les plus célèbres."
+      },
+      {
+        "type": "citation",
+        "text": "A wilderness, in contrast with those areas where man and his own works dominate the landscape, is hereby recognized as an area where the earth and its community of life are untrammeled by man, where man himself is a visitor who does not remain.",
+        "author": "Wilderness Act, loi fédérale américaine de 1964",
+        "comment": "La loi définit la nature sauvage comme un lieu où l'humain n'est qu'un visiteur de passage. Untrammeled = sans entrave, intact."
+      },
+      { "type": "partie", "title": "Vivre avec et vivre de la nature", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Exploiter sans épuiser",
+        "text": "Beaucoup de communautés vivent des ressources naturelles : agriculteurs du Midwest, éleveurs australiens, pêcheurs de Terre-Neuve ou d'Écosse. Mais la **surexploitation** peut être catastrophique : en **1992**, le Canada impose un **moratoire sur la pêche à la morue** au large de Terre-Neuve, car les stocks se sont effondrés ; des dizaines de milliers d'emplois disparaissent.\n\nD'autres choisissent de **cohabiter** avec la nature : **écotourisme**, agriculture durable, produits respectueux de l'environnement (eco-friendly) et des animaux (cruelty-free). Au Royaume-Uni, le **National Trust** (fondé en 1895) achète et protège des terres et des côtes. Les peuples autochtones rappellent un autre rapport au monde : en Nouvelle-Zélande, une loi de **2017** a reconnu au fleuve **Whanganui** le statut de **personne juridique**, conformément à la vision des Māori, pour qui le fleuve est un ancêtre."
+      },
+      { "type": "partie", "title": "L'homme face à la nature et aux événements météorologiques", "subtitle": "Objet d'étude" },
+      {
+        "type": "chronologie",
+        "title": "Catastrophes qui ont marqué le monde anglophone",
+        "items": [
+          { "date": "Années 1930", "event": "**Dust Bowl** : sécheresse et tempêtes de poussière dans les Grandes Plaines américaines, aggravées par le labour intensif ; des centaines de milliers de fermiers migrent vers la Californie. John Steinbeck le raconte dans **The Grapes of Wrath** (1939)." },
+          { "date": "1962", "event": "Rachel Carson publie **Silent Spring** sur les dangers des pesticides : naissance du mouvement écologiste moderne." },
+          { "date": "1970", "event": "Premier **Earth Day** (Jour de la Terre) aux États-Unis, le 22 avril." },
+          { "date": "2005", "event": "L'ouragan **Katrina** inonde La Nouvelle-Orléans après la rupture des digues : plus de 1 800 morts, et une gestion de crise très critiquée qui frappe surtout les quartiers pauvres et noirs." },
+          { "date": "2015", "event": "**Accord de Paris** sur le climat ; les États-Unis annonceront s'en retirer en 2017 puis de nouveau en 2025." },
+          { "date": "2019-2020", "event": "**Black Summer** : incendies géants en Australie (bushfires)." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "S'adapter",
+        "text": "Ces catastrophes montrent que la nature n'est pas seulement un décor : elle peut tout détruire, et les **plus pauvres** sont les plus exposés. Le **changement climatique** rend les événements extrêmes (extreme weather events) plus fréquents ou plus intenses : vagues de chaleur, sécheresses, inondations, incendies. Les sociétés doivent donc à la fois **réduire** leurs émissions et **s'adapter** : digues, alertes, reconstruction plus solide, protection des zones humides (wetlands) qui absorbent les inondations. On parle de **résilience** (resilience) : la capacité à se relever."
+      },
+      { "type": "partie", "title": "La sacralisation de la nature dans l'art et la fiction", "subtitle": "Objet d'étude" },
+      {
+        "type": "extrait",
+        "title": "Un poème romantique (domaine public)",
+        "author": "William Wordsworth, I Wandered Lonely as a Cloud (1807), premiers vers",
+        "lines": [
+          "I wandered lonely as a cloud",
+          "That floats on high o'er vales and hills,",
+          "When all at once I saw a crowd,",
+          "A host, of golden daffodils;"
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Romantiques, transcendantalistes et cinéastes",
+        "text": "Le poète **William Wordsworth**, qui vivait dans la région des lacs (Lake District), voit dans la nature une source de joie et de paix intérieure : le souvenir des jonquilles (daffodils) le console longtemps après. Aux États-Unis, les **transcendantalistes** font de la nature un chemin vers le divin : **Ralph Waldo Emerson** publie Nature (1836) et **Henry David Thoreau** vit deux ans dans une cabane au bord d'un étang, expérience racontée dans **Walden** (1854). Les peintres de la **Hudson River School** (Thomas Cole) et plus tard le photographe **Ansel Adams** (Yosemite) célèbrent la grandeur des paysages américains.\n\nLe cinéma prolonge cette vision : **Into the Wild** (Sean Penn, 2007, d'après le livre de Jon Krakauer) suit un jeune homme qui fuit la société pour l'Alaska ; **Avatar** (James Cameron, 2009) oppose un peuple vivant en symbiose avec une forêt sacrée à des humains venus exploiter ses ressources."
+      },
+      {
+        "type": "citation",
+        "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life",
+        "author": "Henry David Thoreau, Walden (1854)",
+        "comment": "Thoreau cherche dans la nature une vie simple et consciente, loin de l'agitation de la société : un texte fondateur de la pensée écologique américaine."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : protéger la nature",
+        "items": [
+          { "term": "wildlife / wilderness", "definition": "la faune sauvage / la nature sauvage" },
+          { "term": "a habitat / an ecosystem", "definition": "un habitat / un écosystème" },
+          { "term": "an endangered species / a native species", "definition": "une espèce menacée / une espèce indigène (de la région)" },
+          { "term": "the decline of wildlife", "definition": "le déclin de la faune" },
+          { "term": "to safeguard / to preserve / to protect", "definition": "sauvegarder / préserver / protéger" },
+          { "term": "a sanctuary / a haven", "definition": "un sanctuaire, une réserve / un refuge" },
+          { "term": "wetlands / peatlands", "definition": "les zones humides / les tourbières" },
+          { "term": "biodiversity", "definition": "la biodiversité" },
+          { "term": "overfishing / overtourism", "definition": "la surpêche / le surtourisme" },
+          { "term": "eco-friendly / cruelty-free", "definition": "écologique / non testé sur les animaux" },
+          { "term": "a land trust", "definition": "une association qui acquiert des terres pour les protéger" },
+          { "term": "to fall short of", "definition": "ne pas être à la hauteur de" },
+          { "term": "to worship", "definition": "vénérer, adorer" }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : météo et climat",
+        "items": [
+          { "term": "a hurricane / a tornado", "definition": "un ouragan / une tornade" },
+          { "term": "a flood / to flood", "definition": "une inondation / inonder" },
+          { "term": "a drought / a heatwave", "definition": "une sécheresse / une canicule" },
+          { "term": "a wildfire / a bushfire", "definition": "un feu de forêt / un incendie de brousse (Australie)" },
+          { "term": "a levee", "definition": "une digue (le long d'un fleuve)" },
+          { "term": "to evacuate / an evacuee", "definition": "évacuer / une personne évacuée" },
+          { "term": "global warming / climate change", "definition": "le réchauffement climatique / le changement climatique" },
+          { "term": "greenhouse gas emissions", "definition": "les émissions de gaz à effet de serre" },
+          { "term": "to adapt to", "definition": "s'adapter à" },
+          { "term": "resilience", "definition": "la résilience, la capacité à se relever" },
+          { "term": "to alleviate", "definition": "atténuer, soulager" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Structures utiles pour en parler",
+        "columns": ["Pour…", "Structure", "Exemple"],
+        "rows": [
+          ["Exprimer un but", "to / in order to / so that", "National parks were created in order to protect wildlife."],
+          ["Dire ce qu'il faudrait faire", "It is high time + sujet + prétérit", "It is high time we changed the way we consume."],
+          ["Exprimer une conséquence", "so… that / such… that", "The storm was so violent that the levees broke."],
+          ["Parler d'un regret", "If only + past perfect", "If only the levees had been stronger!"],
+          ["Insister sur une évolution", "comparatif + and + comparatif", "Heatwaves are becoming more and more frequent."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Nature** s'emploie sans article quand il s'agit de la nature en général : We must protect nature (pas *the nature*).",
+          "**Environment** : attention à l'orthographe (avec un **n** avant le m) et à l'accent : enVIronment.",
+          "**Wildlife** (la faune) et **wilderness** (la nature sauvage, un espace) ne sont pas synonymes.",
+          "**Weather** (le temps qu'il fait) ≠ **climate** (le climat, sur le long terme) ≠ **whether** (si).",
+          "**Damage** est indénombrable au sens de dégâts : the hurricane caused a lot of damage (pas *damages*, qui signifie des dommages et intérêts)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Complète avec : endangered, drought, levees, wilderness. a) The … broke and the city was flooded. b) The panda used to be an … species. c) A long … ruined the farmers' crops. d) John Muir loved the American …", "answer": "a) levees ; b) endangered ; c) drought ; d) wilderness." },
+          { "question": "Traduis : « Il est grand temps que nous protégions les zones humides. »", "answer": "It is high time we protected wetlands. (Après It is high time, on emploie le **prétérit** même si l'on parle du présent.)" },
+          { "question": "Corrige : « The hurricane caused many damages and the nature was destroyed. »", "answer": "The hurricane caused a lot of damage and nature was destroyed. (Damage est indénombrable ; nature au sens général ne prend pas d'article.)" },
+          { "question": "Explique en anglais, en 3 ou 4 phrases, pourquoi Yellowstone est important.", "answer": "Exemple : Yellowstone, created in 1872, was the first national park in the world. It was created to protect wild landscapes and wildlife from exploitation. It became a model for other countries such as Canada, Australia and the UK. Today, it shows that people can enjoy nature while protecting it, even if overtourism is a growing problem." },
+          { "question": "Expression (100 à 120 mots) : « Is nature sacred? » Appuie-toi sur au moins deux références de la fiche.", "answer": "Exemple : For many people, nature is much more than a resource. Romantic poets like William Wordsworth found peace and joy in the landscapes of the Lake District, and Henry David Thoreau went to live in the woods to understand what really matters in life. For the Māori, the Whanganui River is an ancestor, which is why it was recognised as a legal person in 2017. However, our societies often treat nature as something to exploit, as the collapse of cod stocks in Newfoundland showed. In my opinion, we do not need to worship nature, but we should respect it, because our own survival depends on it." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le premier parc national au monde (1872) ?", "choix": ["Yosemite", "Banff", "Yellowstone", "Peak District"], "reponse": 2, "explication": "Yellowstone, aux États-Unis, créé en 1872 ; Banff (Canada) suit en 1885." },
+    { "question": "Que signifie « an endangered species » ?", "choix": ["Une espèce menacée", "Une espèce dangereuse", "Une espèce disparue", "Une espèce invasive"], "reponse": 0, "explication": "Endangered = en danger, menacé ; dangerous = dangereux." },
+    { "question": "Quelle catastrophe a inondé La Nouvelle-Orléans en 2005 ?", "choix": ["Le Dust Bowl", "Le Black Summer", "La marée noire", "L'ouragan Katrina"], "reponse": 3, "explication": "Les digues ont cédé lors de l'ouragan Katrina, faisant plus de 1 800 morts." },
+    { "question": "Quel auteur a vécu deux ans dans une cabane au bord d'un étang et l'a raconté dans Walden ?", "choix": ["Ralph Waldo Emerson", "Henry David Thoreau", "John Steinbeck", "Jack London"], "reponse": 1, "explication": "Henry David Thoreau publie Walden en 1854." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["We must protect the nature.", "We must protect a nature.", "We must protect nature.", "We must protect natures."], "reponse": 2, "explication": "Nature au sens général s'emploie sans article." },
+    { "question": "Qu'a reconnu une loi néo-zélandaise en 2017 ?", "choix": ["Le fleuve Whanganui comme personne juridique", "Un nouveau parc national en Écosse", "L'interdiction de la pêche à la morue", "Le droit d'escalader Uluru"], "reponse": 0, "explication": "Le fleuve Whanganui, considéré comme un ancêtre par les Māori, a reçu le statut de personne juridique." },
+    { "question": "Complète : « It is high time we … action. »", "choix": ["take", "will take", "taking", "took"], "reponse": 3, "explication": "Après It is high time + sujet, on met le verbe au prétérit : It is high time we took action." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "National Park Service : histoire et culture de Yellowstone", "url": "https://www.nps.gov/yell/learn/historyculture/index.htm" },
+    { "titre": "Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (législation néo-zélandaise)", "url": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

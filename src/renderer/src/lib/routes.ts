@@ -10,9 +10,11 @@
 //   /cloud(?folder=…|?doc=…|?item=…)                  Cloud (dossier, révision, révision d'un dossier)
 
 import type { Page } from '../../../shared/types'
+import { portalEnabled } from '../portal/site'
 
 const PATHS: Record<Page, string> = {
-  accueil: '/',
+  // Sur le site, « / » est le portail de révision : l'accueil de l'appli EcoleDirecte / Pronote est à /ecole.
+  accueil: portalEnabled() ? '/ecole' : '/',
   devoirs: '/devoirs',
   site: '/devoirs/site-du-prof',
   revisions: '/revisions',

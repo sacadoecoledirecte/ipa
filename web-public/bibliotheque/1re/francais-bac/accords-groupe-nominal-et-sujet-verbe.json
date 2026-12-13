@@ -1,0 +1,179 @@
+{
+  "format": 1,
+  "id": "francais-bac/accords-groupe-nominal-et-sujet-verbe",
+  "titre": "Les accords dans le groupe nominal et entre le sujet et le verbe",
+  "theme": "Grammaire",
+  "resume": "Réviser les accords du groupe nominal, l'accord du verbe avec son sujet (sujet inversé, éloigné, multiple, pronom « qui ») et l'accord du participe passé, avec la méthode pour justifier un accord à l'oral.",
+  "dureeMin": 30,
+  "motsCles": ["accords", "groupe nominal", "accord sujet-verbe", "déterminant", "adjectif", "participe passé", "orthographe grammaticale", "grammaire", "question de grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Dans le **groupe nominal**, le déterminant et l'adjectif s'accordent en **genre et en nombre** avec le nom noyau.",
+          "Le **verbe** s'accorde en **personne et en nombre** avec son **sujet**, même quand celui-ci est inversé ou éloigné.",
+          "Plusieurs sujets coordonnés ou juxtaposés : verbe au **pluriel**.",
+          "Après le pronom relatif **qui**, le verbe s'accorde avec l'**antécédent** de « qui ».",
+          "Le **participe passé** employé avec **être** s'accorde avec le sujet ; avec **avoir**, il s'accorde avec le complément d'objet direct seulement si celui-ci est placé **avant** le verbe."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Groupe nominal (GN)", "definition": "Groupe organisé autour d'un nom, le noyau : déterminant + nom, avec parfois des expansions (adjectif épithète, complément du nom, proposition relative)." },
+          { "term": "Noyau", "definition": "Le mot principal du groupe ; c'est lui qui commande les accords." },
+          { "term": "Sujet", "definition": "Le groupe qui commande l'accord du verbe. Pour le trouver, encadre-le par « c'est… qui » : c'est le vent qui souffle." },
+          { "term": "Épithète, apposition, attribut", "definition": "Trois fonctions de l'adjectif : placé dans le GN (épithète), détaché par une virgule (apposé), relié au sujet par un verbe comme « être » (attribut). Dans les trois cas, il s'accorde." }
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "L'accord dans le groupe nominal",
+        "text": "Le déterminant et l'adjectif prennent le genre et le nombre du nom auquel ils se rapportent. Un adjectif qui se rapporte à plusieurs noms se met au pluriel, et au masculin si l'un des noms est masculin.",
+        "example": "« leurs grandes ailes blanches » (Baudelaire) : « leurs », « grandes » et « blanches » sont au pluriel, et les adjectifs au féminin, comme « ailes ». « une veste et un pantalon noirs » : masculin pluriel."
+      },
+      {
+        "type": "tableau",
+        "title": "Cas particuliers dans le groupe nominal",
+        "columns": ["Cas", "Règle", "Exemple"],
+        "rows": [
+          ["Adjectif de couleur simple", "Il s'accorde.", "des robes vertes"],
+          ["Couleur venant d'un nom", "Invariable, sauf quelques-uns comme rose, mauve, pourpre, écarlate, fauve.", "des robes orange, des yeux marron ; des joues roses"],
+          ["Couleur composée", "Invariable.", "des yeux bleu clair, des vestes vert foncé"],
+          ["« demi » devant le nom", "Invariable, avec un trait d'union.", "une demi-heure"],
+          ["« demi » après le nom", "S'accorde en genre seulement.", "deux heures et demie"],
+          ["« nu » devant le nom", "Invariable, avec un trait d'union ; après le nom, il s'accorde.", "nu-pieds ; pieds nus, « tête nue » (Rimbaud)"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "L'accord du verbe avec le sujet",
+        "text": "Le verbe s'accorde en personne et en nombre avec le noyau de son sujet. Pour trouver le sujet, pose la question « qui est-ce qui ? » ou « qu'est-ce qui ? » devant le verbe, ou encadre le groupe par « c'est… qui ».",
+        "example": "« Les parfums ne font pas frissonner sa narine » (Rimbaud) : « Les parfums » est le sujet de « font », d'où la 3e personne du pluriel."
+      },
+      {
+        "type": "tableau",
+        "title": "Les pièges de l'accord sujet-verbe",
+        "columns": ["Piège", "Règle", "Exemple"],
+        "rows": [
+          ["Sujet inversé", "Le verbe s'accorde quand même avec lui.", "Dans la forêt chantaient les oiseaux. (sujet : les oiseaux)"],
+          ["Sujet éloigné du verbe", "Les mots placés entre les deux ne commandent pas l'accord.", "Les élèves de la classe de Mme Martin partent demain."],
+          ["Plusieurs sujets", "Verbe au pluriel ; si les personnes sont différentes, la 1re l'emporte sur la 2e, la 2e sur la 3e.", "Toi et moi partirons. Toi et lui partirez."],
+          ["Pronom relatif « qui »", "Accord avec l'antécédent de « qui ».", "C'est moi qui suis venu. C'est vous qui avez raison."],
+          ["Pronom complément devant le verbe", "« les », « leur » placés devant le verbe ne sont pas sujets.", "Il les regarde. (et non « il les regardent »)"],
+          ["« la plupart de », « beaucoup de »", "Le verbe s'accorde avec le complément au pluriel.", "La plupart des élèves sont venus."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "L'accord du participe passé",
+        "text": "Employé sans auxiliaire, le participe passé s'accorde comme un adjectif. Avec l'auxiliaire être, il s'accorde avec le sujet. Avec l'auxiliaire avoir, il ne s'accorde jamais avec le sujet ; il s'accorde avec le complément d'objet direct si celui-ci est placé avant le verbe.",
+        "example": "« les mains croisées » (Hugo) : participe employé comme adjectif. Elles sont parties : accord avec le sujet. « À peine les ont-ils déposés sur les planches » (Baudelaire) : le COD « les », mis pour « des albatros », est placé avant le verbe, d'où le masculin pluriel « déposés »."
+      },
+      {
+        "type": "methode",
+        "title": "Justifier un accord à l'oral",
+        "steps": [
+          "Repère le mot qui reçoit l'accord : déterminant, adjectif, verbe ou participe.",
+          "Cherche le mot qui commande l'accord : le nom noyau ou le sujet (« qui est-ce qui ? », « c'est… qui »).",
+          "Donne le genre et le nombre (ou la personne et le nombre).",
+          "Énonce la règle appliquée en une phrase."
+        ],
+        "example": "« Que ces rois de l'azur, maladroits et honteux, / Laissent piteusement leurs grandes ailes blanches » (Baudelaire) : « maladroits » et « honteux » sont des adjectifs apposés au GN « ces rois de l'azur » ; ils s'accordent avec le noyau « rois », au masculin pluriel. Le verbe « Laissent » a pour sujet « ces rois de l'azur » : 3e personne du pluriel."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Accorder le verbe avec le mot le plus proche au lieu du vrai sujet.",
+          "Accorder avec le sujet un participe passé employé avec avoir : « elles ont mangé » (et non « mangées »).",
+          "Oublier l'accord quand le COD est placé avant : « la lettre que j'ai écrite ».",
+          "Confondre « leur » pronom, invariable devant un verbe (je leur parle), et « leur(s) » déterminant (leurs ailes).",
+          "Verbes pronominaux : souvent accord avec le sujet (elles se sont souvenues), mais pas quand le pronom est complément indirect ou qu'un COD suit le verbe (elles se sont parlé ; elle s'est lavé les mains)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pour savoir s'il faut accorder un participe passé en -é, -i ou -u, remplace-le par « pris » ou « mis » : « la lettre que j'ai prise » s'entend, donc on écrit « la lettre que j'ai écrite ».",
+          "Pour choisir entre -é et -er, remplace par « vendu » ou « vendre » : il a mangé (il a vendu), il faut manger (il faut vendre)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Corrige : « Les touristes que j'ai rencontré hier parle trop fort. »",
+            "answer": "« Les touristes que j'ai rencontrés hier parlent trop fort. » « rencontrés » : participe passé avec avoir, dont le COD « que » (mis pour « touristes ») est placé avant, d'où le masculin pluriel ; « parlent » : le sujet est « Les touristes », 3e personne du pluriel."
+          },
+          {
+            "question": "Accorde les adjectifs : « des chemises (orange), des yeux (bleu foncé), une jupe et un manteau (noir) ».",
+            "answer": "Des chemises orange (couleur venant d'un nom de fruit : invariable), des yeux bleu foncé (couleur composée : invariable), une jupe et un manteau noirs (masculin pluriel, car un des noms est masculin)."
+          },
+          {
+            "question": "Justifie l'accord dans : « Toi et moi sommes d'accord. »",
+            "answer": "Deux sujets coordonnés de personnes différentes : la 1re personne l'emporte, d'où la 1re personne du pluriel « sommes »."
+          },
+          {
+            "question": "Pourquoi « hurlait » est-il au singulier dans « La rue assourdissante autour de moi hurlait » (Baudelaire) ?",
+            "answer": "Le sujet est « La rue assourdissante », dont le noyau est « rue » : 3e personne du singulier. « autour de moi » est un complément placé entre le sujet et le verbe ; il ne commande pas l'accord."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Avec quoi s'accorde l'adjectif épithète ?",
+      "choix": ["Avec le verbe", "Avec le nom auquel il se rapporte", "Avec le sujet de la phrase", "Il est invariable"],
+      "reponse": 1,
+      "explication": "L'adjectif prend le genre et le nombre du nom auquel il se rapporte."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "choix": ["C'est moi qui a raison.", "C'est moi qui ont raison.", "C'est moi qui ai raison.", "C'est moi qui avons raison."],
+      "reponse": 2,
+      "explication": "Après « qui », le verbe s'accorde avec l'antécédent « moi » : 1re personne du singulier."
+    },
+    {
+      "question": "Quelle forme est correcte ?",
+      "choix": ["des yeux bleus clairs", "des yeux bleu clair", "des yeux bleus clair", "des yeux bleu clairs"],
+      "reponse": 1,
+      "explication": "Un adjectif de couleur composé reste invariable."
+    },
+    {
+      "question": "« Les fleurs que j'ai … » : quelle forme choisir ?",
+      "choix": ["cueilli", "cueillie", "cueillis", "cueillies"],
+      "reponse": 3,
+      "explication": "Avec avoir, le participe s'accorde avec le COD placé avant : « que », mis pour « fleurs », féminin pluriel."
+    },
+    {
+      "question": "« Elles ont … tout l'après-midi. » : quelle forme choisir ?",
+      "choix": ["marché", "marchées", "marchés", "marchée"],
+      "reponse": 0,
+      "explication": "Avec avoir, le participe ne s'accorde jamais avec le sujet ; il n'y a pas de COD : « marché »."
+    },
+    {
+      "question": "Dans « Dans la forêt chantaient les oiseaux », quel est le sujet de « chantaient » ?",
+      "choix": ["la forêt", "les oiseaux", "on", "il n'y en a pas"],
+      "reponse": 1,
+      "explication": "Le sujet est inversé : ce sont les oiseaux qui chantaient, d'où le pluriel."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

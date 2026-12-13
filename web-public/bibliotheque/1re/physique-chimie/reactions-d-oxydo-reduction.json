@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "physique-chimie/reactions-d-oxydo-reduction",
+  "titre": "Les réactions d'oxydo-réduction",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Oxydant, réducteur, couple oxydant-réducteur, demi-équations électroniques (y compris en milieu acide) et écriture de l'équation d'une réaction d'oxydo-réduction.",
+  "dureeMin": 45,
+  "motsCles": ["oxydo-réduction", "oxydant", "réducteur", "couple oxydant-réducteur", "demi-équation électronique", "oxydation", "réduction", "transfert d'électrons", "milieu acide"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **réaction d'oxydo-réduction** est un **transfert d'électrons** : le réducteur d'un couple cède des électrons à l'oxydant d'un autre couple.",
+          "Un **oxydant** est une espèce capable de **capter** un ou plusieurs électrons ; un **réducteur** est une espèce capable d'en **céder**.",
+          "Un **couple oxydant-réducteur** Ox/Red est relié par une **demi-équation électronique** : Ox + n e⁻ = Red.",
+          "Pour écrire l'équation de la réaction, on combine les deux demi-équations de façon que **les électrons cédés = les électrons captés** : les électrons n'apparaissent jamais dans l'équation finale.",
+          "Une équation bien écrite conserve les **éléments** et les **charges**."
+        ]
+      },
+      { "type": "partie", "title": "Oxydants, réducteurs et couples", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Oxydant", "definition": "Espèce chimique capable de capter un ou plusieurs électrons. Exemples : Cu²⁺, Fe³⁺, I₂, MnO₄⁻, O₂." },
+          { "term": "Réducteur", "definition": "Espèce chimique capable de céder un ou plusieurs électrons. Exemples : les métaux Zn, Fe, Cu, Al ; les ions I⁻, Fe²⁺, S₂O₃²⁻." },
+          { "term": "Couple oxydant-réducteur", "definition": "Un oxydant et le réducteur qu'il devient en captant des électrons. On l'écrit toujours dans l'ordre Ox/Red : Cu²⁺/Cu, Fe³⁺/Fe²⁺, I₂/I⁻." },
+          { "term": "Demi-équation électronique", "definition": "Écriture formelle Ox + n e⁻ = Red qui traduit le passage d'une forme à l'autre d'un couple. Le signe « = » rappelle qu'elle peut se lire dans les deux sens." },
+          { "term": "Réduction", "definition": "Gain d'électrons par un oxydant : l'oxydant est **réduit**. Exemple : Cu²⁺ + 2 e⁻ → Cu." },
+          { "term": "Oxydation", "definition": "Perte d'électrons par un réducteur : le réducteur est **oxydé**. Exemple : Zn → Zn²⁺ + 2 e⁻." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Couples à connaître et leurs demi-équations",
+        "columns": ["Couple", "Demi-équation"],
+        "rows": [
+          ["Cu²⁺(aq) / Cu(s)", "Cu²⁺ + 2 e⁻ = Cu"],
+          ["Zn²⁺(aq) / Zn(s)", "Zn²⁺ + 2 e⁻ = Zn"],
+          ["Fe²⁺(aq) / Fe(s)", "Fe²⁺ + 2 e⁻ = Fe"],
+          ["Fe³⁺(aq) / Fe²⁺(aq)", "Fe³⁺ + e⁻ = Fe²⁺"],
+          ["Ag⁺(aq) / Ag(s)", "Ag⁺ + e⁻ = Ag"],
+          ["H⁺(aq) / H₂(g)", "2 H⁺ + 2 e⁻ = H₂"],
+          ["I₂(aq) / I⁻(aq)", "I₂ + 2 e⁻ = 2 I⁻"],
+          ["S₄O₆²⁻(aq) / S₂O₃²⁻(aq)", "S₄O₆²⁻ + 2 e⁻ = 2 S₂O₃²⁻"],
+          ["MnO₄⁻(aq) / Mn²⁺(aq)", "MnO₄⁻ + 8 H⁺ + 5 e⁻ = Mn²⁺ + 4 H₂O"],
+          ["O₂(g) / H₂O(l)", "O₂ + 4 H⁺ + 4 e⁻ = 2 H₂O"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Écrire une demi-équation électronique (milieu acide)",
+        "steps": [
+          "J'écris l'oxydant à gauche, le réducteur à droite, séparés par « = ».",
+          "J'équilibre l'élément principal (autre que O et H).",
+          "J'équilibre les atomes d'oxygène en ajoutant des molécules H₂O.",
+          "J'équilibre les atomes d'hydrogène en ajoutant des ions H⁺ (on peut aussi écrire H₃O⁺ en ajoutant autant de H₂O de l'autre côté).",
+          "J'équilibre les charges en ajoutant des électrons e⁻ du côté de l'oxydant.",
+          "Je vérifie : même nombre d'atomes de chaque élément et même charge totale des deux côtés."
+        ],
+        "example": "Couple MnO₄⁻/Mn²⁺. Mn est déjà équilibré. 4 atomes O à gauche : on ajoute 4 H₂O à droite. 8 atomes H à droite : on ajoute 8 H⁺ à gauche. Charges : à gauche −1 + 8 = +7, à droite +2 : on ajoute 5 e⁻ à gauche. MnO₄⁻ + 8 H⁺ + 5 e⁻ = Mn²⁺ + 4 H₂O (vérification : −1 + 8 − 5 = +2 des deux côtés)."
+      },
+      { "type": "partie", "title": "L'équation d'une réaction d'oxydo-réduction", "subtitle": "" },
+      {
+        "type": "methode",
+        "title": "Établir l'équation de la réaction entre un oxydant et un réducteur",
+        "steps": [
+          "J'identifie les réactifs : l'oxydant Ox₁ d'un couple et le réducteur Red₂ de l'autre couple.",
+          "J'écris la demi-équation de chaque couple dans le sens où elle se produit : Ox₁ + n₁ e⁻ → Red₁ et Red₂ → Ox₂ + n₂ e⁻.",
+          "Je multiplie chaque demi-équation par le nombre qui rend égaux les électrons échangés.",
+          "J'additionne membre à membre, puis je simplifie (électrons, H⁺ ou H₂O présents des deux côtés).",
+          "Je vérifie la conservation des éléments et des charges."
+        ],
+        "example": "Ions permanganate et ions fer(II) en milieu acide. MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O (× 1) et Fe²⁺ → Fe³⁺ + e⁻ (× 5). Bilan : MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O. Charges : −1 + 8 + 10 = +17 à gauche ; +2 + 15 = +17 à droite."
+      },
+      {
+        "type": "exemple",
+        "title": "Identifier un transfert d'électrons à partir d'une expérience",
+        "statement": "On plonge un clou en fer dans une solution bleue de sulfate de cuivre(II). Après quelques minutes, un dépôt rouge de cuivre recouvre le clou et la solution devient vert pâle (couleur des ions Fe²⁺). Modéliser la transformation.",
+        "solution": "Les ions Cu²⁺ (bleus) disparaissent et du cuivre métallique Cu apparaît : Cu²⁺ capte des électrons, c'est l'oxydant du couple Cu²⁺/Cu : Cu²⁺ + 2 e⁻ → Cu.\nLe fer Fe disparaît et des ions Fe²⁺ apparaissent : Fe cède des électrons, c'est le réducteur du couple Fe²⁺/Fe : Fe → Fe²⁺ + 2 e⁻.\nLes deux demi-équations échangent 2 électrons : Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s). Le fer a cédé 2 électrons à chaque ion cuivre(II)."
+      },
+      {
+        "type": "liste",
+        "title": "L'oxydo-réduction autour de nous",
+        "items": [
+          "**Corrosion** : le fer est oxydé par le dioxygène de l'air en présence d'eau (rouille).",
+          "**Combustions** : le combustible (réducteur) réagit avec le dioxygène (oxydant).",
+          "**Piles et batteries** : le transfert d'électrons se fait à travers un circuit extérieur, ce qui produit un courant.",
+          "**Désinfection** : l'eau de Javel, l'eau oxygénée ou le permanganate sont des oxydants qui détruisent les micro-organismes.",
+          "**Dosages** : le diiode, coloré, permet de repérer facilement la fin d'une réaction (voir la fiche sur les titrages)."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Le couple s'écrit **toujours Ox/Red**, même si dans la réaction c'est le réducteur qui réagit.",
+          "L'oxydant est **réduit** et le réducteur est **oxydé** : on ne dit pas « l'oxydant s'oxyde ».",
+          "Les électrons ne sont **jamais libres en solution** : ils ne doivent pas apparaître dans l'équation de la réaction.",
+          "« Oxydant » ne veut pas dire « contient de l'oxygène » : Cu²⁺ ou I₂ sont des oxydants sans oxygène.",
+          "Dans une demi-équation, les électrons sont **toujours du côté de l'oxydant**."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pour retenir : le **R**éducteur **R**end des électrons, l'**O**xydant les **O**btient.",
+          "Vérifie toujours tes équations par les charges : c'est le moyen le plus rapide de repérer un oubli d'électron ou de H⁺."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Écrire l'équation de la réaction entre les ions argent Ag⁺ et le cuivre métallique Cu (couples Ag⁺/Ag et Cu²⁺/Cu).", "answer": "Ag⁺ + e⁻ → Ag (× 2) et Cu → Cu²⁺ + 2 e⁻. Bilan : 2 Ag⁺(aq) + Cu(s) → 2 Ag(s) + Cu²⁺(aq). Charges : +2 de chaque côté." },
+          { "question": "Établir la demi-équation du couple Cr₂O₇²⁻/Cr³⁺ en milieu acide.", "answer": "On équilibre Cr : Cr₂O₇²⁻ = 2 Cr³⁺. O : 7 H₂O à droite. H : 14 H⁺ à gauche. Charges : à gauche −2 + 14 = +12, à droite 2 × (+3) = +6 : on ajoute 6 e⁻ à gauche. Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ = 2 Cr³⁺ + 7 H₂O." },
+          { "question": "L'aluminium Al réagit avec une solution d'acide chlorhydrique : il se forme du dihydrogène et des ions Al³⁺. Écrire l'équation (couples Al³⁺/Al et H⁺/H₂).", "answer": "Al → Al³⁺ + 3 e⁻ (× 2) et 2 H⁺ + 2 e⁻ → H₂ (× 3) : 6 électrons échangés. Bilan : 2 Al(s) + 6 H⁺(aq) → 2 Al³⁺(aq) + 3 H₂(g). Charges : +6 de chaque côté." },
+          { "question": "Écrire l'équation de la réaction entre le diiode I₂ et les ions thiosulfate S₂O₃²⁻.", "answer": "I₂ + 2 e⁻ → 2 I⁻ et 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻. Bilan : I₂(aq) + 2 S₂O₃²⁻(aq) → 2 I⁻(aq) + S₄O₆²⁻(aq). Charges : −4 de chaque côté." },
+          { "question": "L'eau oxygénée H₂O₂ oxyde les ions iodure I⁻ en milieu acide (couples H₂O₂/H₂O et I₂/I⁻). Établir la demi-équation du couple H₂O₂/H₂O puis l'équation de la réaction.", "answer": "H₂O₂ + 2 H⁺ + 2 e⁻ = 2 H₂O. Et 2 I⁻ → I₂ + 2 e⁻. Bilan : H₂O₂(aq) + 2 I⁻(aq) + 2 H⁺(aq) → I₂(aq) + 2 H₂O(l). Charges : 0 de chaque côté. La solution jaunit puis brunit car le diiode formé est coloré." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Un réducteur est une espèce capable de :", "choix": ["capter des électrons", "céder des protons", "céder des électrons", "capter de l'oxygène"], "reponse": 2, "explication": "Le réducteur cède des électrons ; il est oxydé." },
+    { "question": "Dans le couple Fe³⁺/Fe²⁺, l'oxydant est :", "choix": ["Fe³⁺", "Fe²⁺", "Fe", "e⁻"], "reponse": 0, "explication": "Le couple s'écrit Ox/Red : Fe³⁺ est l'oxydant (Fe³⁺ + e⁻ = Fe²⁺)." },
+    { "question": "Quelle demi-équation est correctement équilibrée ?", "choix": ["I₂ + e⁻ = 2 I⁻", "I₂ = 2 I⁻ + 2 e⁻", "I₂ + 2 e⁻ = I⁻", "I₂ + 2 e⁻ = 2 I⁻"], "reponse": 3, "explication": "2 atomes d'iode de chaque côté et une charge −2 de chaque côté." },
+    { "question": "Lors d'une oxydation, une espèce :", "choix": ["perd des électrons", "gagne des électrons", "gagne des protons", "ne change pas"], "reponse": 0, "explication": "Oxydation = perte d'électrons (par un réducteur)." },
+    { "question": "Dans l'équation finale d'une réaction d'oxydo-réduction, les électrons :", "choix": ["apparaissent du côté des réactifs", "apparaissent du côté des produits", "n'apparaissent pas", "apparaissent des deux côtés"], "reponse": 2, "explication": "On combine les demi-équations pour que les électrons cédés et captés se compensent." },
+    { "question": "Combien d'électrons apparaissent dans la demi-équation du couple MnO₄⁻/Mn²⁺ ?", "choix": ["2", "5", "7", "8"], "reponse": 1, "explication": "MnO₄⁻ + 8 H⁺ + 5 e⁻ = Mn²⁺ + 4 H₂O." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Réaction d'oxydoréduction (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/R%C3%A9action_d%27oxydor%C3%A9duction" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

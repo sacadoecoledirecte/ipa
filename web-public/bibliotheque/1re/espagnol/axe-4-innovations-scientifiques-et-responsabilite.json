@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "id": "espagnol/axe-4-innovations-scientifiques-et-responsabilite",
+  "titre": "Axe 4 : Innovations scientifiques et responsabilité",
+  "theme": "Axes culturels",
+  "resume": "Progrès scientifique et questions éthiques dans le monde hispanique : travail et intelligence artificielle, Ramón y Cajal, chirurgie esthétique, dons d'organes. Vocabulaire traduit, repères, structures pour peser le pour et le contre, exercices.",
+  "dureeMin": 45,
+  "motsCles": ["innovations scientifiques", "Ramón y Cajal", "inteligencia artificial", "ética", "cirugía estética", "Isabel Zendal", "Severo Ochoa", "trasplantes", "teletrabajo", "ventajas e inconvenientes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Les innovations améliorent la vie (santé, communication, énergie), mais elles posent des questions **éthiques** et **environnementales** : qui en profite ? quels risques ?",
+        "Objets d'étude possibles : **le monde du travail bouleversé** par l'IA et la robotique, **Santiago Ramón y Cajal**, père des neurosciences, **chirurgie esthétique et éthique**.",
+        "Repères : **Ramón y Cajal** (prix Nobel de médecine 1906), **Severo Ochoa** (Nobel 1959), **Isabel Zendal** et l'expédition Balmis (vaccin contre la variole, 1803), l'Espagne championne du **don d'organes**, le film **La piel que habito** (Almodóvar, 2011).",
+        "Pour argumenter : **por un lado… por otro lado**, **gracias a / por culpa de**, **permitir + infinitif**, **es posible que + subjonctif**, **si + subjonctif imparfait**."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**¿Todo progreso científico es bueno para la humanidad?** L'intelligence artificielle transforme le travail, la médecine repousse les limites du corps, mais chaque avancée oblige à réfléchir aux dérives possibles : chômage, inégalités, culte de l'apparence, manipulation." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Vocabulario" },
+      { "type": "definitions", "title": "Science et technologie", "items": [
+        { "term": "un invento / inventar", "definition": "une invention / inventer. **Un inventor** : un inventeur." },
+        { "term": "un avance / el progreso", "definition": "une avancée / le progrès." },
+        { "term": "la investigación / investigar", "definition": "la **recherche** (scientifique) / faire des recherches. **El investigador** : le chercheur." },
+        { "term": "el científico / la ciencia", "definition": "le scientifique / la science." },
+        { "term": "la inteligencia artificial (IA)", "definition": "l'intelligence artificielle. **Un algoritmo** : un algorithme." },
+        { "term": "un robot / la robótica", "definition": "un robot / la robotique." },
+        { "term": "los datos personales", "definition": "les données personnelles." },
+        { "term": "la vacuna / vacunar", "definition": "le vaccin / vacciner." },
+        { "term": "un trasplante / la donación de órganos", "definition": "une greffe / le don d'organes." },
+        { "term": "la cirugía estética", "definition": "la chirurgie esthétique. **Operarse** : se faire opérer." },
+        { "term": "la energía eólica / solar / renovable", "definition": "l'énergie éolienne / solaire / renouvelable." }
+      ] },
+      { "type": "definitions", "title": "Travail, société et responsabilité", "items": [
+        { "term": "el empleo / el paro", "definition": "l'emploi / le chômage (en Espagne ; on dit aussi **el desempleo**)." },
+        { "term": "el teletrabajo", "definition": "le télétravail." },
+        { "term": "un oficio / una profesión", "definition": "un métier / une profession. **Nuevos oficios** : de nouveaux métiers." },
+        { "term": "la brecha digital", "definition": "la fracture numérique." },
+        { "term": "la ética / ético", "definition": "l'éthique / éthique. **Una deriva** : une dérive." },
+        { "term": "los riesgos / las ventajas / los inconvenientes", "definition": "les risques / les avantages / les inconvénients." },
+        { "term": "un reto / un desafío", "definition": "un défi." },
+        { "term": "concienciar / concientizar", "definition": "sensibiliser (concientizar en Amérique latine). **Tomar conciencia** : prendre conscience." },
+        { "term": "el consumo responsable", "definition": "la consommation responsable. **Cambiar hábitos** : changer ses habitudes. **El reciclaje** : le recyclage." },
+        { "term": "el porvenir / el futuro", "definition": "l'avenir / le futur." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Científicos e inventos" },
+      { "type": "definitions", "title": "Grandes figures de la science hispanique", "items": [
+        { "term": "Santiago Ramón y Cajal (1852-1934)", "definition": "Médecin aragonais, **père des neurosciences modernes** : il montre que le système nerveux est formé de cellules distinctes, les **neurones**, qu'il dessine avec précision. **Prix Nobel de médecine en 1906** (partagé avec l'Italien Camillo Golgi). Son livre de conseils aux chercheurs (**Reglas y consejos sobre investigación científica**) est encore offert aux jeunes docteurs espagnols." },
+        { "term": "Severo Ochoa (1905-1993)", "definition": "Biochimiste né dans les Asturies, installé aux États-Unis : **prix Nobel de médecine en 1959** pour ses travaux sur la synthèse de l'ARN." },
+        { "term": "Margarita Salas (1938-2019)", "definition": "Biochimiste espagnole, disciple de Severo Ochoa : ses recherches sur un virus ont conduit à une méthode très utilisée pour copier l'ADN." },
+        { "term": "Isabel Zendal et l'expédition Balmis", "definition": "En **1803**, le médecin **Francisco Javier de Balmis** part de La Corogne pour apporter le **vaccin contre la variole** en Amérique et aux Philippines. Le vaccin voyage dans le bras d'enfants orphelins, vaccinés l'un après l'autre. **Isabel Zendal**, qui s'occupe d'eux, est considérée comme la première infirmière d'une mission internationale." },
+        { "term": "Leonardo Torres Quevedo", "definition": "Ingénieur espagnol : il invente le **Telekino** (1903), un des premiers systèmes de **télécommande** par ondes, et un automate joueur d'échecs, **El Ajedrecista**." },
+        { "term": "Isaac Peral", "definition": "Marin espagnol qui conçoit l'un des premiers **sous-marins** électriques, lancé en 1888." }
+      ] },
+      { "type": "definitions", "title": "Débats éthiques", "items": [
+        { "term": "Los trasplantes en España", "definition": "Grâce à l'**Organización Nacional de Trasplantes** (ONT, créée en 1989), l'Espagne est depuis des années le pays du monde où l'on donne le plus d'organes par habitant : un modèle de solidarité." },
+        { "term": "La cirugía estética", "definition": "L'Espagne est devenue une destination de **tourisme esthétique**. Le débat porte sur le culte de l'apparence et sur des patients de plus en plus jeunes." },
+        { "term": "La piel que habito (2011)", "definition": "Film de **Pedro Almodóvar** avec Antonio Banderas : un chirurgien fabrique une peau artificielle et transforme une personne contre sa volonté. Une fiction extrême sur les dérives de la science." },
+        { "term": "La IA y el trabajo", "definition": "L'IA et les robots suppriment certaines tâches et créent de **nouveaux métiers** ; ils posent la question du chômage, des inégalités et de la protection des données." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Estructuras útiles" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["opposer deux points de vue", "por un lado… por otro lado", "**Por un lado**, la IA ahorra tiempo; **por otro lado**, puede destruir empleos."],
+        ["donner une cause positive ou négative", "gracias a / por culpa de", "**Gracias a** la vacuna, millones de personas se salvaron. **Por culpa de** la contaminación…"],
+        ["dire ce qu'une invention rend possible", "permitir + infinitif", "Internet **permite** trabajar desde casa."],
+        ["exprimer une probabilité", "es posible que / puede que + subjonctif", "**Es posible que** los robots **sustituyan** a muchos trabajadores."],
+        ["imaginer", "si + subjonctif imparfait, conditionnel", "**Si** los robots **hicieran** todo, ¿qué **haríamos** nosotros?"],
+        ["faire une prédiction", "futur simple", "En 2050, la IA **estará** en todas partes."],
+        ["mettre en relation", "cuanto más… más", "**Cuanto más** dependemos de la tecnología, **más** frágiles somos."]
+      ] },
+      { "type": "methode", "title": "Peser le pour et le contre d'une innovation", "steps": [
+        "Je présente l'innovation et son contexte (qué es, quién la usa, dónde).",
+        "J'expose les avantages avec un exemple précis (Entre las ventajas…).",
+        "J'expose les risques ou les dérives avec un exemple (Sin embargo, también presenta riesgos…).",
+        "Je propose une solution ou une condition (Haría falta que… / Lo importante es que…).",
+        "Je conclus en donnant mon avis nuancé."
+      ], "example": "La inteligencia artificial ya forma parte de nuestra vida: la usamos para traducir, buscar información o hacer los deberes. Entre las ventajas, permite ahorrar tiempo y ayuda a los médicos a detectar enfermedades. Sin embargo, también presenta riesgos: algunos empleos pueden desaparecer y nuestros datos personales no siempre están protegidos. Haría falta que los gobiernos controlaran su uso. En conclusión, creo que la IA es un buen instrumento, siempre que el ser humano decida." },
+      { "type": "attention", "title": "", "items": [
+        "**La investigación** = la recherche scientifique (et aussi l'enquête) ; **la búsqueda** = la recherche (d'un objet, sur internet).",
+        "**El éxito** = le succès (et non la sortie, qui se dit **la salida**).",
+        "**Un avance** est masculin (une avancée).",
+        "Après **es posible que**, **puede que**, **haría falta que** : subjonctif (présent ou imparfait selon le temps du verbe principal)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec gracias a ou por culpa de : « … los trasplantes, muchos enfermos pueden vivir más años. »", "answer": "**Gracias a** : la conséquence est positive." },
+        { "question": "Mettez le verbe au subjonctif : « Es posible que la IA (crear) nuevos oficios. »", "answer": "**cree** (crear → cree, au subjonctif présent après es posible que)." },
+        { "question": "Traduisez : « Si j'étais chercheur, je travaillerais sur les maladies du cerveau. »", "answer": "**Si fuera investigador, trabajaría en las enfermedades del cerebro.** (si + subjonctif imparfait, puis conditionnel.)" },
+        { "question": "Présentez Santiago Ramón y Cajal en espagnol (3 phrases).", "answer": "Exemple : **Santiago Ramón y Cajal fue un médico español nacido en 1852. Descubrió que el sistema nervioso está formado por neuronas. Recibió el Premio Nobel de Medicina en 1906 y se le considera el padre de la neurociencia moderna.**" },
+        { "question": "Expression écrite (10 lignes) : ¿Hay que poner límites a la cirugía estética?", "answer": "Plan possible : 1) la chirurgie répare (accidents, malformations) et peut aider à se sentir mieux ; 2) mais le culte de l'apparence, les réseaux sociaux et le tourisme esthétique créent des dérives, surtout chez les jeunes ; exemple de fiction : La piel que habito ; 3) proposition : limites d'âge, information, réflexion éthique. Utilisez por un lado / por otro lado, es necesario que + subjonctif, sin embargo." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Pour quelle découverte Ramón y Cajal a-t-il reçu le prix Nobel en 1906 ?", "choix": ["Le vaccin contre la variole", "La structure du système nerveux et les neurones", "La synthèse de l'ARN", "La pénicilline"], "reponse": 1, "explication": "Ramón y Cajal a montré que le système nerveux est fait de neurones : il est le père des neurosciences modernes." },
+    { "question": "Que signifie « la investigación » dans un article scientifique ?", "choix": ["La recherche", "L'enquête policière seulement", "L'investissement", "L'invention"], "reponse": 0, "explication": "La investigación científica = la recherche scientifique ; el investigador = le chercheur." },
+    { "question": "Quel était le rôle d'Isabel Zendal dans l'expédition Balmis ?", "choix": ["Elle commandait le navire", "Elle a inventé le vaccin", "Elle s'occupait des enfants qui transportaient le vaccin", "Elle finançait l'expédition"], "reponse": 2, "explication": "Le vaccin voyageait dans le bras d'enfants orphelins dont elle prenait soin." },
+    { "question": "Complétez : « Es posible que muchos empleos … »", "choix": ["desaparecen", "desaparecerán", "desaparecían", "desaparezcan"], "reponse": 3, "explication": "Es posible que + subjonctif : desaparecer → desaparezcan (verbe en -cer → -zca)." },
+    { "question": "Quel film d'Almodóvar parle des dérives de la chirurgie ?", "choix": ["La piel que habito", "Todo sobre mi madre", "Volver", "Mujeres al borde de un ataque de nervios"], "reponse": 0, "explication": "Dans La piel que habito (2011), un chirurgien crée une peau artificielle et transforme une personne de force." },
+    { "question": "Dans quel domaine l'Espagne est-elle un modèle mondial ?", "choix": ["La production de robots", "Le don et la greffe d'organes", "L'exploration spatiale", "L'énergie nucléaire"], "reponse": 1, "explication": "Grâce à l'ONT (1989), l'Espagne est depuis longtemps en tête du don d'organes par habitant." },
+    { "question": "Comment dit-on « la fracture numérique » ?", "choix": ["la ruptura informática", "la fractura numérica", "la brecha digital", "el corte digital"], "reponse": 2, "explication": "La brecha digital désigne l'inégalité d'accès aux outils numériques." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Espagnol, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65258/download" },
+    { "titre": "Santiago Ramón y Cajal, biographie (NobelPrize.org)", "url": "https://www.nobelprize.org/prizes/medicine/1906/cajal/biographical/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

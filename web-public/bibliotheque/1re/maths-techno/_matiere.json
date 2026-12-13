@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "maths-techno",
+  "nom": "Mathématiques (voie techno)",
+  "court": "Ma",
+  "niveau": "1re",
+  "voies": ["technologique"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": {
+    "titre": "Programme d'enseignement de mathématiques de la classe de première de la voie technologique (BO n° 14 du 2 avril 2026)",
+    "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+  },
+  "chapitres": [
+    "vocabulaire-ensembliste-et-logique",
+    "algorithmique-et-programmation-python",
+    "activites-geometriques-std2a",
+    "automatismes-pourcentages-et-evolutions",
+    "automatismes-calcul-numerique-et-algebrique",
+    "automatismes-fonctions-et-graphiques",
+    "automatismes-statistiques-et-probabilites",
+    "suites-numeriques",
+    "fonctions-et-taux-de-variation",
+    "fonctions-polynomes-de-degre-2",
+    "nombre-derive-et-tangente",
+    "fonction-derivee-et-variations",
+    "series-statistiques-a-deux-variables",
+    "probabilites-conditionnelles-et-independance",
+    "repetition-epreuves-de-bernoulli",
+    "variables-aleatoires-et-loi-de-bernoulli",
+    "epreuve-anticipee-de-mathematiques"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "id": "allemand/axe-1-identites-et-echanges",
+  "titre": "Axe 1 : Identités et échanges",
+  "theme": "Axes culturels",
+  "resume": "Migrations, accueil, gastronomie, fleuves et argent dans le monde germanophone : vocabulaire traduit, repères culturels (Gastarbeiter, Huguenots, 2015, Rhin et Danube, Fugger, D-Mark), structures utiles et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["identités et échanges", "Willkommenskultur", "Gastarbeiter", "Einwanderung", "Döner", "Currywurst", "Rhein", "Donau", "Oder-Neiße", "Hugenotten", "Fugger", "D-Mark", "Inflation 1923"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Au cœur de l'espace Schengen, le monde germanophone est **pluriel** : les échanges (migrations, commerce, cuisine, fleuves partagés, monnaie) ont posé des questions d'**adaptation**, d'**inclusion** et d'**intégration**.",
+        "Quatre objets d'étude possibles dans le programme : la **gastronomie**, reflet des échanges ; les **fleuves** (Rhein, Donau, Oder, Elbe) au carrefour de l'Europe ; la **Willkommenskultur** (l'Allemagne, terre d'accueil) ; l'**argent** (Geld regiert die Welt).",
+        "Repères à connaître : l'**édit de Potsdam** (1685) et les Huguenots, les **Gastarbeiter** (1955-1973), l'accueil des réfugiés en **2015** (« Wir schaffen das »), la **frontière Oder-Neisse**, l'**inflation de 1923**, le **Deutsche Mark** (1948) et l'**euro**.",
+        "Pour en parler : le **prétérit** pour raconter un parcours (er kam, er blieb), **seit + datif** pour dire depuis quand, **weil / obwohl** pour expliquer et nuancer, **um … zu / damit** pour le but."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**Inwiefern hat der Austausch mit anderen Kulturen die deutsche Identität geprägt?** Réfugiés huguenots, travailleurs immigrés, Spätaussiedler, réfugiés de Syrie ou d'Ukraine : l'Allemagne est devenue un pays d'immigration (**Einwanderungsland**). Les échanges se lisent aussi dans l'assiette (Döner, Pizza, Currywurst), sur les fleuves qui relient les pays et dans le rapport à l'argent." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Wortschatz" },
+      { "type": "definitions", "title": "Migrer, accueillir, s'intégrer", "items": [
+        { "term": "die Einwanderung / ein/wandern", "definition": "l'immigration / immigrer (on **arrive** dans un pays). **Der Einwanderer, die Einwanderin** : l'immigré(e). **Das Einwanderungsland** : le pays d'immigration." },
+        { "term": "die Auswanderung / aus/wandern", "definition": "l'émigration / émigrer (on **quitte** son pays). **Der Auswanderer** : l'émigrant." },
+        { "term": "die Migrationswelle (-n)", "definition": "la vague migratoire. **Der Migrant (-en), die Migrantin (-nen)** : le migrant, la migrante." },
+        { "term": "der Flüchtling (-e) / der, die Geflüchtete (-n)", "definition": "le réfugié. **Geflüchtete** est aujourd'hui souvent préféré ; il se décline comme un adjectif : ein Geflüchteter, die Geflüchteten. **Fliehen (floh, ist geflohen)** : fuir." },
+        { "term": "der Asylbewerber (-) / einen Asylantrag stellen", "definition": "le demandeur d'asile / déposer une demande d'asile." },
+        { "term": "der Gastarbeiter (-)", "definition": "le « travailleur invité » : travailleur immigré recruté en RFA entre 1955 et 1973." },
+        { "term": "die Willkommenskultur", "definition": "la culture de l'accueil, l'ouverture envers les nouveaux arrivants." },
+        { "term": "die Staatsangehörigkeit / die Einbürgerung", "definition": "la nationalité / la naturalisation. **Sich einbürgern lassen** : se faire naturaliser." },
+        { "term": "sich integrieren / die Integration", "definition": "s'intégrer / l'intégration. **Der Integrationskurs** : le cours d'intégration (langue et société)." },
+        { "term": "die Heimat / die neue Heimat", "definition": "le pays, le lieu où l'on se sent chez soi (mot très chargé affectivement) / la nouvelle patrie." },
+        { "term": "auf/wachsen (wuchs auf, ist aufgewachsen)", "definition": "grandir. **Ich bin in Köln aufgewachsen** : j'ai grandi à Cologne." },
+        { "term": "sich fremd fühlen / das Heimweh", "definition": "se sentir étranger / le mal du pays." }
+      ] },
+      { "type": "definitions", "title": "Cuisine, fleuves, argent", "items": [
+        { "term": "das Gericht (-e) / die Spezialität (-en)", "definition": "le plat / la spécialité. **Deftig, herzhaft** : copieux, salé et nourrissant." },
+        { "term": "die Essgewohnheiten (pl.)", "definition": "les habitudes alimentaires. **Sich verändern** : changer." },
+        { "term": "heimisch werden", "definition": "s'implanter, devenir « du pays » : Der Döner ist in Deutschland heimisch geworden." },
+        { "term": "die Imbissbude (-n)", "definition": "le stand de restauration rapide (Currywurst, Döner)." },
+        { "term": "der Fluss (¨-e) / die Wasserstraße (-n)", "definition": "la rivière, le fleuve / la voie navigable. **Die Schifffahrt** : la navigation." },
+        { "term": "das Hochwasser / das Niedrigwasser", "definition": "la crue / les basses eaux (sécheresse)." },
+        { "term": "die Grenze (-n) / verbinden", "definition": "la frontière / relier. **Der Fluss trennt und verbindet** : le fleuve sépare et relie." },
+        { "term": "das Bargeld / die Währung (-en)", "definition": "l'argent liquide / la monnaie (d'un pays). **Bar bezahlen** : payer en liquide." },
+        { "term": "sparen / Geld aus/geben", "definition": "économiser / dépenser de l'argent. **Geizig** : avare." },
+        { "term": "die Inflation / die Börse", "definition": "l'inflation / la Bourse. **Die Steuer (-n)** : l'impôt ; **das Steuerparadies** : le paradis fiscal." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Das muss man wissen" },
+      { "type": "definitions", "title": "L'Allemagne, terre d'accueil", "items": [
+        { "term": "Die Hugenotten", "definition": "Après la révocation de l'édit de Nantes (1685), environ **40 000 protestants français** trouvent refuge dans les pays allemands. L'**édit de Potsdam** (1685) du Grand Électeur de Brandebourg leur offre des conditions très favorables. Leur trace est encore visible à Berlin (église française du Gendarmenmarkt)." },
+        { "term": "Die Gastarbeiter", "definition": "Pendant le « miracle économique », la RFA signe des accords de recrutement (**Anwerbeabkommen**) : Italie (1955), Espagne et Grèce (1960), **Turquie (1961)**, puis d'autres pays. En 1964, le Portugais Armando Rodrigues de Sá est accueilli à Cologne comme le millionième travailleur et reçoit un cyclomoteur. Le recrutement s'arrête en **1973** (Anwerbestopp). Beaucoup sont rentrés, beaucoup sont restés." },
+        { "term": "Die Vertragsarbeiter", "definition": "En RDA, des travailleurs sous contrat venaient surtout du Vietnam, du Mozambique ou de Cuba." },
+        { "term": "Die Russlanddeutschen", "definition": "Descendants d'Allemands installés en Russie depuis le XVIIIe siècle. Plus de deux millions sont venus en Allemagne comme (Spät-)Aussiedler, surtout après la fin de l'URSS. L'écrivain **Wladimir Kaminer**, arrivé de Moscou à Berlin en 1990, raconte avec humour la vie des immigrés russes dans **Russendisko** (2000)." },
+        { "term": "2015 : « Wir schaffen das »", "definition": "La chancelière **Angela Merkel** prononce cette phrase le 31 août 2015, alors que des centaines de milliers de réfugiés, surtout syriens, arrivent : environ 890 000 demandeurs d'asile cette année-là. Accueil enthousiaste (gare de Munich) mais aussi débats vifs sur l'intégration. En 2022, plus d'un million d'Ukrainiens sont accueillis." },
+        { "term": "La nationalité", "definition": "Longtemps fondée sur le droit du sang, la nationalité allemande s'ouvre au **droit du sol** en 2000. Depuis la réforme de 2024, la **double nationalité** est en principe autorisée." }
+      ] },
+      { "type": "definitions", "title": "Cuisine, fleuves et argent", "items": [
+        { "term": "Currywurst et Döner", "definition": "La **Currywurst** (saucisse, sauce tomate au curry) est née à Berlin en 1949 (Herta Heuwer). Le **Döner** en pain, version allemande d'un plat turc, se répand à Berlin à partir des années 1970 ; on l'attribue souvent à Kadir Nurman (1972). C'est aujourd'hui l'un des plats rapides préférés des Allemands." },
+        { "term": "Spargelzeit et Biergarten", "definition": "Au printemps, la saison des asperges (surtout blanches) est une fête culinaire qui finit traditionnellement le 24 juin. Le **Biergarten**, jardin à bière ombragé, est une tradition bavaroise." },
+        { "term": "Der Rhein", "definition": "Environ 1 230 km, des Alpes suisses à la mer du Nord (Pays-Bas) : grande voie de commerce européenne. Au **Dreiländereck** de Bâle se rencontrent la Suisse, la France et l'Allemagne. Le rocher de la **Loreley** a inspiré le poème de Heinrich Heine (1824) : « Ich weiß nicht, was soll es bedeuten »." },
+        { "term": "Die Donau", "definition": "Environ 2 850 km, de la Forêt-Noire à la mer Noire : elle traverse ou longe **dix pays** et quatre capitales (Vienne, Bratislava, Budapest, Belgrade). Symbole d'une Europe reliée." },
+        { "term": "Die Oder-Neiße-Grenze", "definition": "Depuis 1945, l'Oder et la Neisse forment la frontière germano-polonaise. L'Allemagne réunifiée la reconnaît définitivement par le traité du **14 novembre 1990**. Aujourd'hui, des villes jumelles comme Frankfurt (Oder) et Słubice coopèrent." },
+        { "term": "Die Fugger", "definition": "Famille de marchands et banquiers d'**Augsbourg**. Jakob Fugger, « le Riche » (1459-1525), finance l'élection de l'empereur Charles Quint (1519). Il fonde la **Fuggerei** (1521), la plus ancienne cité sociale encore habitée : le loyer y est toujours de 0,88 € par an." },
+        { "term": "Inflation 1923 et D-Mark", "definition": "En novembre 1923, un dollar vaut plus de 4 000 milliards de marks : les économies sont anéanties. Ce traumatisme explique la **peur de l'inflation** des Allemands. Le **Deutsche Mark** (juin 1948) devient le symbole du « miracle économique » et de la RFA." },
+        { "term": "Die EZB", "definition": "La **Banque centrale européenne** a son siège à **Francfort-sur-le-Main**. Les Allemands, très attachés au liquide (« Nur Bares ist Wahres »), utilisent les pièces et billets en euros depuis le 1er janvier 2002." }
+      ] },
+      { "type": "chronologie", "title": "Quelques dates", "items": [
+        { "date": "1685", "event": "Édit de Potsdam : le Brandebourg accueille des Huguenots français." },
+        { "date": "1923", "event": "Hyperinflation sous la république de Weimar." },
+        { "date": "1948", "event": "Réforme monétaire : le Deutsche Mark remplace le Reichsmark à l'Ouest." },
+        { "date": "1955-1973", "event": "Accords de recrutement de Gastarbeiter (Italie 1955, Turquie 1961) ; arrêt du recrutement en novembre 1973." },
+        { "date": "1990", "event": "Union monétaire (1er juillet), réunification (3 octobre), traité sur la frontière Oder-Neisse (14 novembre)." },
+        { "date": "2002", "event": "Les pièces et billets en euros remplacent le D-Mark." },
+        { "date": "2015", "event": "Arrivée d'environ 890 000 demandeurs d'asile ; « Wir schaffen das »." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Nützliche Strukturen" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["raconter un parcours", "prétérit", "1964 **kam** sein Großvater als Gastarbeiter nach Köln. Er **wollte** nur zwei Jahre bleiben, aber er **blieb** sein Leben lang."],
+        ["dire depuis quand", "seit + datif + présent", "Sie **lebt seit** zehn Jahr**en** in Berlin."],
+        ["expliquer une cause", "weil / da + verbe à la fin", "Viele Menschen flohen nach Deutschland, **weil** in ihrem Land Krieg **herrschte**."],
+        ["nuancer", "obwohl + verbe à la fin", "**Obwohl** die Integration nicht immer leicht **ist**, haben viele hier eine neue Heimat gefunden."],
+        ["dire le but", "um … zu / damit", "Er lernt Deutsch, **um** eine Arbeit **zu finden**. Der Staat bietet Kurse an, **damit** die Geflüchteten schneller Arbeit **finden**."],
+        ["donner son avis", "meiner Meinung nach / ich bin der Meinung, dass", "**Meiner Meinung nach ist** die Vielfalt eine Chance. **Ich bin der Meinung, dass** die Vielfalt eine Chance **ist**."],
+        ["imaginer", "wenn + subjonctif II", "**Wenn** ich auswandern **müsste**, **würde** ich meine Familie sehr **vermissen**."]
+      ] },
+      { "type": "methode", "title": "Présenter un document sur l'accueil des migrants", "steps": [
+        "J'identifie le document : nature (photo, affiche, article, extrait de roman), auteur, date, source (Das Foto wurde … aufgenommen / Der Artikel ist in … erschienen).",
+        "Je décris : où, quand, qui, quoi (Auf dem Foto sieht man … / Im Vordergrund … / Im Hintergrund …).",
+        "Je situe le document dans son contexte historique (Gastarbeiter, 2015, Ukraine 2022…).",
+        "J'explique le message ou l'intention de l'auteur (Der Fotograf will zeigen, dass … / Der Autor kritisiert …).",
+        "Je donne mon avis argumenté et je relie le document à l'axe « Identités et échanges »."
+      ], "example": "Document imaginé : une photo de la gare de Munich en septembre 2015. → Das Foto wurde im September 2015 am Münchner Hauptbahnhof aufgenommen. Im Vordergrund sieht man Freiwillige, die Wasser und Essen verteilen. Im Hintergrund kommen Familien aus Syrien an. Der Fotograf will die deutsche Willkommenskultur zeigen. Meiner Meinung nach ist dieses Bild ein Symbol der Hoffnung, obwohl die Integration danach nicht immer leicht war." },
+      { "type": "attention", "title": "", "items": [
+        "**Einwandern** = arriver dans un pays ; **auswandern** = quitter son pays. Ce sont des verbes à particule séparable : Er **wanderte** 1890 nach Amerika **aus**.",
+        "**Seit** se construit avec le **datif** et le verbe au **présent** quand l'action dure encore : seit drei Jahr**en** (et non « seit drei Jahre »).",
+        "**Der Geflüchtete** se décline comme un adjectif : ein Geflüchtet**er**, die Geflüchtet**en**, mit einem Geflüchtet**en**.",
+        "**Die Grenze** est féminin, **der Fluss** masculin, **das Geld** neutre."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Traduisez : « Mon grand-père est venu en Allemagne en 1964 comme travailleur immigré. »", "answer": "**Mein Großvater kam 1964 als Gastarbeiter nach Deutschland.** (Ou au parfait : Mein Großvater ist 1964 als Gastarbeiter nach Deutschland gekommen.) Kommen forme son parfait avec sein." },
+        { "question": "Complétez avec ein- ou aus- : « Im 19. Jahrhundert sind Millionen Deutsche nach Amerika …gewandert. »", "answer": "**ausgewandert** : ils quittent l'Allemagne, c'est une émigration. Au participe passé, ge- se place entre la particule et le verbe : aus**ge**wandert." },
+        { "question": "Transformez avec seit : « Sie ist vor fünf Jahren nach Hamburg gezogen. Sie wohnt immer noch dort. »", "answer": "**Sie wohnt seit fünf Jahren in Hamburg.** Seit + datif pluriel (Jahren), verbe au présent car l'action dure encore." },
+        { "question": "Reliez avec um … zu ou damit : « Viele Geflüchtete besuchen einen Sprachkurs. Sie wollen schneller Arbeit finden. »", "answer": "**Viele Geflüchtete besuchen einen Sprachkurs, um schneller Arbeit zu finden.** Le sujet est le même dans les deux phrases : on emploie um … zu (damit est possible aussi, mais moins naturel)." },
+        { "question": "Expliquez en allemand, en deux ou trois phrases, ce qu'étaient les Gastarbeiter.", "answer": "Exemple : **Die Gastarbeiter waren ausländische Arbeiter, die ab 1955 in die Bundesrepublik kamen, weil die Wirtschaft Arbeitskräfte brauchte. Sie kamen zum Beispiel aus Italien und aus der Türkei. Viele wollten nur ein paar Jahre bleiben, aber sie haben in Deutschland eine neue Heimat gefunden.**" },
+        { "question": "Expression écrite (10 à 12 lignes) : Ist Deutschland heute ein Einwanderungsland? Donnez votre avis avec au moins deux exemples culturels.", "answer": "Plan possible : introduction (Deutschland hat eine lange Geschichte der Einwanderung) ; argument 1 avec exemples (die Hugenotten, die Gastarbeiter, der Döner als Symbol) ; argument 2 (2015: Willkommenskultur, aber auch Debatten über die Integration) ; conclusion avec votre avis (Ich bin der Meinung, dass …, obwohl …). Utilisez des connecteurs (zuerst, außerdem, trotzdem, deshalb) et vérifiez la place du verbe après weil et obwohl." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie « auswandern » ?", "choix": ["Immigrer", "Émigrer, quitter son pays", "Se promener", "Voyager en touriste"], "reponse": 1, "explication": "Aus = hors de : on quitte son pays. Einwandern = arriver dans un pays." },
+    { "question": "En quelle année la RFA signe-t-elle l'accord de recrutement de travailleurs avec la Turquie ?", "choix": ["1949", "1955", "1961", "1973"], "reponse": 2, "explication": "L'accord germano-turc date du 30 octobre 1961 ; le premier accord (avec l'Italie) date de 1955 et le recrutement s'arrête en 1973." },
+    { "question": "Qui accueille les Huguenots par l'édit de Potsdam de 1685 ?", "choix": ["Le Grand Électeur de Brandebourg", "L'empereur Charles Quint", "Bismarck", "Le roi de Bavière"], "reponse": 0, "explication": "Le Grand Électeur Frédéric-Guillaume de Brandebourg leur offre des conditions favorables après la révocation de l'édit de Nantes." },
+    { "question": "Qui a dit « Wir schaffen das » en 2015 ?", "choix": ["Olaf Scholz", "Helmut Kohl", "Joachim Gauck", "Angela Merkel"], "reponse": 3, "explication": "La chancelière Angela Merkel, le 31 août 2015, à propos de l'accueil des réfugiés." },
+    { "question": "Quel fleuve forme une partie de la frontière entre l'Allemagne et la Pologne ?", "choix": ["Le Rhin", "L'Oder", "Le Danube", "L'Elbe"], "reponse": 1, "explication": "La frontière Oder-Neisse, reconnue définitivement par le traité germano-polonais du 14 novembre 1990." },
+    { "question": "Pourquoi les Allemands ont-ils une forte peur de l'inflation ?", "choix": ["À cause de l'hyperinflation de 1923", "À cause de l'euro", "À cause de la crise de 2008", "À cause des Fugger"], "reponse": 0, "explication": "En 1923, la monnaie s'effondre : un dollar vaut des milliers de milliards de marks et les économies disparaissent." },
+    { "question": "Complétez : « Sie lebt seit drei … in Deutschland. »", "choix": ["Jahre", "Jahr", "Jahres", "Jahren"], "reponse": 3, "explication": "Seit est suivi du datif : au pluriel, le nom prend -n (Jahren)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Allemand, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65234/download" },
+    { "titre": "Anwerbeabkommen und Gastarbeiter (Bundeszentrale für politische Bildung)", "url": "https://www.bpb.de/themen/migration-integration/anwerbeabkommen/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,188 @@
+{
+  "format": 1,
+  "id": "histoire/societe-francaise-jusqu-en-1914",
+  "titre": "Permanences et mutations de la société française jusqu'en 1914",
+  "theme": "Thème 3 : La Troisième République avant 1914",
+  "resume": "Une France qui s'industrialise (seconde révolution industrielle) tout en restant majoritairement rurale : progrès techniques, question ouvrière et mouvement ouvrier, immigration, difficultés du monde rural, place des femmes.",
+  "dureeMin": 45,
+  "motsCles": ["seconde révolution industrielle", "Belle Époque", "monde rural", "question ouvrière", "mouvement ouvrier", "CGT", "fusillade de Fourmies", "immigration", "expositions universelles", "Le Creusot", "Schneider", "place des femmes", "1er mai"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Avant 1914, la France connaît une **révolution industrielle importante** (électricité, acier, chimie, automobile) tout en **demeurant majoritairement rurale** : c'est sa spécificité.",
+          "Les **progrès techniques** sont mis en scène par les **expositions universelles** de **1889** (tour Eiffel) et de **1900** ; de grandes entreprises comme **Schneider au Creusot** incarnent l'industrie.",
+          "La **question ouvrière** s'impose : conditions de travail difficiles, **mouvement ouvrier** organisé (syndicats légaux en 1884, **CGT** en 1895, SFIO en 1905), revendication des **8 heures**, répression comme à **Fourmies** (1er mai 1891).",
+          "L'**immigration** (Belges, Italiens…) répond aux besoins de main-d'œuvre, mais suscite aussi la **xénophobie**.",
+          "Le **monde rural** reste important mais connaît des difficultés (crise agricole, phylloxéra, exode rural).",
+          "La **place des femmes** évolue (travail, instruction, féminisme) sans qu'elles obtiennent l'égalité des droits ni le vote."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "En quoi la société française de 1870 à 1914 combine-t-elle des transformations profondes, liées à l'industrialisation, et de fortes permanences, notamment rurales ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "1836", "event": "Les frères **Schneider** achètent les usines du **Creusot**." },
+          { "date": "1873-1896", "event": "Période de ralentissement économique (« grande dépression »), crise agricole et ravages du **phylloxéra** dans les vignes." },
+          { "date": "1884", "event": "Loi Waldeck-Rousseau : les **syndicats** deviennent légaux." },
+          { "date": "1889", "event": "**Exposition universelle** de Paris pour le centenaire de la Révolution : la **tour Eiffel** ; loi sur la nationalité fondée sur le droit du sol." },
+          { "date": "1er mai 1891", "event": "**Fusillade de Fourmies** : la troupe tire sur des manifestants qui réclament la journée de 8 heures." },
+          { "date": "1892", "event": "Loi limitant le travail des femmes et des enfants ; tarif protectionniste Méline pour l'agriculture." },
+          { "date": "1893", "event": "Massacre d'ouvriers italiens à **Aigues-Mortes**." },
+          { "date": "1895", "event": "Fondation de la **CGT** à Limoges ; première projection payante du cinématographe Lumière." },
+          { "date": "1898", "event": "Loi sur les **accidents du travail**." },
+          { "date": "1900", "event": "**Exposition universelle** de Paris ; ouverture de la première ligne du **métro**." },
+          { "date": "1905", "event": "Fondation de la **SFIO** (parti socialiste unifié), avec Jean Jaurès." },
+          { "date": "1906", "event": "Catastrophe minière de **Courrières** (1 099 morts) ; loi sur le **repos hebdomadaire** ; Charte d'Amiens de la CGT." },
+          { "date": "1907", "event": "**Révolte des vignerons** du Languedoc ; les femmes mariées peuvent disposer librement de leur salaire." },
+          { "date": "1910", "event": "Loi sur les **retraites ouvrières et paysannes**." },
+          { "date": "1911", "event": "Marie Curie reçoit son second prix Nobel (chimie), après celui de physique en 1903." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Seconde révolution industrielle", "definition": "Nouvelle vague d'innovations à partir des années 1880 : **électricité**, **pétrole** et moteur à explosion, **chimie**, **acier**, automobile, aviation, téléphone, cinéma." },
+          { "term": "Belle Époque", "definition": "Nom donné après 1918 aux années 1900-1914, idéalisées comme un temps de prospérité, de progrès et de paix ; l'expression cache de fortes inégalités." },
+          { "term": "Question ouvrière", "definition": "Problèmes posés par la condition des ouvriers (salaires, durée du travail, accidents, logement, absence de protection) et débats sur les solutions." },
+          { "term": "Syndicat", "definition": "Association de travailleurs qui défend leurs intérêts professionnels ; légal en France depuis 1884." },
+          { "term": "Syndicalisme révolutionnaire", "definition": "Courant majoritaire de la CGT avant 1914 (Charte d'Amiens, 1906) : indépendance vis-à-vis des partis et **grève générale** pour transformer la société." },
+          { "term": "Socialisme", "definition": "Courant politique qui veut réduire les inégalités en transformant la propriété des moyens de production ; en France, la SFIO (1905) unifie les socialistes." },
+          { "term": "Paternalisme", "definition": "Politique patronale qui prend en charge la vie des ouvriers (logement, école, santé, loisirs, religion) pour les attacher à l'entreprise et éviter les grèves." },
+          { "term": "Exode rural", "definition": "Départ des habitants des campagnes vers les villes ; il se poursuit tout au long de la période." },
+          { "term": "Xénophobie", "definition": "Hostilité envers les étrangers (violences contre les ouvriers italiens à Aigues-Mortes en 1893)." },
+          { "term": "Féminisme", "definition": "Mouvement qui revendique l'égalité des droits entre les femmes et les hommes (droits civils, travail, instruction, vote)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une industrialisation importante",
+        "subtitle": "Mutations"
+      },
+      {
+        "type": "texte",
+        "title": "Progrès techniques et grandes entreprises",
+        "text": "Après une période de ralentissement (1873-1896), la France connaît une forte croissance jusqu'en 1914. Elle participe pleinement à la **seconde révolution industrielle** : **électricité** (éclairage, tramways, métro parisien en 1900), **acier** (la Lorraine exploite son minerai de fer), **chimie**, **automobile** (Renault, Peugeot), **aviation** (Louis Blériot traverse la Manche en 1909), **cinéma** (frères Lumière, 1895). Les savants français sont reconnus : Louis Pasteur, Pierre et Marie Curie.\n\nDe **grandes entreprises** se développent, comme **Schneider au Creusot** (métallurgie, locomotives, armement), qui emploie des milliers d'ouvriers. Elles coexistent avec une multitude de petites entreprises et d'ateliers : la France reste un pays de **petites et moyennes entreprises**. Les **expositions universelles** de 1889 et de 1900 présentent au monde la modernité française et les richesses de son empire colonial.\n\nLa société se transforme : la **bourgeoisie** d'affaires prospère, les **classes moyennes** (employés, fonctionnaires, instituteurs, commerçants) progressent, et la **classe ouvrière** grossit dans les bassins industriels (Nord, Lorraine, région parisienne, région lyonnaise)."
+      },
+      {
+        "type": "partie",
+        "title": "La question ouvrière et le mouvement ouvrier",
+        "subtitle": "Mutations"
+      },
+      {
+        "type": "texte",
+        "title": "Des ouvriers qui s'organisent",
+        "text": "Les ouvriers travaillent souvent **10 à 12 heures par jour**, six jours sur sept, avec des salaires faibles et sans protection contre les accidents, la maladie ou la vieillesse. Les catastrophes, comme celle de la mine de **Courrières** (1 099 morts en 1906), révèlent la dureté du travail.\n\nLe **mouvement ouvrier** s'organise après la répression de la Commune. Les **syndicats** sont autorisés en 1884 ; des **Bourses du travail** se créent dans les villes ; la **CGT** naît en 1895 et adopte en 1906 la **Charte d'Amiens** (syndicalisme révolutionnaire, grève générale). Les socialistes s'unissent en 1905 dans la **SFIO**, avec Jean Jaurès. Depuis 1890, le **1er mai** est une journée internationale de manifestation pour la **journée de 8 heures**. Les grèves se multiplient et sont parfois durement réprimées : à **Fourmies**, le 1er mai 1891, la troupe tire sur la foule.\n\nLa République, qui craint l'agitation sociale mais veut aussi s'attacher les ouvriers, vote des **lois sociales** : limitation du travail des femmes et des enfants (1892), indemnisation des **accidents du travail** (1898), **repos hebdomadaire** (1906), **retraites ouvrières et paysannes** (1910). Certains patrons pratiquent le **paternalisme**, comme les Schneider au Creusot."
+      },
+      {
+        "type": "texte",
+        "title": "L'immigration et la place des étrangers",
+        "text": "Avec une **natalité faible**, la France manque de main-d'œuvre. Elle fait appel à l'**immigration** : en 1911, plus d'un million d'étrangers vivent en France (environ 3 % de la population), surtout des **Belges** (Nord), des **Italiens** (Sud-Est, Lorraine), des Espagnols et des Suisses. Ils travaillent dans les mines, la métallurgie, le bâtiment, l'agriculture.\n\nLes immigrés sont souvent mal accueillis : ils sont accusés de faire baisser les salaires. La **xénophobie** peut tourner au drame : en 1893, à **Aigues-Mortes**, des ouvriers italiens des salins sont massacrés (au moins huit morts). La loi de **1889** facilite l'accès à la nationalité française par le **droit du sol** : les enfants nés en France de parents étrangers deviennent français, ce qui contribue à leur intégration (école, service militaire)."
+      },
+      {
+        "type": "partie",
+        "title": "Des permanences : un monde rural encore dominant",
+        "subtitle": "Permanences"
+      },
+      {
+        "type": "texte",
+        "title": "L'importance du monde rural et ses difficultés",
+        "text": "En 1914, **plus de la moitié des Français vivent encore à la campagne** ; en 1906, plus de 40 % de la population vit de la terre. La population urbaine ne dépassera la population rurale qu'en **1931**. La **petite propriété** paysanne domine. La République s'appuie sur les paysans, attachés à l'ordre et à la propriété, et diffuse ses valeurs par l'école de village.\n\nMais le monde rural connaît des **difficultés** : la concurrence des céréales et viandes importées fait chuter les prix (crise agricole des années 1880-1890) ; le **phylloxéra**, un insecte venu d'Amérique, détruit une grande partie du vignoble à partir des années 1860-1870. L'État protège l'agriculture par des droits de douane (**tarif Méline**, 1892). En 1907, les **vignerons du Languedoc**, ruinés par la surproduction et la chute des prix, se révoltent. L'**exode rural** se poursuit : les jeunes partent vers les villes, l'artisanat rural décline."
+      },
+      {
+        "type": "texte",
+        "title": "L'évolution de la place des femmes",
+        "text": "Les femmes travaillent massivement : dans l'**agriculture** (aux côtés de leur mari), comme **domestiques**, dans le **textile** et la confection, puis dans les nouveaux emplois du **tertiaire** (employées de bureau, vendeuses des grands magasins, postières, **institutrices**). Leur salaire est nettement inférieur à celui des hommes.\n\nJuridiquement, la femme mariée reste soumise à son mari selon le **Code civil**. Des progrès ont lieu : lycées de jeunes filles (1880), accès à certaines professions (médecin, avocate), loi de 1907 qui permet aux femmes mariées de disposer de leur salaire. **Marie Curie** devient la première femme prix Nobel (1903). Le **féminisme** s'organise (Hubertine Auclert, Marguerite Durand et son journal La Fronde, 1897), mais les femmes n'obtiennent pas le droit de vote avant 1914."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Innovations de la seconde révolution industrielle et croissance de la Belle Époque.",
+          "Grandes entreprises et essor des villes industrielles : la classe ouvrière grossit.",
+          "Conditions de travail dures : le mouvement ouvrier s'organise (syndicats, CGT, SFIO, 1er mai).",
+          "Grèves et répression (Fourmies, 1891) ; la République répond aussi par des lois sociales.",
+          "Natalité faible et besoins de main-d'œuvre : immigration, mais xénophobie (Aigues-Mortes, 1893).",
+          "Crise agricole et phylloxéra : protectionnisme, révoltes rurales, exode rural ; la France reste pourtant rurale.",
+          "Les femmes travaillent et s'instruisent davantage, mais restent privées de l'égalité des droits."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["1891 : la fusillade de Fourmies du 1er mai", "Dans cette ville textile du Nord, les ouvriers manifestent pour la journée de 8 heures. La troupe, armée du nouveau fusil Lebel, tire sur la foule : 9 morts (dont deux enfants ; le plus jeune a 11 ans), au moins 35 blessés. Clemenceau dénonce la fusillade à la Chambre ; le socialiste Paul Lafargue, condamné pour provocation, est élu député en novembre 1891.", "La question ouvrière, la force symbolique du 1er mai et la répression des mouvements sociaux par la République ; Fourmies devient un lieu de mémoire du mouvement ouvrier."],
+          ["Les expositions universelles de 1889 et 1900", "1889 : centenaire de la Révolution, tour Eiffel et galerie des Machines, environ 32 millions de visiteurs, une section coloniale avec des « villages » où des colonisés sont exhibés. 1900 : Grand et Petit Palais, pont Alexandre-III, première ligne de métro, environ 50 millions de visiteurs.", "La fierté industrielle et technique de la France républicaine, sa puissance coloniale et la diffusion de préjugés racistes."],
+          ["Le Creusot et la famille Schneider", "Usines achetées en 1836 par Adolphe et Eugène Schneider ; locomotives, rails, ponts, puis armement (canons, blindages) après 1870. Ville-usine de plus de 20 000 habitants dès 1868. Paternalisme : logements, écoles, églises, hôpital, magasins. Grandes grèves en 1870 et 1899-1900.", "Une grande entreprise familiale de la révolution industrielle, le paternalisme patronal et les conflits sociaux."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La société française entre permanences et mutations (1870-1914) »",
+        "parts": [
+          { "title": "I. Une France qui s'industrialise", "points": ["A. La seconde révolution industrielle et les progrès techniques", "B. Grandes entreprises (Schneider) et vitrines de la modernité (expositions de 1889 et 1900)", "C. Bourgeoisie, classes moyennes et ouvriers"] },
+          { "title": "II. Une société traversée par la question sociale", "points": ["A. La condition ouvrière et le mouvement ouvrier (syndicats, CGT, SFIO, 1er mai)", "B. Grèves, répression (Fourmies) et premières lois sociales", "C. L'immigration et la place des étrangers"] },
+          { "title": "III. Des permanences fortes", "points": ["A. Un pays encore majoritairement rural", "B. Les difficultés du monde agricole", "C. La place des femmes : des évolutions sans égalité des droits"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne dis pas que la France est urbaine en 1914 : la population rurale reste **majoritaire jusqu'en 1931**.",
+          "La « Belle Époque » est une expression inventée **après** 1918 : elle masque la misère ouvrière et rurale.",
+          "Les syndicats sont légaux depuis **1884**, la CGT date de **1895** : ne confonds pas les deux dates.",
+          "À Fourmies, ce sont les **soldats** qui tirent sur des manifestants, sous la République : la République n'est pas toujours favorable aux ouvriers.",
+          "La place des femmes évolue, mais elles n'ont **ni le droit de vote ni l'égalité civile** avant 1914."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les lois sociales de la République : **1892** femmes et enfants, **1898** accidents, **1906** repos hebdomadaire, **1910** retraites.",
+          "Les deux expositions : **1889 = tour Eiffel** (centenaire de 1789), **1900 = métro** et Grand Palais.",
+          "Pour la composition, organise en **mutations** (industrie, ouvriers, immigration) puis **permanences** (ruralité, place des femmes)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Donne trois exemples d'innovations de la seconde révolution industrielle en France.", "answer": "L'électricité (éclairage, tramways, métro de Paris en 1900), l'automobile (Renault, Peugeot), l'aviation (Blériot traverse la Manche en 1909). On peut aussi citer la chimie, l'acier lorrain ou le cinéma des frères Lumière (1895)." },
+          { "question": "Pourquoi la fusillade de Fourmies est-elle devenue un symbole ?", "answer": "Le 1er mai 1891, à Fourmies (Nord), des ouvriers du textile manifestent pacifiquement pour la journée de 8 heures. La troupe tire : 9 morts, dont des enfants et de jeunes ouvriers comme Maria Blondeau (18 ans), et au moins 35 blessés. L'événement montre la répression des revendications ouvrières sous la République et donne au 1er mai une forte charge symbolique : Fourmies devient un lieu de mémoire du mouvement ouvrier." },
+          { "question": "Montre que la France reste un pays rural avant 1914.", "answer": "Plus de la moitié des Français vivent à la campagne en 1914 et la population urbaine ne dépasse la population rurale qu'en 1931. En 1906, plus de 40 % de la population vit de la terre, et la petite propriété paysanne domine. La République s'appuie sur les paysans et protège l'agriculture (tarif Méline, 1892). Mais ce monde rural connaît des difficultés (crise agricole, phylloxéra, révolte des vignerons de 1907) et l'exode rural se poursuit." },
+          { "question": "Explique ce qu'est le paternalisme à partir de l'exemple du Creusot.", "answer": "Le paternalisme est une politique patronale qui encadre la vie des ouvriers. Au Creusot, les Schneider construisent des logements avec jardins, des écoles, des églises, un hôpital et des magasins pour leurs ouvriers. Ils veulent fixer une main-d'œuvre qualifiée, la rendre fidèle et éviter les grèves et les syndicats. Cela n'empêche pas de grands conflits, comme les grèves de 1870 et de 1899-1900." },
+          { "question": "Question problématisée : comment la société française évolue-t-elle entre 1870 et 1914 ?", "answer": "Introduction : une France républicaine qui s'industrialise mais reste rurale. Partie 1 : les mutations économiques (seconde révolution industrielle, grandes entreprises comme Schneider, expositions de 1889 et 1900). Partie 2 : les mutations sociales et leurs tensions (classe ouvrière, mouvement ouvrier, Fourmies, lois sociales, immigration et xénophobie). Partie 3 : les permanences (monde rural majoritaire mais en difficulté, place des femmes qui évolue sans égalité). Conclusion : une société en mouvement mais encore très inégale à la veille de la guerre." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Pour quelle revendication les ouvriers de Fourmies manifestent-ils le 1er mai 1891 ?", "choix": ["Le droit de vote des femmes", "La journée de 8 heures", "La fin du travail des enfants", "La retraite à 60 ans"], "reponse": 1, "explication": "Depuis 1890, le 1er mai est une journée internationale de manifestation pour les 8 heures." },
+    { "question": "Quel monument est construit pour l'exposition universelle de 1889 ?", "choix": ["Le Grand Palais", "Le pont Alexandre-III", "La tour Eiffel", "L'Opéra Garnier"], "reponse": 2, "explication": "La tour Eiffel est construite pour l'exposition du centenaire de la Révolution." },
+    { "question": "Quand la CGT est-elle fondée ?", "choix": ["1864", "1884", "1895", "1905"], "reponse": 2, "explication": "La CGT est fondée à Limoges en 1895 ; les syndicats sont légaux depuis 1884." },
+    { "question": "Quelle famille dirige les usines du Creusot ?", "choix": ["Les Schneider", "Les Pereire", "Les Rothschild", "Les Michelin"], "reponse": 0, "explication": "Adolphe et Eugène Schneider rachètent les usines en 1836 ; la dynastie pratique le paternalisme." },
+    { "question": "Jusqu'à quand la population rurale reste-t-elle majoritaire en France ?", "choix": ["1851", "1889", "1914", "1931"], "reponse": 3, "explication": "La population urbaine ne dépasse la population rurale qu'en 1931." },
+    { "question": "Que se passe-t-il à Aigues-Mortes en 1893 ?", "choix": ["Une grève victorieuse", "Le massacre d'ouvriers italiens", "Une exposition coloniale", "La révolte des vignerons"], "reponse": 1, "explication": "Des ouvriers italiens des salins sont tués : c'est un exemple de violence xénophobe." },
+    { "question": "Quelle loi de 1910 marque un progrès social ?", "choix": ["La loi sur les retraites ouvrières et paysannes", "La loi sur le droit de grève", "La loi sur les syndicats", "La loi sur la journée de 8 heures"], "reponse": 0, "explication": "La loi de 1910 crée les retraites ouvrières et paysannes ; la journée de 8 heures n'est votée qu'en 1919." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La Troisième République avant 1914", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lycee-g1histoiretheme-3troisiemer-avant1914-94095.pdf" },
+    { "titre": "Fusillade de Fourmies (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Fusillade_de_Fourmies" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

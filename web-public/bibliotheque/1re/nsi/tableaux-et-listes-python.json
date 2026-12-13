@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "id": "nsi/tableaux-et-listes-python",
+  "titre": "Les tableaux (listes Python)",
+  "theme": "Représentation des données : types construits",
+  "resume": "Tableaux indexés en Python : lire et modifier un élément par son indice, parcourir un tableau, construire un tableau en compréhension, représenter une matrice par un tableau de tableaux (a[i][j]) et éviter les pièges de copie.",
+  "dureeMin": 45,
+  "motsCles": ["tableau", "liste", "indice", "index", "compréhension", "parcours", "matrice", "tableau de tableaux", "len", "range", "IndexError"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **tableau** est une suite d'éléments, ici **du même type**, auxquels on accède **directement** par leur **indice** (ou index). En Python, les tableaux sont les **listes** (type `list`).",
+        "Les indices vont de **0 à len(t) − 1** : `t[0]` est le premier élément, `t[len(t) - 1]` (ou `t[-1]`) le dernier.",
+        "On **lit** avec `x = t[i]` et on **modifie** avec `t[i] = valeur`. Un indice trop grand provoque une erreur **IndexError**.",
+        "On construit un tableau **en extension** `[12, 15, 9]`, par **répétition** `[0] * 5` ou **en compréhension** `[k * k for k in range(6)]`.",
+        "On **parcourt** un tableau par ses valeurs (`for x in t`) ou par ses indices (`for i in range(len(t))`).",
+        "Une **matrice** est un **tableau de tableaux** : `m[i][j]` est l'élément de la **ligne i**, **colonne j**."
+      ] },
+      { "type": "partie", "title": "Lire, modifier, parcourir", "subtitle": "L'accès par indice" },
+      { "type": "code", "title": "Les opérations de base", "language": "python", "code": "notes = [12, 15, 9, 18]\nprint(notes[0], notes[-1], len(notes))   # 12 18 4\n\nnotes[2] = 10            # modification\nprint(notes)             # [12, 15, 10, 18]\n\n# print(notes[4])  -> IndexError : les indices vont de 0 à 3\n\nzeros = [0] * 5          # [0, 0, 0, 0, 0]\n\n# Parcours par valeur : moyenne\ntotal = 0\nfor x in notes:\n    total = total + x\nprint(total / len(notes))   # 13.75\n\n# Parcours par indice : on peut modifier\nfor i in range(len(notes)):\n    notes[i] = notes[i] + 1\nprint(notes)             # [13, 16, 11, 19]", "explanation": "L'accès à t[i] est direct : le temps ne dépend pas de la position de l'élément. Pour calculer une somme ou chercher une valeur, le parcours par valeur suffit. Pour modifier les éléments, il faut leurs indices : on parcourt range(len(notes)), c'est-à-dire 0, 1, 2, 3." },
+      { "type": "tableau", "title": "Mémo de syntaxe", "columns": ["Je veux…", "J'écris", "Remarque"], "rows": [
+        ["Créer un tableau", "t = [4, 7, 2]", "Éléments séparés par des virgules"],
+        ["Créer n zéros", "t = [0] * n", "Pour des nombres seulement (voir les pièges)"],
+        ["Connaître la taille", "len(t)", "Nombre d'éléments"],
+        ["Lire / modifier", "t[i] et t[i] = v", "0 ≤ i ≤ len(t) − 1"],
+        ["Dernier élément", "t[-1]", "Équivaut à t[len(t) - 1]"],
+        ["Tester l'appartenance", "x in t", "Renvoie True ou False"],
+        ["Élément d'une matrice", "m[i][j]", "Ligne i, colonne j"]
+      ] },
+      { "type": "partie", "title": "Les tableaux en compréhension", "subtitle": "Construire un tableau en une ligne" },
+      { "type": "propriete", "label": "Syntaxe", "title": "Tableau en compréhension", "text": "[expression for variable in séquence] construit le tableau des valeurs de l'expression pour chaque valeur de la variable. On peut ajouter un filtre : [expression for variable in séquence if condition] ne garde que les valeurs qui vérifient la condition.", "example": "[k * k for k in range(1, 6)] donne [1, 4, 9, 16, 25]. [x for x in range(20) if x % 2 == 0] donne les nombres pairs de 0 à 18. [n for n in notes if n >= 12] garde les notes d'au moins 12." },
+      { "type": "code", "title": "Compréhensions courantes", "language": "python", "code": "notes = [12, 15, 9, 18]\ndoubles = [2 * n for n in notes]          # [24, 30, 18, 36]\nbonnes = [n for n in notes if n >= 12]    # [12, 15, 18]\nlettres = [c for c in \"NSI\"]              # ['N', 'S', 'I']\n\n# Une matrice 3 × 3 : la table de multiplication\nmult = [[i * j for j in range(1, 4)] for i in range(1, 4)]\nprint(mult)   # [[1, 2, 3], [2, 4, 6], [3, 6, 9]]", "explanation": "La compréhension remplace une boucle qui ajoute des éléments un par un. Elle crée toujours un nouveau tableau : notes n'est pas modifié. Deux compréhensions imbriquées construisent une matrice : la compréhension extérieure crée les lignes (i), l'intérieure les colonnes (j)." },
+      { "type": "partie", "title": "Les matrices", "subtitle": "Tableaux de tableaux" },
+      { "type": "code", "title": "Lire et parcourir une matrice", "language": "python", "code": "m = [[1, 2, 3],\n     [4, 5, 6]]          # 2 lignes, 3 colonnes\nprint(m[0][2])           # 3 : ligne 0, colonne 2\nprint(len(m), len(m[0])) # 2 3 : nombre de lignes, de colonnes\nm[1][1] = 50             # modification d'une case\n\ns = 0\nfor i in range(len(m)):          # chaque ligne\n    for j in range(len(m[i])):   # chaque colonne\n        s = s + m[i][j]\nprint(s)                 # 66\n\ngrille = [[0] * 3 for i in range(2)]   # bonne façon de créer\ngrille[0][0] = 7\nprint(grille)            # [[7, 0, 0], [0, 0, 0]]", "explanation": "m[i] est la ligne i (un tableau), et m[i][j] l'élément de cette ligne en colonne j. Pour parcourir toutes les cases, on imbrique deux boucles : lignes puis colonnes. La somme vaut 1 + 2 + 3 + 4 + 50 + 6 = 66. Pour créer une matrice vide, on utilise une compréhension, qui fabrique une nouvelle ligne à chaque tour." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Le dernier indice est **len(t) − 1**, pas len(t) : `t[len(t)]` provoque IndexError.",
+        "`b = a` ne copie pas le tableau : a et b désignent **le même tableau**, et `b[0] = 99` modifie aussi a. Pour une copie, écrire `b = list(a)`.",
+        "`[[0] * 3] * 2` crée deux fois **la même ligne** : modifier une case modifie les deux lignes. Utiliser `[[0] * 3 for i in range(2)]`.",
+        "Dans `for x in t: x = x * 2`, on modifie la variable x, **pas le tableau** : il faut passer par les indices (`t[i] = 2 * t[i]`).",
+        "Python permet aussi d'agrandir une liste avec `t.append(v)` ; c'est pratique, mais le programme s'intéresse surtout à l'accès par indice."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "t = [5, 3, 8, 1]. Que valent t[1] + t[-1] et [x * 10 for x in t if x > 2] ?", "answer": "t[1] = 3 et t[-1] = 1, donc t[1] + t[-1] = 4. Les éléments supérieurs à 2 sont 5, 3 et 8 : la compréhension donne [50, 30, 80]." },
+        { "question": "Écrire une fonction `doubler(t)` qui multiplie par 2 chaque élément du tableau t (en modifiant t).", "answer": "def doubler(t): for i in range(len(t)): t[i] = 2 * t[i]. Il faut les indices pour modifier le tableau ; une boucle for x in t ne suffirait pas." },
+        { "question": "Construire en compréhension la matrice identité 3 × 3 (des 1 sur la diagonale, des 0 ailleurs).", "answer": "[[1 if i == j else 0 for j in range(3)] for i in range(3)] donne [[1, 0, 0], [0, 1, 0], [0, 0, 1]]." },
+        { "question": "Écrire une fonction `trace(m)` qui renvoie la somme des éléments de la diagonale d'une matrice carrée, et la tester sur [[2, 7, 1], [0, 5, 3], [4, 6, 9]].", "answer": "def trace(m): s = 0 ; for i in range(len(m)): s = s + m[i][i] ; return s. La diagonale contient m[0][0] = 2, m[1][1] = 5, m[2][2] = 9 : la fonction renvoie 16." },
+        { "question": "a = [1, 2, 3], puis b = a, puis b[0] = 99. Que vaut a ? Comment l'éviter ?", "answer": "a vaut [99, 2, 3] : b n'est pas une copie mais un deuxième nom pour le même tableau. Pour travailler sur une copie, on écrit b = list(a) (ou b = [x for x in a])." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "t = [4, 7, 2, 9]. Que vaut t[2] ?", "choix": ["7", "2", "9", "4"], "reponse": 1, "explication": "Les indices commencent à 0 : t[2] est le troisième élément." },
+    { "question": "Quel est le plus grand indice valide d'un tableau de longueur 10 ?", "choix": ["10", "11", "9", "0"], "reponse": 2, "explication": "Les indices vont de 0 à len(t) − 1." },
+    { "question": "Que vaut `[2 * x for x in range(4)]` ?", "choix": ["[0, 2, 4, 6]", "[2, 4, 6, 8]", "[0, 1, 2, 3]", "[2, 4, 6]"], "reponse": 0, "explication": "x prend 0, 1, 2, 3." },
+    { "question": "m = [[1, 2], [3, 4], [5, 6]]. Que vaut m[2][0] ?", "choix": ["2", "3", "6", "5"], "reponse": 3, "explication": "Ligne 2 : [5, 6], colonne 0 : 5." },
+    { "question": "Que vaut `[x for x in [3, 8, 1, 6] if x > 4]` ?", "choix": ["[8, 6]", "[3, 1]", "[True, False]", "[8]"], "reponse": 0, "explication": "Le filtre garde les valeurs supérieures à 4." },
+    { "question": "a = [1, 2] ; b = a ; b[0] = 5. Que vaut a ?", "choix": ["[1, 2]", "[5, 1, 2]", "[5, 2]", "Une erreur"], "reponse": 2, "explication": "a et b désignent le même tableau." },
+    { "question": "Combien de lignes a la matrice `[[0] * 4 for i in range(3)]` ?", "choix": ["4", "3", "12", "7"], "reponse": 1, "explication": "La compréhension extérieure crée 3 lignes de 4 zéros." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Structures de données : listes et compréhensions (documentation Python)", "url": "https://docs.python.org/fr/3/tutorial/datastructures.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

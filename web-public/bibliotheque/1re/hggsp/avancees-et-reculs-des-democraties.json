@@ -1,0 +1,230 @@
+{
+  "format": 1,
+  "id": "hggsp/avancees-et-reculs-des-democraties",
+  "titre": "Avancées et reculs des démocraties",
+  "theme": "Thème 1 : Comprendre un régime politique : la démocratie",
+  "resume": "Les fragilités de la démocratie selon Tocqueville, la chute de la démocratie chilienne (1970-1973) et le passage de la dictature à la démocratie au Portugal et en Espagne (1974-1982).",
+  "dureeMin": 55,
+  "motsCles": ["démocratie", "Tocqueville", "tyrannie de la majorité", "despotisme", "Chili", "Allende", "Pinochet", "coup d'État", "Portugal", "révolution des Œillets", "Espagne", "transition démocratique", "Franco"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La démocratie n'est jamais acquise : elle connaît des **avancées** (transitions démocratiques) et des **reculs** (coups d'État, dérives autoritaires).",
+          "**Alexis de Tocqueville**, dans De la démocratie en Amérique (1835 et 1840), admire la démocratie américaine mais s'inquiète de ses dangers : la **tyrannie de la majorité** et un **despotisme doux**, celui d'un État tutélaire qui rendrait les citoyens passifs.",
+          "Au **Chili**, le socialiste **Salvador Allende**, élu en 1970, veut construire le socialisme dans la légalité. La polarisation, la crise économique et l'hostilité des États-Unis mènent au **coup d'État militaire du 11 septembre 1973** : la dictature du général **Pinochet** dure jusqu'en 1990.",
+          "Au **Portugal**, la **révolution des Œillets** (25 avril 1974) renverse la dictature de l'Estado Novo ; la Constitution de 1976 puis sa révision de 1982 installent une démocratie parlementaire.",
+          "En **Espagne**, après la mort de **Franco** (1975), le roi **Juan Carlos** et **Adolfo Suárez** mènent une **transition négociée** : Constitution de 1978, échec du coup d'État de 1981, **alternance** de 1982.",
+          "Une démocratie solide repose sur des **institutions**, mais aussi sur l'acceptation des règles par tous les acteurs (armée, partis, citoyens) et sur un contexte international favorable."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi la démocratie est-elle un régime à la fois fort et fragile ? Comment peut-elle s'effondrer ou, au contraire, s'établir après une dictature ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1831-1832", "event": "Voyage d'**Alexis de Tocqueville** aux États-Unis, officiellement pour étudier le système pénitentiaire." },
+          { "date": "1835 et 1840", "event": "Publication des deux parties de **De la démocratie en Amérique**." },
+          { "date": "1933", "event": "Au Portugal, **Salazar** installe l'**Estado Novo**, une dictature conservatrice." },
+          { "date": "1939", "event": "Victoire de **Franco** dans la guerre civile espagnole : début de la dictature franquiste." },
+          { "date": "4 septembre 1970", "event": "Au Chili, **Salvador Allende** (Unité populaire) arrive en tête de l'élection présidentielle avec environ 36 % des voix ; le Congrès le désigne le 24 octobre." },
+          { "date": "11 juillet 1971", "event": "Le Congrès chilien vote à l'unanimité la **nationalisation du cuivre**." },
+          { "date": "Octobre 1972", "event": "**Grève des camionneurs** et des commerçants qui paralyse le Chili." },
+          { "date": "29 juin 1973", "event": "Tentative de putsch militaire au Chili (le « tanquetazo »), qui échoue." },
+          { "date": "11 septembre 1973", "event": "**Coup d'État** au Chili : bombardement du palais présidentiel de la Moneda, mort d'Allende, prise du pouvoir par une junte dirigée par **Pinochet**." },
+          { "date": "25 avril 1974", "event": "**Révolution des Œillets** au Portugal : le Mouvement des forces armées renverse la dictature." },
+          { "date": "20 novembre 1975", "event": "Mort de **Franco** ; **Juan Carlos** devient roi d'Espagne deux jours plus tard." },
+          { "date": "2 avril 1976", "event": "Adoption de la **Constitution** démocratique du Portugal." },
+          { "date": "15 décembre 1976", "event": "Référendum en Espagne : la **loi pour la réforme politique** est approuvée massivement." },
+          { "date": "15 juin 1977", "event": "Premières **élections libres** en Espagne depuis 1936." },
+          { "date": "6 décembre 1978", "event": "La **Constitution espagnole** est approuvée par référendum." },
+          { "date": "23 février 1981", "event": "**Tentative de coup d'État** du lieutenant-colonel Tejero aux Cortes ; le roi la condamne à la télévision." },
+          { "date": "1982", "event": "Révision de la Constitution portugaise (suppression du Conseil de la révolution) ; victoire des socialistes de **Felipe González** en Espagne (28 octobre) : première alternance." },
+          { "date": "1er janvier 1986", "event": "Le Portugal et l'Espagne entrent dans la **Communauté économique européenne**." },
+          { "date": "5 octobre 1988", "event": "Au Chili, le **« non »** à Pinochet l'emporte au plébiscite ; retour à un président civil élu le 11 mars 1990." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Égalité des conditions", "definition": "Pour Tocqueville, le trait central des sociétés démocratiques : il n'y a plus d'ordres ni de privilèges de naissance, chacun se pense l'égal des autres." },
+          { "term": "Tyrannie de la majorité", "definition": "Danger d'une démocratie où la majorité, parce qu'elle est la majorité, impose sa volonté et ses opinions sans respecter les droits des minorités ni la liberté de penser." },
+          { "term": "Despotisme doux", "definition": "Expression utilisée pour résumer l'analyse de Tocqueville : un pouvoir « immense et tutélaire » qui s'occupe de tout et rend les citoyens passifs, repliés sur leur vie privée." },
+          { "term": "Coup d'État", "definition": "Prise du pouvoir par la force et en dehors des règles constitutionnelles, souvent par l'armée (Chili, 1973)." },
+          { "term": "Junte", "definition": "Gouvernement formé par des chefs militaires après un coup d'État." },
+          { "term": "Transition démocratique", "definition": "Passage d'un régime autoritaire à une démocratie : libération des prisonniers politiques, légalisation des partis, élections libres, nouvelle Constitution." },
+          { "term": "Consolidation démocratique", "definition": "Moment où la démocratie n'est plus menacée : tous les acteurs acceptent les règles et une alternance pacifique a lieu (Espagne, 1982)." },
+          { "term": "Polarisation", "definition": "Division de la société en deux camps hostiles qui ne reconnaissent plus la légitimité de l'adversaire." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Alexis de Tocqueville (1805-1859)", "definition": "Magistrat, penseur libéral et homme politique français. Auteur de De la démocratie en Amérique et de L'Ancien Régime et la Révolution (1856). Député, ministre des Affaires étrangères en 1849, il s'oppose au coup d'État de Louis-Napoléon Bonaparte en 1851." },
+          { "term": "Salvador Allende (1908-1973)", "definition": "Médecin, socialiste, président du Chili de 1970 à 1973 à la tête de l'**Unité populaire** (socialistes, communistes, radicaux…). Il meurt dans le palais de la Moneda le jour du coup d'État ; il s'est suicidé, ce qu'a confirmé une autopsie en 2011." },
+          { "term": "Augusto Pinochet (1915-2006)", "definition": "Général nommé commandant en chef de l'armée chilienne par Allende en août 1973. Il dirige la junte puis le pays jusqu'en 1990, en imposant une répression féroce et une politique économique libérale." },
+          { "term": "António de Oliveira Salazar (1889-1970)", "definition": "Dirigeant du Portugal de 1932 à 1968, fondateur de l'**Estado Novo** (« État nouveau »), régime autoritaire, catholique et colonial. Marcelo Caetano lui succède de 1968 à 1974." },
+          { "term": "Juan Carlos Ier (né en 1938)", "definition": "Choisi par Franco comme successeur, roi d'Espagne de 1975 à 2014. Il soutient la transition et fait échouer le coup d'État de 1981." },
+          { "term": "Adolfo Suárez (1932-2014)", "definition": "Ancien responsable franquiste, nommé chef du gouvernement par le roi en juillet 1976. Il démonte de l'intérieur les institutions franquistes et légalise les partis, dont le Parti communiste en 1977." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'inquiétude de Tocqueville : de la démocratie à la tyrannie ?",
+        "subtitle": "Partie 1 · une analyse politique"
+      },
+      {
+        "type": "texte",
+        "title": "Un admirateur lucide de la démocratie américaine",
+        "text": "Jeune magistrat issu de la noblesse normande, **Alexis de Tocqueville** voyage aux États-Unis en 1831-1832. Il en tire **De la démocratie en Amérique** (premier volume en 1835, second en 1840). Pour lui, la démocratie n'est pas seulement un régime politique : c'est un **état social** fondé sur l'**égalité des conditions**, un mouvement qu'il juge irrésistible, en Europe comme en Amérique.\n\nIl admire ce qui fait la force de la démocratie américaine : la souveraineté du peuple, la **décentralisation** et la vie locale (les communes de Nouvelle-Angleterre), la **liberté d'association**, la presse libre, le rôle des juges et le jury, les mœurs et la religion qui modèrent les passions.\n\nMais il voit aussi ses **dangers**. Le premier est la **tyrannie de la majorité** : dans un régime où tout procède du peuple, la majorité peut écraser les minorités et imposer un conformisme des opinions. Le second, décrit en 1840, est plus original : un **despotisme** d'un genre nouveau. Des individus égaux, repliés sur leurs plaisirs privés (l'**individualisme**), laissent un État « immense et tutélaire » s'occuper de tout. Ce pouvoir ne tyrannise pas par la violence : il rend les citoyens dépendants et passifs. Le remède, selon Tocqueville, est la **participation** : associations, libertés locales, presse libre, esprit civique. Son œuvre reste une référence pour penser les fragilités internes des démocraties."
+      },
+      {
+        "type": "extrait",
+        "title": "De la démocratie en Amérique, tome II (1840), quatrième partie, chapitre 6, extrait",
+        "author": "Alexis de Tocqueville",
+        "lines": [
+          "Je veux imaginer sous quels traits nouveaux le despotisme pourrait se produire dans le monde : je vois une foule innombrable d'hommes semblables et égaux, qui tournent sans repos sur eux-mêmes pour se procurer de petits et vulgaires plaisirs, dont ils remplissent leur âme. […]",
+          "Au-dessus de ceux-là, s'élève un pouvoir immense et tutélaire, qui se charge seul d'assurer leurs jouissances, et de veiller sur leur sort. Il est absolu, détaillé, régulier, prévoyant et doux.",
+          "Il ressemblerait à la puissance paternelle, si, comme elle, il avait pour objet de préparer les hommes à l'âge viril ; mais il ne cherche, au contraire, qu'à les fixer irrévocablement dans l'enfance."
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "Je regarde comme impie et détestable cette maxime, qu'en matière de gouvernement la majorité d'un peuple a le droit de tout faire, et pourtant je place dans les volontés de la majorité l'origine de tous les pouvoirs.",
+        "author": "Alexis de Tocqueville, De la démocratie en Amérique, tome I (1835)",
+        "comment": "Tocqueville accepte la souveraineté du peuple, mais la majorité doit être limitée par le droit et la justice : c'est le cœur de la démocratie libérale, qui protège les droits des minorités."
+      },
+      {
+        "type": "partie",
+        "title": "Crises et fin de la démocratie : le Chili de 1970 à 1973",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "La « voie chilienne vers le socialisme »",
+        "text": "En 1970, le Chili est l'une des démocraties les plus stables d'Amérique latine. Le 4 septembre, **Salvador Allende**, candidat de l'**Unité populaire** (coalition de gauche), arrive en tête de l'élection présidentielle avec environ 36 % des voix, sans majorité absolue. Le Congrès le désigne le 24 octobre, après qu'il s'est engagé à respecter la Constitution. Allende veut construire le **socialisme dans la légalité** : **nationalisation du cuivre**, votée à l'unanimité le 11 juillet 1971, nationalisation des banques et de grandes entreprises, accélération de la **réforme agraire**, hausse des salaires.\n\nLes difficultés s'accumulent. Après une embellie en 1971, l'**inflation** explose, les pénuries se multiplient et un marché noir se développe. La société se **polarise** : une partie de la gauche veut aller plus vite (occupations de terres et d'usines), tandis que l'opposition (Parti national, puis démocrates-chrétiens) bloque le gouvernement au Parlement. La **grève des camionneurs** d'octobre 1972, soutenue par l'opposition, paralyse le pays. Aux législatives de mars 1973, l'Unité populaire obtient environ 44 % des voix : aucun camp ne peut l'emporter.\n\nLes **États-Unis**, en pleine guerre froide, refusent un « deuxième Cuba ». Le président Nixon et son conseiller Henry Kissinger font mener par la **CIA** des actions pour empêcher l'investiture d'Allende puis le déstabiliser : financement de l'opposition et du journal El Mercurio, pressions économiques. Ces actions ont été révélées par une commission du Sénat américain en 1975."
+      },
+      {
+        "type": "texte",
+        "title": "Le coup d'État du 11 septembre 1973 et la dictature",
+        "text": "Le 29 juin 1973, une première tentative de putsch échoue (le « tanquetazo »). Le 22 août, la Chambre des députés, dominée par l'opposition, vote une résolution accusant le gouvernement de violer la Constitution. Le **11 septembre 1973**, l'armée, la marine, l'aviation et les carabiniers passent à l'action. Le palais présidentiel de la **Moneda** est bombardé par l'aviation. Allende refuse de se rendre, prononce un dernier discours à la radio et se donne la mort.\n\nUne **junte militaire** dirigée par le général **Augusto Pinochet** prend le pouvoir. Le Parlement est dissous, les partis interdits, la presse censurée. La répression est massive : stades transformés en camps de détention, torture, exécutions, **disparitions** ; des centaines de milliers de Chiliens partent en exil. Les commissions d'enquête créées après la dictature (rapports **Rettig** en 1991 et **Valech** en 2004) ont recensé plus de 3 000 morts et disparus et des dizaines de milliers de personnes détenues et torturées. Pinochet impose une Constitution en 1980, mais il perd le **plébiscite du 5 octobre 1988** : un président civil élu prend ses fonctions le 11 mars 1990."
+      },
+      {
+        "type": "etapes",
+        "title": "Pourquoi la démocratie chilienne s'effondre",
+        "steps": [
+          "Un président élu sans majorité absolue, qui engage des réformes radicales.",
+          "Une crise économique : inflation, pénuries, marché noir.",
+          "Une polarisation extrême : affrontements entre gauche révolutionnaire et opposition, grèves, violences.",
+          "Le blocage des institutions : Parlement contre président, accusations mutuelles d'illégalité.",
+          "L'intervention extérieure : les États-Unis aident l'opposition et pèsent sur l'économie.",
+          "L'armée, qui se présentait comme légaliste, rompt avec la Constitution : coup d'État du 11 septembre 1973."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "D'un régime autoritaire à la démocratie : le Portugal et l'Espagne de 1974 à 1982",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Le Portugal : une transition par la révolution",
+        "text": "Le Portugal vit depuis 1933 sous l'**Estado Novo** de Salazar, puis de Marcelo Caetano : parti unique, police politique (la PIDE), censure. Le régime s'épuise dans des **guerres coloniales** en Angola, au Mozambique et en Guinée-Bissau depuis 1961.\n\nLe **25 avril 1974**, de jeunes officiers du **Mouvement des forces armées** (MFA) renversent le régime presque sans violence ; la population met des œillets dans les fusils : c'est la **révolution des Œillets**. Le nouveau pouvoir libère les prisonniers politiques et accorde l'**indépendance aux colonies** (1974-1975). La période qui suit est agitée (nationalisations, tensions entre militaires révolutionnaires et modérés), mais les **élections à l'Assemblée constituante** du 25 avril 1975 connaissent une participation massive et donnent la victoire aux partis modérés. La **Constitution du 2 avril 1976** fonde une démocratie, encore surveillée par l'armée à travers le **Conseil de la révolution**. La **révision constitutionnelle de 1982** supprime ce conseil : le pouvoir appartient désormais entièrement aux civils élus."
+      },
+      {
+        "type": "texte",
+        "title": "L'Espagne : une transition négociée",
+        "text": "En Espagne, la dictature de **Franco** dure de 1939 à sa mort, le **20 novembre 1975**. Son successeur désigné, le roi **Juan Carlos**, choisit de démocratiser le pays. Il nomme en 1976 **Adolfo Suárez**, qui fait voter par les Cortes franquistes elles-mêmes la **loi pour la réforme politique**, approuvée par référendum le 15 décembre 1976 : le régime se transforme de l'intérieur, « de la loi à la loi ».\n\nLes partis sont légalisés, y compris le Parti communiste (avril 1977). Les premières **élections libres** ont lieu le 15 juin 1977. Les **pactes de la Moncloa** (octobre 1977), signés par les principaux partis, répondent à la crise économique, et une **loi d'amnistie** est votée la même année. La **Constitution de 1978**, approuvée par référendum le 6 décembre, fait de l'Espagne une **monarchie parlementaire** et reconnaît des autonomies régionales (Catalogne, Pays basque…).\n\nLa démocratie reste menacée par le terrorisme de l'ETA et par une partie de l'armée. Le **23 février 1981**, des gardes civils menés par le lieutenant-colonel Tejero prennent le Congrès des députés en otage ; le roi, à la télévision, défend la Constitution et le putsch échoue. En **octobre 1982**, la victoire des socialistes de **Felipe González** amène une **alternance** pacifique : la démocratie est consolidée. L'entrée du Portugal et de l'Espagne dans la CEE en 1986 vient l'ancrer en Europe."
+      },
+      {
+        "type": "tableau",
+        "title": "Comparer les deux transitions",
+        "columns": ["", "Portugal", "Espagne"],
+        "rows": [
+          ["Régime autoritaire", "Estado Novo (1933-1974)", "Franquisme (1939-1975)"],
+          ["Déclencheur", "Coup d'État des capitaines du MFA (25 avril 1974)", "Mort de Franco (20 novembre 1975)"],
+          ["Type de transition", "Rupture révolutionnaire, puis stabilisation", "Réforme négociée par le roi et Suárez"],
+          ["Constitution", "2 avril 1976, révisée en 1982", "Approuvée par référendum le 6 décembre 1978"],
+          ["Menaces", "Tentations révolutionnaires, rôle politique de l'armée", "Putsch du 23 février 1981, terrorisme de l'ETA"],
+          ["Consolidation", "1982 : fin de la tutelle militaire", "1982 : alternance avec le PSOE"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Les démocraties sont-elles des régimes fragiles ? »",
+        "parts": [
+          { "title": "I. Des fragilités internes analysées dès le XIXe siècle", "points": ["A. La tyrannie de la majorité (Tocqueville, 1835)", "B. Individualisme et despotisme doux : le risque d'un peuple passif (1840)", "C. Les contrepoids : associations, libertés locales, presse"] },
+          { "title": "II. Des démocraties qui peuvent s'effondrer : le Chili (1970-1973)", "points": ["A. Une démocratie ancienne et des réformes radicales", "B. Crise économique, polarisation et ingérence américaine", "C. Le coup d'État du 11 septembre 1973 et la dictature de Pinochet"] },
+          { "title": "III. Des démocraties qui peuvent naître ou renaître : Portugal et Espagne (1974-1982)", "points": ["A. La fin de dictatures usées (guerres coloniales, mort de Franco)", "B. Deux chemins : rupture au Portugal, transition négociée en Espagne", "C. Une consolidation (1981-1982) appuyée sur l'Europe"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger l'introduction d'une dissertation",
+        "steps": [
+          "Une **accroche** : un fait, une date ou une citation en lien direct avec le sujet.",
+          "La **définition des termes** du sujet et ses **bornes** (temps et espace).",
+          "La **problématique** : une question qui montre le problème posé par le sujet.",
+          "L'**annonce du plan** en deux ou trois parties."
+        ],
+        "example": "Sujet : « Les démocraties sont-elles des régimes fragiles ? » Accroche : le 11 septembre 1973, l'armée chilienne bombarde le palais de la Moneda et renverse le président élu Salvador Allende. Définitions : la démocratie est un régime où le pouvoir vient du peuple et où les libertés sont garanties ; « fragile » signifie qu'elle peut être menacée de l'intérieur comme de l'extérieur. Problématique : en quoi la démocratie est-elle un régime menacé, mais aussi capable de renaître ? Plan : nous verrons les fragilités internes analysées par Tocqueville, puis l'effondrement de la démocratie chilienne, enfin les transitions démocratiques du Portugal et de l'Espagne."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Tocqueville n'est pas un adversaire de la démocratie : il la juge **inévitable** et veut la rendre libre en corrigeant ses défauts.",
+          "Le « despotisme doux » n'est pas une dictature violente : c'est un pouvoir protecteur qui rend les citoyens **passifs**.",
+          "Allende a été **élu légalement** et confirmé par le Congrès : ne parle pas de « révolution » pour son arrivée au pouvoir.",
+          "Ne réduis pas le coup d'État chilien à la seule action de la CIA : les **causes internes** (crise, polarisation, armée) sont essentielles.",
+          "Ne confonds pas les deux transitions : le Portugal passe par une **révolution** militaire, l'Espagne par une **réforme négociée** sous l'autorité du roi."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Deux « 11 septembre » à ne pas confondre : **1973** (coup d'État au Chili) et **2001** (attentats aux États-Unis).",
+          "1974, 1975, 1976 : révolution des Œillets, mort de Franco, Constitution portugaise.",
+          "1982 marque la consolidation dans les deux pays ibériques : fin du Conseil de la révolution au Portugal, alternance socialiste en Espagne."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Qu'est-ce que la « tyrannie de la majorité » selon Tocqueville ?", "answer": "C'est le risque qu'en démocratie la majorité, parce qu'elle détient la légitimité, impose sa volonté et ses opinions sans limite, au détriment des minorités et de la liberté de penser. Tocqueville constate qu'aux États-Unis le conformisme de l'opinion pèse sur les esprits. Il ne rejette pas pour autant la souveraineté du peuple : il veut qu'elle soit limitée par le droit et contrebalancée par les associations, la presse et les libertés locales." },
+          { "question": "Explique pourquoi le despotisme décrit par Tocqueville en 1840 est « doux ».", "answer": "Ce despotisme ne repose pas sur la terreur : c'est un pouvoir « tutélaire » qui veille au bien-être des citoyens, assure leur sécurité et leurs plaisirs. Mais en s'occupant de tout, il les maintient « dans l'enfance » : repliés sur leur vie privée, ils renoncent à participer aux affaires publiques et perdent leur liberté politique sans s'en rendre compte." },
+          { "question": "Présente les causes du coup d'État chilien du 11 septembre 1973.", "answer": "Causes politiques : Allende est élu sans majorité absolue (environ 36 % des voix) et mène des réformes radicales (nationalisations, réforme agraire) ; l'opposition, majoritaire au Parlement, bloque le gouvernement et l'accuse en août 1973 de violer la Constitution. Causes économiques et sociales : inflation, pénuries, grèves des camionneurs, polarisation de la société. Causes extérieures : les États-Unis de Nixon, en pleine guerre froide, financent l'opposition par la CIA. Enfin, l'armée décide de rompre avec la légalité : la junte de Pinochet prend le pouvoir." },
+          { "question": "Compare les transitions démocratiques du Portugal et de l'Espagne.", "answer": "Points communs : deux dictatures anciennes, conservatrices et catholiques ; une transition entre 1974 et 1982 ; une nouvelle Constitution (1976 et 1978) ; une consolidation en 1982 ; l'entrée dans la CEE en 1986. Différences : au Portugal, la transition commence par une rupture (coup d'État du MFA, le 25 avril 1974) liée aux guerres coloniales, avec une période révolutionnaire agitée et une tutelle militaire jusqu'en 1982 ; en Espagne, la transition est une réforme négociée, menée de l'intérieur par le roi Juan Carlos et Adolfo Suárez après la mort de Franco, menacée par le putsch du 23 février 1981 et achevée par l'alternance de 1982." },
+          { "question": "Question problématisée : comment une démocratie peut-elle disparaître ou s'établir ? Appuie-toi sur les exemples du programme.", "answer": "Une démocratie peut disparaître quand ses acteurs ne respectent plus les règles du jeu : au Chili, la polarisation, la crise économique et l'ingérence américaine conduisent l'armée à renverser le président élu en 1973. Tocqueville montre qu'elle peut aussi se vider de l'intérieur, par la tyrannie de la majorité ou la passivité des citoyens. À l'inverse, elle peut s'établir quand une dictature s'épuise et que les acteurs acceptent de nouvelles règles : au Portugal par la révolution des Œillets (1974), en Espagne par une réforme négociée (1976-1978). Elle est consolidée quand l'armée se soumet au pouvoir civil et qu'une alternance pacifique a lieu (1982)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel danger de la démocratie Tocqueville décrit-il dans De la démocratie en Amérique ?", "choix": ["Le retour de la monarchie absolue", "La tyrannie de la majorité", "La domination des aristocrates", "La guerre civile permanente"], "reponse": 1, "explication": "Tocqueville craint que la majorité impose sa volonté sans limites, puis qu'un pouvoir « tutélaire » rende les citoyens passifs." },
+    { "question": "Quand Salvador Allende est-il renversé ?", "choix": ["Le 4 septembre 1970", "Le 25 avril 1974", "Le 11 septembre 1973", "Le 5 octobre 1988"], "reponse": 2, "explication": "Le coup d'État militaire du 11 septembre 1973 installe la junte de Pinochet ; le 5 octobre 1988, Pinochet perd le plébiscite." },
+    { "question": "Quelle mesure d'Allende est votée à l'unanimité par le Congrès chilien en 1971 ?", "choix": ["La nationalisation du cuivre", "La dissolution de l'armée", "La sortie de l'ONU", "L'abolition du Parlement"], "reponse": 0, "explication": "Le cuivre, principale richesse du pays, était exploité par des compagnies américaines ; sa nationalisation est votée le 11 juillet 1971." },
+    { "question": "Comment s'appelle la révolution qui renverse la dictature portugaise en 1974 ?", "choix": ["La révolution de Velours", "La révolution des Roses", "La révolution orange", "La révolution des Œillets"], "reponse": 3, "explication": "Le 25 avril 1974, les militaires du MFA renversent l'Estado Novo ; la foule met des œillets dans les fusils." },
+    { "question": "Qui conduit la transition démocratique en Espagne avec le roi Juan Carlos ?", "choix": ["Francisco Franco", "Adolfo Suárez", "Felipe González", "Antonio Tejero"], "reponse": 1, "explication": "Nommé en 1976, Suárez fait adopter la loi pour la réforme politique ; Felipe González gagne les élections de 1982 ; Tejero mène le putsch manqué de 1981." },
+    { "question": "Pourquoi l'année 1982 marque-t-elle la consolidation de la démocratie espagnole ?", "choix": ["Franco meurt", "La Constitution est adoptée", "Les socialistes gagnent les élections : première alternance", "L'Espagne entre dans la CEE"], "reponse": 2, "explication": "Franco meurt en 1975, la Constitution date de 1978 et l'entrée dans la CEE de 1986 ; l'alternance pacifique de 1982 montre que la démocratie est solide." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Tocqueville, De la démocratie en Amérique, tome quatrième (Projet Gutenberg)", "url": "https://www.gutenberg.org/ebooks/30516" },
+    { "titre": "Coup d'État du 11 septembre 1973 au Chili (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Coup_d'État_du_11_septembre_1973_au_Chili" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "id": "espagnol/gustar-et-verbes-du-meme-type",
+  "titre": "Gustar et les verbes qui se construisent comme lui",
+  "theme": "Grammaire",
+  "resume": "La construction de gustar (me gusta, me gustan), les pronoms compléments, la reprise a mí / a Pedro le…, les verbes du même type (encantar, doler, interesar, faltar, parecer, caer bien…), réagir avec a mí también / tampoco, et la construction avec que + subjonctif. Exercices corrigés.",
+  "dureeMin": 30,
+  "motsCles": ["gustar", "encantar", "doler", "interesar", "parecer", "me gusta", "pronoms compléments", "a mí también", "a mí tampoco", "caer bien"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Avec **gustar**, la chose aimée est le **sujet** et la personne est un **complément** : **me gusta** el cine = le cinéma me plaît.",
+        "Le verbe s'accorde avec la chose : **me gusta** la música / **me gustan** las películas. Devant un **infinitif**, toujours le singulier : me gusta **leer y viajar**.",
+        "Pronoms : **me, te, le, nos, os, les**. Pour insister ou préciser : **a mí** me gusta, **a ella** le gusta, **a mis padres** les gusta.",
+        "Même construction : **encantar, interesar, doler, molestar, preocupar, parecer, faltar, quedar, apetecer, importar, dar miedo, caer bien / mal**.",
+        "Pour réagir : **a mí también** (moi aussi), **a mí tampoco** (moi non plus), **a mí sí**, **a mí no**."
+      ] },
+      { "type": "tableau", "title": "La construction complète", "columns": ["Insistance (facultative)", "Pronom", "Verbe", "Sujet"], "rows": [
+        ["a mí", "me", "gusta", "el chocolate"],
+        ["a ti", "te", "gustan", "los idiomas"],
+        ["a él, a ella, a usted", "le", "gusta", "bailar"],
+        ["a nosotros, as", "nos", "encanta", "la playa"],
+        ["a vosotros, as", "os", "interesan", "las noticias"],
+        ["a ellos, a ellas, a ustedes", "les", "duele", "la cabeza"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Le pronom est obligatoire", "text": "Le pronom complément (**me, te, le…**) est **toujours** présent. Le groupe **a + personne** est facultatif et sert à insister ou à préciser qui ; quand il est là, le pronom reste : **A Pedro le** gusta el fútbol. **A mis abuelos les** encanta Galicia.", "example": "A mí me gusta el rock, pero a mi hermana le gusta más el reguetón." },
+      { "type": "definitions", "title": "Les verbes du même type", "items": [
+        { "term": "encantar", "definition": "adorer, ravir : **Me encanta** este cuadro." },
+        { "term": "interesar", "definition": "intéresser : ¿**Te interesa** la política?" },
+        { "term": "apetecer", "definition": "avoir envie de : **Me apetece** un helado." },
+        { "term": "doler", "definition": "faire mal (o → ue) : **Me duele** la cabeza. **Me duelen** los pies." },
+        { "term": "molestar", "definition": "gêner, déranger : **Le molesta** el ruido." },
+        { "term": "importar", "definition": "importer : No **me importa**. ¿**Te importa** si abro la ventana ?" },
+        { "term": "preocupar", "definition": "inquiéter : **Nos preocupa** el cambio climático." },
+        { "term": "parecer", "definition": "sembler : **Me parece** interesante. **Me parece que** tienes razón." },
+        { "term": "faltar / hacer falta", "definition": "manquer / falloir : **Me falta** tiempo. **Hace falta** más agua." },
+        { "term": "quedar", "definition": "rester (il me reste) : **Me quedan** dos euros." },
+        { "term": "costar (trabajo)", "definition": "avoir du mal à : **Me cuesta** levantarme temprano." },
+        { "term": "dar miedo / pena / igual / vergüenza", "definition": "faire peur / faire de la peine / être égal / faire honte : **Me da miedo** la oscuridad. **Me da igual**." },
+        { "term": "caer bien / mal", "definition": "trouver quelqu'un sympathique / antipathique : Tu amigo **me cae** muy **bien**." },
+        { "term": "sorprender, indignar, entusiasmar", "definition": "surprendre, indigner, enthousiasmer : **Me indigna** la injusticia." }
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Avec que + subjonctif", "text": "Quand ce qui plaît ou gêne est une **action faite par quelqu'un d'autre**, on emploie **que + subjonctif** (présent ou imparfait selon la concordance).", "example": "Me molesta que llegues tarde. No me gusta que me mientan. Me gustaría que vinieras a Lima conmigo." },
+      { "type": "tableau", "title": "Réagir à l'avis de quelqu'un", "columns": ["Phrase de départ", "Même avis", "Avis contraire"], "rows": [
+        ["Me gusta el cine español.", "A mí también.", "A mí no."],
+        ["No me gusta el fútbol.", "A mí tampoco.", "A mí sí."],
+        ["Me encantan las películas de Almodóvar.", "¡A mí también!", "Pues a mí no me gustan nada."]
+      ] },
+      { "type": "methode", "title": "Donner son avis sur une œuvre", "steps": [
+        "Je dis si l'œuvre me plaît avec gustar, encantar ou interesar (accord avec le sujet !).",
+        "Je justifie avec parecer + adjectif ou parecer que + indicatif.",
+        "J'ajoute une nuance : lo que más me gusta es… / lo que menos me gusta es…",
+        "Je termine par une recommandation (Te la recomiendo / Vale la pena verla)."
+      ], "example": "Me ha encantado la película Campeones. Me parece divertida y emocionante a la vez. Lo que más me gusta es que los actores con discapacidad son los verdaderos protagonistas. Lo que menos me gusta es el final, un poco previsible. Aun así, vale la pena verla." },
+      { "type": "attention", "title": "", "items": [
+        "**Yo gusto el chocolate** est une faute : **Me gusta el chocolate**.",
+        "Accordez avec la chose : **Me gustan** los gatos (et non me gusta los gatos).",
+        "**A mí** prend un accent (pronom) ; **mi** sans accent est le possessif.",
+        "**Me duele la cabeza** : avec les parties du corps, on met l'**article**, pas le possessif.",
+        "On évite **mucho** avec **encantar**, qui est déjà très fort : **Me encanta** (et non me encanta mucho).",
+        "Pour une personne, **gustar** peut suggérer une attirance ; pour dire qu'on la trouve sympathique, préférez **caer bien**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec le pronom et la bonne forme du verbe (présent) : « A nosotros … (encantar) los viajes. » / « A Lucía … (doler) los ojos. »", "answer": "**nos encantan** (sujet pluriel : los viajes) ; **le duelen** (sujet pluriel : los ojos ; diphtongue o → ue)." },
+        { "question": "Traduisez : « Mes parents adorent voyager, mais les avions leur font peur. »", "answer": "**A mis padres les encanta viajar, pero les dan miedo los aviones.** (encanta au singulier devant un infinitif ; dan au pluriel car los aviones est le sujet.)" },
+        { "question": "Réagissez : « No me gustan las redes sociales. » (vous êtes d'accord) / « Me interesa la historia. » (vous n'êtes pas d'accord)", "answer": "**A mí tampoco.** / **A mí no.**" },
+        { "question": "Traduisez : « Il me reste trois jours à Quito et il me manque de l'argent. »", "answer": "**Me quedan tres días en Quito y me falta dinero.**" },
+        { "question": "Complétez : « Me molesta que la gente (tirar) basura. » puis mettez la phrase au passé.", "answer": "**Me molesta que la gente tire basura.** / **Me molestaba que la gente tirara basura.** (concordance des temps.)" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Me … mucho los libros de García Márquez. »", "choix": ["gusta", "gustan", "gusto", "gustas"], "reponse": 1, "explication": "Le sujet est los libros (pluriel) : me gustan." },
+    { "question": "Complétez : « A mi madre … gusta cocinar. »", "choix": ["la", "lo", "le", "se"], "reponse": 2, "explication": "Pronom complément indirect de 3e personne : le. Le pronom reste même avec a mi madre." },
+    { "question": "Votre ami dit « No me gusta madrugar » et vous êtes d'accord. Vous répondez :", "choix": ["A mí tampoco.", "A mí también.", "Yo tampoco gusto.", "A mí sí."], "reponse": 0, "explication": "Accord avec une phrase négative : a mí tampoco." },
+    { "question": "Comment dit-on « j'ai mal aux dents » ?", "choix": ["Tengo mal a los dientes.", "Me duelen mis dientes.", "Me duele los dientes.", "Me duelen los dientes."], "reponse": 3, "explication": "Doler s'accorde avec los dientes et prend l'article, pas le possessif." },
+    { "question": "Complétez : « Me gustaría que … conmigo. »", "choix": ["vienes", "vengas", "vinieras", "vendrás"], "reponse": 2, "explication": "Me gustaría (conditionnel) + que + subjonctif imparfait." },
+    { "question": "Que signifie « Tu primo me cae muy bien » ?", "choix": ["Ton cousin me trouve très sympathique", "Je trouve ton cousin très sympathique", "Ton cousin est tombé sur moi", "Ton cousin me ressemble"], "reponse": 1, "explication": "Caer bien = être trouvé sympathique par quelqu'un." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

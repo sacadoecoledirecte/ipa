@@ -1,0 +1,169 @@
+{
+  "format": 1,
+  "id": "anglais/diversite-et-inclusion",
+  "titre": "Axe 2 : Diversité et inclusion",
+  "theme": "Axes culturels",
+  "resume": "Logement et mixité sociale, la Cour suprême des États-Unis, mobilité sociale et discrimination positive, représentation des Peuples premiers : repères vérifiés, vocabulaire traduit, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["diversité et inclusion", "discrimination", "ségrégation", "Cour suprême", "Supreme Court", "Brown v. Board of Education", "affirmative action", "redlining", "mobilité sociale", "Native Americans", "First Nations", "Aboriginal"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Axe 2 du programme de **1re** : quel rôle jouent les **institutions** (tribunaux, parlements) dans la place des **minorités**, et comment le logement, l'école ou l'économie peuvent-ils **créer ou réduire** les discriminations ?",
+          "**Logement** : aux États-Unis, le **redlining** des années 1930 a exclu les quartiers noirs du crédit ; le **Fair Housing Act** (1968) interdit la discrimination dans le logement. Au Royaume-Uni, l'incendie de la **tour Grenfell** (2017) a révélé les inégalités.",
+          "**La Cour suprême** des États-Unis a d'abord validé la ségrégation (**Plessy v. Ferguson**, 1896) puis l'a condamnée (**Brown v. Board of Education**, 1954) : elle peut inclure comme exclure.",
+          "**Discrimination positive** (affirmative action) : née dans les années 1960, interdite pour les admissions à l'université par la Cour suprême en **2023**.",
+          "**Peuples premiers** (Native Americans, First Nations, Aboriginal peoples, Māori) : excuses officielles, commissions de vérité, mais aussi échecs, comme le référendum australien sur la **Voice** (2023)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "To what extent can institutions make a society more inclusive? Do social and economic practices fight discrimination or reinforce it?\n\nPense à opposer ce que disent les lois (equal rights on paper) et ce que vivent les gens (in practice) : c'est souvent le cœur de l'argumentation sur cet axe."
+      },
+      { "type": "partie", "title": "La Cour suprême des États-Unis : matrice d'inclusion et d'exclusion", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Neuf juges qui font le droit",
+        "text": "La **Cour suprême** (Supreme Court) est la plus haute juridiction des États-Unis. Elle compte **neuf juges** (Justices) : un président (Chief Justice) et huit juges associés. Ils sont **nommés à vie** par le président des États-Unis, avec l'accord du Sénat (advice and consent). La Cour interprète la **Constitution** : ses décisions font jurisprudence (legal precedent) et s'imposent à tout le pays (the law of the land). Comme les juges ont souvent une orientation politique (ideological leaning), chaque poste vacant (vacancy) donne lieu à de grandes batailles politiques.\n\nSon histoire montre qu'elle peut **exclure** autant qu'**inclure**. En 1857, l'arrêt **Dred Scott v. Sandford** affirme qu'une personne noire ne peut pas être citoyenne. En 1896, **Plessy v. Ferguson** valide la ségrégation au nom du principe « séparés mais égaux » (separate but equal). En **1954**, **Brown v. Board of Education** renverse cette logique : la ségrégation scolaire est déclarée contraire à la Constitution (14e amendement, égalité devant la loi). D'autres décisions élargissent les droits : **Loving v. Virginia** (1967) autorise les mariages interraciaux, **Obergefell v. Hodges** (2015) le mariage entre personnes de même sexe. Mais la Cour peut aussi revenir en arrière : en 2022, **Dobbs v. Jackson** annule **Roe v. Wade** (1973), qui protégeait le droit à l'avortement au niveau fédéral.\n\nLa composition de la Cour elle-même s'est diversifiée : **Thurgood Marshall**, l'avocat qui avait plaidé Brown, devient le premier juge noir (1967) ; **Sandra Day O'Connor** la première femme (1981) ; **Ruth Bader Ginsburg** (juge de 1993 à 2020) défend l'égalité entre les sexes ; **Ketanji Brown Jackson** devient en 2022 la première femme noire à y siéger."
+      },
+      {
+        "type": "chronologie",
+        "title": "Grandes décisions de la Cour suprême",
+        "items": [
+          { "date": "1857", "event": "**Dred Scott v. Sandford** : les Noirs ne peuvent pas être citoyens américains." },
+          { "date": "1896", "event": "**Plessy v. Ferguson** : la ségrégation est légale si les services sont « séparés mais égaux »." },
+          { "date": "1954", "event": "**Brown v. Board of Education** : la ségrégation dans les écoles publiques est inconstitutionnelle." },
+          { "date": "1967", "event": "**Loving v. Virginia** : les lois interdisant les mariages interraciaux sont annulées." },
+          { "date": "2015", "event": "**Obergefell v. Hodges** : le mariage homosexuel est reconnu dans tout le pays." },
+          { "date": "2022", "event": "**Dobbs v. Jackson** annule Roe v. Wade (1973) : chaque État décide de l'accès à l'avortement." },
+          { "date": "2023", "event": "**Students for Fair Admissions v. Harvard** : les universités ne peuvent plus tenir compte de l'origine ethnique pour admettre leurs étudiants." }
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "Separate educational facilities are inherently unequal.",
+        "author": "Earl Warren, président de la Cour suprême, arrêt Brown v. Board of Education (1954)",
+        "comment": "Cette phrase met fin, en droit, au principe « separate but equal » de 1896 dans les écoles. Dans les faits, la déségrégation (desegregation) a rencontré une forte résistance, comme à Little Rock en 1957."
+      },
+      { "type": "partie", "title": "Logement, mobilité sociale et discrimination positive", "subtitle": "Objets d'étude" },
+      {
+        "type": "texte",
+        "title": "Où l'on vit, ce que l'on peut devenir",
+        "text": "Le **logement** révèle et entretient les inégalités. Dans les années 1930, des cartes fédérales classent les quartiers selon le risque de prêt : les quartiers noirs sont entourés de rouge et privés de crédit immobilier. Ce **redlining** a empêché des générations de familles noires de devenir propriétaires. Après la guerre, des banlieues comme **Levittown** (1947) excluent les familles noires. Le **Fair Housing Act**, signé en avril 1968 juste après l'assassinat de Martin Luther King, interdit la discrimination dans la vente et la location de logements. Au Royaume-Uni, l'incendie de la **tour Grenfell** à Londres (14 juin 2017, 72 morts), un immeuble de logements sociaux dans l'un des quartiers les plus riches du pays, est devenu le symbole d'habitants pauvres qu'on n'écoutait pas. Les **gated communities** (résidences fermées) posent la question inverse : se protéger ou se couper des autres ?\n\nLa **mobilité sociale** (social mobility) est la possibilité de changer de position sociale, notamment de monter (upward mobility). Le **rêve américain** promet que chacun peut réussir par son travail, mais l'origine sociale et ethnique pèse encore. Pour corriger ces inégalités, les États-Unis ont lancé dans les années 1960 l'**affirmative action** (discrimination positive) : le terme apparaît dans un décret de John F. Kennedy en 1961, et le **Civil Rights Act** de 1964 interdit les discriminations. En **2023**, la Cour suprême a interdit la prise en compte de l'origine ethnique dans les admissions universitaires. Au Royaume-Uni, la discrimination positive est en principe illégale, mais l'**Equality Act** (2010) autorise des mesures d'encouragement (positive action). En Inde, la Constitution de 1950 prévoit des quotas (reservations) pour les castes défavorisées."
+      },
+      { "type": "partie", "title": "Représentation politique des Peuples premiers", "subtitle": "Objet d'étude : intégration ou appropriation ?" },
+      {
+        "type": "texte",
+        "title": "Reconnaître, réparer, représenter",
+        "text": "Les **Peuples premiers** (Indigenous peoples, First Peoples) sont les **Native Americans** aux États-Unis, les **First Nations, Inuit et Métis** au Canada, les **Aboriginal and Torres Strait Islander peoples** en Australie et les **Māori** en Nouvelle-Zélande. Tous ont subi la colonisation, la perte de leurs terres et des politiques d'assimilation forcée.\n\nDes gestes de **réconciliation** ont eu lieu. Au Canada, le gouvernement présente des excuses en 2008 pour les **pensionnats autochtones** (residential schools), et une **Commission de vérité et réconciliation** (2008-2015) publie 94 appels à l'action. En Australie, le Premier ministre Kevin Rudd présente des excuses officielles aux **Stolen Generations** (enfants retirés à leur famille) le 13 février 2008. En Nouvelle-Zélande, le **traité de Waitangi** (1840) sert de base aux réparations, des sièges sont réservés aux Māori au Parlement depuis 1867 et le te reo Māori est langue officielle depuis 1987. Aux États-Unis, **Deb Haaland** devient en 2021 la première Amérindienne ministre (de l'Intérieur).\n\nMais l'**intégration** reste fragile : en octobre 2023, les Australiens ont rejeté à environ 60 % la création d'une **Voice**, un organe consultatif autochtone inscrit dans la Constitution. Le débat porte aussi sur l'**appropriation** : utiliser des symboles autochtones sans le consentement des peuples concernés. Ainsi, deux équipes sportives ont changé de nom : les Washington Redskins (devenus les Commanders) et les Cleveland Indians (devenus les Guardians)."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : justice et droits",
+        "items": [
+          { "term": "a Justice / to be on the bench", "definition": "un juge de la Cour suprême / siéger comme juge" },
+          { "term": "a ruling / a landmark decision", "definition": "une décision de justice / une décision historique" },
+          { "term": "a legal precedent", "definition": "un précédent, une jurisprudence" },
+          { "term": "the law of the land", "definition": "la loi qui s'applique à tout le pays" },
+          { "term": "to file a lawsuit / a litigant", "definition": "porter plainte, intenter un procès / une partie à un procès" },
+          { "term": "to overturn a law / a ruling", "definition": "annuler une loi / une décision" },
+          { "term": "to break / to violate the law", "definition": "enfreindre la loi ; law-abiding = respectueux des lois" },
+          { "term": "a dissenting opinion", "definition": "l'avis d'un juge en désaccord avec la majorité" },
+          { "term": "an ideological leaning", "definition": "une orientation idéologique" },
+          { "term": "to fill a vacancy", "definition": "pourvoir un poste vacant" },
+          { "term": "civil rights / equal rights", "definition": "les droits civiques / l'égalité des droits" },
+          { "term": "to enshrine a right", "definition": "inscrire, graver un droit (dans la Constitution)" }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : discriminations et inclusion",
+        "items": [
+          { "term": "to discriminate against sb", "definition": "faire de la discrimination envers quelqu'un" },
+          { "term": "segregation / to desegregate", "definition": "la ségrégation / mettre fin à la ségrégation" },
+          { "term": "to perpetuate discrimination", "definition": "faire durer, perpétuer la discrimination" },
+          { "term": "to deny sb access to", "definition": "refuser à quelqu'un l'accès à" },
+          { "term": "to bar sb from doing sth", "definition": "interdire à quelqu'un de faire quelque chose" },
+          { "term": "over-represented / under-represented", "definition": "surreprésenté / sous-représenté" },
+          { "term": "to be on an equal footing", "definition": "être sur un pied d'égalité" },
+          { "term": "affirmative action", "definition": "la discrimination positive (aux États-Unis)" },
+          { "term": "upward mobility", "definition": "l'ascension sociale" },
+          { "term": "to ensure equal opportunities", "definition": "garantir l'égalité des chances" },
+          { "term": "to pave the way for", "definition": "ouvrir la voie à" },
+          { "term": "housing policies / homeownership", "definition": "les politiques du logement / l'accession à la propriété" },
+          { "term": "high-poverty area", "definition": "un quartier très pauvre" },
+          { "term": "Indigenous peoples / First Nations", "definition": "les peuples autochtones / les Premières Nations (Canada)" },
+          { "term": "cultural appropriation", "definition": "l'appropriation culturelle" },
+          { "term": "tokenism", "definition": "une inclusion de façade (une personne « alibi »)" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Repères culturels à citer",
+        "columns": ["Repère", "Ce que c'est", "Pour illustrer"],
+        "rows": [
+          ["Ruby Bridges (1960)", "Fillette noire de 6 ans escortée par des marshals fédéraux pour entrer dans une école blanche de La Nouvelle-Orléans", "L'application difficile de Brown"],
+          ["The Problem We All Live With (Norman Rockwell, 1964)", "Tableau représentant Ruby Bridges escortée", "L'art au service des droits civiques"],
+          ["On the Basis of Sex (2018)", "Film sur les débuts d'avocate de Ruth Bader Ginsburg", "Le combat pour l'égalité femmes-hommes en justice"],
+          ["Kevin Rudd, National Apology (2008)", "Excuses du Premier ministre australien aux Stolen Generations", "La réconciliation avec les peuples autochtones"],
+          ["Grenfell Tower (2017)", "Incendie d'une tour de logements sociaux à Londres", "Inégalités face au logement"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Structures utiles pour en parler",
+        "columns": ["Pour…", "Structure", "Exemple"],
+        "rows": [
+          ["Dire ce qui était interdit ou permis", "be allowed to / be banned from + V-ing", "Black families were not allowed to buy houses in some suburbs."],
+          ["Insister sur une décision", "voix passive", "Segregation was declared unconstitutional in 1954."],
+          ["Opposer la loi et la réalité", "although, yet, in practice", "Although discrimination is illegal, it still exists in practice."],
+          ["Comparer deux époques", "comparatif : more… than, fewer… than", "Today, there are more women on the Supreme Court than ever before."],
+          ["Exprimer un jugement sur le passé", "should have + participe passé", "The government should have listened to the residents of Grenfell Tower."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Justice** avec une majuscule désigne un juge de la Cour suprême ; « la justice » (l'institution) se dit **justice** ou **the courts**.",
+          "« Discrimination positive » se dit **affirmative action** aux États-Unis, pas *positive discrimination* (expression surtout britannique, et souvent péjorative).",
+          "**To discriminate AGAINST** someone : n'oublie pas la préposition.",
+          "Indigenous et Aboriginal prennent une **majuscule** quand ils désignent les peuples. Pour les Amérindiens, préfère **Native Americans** (ou American Indians) à *Indians* tout court, qui prête à confusion avec les habitants de l'Inde.",
+          "Une décision de la Cour suprême se cite avec **v.** (versus) en italique dans les textes : Brown v. Board of Education."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Remets dans l'ordre chronologique : Obergefell v. Hodges, Plessy v. Ferguson, Brown v. Board of Education, Loving v. Virginia.", "answer": "Plessy v. Ferguson (1896), Brown v. Board of Education (1954), Loving v. Virginia (1967), Obergefell v. Hodges (2015)." },
+          { "question": "Traduis : « Les familles noires n'avaient pas le droit d'acheter une maison dans certains quartiers. »", "answer": "Black families were not allowed to buy a house in some neighbourhoods. (ou : Black families were barred from buying houses in some neighbourhoods.)" },
+          { "question": "Complète avec : overturned, landmark, vacancy, on the bench. a) Brown v. Board of Education was a … decision. b) In 2022, the Court … Roe v. Wade. c) The President must fill the … left by a Justice. d) Ruth Bader Ginsburg was … for 27 years.", "answer": "a) landmark ; b) overturned ; c) vacancy ; d) on the bench." },
+          { "question": "Explique en anglais, en 3 ou 4 phrases, pourquoi la Cour suprême peut être vue comme une « matrice d'inclusion et d'exclusion ».", "answer": "Exemple : The Supreme Court can both include and exclude people. In 1896, Plessy v. Ferguson made segregation legal, which excluded African Americans. But in 1954, Brown v. Board of Education declared school segregation unconstitutional and paved the way for the civil rights movement. Its rulings depend on the Justices, so some rights can also be taken away, as in 2022 with Dobbs v. Jackson." },
+          { "question": "Expression écrite (100 mots environ) : « Should universities take students' backgrounds into account? » Donne ton avis.", "answer": "Exemple : Universities are supposed to select the best students, but not everyone starts on an equal footing. Students from high-poverty areas often go to schools with fewer resources. That is why I think universities should take social background into account, for instance by offering scholarships or special programmes. On the other hand, selecting students only because of their origin could be seen as unfair, and in 2023 the US Supreme Court banned race-conscious admissions. In my opinion, the best solution is to help disadvantaged students before university, so that they can compete with the others. (Connecteurs utiles : that is why, on the other hand, in my opinion.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien de juges siègent à la Cour suprême des États-Unis ?", "choix": ["Sept", "Neuf", "Douze", "Quinze"], "reponse": 1, "explication": "Un Chief Justice et huit Associate Justices, nommés à vie par le président avec l'accord du Sénat." },
+    { "question": "Quelle décision a déclaré la ségrégation scolaire inconstitutionnelle en 1954 ?", "choix": ["Plessy v. Ferguson", "Roe v. Wade", "Dred Scott v. Sandford", "Brown v. Board of Education"], "reponse": 3, "explication": "Brown v. Board of Education (1954) met fin au principe « separate but equal » dans les écoles publiques." },
+    { "question": "Qu'est-ce que le redlining ?", "choix": ["Le refus de prêts immobiliers dans des quartiers noirs marqués en rouge", "Une ligne de métro réservée aux Blancs", "Un quota d'étudiants noirs à l'université", "Une manifestation pour les droits civiques"], "reponse": 0, "explication": "Dans les années 1930, des cartes classaient les quartiers noirs « à risque » (en rouge), ce qui les privait de crédit." },
+    { "question": "« Affirmative action » se traduit par :", "choix": ["Action en justice", "Mobilité sociale", "Discrimination positive", "Droit de vote"], "reponse": 2, "explication": "C'est la discrimination positive, lancée aux États-Unis dans les années 1960." },
+    { "question": "Qu'ont décidé les Australiens lors du référendum d'octobre 2023 ?", "choix": ["Devenir une république", "Rejeter la création d'une Voice autochtone dans la Constitution", "Reconnaître le te reo Māori", "Interdire l'ascension d'Uluru"], "reponse": 1, "explication": "Environ 60 % des votants ont dit non à la Voice, un organe consultatif des peuples aborigènes et insulaires du détroit de Torres." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["They discriminated black people.", "They discriminated on black people.", "They discriminated against black people.", "They discriminated with black people."], "reponse": 2, "explication": "On dit to discriminate against somebody." },
+    { "question": "Qui est devenue en 2022 la première femme noire juge à la Cour suprême ?", "choix": ["Ketanji Brown Jackson", "Ruth Bader Ginsburg", "Sandra Day O'Connor", "Deb Haaland"], "reponse": 0, "explication": "Ketanji Brown Jackson. Sandra Day O'Connor fut la première femme (1981), Deb Haaland est une ministre amérindienne." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "Supreme Court of the United States : About the Court", "url": "https://www.supremecourt.gov/about/about.aspx" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

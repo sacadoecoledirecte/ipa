@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "nsi/tables-de-donnees-tri-et-fusion",
+  "titre": "Données en tables : trier et fusionner",
+  "theme": "Traitement de données en tables",
+  "resume": "Trier une table suivant une colonne avec sorted ou sort et une fonction clé, trier selon plusieurs critères, réunir deux tables de mêmes descripteurs et construire une nouvelle table en combinant deux tables par une colonne commune (jointure).",
+  "dureeMin": 40,
+  "motsCles": ["trier une table", "sorted", "sort", "key", "reverse", "tri stable", "fusion de tables", "jointure", "domaine de valeurs", "descripteur commun"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Pour **trier une table** suivant une colonne, on donne à Python une **fonction clé** qui renvoie la valeur de cette colonne : `sorted(table, key=note)`.",
+        "`sorted(table, key=f)` renvoie une **nouvelle** table triée ; `table.sort(key=f)` trie la table **en place** (et renvoie None). `reverse=True` trie dans l'ordre **décroissant**.",
+        "Le tri de Python est **stable** : deux lignes de même clé gardent leur ordre de départ. Pour plusieurs critères, la clé peut renvoyer un **tuple** : `(classe, nom)`.",
+        "**Réunir** deux tables qui ont les **mêmes descripteurs**, c'est mettre leurs lignes bout à bout, en évitant les **doublons**.",
+        "**Combiner** deux tables (jointure), c'est associer les lignes qui ont la **même valeur** dans une colonne commune, pour fabriquer des lignes qui ont les colonnes des deux tables.",
+        "La colonne commune doit avoir le **même domaine de valeurs** dans les deux tables (« 1G1 » ne correspond pas à « 1re G1 »)."
+      ] },
+      { "type": "partie", "title": "Trier une table", "subtitle": "Une fonction clé par colonne" },
+      { "type": "code", "title": "Trier suivant une colonne", "language": "python", "code": "table = [\n    {\"nom\": \"Martin\", \"prenom\": \"Léa\", \"classe\": \"1G2\", \"note\": 15},\n    {\"nom\": \"Bernard\", \"prenom\": \"Tom\", \"classe\": \"1G1\", \"note\": 9},\n    {\"nom\": \"Petit\", \"prenom\": \"Inès\", \"classe\": \"1G2\", \"note\": 12},\n    {\"nom\": \"Durand\", \"prenom\": \"Hugo\", \"classe\": \"1G1\", \"note\": 17},\n]\n\ndef note(e):\n    return e[\"note\"]\n\ndef nom(e):\n    return e[\"nom\"]\n\npar_note = sorted(table, key=note, reverse=True)\nprint([e[\"prenom\"] for e in par_note])   # ['Hugo', 'Léa', 'Inès', 'Tom']\n\nprint([e[\"nom\"] for e in sorted(table, key=nom)])\n# ['Bernard', 'Durand', 'Martin', 'Petit']\n\ntable.sort(key=note)    # tri en place, ordre croissant\nprint([e[\"prenom\"] for e in table])      # ['Tom', 'Inès', 'Léa', 'Hugo']", "explanation": "Python ne sait pas comparer deux dictionnaires : la fonction clé lui dit quoi comparer. On passe le nom de la fonction, sans parenthèses (key=note) : sorted l'appelle sur chaque ligne. sorted laisse la table de départ intacte, alors que sort la modifie. On aurait pu écrire la clé avec une fonction anonyme : key=lambda e: e[\"note\"]." },
+      { "type": "code", "title": "Trier selon plusieurs critères", "language": "python", "code": "def classe_puis_note(e):\n    return (e[\"classe\"], -e[\"note\"])\n\nfor e in sorted(table, key=classe_puis_note):\n    print(e[\"classe\"], e[\"prenom\"], e[\"note\"])\n# 1G1 Hugo 17\n# 1G1 Tom 9\n# 1G2 Léa 15\n# 1G2 Inès 12", "explanation": "Les tuples se comparent élément par élément : d'abord la classe (ordre alphabétique), puis, à classe égale, l'opposé de la note, ce qui range les notes de la plus grande à la plus petite. Autre méthode grâce à la stabilité : trier d'abord par note décroissante, puis par classe ; le second tri conserve l'ordre des notes à l'intérieur de chaque classe." },
+      { "type": "partie", "title": "Fusionner des tables", "subtitle": "Réunir ou combiner" },
+      { "type": "code", "title": "Réunir deux tables de mêmes descripteurs", "language": "python", "code": "table2 = [\n    {\"nom\": \"Roux\", \"prenom\": \"Zoé\", \"classe\": \"1G3\", \"note\": 14},\n    {\"nom\": \"Martin\", \"prenom\": \"Léa\", \"classe\": \"1G2\", \"note\": 15},\n]\n\ndef reunir(t1, t2):\n    resultat = list(t1)          # copie de la première table\n    for e in t2:\n        if e not in resultat:    # on évite les doublons\n            resultat.append(e)\n    return resultat\n\nprint(len(reunir(table, table2)))   # 5 : Léa n'est pas comptée deux fois", "explanation": "Les deux tables ont exactement les mêmes descripteurs : on peut ajouter les lignes de la seconde à une copie de la première. Le test e not in resultat écarte la ligne de Léa, présente dans les deux. On copie t1 avec list pour ne pas modifier la table de départ." },
+      { "type": "code", "title": "Combiner deux tables par une colonne commune (jointure)", "language": "python", "code": "classes = [\n    {\"classe\": \"1G1\", \"prof_principal\": \"M. Lopez\", \"salle\": \"B12\"},\n    {\"classe\": \"1G2\", \"prof_principal\": \"Mme Diallo\", \"salle\": \"A04\"},\n]\n\ndef jointure(eleves, classes):\n    resultat = []\n    for e in eleves:\n        for c in classes:\n            if e[\"classe\"] == c[\"classe\"]:\n                resultat.append({\"nom\": e[\"nom\"], \"prenom\": e[\"prenom\"],\n                                 \"classe\": e[\"classe\"],\n                                 \"prof_principal\": c[\"prof_principal\"],\n                                 \"salle\": c[\"salle\"]})\n    return resultat\n\nfor ligne in jointure(reunir(table, table2), classes):\n    print(ligne[\"prenom\"], ligne[\"prof_principal\"], ligne[\"salle\"])", "explanation": "Pour chaque élève, on cherche la ligne de la table classes qui a la même valeur de classe, et on construit une nouvelle ligne avec les colonnes des deux tables. On obtient 4 lignes : Tom et Hugo avec M. Lopez en B12, Léa et Inès avec Mme Diallo en A04. Zoé (1G3) disparaît, car aucune ligne de classes ne lui correspond." },
+      { "type": "tableau", "title": "Résultat de la jointure", "columns": ["Élève", "Classe", "Professeur principal", "Salle"], "rows": [
+        ["Tom Bernard", "1G1", "M. Lopez", "B12"],
+        ["Inès Petit", "1G2", "Mme Diallo", "A04"],
+        ["Léa Martin", "1G2", "Mme Diallo", "A04"],
+        ["Hugo Durand", "1G1", "M. Lopez", "B12"]
+      ] },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "`t = t.sort()` met **None** dans t : sort modifie la liste et ne renvoie rien. Écrire `t.sort()` seul, ou `t = sorted(t)`.",
+        "Dans `key=note`, on donne la fonction **sans parenthèses** : `key=note()` provoquerait une erreur.",
+        "Trier des chaînes suit l'ordre des codes des caractères : les majuscules passent avant les minuscules et les lettres accentuées après z (`\"éclair\"` après `\"cerise\"`).",
+        "Une colonne de nombres lue dans un CSV doit être **convertie** avant le tri, sinon \"9\" passe après \"12\".",
+        "Dans une jointure, une ligne sans correspondance **disparaît** du résultat ; une valeur écrite différemment dans les deux tables (domaine de valeurs différent) empêche la correspondance."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Écrire l'instruction qui trie la table des élèves par ordre alphabétique des prénoms, sans modifier la table.", "answer": "def prenom(e): return e[\"prenom\"] puis sorted(table, key=prenom). Ordre obtenu : Hugo, Inès, Léa, Tom." },
+        { "question": "Afficher les prénoms des trois meilleurs élèves de la table réunie (5 élèves).", "answer": "top = sorted(reunir(table, table2), key=note, reverse=True) puis for i in range(3): print(top[i][\"prenom\"]). On obtient Hugo (17), Léa (15), Zoé (14)." },
+        { "question": "Quelle différence y a-t-il entre `sorted(table, key=note)` et `table.sort(key=note)` ?", "answer": "sorted renvoie une nouvelle liste triée et laisse table inchangée ; table.sort trie la liste elle-même et renvoie None." },
+        { "question": "On ajoute à classes la ligne {\"classe\": \"1re G3\", \"prof_principal\": \"M. Petit\", \"salle\": \"C01\"}. Zoé (classe \"1G3\") apparaît-elle dans la jointure ? Pourquoi ?", "answer": "Non : \"1G3\" et \"1re G3\" sont des chaînes différentes, le test d'égalité échoue. Les deux tables n'utilisent pas le même domaine de valeurs pour la colonne classe : il faut harmoniser les valeurs avant de fusionner." },
+        { "question": "Écrire une fonction clé pour trier les élèves par classe, puis par ordre alphabétique des noms.", "answer": "def classe_puis_nom(e): return (e[\"classe\"], e[\"nom\"]). sorted(table, key=classe_puis_nom) donne Bernard et Durand (1G1), puis Martin et Petit (1G2)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que renvoie `t.sort()` ?", "choix": ["La liste triée", "None", "True", "Une copie de t"], "reponse": 1, "explication": "sort trie la liste en place et ne renvoie rien (None)." },
+    { "question": "À quoi sert le paramètre key de sorted ?", "choix": ["À donner la fonction qui fournit la valeur à comparer", "À chiffrer la table", "À choisir l'ordre décroissant", "À limiter le nombre de lignes"], "reponse": 0, "explication": "La fonction clé est appelée sur chaque ligne : on compare ses résultats." },
+    { "question": "Comment trier dans l'ordre décroissant ?", "choix": ["key=-1", "decroissant=True", "sorted(table, key=note, reverse=True)", "table.reverse(note)"], "reponse": 2, "explication": "reverse=True inverse l'ordre du tri." },
+    { "question": "Que signifie « le tri de Python est stable » ?", "choix": ["Il ne plante jamais", "Il trie toujours en temps constant", "Il ne modifie jamais la liste", "Deux éléments de même clé gardent leur ordre de départ"], "reponse": 3, "explication": "Cette propriété permet d'enchaîner des tris sur plusieurs critères." },
+    { "question": "Pour combiner une table d'élèves et une table de classes, il faut :", "choix": ["une colonne commune avec le même domaine de valeurs", "le même nombre de lignes", "les mêmes noms de toutes les colonnes", "des tables déjà triées"], "reponse": 0, "explication": "On associe les lignes qui ont la même valeur dans la colonne commune." },
+    { "question": "Dans une jointure, que devient une ligne sans correspondance dans l'autre table ?", "choix": ["Elle est dupliquée", "Elle n'apparaît pas dans le résultat", "Elle provoque une erreur", "Elle est complétée par des zéros"], "reponse": 1, "explication": "On ne crée une ligne que lorsque les deux valeurs sont égales." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Techniques de tri (documentation Python)", "url": "https://docs.python.org/fr/3/howto/sorting.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

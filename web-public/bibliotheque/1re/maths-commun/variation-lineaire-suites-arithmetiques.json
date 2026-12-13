@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "id": "maths-commun/variation-lineaire-suites-arithmetiques",
+  "titre": "Variation linéaire : suites arithmétiques et fonctions affines",
+  "theme": "Phénomènes d'évolution",
+  "resume": "Reconnaître une croissance linéaire, définir une suite arithmétique par récurrence ou explicitement, calculer un terme, étudier son sens de variation, la représenter et résoudre un problème de seuil ; lien avec les fonctions affines.",
+  "dureeMin": 45,
+  "motsCles": ["suites", "suite arithmétique", "raison", "terme général", "relation de récurrence", "croissance linéaire", "fonction affine", "intérêts simples", "problème de seuil", "taux d'accroissement"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **croissance linéaire** ajoute (ou retire) toujours la **même quantité** à chaque étape.",
+        "Une suite (uₙ) est **arithmétique de raison r** si, pour tout n, **uₙ₊₁ = uₙ + r** : on passe d'un terme au suivant en ajoutant r.",
+        "Forme explicite : **uₙ = u₀ + n × r** (ou uₙ = u₁ + (n − 1) × r si la suite commence à u₁).",
+        "Si r > 0 la suite est croissante, si r < 0 elle est décroissante, si r = 0 elle est constante.",
+        "Les points (n ; uₙ) sont **alignés** : ils sont sur la droite d'équation y = rx + u₀, qui représente une fonction affine.",
+        "Une **fonction affine** f(x) = mx + p modélise une croissance linéaire continue : quand x augmente de 1, f(x) augmente de m."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire des suites", "items": [
+        { "term": "Suite numérique", "definition": "Liste de nombres numérotés par des entiers : u(0), u(1), u(2)… On note aussi u₀, u₁, u₂… ; uₙ est le terme de rang n." },
+        { "term": "Relation de récurrence", "definition": "Formule qui donne un terme à partir du précédent, avec le premier terme : u₀ = 5 et uₙ₊₁ = uₙ + 3." },
+        { "term": "Forme explicite", "definition": "Formule qui donne uₙ directement en fonction de n : uₙ = 5 + 3n." },
+        { "term": "Raison r", "definition": "Quantité constante ajoutée à chaque étape d'une suite arithmétique : r = uₙ₊₁ − uₙ." },
+        { "term": "Phénomène discret ou continu", "definition": "Discret : la grandeur évolue par étapes (chaque année, chaque mois) et se modélise par une suite. Continu : elle évolue à tout instant et se modélise par une fonction." }
+      ] },
+      { "type": "formules", "title": "Formules", "items": [
+        { "formula": "uₙ₊₁ = uₙ + r", "legend": "Définition par récurrence d'une suite arithmétique de raison r." },
+        { "formula": "uₙ = u₀ + n × r", "legend": "Terme de rang n quand la suite commence à u₀." },
+        { "formula": "uₙ = uₚ + (n − p) × r", "legend": "Formule générale à partir de n'importe quel terme uₚ, par exemple uₙ = u₁ + (n − 1)r." },
+        { "formula": "f(x) = mx + p", "legend": "Fonction affine : taux d'accroissement constant égal à m, le coefficient directeur de sa droite." }
+      ] },
+      { "type": "methode", "title": "Reconnaître et modéliser une croissance linéaire", "steps": [
+        "Calculer les différences entre termes consécutifs : si elles sont toutes égales, la suite est arithmétique et cette différence est la raison.",
+        "Si c'est l'énoncé qui décrit la situation (« augmente de 60 € chaque année »), écrire directement uₙ₊₁ = uₙ + r.",
+        "Préciser le premier terme et ce que représente n (années depuis 2025, numéro de la figure…).",
+        "Écrire la forme explicite uₙ = u₀ + nr pour calculer rapidement un terme."
+      ], "example": "Placement à intérêts simples : 2 000 € placés à 3 % par an rapportent chaque année 0,03 × 2 000 = 60 €. Le capital après n années est Cₙ = 2 000 + 60n (suite arithmétique de raison 60). Après 10 ans : C₁₀ = 2 000 + 600 = 2 600 €." },
+      { "type": "exemple", "title": "Un motif qui grandit", "statement": "On aligne des carrés faits avec des allumettes : 1 carré demande 4 allumettes, 2 carrés côte à côte en demandent 7, 3 carrés en demandent 10. On note uₙ le nombre d'allumettes pour n carrés. Exprimer uₙ en fonction de n, puis calculer le nombre d'allumettes pour 50 carrés.", "solution": "Chaque carré ajouté demande 3 allumettes de plus : la suite est arithmétique de raison 3, de premier terme u₁ = 4. Donc uₙ = u₁ + (n − 1) × 3 = 4 + 3n − 3 = **3n + 1**. Pour 50 carrés : u₅₀ = 3 × 50 + 1 = **151 allumettes**." },
+      { "type": "methode", "title": "Résoudre un problème de seuil", "steps": [
+        "Écrire l'inégalité demandée avec la forme explicite (par exemple uₙ ≥ 3 000).",
+        "La résoudre comme une inéquation du premier degré en n.",
+        "Comme n est un entier, prendre le **plus petit entier** qui convient (arrondir au-dessus).",
+        "Répondre à la question dans le contexte (année, nombre de jours…)."
+      ], "example": "Quand le capital Cₙ = 2 000 + 60n dépasse-t-il 3 000 € ? 2 000 + 60n ≥ 3 000 donne 60n ≥ 1 000, donc n ≥ 16,67. Il faut n = 17 : au bout de 17 ans." },
+      { "type": "propriete", "label": "Propriété", "title": "Suites arithmétiques et fonctions affines", "text": "Si (uₙ) est arithmétique de raison r, alors uₙ = f(n) avec f(x) = rx + u₀ : les points (n ; uₙ) sont sur la droite représentant f. Sens de variation : comme une fonction affine est croissante si m > 0 et décroissante si m < 0, la suite est croissante si r > 0 et décroissante si r < 0.", "example": "uₙ = 50 − 4n : raison −4, suite décroissante ; les points (n ; uₙ) sont sur la droite y = −4x + 50." },
+      { "type": "exemple", "title": "Fonction affine : offre, demande et équilibre", "statement": "Pour un prix p (en euros), l'offre d'un produit est O(p) = 30p − 60 et la demande D(p) = 240 − 20p (en milliers d'unités). Trouver le prix d'équilibre, où l'offre égale la demande.", "solution": "30p − 60 = 240 − 20p donne 50p = 300, donc **p = 6 €**. La quantité échangée est O(6) = 180 − 60 = **120 milliers d'unités** (et D(6) = 240 − 120 = 120)." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Bien repérer le **premier terme** : si la suite commence à u₁, la forme explicite est u₁ + (n − 1)r, pas u₁ + nr.",
+        "Une suite arithmétique ajoute une **quantité fixe** ; augmenter d'un **pourcentage fixe** donne une suite géométrique.",
+        "Dans un problème de seuil, la réponse est un **entier** : on arrondit au-dessus, puis on vérifie.",
+        "Les points d'une suite sont **isolés** : on ne les relie pas, même s'ils sont alignés."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "(uₙ) est arithmétique avec u₀ = 7 et r = 2,5. Calculer u₁, u₂ et u₂₀.", "answer": "u₁ = 9,5 ; u₂ = 12 ; u₂₀ = 7 + 20 × 2,5 = 57." },
+        { "question": "La suite 12 ; 9 ; 6 ; 3 ; … est-elle arithmétique ? Donner sa raison, sa forme explicite et son sens de variation.", "answer": "Les différences valent toutes −3 : arithmétique de raison −3 et de premier terme u₀ = 12. uₙ = 12 − 3n. Raison négative : la suite est décroissante." },
+        { "question": "(uₙ) est arithmétique, u₃ = 11 et u₇ = 23. Trouver la raison et u₀.", "answer": "De u₃ à u₇ on ajoute 4 fois la raison : 4r = 23 − 11 = 12, donc r = 3. u₀ = u₃ − 3r = 11 − 9 = 2." },
+        { "question": "Un réservoir contient 50 L et perd 4 L par jour. Au bout de combien de jours sera-t-il vide ?", "answer": "Vₙ = 50 − 4n. On cherche Vₙ ≤ 0 : 50 − 4n ≤ 0 donne n ≥ 12,5. Il est vide au cours du 13e jour (après 12 jours il reste 2 L, après 13 jours il n'y a plus rien)." },
+        { "question": "La température en degrés Fahrenheit se calcule par F = 1,8C + 32 à partir des degrés Celsius. Quelle est la température en °F de l'eau qui bout (100 °C) ? Quelle température en °C correspond à 50 °F ?", "answer": "F = 1,8 × 100 + 32 = 212 °F. 1,8C + 32 = 50 donne 1,8C = 18, donc C = 10 °C." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "u₀ = 4 et uₙ₊₁ = uₙ + 5. Combien vaut u₃ ?", "choix": ["15", "19", "20", "9"], "reponse": 1, "explication": "u₃ = 4 + 3 × 5 = 19." },
+    { "question": "La suite 2 ; 6 ; 10 ; 14 est arithmétique de raison :", "choix": ["2", "3", "4", "12"], "reponse": 2, "explication": "On ajoute 4 à chaque fois." },
+    { "question": "uₙ = 30 − 2n. La suite est :", "choix": ["décroissante", "croissante", "constante", "ni l'un ni l'autre"], "reponse": 0, "explication": "Raison −2 < 0 : la suite est décroissante." },
+    { "question": "Une suite commence à u₁ = 10, raison 3. Alors u₁₀ vaut :", "choix": ["40", "30", "43", "37"], "reponse": 3, "explication": "u₁₀ = u₁ + 9 × 3 = 10 + 27 = 37." },
+    { "question": "Les points (n ; uₙ) d'une suite arithmétique sont :", "choix": ["sur une parabole", "alignés", "sur une courbe exponentielle", "tous à la même hauteur"], "reponse": 1, "explication": "Ils sont sur la droite y = rx + u₀." },
+    { "question": "Un capital augmente de 50 € par an. C'est un modèle :", "choix": ["exponentiel", "quadratique", "linéaire", "constant"], "reponse": 2, "explication": "Même quantité ajoutée chaque année : croissance linéaire." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "id": "espagnol/articuler-comparer-et-nuancer",
+  "titre": "Articuler, comparer et nuancer : connecteurs, comparatifs, mise en relief",
+  "theme": "Grammaire",
+  "resume": "Les outils pour argumenter en espagnol : connecteurs logiques (cause, conséquence, opposition, concession), aunque + indicatif ou subjonctif, sino, comparatifs et superlatifs (-ísimo), cuanto más… más, mise en relief (fue… quien, lo + adjectif). Exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["connecteurs logiques", "aunque", "sin embargo", "sino", "comparatif", "superlatif", "ísimo", "cuanto más", "mise en relief", "lo + adjectif"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Les **connecteurs** organisent la pensée : ajouter (**además**), opposer (**sin embargo, en cambio**), expliquer (**porque, ya que**), conclure (**por eso, por lo tanto**), concéder (**aunque, a pesar de**).",
+        "**Aunque + indicatif** = bien que (fait réel) ; **aunque + subjonctif** = même si (hypothèse ou fait qu'on ne discute pas).",
+        "Après une **négation**, « mais » se dit **sino** quand on corrige : No es peruano **sino** boliviano.",
+        "Comparatifs : **más / menos… que**, **tan… como**, **tanto… como** ; devant un nombre : **más de** ; superlatif absolu : **-ísimo** (rapidísimo).",
+        "Mise en relief : **Fue Picasso quien…**, **Es aquí donde…**, **Lo importante es…**, **Cuanto más… más…**"
+      ] },
+      { "type": "tableau", "title": "Les connecteurs logiques", "columns": ["Pour…", "Connecteurs", "Exemple"], "rows": [
+        ["ajouter", "además, también, incluso, asimismo", "**Además**, el viaje es barato."],
+        ["opposer", "pero, sin embargo, no obstante, en cambio, mientras que", "Me gusta Lima; **sin embargo**, prefiero Cuzco."],
+        ["donner une cause", "porque, ya que, puesto que, como (en tête de phrase), debido a", "**Como** llovía, nos quedamos en casa."],
+        ["donner une conséquence", "por eso, por lo tanto, así que, de modo que, por consiguiente", "No estudió; **por eso** suspendió."],
+        ["concéder", "aunque, a pesar de (que), si bien", "**A pesar de** la lluvia, salimos."],
+        ["illustrer, reformuler", "por ejemplo, es decir, o sea", "Es bilingüe, **es decir**, habla dos idiomas."],
+        ["organiser", "en primer lugar, luego, después, por un lado… por otro, por último", "**En primer lugar**, hay que definir el problema."],
+        ["conclure", "en conclusión, en resumen, para terminar, en definitiva", "**En conclusión**, el turismo es una oportunidad y un riesgo."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Aunque : indicatif ou subjonctif ?", "text": "**Aunque + indicatif** : le fait est réel et on l'affirme (bien que, même si en français courant).\n**Aunque + subjonctif** : le fait est hypothétique, ou on le présente comme connu sans le discuter (même si).", "example": "Aunque llueve, salgo (il pleut vraiment). Aunque llueva mañana, saldré (peut-être qu'il pleuvra). Aunque tuviera dinero, no compraría ese coche (hypothèse irréelle)." },
+      { "type": "propriete", "label": "Règle", "title": "Pero ou sino ?", "text": "**Sino** s'emploie après une **négation** pour remplacer une idée par une autre (non pas… mais). **Pero** ajoute une restriction sans annuler ce qui précède. Devant un verbe conjugué, on dit **sino que**.", "example": "No es un cuadro de Goya sino de Velázquez. No es caro, pero no tengo dinero. No solo protesta, sino que propone soluciones." },
+      { "type": "tableau", "title": "Comparer", "columns": ["Comparaison", "Structure", "Exemple"], "rows": [
+        ["supériorité / infériorité", "más / menos + adjectif, adverbe ou nom + que", "El Aconcagua es **más** alto **que** el Mont Blanc. Tengo **menos** tiempo **que** tú."],
+        ["égalité (adjectif, adverbe)", "tan + adjectif / adverbe + como", "Quito es **tan** bonita **como** Cuzco."],
+        ["égalité (nom)", "tanto, tanta, tantos, tantas + nom + como", "No tengo **tantos** libros **como** tú."],
+        ["égalité (verbe)", "verbe + tanto como", "Trabaja **tanto como** su hermano."],
+        ["devant un nombre", "más de / menos de", "Hay **más de** cien lenguas."],
+        ["devant un verbe conjugué", "más / menos de lo que", "Es **más** difícil **de lo que** pensaba."],
+        ["comparatifs irréguliers", "mejor, peor, mayor, menor", "Esta película es **mejor que** la otra."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les superlatifs", "text": "Superlatif **relatif** : **el / la / los / las más (menos) + adjectif + de** : El Aconcagua es la montaña **más alta de** América.\nSuperlatif **absolu** (très) : **muy + adjectif** ou adjectif + **-ísimo** : rápido → **rapidísimo** ; rico → **riquísimo** (c → qu) ; largo → **larguísimo** (g → gu) ; feliz → **felicísimo** (z → c).", "example": "La paella de mi abuela está riquísima; es la mejor de Valencia." },
+      { "type": "tableau", "title": "Mettre en relief", "columns": ["Structure", "Sens", "Exemple"], "rows": [
+        ["ser + quien / donde / cuando / como", "c'est… qui / c'est là que / c'est alors que", "**Fue** en 1532 **cuando** Pizarro capturó a Atahualpa."],
+        ["lo + adjectif", "ce qui est…, le…", "**Lo importante** es participar. **Lo peor** es la indiferencia."],
+        ["lo que", "ce que, ce qui", "**Lo que** más me sorprende es su valentía."],
+        ["cuanto más… más (menos)", "plus… plus (moins)", "**Cuanto más** leo, **más** aprendo."]
+      ] },
+      { "type": "methode", "title": "Construire un paragraphe argumenté", "steps": [
+        "J'annonce l'idée avec un connecteur d'organisation (En primer lugar…).",
+        "Je l'explique avec un connecteur de cause (ya que, porque).",
+        "Je l'illustre par un exemple précis (por ejemplo…).",
+        "Je nuance avec une opposition ou une concession (sin embargo, aunque).",
+        "Je conclus le paragraphe avec une conséquence (por eso, por lo tanto)."
+      ], "example": "En primer lugar, el turismo es positivo para los países andinos, ya que crea empleo. Por ejemplo, en Cuzco muchas familias viven de la artesanía. Sin embargo, aunque trae dinero, también pone en peligro sitios frágiles como Machu Picchu. Por eso, es necesario limitar el número de visitantes." },
+      { "type": "attention", "title": "", "items": [
+        "Devant un nombre : **más de** (Hay más de mil personas), et non más que.",
+        "**Tan** devant un adjectif ou un adverbe, **tanto** devant un nom (accordé) ou après un verbe.",
+        "**Como** (cause) se place **en tête** de phrase ; en milieu de phrase, on emploie **porque** ou **ya que**.",
+        "**Porque** (parce que) ≠ **por qué** (pourquoi) ≠ **el porqué** (la raison).",
+        "**Mejor, peor, mayor, menor** ne changent pas au féminin : una idea **mejor**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec pero ou sino : « No vive en Lima … en Arequipa. » / « Es caro, … vale la pena. »", "answer": "**sino** (correction après négation) ; **pero** (restriction)." },
+        { "question": "Complétez avec tan, tanto(s) ou como : « Esta ciudad no es … grande … Bogotá, pero tiene … museos … ella. »", "answer": "**tan** grande **como** ; **tantos** museos **como** (tanto accordé avec museos)." },
+        { "question": "Indicatif ou subjonctif ? « Aunque (hacer) frío ahora, voy a salir. » / « Aunque mañana (hacer) frío, iré a la playa. »", "answer": "**hace** (fait réel) ; **haga** (hypothèse sur le futur)." },
+        { "question": "Mettez en relief le complément souligné : « Picasso pintó el Guernica en París. » (mettez en relief : en París)", "answer": "**Fue en París donde Picasso pintó el Guernica.**" },
+        { "question": "Traduisez : « Plus on voyage, plus on comprend les autres. Le plus difficile, c'est de partir. »", "answer": "**Cuanto más se viaja, más se comprende a los demás. Lo más difícil es irse.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « No es mexicano … colombiano. »", "choix": ["pero", "sino", "sin embargo", "aunque"], "reponse": 1, "explication": "Après une négation, pour corriger : sino." },
+    { "question": "Complétez : « Hay … cincuenta alumnos en el patio. »", "choix": ["más de", "más que", "tan", "tantos como"], "reponse": 0, "explication": "Devant un nombre, on emploie más de." },
+    { "question": "Que signifie « Aunque llueva, saldré » ?", "choix": ["Puisqu'il pleut, je sortirai", "Bien qu'il pleuve en ce moment, je sors", "Même s'il pleut, je sortirai", "Quand il pleuvra, je sortirai"], "reponse": 2, "explication": "Aunque + subjonctif : hypothèse, même si." },
+    { "question": "Quel est le superlatif absolu de « rico » ?", "choix": ["ricísimo", "muy ricísimo", "riquísimo", "ricoísimo"], "reponse": 2, "explication": "Le c devient qu devant i pour garder le son k : riquísimo." },
+    { "question": "Quel connecteur introduit une conséquence ?", "choix": ["ya que", "por lo tanto", "aunque", "sin embargo"], "reponse": 1, "explication": "Por lo tanto = par conséquent. Ya que = cause, aunque = concession, sin embargo = opposition." },
+    { "question": "Complétez : « … importante es respetar a los demás. »", "choix": ["El", "La", "Lo", "Los"], "reponse": 2, "explication": "Lo + adjectif exprime une idée abstraite : lo importante." },
+    { "question": "Complétez : « Es más difícil … pensaba. »", "choix": ["que", "de lo que", "como", "de que"], "reponse": 1, "explication": "Devant un verbe conjugué : más… de lo que." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "espagnol/pronoms-enclise-et-accent-ecrit",
+  "titre": "Pronoms personnels, enclise et accent écrit",
+  "theme": "Grammaire",
+  "resume": "Les pronoms personnels (sujets, compléments, réfléchis, après préposition), usted et ustedes, leur place et l'enclise (dímelo, voy a hacerlo), le passage de le à se, les possessifs et les règles de l'accent écrit. Tableaux et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["pronoms personnels", "enclise", "accent écrit", "tilde", "usted", "se lo", "possessifs", "palabras agudas", "llanas", "esdrújulas"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le **pronom sujet** est souvent omis (la terminaison suffit) : on l'emploie pour **insister** ou **lever une ambiguïté** (Yo trabajo y **él** estudia).",
+        "**Usted / ustedes** (vouvoiement) se conjuguent à la **3e personne**. En Amérique latine, **ustedes** remplace aussi vosotros.",
+        "Les pronoms compléments se placent **avant** un verbe conjugué, mais se **soudent après** un **infinitif**, un **gérondif** ou un **impératif affirmatif** : lo veo / quiero verlo / estoy mirándolo / ¡míralo!",
+        "Deux pronoms : **indirect puis direct** (me lo, te la) ; **le / les devient se** devant lo, la, los, las : **se lo** doy.",
+        "Après enclise, on ajoute souvent un **accent écrit** pour garder l'accent tonique : mirando → **mirándolo** ; da → **dámelo**."
+      ] },
+      { "type": "tableau", "title": "Les pronoms personnels", "columns": ["Sujet", "Complément direct", "Complément indirect", "Après préposition"], "rows": [
+        ["yo", "me", "me", "mí (conmigo)"],
+        ["tú", "te", "te", "ti (contigo)"],
+        ["él, ella, usted", "lo, la", "le (se)", "él, ella, usted"],
+        ["nosotros, as", "nos", "nos", "nosotros, as"],
+        ["vosotros, as", "os", "os", "vosotros, as"],
+        ["ellos, ellas, ustedes", "los, las", "les (se)", "ellos, ellas, ustedes"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "La place des pronoms", "text": "Avant un **verbe conjugué** : **Lo** compro. **Me** he levantado. No **te** preocupes.\nAprès et **soudés** à un **infinitif**, un **gérondif** ou un **impératif affirmatif** : Quiero comprar**lo**. Estoy leyéndo**lo**. ¡Cómpra**lo**!\nAvec une périphrase (ir a, querer, poder, estar + gérondif), les deux places sont possibles : **Lo** voy a hacer = Voy a hacer**lo**.", "example": "¿El libro? Te lo presto mañana. / Voy a prestártelo mañana." },
+      { "type": "propriete", "label": "Règle", "title": "Deux pronoms : se lo", "text": "L'ordre est toujours **complément indirect + complément direct**. Quand les deux sont de la 3e personne, **le** ou **les** devient **se** : le + lo → **se lo** ; les + la → **se la**.", "example": "Le doy el regalo a Ana → Se lo doy. ¿Les has dicho la verdad a tus padres? — Sí, se la he dicho." },
+      { "type": "tableau", "title": "Les possessifs", "columns": ["Personne", "Devant le nom", "Après le nom ou seul"], "rows": [
+        ["yo", "mi, mis", "mío, mía, míos, mías"],
+        ["tú", "tu, tus", "tuyo, tuya, tuyos, tuyas"],
+        ["él, ella, usted", "su, sus", "suyo, suya, suyos, suyas"],
+        ["nosotros, as", "nuestro, a, os, as", "nuestro, a, os, as"],
+        ["vosotros, as", "vuestro, a, os, as", "vuestro, a, os, as"],
+        ["ellos, ellas, ustedes", "su, sus", "suyo, suya, suyos, suyas"]
+      ] },
+      { "type": "partie", "title": "L'accent écrit", "subtitle": "La tilde" },
+      { "type": "tableau", "title": "Les trois règles de l'accent écrit", "columns": ["Type de mot", "Syllabe accentuée", "Accent écrit si…", "Exemples"], "rows": [
+        ["aguda (oxyton)", "dernière", "le mot finit par une voyelle, n ou s", "café, canción, compás ; mais reloj, ciudad sans accent"],
+        ["llana (paroxyton)", "avant-dernière", "le mot ne finit PAS par une voyelle, n ou s", "árbol, fácil, lápiz ; mais casa, joven sans accent"],
+        ["esdrújula (proparoxyton)", "antépénultième", "toujours", "música, América, teléfono, rápido"]
+      ] },
+      { "type": "liste", "title": "Autres cas d'accent écrit", "items": [
+        "**Hiatus** : un i ou un u accentué à côté de a, e, o prend un accent : **día, país, río, oído, Raúl**.",
+        "**Accent diacritique** pour distinguer deux mots : **tú** (toi) / tu (ton) ; **él** (il) / el (le) ; **mí** (moi) / mi (mon) ; **sí** (oui) / si (si) ; **sé** (je sais, sois) / se ; **té** (thé) / te ; **dé** (donne) / de ; **más** (plus) / mas (mais, littéraire).",
+        "**Mots interrogatifs et exclamatifs** : **qué, quién, cómo, dónde, cuándo, cuánto, cuál** (¿Dónde vives? / Vivo donde nací).",
+        "**Enclise** : on applique les règles au mot entier : escucha + me → **escúchame** (esdrújula) ; da + me + lo → **dámelo** ; mirar + lo → mirarlo (llana finissant par une voyelle : pas d'accent).",
+        "Depuis la réforme de 2010, l'Académie recommande d'écrire **solo** et les démonstratifs (**este, ese**) sans accent."
+      ] },
+      { "type": "methode", "title": "Placer l'accent après une enclise", "steps": [
+        "Je repère la syllabe accentuée du verbe seul (es-**cu**-cha).",
+        "J'ajoute les pronoms (es-cu-cha-me) : la syllabe accentuée ne bouge pas.",
+        "Je compte sa place à partir de la fin : ici l'antépénultième → esdrújula.",
+        "J'applique la règle : une esdrújula prend toujours l'accent → **escúchame**."
+      ], "example": "Comprando + lo → com-**pran**-do-lo : esdrújula → comprándolo. Comer + lo → co-**mer**-lo : llana finissant par une voyelle → comerlo, sans accent." },
+      { "type": "attention", "title": "", "items": [
+        "On ne dit pas « le lo » ni « les lo » : **se lo**.",
+        "Après **con** : **conmigo, contigo** (et non con mí, con ti).",
+        "**Usted** se conjugue à la 3e personne : ¿Cómo **está** usted? (et non estás).",
+        "Avec les parties du corps et les vêtements, l'espagnol préfère l'article au possessif : **Me lavo las manos**. **Se puso el abrigo**.",
+        "N'écrivez pas d'accent sur les monosyllabes sans double sens : **fue, fui, dio, vio, ti, pie**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Remplacez les compléments par des pronoms : « Doy la carta a mi profesora. » / « Voy a contar la historia a mis amigos. »", "answer": "**Se la doy.** / **Se la voy a contar** ou **Voy a contársela** (accent écrit : esdrújula)." },
+        { "question": "Ajoutez les accents écrits nécessaires : arbol, cancion, joven, musica, examen, examenes, Peru, facil, lapiz, reloj.", "answer": "**árbol** (llana en l), **canción** (aguda en n), joven (llana en n : pas d'accent), **música** (esdrújula), examen (llana en n : pas d'accent), **exámenes** (esdrújula), **Perú** (aguda en voyelle), **fácil** (llana en l), **lápiz** (llana en z), reloj (aguda en j : pas d'accent)." },
+        { "question": "Mettez le pronom à la bonne place et accentuez si besoin : « Estoy leyendo (lo) » ; « ¡Escribe (me) pronto! » ; « No (lo) toques. »", "answer": "**Estoy leyéndolo** (ou Lo estoy leyendo) ; **¡Escríbeme pronto!** ; **No lo toques.**" },
+        { "question": "Traduisez : « Viens avec moi ; je te le promets. »", "answer": "**Ven conmigo; te lo prometo.**" },
+        { "question": "Choisissez la bonne forme : « (Tu / Tú) hermano dice que (el / él) no sabe (si / sí) viene. »", "answer": "**Tu** hermano (possessif) dice que **él** (pronom) no sabe **si** (conjonction) viene." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment remplacer « le doy el libro » par deux pronoms ?", "choix": ["le lo doy", "lo le doy", "se lo doy", "se le doy"], "reponse": 2, "explication": "Le devient se devant lo : se lo doy." },
+    { "question": "Où place-t-on le pronom avec un infinitif ?", "choix": ["Soudé après l'infinitif (ou avant le verbe conjugué)", "Toujours entre les deux verbes, séparé", "Toujours à la fin de la phrase", "Jamais avec un infinitif"], "reponse": 0, "explication": "Quiero verlo ou Lo quiero ver : les deux sont corrects." },
+    { "question": "Quel mot doit porter un accent écrit ?", "choix": ["joven", "ciudad", "examen", "arbol"], "reponse": 3, "explication": "Árbol est une llana terminée par l : elle prend un accent." },
+    { "question": "Comment dit-on « avec toi » ?", "choix": ["con ti", "contigo", "con tú", "contigó"], "reponse": 1, "explication": "Con + ti → contigo (con + mí → conmigo)." },
+    { "question": "Quelle forme est correcte ?", "choix": ["dimelo", "dímelo", "dimeló", "di melo"], "reponse": 1, "explication": "Di-me-lo : l'accent tonique est sur l'antépénultième (esdrújula) → accent écrit." },
+    { "question": "Pourquoi « día » prend-il un accent ?", "choix": ["C'est une esdrújula", "Pour marquer le hiatus i-a", "Pour le distinguer de dia", "C'est une aguda"], "reponse": 1, "explication": "Le i accentué à côté du a forme un hiatus : día, país, río." },
+    { "question": "Complétez : « ¿Cómo … usted? »", "choix": ["está", "estás", "estáis", "estoy"], "reponse": 0, "explication": "Usted se conjugue à la 3e personne du singulier." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" },
+    { "titre": "Acentuación del idioma español (Wikipedia en espagnol)", "url": "https://es.wikipedia.org/wiki/Acentuaci%C3%B3n_del_idioma_espa%C3%B1ol" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

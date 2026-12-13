@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "id": "anglais/identites-et-echanges",
+  "titre": "Axe 1 : Identités et échanges",
+  "theme": "Axes culturels",
+  "resume": "Migrations vers le Canada et le Royaume-Uni (Windrush generation), frontières et identités en Irlande du Nord : repères culturels vérifiés, vocabulaire traduit, structures utiles et exercices corrigés.",
+  "dureeMin": 45,
+  "motsCles": ["identités et échanges", "migrations", "immigration", "Canada", "multiculturalisme", "Windrush", "Commonwealth", "frontière", "border", "Irlande du Nord", "Good Friday Agreement", "Brexit"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Axe 1 du programme d'anglais de **1re** : comment les pays anglophones et leurs **nouveaux arrivants** se sont-ils enrichis mutuellement, et comment les **identités** se construisent-elles autour des **frontières** ?",
+          "**Canada** : pays d'immigration choisie (système à points depuis 1967) qui a fait du **multiculturalisme** une politique officielle en 1971 ; on parle de **mosaïque culturelle** (cultural mosaic).",
+          "**Windrush generation** : les migrants des Caraïbes arrivés au Royaume-Uni à partir de 1948 pour reconstruire le pays. Leur apport est fêté chaque **22 juin** (Windrush Day), mais le **scandale Windrush** (2018) a révélé de graves injustices.",
+          "**Frontières** : à la fois barrières (murs, contrôles) et lieux d'échanges. En **Irlande du Nord**, la frontière est au cœur d'une identité divisée entre **unionistes** et **nationalistes**, apaisée par l'**accord du Vendredi saint** (1998)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "How have English-speaking host countries and newcomers benefited from each other? Are identities built in spite of borders, or thanks to them?\n\nCes deux questions reprennent celles du programme. À l'oral comme à l'écrit, relie toujours tes exemples à l'une d'elles : c'est ce qui transforme une liste de faits en vraie réflexion."
+      },
+      { "type": "partie", "title": "Migrations et politiques d'accueil : le cas du Canada", "subtitle": "Objet d'étude 1" },
+      {
+        "type": "texte",
+        "title": "Un pays d'immigration choisie",
+        "text": "Le Canada est un pays d'immigration : au recensement de 2021, environ **23 %** de la population était immigrante, la plus forte proportion depuis la création de la fédération (1867). Depuis **1967**, le pays sélectionne une grande partie de ses immigrants grâce à un **système à points** (points-based system) : l'âge, les diplômes, l'expérience professionnelle et la maîtrise de l'anglais ou du français rapportent des points. C'est une immigration surtout **économique** (skilled workers), complétée par le **regroupement familial** (family sponsorship) et l'accueil de **réfugiés**.\n\nEn **1971**, le Premier ministre **Pierre Elliott Trudeau** fait du **multiculturalisme** une politique officielle ; la **loi sur le multiculturalisme canadien** (Canadian Multiculturalism Act, 1988) l'inscrit ensuite dans le droit. Chaque groupe peut garder sa culture tout en participant à la vie commune. On oppose souvent cette **mosaïque culturelle** au **melting pot** américain, où les cultures sont censées se fondre en une seule.\n\nLe Canada est aussi connu pour le **parrainage privé de réfugiés** (private sponsorship) : des groupes de citoyens prennent en charge l'installation d'une famille. Entre fin 2015 et début 2016, il a accueilli plus de 25 000 réfugiés syriens en quelques mois. Le modèle a pourtant ses limites : diplômes étrangers mal reconnus, crise du logement dans les grandes villes, et en 2024 le gouvernement a annoncé une baisse de ses objectifs d'immigration."
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères : le Canada et l'immigration",
+        "items": [
+          { "date": "1967", "event": "Mise en place du **système à points** pour sélectionner les immigrants." },
+          { "date": "1971", "event": "Pierre Elliott Trudeau fait du **multiculturalisme** une politique officielle." },
+          { "date": "1982", "event": "**Charte canadienne des droits et libertés** : elle reconnaît le patrimoine multiculturel du pays." },
+          { "date": "1988", "event": "**Canadian Multiculturalism Act** (loi sur le multiculturalisme canadien)." },
+          { "date": "2015", "event": "Lancement d'**Express Entry**, système en ligne de sélection des travailleurs qualifiés." },
+          { "date": "2015-2016", "event": "Plus de **25 000 réfugiés syriens** accueillis en quelques mois." },
+          { "date": "2021", "event": "Recensement : environ **23 %** d'immigrants dans la population, la plus forte proportion depuis 1867." }
+        ]
+      },
+      { "type": "partie", "title": "La Windrush generation et le Royaume-Uni", "subtitle": "Objet d'étude 2" },
+      {
+        "type": "texte",
+        "title": "Reconstruire le pays… et être reconnus",
+        "text": "Le **22 juin 1948**, le navire **HMT Empire Windrush** débarque ses passagers à **Tilbury**, près de Londres : 1 027 personnes, dont 802 venues des Caraïbes (surtout de la Jamaïque). Elles sont **citoyennes britanniques** : le **British Nationality Act** de 1948 crée la citoyenneté « du Royaume-Uni et des colonies ». Le pays, à reconstruire après la guerre, manque de main-d'œuvre : les arrivants travaillent pour le **NHS** (service public de santé créé en juillet 1948), les transports londoniens ou l'industrie. Le nom du navire désigne aujourd'hui toute la **Windrush generation**, ces migrants caribéens arrivés jusqu'au début des années 1970.\n\nL'accueil est souvent dur : racisme, difficultés pour se loger, violences comme les **émeutes de Notting Hill** (1958). La communauté caribéenne s'organise et transmet sa culture : le **carnaval de Notting Hill**, né dans les années 1960, est devenu l'un des plus grands carnavals de rue d'Europe. Des romans comme **The Lonely Londoners** (Sam Selvon, 1956) et **Small Island** (Andrea Levy, 2004) racontent cette expérience.\n\nEn **2018**, le **scandale Windrush** éclate : des personnes arrivées légalement, souvent enfants, mais sans papiers prouvant leur statut, ont perdu leur travail ou leur accès aux soins, et certaines ont été détenues ou expulsées à cause de la politique d'« environnement hostile » (hostile environment) contre l'immigration irrégulière. La ministre de l'Intérieur Amber Rudd démissionne et un programme d'indemnisation est créé. Depuis 2018, le **Windrush Day** (22 juin) célèbre l'apport des migrants caribéens."
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères : la Windrush generation",
+        "items": [
+          { "date": "1948", "event": "**British Nationality Act** ; le 22 juin, arrivée de l'**Empire Windrush** à Tilbury ; création du **NHS** en juillet." },
+          { "date": "1956", "event": "Sam Selvon publie **The Lonely Londoners**." },
+          { "date": "1958", "event": "**Émeutes raciales de Notting Hill** à Londres." },
+          { "date": "1962", "event": "Le **Commonwealth Immigrants Act** limite l'immigration venue du Commonwealth." },
+          { "date": "2004", "event": "Andrea Levy publie **Small Island**." },
+          { "date": "2018", "event": "**Scandale Windrush** et premier **Windrush Day** (22 juin)." }
+        ]
+      },
+      { "type": "partie", "title": "Les frontières : barrières ou lieux d'échanges ?", "subtitle": "Objets d'étude 3 et 4" },
+      {
+        "type": "texte",
+        "title": "Des frontières qui séparent et qui relient",
+        "text": "Une frontière (border) sépare, mais elle fait aussi circuler des marchandises, des travailleurs, des langues et des musiques. La frontière entre les **États-Unis et le Mexique** (environ 3 100 km) symbolise le contrôle (murs, checkpoints, patrouilles), mais c'est aussi un espace de métissage ; l'autrice Gloria Anzaldúa l'a décrite dans **Borderlands/La Frontera** (1987). La frontière entre le **Canada et les États-Unis**, la plus longue du monde (environ 8 900 km), est au contraire souvent présentée comme paisible.\n\nEn **Irlande**, la frontière naît de la **partition de l'île en 1921** : l'Irlande du Nord reste dans le Royaume-Uni. Deux identités s'y opposent : les **unionistes** (unionists, loyalists), majoritairement protestants, veulent rester britanniques ; les **nationalistes** (nationalists, republicans), majoritairement catholiques, souhaitent une Irlande unie. De la fin des années 1960 à 1998, les **Troubles** font plus de 3 500 morts. L'**accord du Vendredi saint** (Good Friday Agreement, 10 avril 1998) organise le partage du pouvoir entre les deux communautés et permet à chacun de se dire britannique, irlandais ou les deux. La frontière devient presque invisible.\n\nLe **Brexit** (sortie de l'Union européenne en 2020) a relancé la question. Pour éviter le retour d'une frontière physique sur l'île (hard border), le protocole nord-irlandais puis le **cadre de Windsor** (Windsor Framework, 2023) ont déplacé une partie des contrôles de marchandises entre la Grande-Bretagne et l'Irlande du Nord. À Belfast, des **murs de paix** (peace walls) séparent encore certains quartiers."
+      },
+      {
+        "type": "citation",
+        "text": "Give me your tired, your poor, / Your huddled masses yearning to breathe free",
+        "author": "Emma Lazarus, The New Colossus (1883), sonnet placé sur le socle de la statue de la Liberté",
+        "comment": "Ces vers (domaine public) font des États-Unis une terre d'accueil pour les déshérités. On les cite souvent pour comparer cet idéal avec les politiques migratoires réelles."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : migrations et accueil",
+        "items": [
+          { "term": "an immigrant / an emigrant", "definition": "un immigré (qui arrive dans un pays) / un émigré (qui quitte son pays)" },
+          { "term": "an asylum seeker / a refugee", "definition": "un demandeur d'asile / un réfugié" },
+          { "term": "a newcomer", "definition": "un nouvel arrivant" },
+          { "term": "a host country / a homeland", "definition": "un pays d'accueil / une patrie, un pays d'origine" },
+          { "term": "push and pull factors", "definition": "les facteurs qui poussent à partir et ceux qui attirent vers un pays" },
+          { "term": "to grant citizenship", "definition": "accorder la nationalité ; naturalisation = la naturalisation" },
+          { "term": "a permanent resident", "definition": "un résident permanent" },
+          { "term": "a skilled worker / a low-wage labourer", "definition": "un travailleur qualifié / un ouvrier mal payé" },
+          { "term": "foreign-born / native-born", "definition": "né à l'étranger / né dans le pays" },
+          { "term": "to be eligible / to fit the criteria", "definition": "être éligible / remplir les critères" },
+          { "term": "language proficiency", "definition": "la maîtrise de la langue" },
+          { "term": "family sponsorship", "definition": "le parrainage d'un proche, le regroupement familial" },
+          { "term": "to process a claim", "definition": "traiter une demande (d'asile, de visa…)" },
+          { "term": "a detention centre / deportation", "definition": "un centre de rétention / l'expulsion" },
+          { "term": "a labour shortage", "definition": "une pénurie de main-d'œuvre" },
+          { "term": "to fit in / to integrate", "definition": "s'intégrer, trouver sa place" },
+          { "term": "a lasting contribution", "definition": "une contribution durable" },
+          { "term": "descendants / offspring", "definition": "les descendants / la descendance" }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire : frontières et identités",
+        "items": [
+          { "term": "a border / to cross the border", "definition": "une frontière (entre États) / passer la frontière" },
+          { "term": "a checkpoint / a watchtower", "definition": "un poste de contrôle / un mirador" },
+          { "term": "to smuggle / a smuggler", "definition": "faire passer en fraude / un passeur, un contrebandier" },
+          { "term": "undocumented", "definition": "sans papiers" },
+          { "term": "the Troubles", "definition": "les « Troubles », conflit en Irlande du Nord (fin des années 1960-1998)" },
+          { "term": "unionist / nationalist", "definition": "unioniste (pour le maintien dans le Royaume-Uni) / nationaliste (pour une Irlande unie)" },
+          { "term": "power-sharing", "definition": "le partage du pouvoir" },
+          { "term": "a ceasefire", "definition": "un cessez-le-feu" },
+          { "term": "a sense of belonging", "definition": "un sentiment d'appartenance" },
+          { "term": "dual citizenship / a dual identity", "definition": "la double nationalité / une double identité" },
+          { "term": "heritage", "definition": "l'héritage, le patrimoine (culturel)" },
+          { "term": "a melting pot / a cultural mosaic", "definition": "un creuset où les cultures fusionnent / une mosaïque où elles coexistent" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Repères culturels à citer",
+        "columns": ["Repère", "Ce que c'est", "Pour illustrer"],
+        "rows": [
+          ["Ellis Island (1892-1954)", "Station d'accueil des immigrants à New York, par où sont passées environ 12 millions de personnes", "Les États-Unis, terre d'immigration"],
+          ["Pier 21, Halifax", "Quai d'arrivée de près d'un million d'immigrants au Canada (1928-1971), devenu musée de l'immigration", "La politique d'accueil canadienne"],
+          ["London Is the Place for Me (1948)", "Calypso de Lord Kitchener, chanté à l'arrivée du Windrush", "Les espoirs de la Windrush generation"],
+          ["Small Island (Andrea Levy, 2004)", "Roman sur des Jamaïcains et des Anglais dans le Londres de 1948", "Le choc de l'arrivée, le racisme"],
+          ["Derry Girls (Channel 4, 2018-2022)", "Série comique sur des adolescentes de Derry dans les années 1990, pendant les Troubles", "Grandir dans une société divisée"],
+          ["Belfast (Kenneth Branagh, 2021)", "Film sur l'enfance d'un garçon à Belfast en 1969", "Le début des Troubles, l'exil"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Structures utiles pour en parler",
+        "columns": ["Pour…", "Structure", "Exemple"],
+        "rows": [
+          ["Dire ce qui dure jusqu'à aujourd'hui", "present perfect + for / since", "Canada has welcomed refugees since the late 1970s."],
+          ["Parler d'une habitude passée", "used to + base verbale", "Many Caribbean migrants used to work for the NHS."],
+          ["Exprimer la cause et la conséquence", "because of, due to, as a result", "As a result of labour shortages, Britain needed workers."],
+          ["Exprimer une concession", "although, even though, despite + nom", "Although they were British citizens, they faced racism."],
+          ["Insister sur ce qu'ont subi des personnes", "voix passive", "Some of them were wrongly detained and deported."],
+          ["Exprimer un regret sur le passé", "wish + past perfect", "Many victims wish the government had listened earlier."]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Présenter un document en une minute",
+        "statement": "On te montre une photo en noir et blanc : des hommes en costume et chapeau descendent d'un grand navire, sur un quai. La légende indique : « Tilbury Docks, June 1948 ». Présente-la en anglais en reliant le document à l'axe.",
+        "solution": "This black-and-white photo was taken at Tilbury Docks, near London, in June 1948. It shows passengers getting off the Empire Windrush, the ship that brought more than 800 people from the Caribbean to Britain. They look smart and hopeful: they were British citizens and they had come to help rebuild the country after the war. However, we know that many of them faced racism and struggled to find housing. This document illustrates the axis « Identities and exchanges »: these newcomers made a lasting contribution to British society, for example in the NHS, but their place in the country was not always recognised, as the Windrush scandal showed in 2018."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Emigrate ≠ immigrate** : on émigre DE son pays (to emigrate from), on immigre VERS un pays (to immigrate to).",
+          "Les passagers du Windrush n'étaient pas des étrangers : ils étaient **citoyens britanniques** (British Nationality Act de 1948).",
+          "**Irlande du Nord ≠ République d'Irlande** : la première fait partie du Royaume-Uni, la seconde est un État indépendant, membre de l'UE.",
+          "Nationalités et langues prennent une **majuscule** en anglais : Canadian, Irish, Jamaican, English.",
+          "« Les immigrés » = **immigrants** ; « immigration » est indénombrable : on ne dit pas *an immigration*."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Traduis en anglais : « Le Canada accueille des immigrants depuis des siècles. »", "answer": "Canada has welcomed immigrants for centuries. (ou : Canada has been welcoming immigrants for centuries.) On emploie le **present perfect** avec **for** car l'action a commencé dans le passé et dure encore." },
+          { "question": "Complète avec le mot qui convient (asylum seeker, labour shortage, border, newcomers) : a) After the war, Britain suffered from a … ; b) She crossed the … at night ; c) An … is waiting for a decision on his claim ; d) The town organised a party for the …", "answer": "a) labour shortage ; b) border ; c) asylum seeker ; d) newcomers." },
+          { "question": "Mets à la voix passive : « The Home Office deported some members of the Windrush generation. »", "answer": "Some members of the Windrush generation were deported (by the Home Office). Le complément devient sujet, le verbe devient **be au prétérit + participe passé**." },
+          { "question": "Réponds en anglais en 3 ou 4 phrases : Why was the Good Friday Agreement important?", "answer": "Exemple de réponse : The Good Friday Agreement was signed on 10 April 1998. It put an end to the Troubles, a conflict which had killed more than 3,500 people. It created a power-sharing government between unionists and nationalists, and it allowed people in Northern Ireland to be British, Irish or both. Thanks to it, the border became almost invisible." },
+          { "question": "Expression écrite (80 à 120 mots) : « Is a border a wall or a bridge? » Donne ton avis avec deux exemples.", "answer": "Exemple : Borders are often seen as walls. The US-Mexico border, with its fences and checkpoints, is meant to stop people from crossing. However, I believe a border can also be a bridge. In Ireland, since the Good Friday Agreement, people cross the border every day to work or study, and they can feel British, Irish or both. Moreover, border regions are places where languages, music and food mix. Even though borders are necessary to protect a country, they should not prevent exchanges. In my opinion, a border becomes a bridge when people on both sides choose to cooperate. (Plan : thèse, nuance avec However, exemple, conclusion personnelle.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année l'Empire Windrush arrive-t-il à Tilbury ?", "choix": ["1945", "1948", "1962", "1971"], "reponse": 1, "explication": "Le Windrush accoste à Tilbury en juin 1948 ; le 22 juin est devenu le Windrush Day." },
+    { "question": "Quel pays a fait du multiculturalisme une politique officielle en 1971 ?", "choix": ["Le Royaume-Uni", "Les États-Unis", "Le Canada", "L'Australie"], "reponse": 2, "explication": "C'est le Canada, sous Pierre Elliott Trudeau ; la loi sur le multiculturalisme suit en 1988." },
+    { "question": "Que signifie « asylum seeker » ?", "choix": ["Un demandeur d'asile", "Un sans-papiers", "Un travailleur qualifié", "Un passeur"], "reponse": 0, "explication": "An asylum seeker demande la protection d'un pays ; s'il l'obtient, il devient a refugee." },
+    { "question": "Qu'a révélé le scandale Windrush de 2018 ?", "choix": ["Une grève massive du NHS", "La fermeture de la frontière irlandaise", "Le naufrage d'un navire de migrants", "Des citoyens arrivés légalement traités comme des immigrés irréguliers"], "reponse": 3, "explication": "Faute de papiers prouvant leur statut, des personnes installées légalement ont perdu leurs droits, et certaines ont été détenues ou expulsées." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Canada welcomes refugees since 1979.", "Canada has welcomed refugees since 1979.", "Canada welcomed refugees since 1979.", "Canada is welcoming refugees since 1979."], "reponse": 1, "explication": "Avec since (point de départ) et une action qui dure jusqu'à aujourd'hui, on emploie le present perfect." },
+    { "question": "Que permet l'accord du Vendredi saint (1998) aux habitants de l'Irlande du Nord ?", "choix": ["De quitter le Royaume-Uni immédiatement", "De voter aux élections américaines", "De se dire britanniques, irlandais ou les deux", "De rétablir une frontière physique"], "reponse": 2, "explication": "L'accord organise le partage du pouvoir et reconnaît le droit de se sentir britannique, irlandais ou les deux." },
+    { "question": "« Cultural mosaic » désigne plutôt :", "choix": ["Le modèle canadien où les cultures coexistent", "Le modèle américain où les cultures fusionnent", "Une œuvre d'art de Pier 21", "Le carnaval de Notting Hill"], "reponse": 0, "explication": "On oppose la mosaïque canadienne au melting pot américain." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "The National Archives : la liste des passagers de l'Empire Windrush", "url": "https://blog.nationalarchives.gov.uk/the-empire-windrush-passenger-list/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

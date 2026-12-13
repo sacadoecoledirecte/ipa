@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "id": "nsi",
+  "nom": "Numérique et sciences informatiques",
+  "court": "NSI",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "specialite",
+  "series": [],
+  "programme": {
+    "titre": "Programme de numérique et sciences informatiques de première générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)",
+    "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm"
+  },
+  "chapitres": [
+    "histoire-de-l-informatique",
+    "entiers-en-base-2-10-et-16",
+    "entiers-relatifs-et-complement-a-2",
+    "nombres-flottants",
+    "booleens-et-expressions-booleennes",
+    "representation-du-texte",
+    "p-uplets",
+    "tableaux-et-listes-python",
+    "dictionnaires",
+    "tables-de-donnees-import-et-recherche",
+    "tables-de-donnees-tri-et-fusion",
+    "pages-web-html-et-evenements",
+    "client-serveur-http-et-formulaires",
+    "architecture-de-von-neumann",
+    "reseaux-paquets-et-protocoles",
+    "systemes-d-exploitation-et-ligne-de-commande",
+    "peripheriques-capteurs-actionneurs-et-ihm",
+    "constructions-elementaires-et-langages",
+    "specification-tests-et-mise-au-point",
+    "parcours-sequentiel-d-un-tableau",
+    "tris-par-selection-et-par-insertion",
+    "recherche-dichotomique",
+    "k-plus-proches-voisins",
+    "algorithmes-gloutons"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "format": 1,
+  "id": "svt/divisions-cellulaires-des-eucaryotes",
+  "titre": "Les divisions cellulaires des eucaryotes",
+  "theme": "Transmission, variation et expression du patrimoine génétique",
+  "resume": "Chromosomes, cycle cellulaire (G1, S, G2, mitose), étapes de la mitose et de la méiose, caryotype, cellules diploïdes et haploïdes : comment l'information génétique est transmise lors des divisions.",
+  "dureeMin": 45,
+  "motsCles": ["divisions cellulaires", "mitose", "méiose", "cycle cellulaire", "chromosome", "chromatide", "caryotype", "diploïde", "haploïde", "fuseau mitotique", "reproduction conforme"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les **chromosomes** sont présents dans toutes les cellules **eucaryotes** (cellules à noyau). Ils portent l'ADN.",
+          "Le **cycle cellulaire** comprend l'**interphase** (phases G1, S, G2) puis la **mitose** (M). Pendant la phase **S**, chaque chromosome est dupliqué : il passe de **une à deux chromatides**.",
+          "Les chromosomes alternent entre un état **décondensé** (interphase) et un état **condensé** (division), où ils deviennent visibles au microscope.",
+          "La **mitose** sépare les deux chromatides de chaque chromosome entre deux cellules filles : c'est une **reproduction conforme**, les cellules filles ont le même **caryotype** que la cellule mère.",
+          "La **méiose** suit une seule phase S mais comporte **deux divisions** successives : une cellule **diploïde** (2n) donne **quatre cellules haploïdes** (n)."
+        ]
+      },
+      { "type": "partie", "title": "Les chromosomes, des structures universelles", "subtitle": "Ce qu'il faut savoir nommer" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Eucaryote", "definition": "Organisme dont les cellules possèdent un **noyau** qui contient l'ADN (animaux, végétaux, champignons, nombreux êtres unicellulaires). Les bactéries, sans noyau, sont des procaryotes." },
+          { "term": "Chromosome", "definition": "Structure formée d'une très longue molécule d'**ADN** associée à des protéines. Selon le moment du cycle, il compte **une ou deux chromatides**." },
+          { "term": "Chromatide", "definition": "Chacune des deux copies identiques d'un chromosome dupliqué. Les deux chromatides sœurs restent attachées au niveau du **centromère** jusqu'à l'anaphase." },
+          { "term": "Caryotype", "definition": "Ensemble des chromosomes d'une cellule, photographiés pendant la division (état condensé) et classés par paires, par taille décroissante et selon la position du centromère. Chez l'être humain : **46 chromosomes**, soit 22 paires d'autosomes et une paire de chromosomes sexuels (XX ou XY)." },
+          { "term": "Chromosomes homologues", "definition": "Les deux chromosomes d'une même paire : même taille, même forme, mêmes gènes aux mêmes endroits, l'un venant du père, l'autre de la mère." },
+          { "term": "Diploïde (2n)", "definition": "Cellule dont les chromosomes vont **par paires** de chromosomes homologues. Chez l'être humain, 2n = 46." },
+          { "term": "Haploïde (n)", "definition": "Cellule qui ne possède **qu'un chromosome de chaque paire**. Chez l'être humain, les gamètes sont haploïdes : n = 23." },
+          { "term": "Fuseau mitotique", "definition": "Ensemble de fibres protéiques (microtubules) qui se forme pendant la division et déplace les chromosomes vers les pôles de la cellule (on parle de fuseau méiotique pendant la méiose)." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Condensation et décondensation",
+        "text": "Pendant l'**interphase**, l'ADN est **décondensé** : il forme dans le noyau un réseau diffus (la chromatine) où l'on ne distingue pas les chromosomes. Cet état permet à la cellule de **lire** ses gènes et de **répliquer** son ADN.\n\nAu début de la division, chaque chromosome se **condense** : il se pelotonne et devient court, épais et visible au microscope optique après coloration. Cet état compact permet de répartir les chromosomes entre les cellules filles sans les emmêler ni les casser. À la fin de la division, les chromosomes se décondensent à nouveau."
+      },
+      { "type": "partie", "title": "Le cycle cellulaire", "subtitle": "Interphase puis mitose" },
+      {
+        "type": "etapes",
+        "title": "Les phases du cycle cellulaire",
+        "steps": [
+          "**G1** : la cellule grandit et fonctionne ; chaque chromosome compte **une chromatide**.",
+          "**S** (synthèse) : l'ADN est **répliqué** ; chaque chromosome possède désormais **deux chromatides** identiques.",
+          "**G2** : la cellule se prépare à se diviser ; les chromosomes ont toujours deux chromatides.",
+          "**M** (mitose) : les chromatides de chaque chromosome sont séparées et réparties entre **deux cellules filles**, qui commencent un nouveau cycle en G1."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les étapes de la mitose",
+        "columns": ["Étape", "Ce que l'on observe"],
+        "rows": [
+          ["Prophase", "Les chromosomes, déjà dupliqués, se **condensent** et deviennent visibles ; l'enveloppe du noyau disparaît ; le fuseau mitotique se met en place."],
+          ["Métaphase", "Les chromosomes (à deux chromatides) s'alignent au **milieu** de la cellule, leur centromère sur le plan équatorial : c'est la **plaque équatoriale**."],
+          ["Anaphase", "Les deux chromatides de chaque chromosome se **séparent** et migrent vers les pôles opposés : chaque pôle reçoit un exemplaire de chaque chromosome."],
+          ["Télophase", "Les chromosomes (à une chromatide) se décondensent, une enveloppe nucléaire se reforme autour de chaque lot ; le cytoplasme se partage (étranglement chez l'animal, nouvelle paroi chez le végétal)."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "La mitose, une reproduction conforme",
+        "text": "Grâce à la duplication des chromosomes en phase S puis à la séparation des chromatides en anaphase, les deux cellules filles reçoivent **le même nombre de chromosomes, de même forme**, que la cellule mère : le **caryotype est conservé**. Les mitoses successives d'une cellule produisent un ensemble de cellules génétiquement identiques.",
+        "example": "Une cellule de peau humaine (46 chromosomes) donne par mitose deux cellules de peau à 46 chromosomes chacune."
+      },
+      {
+        "type": "texte",
+        "title": "Le graphique de la quantité d'ADN, décrit en mots",
+        "text": "On mesure la quantité d'ADN d'une cellule au cours du temps (en picogrammes). Le graphique montre un **plateau bas** (valeur Q) pendant G1, puis une **montée progressive** jusqu'à 2Q pendant la phase S (réplication), un **plateau haut** (2Q) pendant G2 et le début de la mitose, et enfin une **chute brutale** de 2Q à Q à la fin de la mitose, quand les chromatides sont réparties entre les deux cellules filles.\n\nPour la méiose, la courbe descend en **deux marches** : de 2Q à Q à la fin de la première division, puis de Q à Q/2 à la fin de la seconde."
+      },
+      { "type": "partie", "title": "La méiose", "subtitle": "Deux divisions après une seule réplication" },
+      {
+        "type": "etapes",
+        "title": "Déroulement de la méiose",
+        "steps": [
+          "Avant la méiose, une phase S duplique les chromosomes de la cellule **diploïde** (2n chromosomes à deux chromatides).",
+          "**Première division (méiose I)** : les chromosomes homologues s'apparient, s'alignent par paires au centre de la cellule, puis **les homologues se séparent** : chacun part vers un pôle.",
+          "On obtient **deux cellules haploïdes** (n chromosomes), dont les chromosomes ont encore **deux chromatides**.",
+          "**Deuxième division (méiose II)**, sans nouvelle réplication : dans chaque cellule, **les chromatides se séparent**, comme lors d'une mitose.",
+          "Résultat : **quatre cellules haploïdes** (n chromosomes à une chromatide). Chez l'animal, ce sont les gamètes ; la fécondation rétablira la diploïdie."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Mitose ou méiose ?",
+        "columns": ["Critère", "Mitose", "Méiose"],
+        "rows": [
+          ["Cellules concernées", "Cellules qui se multiplient dans tout l'organisme (croissance, renouvellement)", "Cellules de la lignée germinale (formation des gamètes chez l'animal)"],
+          ["Nombre de divisions", "Une", "Deux, après une seule phase S"],
+          ["Ce qui se sépare", "Les chromatides", "Les homologues (méiose I), puis les chromatides (méiose II)"],
+          ["Cellules obtenues", "2 cellules diploïdes (2n), identiques à la cellule mère", "4 cellules haploïdes (n)"],
+          ["Chez l'être humain", "46 chromosomes → 2 cellules à 46 chromosomes", "46 chromosomes → 4 cellules à 23 chromosomes"]
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Pour la suite",
+        "text": "En 1re, on retient que la méiose **divise par deux** le nombre de chromosomes. Les **brassages génétiques** (inter et intrachromosomique) qui rendent chaque gamète unique seront étudiés en terminale."
+      },
+      { "type": "partie", "title": "Savoir-faire", "subtitle": "Observer, compter, classer" },
+      {
+        "type": "methode",
+        "title": "Observer des cellules en division au microscope",
+        "steps": [
+          "Je prélève l'extrémité d'une jeune racine (ail, oignon) : c'est une zone de croissance où les cellules se divisent beaucoup.",
+          "Je la traite selon le protocole fourni (en général un bain acide pour dissocier les cellules), puis je la colore avec un colorant des chromosomes (orcéine ou carmin acétique, par exemple).",
+          "J'écrase délicatement la préparation entre lame et lamelle pour étaler les cellules en une seule couche.",
+          "J'observe d'abord au faible grossissement pour repérer la zone de division, puis au fort grossissement.",
+          "Je repère les cellules en interphase (noyau homogène) et en mitose (chromosomes visibles) et j'identifie la phase d'après la disposition des chromosomes."
+        ],
+        "example": "Une cellule montre des chromosomes alignés au centre, formant une ligne : elle est en métaphase. Une autre montre deux lots de chromosomes en V se dirigeant vers les pôles : elle est en anaphase."
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser et analyser un caryotype",
+        "steps": [
+          "Je pars d'une photographie de chromosomes de cellule en division (chromosomes condensés, à deux chromatides).",
+          "Avec le logiciel, je découpe chaque chromosome et je l'associe à son homologue (même taille, même position du centromère, mêmes bandes).",
+          "Je range les paires par taille décroissante, la paire des chromosomes sexuels à la fin.",
+          "Je compte les chromosomes et je vérifie que chaque paire est complète et normale.",
+          "Je conclus : nombre total (2n), sexe de la personne (XX ou XY), présence éventuelle d'une anomalie de nombre."
+        ],
+        "example": "Un caryotype humain compte 47 chromosomes, avec trois chromosomes 21 et une paire XY : il s'agit d'un garçon atteint de trisomie 21."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un chromosome à **deux chromatides** reste **un seul** chromosome : pour compter les chromosomes, je compte les **centromères**.",
+          "Diploïde et haploïde ne parlent pas du nombre de chromatides mais de la présence ou non des **paires d'homologues**. Une cellule haploïde peut avoir des chromosomes à deux chromatides (après la méiose I).",
+          "La duplication de l'ADN a lieu pendant l'**interphase** (phase S), pas pendant la mitose.",
+          "L'interphase n'est pas une phase de repos : la cellule y fonctionne, grandit et réplique son ADN.",
+          "En méiose I, ce sont les **homologues** qui se séparent ; en méiose II, ce sont les **chromatides**. Ne les confonds pas."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Ordre des phases de la mitose : **P-M-A-T** (Prophase, Métaphase, Anaphase, Télophase).",
+          "**Métaphase** : les chromosomes sont au **milieu**. **Anaphase** : ils s'**en vont** vers les pôles.",
+          "Mitose : 1 cellule → 2 cellules **identiques**. Méiose : 1 cellule → 4 cellules **à moitié** de chromosomes."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Chez la drosophile, 2n = 8. Combien de chromosomes et de chromatides possède une cellule en G1, en G2, puis chaque cellule fille à la fin d'une mitose ?", "answer": "En G1 : 8 chromosomes à une chromatide, soit 8 chromatides. En G2 (après la phase S) : 8 chromosomes à deux chromatides, soit 16 chromatides. Chaque cellule fille : 8 chromosomes à une chromatide, comme la cellule de départ en G1." },
+          { "question": "Combien de chromosomes possède un spermatozoïde humain ? Justifier avec la méiose.", "answer": "23 chromosomes. Les cellules à l'origine des gamètes sont diploïdes (46 chromosomes). La méiose sépare les chromosomes homologues lors de la première division : chaque cellule n'en reçoit qu'un par paire. Le gamète est donc haploïde : n = 23." },
+          { "question": "Un graphique montre la quantité d'ADN d'une cellule : 6 pg de 0 à 10 h, augmentation régulière jusqu'à 12 pg entre 10 h et 18 h, 12 pg de 18 h à 24 h, puis chute à 6 pg à 24 h. Identifier les phases et la durée du cycle.", "answer": "De 0 à 10 h : phase G1 (quantité Q = 6 pg). De 10 à 18 h : phase S, réplication de l'ADN (la quantité double, de 6 à 12 pg), durée 8 h. De 18 à 24 h : phase G2 puis mitose (2Q = 12 pg). À 24 h : fin de la mitose, l'ADN est partagé entre deux cellules filles (retour à 6 pg). Le cycle dure environ 24 h." },
+          { "question": "Expliquer pourquoi la mitose est qualifiée de reproduction conforme.", "answer": "Pendant la phase S, chaque chromosome est répliqué : il possède deux chromatides identiques. Pendant l'anaphase, les deux chromatides de chaque chromosome se séparent et chacune part dans une cellule fille. Chaque cellule fille reçoit donc un exemplaire de chaque chromosome : même nombre, même forme, même information génétique que la cellule mère. Le caryotype est conservé." },
+          { "question": "Une cellule présente 23 chromosomes à deux chromatides alignés au centre de la cellule. Quelle étape observe-t-on ? Justifier.", "answer": "La cellule possède 23 chromosomes, donc un seul chromosome de chaque paire : elle est haploïde. Ses chromosomes ont encore deux chromatides et sont alignés au centre : c'est la métaphase de la deuxième division de méiose (méiose II). En mitose, la cellule humaine aurait 46 chromosomes." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Pendant quelle phase du cycle cellulaire l'ADN est-il répliqué ?", "choix": ["G1", "S", "G2", "Mitose"], "reponse": 1, "explication": "La phase S (synthèse) est la phase de réplication : chaque chromosome passe d'une à deux chromatides." },
+    { "question": "À quelle étape de la mitose les chromosomes sont-ils alignés au milieu de la cellule ?", "choix": ["Prophase", "Anaphase", "Télophase", "Métaphase"], "reponse": 3, "explication": "En métaphase, les centromères des chromosomes sont alignés sur le plan équatorial : c'est la plaque équatoriale." },
+    { "question": "Que produit la méiose à partir d'une cellule diploïde ?", "choix": ["Quatre cellules haploïdes", "Deux cellules diploïdes", "Deux cellules haploïdes", "Quatre cellules diploïdes"], "reponse": 0, "explication": "Deux divisions successives après une seule réplication donnent quatre cellules à n chromosomes." },
+    { "question": "Un chromosome à deux chromatides compte pour :", "choix": ["deux chromosomes", "un demi-chromosome", "un chromosome", "quatre chromatides"], "reponse": 2, "explication": "Les deux chromatides sœurs, reliées par le centromère, forment un seul chromosome dupliqué." },
+    { "question": "Qu'est-ce qu'un caryotype ?", "choix": ["La séquence complète de l'ADN d'une cellule", "Les chromosomes d'une cellule classés par paires et par taille", "La liste des gènes d'un individu", "Le noyau d'une cellule en interphase"], "reponse": 1, "explication": "Le caryotype est réalisé à partir de chromosomes condensés, photographiés pendant une division, puis rangés par paires." },
+    { "question": "Que sépare la première division de la méiose ?", "choix": ["Les chromatides sœurs", "Les noyaux de deux cellules", "Les deux brins de l'ADN", "Les chromosomes homologues"], "reponse": 3, "explication": "En méiose I, les homologues de chaque paire partent chacun vers un pôle ; les chromatides ne se séparent qu'en méiose II." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Mitose (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Mitose" },
+    { "titre": "Méiose (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/M%C3%A9iose" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

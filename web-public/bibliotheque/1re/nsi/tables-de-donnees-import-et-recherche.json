@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "id": "nsi/tables-de-donnees-import-et-recherche",
+  "titre": "Données en tables : importer un CSV et rechercher",
+  "theme": "Traitement de données en tables",
+  "resume": "Une table comme liste de p-uplets nommés : format CSV, import en Python avec le module csv, conversion des valeurs, sélection de lignes selon des critères logiques, projection, recherche de doublons et tests de cohérence.",
+  "dureeMin": 45,
+  "motsCles": ["table", "CSV", "descripteur", "enregistrement", "csv.DictReader", "importer", "sélection", "projection", "doublons", "cohérence", "données ouvertes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **table** de données est une liste d'**enregistrements** (p-uplets nommés) qui ont tous les **mêmes descripteurs** (les colonnes) : par exemple nom, prénom, classe, note.",
+        "Un fichier **CSV** (*comma-separated values*) est un fichier texte : **une ligne par enregistrement**, les valeurs séparées par une **virgule** (ou un point-virgule), et en général une **première ligne d'en-têtes** avec les noms des descripteurs.",
+        "En Python, le module **csv** importe une table : `csv.DictReader` donne une liste de **dictionnaires** (tableau de p-uplets nommés), `csv.reader` une liste de listes (tableau doublement indexé).",
+        "Toutes les valeurs lues sont des **chaînes** : il faut **convertir** les nombres avec `int` ou `float`.",
+        "**Rechercher** dans une table, c'est garder les lignes qui vérifient un **critère** écrit avec `and`, `or`, `not` : `[e for e in table if critère]`.",
+        "On contrôle aussi la qualité des données : **doublons** (lignes répétées) et **cohérence** (valeurs dans leur domaine, par exemple une note entre 0 et 20)."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Table", "definition": "Ensemble de données organisées en lignes et en colonnes, comme un tableau de tableur." },
+        { "term": "Enregistrement (ligne)", "definition": "Une ligne de la table : les informations sur un même objet (un élève, un film, une ville)." },
+        { "term": "Descripteur (attribut, colonne)", "definition": "Nom d'une colonne, commun à toutes les lignes : « nom », « note »…" },
+        { "term": "Domaine de valeurs", "definition": "Ensemble des valeurs permises pour un descripteur : entiers de 0 à 20 pour une note, liste des classes du lycée…" },
+        { "term": "Données ouvertes (open data)", "definition": "Données publiées librement, souvent en CSV, par des administrations ou des organismes (par exemple sur data.gouv.fr)." }
+      ] },
+      { "type": "partie", "title": "Importer une table", "subtitle": "Du fichier CSV à la liste Python" },
+      { "type": "code", "title": "Le fichier eleves.csv", "language": "csv", "code": "nom,prenom,classe,note\nMartin,Léa,1G2,15\nBernard,Tom,1G1,9\nPetit,Inès,1G2,12\nDurand,Hugo,1G1,17", "explanation": "La première ligne contient les quatre descripteurs. Chaque ligne suivante est un enregistrement : ses valeurs sont données dans le même ordre que les en-têtes. Un tableur peut ouvrir et enregistrer ce format ; en France, il utilise souvent le point-virgule comme séparateur." },
+      { "type": "code", "title": "Importer avec le module csv", "language": "python", "code": "import csv\n\ndef importer(nom_fichier):\n    \"\"\"Renvoie la table du fichier CSV sous forme de liste de dictionnaires.\"\"\"\n    with open(nom_fichier, \"r\", encoding=\"utf-8\", newline=\"\") as f:\n        lecteur = csv.DictReader(f)          # ajouter delimiter=\";\" si besoin\n        table = [dict(ligne) for ligne in lecteur]\n    return table\n\ntable = importer(\"eleves.csv\")\nprint(table[0])\n# {'nom': 'Martin', 'prenom': 'Léa', 'classe': '1G2', 'note': '15'}\n\nfor e in table:                 # conversion des notes en entiers\n    e[\"note\"] = int(e[\"note\"])\n\nprint(table[1][\"prenom\"], table[1][\"note\"])   # Tom 9", "explanation": "DictReader utilise la première ligne comme clés : chaque ligne devient un dictionnaire. On précise l'encodage du fichier et newline=\"\" (recommandé par la documentation du module csv). La note est lue comme la chaîne '15' : on la convertit une fois pour toutes après l'import. Avec csv.reader, on obtiendrait une liste de listes où lignes[2][1] vaut 'Tom' (ligne 2, colonne 1), la ligne 0 étant celle des en-têtes." },
+      { "type": "partie", "title": "Rechercher dans une table", "subtitle": "Sélection et projection" },
+      { "type": "methode", "title": "Sélectionner des lignes selon un critère", "steps": [
+        "J'écris le critère en logique : des comparaisons sur les descripteurs, reliées par and, or, not.",
+        "Je parcours la table et je garde les enregistrements qui vérifient le critère, en une compréhension : [e for e in table if critère].",
+        "Si on ne veut que certaines colonnes (projection), je ne garde que ces valeurs : [e[\"nom\"] for e in table if critère]."
+      ], "example": "Élèves de 1G2 ayant au moins 12 : [e for e in table if e[\"classe\"] == \"1G2\" and e[\"note\"] >= 12] → Léa (15) et Inès (12). Prénoms et notes des élèves de 1G1 : [(e[\"prenom\"], e[\"note\"]) for e in table if e[\"classe\"] == \"1G1\"] → [('Tom', 9), ('Hugo', 17)]." },
+      { "type": "code", "title": "Recherches courantes", "language": "python", "code": "# Combien d'élèves ont la moyenne ?\nprint(len([e for e in table if e[\"note\"] >= 10]))   # 3\n\n# Moyenne des 1G1\nnotes = [e[\"note\"] for e in table if e[\"classe\"] == \"1G1\"]\nprint(sum(notes) / len(notes))                       # 13.0\n\n# Un élève est-il dans la table ?\ndef existe(table, prenom):\n    for e in table:\n        if e[\"prenom\"] == prenom:\n            return True\n    return False\n\nprint(existe(table, \"Hugo\"), existe(table, \"Zoé\"))  # True False", "explanation": "Une compréhension avec filtre suivie de len compte les lignes qui vérifient un critère. Pour une moyenne, on extrait d'abord la colonne utile (9 et 17), puis on fait la somme divisée par l'effectif. La fonction existe parcourt la table et s'arrête dès qu'elle trouve le prénom : c'est un parcours séquentiel." },
+      { "type": "partie", "title": "Qualité des données", "subtitle": "Doublons et cohérence" },
+      { "type": "code", "title": "Doublons et valeurs incohérentes", "language": "python", "code": "def doublons(table):\n    \"\"\"Liste des lignes déjà vues plus haut dans la table.\"\"\"\n    vus = []\n    resultat = []\n    for e in table:\n        if e in vus:\n            resultat.append(e)\n        else:\n            vus.append(e)\n    return resultat\n\ndef incoherentes(table):\n    \"\"\"Lignes dont la note sort du domaine 0 à 20.\"\"\"\n    return [e for e in table if not (0 <= e[\"note\"] <= 20)]", "explanation": "Deux dictionnaires sont égaux s'ils ont les mêmes clés et les mêmes valeurs : si la ligne Martin, Léa, 1G2, 15 apparaît deux fois, doublons renvoie la seconde. incoherentes applique un test de cohérence : une note de 25 serait signalée. On peut tester de même qu'une classe fait partie d'une liste de classes connues." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Sans conversion, les notes sont des chaînes et se comparent caractère par caractère : `\"9\" > \"12\"` vaut **True**. Toujours convertir avec `int` ou `float`.",
+        "Le séparateur n'est pas toujours la virgule : un CSV « à la française » utilise souvent le point-virgule (`delimiter=\";\"`), car la virgule sert pour les décimales.",
+        "La première ligne (en-têtes) n'est pas un enregistrement : avec `csv.reader`, il faut l'écarter soi-même.",
+        "Préciser l'**encodage** du fichier (souvent UTF-8), sinon les accents peuvent être mal lus.",
+        "Dans un critère, `e[\"classe\"] == \"1G1\" or \"1G2\"` est faux : il faut répéter la comparaison (`e[\"classe\"] == \"1G1\" or e[\"classe\"] == \"1G2\"`)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Avec la table des élèves, écrire la liste des noms des élèves qui ont moins de 10 ou qui sont en 1G1.", "answer": "[e[\"nom\"] for e in table if e[\"note\"] < 10 or e[\"classe\"] == \"1G1\"] donne ['Bernard', 'Durand'] : Tom a 9 et est en 1G1, Hugo est en 1G1." },
+        { "question": "Écrire une fonction `meilleur(table)` qui renvoie le prénom de l'élève qui a la meilleure note (table non vide).", "answer": "def meilleur(table): m = table[0] ; for e in table: if e[\"note\"] > m[\"note\"]: m = e ; return m[\"prenom\"]. Sur la table, elle renvoie 'Hugo' (17)." },
+        { "question": "Pourquoi faut-il convertir les notes après l'import ? Donner un exemple d'erreur sinon.", "answer": "Le module csv renvoie des chaînes. Comparées comme des textes, \"9\" >= \"12\" vaut True car le caractère 9 vient après 1 : Tom serait compté parmi les élèves ayant au moins 12. Avec int, 9 >= 12 vaut False." },
+        { "question": "Écrire le critère qui sélectionne les élèves qui ne sont pas en 1G2 et qui ont au moins 10.", "answer": "[e for e in table if not e[\"classe\"] == \"1G2\" and e[\"note\"] >= 10]. not porte sur la comparaison qui le suit ; on peut aussi écrire e[\"classe\"] != \"1G2\". Sur la table, seul Hugo (1G1, 17) convient : Tom est en 1G1 mais a 9." },
+        { "question": "Une ligne Petit,Inès,1G2,32 apparaît dans le fichier. Comment la repérer automatiquement ?", "answer": "Par un test de cohérence sur le domaine des notes : incoherentes(table) renvoie les lignes où la condition 0 <= note <= 20 est fausse, donc celle avec 32." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans un fichier CSV, que contient en général la première ligne ?", "choix": ["Le premier enregistrement", "Les noms des descripteurs", "Le nombre de lignes", "L'encodage"], "reponse": 1, "explication": "C'est la ligne d'en-têtes : nom, prenom, classe, note…" },
+    { "question": "Que donne `csv.DictReader` pour chaque ligne ?", "choix": ["Un dictionnaire", "Un entier", "Un tuple de flottants", "Une seule chaîne"], "reponse": 0, "explication": "Les clés sont les en-têtes, les valeurs sont des chaînes." },
+    { "question": "Les valeurs lues dans un CSV sont :", "choix": ["des entiers", "des booléens", "des chaînes de caractères", "des flottants"], "reponse": 2, "explication": "Il faut les convertir avec int ou float." },
+    { "question": "Que vaut `\"9\" > \"12\"` en Python ?", "choix": ["False", "Une erreur", "None", "True"], "reponse": 3, "explication": "Les chaînes se comparent caractère par caractère : 9 vient après 1." },
+    { "question": "Quelle expression sélectionne les élèves de 1G1 qui ont au moins 10 ?", "choix": ["[e for e in table if e[\"classe\"] == \"1G1\" or e[\"note\"] >= 10]", "[e for e in table if e[\"classe\"] == \"1G1\" and e[\"note\"] >= 10]", "[e[\"note\"] >= 10 for e in table]", "table[\"1G1\"]"], "reponse": 1, "explication": "Les deux conditions doivent être vraies : and." },
+    { "question": "Une note de 25 sur 20 dans une table révèle un problème de :", "choix": ["cohérence", "doublon", "tri", "fusion"], "reponse": 0, "explication": "La valeur sort du domaine de valeurs du descripteur." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Module csv : lecture et écriture de fichiers CSV (documentation Python)", "url": "https://docs.python.org/fr/3/library/csv.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

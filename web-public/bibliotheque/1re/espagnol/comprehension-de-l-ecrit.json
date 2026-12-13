@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "espagnol/comprehension-de-l-ecrit",
+  "titre": "Réussir la compréhension de l'écrit (CE)",
+  "theme": "Méthode",
+  "resume": "La méthode pour comprendre un texte en espagnol et en rendre compte : paratexte, hypothèses, repérages, mots inconnus, point de vue de l'auteur, compte rendu organisé. Avec un texte d'entraînement corrigé, les faux amis et un quiz.",
+  "dureeMin": 35,
+  "motsCles": ["compréhension de l'écrit", "CE", "compte rendu", "méthode", "paratexte", "faux amis", "point de vue", "inférer", "texte"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le but n'est pas de **traduire** le texte, mais d'en **comprendre le sens** : de quoi il parle, ce qui se passe, ce que pense l'auteur et pourquoi.",
+        "On progresse **du général au détail** : paratexte → idée générale → informations précises → implicite et point de vue.",
+        "Un mot inconnu se devine souvent grâce au **contexte**, à sa **famille** (bienestar = bien + estar) ou à sa ressemblance avec le français (attention aux **faux amis**).",
+        "Le **compte rendu** (en français ou en espagnol selon la consigne) est **organisé** et **précis** : il reformule, il ne recopie pas des phrases entières.",
+        "Pour viser B1+ ou B2, il faut montrer qu'on a compris les **détails** et la **portée** du texte (intention, ironie, opinion de l'auteur)."
+      ] },
+      { "type": "methode", "title": "Les étapes face à un texte", "steps": [
+        "J'observe le **paratexte** : titre, sous-titre, source, date, auteur, image. J'en déduis le thème et l'axe probable.",
+        "Je formule une **hypothèse** sur le contenu (de qui, de quoi va-t-on parler ?).",
+        "Première lecture **globale**, sans m'arrêter sur les mots inconnus : qui ? où ? quand ? quoi ? pourquoi ?",
+        "Deuxième lecture **détaillée** : je souligne les mots-clés, les chiffres, les noms propres, les connecteurs (sin embargo, por eso…).",
+        "Je repère les **champs lexicaux** et les **temps** (passé simple = événement, imparfait = description, futur = projet).",
+        "Je distingue les **faits** et les **opinions** (creo que, me parece, desgraciadamente, ironie, guillemets).",
+        "Je rédige mon compte rendu : présentation du document, idée générale, idées principales dans l'ordre logique, détails importants, intention ou point de vue."
+      ], "example": "Titre : « El teleférico que cambió la vida de El Alto ». Hypothèse : un article sur un moyen de transport en Bolivie (axe 6, défis actuels des pays andins) qui a transformé le quotidien des habitants." },
+      { "type": "extrait", "title": "Texte d'entraînement (rédigé pour cette fiche)", "author": "Texte de la fiche Sacado", "lines": [
+        "Cada mañana, a las cinco, Rosa sube al teleférico en El Alto. Abajo, La Paz todavía duerme bajo una manta de nubes.",
+        "«Antes tardaba dos horas en autobús para llegar al centro; ahora, veinte minutos», cuenta esta vendedora de tejidos de cuarenta años.",
+        "Para muchos vecinos, el teleférico ha cambiado la vida: más tiempo con la familia, menos tráfico y menos contaminación.",
+        "Sin embargo, no todos están contentos. Algunos comerciantes de la parte alta se quejan: según ellos, los turistas ya no se paran en sus calles. Suben, hacen fotos desde las cabinas y vuelven a bajar."
+      ] },
+      { "type": "exemple", "title": "Compte rendu corrigé (en français)", "statement": "Rendez compte du texte en français : présentez-le, puis expliquez les changements apportés par le téléphérique et les critiques.", "solution": "Ce texte présente le **téléphérique** qui relie **El Alto à La Paz**, en Bolivie, à travers le témoignage de **Rosa**, une vendeuse de tissus de quarante ans. Chaque jour, elle le prend à cinq heures du matin. Grâce à lui, elle met **vingt minutes** au lieu de **deux heures en bus** pour aller au centre. Pour beaucoup d'habitants, c'est un **progrès** : plus de temps en famille, moins d'embouteillages et de pollution. **Cependant**, certains commerçants des quartiers hauts se plaignent : les touristes ne s'arrêtent plus chez eux, ils se contentent de **photographier la ville depuis les cabines**. Le texte montre donc qu'une innovation peut améliorer la vie quotidienne tout en créant de nouveaux déséquilibres." },
+      { "type": "tableau", "title": "Deviner le sens d'un mot inconnu", "columns": ["Stratégie", "Exemple", "Sens trouvé"], "rows": [
+        ["la famille du mot", "**soleado** (sol), **cancionero** (canción)", "ensoleillé, recueil de chansons"],
+        ["les mots composés", "**bienestar** (bien + estar), **librepensador**", "bien-être, libre penseur"],
+        ["les préfixes et suffixes", "**des**conocido, **in**útil, casita (**-ita**)", "inconnu, inutile, petite maison"],
+        ["le contexte", "Rosa **tardaba** dos horas en llegar", "mettait (du temps)"],
+        ["la ressemblance avec le français ou l'anglais", "la **contaminación**, el **tráfico**", "la pollution, la circulation"]
+      ] },
+      { "type": "tableau", "title": "Les faux amis à connaître", "columns": ["Espagnol", "Sens réel", "À ne pas confondre avec"], "rows": [
+        ["embarazada", "enceinte", "embarrassée (= avergonzada)"],
+        ["constipado", "enrhumé", "constipé"],
+        ["el éxito", "le succès", "la sortie (= la salida)"],
+        ["largo", "long", "large (= ancho)"],
+        ["la carta", "la lettre (ou la carte du restaurant)", "la carte (= el mapa, la tarjeta)"],
+        ["contestar", "répondre", "contester (= protestar, impugnar)"],
+        ["el suceso", "l'événement, le fait divers", "le succès (= el éxito)"],
+        ["quitar", "enlever", "quitter (= dejar, irse de)"],
+        ["la firma", "la signature", "la firme (= la empresa)"],
+        ["el vaso", "le verre (à boire)", "le vase (= el jarrón, el florero)"],
+        ["discutir", "se disputer, débattre", "discuter tranquillement (= charlar, conversar)"]
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "Ne traduisez pas mot à mot : **reformulez** avec vos propres mots.",
+        "Ne racontez pas ce que vous **imaginez** : chaque information du compte rendu doit être dans le texte.",
+        "Ne confondez pas la **voix du narrateur** et celle des **personnages** cités (guillemets, verbes comme cuenta, afirma, se quejan).",
+        "Attention aux **négations** et aux connecteurs d'opposition : un **sin embargo** change souvent le sens du paragraphe."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Écrivez dans la marge un **mot-clé par paragraphe** : vous aurez le plan de votre compte rendu.",
+        "Les **chiffres** et les **noms propres** sont des points d'appui faciles : relevez-les tous.",
+        "Pour le point de vue de l'auteur, cherchez les **adjectifs**, les **adverbes** (desgraciadamente, por suerte) et le **titre**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Dans le texte d'entraînement, relevez deux expressions qui montrent un changement entre avant et maintenant.", "answer": "**Antes tardaba dos horas… ahora, veinte minutos** ; **el teleférico ha cambiado la vida**." },
+        { "question": "Quel connecteur annonce la critique ? Que signifie-t-il ?", "answer": "**Sin embargo** : cependant, pourtant. Il introduit l'opposition entre les habitants satisfaits et les commerçants mécontents." },
+        { "question": "Trouvez le sens de « se quejan » grâce au contexte.", "answer": "**Ils se plaignent** : les commerçants « ne sont pas contents » (no todos están contentos), puis ils expliquent ce qui ne va pas." },
+        { "question": "Rédigez en espagnol une phrase qui résume l'idée générale du texte.", "answer": "Exemple : **El texto muestra que el teleférico de La Paz ha mejorado la vida de muchos habitantes de El Alto, aunque algunos comerciantes lo critican.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Par quoi commence-t-on face à un texte ?", "choix": ["La traduction de la première phrase", "L'observation du paratexte (titre, source, date, image)", "La recherche de tous les mots inconnus", "La rédaction de la conclusion"], "reponse": 1, "explication": "Le paratexte permet de formuler des hypothèses avant même de lire." },
+    { "question": "Que signifie « embarazada » ?", "choix": ["Embarrassée", "Embrassée", "Enceinte", "Embarquée"], "reponse": 2, "explication": "C'est un faux ami : embarrassée se dit avergonzada." },
+    { "question": "Que signifie « bienestar » ?", "choix": ["Le bien-être", "La bienvenue", "La bienveillance", "Le bien commun"], "reponse": 0, "explication": "Bien + estar = le bien-être." },
+    { "question": "Qu'est-ce qu'un bon compte rendu ?", "choix": ["Une traduction complète du texte", "Une liste de citations recopiées", "Un commentaire de mon avis personnel uniquement", "Une reformulation organisée des informations et du point de vue du texte"], "reponse": 3, "explication": "Il reformule, organise et va du général au détail, sans inventer." },
+    { "question": "Quel élément aide le plus à repérer l'opinion de l'auteur ?", "choix": ["Les chiffres", "Les adjectifs, adverbes et connecteurs (desgraciadamente, sin embargo…)", "Les noms propres", "Le nombre de paragraphes"], "reponse": 1, "explication": "Les mots qui jugent ou nuancent révèlent le point de vue." },
+    { "question": "Que signifie « el éxito » ?", "choix": ["La sortie", "L'examen", "Le succès", "L'exil"], "reponse": 2, "explication": "Faux ami : la sortie se dit la salida." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Guide de l'évaluation des apprentissages au lycée général et technologique (Eduscol, novembre 2023)", "url": "https://eduscol.education.fr/document/5470/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

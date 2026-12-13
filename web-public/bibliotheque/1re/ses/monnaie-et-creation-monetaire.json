@@ -1,0 +1,250 @@
+{
+  "format": 1,
+  "id": "ses/monnaie-et-creation-monetaire",
+  "titre": "Qu'est-ce que la monnaie et comment est-elle créée ?",
+  "theme": "Science économique",
+  "resume": "Fonctions et formes de la monnaie, agrégats monétaires de la zone euro (BCE, 2025), création monétaire par le crédit à partir des bilans d'une banque et d'une entreprise, rôle de la banque centrale et des taux directeurs (2026).",
+  "dureeMin": 50,
+  "motsCles": ["monnaie", "fonctions de la monnaie", "monnaie fiduciaire", "monnaie scripturale", "masse monétaire", "M3", "création monétaire", "crédit bancaire", "banque centrale", "BCE", "taux directeurs", "marché monétaire", "inflation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "La monnaie a trois **fonctions** : **unité de compte** (elle mesure la valeur), **intermédiaire des échanges** (elle permet de payer) et **réserve de valeur** (elle permet d'épargner).",
+          "Elle existe sous deux **formes** principales : la **monnaie fiduciaire** (billets et pièces) et la **monnaie scripturale** (dépôts à vue sur les comptes bancaires), de loin la plus importante : fin 2025, les billets et pièces ne représentent que **9,2 % de M3** dans la zone euro.",
+          "Les **banques commerciales créent de la monnaie** en accordant des **crédits** : « **les crédits font les dépôts** ». Le remboursement d'un crédit détruit de la monnaie.",
+          "La **banque centrale** (la BCE pour la zone euro) est la « banque des banques » : elle fournit la **monnaie centrale** dont les banques ont besoin et **pilote les taux d'intérêt à court terme** du **marché monétaire** grâce à ses **taux directeurs**.",
+          "En relevant ses taux, elle rend le crédit plus cher, ce qui freine la création monétaire, la demande et donc l'**inflation**, mais peut aussi **ralentir l'activité**. Pour faire face au choc énergétique, la BCE a relevé ses taux en **juin** puis en **septembre 2026** : depuis le 16 septembre 2026, le taux de la facilité de dépôt est de **2,50 %**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "À quoi sert la monnaie, qui la crée et comment la banque centrale peut-elle agir sur sa création pour préserver la stabilité des prix ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Monnaie", "definition": "Actif accepté par tous en paiement des biens, des services et des dettes." },
+          { "term": "Liquidité", "definition": "Capacité d'un actif à être transformé rapidement en moyen de paiement, sans perte de valeur. La monnaie est l'actif le plus liquide." },
+          { "term": "Monnaie fiduciaire", "definition": "Billets et pièces. Elle repose sur la confiance (fiducia en latin)." },
+          { "term": "Monnaie scripturale", "definition": "Monnaie inscrite sur les comptes bancaires (dépôts à vue), utilisable par carte, virement, prélèvement ou chèque." },
+          { "term": "Moyen de paiement", "definition": "Instrument qui permet de faire circuler la monnaie scripturale (carte bancaire, virement, chèque). Ce n'est pas de la monnaie en soi." },
+          { "term": "Masse monétaire", "definition": "Quantité de monnaie en circulation dans une économie, mesurée par des agrégats (M1, M2, M3) classés par liquidité décroissante." },
+          { "term": "Création monétaire", "definition": "Augmentation de la masse monétaire, principalement lorsque les banques accordent des crédits." },
+          { "term": "Monnaie centrale", "definition": "Monnaie émise par la banque centrale : billets et réserves des banques sur leur compte à la banque centrale." },
+          { "term": "Marché monétaire", "definition": "Marché où les banques se prêtent entre elles de la monnaie centrale à court terme (marché interbancaire), sous le contrôle de la banque centrale." },
+          { "term": "Taux directeurs", "definition": "Taux d'intérêt fixés par la banque centrale pour ses opérations avec les banques. Ils orientent les taux du marché monétaire puis ceux des crédits." },
+          { "term": "Inflation", "definition": "Hausse générale et durable du niveau des prix, qui réduit le pouvoir d'achat de la monnaie." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les fonctions et les formes de la monnaie",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "tableau",
+        "title": "Les trois fonctions de la monnaie",
+        "columns": ["Fonction", "Ce qu'elle permet", "Exemple"],
+        "rows": [
+          ["Unité de compte", "Exprimer la valeur de tous les biens dans une même unité et les comparer", "Un vélo à 300 €, un livre à 20 € : le vélo vaut 15 livres"],
+          ["Intermédiaire des échanges", "Payer sans troc : plus besoin de trouver quelqu'un qui veut exactement ce que l'on offre", "Le salaire versé en euros permet d'acheter n'importe quel bien"],
+          ["Réserve de valeur", "Conserver du pouvoir d'achat pour plus tard", "Épargner une partie de son argent de poche ; mais l'inflation réduit cette fonction"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des formes qui se dématérialisent",
+        "text": "Historiquement, la monnaie a pris la forme d'objets ayant une valeur propre (coquillages, métaux précieux) : c'est la **monnaie marchandise**. Puis sont apparus les **billets**, d'abord convertibles en métal précieux (or, argent), et aujourd'hui sans valeur propre : leur valeur repose sur la **confiance** dans la banque centrale qui les émet (monnaie fiduciaire).\n\nAujourd'hui, l'essentiel de la monnaie est **scriptural** : ce sont des **dépôts à vue** sur des comptes bancaires. La carte bancaire, le virement ou le chèque ne sont pas de la monnaie, mais des **moyens de paiement** qui font passer la monnaie scripturale d'un compte à un autre.\n\nAttention : les **crypto-actifs** (bitcoin…) ne sont pas de la monnaie au sens de la Banque de France. Leur valeur varie fortement et ils sont peu acceptés en paiement : ils remplissent mal les trois fonctions."
+      },
+      {
+        "type": "tableau",
+        "title": "Les agrégats monétaires de la zone euro, décembre 2025 (en milliards d'euros, source : BCE, Banque de France)",
+        "columns": ["Agrégat", "Contenu", "Montant"],
+        "rows": [
+          ["M1", "Billets et pièces en circulation (1 588) + dépôts à vue (9 500)", "11 088"],
+          ["M2", "M1 + dépôts à terme jusqu'à 2 ans et dépôts remboursables avec préavis jusqu'à 3 mois (livret A, LDDS…)", "16 074"],
+          ["M3", "M2 + instruments négociables à court terme (titres d'OPC monétaires, pensions, titres de créance jusqu'à 2 ans)", "17 231"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer la part de la monnaie fiduciaire dans la masse monétaire",
+        "steps": [
+          "Je repère la partie (billets et pièces) et le tout (M3 ou M1).",
+          "Je calcule partie / tout × 100.",
+          "Je rédige une phrase avec la date, le lieu et la source."
+        ],
+        "example": "Fin 2025, dans la zone euro : billets et pièces = 1 588 milliards d'euros, M3 = 17 231 milliards.\n1 588 / 17 231 × 100 ≈ 9,2 %.\nPhrase : « En décembre 2025, dans la zone euro, les billets et pièces représentent environ 9,2 % de la masse monétaire M3 (BCE). »\nDe même, les dépôts à vue représentent 9 500 / 11 088 × 100 ≈ 85,7 % de M1 : la monnaie est surtout scripturale."
+      },
+      {
+        "type": "partie",
+        "title": "La création monétaire par le crédit bancaire",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "« Les crédits font les dépôts »",
+        "text": "Quand une banque accorde un crédit, elle ne prête pas l'argent de ses autres clients : elle **inscrit simplement la somme sur le compte** de l'emprunteur. Ce nouveau dépôt à vue est de la monnaie qui n'existait pas avant : la banque a **créé de la monnaie** « d'un jeu d'écriture ».\n\nQuand l'emprunteur **rembourse**, la monnaie est **détruite**. La masse monétaire augmente donc quand les nouveaux crédits dépassent les remboursements.\n\nLes crédits sont le principal moteur de la masse monétaire : en octobre 2026, la croissance annuelle de M3 dans la zone euro est de **3,6 %**, dont **3,4 points** sont dus aux créances (crédits et titres) sur le secteur privé (BCE)."
+      },
+      {
+        "type": "exemple",
+        "title": "Bilans simplifiés : une banque accorde un crédit de 10 000 € à une entreprise",
+        "statement": "La banque B accorde un crédit de 10 000 € à l'entreprise E, qui veut acheter une machine. Présenter les bilans simplifiés de la banque et de l'entreprise juste après l'octroi du crédit, et expliquer pourquoi il y a création monétaire.",
+        "solution": "**Bilan de la banque B** :\nà l'actif (ce qu'elle possède), une **créance sur E** : + 10 000 € (E lui doit cette somme) ;\nau passif (ce qu'elle doit), un **dépôt à vue de E** : + 10 000 € (la banque doit cette somme à E, qui peut la dépenser).\n\n**Bilan de l'entreprise E** :\nà l'actif, des **disponibilités** (son dépôt à la banque) : + 10 000 € ;\nau passif, une **dette bancaire** : + 10 000 €.\n\n**Pourquoi c'est une création monétaire** : le dépôt à vue de 10 000 € est de la monnaie scripturale que E peut utiliser immédiatement pour payer la machine. Ce dépôt n'existait pas avant le crédit : la masse monétaire a augmenté de 10 000 €. Quand E remboursera son crédit, la créance et le dépôt disparaîtront : la monnaie sera détruite."
+      },
+      {
+        "type": "liste",
+        "title": "Ce qui limite la création monétaire des banques",
+        "items": [
+          "**La demande de crédit** : une banque ne peut prêter que si des ménages ou des entreprises veulent emprunter.",
+          "**Le risque** : la banque doit être remboursée ; elle sélectionne les emprunteurs solvables.",
+          "**Les règles prudentielles** : les banques doivent détenir assez de fonds propres par rapport aux risques qu'elles prennent.",
+          "**Le besoin de monnaie centrale** : quand les clients retirent des billets ou paient des clients d'autres banques, la banque doit disposer de monnaie centrale ; elle doit aussi déposer des **réserves obligatoires** (1 % de certains dépôts dans la zone euro) à la banque centrale.",
+          "**Le coût de la monnaie centrale**, fixé par la banque centrale grâce à ses taux directeurs."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le rôle de la banque centrale",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "La banque des banques",
+        "text": "Les banques ont toutes un compte à la **banque centrale**. C'est là qu'elles se procurent les **billets** demandés par leurs clients et qu'elles règlent leurs paiements entre elles. Une banque qui manque de monnaie centrale peut l'emprunter à d'autres banques sur le **marché monétaire**, ou à la banque centrale elle-même.\n\nDans la zone euro, la **Banque centrale européenne** (BCE) et les banques centrales nationales (dont la Banque de France) forment l'**Eurosystème**. Son objectif principal est la **stabilité des prix** : une inflation de **2 % à moyen terme**.\n\nLa BCE fixe trois **taux directeurs** : le taux de la **facilité de dépôt** (ce qu'elle verse aux banques sur leurs dépôts), le taux des **opérations principales de refinancement** (ce qu'elle facture pour ses prêts habituels) et le taux de la **facilité de prêt marginal** (prêts d'urgence au jour le jour). En faisant varier ces taux, elle **pilote le taux d'intérêt à court terme sur le marché monétaire**, auquel les banques se prêtent entre elles."
+      },
+      {
+        "type": "etapes",
+        "title": "Mécanisme : les effets d'une hausse des taux directeurs",
+        "steps": [
+          "La banque centrale relève ses taux directeurs : la monnaie centrale coûte plus cher aux banques.",
+          "Les taux d'intérêt du marché monétaire montent, puis les banques augmentent les taux des crédits qu'elles accordent.",
+          "Ménages et entreprises empruntent moins (achats immobiliers, investissements reportés) : la création monétaire ralentit.",
+          "La demande de biens et services ralentit : les entreprises augmentent moins leurs prix, l'inflation recule.",
+          "Mais la production et l'emploi peuvent aussi ralentir : la banque centrale doit arbitrer entre stabilité des prix et soutien à l'activité. Une baisse des taux a les effets inverses."
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Les taux de la facilité de dépôt de la BCE : quelques repères",
+        "items": [
+          { "date": "2022-2023", "event": "Face à la forte inflation, la BCE relève ses taux à un rythme rapide ; le taux de la facilité de dépôt atteint 4 % en septembre 2023." },
+          { "date": "2024-2025", "event": "L'inflation ayant reculé, la BCE baisse ses taux ; le taux de la facilité de dépôt revient à 2 % en juin 2025." },
+          { "date": "Juin 2026", "event": "Hausse de 0,25 point (prise d'effet le 17 juin) : facilité de dépôt à 2,25 %, en réaction au choc énergétique lié au conflit au Moyen-Orient." },
+          { "date": "Septembre 2026", "event": "Nouvelle hausse de 0,25 point (prise d'effet le 16 septembre) : facilité de dépôt 2,50 %, opérations principales de refinancement 2,65 %, facilité de prêt marginal 2,90 %." },
+          { "date": "29 octobre 2026", "event": "La BCE laisse ses trois taux inchangés." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Croire que la banque prête l'argent déposé par d'autres clients : en accordant un crédit, elle **crée** un nouveau dépôt.",
+          "Confondre **monnaie** et **moyen de paiement** : la carte bancaire n'est pas de la monnaie, c'est le dépôt à vue qui l'est.",
+          "Croire que c'est surtout l'impression de billets qui crée la monnaie : les billets ne sont qu'environ 9 % de M3 dans la zone euro.",
+          "Oublier la **destruction monétaire** lors du remboursement des crédits.",
+          "Dire que la banque centrale fixe directement les taux des crédits immobiliers : elle agit sur les taux à court terme, qui se transmettent ensuite aux autres taux."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Les trois fonctions : **U-I-R** (Unité de compte, Intermédiaire des échanges, Réserve de valeur).",
+          "Dans un bilan, chaque opération s'écrit **deux fois** : une ligne à l'actif, une ligne au passif, du même montant.",
+          "Retiens la chaîne : taux directeurs → taux du marché monétaire → taux des crédits → crédits et création monétaire → demande → prix et activité."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "La monnaie",
+        "branches": [
+          { "title": "Fonctions", "items": ["Unité de compte", "Intermédiaire des échanges", "Réserve de valeur"] },
+          { "title": "Formes", "items": ["Fiduciaire : billets, pièces", "Scripturale : dépôts à vue", "M1, M2, M3"] },
+          { "title": "Création", "items": ["Les crédits font les dépôts", "Remboursement = destruction", "Limites : risque, règles, monnaie centrale"] },
+          { "title": "Banque centrale", "items": ["Banque des banques", "Taux directeurs, marché monétaire", "Objectif : 2 % d'inflation"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Illustrez chacune des trois fonctions de la monnaie par un exemple.",
+            "answer": "Unité de compte : les prix affichés en euros permettent de comparer une baguette à 1,20 € et un repas à 12 € (le repas vaut 10 baguettes). Intermédiaire des échanges : un salarié reçoit son salaire en euros et peut l'utiliser pour acheter ce qu'il veut, sans troc. Réserve de valeur : un lycéen met de côté une partie de son argent pour acheter un téléphone dans six mois."
+          },
+          {
+            "question": "Une banque accorde un prêt de 15 000 € à un ménage pour acheter une voiture. Présentez les bilans simplifiés de la banque et du ménage et expliquez l'effet sur la masse monétaire.",
+            "answer": "Bilan de la banque : à l'actif, une créance sur le ménage de 15 000 € ; au passif, un dépôt à vue du ménage de 15 000 €. Bilan du ménage : à l'actif, un dépôt (disponibilités) de 15 000 € ; au passif, une dette envers la banque de 15 000 €. Le dépôt à vue est une monnaie nouvelle que le ménage peut dépenser : la masse monétaire augmente de 15 000 €. Elle diminuera au fur et à mesure des remboursements."
+          },
+          {
+            "question": "Fin 2025, dans la zone euro, M1 = 11 088 milliards d'euros, dont 1 588 milliards de billets et pièces. Calculez la part des dépôts à vue dans M1.",
+            "answer": "Dépôts à vue = 11 088 − 1 588 = 9 500 milliards d'euros. Part = 9 500 / 11 088 × 100 ≈ 85,7 %. En décembre 2025, dans la zone euro, environ 86 % de M1 est constitué de monnaie scripturale (dépôts à vue)."
+          },
+          {
+            "question": "Expliquez comment une hausse des taux directeurs de la BCE peut faire reculer l'inflation, et quel en est le risque.",
+            "answer": "La hausse des taux directeurs rend la monnaie centrale plus chère pour les banques, qui augmentent à leur tour les taux de leurs crédits. Ménages et entreprises empruntent moins : la création monétaire et la demande de biens et services ralentissent, ce qui freine la hausse des prix. Le risque est de ralentir aussi la production et l'emploi : la politique monétaire doit trouver un équilibre entre stabilité des prix et activité. C'est ce dilemme que la BCE affronte en 2026, quand elle relève ses taux face à un choc énergétique qui pèse aussi sur la croissance."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle fonction de la monnaie permet de comparer la valeur d'un vélo et d'un livre ?",
+      "choix": ["Réserve de valeur", "Intermédiaire des échanges", "Unité de compte", "Création monétaire"],
+      "reponse": 2,
+      "explication": "La monnaie sert d'unité commune pour exprimer et comparer les prix."
+    },
+    {
+      "question": "Fin 2025, quelle part de la masse monétaire M3 de la zone euro les billets et pièces représentent-ils ?",
+      "choix": ["Environ 9 %", "Environ 50 %", "Environ 75 %", "Environ 100 %"],
+      "reponse": 0,
+      "explication": "1 588 / 17 231 × 100 ≈ 9,2 % : l'essentiel de la monnaie est scriptural."
+    },
+    {
+      "question": "Lorsqu'une banque accorde un crédit :",
+      "choix": ["elle prête l'argent de ses autres clients", "elle crée de la monnaie en inscrivant un dépôt sur le compte de l'emprunteur", "elle imprime des billets", "la masse monétaire diminue"],
+      "reponse": 1,
+      "explication": "« Les crédits font les dépôts » : le dépôt créé est une monnaie nouvelle."
+    },
+    {
+      "question": "Le remboursement d'un crédit bancaire :",
+      "choix": ["crée de la monnaie", "n'a aucun effet sur la masse monétaire", "augmente les réserves obligatoires", "détruit de la monnaie"],
+      "reponse": 3,
+      "explication": "La créance et le dépôt correspondant disparaissent."
+    },
+    {
+      "question": "La carte bancaire est :",
+      "choix": ["de la monnaie fiduciaire", "de la monnaie scripturale", "un moyen de paiement", "un agrégat monétaire"],
+      "reponse": 2,
+      "explication": "Elle fait circuler la monnaie scripturale, mais n'est pas de la monnaie elle-même."
+    },
+    {
+      "question": "Quel est le taux de la facilité de dépôt de la BCE fixé à partir du 16 septembre 2026 ?",
+      "choix": ["0 %", "2,00 %", "4,00 %", "2,50 %"],
+      "reponse": 3,
+      "explication": "Après deux hausses de 0,25 point (juin et septembre 2026), il est de 2,50 % ; la BCE l'a laissé inchangé le 29 octobre 2026."
+    },
+    {
+      "question": "Une hausse des taux directeurs a pour effet attendu :",
+      "choix": ["de ralentir le crédit et l'inflation", "d'accélérer la création monétaire", "de faire baisser les taux des crédits", "d'augmenter la quantité de billets"],
+      "reponse": 0,
+      "explication": "Le crédit plus cher freine la demande et donc la hausse des prix."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Banque de France, L'éco en bref : Masse monétaire, agrégats et base monétaire (août 2026)", "url": "https://www.banque-france.fr/system/files/2026-08/Eco-en-bref_Masse_monetaire.pdf" },
+    { "titre": "BCE, communiqué du 29 octobre 2026 : décisions de politique monétaire (traduction Banque de France)", "url": "https://www.banque-france.fr/system/files/2026-10/Decisions_de_politique_monetaire_29-10.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

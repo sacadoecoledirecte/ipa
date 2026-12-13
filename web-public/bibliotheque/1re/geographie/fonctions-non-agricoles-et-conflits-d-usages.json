@@ -1,0 +1,235 @@
+{
+  "format": 1,
+  "id": "geographie/fonctions-non-agricoles-et-conflits-d-usages",
+  "titre": "Affirmation des fonctions non agricoles et conflits d'usages",
+  "theme": "Thème 3 : Les espaces ruraux : multifonctionnalité ou fragmentation ?",
+  "resume": "Les espaces ruraux deviennent multifonctionnels (habiter, se divertir, produire de l'énergie, protéger la nature), ce qui crée des conflits d'usages. Études de cas : la Toscane et les espaces ruraux canadiens ; méthode pour analyser un conflit.",
+  "dureeMin": 45,
+  "motsCles": ["multifonctionnalité", "conflits d'usages", "fonction résidentielle", "tourisme rural", "fonction environnementale", "néo-ruraux", "Toscane", "Canada", "aménités", "espaces ruraux"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Les espaces ruraux ne servent plus seulement à produire de la nourriture : ils deviennent **multifonctionnels**. S'ajoutent les fonctions **résidentielle**, **touristique et récréative**, **industrielle et énergétique** et **environnementale**.",
+          "Cette multifonctionnalité **diversifie** les campagnes (nouveaux habitants, nouveaux emplois) mais les **fragilise** aussi (hausse des prix du foncier, pression sur l'eau et les paysages).",
+          "Elle s'affirme de manière **inégale** dans le monde : forte autour des métropoles et dans les régions touristiques, faible dans les campagnes pauvres et isolées.",
+          "Quand plusieurs usages se disputent un même espace ou une même ressource, il y a **conflit d'usages** : agriculteurs, habitants, touristes, industriels, associations et pouvoirs publics s'opposent.",
+          "Les conflits les plus fréquents portent sur le **foncier** (terres agricoles contre urbanisation ou grands projets), l'**eau**, les **paysages** et l'**environnement**.",
+          "Cette évolution pose la question de la **dépendance des espaces ruraux aux espaces urbains** : beaucoup de nouvelles fonctions sont portées par des citadins."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'affirmation de nouvelles fonctions transforme-t-elle les espaces ruraux, et pourquoi provoque-t-elle des conflits entre leurs usagers ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Multifonctionnalité", "definition": "Coexistence sur un même territoire de plusieurs fonctions et usages (produire, habiter, se divertir, protéger la nature), par opposition à un espace dépendant d'une seule activité." },
+          { "term": "Fonction résidentielle", "definition": "Usage d'un espace pour y habiter : résidences principales de périurbains, de retraités, de néo-ruraux, et résidences secondaires." },
+          { "term": "Fonction environnementale", "definition": "Rôle des espaces ruraux dans la protection de la nature et des ressources : biodiversité, eau, stockage du carbone, paysages. Elle s'appuie sur des espaces protégés (parcs naturels)." },
+          { "term": "Aménités", "definition": "Qualités d'un lieu qui le rendent agréable à vivre ou à visiter : calme, paysages, climat, patrimoine." },
+          { "term": "Néo-ruraux", "definition": "Personnes venues des villes qui s'installent à la campagne pour y vivre et parfois y travailler." },
+          { "term": "Conflit d'usages", "definition": "Opposition entre des acteurs qui veulent utiliser un même espace ou une même ressource (terre, eau, paysage) de façons différentes." },
+          { "term": "Syndrome NIMBY", "definition": "De l'anglais « Not In My BackYard » (pas dans mon jardin) : refus d'un équipement jugé utile en général, mais pas près de chez soi (éoliennes, usine, décharge)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'affirmation des fonctions non agricoles",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "liste",
+        "title": "Les nouvelles fonctions des espaces ruraux",
+        "items": [
+          "**Fonction résidentielle** : avec l'automobile et la **périurbanisation**, des actifs qui travaillent en ville s'installent à la campagne ; des retraités et des néo-ruraux recherchent le calme et des logements moins chers ; le télétravail renforce ce mouvement dans certains espaces bien reliés.",
+          "**Fonction touristique et récréative** : résidences secondaires, gîtes, agritourisme (hébergement à la ferme), randonnée, sports de nature, tourisme gastronomique et viticole.",
+          "**Fonction industrielle** : usines agroalimentaires, scieries, mais aussi entreprises installées dans les campagnes pour la place et le coût du terrain.",
+          "**Fonction énergétique et extractive** : éoliennes, parcs solaires, méthanisation, barrages, mines et carrières, forages pétroliers.",
+          "**Fonction environnementale** : parcs nationaux et régionaux, réserves, forêts protégées, captages d'eau potable, zones humides.",
+          "**L'agriculture elle-même se diversifie** : vente directe, produits de qualité, transformation à la ferme, production d'énergie."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Diversifier et fragiliser à la fois",
+        "text": "Ces nouvelles fonctions **diversifient** les espaces ruraux : elles apportent des habitants, des revenus, des services et parfois rajeunissent la population.\n\nMais elles les **fragilisent** aussi : hausse du prix des terres et des maisons qui gêne les agriculteurs et les jeunes, artificialisation des sols, pression sur l'eau, saturation touristique en été et villages vides en hiver, dépendance à l'égard des citadins et des décisions prises en ville.\n\nLa multifonctionnalité s'affirme **de manière inégale** : elle est forte dans les campagnes proches des métropoles et dans les régions aux paysages réputés ; elle est faible dans les espaces ruraux pauvres, enclavés ou en déprise, où l'agriculture vivrière domine encore ou bien où la population diminue."
+      },
+      {
+        "type": "partie",
+        "title": "Des conflits d'usages plus nombreux",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Les principaux types de conflits d'usages",
+        "columns": ["Enjeu", "Qui s'oppose ?", "Exemple"],
+        "rows": [
+          ["Le foncier", "Agriculteurs et associations contre aménageurs et collectivités", "Le projet d'aéroport de Notre-Dame-des-Landes, près de Nantes, abandonné par l'État en 2018 après des années d'opposition."],
+          ["L'eau", "Agriculteurs irrigants contre associations environnementales et autres usagers", "Les réserves d'eau agricoles (« méga-bassines ») de Sainte-Soline, dans les Deux-Sèvres, contestées par de grandes manifestations en 2022 et 2023."],
+          ["Les paysages et l'énergie", "Développeurs d'éoliennes, habitants, défenseurs du patrimoine", "Oppositions locales à des parcs éoliens, souvent au nom du paysage."],
+          ["La cohabitation quotidienne", "Agriculteurs et nouveaux habitants", "Plaintes contre les bruits, les odeurs ou les traitements agricoles près des maisons."],
+          ["Les ressources et les terres des peuples autochtones", "Entreprises, États et communautés autochtones", "Au Canada, opposition de chefs héréditaires wet'suwet'en au gazoduc Coastal GasLink, avec des blocages en 2020."]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des conflits révélateurs",
+        "text": "Les conflits d'usages montrent que l'espace rural est devenu un espace **convoité** et **partagé**. Ils opposent souvent des acteurs locaux (agriculteurs, habitants, élus) à des acteurs extérieurs (entreprises, État, citadins), mais aussi des habitants entre eux.\n\nÀ l'échelle mondiale, ils prennent des formes très dures autour de la terre : **accaparement des terres**, expulsions de paysans sans titre de propriété, avancée des fronts pionniers sur les terres de peuples autochtones.\n\nIls sont aussi l'occasion de **négociations** : concertation, débat public, compensation, chartes de parcs naturels qui fixent des règles communes."
+      },
+      {
+        "type": "partie",
+        "title": "Deux études de cas",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : les mutations des espaces ruraux de Toscane",
+        "statement": "Montrer que les espaces ruraux de Toscane sont devenus multifonctionnels et en dégager les limites.",
+        "solution": "**Une agriculture de qualité** : vignobles du Chianti et de Montalcino, oliveraies, produits sous appellation, vendus dans le monde entier.\n\n**Des paysages devenus patrimoine** : collines, cyprès et fermes isolées attirent les touristes ; le **Val d'Orcia** est inscrit au patrimoine mondial de l'UNESCO depuis 2004.\n\n**Une fonction touristique et résidentielle** : l'**agritourisme** (hébergement dans des fermes rénovées) complète les revenus agricoles ; de nombreux étrangers, notamment britanniques et allemands, ont acheté des résidences secondaires, au point qu'on a surnommé la région du Chianti « Chiantishire ».\n\n**Des limites** : hausse des prix du foncier, villages qui se vident hors saison, saturation de certains sites, et à l'écart des collines célèbres, des espaces de montagne (Apennins) qui perdent des habitants.\n\n**Bilan** : la Toscane montre une multifonctionnalité réussie mais inégale, très liée à la demande des citadins et des touristes."
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : les espaces ruraux canadiens, une multifonctionnalité marquée",
+        "statement": "Montrer que les espaces ruraux canadiens ont des fonctions très variées et qu'elles peuvent entrer en conflit.",
+        "solution": "**Un immense espace rural** : le Canada est le deuxième pays du monde par la superficie, mais sa population se concentre dans le sud et dans les villes ; moins d'un Canadien sur cinq vit en milieu rural (17,8 % au recensement de 2021, selon Statistique Canada).\n\n**Une fonction agricole d'exportation** : les Prairies (Saskatchewan, Alberta, Manitoba) produisent blé, canola et légumineuses, en grande partie exportés.\n\n**Des fonctions extractives et énergétiques** : forêts exploitées pour le bois et le papier, mines, sables bitumineux de l'Alberta, barrages hydroélectriques du Québec.\n\n**Des fonctions touristiques et environnementales** : parcs nationaux (le premier, Banff, a été créé en 1885 dans les Rocheuses), chalets et lacs, tourisme de nature.\n\n**Des conflits d'usages** : exploitation des ressources contre protection de l'environnement, et surtout contre les droits des **peuples autochtones** sur leurs territoires (opposition au gazoduc Coastal GasLink en Colombie-Britannique en 2020).\n\n**Bilan** : une multifonctionnalité très forte, mais des espaces ruraux souvent spécialisés et éloignés, dépendants des décisions prises dans les grandes villes et par les grandes entreprises."
+      },
+      {
+        "type": "plan",
+        "title": "Schéma : un espace rural multifonctionnel et ses conflits (légende organisée)",
+        "parts": [
+          {
+            "title": "Des fonctions variées",
+            "points": [
+              "Plage verte : espaces agricoles (cultures, élevage, vignes).",
+              "Maisons orange : fonction résidentielle (lotissements près de la ville, résidences secondaires).",
+              "Étoiles jaunes : fonction touristique (gîtes, sites patrimoniaux, sentiers).",
+              "Petites éoliennes et panneaux : fonction énergétique.",
+              "Contour vert pointillé : espace protégé (parc naturel)."
+            ]
+          },
+          {
+            "title": "Des liens avec la ville",
+            "points": [
+              "Carré rouge en bordure : la ville ou la métropole voisine.",
+              "Flèches rouges : déplacements domicile-travail, flux de touristes et de citadins le week-end."
+            ]
+          },
+          {
+            "title": "Des conflits d'usages",
+            "points": [
+              "Éclairs noirs : lieux de conflits (projet d'aménagement sur des terres agricoles, réserve d'eau contestée, parc éolien refusé, cohabitation difficile entre agriculteurs et nouveaux habitants)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un conflit d'usages",
+        "steps": [
+          "Localiser le conflit : où, à quelle échelle, depuis quand ?",
+          "Identifier l'**enjeu** : quel espace ou quelle ressource est disputé (terre, eau, paysage) ?",
+          "Repérer les **acteurs** et leurs arguments : qui veut quoi et pourquoi (économie, environnement, cadre de vie, emploi) ?",
+          "Décrire les **formes du conflit** : recours en justice, manifestations, occupation, débat public, médias.",
+          "Indiquer l'**issue** ou les solutions possibles : abandon, compromis, compensation, projet modifié.",
+          "Conclure sur ce que le conflit révèle : la multifonctionnalité et la convoitise des espaces ruraux."
+        ],
+        "example": "Notre-Dame-des-Landes. Lieu : bocage au nord-ouest de Nantes. Enjeu : environ 1 600 hectares de terres agricoles et de zones humides réservés pour un nouvel aéroport. Acteurs : l'État et des élus favorables (développement économique), des agriculteurs, des habitants et des militants écologistes opposés (terres, biodiversité). Formes : recours, manifestations, occupation du site (ZAD). Issue : abandon du projet par l'État en janvier 2018. Bilan : un conflit d'usages emblématique sur le foncier rural."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Croire que la multifonctionnalité est partout : elle est forte près des villes et dans les régions touristiques, faible dans les campagnes isolées ou pauvres.",
+          "Présenter les conflits d'usages seulement comme des oppositions entre « gentils » et « méchants » : chaque acteur a des arguments, il faut les exposer.",
+          "Oublier que l'agriculture reste une fonction importante et se diversifie elle-même (vente directe, agritourisme, énergie).",
+          "Confondre conflit d'usages (plusieurs utilisations d'un même espace) et simple désaccord politique."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Fonctions non agricoles et conflits d'usages",
+        "branches": [
+          { "title": "Fonctions", "items": ["Résidentielle", "Touristique et récréative", "Industrielle et énergétique", "Environnementale"] },
+          { "title": "Effets", "items": ["Diversification", "Fragilisation", "Dépendance aux villes"] },
+          { "title": "Conflits", "items": ["Foncier", "Eau", "Paysage et énergie", "Cohabitation"] },
+          { "title": "Exemples", "items": ["Notre-Dame-des-Landes (2018)", "Sainte-Soline (2022-2023)", "Coastal GasLink (2020)"] },
+          { "title": "Études de cas", "items": ["Toscane : agritourisme, Val d'Orcia", "Canada : Prairies, ressources, parcs"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Citer quatre fonctions non agricoles des espaces ruraux, avec un exemple pour chacune.",
+            "answer": "Fonction résidentielle : lotissements de périurbains, résidences secondaires en Toscane. Fonction touristique : agritourisme, parcs nationaux comme Banff au Canada. Fonction énergétique : parcs éoliens, barrages du Québec. Fonction environnementale : parcs naturels, zones humides protégées."
+          },
+          {
+            "question": "Pourquoi la multifonctionnalité peut-elle fragiliser les espaces ruraux ?",
+            "answer": "Les nouvelles fonctions font monter le prix des terres et des logements, ce qui gêne l'installation des agriculteurs et des jeunes ; elles consomment des terres agricoles (artificialisation) et de l'eau ; le tourisme crée une saturation en saison et des villages vides le reste de l'année ; enfin, les campagnes deviennent dépendantes des citadins et des décisions prises en ville."
+          },
+          {
+            "question": "Analyser le conflit des réserves d'eau de Sainte-Soline en identifiant l'enjeu et les acteurs.",
+            "answer": "L'enjeu est l'eau : des agriculteurs irrigants, soutenus par des pouvoirs publics, veulent stocker de l'eau pompée dans les nappes en hiver dans de grandes réserves pour irriguer l'été. Des associations environnementales, des militants et une partie des habitants s'y opposent, au nom du partage de l'eau et de la protection des milieux, surtout en période de sécheresse. Le conflit a pris la forme de grandes manifestations en 2022 et 2023, parfois violentes. Il révèle la concurrence croissante pour une ressource rare dans les espaces ruraux."
+          },
+          {
+            "question": "Les espaces ruraux canadiens sont-ils multifonctionnels ? Justifier.",
+            "answer": "Oui : ils ont une fonction agricole (céréales et canola des Prairies, en grande partie exportés), forestière, minière et énergétique (sables bitumineux de l'Alberta, barrages du Québec), touristique et environnementale (parcs nationaux comme Banff, créé en 1885). Ces fonctions entrent parfois en conflit, notamment avec les droits des peuples autochtones."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Que désigne la multifonctionnalité des espaces ruraux ?",
+      "choix": ["La spécialisation dans une seule culture", "La coexistence de plusieurs fonctions : produire, habiter, se divertir, protéger", "La disparition de l'agriculture", "L'urbanisation complète des campagnes"],
+      "reponse": 1,
+      "explication": "Aux fonctions agricoles s'ajoutent des fonctions résidentielle, touristique, énergétique et environnementale."
+    },
+    {
+      "question": "Qu'est-ce qu'un conflit d'usages ?",
+      "choix": ["Un procès entre deux voisins", "Une guerre civile", "Une opposition entre acteurs qui veulent utiliser différemment un même espace ou une même ressource", "Un désaccord sur le prix des produits agricoles"],
+      "reponse": 2,
+      "explication": "Le conflit d'usages porte sur l'utilisation d'un espace ou d'une ressource : terre, eau, paysage."
+    },
+    {
+      "question": "En quelle année l'État a-t-il abandonné le projet d'aéroport de Notre-Dame-des-Landes ?",
+      "choix": ["2008", "2012", "2018", "2022"],
+      "reponse": 2,
+      "explication": "Le gouvernement a annoncé l'abandon du projet en janvier 2018."
+    },
+    {
+      "question": "Quel paysage rural toscan est inscrit au patrimoine mondial de l'UNESCO depuis 2004 ?",
+      "choix": ["Le Val d'Orcia", "Le Chianti", "La Garfagnana", "La Maremme"],
+      "reponse": 0,
+      "explication": "Le Val d'Orcia, au sud de Sienne, est inscrit au patrimoine mondial depuis 2004 pour ses paysages agricoles."
+    },
+    {
+      "question": "Quel est le premier parc national du Canada, créé en 1885 ?",
+      "choix": ["Jasper", "Banff", "La Mauricie", "Yoho"],
+      "reponse": 1,
+      "explication": "Banff, dans les Rocheuses de l'Alberta, est le premier parc national canadien."
+    },
+    {
+      "question": "Que signifie le sigle NIMBY ?",
+      "choix": ["Une norme agricole européenne", "Un parc naturel américain", "Un type de résidence secondaire", "« Pas dans mon jardin » : refus d'un équipement près de chez soi"],
+      "reponse": 3,
+      "explication": "NIMBY (Not In My BackYard) désigne le refus local d'un équipement par ailleurs jugé utile."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Géoconfluences, glossaire : Multifonctionnalité", "url": "https://geoconfluences.ens-lyon.fr/glossaire/multifonctionnalite" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

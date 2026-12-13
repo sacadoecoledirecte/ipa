@@ -1,0 +1,273 @@
+{
+  "format": 1,
+  "id": "ses/donnees-quantitatives-et-graphiques",
+  "titre": "Les savoir-faire quantitatifs : calculer, lire et interpréter des données",
+  "theme": "Savoir-faire quantitatifs",
+  "resume": "Proportions et pourcentages de répartition, taux de variation, taux cumulés, coefficients multiplicateurs, indices simples, moyennes, médiane, valeur nominale et réelle, tableaux à double entrée et graphiques, avec exemples résolus sur des données Insee et Banque de France.",
+  "dureeMin": 60,
+  "motsCles": ["pourcentage de répartition", "proportion", "taux de variation", "coefficient multiplicateur", "taux de variation cumulé", "indice simple", "moyenne pondérée", "médiane", "valeur nominale", "valeur réelle", "point de pourcentage", "tableau à double entrée", "lecture de données"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "**Part (proportion)** = partie / tout × 100. Les parts d'un même tout s'additionnent à 100 % (aux arrondis près).",
+          "**Taux de variation** = (valeur d'arrivée − valeur de départ) / valeur de départ × 100.",
+          "**Coefficient multiplicateur** = valeur d'arrivée / valeur de départ = 1 + taux / 100. Les coefficients **se multiplient** (ils ne s'additionnent pas) pour calculer un **taux de variation cumulé**.",
+          "**Indice simple** = valeur de l'année / valeur de l'année de base × 100 ; l'indice de l'année de base vaut 100.",
+          "Une variation de taux s'exprime en **points de pourcentage** : passer de 18,5 % à 17,9 %, c'est une baisse de **0,6 point** (et de 3,2 %).",
+          "La **moyenne** est sensible aux valeurs extrêmes, pas la **médiane** (valeur qui partage la population en deux moitiés).",
+          "Une **valeur réelle** (ou en volume) retire l'effet de la hausse des prix : taux d'intérêt réel ≈ taux nominal − taux d'inflation.",
+          "Toujours **rédiger une phrase** : en [lieu], en [date], selon [source], … ; sans phrase de lecture, un calcul ne rapporte pas tous les points."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "À savoir",
+        "text": "Au bac comme en contrôle, les calculs ne sont jamais demandés pour eux-mêmes : ils servent à exploiter un document. On attend un calcul juste, une unité correcte et une phrase qui interprète le résultat."
+      },
+      {
+        "type": "partie",
+        "title": "Proportions et pourcentages de répartition",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "methode",
+        "title": "Calculer un pourcentage de répartition",
+        "steps": [
+          "J'identifie le tout (l'ensemble) et la partie (le sous-ensemble).",
+          "Je calcule partie / tout × 100.",
+          "Je vérifie que les parts d'un même tout font 100 % (aux arrondis près).",
+          "Je rédige : « En [date], en [lieu], X % de [l'ensemble] sont [la partie] (source) »."
+        ],
+        "example": "Masse monétaire M3 de la zone euro en décembre 2025 : 17 231 milliards d'euros, dont 1 588 de billets et pièces, 9 500 de dépôts à vue, 4 986 d'autres dépôts à court terme et 1 157 d'instruments négociables (Banque de France, BCE).\nBillets et pièces : 1 588 / 17 231 × 100 ≈ 9,2 %.\nDépôts à vue : 9 500 / 17 231 × 100 ≈ 55,1 %.\nAutres dépôts : 4 986 / 17 231 × 100 ≈ 28,9 %.\nInstruments négociables : 1 157 / 17 231 × 100 ≈ 6,7 %.\nTotal : 99,9 % à cause des arrondis.\nPhrase : « En décembre 2025, dans la zone euro, les billets et pièces ne représentent qu'environ 9 % de la masse monétaire M3. »"
+      },
+      {
+        "type": "partie",
+        "title": "Mesurer une évolution",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "formules",
+        "title": "Les formules des évolutions",
+        "items": [
+          { "formula": "Taux de variation (en %) = (VA − VD) / VD × 100", "legend": "VA = valeur d'arrivée, VD = valeur de départ." },
+          { "formula": "Coefficient multiplicateur CM = VA / VD = 1 + t / 100", "legend": "Une hausse de 5 % correspond à CM = 1,05 ; une baisse de 5 % à CM = 0,95." },
+          { "formula": "CM global = CM₁ × CM₂ × … × CMₙ", "legend": "Taux de variation cumulé = (CM global − 1) × 100." },
+          { "formula": "Indice de l'année n = valeur n / valeur de l'année de base × 100", "legend": "Indice − 100 = taux de variation depuis l'année de base." },
+          { "formula": "Écart en points = taux 2 − taux 1", "legend": "Pour comparer deux taux ou deux parts, on parle de points de pourcentage." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple résolu : taux de variation et coefficient multiplicateur",
+        "statement": "Selon l'Insee, la dette publique est passée de 3 306,1 milliards d'euros fin 2024 à 3 460,5 milliards fin 2025. Calculer le taux de variation et le coefficient multiplicateur, puis rédiger une phrase pour chacun.",
+        "solution": "**Taux de variation** = (3 460,5 − 3 306,1) / 3 306,1 × 100 ≈ **+4,7 %**.\nPhrase : « Entre fin 2024 et fin 2025, la dette publique française a augmenté d'environ 4,7 % (Insee). »\n\n**Coefficient multiplicateur** = 3 460,5 / 3 306,1 ≈ **1,047**.\nPhrase : « La dette publique a été multipliée par 1,047 entre fin 2024 et fin 2025. »\n\nOn vérifie : 1 + 4,7 / 100 = 1,047."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple résolu : un taux de variation cumulé",
+        "statement": "Le prix d'un produit augmente de 10 % une année puis baisse de 10 % l'année suivante. Quelle est l'évolution totale ? Et si un prix augmente de 2 %, puis de 3 %, puis baisse de 1 % ?",
+        "solution": "**Premier cas** : CM global = 1,10 × 0,90 = **0,99**. Taux cumulé = (0,99 − 1) × 100 = **−1 %**. Le prix a baissé de 1 % : on ne revient pas au point de départ, car la baisse de 10 % s'applique à un prix plus élevé.\n\n**Second cas** : CM global = 1,02 × 1,03 × 0,99 ≈ **1,0401**. Taux cumulé ≈ **+4,0 %** (et non 2 + 3 − 1 = 4 % par hasard : additionner les taux est une erreur, même si le résultat est parfois proche quand les taux sont petits)."
+      },
+      {
+        "type": "methode",
+        "title": "Construire et lire un indice simple",
+        "steps": [
+          "Je choisis l'année de base, dont l'indice vaut 100.",
+          "Pour chaque année : indice = valeur de l'année / valeur de l'année de base × 100.",
+          "Je lis l'indice en retirant 100 : un indice de 104,9 signifie une hausse de 4,9 % depuis l'année de base.",
+          "Pour comparer deux années qui ne sont pas l'année de base, je calcule le rapport des indices, pas leur différence."
+        ],
+        "example": "Créations d'entreprises en France (Insee) : 1 111 238 en 2024, 1 165 813 en 2025. Base 100 en 2024.\nIndice 2025 = 1 165 813 / 1 111 238 × 100 ≈ 104,9.\nPhrase : « Entre 2024 et 2025, le nombre de créations d'entreprises a augmenté d'environ 4,9 % en France (Insee). »\nAttention : si un indice passe de 80 à 120, la hausse n'est pas de 40 % mais de (120 − 80) / 80 × 100 = 50 %."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple résolu : points de pourcentage ou pourcentage ?",
+        "statement": "Selon l'Insee, le taux d'épargne des ménages est passé de 18,5 % en 2024 à 17,9 % en 2025. Décrire cette évolution de deux façons.",
+        "solution": "**En points** : 17,9 − 18,5 = **−0,6 point de pourcentage**. « Le taux d'épargne des ménages a baissé de 0,6 point entre 2024 et 2025. »\n\n**En taux de variation** : (17,9 − 18,5) / 18,5 × 100 ≈ **−3,2 %**. « Le taux d'épargne a diminué d'environ 3,2 %. »\n\nDire « le taux d'épargne a baissé de 0,6 % » serait **faux**."
+      },
+      {
+        "type": "partie",
+        "title": "Moyenne, médiane et indices synthétiques",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une moyenne simple et une moyenne pondérée",
+        "steps": [
+          "Moyenne simple : je fais la somme des valeurs et je divise par leur nombre.",
+          "Moyenne pondérée : je multiplie chaque valeur par son poids (coefficient, effectif), j'additionne, puis je divise par la somme des poids.",
+          "Je vérifie que le résultat est compris entre la plus petite et la plus grande valeur."
+        ],
+        "example": "Notes : 12 (coefficient 3), 15 (coefficient 2), 9 (coefficient 1).\nMoyenne simple = (12 + 15 + 9) / 3 = 12.\nMoyenne pondérée = (12 × 3 + 15 × 2 + 9 × 1) / (3 + 2 + 1) = 75 / 6 = 12,5.\nAutre exemple : dans une entreprise, 60 salariés gagnent 2 000 €, 30 gagnent 3 500 € et 10 gagnent 5 000 €. Salaire moyen = (2 000 × 60 + 3 500 × 30 + 5 000 × 10) / 100 = 2 750 €."
+      },
+      {
+        "type": "texte",
+        "title": "La médiane et les indices synthétiques",
+        "text": "La **médiane** est la valeur qui partage une population en deux groupes de même effectif : la moitié est en dessous, la moitié au-dessus. Exemple : 9 salaires mensuels rangés dans l'ordre (1 500 ; 1 600 ; 1 700 ; 1 800 ; **1 900** ; 2 100 ; 2 400 ; 3 000 ; 12 000 €). La médiane est le 5e salaire, **1 900 €** ; la moyenne vaut 28 000 / 9 ≈ 3 111 €. La moyenne est tirée vers le haut par le salaire de 12 000 € ; la médiane, elle, ne bouge pas : elle décrit mieux la situation « typique ». C'est pourquoi l'Insee publie souvent des revenus médians.\n\nUn **indice synthétique** résume en un seul nombre plusieurs grandeurs. L'**indice des prix à la consommation** (IPC) de l'Insee suit les prix de très nombreux biens et services, **pondérés** par leur poids dans le budget des ménages : c'est une moyenne pondérée d'indices simples. L'**indice de développement humain** (IDH) combine santé, éducation et niveau de vie. Pratique pour comparer, un indice synthétique cache les évolutions différentes de ses composantes."
+      },
+      {
+        "type": "partie",
+        "title": "Valeur nominale et valeur réelle",
+        "subtitle": "Partie IV"
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Passer du nominal au réel",
+        "text": "Une grandeur **nominale** (ou **en valeur**) est mesurée aux prix courants ; une grandeur **réelle** (ou **en volume**) est corrigée de la hausse des prix. Pour des taux faibles : **taux réel ≈ taux nominal − taux d'inflation**. Calcul exact : (1 + taux nominal) / (1 + inflation) − 1.",
+        "example": "Un livret rapporte 3 % par an et l'inflation est de 2 %. Taux réel ≈ 3 − 2 = 1 % (exactement 1,03 / 1,02 − 1 ≈ 0,98 %). Le pouvoir d'achat de l'épargne augmente d'environ 1 %. Si l'inflation était de 4 %, le taux réel serait d'environ −1 % : l'épargnant perdrait du pouvoir d'achat. De même, le PIB de la France augmente de 0,8 % en volume en 2025 (Insee) : c'est la hausse de la production, une fois l'effet des prix retiré."
+      },
+      {
+        "type": "partie",
+        "title": "Tableaux et graphiques",
+        "subtitle": "Partie V"
+      },
+      {
+        "type": "methode",
+        "title": "Lire un tableau à double entrée",
+        "steps": [
+          "Je lis le titre, la source, la date, le champ et l'unité (milliers, %, euros…).",
+          "Je repère ce que contiennent les lignes et les colonnes, et où se trouve le total (100 % en ligne ou en colonne ?).",
+          "Je lis une case en croisant sa ligne et sa colonne, et je rédige une phrase complète.",
+          "Je compare les cases utiles (écarts en points, rapports) pour dégager une tendance."
+        ],
+        "example": "Selon l'Insee, aux élections présidentielle et législatives de 2022, la part des inscrits qui se sont abstenus à tous les tours est de 30 % chez les non-diplômés et de 10 % chez les diplômés du supérieur.\nPhrase : « En 2022, en France, 30 % des inscrits non diplômés n'ont voté à aucun tour des élections présidentielle et législatives, contre 10 % des diplômés du supérieur (Insee). »\nComparaison : l'écart est de 20 points ; l'abstention systématique est 3 fois plus fréquente chez les non-diplômés (30 / 10 = 3)."
+      },
+      {
+        "type": "tableau",
+        "title": "Quel graphique pour quelles données ?",
+        "columns": ["Graphique", "Usage", "Ce qu'il faut regarder"],
+        "rows": [
+          ["Diagramme circulaire ou barres empilées (diagramme de répartition)", "Montrer comment un total se répartit (structure)", "Les parts les plus grandes, le total à 100 %"],
+          ["Courbe (série chronologique)", "Suivre une évolution dans le temps", "La tendance, les ruptures, les pics ; l'échelle de l'axe vertical"],
+          ["Diagramme en barres", "Comparer des catégories", "Les écarts entre barres, l'unité"],
+          ["Courbes d'offre, de demande, de coût", "Représenter une fonction simple", "La pente (sens de la relation) et les déplacements de courbe"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Lire les pentes et les déplacements des fonctions simples",
+        "items": [
+          "**Courbe de demande** décroissante : quand le prix monte, la quantité demandée baisse. Plus elle est pentue, moins la quantité réagit au prix.",
+          "**Courbe d'offre** croissante : quand le prix monte, la quantité offerte augmente.",
+          "**Courbe de coût total** croissante ; sa pente mesure le **coût marginal**. Si elle devient de plus en plus pentue, le coût marginal est croissant.",
+          "Un changement du prix fait bouger **sur** la courbe ; un changement d'un autre facteur (revenu, coûts, taxe) **déplace** la courbe."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "**Additionner des taux de variation successifs** : il faut multiplier les coefficients multiplicateurs.",
+          "Confondre **% et points** pour l'évolution d'un taux ou d'une part.",
+          "Croire qu'une **baisse de 50 %** compense une hausse de 50 % : 1,5 × 0,5 = 0,75, soit −25 %.",
+          "Lire un indice comme une valeur en euros : un indice de 120 signifie +20 % depuis l'année de base, pas 120 €.",
+          "Oublier le **champ** et la **source** : deux chiffres qui ne portent pas sur la même population ne se comparent pas directement.",
+          "Confondre **corrélation** et **causalité** : deux séries qui évoluent ensemble n'ont pas forcément un lien de cause à effet."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Formule unique à retenir : « (arrivée − départ) / départ × 100 » ; tout le reste en découle.",
+          "Vérifie la cohérence : une hausse donne un CM supérieur à 1, une baisse un CM inférieur à 1.",
+          "Modèle de phrase : « Selon [source], en [lieu], entre [date 1] et [date 2], [grandeur] a augmenté / diminué de X % (ou de X points). »"
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les outils quantitatifs",
+        "branches": [
+          { "title": "Structure", "items": ["Part = partie / tout × 100", "Répartition : total 100 %", "Tableau à double entrée"] },
+          { "title": "Évolutions", "items": ["Taux de variation", "Coefficient multiplicateur", "Taux cumulé : multiplier les CM"] },
+          { "title": "Indices", "items": ["Base 100", "Indice − 100 = variation", "Indice synthétique (IPC)"] },
+          { "title": "Résumer", "items": ["Moyenne simple et pondérée", "Médiane", "Points de pourcentage"] },
+          { "title": "Prix", "items": ["Nominal (en valeur)", "Réel (en volume)", "Réel ≈ nominal − inflation"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Selon l'Insee, en 2025, sur 1 165 813 créations d'entreprises, 301 340 sont des sociétés. Calculez la part des sociétés et rédigez une phrase.",
+            "answer": "Part = 301 340 / 1 165 813 × 100 ≈ 25,8 %. En France, en 2025, environ un quart des entreprises créées (25,8 %) sont des sociétés (Insee)."
+          },
+          {
+            "question": "Un salaire de 1 800 € augmente de 3 % puis de 2 %. Quel est le nouveau salaire ? Quel est le taux de variation cumulé ?",
+            "answer": "CM global = 1,03 × 1,02 = 1,0506. Nouveau salaire = 1 800 × 1,0506 ≈ 1 891,08 €. Taux cumulé = (1,0506 − 1) × 100 = 5,06 %, un peu plus que 3 + 2 = 5 %, car la seconde hausse s'applique à un salaire déjà augmenté."
+          },
+          {
+            "question": "L'indice des prix d'un produit vaut 100 en 2020, 95 en 2022 et 108 en 2025 (base 100 en 2020). Interprétez chaque indice et calculez l'évolution entre 2022 et 2025.",
+            "answer": "Un indice de 95 en 2022 signifie que le prix a baissé de 5 % entre 2020 et 2022 ; 108 en 2025 signifie une hausse de 8 % entre 2020 et 2025. Entre 2022 et 2025 : (108 − 95) / 95 × 100 ≈ +13,7 %. On ne retire pas simplement les indices (108 − 95 = 13 points d'indice, mais 13,7 %)."
+          },
+          {
+            "question": "La part des ménages d'une seule personne est passée de 27 % en 1990 à 38 % en 2021 (Insee). Décrivez cette évolution en points puis en pourcentage.",
+            "answer": "En points : 38 − 27 = +11 points de pourcentage. En taux de variation : (38 − 27) / 27 × 100 ≈ +40,7 %. Phrase : « Entre 1990 et 2021, la part des ménages composés d'une seule personne a augmenté de 11 points, soit une hausse d'environ 41 % (Insee). »"
+          },
+          {
+            "question": "Un prêt immobilier est accordé au taux nominal de 3,5 % alors que l'inflation est de 2,5 %. Quel est le taux d'intérêt réel approximatif ? Qui en profite si l'inflation monte à 5 % ?",
+            "answer": "Taux réel ≈ 3,5 − 2,5 = 1 %. Si l'inflation monte à 5 %, le taux réel devient ≈ 3,5 − 5 = −1,5 % : la valeur réelle de la dette diminue, ce qui avantage l'emprunteur et pénalise le prêteur."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Une grandeur passe de 200 à 250. Son taux de variation est de :",
+      "choix": ["+20 %", "+25 %", "+50 %", "+125 %"],
+      "reponse": 1,
+      "explication": "(250 − 200) / 200 × 100 = 25 %."
+    },
+    {
+      "question": "Une hausse de 20 % suivie d'une baisse de 20 % donne au total :",
+      "choix": ["0 %", "+4 %", "−4 %", "−20 %"],
+      "reponse": 2,
+      "explication": "1,2 × 0,8 = 0,96, soit une baisse de 4 %."
+    },
+    {
+      "question": "Le taux de chômage passe de 7 % à 8 %. Il a augmenté de :",
+      "choix": ["1 point de pourcentage", "1 %", "8 %", "15 points"],
+      "reponse": 0,
+      "explication": "L'écart entre deux taux se mesure en points ; en taux de variation, c'est (8 − 7) / 7 × 100 ≈ +14,3 %."
+    },
+    {
+      "question": "Un indice base 100 en 2020 vaut 132 en 2025. Cela signifie :",
+      "choix": ["que la valeur est de 132 €", "une baisse de 32 %", "une hausse de 132 %", "une hausse de 32 % entre 2020 et 2025"],
+      "reponse": 3,
+      "explication": "Indice − 100 = taux de variation depuis l'année de base."
+    },
+    {
+      "question": "Pour décrire le salaire « typique » d'une entreprise où le dirigeant gagne beaucoup plus que tous les autres, il vaut mieux utiliser :",
+      "choix": ["la moyenne", "le salaire maximal", "la médiane", "la somme des salaires"],
+      "reponse": 2,
+      "explication": "La médiane n'est pas influencée par les valeurs extrêmes."
+    },
+    {
+      "question": "Un placement rapporte 2 % par an et l'inflation est de 3 %. Le taux d'intérêt réel est d'environ :",
+      "choix": ["+5 %", "−1 %", "+1 %", "+2 %"],
+      "reponse": 1,
+      "explication": "Taux réel ≈ 2 − 3 = −1 % : le pouvoir d'achat de l'épargne baisse."
+    },
+    {
+      "question": "Pour montrer comment un total se répartit entre plusieurs catégories, le graphique le plus adapté est :",
+      "choix": ["une série chronologique", "une courbe d'offre", "un diagramme de répartition (circulaire ou barres empilées)", "une courbe de coût"],
+      "reponse": 2,
+      "explication": "Il montre la structure d'un ensemble, dont les parts font 100 %."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Insee Première n° 2105 : Les comptes de la Nation en 2025 (29 mai 2026)", "url": "https://www.insee.fr/fr/statistiques/8996855" },
+    { "titre": "Banque de France, L'éco en bref : Masse monétaire, agrégats et base monétaire (août 2026)", "url": "https://www.banque-france.fr/system/files/2026-08/Eco-en-bref_Masse_monetaire.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

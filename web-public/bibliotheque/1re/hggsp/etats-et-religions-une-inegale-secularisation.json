@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "id": "hggsp/etats-et-religions-une-inegale-secularisation",
+  "titre": "États et religions : une inégale sécularisation",
+  "theme": "Thème 5 : Analyser les relations entre États et religions",
+  "resume": "Deux formes de sécularisation : la laïcité turque imposée par Mustafa Kemal (abolition du califat en 1924) et ses remises en cause, et la place de la religion dans la politique intérieure des États-Unis depuis la Seconde Guerre mondiale.",
+  "dureeMin": 50,
+  "motsCles": ["sécularisation", "laïcité", "Turquie", "Mustafa Kemal", "Atatürk", "abolition du califat", "kémalisme", "Diyanet", "Erdoğan", "États-Unis", "premier amendement", "religion civile", "droite religieuse", "évangéliques"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **sécularisation** (recul de l'influence religieuse sur l'État et la société) est un mouvement **inégal** selon les pays et les époques ; la religion reste un enjeu politique et géopolitique.",
+          "En **Turquie**, **Mustafa Kemal** fonde la République (1923) et **abolit le califat le 3 mars 1924**. Il impose une **laïcité autoritaire** : fin de la charia, code civil inspiré du droit suisse (1926), alphabet latin (1928), laïcité inscrite dans la Constitution (1937).",
+          "La laïcité turque n'est pas une séparation à la française : l'État **contrôle** l'islam par la **Présidence des affaires religieuses** (Diyanet), créée en 1924. Depuis 2002, l'**AKP** de Recep Tayyip **Erdoğan** redonne une place croissante à l'islam dans la vie publique (Sainte-Sophie redevient mosquée en 2020).",
+          "Aux **États-Unis**, le **premier amendement** (1791) interdit toute religion d'État et garantit la liberté religieuse. Pourtant, la religion est très présente dans la vie politique : c'est une **religion civile** (« In God We Trust »).",
+          "Depuis 1945, la religion joue un rôle croissant dans la politique intérieure : référence à Dieu contre le communisme athée (années 1950), décisions de la **Cour suprême** sur la prière à l'école (1962) et l'avortement (1973, 2022), montée de la **droite religieuse** évangélique à partir de 1979, alliée au Parti républicain.",
+          "La société américaine se **sécularise** pourtant : en 2023-2024, 29 % des adultes se déclarent sans religion (Pew Research Center)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi la sécularisation des États est-elle inégale ? Comment, en Turquie et aux États-Unis, la religion reste-t-elle un enjeu politique malgré la séparation ou la laïcité ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Sécularisation", "definition": "Processus par lequel la religion perd de son influence sur les institutions (l'État, le droit, l'école) et sur la vie des individus." },
+          { "term": "Laïcité", "definition": "Principe d'organisation de l'État qui le rend indépendant des religions. Ses formes varient : séparation et neutralité en France ; contrôle de la religion par l'État en Turquie." },
+          { "term": "Califat", "definition": "Institution du calife, successeur du Prophète à la tête de la communauté musulmane. Les sultans ottomans revendiquaient ce titre ; il est aboli en 1924." },
+          { "term": "Kémalisme", "definition": "Idéologie de Mustafa Kemal, résumée par « six flèches » : républicanisme, nationalisme, populisme, étatisme, laïcisme et révolutionnarisme (réformisme)." },
+          { "term": "Diyanet", "definition": "Présidence des affaires religieuses de Turquie, créée en 1924 : elle nomme et rémunère les imams et rédige les sermons du vendredi. C'est un outil de contrôle de l'islam par l'État." },
+          { "term": "Premier amendement", "definition": "Article de la Constitution américaine (1791) : le Congrès ne peut faire aucune loi qui établisse une religion ou qui en interdise le libre exercice." },
+          { "term": "Religion civile", "definition": "Notion utilisée par le sociologue Robert Bellah (1967) : ensemble de croyances, de symboles et de rituels (Dieu, la Bible, la mission de l'Amérique) partagés par la nation au-delà des Églises." },
+          { "term": "Droite religieuse", "definition": "Mouvement politique de chrétiens conservateurs, surtout évangéliques, né à la fin des années 1970 (Moral Majority, 1979), qui défend des positions morales (contre l'avortement, pour la prière à l'école) et soutient le Parti républicain." },
+          { "term": "Évangéliques", "definition": "Protestants qui insistent sur la conversion personnelle (« born again »), la lecture de la Bible et l'évangélisation ; très nombreux aux États-Unis." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La laïcité en Turquie : l'abolition du califat en 1924 par Mustafa Kemal",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères turcs",
+        "items": [
+          { "date": "1920", "event": "Mustafa Kemal réunit à Ankara une **Grande Assemblée nationale** qui conteste le sultan et le traité de Sèvres." },
+          { "date": "1er novembre 1922", "event": "Abolition du **sultanat** ; un membre de la dynastie ottomane, Abdülmecid II, reste calife sans pouvoir politique." },
+          { "date": "29 octobre 1923", "event": "Proclamation de la **République de Turquie** ; Mustafa Kemal en est le président." },
+          { "date": "3 mars 1924", "event": "**Abolition du califat** et exil de la dynastie ottomane ; suppression du ministère de la Charia, création de la **Diyanet**, unification de l'enseignement sous l'autorité de l'État." },
+          { "date": "1925", "event": "Interdiction du fez (loi sur le chapeau) et fermeture des confréries religieuses (tekke)." },
+          { "date": "1926", "event": "**Code civil** inspiré du code suisse : fin de la polygamie, mariage civil." },
+          { "date": "1928", "event": "L'islam cesse d'être religion d'État ; adoption de l'**alphabet latin** à la place de l'alphabet arabe." },
+          { "date": "1934", "event": "Droit de vote des femmes aux élections nationales ; Mustafa Kemal reçoit le nom d'**Atatürk** (« père des Turcs »)." },
+          { "date": "1937", "event": "La **laïcité** est inscrite dans la Constitution." },
+          { "date": "2002", "event": "Victoire de l'**AKP**, parti islamo-conservateur de Recep Tayyip Erdoğan." },
+          { "date": "Juillet 2020", "event": "**Sainte-Sophie**, musée depuis 1934, redevient une mosquée." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une laïcité imposée d'en haut",
+        "text": "Après la défaite de l'Empire ottoman en 1918, **Mustafa Kemal**, officier victorieux aux Dardanelles, mène une guerre d'indépendance contre les occupants et contre le traité de Sèvres. Il obtient le **traité de Lausanne** (1923) et proclame la **République de Turquie** le 29 octobre 1923. Pour lui, l'Empire a échoué parce qu'il était fondé sur la religion ; la nouvelle Turquie doit être un **État-nation moderne**, sur le modèle européen.\n\nLe **3 mars 1924**, la Grande Assemblée nationale **abolit le califat**, que les sultans ottomans revendiquaient depuis le XVIe siècle, et exile la dynastie ottomane. Le même jour, le ministère de la Charia est supprimé, l'enseignement est unifié sous l'autorité de l'État et une **Présidence des affaires religieuses** (Diyanet) est créée. Suivent d'autres réformes : fermeture des confréries (1925), **code civil** inspiré du droit suisse qui interdit la polygamie (1926), suppression de l'islam comme religion d'État et adoption de l'**alphabet latin** (1928), calendrier et heure occidentaux, droit de vote des femmes (1934), **laïcité** inscrite dans la Constitution (1937).\n\nCette laïcité est **autoritaire** : elle est imposée par un parti unique, contre une partie de la population, et réprime les oppositions religieuses (révolte kurde et religieuse de Cheikh Saïd en 1925). Elle n'est pas une séparation : par la Diyanet, l'État **contrôle** l'islam sunnite, nomme et paie les imams, rédige les sermons. Les autres religions et les alévis n'ont pas le même statut.\n\nL'abolition du califat a aussi une portée **géopolitique** : le monde musulman perd une institution symbolique vieille de treize siècles. Elle suscite des réactions (mouvement du Califat en Inde britannique) et nourrit l'idée, chez certains islamistes, d'un califat à restaurer (les Frères musulmans naissent en Égypte en 1928)."
+      },
+      {
+        "type": "texte",
+        "title": "Une laïcité remise en cause",
+        "text": "Après la mort d'Atatürk (1938), la laïcité reste un principe défendu par l'**armée**, qui intervient à plusieurs reprises dans la vie politique (coups d'État de 1960, 1971, 1980, pression de 1997 contre un gouvernement islamiste). Mais l'islam garde une place forte dans la société.\n\nDepuis **2002**, l'**AKP** de **Recep Tayyip Erdoğan** gagne toutes les élections. D'abord présenté comme un parti « conservateur-démocrate », il réduit le pouvoir de l'armée, autorise le port du voile à l'université et dans la fonction publique, développe l'enseignement religieux et renforce la **Diyanet**, dont le budget et les effectifs augmentent fortement. Après la tentative de coup d'État de **2016**, le régime devient de plus en plus autoritaire. En **2020**, la basilique **Sainte-Sophie**, transformée en musée par Atatürk en 1934, redevient une **mosquée** : un symbole fort de la remise en cause de l'héritage kémaliste. La laïcité reste inscrite dans la Constitution, mais l'islam est redevenu un pilier de l'identité nationale et un outil d'influence diplomatique."
+      },
+      {
+        "type": "partie",
+        "title": "États et religions dans la politique intérieure des États-Unis depuis la Seconde Guerre mondiale",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Une séparation qui n'exclut pas la religion",
+        "text": "Le **premier amendement** de la Constitution (1791) interdit au Congrès d'établir une religion ou d'en interdire le libre exercice. Thomas Jefferson parlait en 1802 d'un « mur de séparation » entre l'Église et l'État. Il n'y a donc **pas de religion officielle**, et l'État ne finance pas les Églises. Mais la société américaine est très **religieuse** et très **diverse** (protestants de nombreuses Églises, catholiques, juifs, musulmans…), et la religion imprègne la vie publique : le président prête serment en concluant traditionnellement par « So help me God », les discours se terminent par « God bless America ». C'est ce que le sociologue Robert Bellah a appelé la **religion civile** américaine (1967).\n\nPendant la **guerre froide**, la religion devient un marqueur de l'identité nationale face au « communisme athée » : en **1954**, les mots « under God » sont ajoutés au serment d'allégeance au drapeau ; en **1956**, « **In God We Trust** » devient la devise nationale, imprimée sur les billets à partir de 1957. Le pasteur **Billy Graham** conseille les présidents. En **1960**, **John F. Kennedy**, candidat catholique, doit rassurer les protestants : il affirme croire en une Amérique où la séparation de l'Église et de l'État est absolue ; il devient le premier président catholique."
+      },
+      {
+        "type": "texte",
+        "title": "La religion au cœur des débats politiques",
+        "text": "À partir des années 1960, la **Cour suprême** joue un rôle décisif. En **1962** (Engel v. Vitale), elle interdit la prière officielle dans les écoles publiques ; en **1973** (Roe v. Wade), elle reconnaît un droit à l'**avortement**. Ces décisions, avec la libération des mœurs, provoquent la mobilisation des chrétiens conservateurs.\n\nEn **1979**, le pasteur baptiste **Jerry Falwell** fonde la **Moral Majority** : c'est la naissance de la **droite religieuse**, qui soutient l'élection de **Ronald Reagan** en 1980. Depuis, les **évangéliques blancs** sont un électorat clé du **Parti républicain** : ils ont voté massivement pour Donald Trump en 2016, 2020 et 2024. Les questions religieuses et morales (avortement, mariage homosexuel légalisé par la Cour suprême en 2015, prière à l'école, enseignement de l'évolution) divisent profondément le pays : ce sont les « **guerres culturelles** ».\n\nLa nomination de juges conservateurs à la Cour suprême change la jurisprudence : en **2022**, l'arrêt **Dobbs** annule Roe v. Wade et laisse chaque État libre d'interdire l'avortement ; la même année, la Cour autorise un entraîneur de lycée public à prier sur le terrain (Kennedy v. Bremerton). Pourtant, la société se **sécularise** : selon le Pew Research Center, la part des adultes se disant chrétiens est passée de 78 % en 2007 à 62 % en 2023-2024, et 29 % se déclarent sans religion. Les États-Unis montrent ainsi qu'un État séparé des Églises peut connaître une vie politique très marquée par la religion."
+      },
+      {
+        "type": "tableau",
+        "title": "Deux sécularisations comparées",
+        "columns": ["", "Turquie", "États-Unis"],
+        "rows": [
+          ["Texte fondateur", "Abolition du califat (1924), laïcité dans la Constitution (1937)", "Premier amendement (1791)"],
+          ["Type de relation", "Laïcité autoritaire : l'État contrôle l'islam (Diyanet)", "Séparation : pas de religion officielle, liberté religieuse"],
+          ["Place de la religion dans la société", "Islam majoritaire, très présent", "Forte religiosité, grande diversité, religion civile"],
+          ["Évolution récente", "Retour de l'islam dans la vie publique sous l'AKP (Sainte-Sophie, 2020)", "Poids politique de la droite religieuse, mais montée des « sans religion »"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « La sécularisation, un mouvement inégal : Turquie et États-Unis »",
+        "parts": [
+          { "title": "I. Deux États qui se séparent de la religion", "points": ["A. Les États-Unis : le premier amendement (1791) et le « mur de séparation »", "B. La Turquie : l'abolition du califat (1924) et les réformes kémalistes", "C. Deux modèles différents : séparation libérale contre laïcité de contrôle"] },
+          { "title": "II. Une religion qui reste un enjeu politique", "points": ["A. La religion civile américaine et la guerre froide (1954, 1956)", "B. La droite religieuse et les guerres culturelles depuis 1979", "C. L'armée gardienne de la laïcité turque"] },
+          { "title": "III. Une sécularisation réversible et inachevée", "points": ["A. En Turquie, le retour de l'islam dans la vie publique (AKP, Sainte-Sophie)", "B. Aux États-Unis, l'arrêt Dobbs (2022) et le poids des évangéliques", "C. Mais une société américaine qui se sécularise (29 % de « sans religion »)"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Étude critique : analyser un discours politique sur la religion",
+        "steps": [
+          "Je présente l'orateur, la date, le lieu et le public (par exemple Kennedy devant des pasteurs protestants à Houston, le 12 septembre 1960).",
+          "Je dégage l'objectif du discours (rassurer, mobiliser, justifier une réforme).",
+          "J'analyse les arguments et les références religieuses ou laïques.",
+          "Je replace le discours dans son contexte (campagne électorale, guerre froide, réformes kémalistes).",
+          "Je mesure sa portée et ses limites (ce que le discours ne dit pas, ce qui s'est passé ensuite)."
+        ],
+        "example": "En 1960, Kennedy, premier candidat catholique sérieux depuis 1928, est soupçonné par des protestants de devoir obéir au pape. Devant des pasteurs de Houston, il affirme croire en une Amérique où la séparation de l'Église et de l'État est absolue. Le discours vise à rassurer l'électorat protestant ; il montre à la fois la force du principe de séparation et le poids de la religion dans la vie politique, puisque la religion d'un candidat est un sujet de campagne."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La laïcité turque n'est pas une **séparation** : l'État y **contrôle** la religion (Diyanet), alors qu'en France il est neutre et ne finance aucun culte.",
+          "En 1922, c'est le **sultanat** qui est aboli ; le **califat** l'est en **1924**. Ne confonds pas les deux dates.",
+          "Les États-Unis n'ont pas de religion officielle : « In God We Trust » est une devise nationale, pas une religion d'État.",
+          "L'arrêt Dobbs (2022) n'interdit pas l'avortement dans tout le pays : il laisse chaque **État fédéré** décider."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Turquie : 1922 (sultanat), 1923 (République), **1924** (califat), 1937 (laïcité), 2020 (Sainte-Sophie).",
+          "États-Unis : 1791 (1er amendement), 1954-1956 (Dieu contre le communisme), 1962 (prière), 1973 (Roe), 1979 (Moral Majority), 2022 (Dobbs).",
+          "Deux mots pour comparer : la Turquie **contrôle** la religion, les États-Unis la **séparent** de l'État sans l'exclure de la politique."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi Mustafa Kemal abolit-il le califat en 1924 ?", "answer": "Pour Mustafa Kemal, l'Empire ottoman a échoué parce qu'il reposait sur la religion ; la nouvelle République turque (1923) doit être un État-nation moderne, sur le modèle européen. Le califat, dernier lien entre l'État et l'autorité religieuse sur tout le monde musulman, rivalisait avec la souveraineté de la nation et pouvait servir de point de ralliement aux opposants. Son abolition, le 3 mars 1924, s'accompagne de la suppression du ministère de la Charia, de la création de la Diyanet et de l'unification de l'enseignement sous l'autorité de l'État." },
+          { "question": "En quoi la laïcité turque est-elle différente de la laïcité française ?", "answer": "En France, la loi de 1905 sépare les Églises et l'État : l'État est neutre, ne reconnaît ni ne finance aucun culte. En Turquie, la laïcité kémaliste ne sépare pas : l'État contrôle l'islam sunnite par la Diyanet, qui nomme et paie les imams et rédige les sermons du vendredi. Elle a aussi été imposée de façon autoritaire par un parti unique, et défendue ensuite par l'armée." },
+          { "question": "Montre que la religion tient une grande place dans la politique intérieure des États-Unis depuis 1945, malgré la séparation.", "answer": "Pendant la guerre froide, la religion devient un marqueur national contre le communisme athée : « under God » ajouté au serment au drapeau (1954), « In God We Trust » devise nationale (1956). La religion d'un candidat est un enjeu électoral (Kennedy catholique en 1960). Les décisions de la Cour suprême sur la prière à l'école (1962) et l'avortement (1973) mobilisent les chrétiens conservateurs, qui forment la droite religieuse (Moral Majority, 1979) et soutiennent le Parti républicain, de Reagan à Trump. L'arrêt Dobbs (2022) montre que ces questions restent au cœur des débats." },
+          { "question": "Pourquoi peut-on dire que la sécularisation est « inégale » et « réversible » ?", "answer": "Inégale : elle prend des formes différentes selon les pays (séparation libérale aux États-Unis, laïcité autoritaire en Turquie, séparation et neutralité en France) et n'empêche pas la religion de rester très présente dans la société. Réversible : en Turquie, l'AKP au pouvoir depuis 2002 redonne une place croissante à l'islam (voile, enseignement religieux, Sainte-Sophie redevenue mosquée en 2020) ; aux États-Unis, la droite religieuse obtient l'annulation de Roe v. Wade en 2022. Mais la société américaine se sécularise en même temps (29 % de « sans religion »)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quand Mustafa Kemal abolit-il le califat ?", "choix": ["Le 1er novembre 1922", "Le 29 octobre 1923", "Le 3 mars 1924", "En 1937"], "reponse": 2, "explication": "1922 : abolition du sultanat ; 1923 : République ; 1937 : laïcité dans la Constitution." },
+    { "question": "Qu'est-ce que la Diyanet ?", "choix": ["Le Parlement turc", "La Présidence des affaires religieuses, qui contrôle l'islam en Turquie", "Un parti islamiste", "La police politique turque"], "reponse": 1, "explication": "Créée en 1924, elle nomme et rémunère les imams : l'État contrôle la religion." },
+    { "question": "Quel édifice redevient une mosquée en 2020 ?", "choix": ["La Mosquée bleue", "Le palais de Topkapi", "Le mausolée d'Atatürk", "Sainte-Sophie"], "reponse": 3, "explication": "Basilique byzantine, mosquée ottomane, musée depuis 1934, elle redevient mosquée en juillet 2020." },
+    { "question": "Que dit le premier amendement de la Constitution américaine sur la religion ?", "choix": ["Le Congrès ne peut établir aucune religion ni en interdire le libre exercice", "Le protestantisme est la religion officielle", "Les Églises sont financées par l'État fédéral", "Seuls les chrétiens peuvent être élus"], "reponse": 0, "explication": "Adopté en 1791, il garantit à la fois la séparation et la liberté religieuse." },
+    { "question": "En quelle année « In God We Trust » devient-il la devise nationale des États-Unis ?", "choix": ["1791", "1863", "1956", "1979"], "reponse": 2, "explication": "En pleine guerre froide, la référence à Dieu oppose l'Amérique au communisme athée." },
+    { "question": "Quel mouvement fondé en 1979 marque la naissance de la droite religieuse américaine ?", "choix": ["La Moral Majority", "Le Ku Klux Klan", "Les Frères musulmans", "Le mouvement des droits civiques"], "reponse": 0, "explication": "Fondée par le pasteur Jerry Falwell, elle soutient Ronald Reagan en 1980." },
+    { "question": "Que décide la Cour suprême dans l'arrêt Dobbs (2022) ?", "choix": ["Elle interdit l'avortement dans tout le pays", "Elle annule Roe v. Wade et laisse chaque État décider sur l'avortement", "Elle autorise la prière officielle dans toutes les écoles", "Elle crée une religion officielle"], "reponse": 1, "explication": "Le droit fédéral à l'avortement reconnu en 1973 disparaît ; chaque État fixe ses règles." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Pew Research Center, Religious Landscape Study (26 février 2025)", "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/" },
+    { "titre": "Abolition du califat (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Abolition_du_califat" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

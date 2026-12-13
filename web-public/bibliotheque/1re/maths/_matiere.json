@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "maths",
+  "nom": "Mathématiques (spécialité)",
+  "court": "Ma",
+  "niveau": "1re",
+  "voies": ["generale"],
+  "categorie": "specialite",
+  "series": [],
+  "programme": {
+    "titre": "Programme d'enseignement de spécialité de mathématiques de la classe de première de la voie générale (BO n° 14 du 2 avril 2026)",
+    "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A"
+  },
+  "chapitres": [
+    "vocabulaire-ensembliste-et-logique",
+    "listes-en-python",
+    "automatismes-evolutions-et-calcul",
+    "automatismes-fonctions-statistiques-probabilites",
+    "suites-numeriques-generalites",
+    "suites-arithmetiques-et-geometriques",
+    "second-degre",
+    "nombre-derive-et-tangente",
+    "fonction-derivee-et-operations",
+    "variations-et-courbes-des-fonctions",
+    "fonction-exponentielle",
+    "trigonometrie",
+    "produit-scalaire",
+    "geometrie-reperee",
+    "probabilites-conditionnelles",
+    "independance-et-epreuves-successives",
+    "variables-aleatoires-reelles",
+    "simulation-et-echantillonnage",
+    "epreuve-anticipee-de-mathematiques"
+  ]
+}

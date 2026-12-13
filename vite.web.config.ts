@@ -12,6 +12,7 @@ import react from '@vitejs/plugin-react'
 import { sendWebResponse, toWebRequest } from './server/node-adapter.mjs'
 // @ts-expect-error module JavaScript sans types
 import { handleProxy } from './server/proxy.mjs'
+import { buildLibraryIndex } from './scripts/library/catalog'
 
 const pkg = JSON.parse(readFileSync(resolve(__dirname, 'package.json'), 'utf8')) as { version: string }
 
@@ -23,6 +24,8 @@ const CSP = [
   "font-src 'self' data:",
   // Google (IA Gemini) et Anthropic (IA Claude), avec la clé de l'élève, et Ollama sur le PC (IA gratuite).
   "connect-src 'self' https://generativelanguage.googleapis.com https://api.anthropic.com http://127.0.0.1:11434 http://localhost:11434",
+  // Vidéos des fiches : lecteur YouTube sans cookies, chargé seulement quand l'élève clique sur une vidéo.
+  'frame-src https://www.youtube-nocookie.com',
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",
@@ -89,6 +92,53 @@ function serviceWorker(): Plugin {
   }
 }
 
+/**
+ * Index de la bibliothèque de fiches (/bibliotheque/index.json) : fabriqué à partir des fichiers de
+ * web-public/bibliotheque/ au build, et à chaque demande en développement (les fiches changent souvent).
+ */
+function libraryIndex(): Plugin {
+  const root = resolve(__dirname, 'web-public/bibliotheque')
+  return {
+    name: 'sacado-library-index',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        if (req.url?.split('?')[0] !== '/bibliotheque/index.json') return next()
+        res.setHeader('Content-Type', 'application/json; charset=utf-8')
+        res.setHeader('Cache-Control', 'no-store')
+        res.end(JSON.stringify(buildLibraryIndex(root)))
+      })
+    },
+    generateBundle() {
+      this.emitFile({ type: 'asset', fileName: 'bibliotheque/index.json', source: JSON.stringify(buildLibraryIndex(root)) })
+    }
+  }
+}
+
+/**
+ * En développement, les fiches ne sont servies qu'à un élève connecté, comme en ligne (server/worker.mjs) :
+ * on demande à l'API (wrangler dev, port 8787) qui est connecté avec ce cookie.
+ */
+function devFicheGate(): Plugin {
+  return {
+    name: 'sacado-dev-fiche-gate',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        if (!/^\/bibliotheque\/[^/]+\/[^/]+\/[^/_][^/]*\.json$/.test(req.url?.split('?')[0] ?? '')) return next()
+        try {
+          const r = await fetch('http://127.0.0.1:8787/api/auth/me', { headers: { cookie: req.headers.cookie ?? '' } })
+          const { user } = (await r.json()) as { user: unknown }
+          if (user) return next()
+          res.statusCode = 401
+        } catch {
+          res.statusCode = 503
+        }
+        res.setHeader('Content-Type', 'application/json; charset=utf-8')
+        res.end(JSON.stringify(res.statusCode === 401 ? { error: 'Connecte-toi à ton compte Sacado pour lire cette fiche.', reason: 'login' } : { error: 'lance l’API : npx wrangler@4 dev' }))
+      })
+    }
+  }
+}
+
 /** En développement, le relais /proxy tourne dans le serveur de Vite. */
 function devProxy(): Plugin {
   return {
@@ -115,7 +165,7 @@ export default defineConfig({
   base: '/',
   publicDir: resolve(__dirname, 'web-public'),
   resolve: { alias: { '@': resolve(__dirname, 'src/renderer/src') } },
-  plugins: [react(), pwaHead(), serviceWorker(), devProxy()],
+  plugins: [react(), pwaHead(), serviceWorker(), devProxy(), devFicheGate(), libraryIndex()],
   define: {
     __WEB__: 'true',
     __APP_VERSION__: JSON.stringify(pkg.version)

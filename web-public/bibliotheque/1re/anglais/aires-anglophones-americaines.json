@@ -1,0 +1,163 @@
+{
+  "format": 1,
+  "id": "anglais/aires-anglophones-americaines",
+  "titre": "Axe 6 : Les aires anglophones américaines",
+  "theme": "Axes culturels",
+  "resume": "Axe obligatoire en voie générale : les Caraïbes anglophones, Porto Rico (51e État ?), l'attraction de l'Amérique du Nord, Vancouver et Seattle. Repères vérifiés, vocabulaire traduit, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["aires anglophones américaines", "Caraïbes", "Caribbean", "Jamaïque", "Derek Walcott", "reggae", "Porto Rico", "Puerto Rico", "51st state", "American Dream", "Vancouver", "Seattle", "Pacific Northwest"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Axe 6 du programme de **1re**, **obligatoire en voie générale** (vivement conseillé en voie technologique) : quelles **influences réciproques**, parfois **inégales**, circulent autour du continent américain ?",
+          "**Caraïbes anglophones** : anciennes colonies britanniques (Jamaïque, Trinité-et-Tobago, Barbade…), indépendantes depuis les années 1960, au rayonnement mondial (reggae, cricket, Derek Walcott, prix Nobel 1992).",
+          "**Porto Rico** : territoire des États-Unis depuis 1898 ; ses habitants sont **citoyens américains** depuis 1917 mais ne votent pas à l'élection présidentielle. Devenir le **51e État** ? Le débat dure.",
+          "**Pôle d'attraction nord-américain** : le **rêve américain**, l'économie et la culture des États-Unis attirent, mais les influences vont aussi dans l'autre sens (cultures latino et caribéenne).",
+          "**Vancouver et Seattle** : deux villes du **Pacific Northwest**, à environ 200 km l'une de l'autre, de part et d'autre de la frontière : beaucoup de points communs, des choix de société différents."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "What reciprocal influences create a cultural permeability, sometimes unequal, around the American continent?\n\nPermeability = la perméabilité : les cultures « passent » d'un pays à l'autre. Unequal = inégale : les États-Unis influencent plus qu'ils ne sont influencés, mais pas toujours."
+      },
+      {
+        "type": "carte",
+        "center": "English-speaking Americas",
+        "branches": [
+          { "title": "The Caribbean", "items": ["Jamaica, Trinidad, Barbados", "slavery and sugar", "independence in the 1960s", "reggae, calypso, cricket"] },
+          { "title": "Puerto Rico", "items": ["US territory since 1898", "US citizens since 1917", "no presidential vote", "51st state?"] },
+          { "title": "North American magnet", "items": ["American Dream", "migration", "soft power", "USMCA"] },
+          { "title": "Vancouver and Seattle", "items": ["Pacific Northwest", "tech and ports", "Cascadia", "two models"] }
+        ]
+      },
+      { "type": "partie", "title": "Les Caraïbes dans les Amériques et le monde", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Des îles au rayonnement mondial",
+        "text": "Les **Caraïbes anglophones** (the English-speaking Caribbean, autrefois appelées West Indies) sont d'anciennes colonies britanniques : **Jamaïque**, **Trinité-et-Tobago**, **Barbade**, **Bahamas**, **Sainte-Lucie**… ainsi que le **Belize** et le **Guyana** sur le continent. Leur histoire est marquée par les **plantations de canne à sucre** et l'**esclavage**, aboli dans l'Empire britannique par une loi de 1833 ; des travailleurs venus d'Inde (indentured labourers) sont ensuite recrutés, surtout à Trinité et au Guyana. D'où des sociétés très métissées, où l'on parle anglais et des **créoles** (comme le patois jamaïcain).\n\nLes indépendances arrivent à partir de **1962** (Jamaïque, Trinité-et-Tobago), puis **1966** (Barbade). En **2021**, la Barbade devient une **république** et cesse d'avoir le monarque britannique comme chef d'État ; la chanteuse **Rihanna** y est alors nommée héroïne nationale. Les pays de la région coopèrent au sein de la **CARICOM** (Communauté caribéenne, 1973).\n\nCes petites îles ont une influence mondiale : le **reggae** de **Bob Marley** (Jamaïque), le **calypso** et le **steelpan** de Trinité, le **cricket** des West Indies, le sprinteur **Usain Bolt**. Le **hip-hop** est né dans le Bronx dans les années 1970 lors de fêtes animées par **DJ Kool Herc**, né en Jamaïque. En littérature, **Derek Walcott** (Sainte-Lucie, prix Nobel 1992) et **V. S. Naipaul** (Trinité, prix Nobel 2001) ont fait connaître la région. Sa diaspora est importante au Royaume-Uni (Windrush generation), aux États-Unis et au Canada."
+      },
+      { "type": "partie", "title": "Porto Rico : le 51e État ?", "subtitle": "Objet d'étude" },
+      {
+        "type": "chronologie",
+        "title": "Repères : Porto Rico et les États-Unis",
+        "items": [
+          { "date": "1493-1898", "event": "**Colonie espagnole** pendant quatre siècles : l'espagnol reste la langue principale de l'île." },
+          { "date": "1898", "event": "Après la **guerre hispano-américaine**, l'Espagne cède Porto Rico aux États-Unis (traité de Paris)." },
+          { "date": "1917", "event": "**Jones Act** : les Portoricains deviennent **citoyens américains**." },
+          { "date": "1952", "event": "Porto Rico devient un **Commonwealth** (État libre associé) avec sa propre constitution." },
+          { "date": "2016", "event": "Face à une dette énorme, le Congrès crée un conseil de contrôle budgétaire (loi PROMESA)." },
+          { "date": "2017", "event": "L'ouragan **Maria** ravage l'île ; la lenteur de l'aide fédérale est vivement critiquée." },
+          { "date": "2012-2024", "event": "Quatre **référendums non contraignants** (2012, 2017, 2020, 2024) : l'option « devenir un État » arrive en tête, mais seul le **Congrès** peut décider." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un statut à part",
+        "text": "Porto Rico est un **territoire** (territory) des États-Unis, pas un État. Ses habitants sont citoyens américains, utilisent le dollar et peuvent s'installer librement sur le continent, mais tant qu'ils vivent sur l'île, ils **ne votent pas à l'élection présidentielle** et n'ont au Congrès qu'un délégué **sans droit de vote** (Resident Commissioner). Certains y voient une forme de **colonialisme**.\n\nTrois options s'opposent : devenir le **51e État** (statehood), rester un **Commonwealth**, ou choisir l'**indépendance** ou la libre association. La culture portoricaine, hispanophone, rayonne pourtant aux États-Unis : la salsa et le **reggaeton**, la comédie musicale **West Side Story** (1957), l'œuvre de **Lin-Manuel Miranda**, d'origine portoricaine. Aujourd'hui, plus de Portoricains vivent sur le continent (notamment à New York, d'où le mot **Nuyorican**) que sur l'île."
+      },
+      { "type": "partie", "title": "Le pôle d'attraction nord-américain", "subtitle": "Objet d'étude" },
+      {
+        "type": "texte",
+        "title": "Attirer et être transformé",
+        "text": "Les États-Unis attirent par leur économie, leurs universités, Hollywood et la promesse du **rêve américain** (American Dream), expression popularisée par l'historien James Truslow Adams en 1931 : chacun pourrait réussir par son travail. Cette influence culturelle et économique s'appelle le **soft power**. Les trois pays d'Amérique du Nord sont liés par un accord de libre-échange : l'**ALENA** (NAFTA, 1994), remplacé en 2020 par l'**USMCA** (accord États-Unis-Mexique-Canada).\n\nMais l'attraction est **inégale** : migrants des Caraïbes et d'Amérique centrale qui risquent leur vie, frontière de plus en plus surveillée, fuite des cerveaux (brain drain) des petites îles vers le Nord. Et les influences circulent dans les deux sens : près d'un Américain sur cinq est **hispanique**, l'espagnol est très parlé, la musique latino et caribéenne fait partie de la culture populaire américaine, et l'argent envoyé par les migrants à leur famille (remittances) fait vivre une partie des économies de la région."
+      },
+      { "type": "partie", "title": "Vancouver et Seattle : regards croisés", "subtitle": "Objet d'étude" },
+      {
+        "type": "tableau",
+        "title": "Deux villes jumelles du Pacific Northwest",
+        "columns": ["", "Vancouver (Canada)", "Seattle (États-Unis)"],
+        "rows": [
+          ["Situation", "Colombie-Britannique, premier port du Canada", "État de Washington, sur le Puget Sound"],
+          ["Symboles", "Jeux olympiques d'hiver de 2010, Stanley Park", "Space Needle, construite pour l'Exposition universelle de 1962"],
+          ["Économie", "Port, tourisme, cinéma (surnom : Hollywood North)", "Aéronautique (Boeing, fondé à Seattle en 1916), géants du numérique (Amazon, Microsoft dans la région)"],
+          ["Culture", "Ville très multiculturelle, grandes communautés d'origine asiatique", "Berceau du grunge (Nirvana, Pearl Jam), ville natale de Jimi Hendrix, premier Starbucks (1971)"],
+          ["Défis communs", "Logement parmi les plus chers d'Amérique du Nord, sans-abrisme, drogues", "Coût du logement, inégalités liées au boom technologique"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Si proches, si différentes",
+        "text": "Les deux villes partagent un paysage (océan, montagnes, forêts, pluie), un héritage autochtone (les peuples **Coast Salish** ; Seattle porte le nom du chef **Si'ahl**) et une ouverture sur l'Asie par leurs ports. Certains parlent même d'une région commune, la **Cascadia**. Toutes deux accueillent des matchs de la **Coupe du monde de football 2026**, organisée par le Canada, les États-Unis et le Mexique.\n\nMais la frontière sépare deux modèles : au Canada, système de santé public et contrôle strict des armes ; aux États-Unis, assurance santé surtout privée. Face à la drogue, Vancouver a ouvert en 2003 **Insite**, la première salle de consommation supervisée d'Amérique du Nord. À la frontière, l'**Arche de la paix** (Peace Arch, 1921) célèbre la longue amitié entre les deux pays."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "the Caribbean / Caribbean (adj.)", "definition": "les Caraïbes / caribéen" },
+          { "term": "a plantation / sugar cane", "definition": "une plantation / la canne à sucre" },
+          { "term": "slavery / to abolish", "definition": "l'esclavage / abolir" },
+          { "term": "an indentured labourer", "definition": "un travailleur engagé sous contrat (après l'abolition)" },
+          { "term": "to gain independence", "definition": "accéder à l'indépendance" },
+          { "term": "a republic / a head of state", "definition": "une république / un chef d'État" },
+          { "term": "a diaspora", "definition": "une diaspora, une communauté dispersée hors de son pays" },
+          { "term": "a territory / statehood", "definition": "un territoire / le statut d'État (fédéré)" },
+          { "term": "to cast a vote / voting rights", "definition": "voter / le droit de vote" },
+          { "term": "a non-binding referendum", "definition": "un référendum non contraignant" },
+          { "term": "a magnet / to attract", "definition": "un aimant, un pôle d'attraction / attirer" },
+          { "term": "soft power", "definition": "l'influence par la culture et l'économie, sans la force" },
+          { "term": "brain drain", "definition": "la fuite des cerveaux" },
+          { "term": "remittances", "definition": "l'argent envoyé par les migrants à leur famille" },
+          { "term": "a free trade agreement", "definition": "un accord de libre-échange" },
+          { "term": "cross-border", "definition": "transfrontalier" },
+          { "term": "affordable housing", "definition": "le logement abordable" },
+          { "term": "permeability / to permeate", "definition": "la perméabilité / imprégner, se répandre dans" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Structures utiles pour comparer",
+        "columns": ["Pour…", "Structure", "Exemple"],
+        "rows": [
+          ["Comparer", "as… as / not as… as", "Seattle is not as multicultural as Vancouver."],
+          ["Opposer deux éléments", "whereas / while", "Canadians have public healthcare, whereas most Americans rely on private insurance."],
+          ["Souligner un point commun", "both… and / like", "Both Vancouver and Seattle are major Pacific ports."],
+          ["Exprimer une hypothèse", "If + prétérit, would", "If Puerto Rico became a state, it would elect two senators."],
+          ["Insister sur la durée", "present perfect + since / for", "Puerto Ricans have been US citizens since 1917."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Caribbean** : deux prononciations correctes, /ˌkærɪˈbiːən/ (accent sur bi) ou /kəˈrɪbiən/ ; attention à l'orthographe (un r, deux b).",
+          "**America** désigne souvent les États-Unis en anglais ; pour le continent, dis **the Americas** ou **the American continent**.",
+          "Porto Rico s'écrit **Puerto Rico** en anglais ; ses habitants sont des **Puerto Ricans**.",
+          "**A state** (un État fédéré des États-Unis) ≠ **a territory** ; « l'État » au sens du gouvernement se dit **the state** ou **the government**.",
+          "N'écris pas *Jamaïca* : c'est **Jamaica**, et l'adjectif est **Jamaican**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Vrai ou faux ? Justifie en anglais. a) Puerto Ricans living on the island can vote for the US President. b) Barbados became a republic in 2021. c) Seattle is in Canada.", "answer": "a) False: they are US citizens but they cannot vote in presidential elections while they live on the island. b) True: Barbados removed the British monarch as head of state in 2021. c) False: Seattle is in Washington State, in the USA ; Vancouver is in Canada." },
+          { "question": "Complète avec : remittances, diaspora, statehood, brain drain. a) Many Puerto Ricans want … . b) The Jamaican … is large in London and New York. c) … help families who stayed at home. d) When doctors leave small islands, we talk about a … .", "answer": "a) statehood ; b) diaspora ; c) Remittances ; d) brain drain." },
+          { "question": "Traduis : « Les Portoricains sont citoyens américains depuis 1917, alors que Porto Rico n'est pas un État. »", "answer": "Puerto Ricans have been US citizens since 1917, whereas (ou although) Puerto Rico is not a state. Present perfect + since pour une situation qui dure ; whereas pour opposer." },
+          { "question": "Compare Vancouver et Seattle en 4 phrases en anglais, avec au moins deux structures de comparaison.", "answer": "Exemple : Both Vancouver and Seattle are located in the Pacific Northwest, between the ocean and the mountains. Seattle is home to tech giants, whereas Vancouver is famous for its film industry. Housing is as expensive in Vancouver as in Seattle, which is a major problem for young people. However, Canadians enjoy public healthcare, while most Americans depend on private insurance." },
+          { "question": "Expression (100 à 120 mots) : « Should Puerto Rico become the 51st state? » Donne des arguments pour et contre, puis ton avis.", "answer": "Exemple : Puerto Rico has been a US territory since 1898, and its inhabitants have been US citizens since 1917. If it became a state, Puerto Ricans would be able to vote for the President and would elect members of Congress, which seems fair for citizens. They might also receive more federal funds, which could help after disasters like Hurricane Maria. On the other hand, some people fear that the island would lose part of its Spanish-speaking identity, and others prefer independence. In my opinion, the most important thing is that Puerto Ricans decide for themselves and that Congress respects their choice." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Depuis quand les Portoricains sont-ils citoyens américains ?", "choix": ["1898", "1917", "1952", "2017"], "reponse": 1, "explication": "Le Jones Act de 1917 leur accorde la citoyenneté ; l'île est américaine depuis 1898." },
+    { "question": "Quel écrivain de Sainte-Lucie a reçu le prix Nobel de littérature en 1992 ?", "choix": ["V. S. Naipaul", "Bob Marley", "Derek Walcott", "Lin-Manuel Miranda"], "reponse": 2, "explication": "Derek Walcott, poète et dramaturge ; V. S. Naipaul (Trinité) l'a reçu en 2001." },
+    { "question": "Quel pays des Caraïbes est devenu une république en 2021 ?", "choix": ["La Barbade", "La Jamaïque", "Les Bahamas", "Porto Rico"], "reponse": 0, "explication": "La Barbade a remplacé le monarque britannique par un président comme chef d'État." },
+    { "question": "Que signifie « remittances » ?", "choix": ["Des remises de prix", "Des droits de douane", "Des expulsions", "L'argent envoyé par les migrants à leur famille"], "reponse": 3, "explication": "Ces transferts d'argent sont vitaux pour de nombreuses économies des Caraïbes et d'Amérique centrale." },
+    { "question": "Pour quel événement la Space Needle de Seattle a-t-elle été construite ?", "choix": ["Les JO d'hiver de 2010", "L'Exposition universelle de 1962", "La Coupe du monde 2026", "L'Expo 86"], "reponse": 1, "explication": "Elle a été construite pour l'Exposition universelle de 1962. Les JO de 2010 et l'Expo 86 ont eu lieu à Vancouver." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Puerto Ricans are US citizens since 1917.", "Puerto Ricans were US citizens since 1917.", "Puerto Ricans have been US citizens since 1917.", "Puerto Ricans had US citizens since 1917."], "reponse": 2, "explication": "Situation qui dure depuis un point de départ : present perfect + since." },
+    { "question": "Qui peut décider que Porto Rico devienne un État ?", "choix": ["Le Congrès des États-Unis", "Le gouverneur de Porto Rico seul", "La Cour suprême seule", "Les Nations unies"], "reponse": 0, "explication": "Les référendums portoricains ne sont pas contraignants : l'admission d'un nouvel État relève du Congrès." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "Ballotpedia : référendum sur le statut de Porto Rico (2024)", "url": "https://ballotpedia.org/Puerto_Rico_Statehood,_Independence,_or_Free_Association_Referendum_(2024)" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

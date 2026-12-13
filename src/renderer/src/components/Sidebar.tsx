@@ -1,5 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { PictureInPicture2, RefreshCw, Search, Settings as SettingsIcon } from 'lucide-react'
+import { portalEnabled } from '../portal/site'
+import { AppSwitch } from './AppSwitch'
 import type { SyncStatus } from '../../../shared/types'
 import logo from '../assets/logo.png'
 import { useApp } from '../lib/context'
@@ -40,6 +42,9 @@ export function Sidebar(): ReactNode {
         <img src={logo} alt="" width={26} height={26} />
         <span>Sacado</span>
       </div>
+
+      {/* Site : retour aux fiches de révision (portail) d'un clic, au même endroit que de l'autre côté. */}
+      {portalEnabled() && <AppSwitch side="ecole" school={account.provider === 'pronote' ? 'pronote' : 'ed'} onSame={() => navigate('accueil')} />}
 
       <button className="search-trigger" onClick={openPalette}>
         <Search size={15} />

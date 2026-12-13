@@ -2,6 +2,7 @@ import { useEffect, useState, type CSSProperties, type FormEvent, type ReactNode
 import {
   ArrowLeft,
   Bell,
+  BookOpen,
   BookOpenCheck,
   ChevronRight,
   Cloud,
@@ -49,6 +50,7 @@ import { api } from '../lib/hooks'
 import { providerName } from '../lib/provider'
 import { isDesktop, thisDevice } from '../lib/platform'
 import { siteConcerned, useSiteDetection } from '../lib/teacherSite'
+import { portalEnabled } from '../portal/site'
 
 const HUES = [0, 20, 38, 55, 95, 130, 160, 190, 210, 230, 265, 290, 315, 340]
 
@@ -269,6 +271,13 @@ interface SectionDef {
   summary: string
   content: ReactNode
 }
+
+/** Les rubriques rangées en sections (la rubrique Compte est la carte du profil, en haut). */
+const SETTINGS_GROUPS: { title: string; ids: SectionId[] }[] = [
+  { title: 'Mon école', ids: ['synchro', 'alertes', 'site'] },
+  { title: 'Révisions', ids: ['revisions', 'cloud'] },
+  { title: 'L’appli', ids: ['apparence', 'windows'] }
+]
 
 const PROVIDER_LABEL: Record<AiProvider, string> = { local: 'IA gratuite sur ton PC', gemini: 'Gemini', claude: 'Claude' }
 
@@ -678,20 +687,45 @@ export function Settings(): ReactNode {
         </span>
         <ChevronRight size={18} className="settings-chevron" />
       </button>
-      <nav className="settings-cats" aria-label="Rubriques des paramètres">
-        {visible
-          .filter((x) => x.id !== 'compte')
-          .map((x) => (
-            <button key={x.id} className="settings-cat" style={{ '--h': x.hue } as CSSProperties} onClick={() => navigate('parametres', { section: x.id })}>
-              <span className="settings-cat-icon">{x.icon}</span>
+      {SETTINGS_GROUPS.map((g) => {
+        const items = g.ids.map((id) => visible.find((x) => x.id === id)).filter((x): x is SectionDef => !!x)
+        if (!items.length) return null
+        return (
+          <section key={g.title} className="settings-group">
+            <h2 className="settings-group-title">{g.title}</h2>
+            <nav className="settings-cats" aria-label={g.title}>
+              {items.map((x) => (
+                <button key={x.id} className="settings-cat" style={{ '--h': x.hue } as CSSProperties} onClick={() => navigate('parametres', { section: x.id })}>
+                  <span className="settings-cat-icon">{x.icon}</span>
+                  <span className="settings-cat-text">
+                    <strong>{x.title}</strong>
+                    <span>{x.summary}</span>
+                  </span>
+                  <ChevronRight size={18} className="settings-chevron" />
+                </button>
+              ))}
+            </nav>
+          </section>
+        )
+      })}
+      {/* Site : le compte Sacado (fiches de révision, matières, méthode) est sur le portail. */}
+      {portalEnabled() && (
+        <section className="settings-group">
+          <h2 className="settings-group-title">Sacado</h2>
+          <nav className="settings-cats" aria-label="Sacado">
+            <a className="settings-cat" style={{ '--h': 24 } as CSSProperties} href="/compte">
+              <span className="settings-cat-icon">
+                <BookOpen size={19} />
+              </span>
               <span className="settings-cat-text">
-                <strong>{x.title}</strong>
-                <span>{x.summary}</span>
+                <strong>Mon compte Sacado</strong>
+                <span>Fiches de révision, mes matières, ma méthode</span>
               </span>
               <ChevronRight size={18} className="settings-chevron" />
-            </button>
-          ))}
-      </nav>
+            </a>
+          </nav>
+        </section>
+      )}
       {about}
     </div>
   )

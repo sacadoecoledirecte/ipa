@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "id": "francais-bac/ecrit-modalites-et-bareme",
+  "titre": "L'écrit du bac de français : sujets, durée et barème",
+  "theme": "L'écrit",
+  "resume": "Ce qui t'attend à l'écrit des épreuves anticipées de français de juin 2027 : durée, coefficient, sujets au choix en voie générale et en voie technologique, barème et place de la maîtrise de la langue.",
+  "dureeMin": 20,
+  "motsCles": ["épreuves anticipées de français", "EAF", "bac de français", "épreuve écrite", "commentaire", "dissertation", "contraction de texte", "essai", "barème", "maîtrise de la langue"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'écrit dure **4 heures** et a un **coefficient 5**, en voie générale comme en voie technologique.",
+          "Voie générale : **commentaire** d'un texte littéraire **ou dissertation** sur une œuvre au programme et son parcours associé.",
+          "Voie technologique : **commentaire** (le sujet te guide) **ou contraction de texte suivie d'un essai**.",
+          "Chaque production est notée **sur 20** ; en voie technologique, la contraction compte pour 10 points et l'essai pour 10 points.",
+          "La **maîtrise de la langue** fait partie de la note : une copie défaillante sur l'ensemble des aspects de la langue ne peut pas avoir la moyenne."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "À savoir",
+        "text": "Ces règles viennent de la note de service du 11 septembre 2026, publiée au Bulletin officiel spécial n° 4 du 17 septembre 2026. Elle s'applique depuis l'année scolaire 2026-2027 : elle concerne donc les élèves de 1re qui passent les épreuves anticipées en **juin 2027** (épreuves comptées pour la session 2028 du baccalauréat). Elle remplace la note de service de 2020 : vérifie la date des annales et des fiches que tu utilises."
+      },
+      {
+        "type": "tableau",
+        "title": "Les sujets selon ta voie",
+        "columns": ["Exercice", "Voie générale", "Voie technologique"],
+        "rows": [
+          ["Commentaire", "Sur un texte littéraire lié à un objet d'étude du programme de 1re ; le texte n'est pas extrait d'une œuvre au programme. Noté sur 20.", "Même principe, mais le sujet est formulé pour te guider (axes de lecture) et le texte ne relève jamais de l'objet d'étude « La littérature d'idées du XVIe au XVIIIe siècle ». Noté sur 20."],
+          ["Dissertation", "Trois sujets au choix, chacun en rapport avec une des œuvres du programme et son parcours associé. Noté sur 20.", "Pas de dissertation à l'écrit en voie technologique."],
+          ["Contraction + essai", "Pas de contraction en voie générale.", "Contraction au quart d'un texte d'environ 750 mots (littérature d'idées moderne ou contemporaine), puis essai sur une question liée à l'œuvre de littérature d'idées étudiée. 10 + 10 points."]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Ce que l'épreuve évalue",
+        "items": [
+          { "term": "Maîtrise de la langue et de l'expression", "definition": "Orthographe, construction des phrases, précision du vocabulaire, clarté et organisation du propos." },
+          { "term": "Lire, analyser, interpréter", "definition": "Comprendre le sens d'un texte, repérer ce qui le rend singulier et proposer une interprétation justifiée." },
+          { "term": "Culture littéraire", "definition": "Mobiliser ce que tu as étudié en cours (œuvres, parcours, textes) ainsi que tes lectures personnelles." },
+          { "term": "Construire une réflexion", "definition": "Organiser un raisonnement en t'appuyant sur des textes et en tenant compte d'autres points de vue que le tien." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Barème indicatif des correcteurs",
+        "columns": ["Niveau de la copie", "Commentaire ou dissertation (sur 20)", "Contraction ou essai (sur 10 chacun)"],
+        "rows": [
+          ["Très insuffisant", "1 à 6 points", "0 à 3 points"],
+          ["Insuffisant", "7 à 9 points", "4 à 5 points"],
+          ["Satisfaisant", "10 à 15 points", "6 à 7 points"],
+          ["Très satisfaisant", "16 à 20 points", "8 à 10 points"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Comment lire ce barème",
+        "text": "Ces fourchettes sont des **repères** donnés aux correcteurs dans les annexes de la note de service : une copie qui a des niveaux différents selon les compétences (par exemple de bonnes analyses mais une langue fragile) reçoit une note adaptée.\n\nLe fond et la forme ne sont pas séparés : la clarté et la correction de l'expression sont prises en compte dans l'évaluation globale de la copie."
+      },
+      {
+        "type": "liste",
+        "title": "La maîtrise de la langue : les quatre critères",
+        "items": [
+          "**Orthographe** : du « très insuffisant » (erreurs très fréquentes, même sur les accords sujet-verbe) au « très satisfaisant » (erreurs rares et isolées).",
+          "**Syntaxe** : des phrases correctement construites, voire riches (subordination, coordination), sans maladresses répétées.",
+          "**Lexique** : un vocabulaire précis, en particulier celui de l'analyse littéraire, employé à bon escient.",
+          "**Organisation de la réflexion** : un propos cohérent qui suit un fil conducteur perceptible.",
+          "Une note de service du même jour fixe, pour tous les examens, un minimum de **deux points** consacrés à la maîtrise de la langue dans chaque épreuve."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Gérer tes 4 heures (conseils)",
+        "steps": [
+          "Lis **tous** les sujets en entier avant de choisir (environ 10 minutes).",
+          "Choisis l'exercice pour lequel tu as le plus d'idées précises et de citations, pas celui qui « a l'air facile ».",
+          "Travaille au brouillon environ 1 h 30 : analyse du sujet ou du texte, idées, plan détaillé, introduction rédigée.",
+          "Rédige au propre environ 2 heures, en sautant une ligne entre l'introduction, les parties et la conclusion.",
+          "Garde 15 à 20 minutes pour te relire : accords, conjugaisons, homophones, ponctuation."
+        ],
+        "example": "En voie technologique, si tu choisis contraction et essai, une répartition possible : environ 1 h 30 pour la contraction (brouillon compris), 2 heures pour l'essai, 20 minutes de relecture. Ce sont des repères de travail, pas des règles officielles."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Traiter un sujet de dissertation sur une œuvre que tu n'as pas étudiée : choisis celui qui porte sur l'œuvre travaillée en classe.",
+          "Réciter un cours tout prêt au lieu de répondre au sujet posé.",
+          "Oublier d'indiquer le nombre de mots à la fin de la contraction : c'est obligatoire.",
+          "Négliger la langue : orthographe et syntaxe comptent dans tous les exercices.",
+          "Utiliser des ressources anciennes sans vérifier : certaines parlent d'un texte de contraction d'environ 1 000 mots, alors que la note de 2026 indique environ 750 mots."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pendant l'année, garde pour chaque œuvre étudiée 5 ou 6 citations courtes et précises.",
+          "Entraîne-toi à rédiger une introduction complète en 20 minutes.",
+          "Relis ta copie en plusieurs passages ciblés : d'abord les accords, puis les verbes, puis la ponctuation."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Tu es en 1re STMG. Quels exercices peux-tu choisir à l'écrit ?",
+            "answer": "Un commentaire de texte (le sujet te guide avec des axes de lecture) ou une contraction de texte suivie d'un essai. La dissertation n'est pas proposée en voie technologique."
+          },
+          {
+            "question": "Le texte à contracter compte 760 mots. Combien de mots dois-tu écrire ?",
+            "answer": "Le quart : 760 / 4 = 190 mots. Avec la marge de plus ou moins 10 % (19 mots), ta contraction doit compter entre 171 et 209 mots."
+          },
+          {
+            "question": "En voie générale, trois sujets de dissertation sont proposés. Lequel choisir ?",
+            "answer": "Chaque sujet est en rapport avec une des œuvres du programme et son parcours associé. Choisis celui qui porte sur l'œuvre que tu as étudiée en classe : c'est sur elle que tu as des exemples précis."
+          },
+          {
+            "question": "Pourquoi une copie aux idées intéressantes peut-elle quand même ne pas avoir la moyenne ?",
+            "answer": "Parce que la maîtrise de la langue fait partie de l'évaluation : la note de service précise qu'une copie défaillante sur l'ensemble des aspects de la maîtrise de la langue (orthographe, syntaxe, lexique, organisation) ne peut pas avoir la moyenne."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle est la durée de l'épreuve écrite de français ?",
+      "choix": ["2 heures", "3 heures", "4 heures", "5 heures"],
+      "reponse": 2,
+      "explication": "L'épreuve écrite dure 4 heures, dans les deux voies."
+    },
+    {
+      "question": "Quel est le coefficient de l'écrit de français ?",
+      "choix": ["5", "2", "8", "10"],
+      "reponse": 0,
+      "explication": "Coefficient 5 en voie générale comme en voie technologique (l'oral a aussi un coefficient 5)."
+    },
+    {
+      "question": "Quel exercice n'existe qu'en voie technologique ?",
+      "choix": ["Le commentaire", "La dissertation", "L'explication linéaire", "La contraction suivie d'un essai"],
+      "reponse": 3,
+      "explication": "La contraction de texte suivie d'un essai est propre à la voie technologique."
+    },
+    {
+      "question": "Sur quoi porte la dissertation en voie générale ?",
+      "choix": ["Sur un texte inconnu", "Sur une œuvre au programme et son parcours associé", "Sur un thème d'actualité", "Sur une question de grammaire"],
+      "reponse": 1,
+      "explication": "Elle porte sur une question littéraire liée à l'une des œuvres du programme et à son parcours associé."
+    },
+    {
+      "question": "En voie technologique, comment sont répartis les points de la contraction et de l'essai ?",
+      "choix": ["5 + 15", "15 + 5", "8 + 12", "10 + 10"],
+      "reponse": 3,
+      "explication": "La contraction est notée sur 10 et l'essai sur 10."
+    },
+    {
+      "question": "Le texte du commentaire peut-il être extrait d'une œuvre au programme ?",
+      "choix": ["Oui, toujours", "Non, jamais", "Seulement en voie générale", "Seulement en voie technologique"],
+      "reponse": 1,
+      "explication": "La note de service précise que le texte proposé pour le commentaire n'est pas extrait d'une des œuvres au programme."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "BO spécial n° 4 du 17 septembre 2026 (PDF complet, dont la note sur la maîtrise de la langue)", "url": "https://www.education.gouv.fr/sites/default/files/document/20260917boenjsspe4pdf-520753.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

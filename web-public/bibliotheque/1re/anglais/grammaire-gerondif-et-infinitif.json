@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-gerondif-et-infinitif",
+  "titre": "Grammaire : gérondif (V-ing) ou infinitif (to + base verbale) ?",
+  "theme": "Grammaire",
+  "resume": "Le gérondif sujet, complément et après une préposition (look forward to doing), les verbes suivis de V-ing ou de to, want somebody to, les verbes qui changent de sens (remember, stop, try), l'infinitif de but : règles, listes, pièges et exercices.",
+  "dureeMin": 35,
+  "motsCles": ["gérondif", "V-ing", "infinitif", "to + base verbale", "want sb to", "look forward to", "remember", "stop", "try", "infinitif de but", "verbes de perception", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le **gérondif** (V-ing) est un verbe employé comme un **nom** : il peut être **sujet** (Reading is fun), **complément**, et il suit toujours une **préposition** (interested in learning).",
+          "Certains verbes sont suivis de **V-ing** (enjoy, avoid, mind…), d'autres de **to + base verbale** (want, decide, hope…) : il faut les apprendre.",
+          "« Je veux que tu viennes » = **I want you to come** : verbe + complément + to + base verbale, jamais *I want that you come*.",
+          "**Remember, forget, stop, try, regret** changent de sens selon qu'ils sont suivis de V-ing ou de to.",
+          "Le but s'exprime avec **to** ou **in order to** + base verbale, jamais *for to*."
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Le gérondif, un verbe-nom",
+        "text": "On emploie V-ing quand le verbe joue le rôle d'un **nom** : en **sujet** de la phrase, en **complément**, et toujours **après une préposition** (in, on, at, of, about, without, before, after, instead of, by…). Attention aux expressions où **to** est une **préposition** et non la marque de l'infinitif : look forward to, be used to, get used to, object to, when it comes to.",
+        "example": "Learning a language takes time. (sujet)\nShe is good at drawing. / He left without saying goodbye. (après préposition)\nI'm looking forward to meeting you. (to = préposition)\nYou can save energy by switching off the lights. (by + V-ing = en faisant)"
+      },
+      {
+        "type": "tableau",
+        "title": "Verbes suivis de V-ing ou de to",
+        "columns": ["Suivis de V-ing", "Suivis de to + base verbale"],
+        "rows": [
+          ["enjoy, avoid, finish, keep (on)", "want, would like, hope, expect"],
+          ["mind, consider, suggest, imagine", "decide, plan, intend, choose"],
+          ["admit, deny, risk, miss", "promise, refuse, agree, offer"],
+          ["practise, can't stand, can't help", "manage, fail, afford, learn"],
+          ["it's worth, it's no use, feel like", "seem, appear, tend, deserve"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Verbe + complément + to + base verbale",
+        "text": "Après **want, would like, expect, ask, tell, allow, encourage, advise, force, persuade, need, help**, quand l'action est faite par une **autre personne**, on emploie : verbe + **complément** (nom ou pronom complément : me, him, them…) + **to** + base verbale. C'est la traduction de « que + subjonctif » après les verbes de volonté.",
+        "example": "I want you to come. (je veux que tu viennes)\nThe government expects companies to cut emissions.\nWould you like me to help you?\nThe teacher encouraged us to take part in the debate."
+      },
+      {
+        "type": "tableau",
+        "title": "Verbes qui changent de sens",
+        "columns": ["Verbe", "+ V-ing", "+ to + base verbale"],
+        "rows": [
+          ["remember", "se souvenir d'avoir fait : I remember visiting Edinburgh as a child.", "ne pas oublier de faire : Remember to lock the door."],
+          ["forget", "oublier avoir fait : I'll never forget seeing the Northern Lights.", "oublier de faire : I forgot to call her."],
+          ["stop", "arrêter de faire : He stopped smoking.", "s'arrêter pour faire : He stopped to smoke."],
+          ["try", "essayer (pour voir) : Try adding some salt.", "s'efforcer de : I tried to open the window, but it was stuck."],
+          ["regret", "regretter d'avoir fait : I regret saying that.", "regretter de devoir annoncer : We regret to inform you that…"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Autres repères utiles",
+        "items": [
+          "**Like, love, hate, prefer** + V-ing ou to (peu de différence) ; mais **would like / would love / would prefer** + **to** : I'd like to go.",
+          "**But** : to / in order to / so as to + base verbale : She moved to London to find a job. Négation : in order not to, so as not to.",
+          "**Verbes de perception** (see, hear, watch, feel) + complément + **base verbale** (action vue en entier) ou **V-ing** (action en cours) : I saw him cross the street. / I saw him crossing the street.",
+          "**Make** et **let** + complément + base verbale sans to : They made me wait. / Let me explain.",
+          "Adjectif + **to** : It's difficult to understand. / I'm happy to help."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*I look forward to meet you* est faux → I look forward to **meeting** you.",
+          "*I want that you come* est faux → I want **you to come**.",
+          "*She went to the library for to study* est faux → She went to the library **to study**.",
+          "*Smoke is bad for health* (au sens de « fumer ») → **Smoking** is bad for your health.",
+          "*He suggested to go* est faux → He suggested **going** (ou suggested that we go)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "V-ing ou to ? a) I enjoy (travel). b) They decided (leave). c) Would you mind (open) the window? d) She managed (finish) on time. e) It's worth (visit) Vancouver.", "answer": "a) travelling ; b) to leave ; c) opening ; d) to finish ; e) visiting." },
+          { "question": "Traduis : « Mes parents veulent que je fasse des études de médecine, mais j'ai envie de devenir journaliste. »", "answer": "My parents want me to study medicine, but I feel like becoming a journalist (ou I'd like to become a journalist)." },
+          { "question": "Choisis et explique : a) Don't forget (to buy / buying) bread. b) I remember (to meet / meeting) her in 2019. c) On the way, we stopped (to have / having) lunch.", "answer": "a) to buy (ne pas oublier de faire) ; b) meeting (souvenir d'un fait passé) ; c) to have (s'arrêter pour déjeuner)." },
+          { "question": "Corrige : « Instead of take the car, I would like that you walk, it's good for keep fit. »", "answer": "Instead of taking the car, I would like you to walk; it's good for keeping fit (ou it's good to keep fit). (Préposition + V-ing ; would like + complément + to.)" },
+          { "question": "Complète avec un gérondif sujet : « … is one of the main causes of global warming. »", "answer": "Exemple : Burning fossil fuels is one of the main causes of global warming. (Le gérondif sujet prend un verbe au singulier.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « I'm looking forward to … from you. »", "choix": ["hear", "hearing", "to hear", "heard"], "reponse": 1, "explication": "To est ici une préposition : look forward to + V-ing." },
+    { "question": "« Je veux que tu partes » se dit :", "choix": ["I want that you leave.", "I want you leave.", "I want you to leave.", "I want you leaving."], "reponse": 2, "explication": "Want + complément + to + base verbale." },
+    { "question": "Quel verbe est suivi de V-ing ?", "choix": ["avoid", "decide", "hope", "promise"], "reponse": 0, "explication": "Avoid + V-ing ; decide, hope, promise + to." },
+    { "question": "« He stopped to talk to me » signifie :", "choix": ["Il a arrêté de me parler", "Il ne m'a jamais parlé", "Il continue de me parler", "Il s'est arrêté pour me parler"], "reponse": 3, "explication": "Stop + to = s'arrêter pour ; stop + V-ing = arrêter de." },
+    { "question": "Quelle phrase exprime correctement le but ?", "choix": ["She saved money for to buy a car.", "She saved money to buy a car.", "She saved money for buy a car.", "She saved money buying a car."], "reponse": 1, "explication": "Le but : to (ou in order to) + base verbale." },
+    { "question": "Complète : « … a new language opens many doors. »", "choix": ["Learning", "Learn", "To learning", "Learnt"], "reponse": 0, "explication": "Gérondif sujet : Learning a new language…" }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : verbs followed by -ing or infinitive", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive" },
+    { "titre": "British Council LearnEnglish : verbs followed by -ing or infinitive to change meaning", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

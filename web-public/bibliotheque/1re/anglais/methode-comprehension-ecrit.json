@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "anglais/methode-comprehension-ecrit",
+  "titre": "Méthode : la compréhension de l'écrit",
+  "theme": "Méthode",
+  "resume": "Comment lire un texte en anglais (article, extrait de roman, discours) et en rendre compte en français ou en anglais : modalités d'évaluation, stratégies de lecture, mots inconnus, implicite, compte rendu modèle et exercices.",
+  "dureeMin": 40,
+  "motsCles": ["compréhension de l'écrit", "compte rendu", "méthode", "lecture", "paratexte", "mots inconnus", "faux amis", "implicite", "point de vue", "évaluation", "contrôle continu", "bac"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En **1re**, l'anglais (LVA et LVB) compte pour le bac par le **contrôle continu** : tes **moyennes annuelles** de 1re et de terminale. Chaque contrôle de compréhension de l'écrit compte donc.",
+          "On te donne **un ou deux documents** écrits ; tu en **rends compte en français ou en anglais**, selon la consigne, de façon **libre** (compte rendu) ou **guidée** (questions).",
+          "On évalue trois choses : as-tu compris **le contexte** (qui parle, à qui, quand, pourquoi), **les idées et leurs liens** (le fil du texte), et **l'intention** de l'auteur (point de vue, ton, implicite) ?",
+          "Méthode en 4 temps : **paratexte** → **lecture globale** → **lecture détaillée** → **rédaction** du compte rendu, sans traduire mot à mot."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "À savoir",
+        "text": "Pour les candidats qui ne suivent pas les cours d'un lycée (candidats individuels), l'évaluation écrite de fin de 1re dure 1 h 30 : compréhension de l'écrit à partir d'un ou deux textes (2 300 à 4 000 signes au total), puis expression écrite, chaque partie notée sur 10. Ce format sert de modèle à beaucoup de contrôles en classe. À la fin de la terminale, ton niveau dans chaque activité (compréhension et expression, écrites et orales) est indiqué sur une **attestation de langues vivantes** (niveaux du CECRL : B2 visé en LVA, B1 en LVB)."
+      },
+      { "type": "partie", "title": "Lire efficacement", "subtitle": "Les étapes" },
+      {
+        "type": "methode",
+        "title": "Comprendre un texte en quatre étapes",
+        "steps": [
+          "**Le paratexte** (2 à 3 minutes) : titre, chapeau, source, date, auteur, illustration. Je fais des hypothèses : de quoi parle le texte ? de quel type de document s'agit-il (article, extrait de roman, discours, blog, tribune) ? à quel axe du programme peut-il se rattacher ?",
+          "**Première lecture globale**, sans m'arrêter sur les mots inconnus : je réponds aux questions **Who? What? Where? When? Why?** et je repère le thème principal grâce aux mots répétés et aux champs lexicaux.",
+          "**Deuxième lecture détaillée**, paragraphe par paragraphe : je résume chaque paragraphe en quelques mots dans la marge, je repère les **connecteurs** (but, however, therefore…) qui montrent la logique, les **dates** et les **chiffres**, les **personnes** citées et ce qu'elles pensent.",
+          "**L'intention et l'implicite** : qui s'exprime (narrateur, journaliste, témoin) ? donne-t-il des faits ou son opinion ? quel est le ton (ironique, indigné, nostalgique, humoristique) ? que veut-il faire penser au lecteur ?",
+          "**Je rédige** en suivant la consigne : langue demandée, longueur, questions à traiter. Je relis en vérifiant que je n'ai rien inventé."
+        ],
+        "example": "Exemple inventé pour la fiche. Titre : « The town that said no to cars ». Source : un quotidien britannique. Hypothèses : un article de presse sur une ville qui interdit ou limite les voitures ; axe possible : l'être humain et la nature. La lecture globale confirme : une petite ville (imaginaire) a fermé son centre aux voitures ; les habitants sont partagés."
+      },
+      {
+        "type": "liste",
+        "title": "Deviner le sens d'un mot inconnu",
+        "items": [
+          "Le **contexte** : la phrase et le paragraphe donnent souvent le sens. Si le mot n'empêche pas de comprendre l'idée, passe ton chemin.",
+          "Les **mots transparents** : government, crisis, to protest, population… se comprennent grâce au français.",
+          "La **composition** : rain + coat = raincoat (imperméable), washing + machine = washing machine.",
+          "La **dérivation** : un préfixe ou un suffixe change le sens d'un mot connu : unpleasant (dés-agréable), childhood (enfance), homeless (sans-abri), to rebuild (reconstruire), careful / careless.",
+          "La **nature du mot** : place dans la phrase, terminaison (-ly = adverbe, -ness = nom, -ed / -ing = forme verbale ou adjectif) ; savoir que c'est un verbe d'action ou un adjectif négatif suffit souvent."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Faux amis fréquents dans les textes",
+        "columns": ["Mot anglais", "Sens réel", "À ne pas confondre avec"],
+        "rows": [
+          ["actually", "en fait, en réalité", "actuellement = currently, nowadays"],
+          ["eventually", "finalement", "éventuellement = possibly"],
+          ["to realise", "se rendre compte", "réaliser (un projet) = to carry out, to achieve"],
+          ["sensible", "raisonnable, sensé", "sensible = sensitive"],
+          ["library", "bibliothèque", "librairie = bookshop"],
+          ["to pretend", "faire semblant", "prétendre = to claim"],
+          ["a journey", "un voyage, un trajet", "une journée = a day"],
+          ["to attend", "assister à", "attendre = to wait for"],
+          ["a lecture", "un cours magistral, une conférence", "une lecture = reading"],
+          ["deception", "tromperie", "déception = disappointment"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Repérer le point de vue et le ton",
+        "items": [
+          "**Faits** : chiffres, dates, verbes au prétérit ou au présent simple, sources citées (according to…, a report shows…).",
+          "**Opinion** : I think, I believe, in my view, modaux (should, must), adjectifs forts (shocking, outrageous, admirable), adverbes (unfortunately, surprisingly, obviously).",
+          "**Ironie** : décalage entre ce qui est dit et ce qui est pensé, guillemets autour d'un mot (« so-called »), exagération.",
+          "**Discours rapporté** : repère qui parle (verbe introducteur : claims, admits, warns, denies) ; le journaliste n'est pas forcément d'accord avec les personnes citées.",
+          "**Récit** : point de vue du narrateur (I = narrateur personnage ; he / she = narrateur extérieur), sentiments des personnages, retours en arrière (past perfect)."
+        ]
+      },
+      { "type": "partie", "title": "Rendre compte du texte", "subtitle": "Le compte rendu" },
+      {
+        "type": "methode",
+        "title": "Rédiger un compte rendu en français",
+        "steps": [
+          "**Présenter le document** en une phrase : nature, source, date, auteur, thème. « Ce document est un article de (nom du journal), publié en (année), qui traite de… »",
+          "**Restituer les informations essentielles** dans un ordre logique (pas forcément celui du texte) : situation, acteurs, faits, causes, conséquences.",
+          "**Rendre les points de vue** : qui pense quoi, avec des verbes variés (selon X, X affirme, regrette, dénonce, reconnaît).",
+          "**Dégager l'intention** de l'auteur et le ton du texte, si la consigne le demande : informer, dénoncer, faire réfléchir, émouvoir.",
+          "**Écrire avec tes propres mots** : pas de traduction mot à mot, pas de longues citations, aucune information inventée ni d'avis personnel (sauf si on te le demande)."
+        ],
+        "example": "Compte rendu de l'article inventé ci-dessus. Ce document est un article de presse britannique consacré à Glenbrook, petite ville qui a fermé son centre aux voitures. La mairie justifie cette décision par la pollution et la sécurité des enfants. Les commerçants sont d'abord hostiles, craignant de perdre des clients, mais un an plus tard, la plupart reconnaissent que la fréquentation a augmenté. Le journaliste semble favorable à l'expérience, tout en rappelant que les personnes âgées ont plus de mal à se déplacer."
+      },
+      {
+        "type": "exemple",
+        "title": "S'entraîner sur un court texte",
+        "statement": "Lis ce texte (rédigé pour la fiche), puis rends-en compte en français en 5 ou 6 lignes.\n\nWhen the library in Millbrook lost its funding last spring, many expected it to close for good. Instead, the community rallied around it. Retired teachers volunteered to keep it open on weekends, teenagers organised a book sale, and a local bakery donated its profits for a month. « It is the only free place where you can sit in the warm without buying anything », explains Sarah, a single mother of two. Not everyone agrees, though: some councillors argue that, given the cost-of-living crisis, the money should go to housing first. Yet the library has never been so busy.",
+        "solution": "Ce texte raconte comment les habitants de Millbrook ont sauvé leur bibliothèque après la suppression de son financement. Au lieu de la laisser fermer, la population s'est mobilisée : des enseignants retraités assurent les ouvertures le week-end, des adolescents ont organisé une vente de livres et une boulangerie a reversé ses bénéfices pendant un mois. Pour Sarah, mère célibataire, la bibliothèque est le seul lieu gratuit et chauffé où l'on peut rester sans consommer. Certains élus estiment toutefois qu'avec la crise du coût de la vie, l'argent devrait d'abord aller au logement. Le texte conclut que la bibliothèque n'a jamais été aussi fréquentée, ce qui souligne la réussite de cette solidarité (axe possible : diversité et inclusion, ou espace public)."
+      },
+      {
+        "type": "attention",
+        "title": "Erreurs qui coûtent des points",
+        "items": [
+          "**Traduire phrase par phrase** : c'est long, souvent faux, et ce n'est pas ce qu'on attend. On veut un compte rendu organisé.",
+          "**Paraphraser sans hiérarchiser** : tout mettre au même niveau. Commence par l'essentiel, puis les détails utiles.",
+          "**Inventer** ou ajouter ses connaissances personnelles dans un compte rendu : seules les informations du texte comptent.",
+          "**Confondre le journaliste et les personnes citées** : « some councillors argue » n'est pas l'avis de l'auteur.",
+          "**Oublier la consigne** : répondre en français alors qu'on demande l'anglais, ou dépasser largement la longueur demandée."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour gagner du temps",
+        "items": [
+          "Lis les **questions avant le texte** : elles te disent quoi chercher.",
+          "**Surligne avec deux couleurs** : une pour les faits, une pour les opinions.",
+          "Fais un **schéma rapide** (acteurs et flèches) quand le texte présente plusieurs personnes ou camps.",
+          "Garde **10 minutes** à la fin pour relire : orthographe des noms propres, chiffres, cohérence des temps."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Donne le sens de ces mots en t'aidant de leur formation : homelessness, unaffordable, to outnumber, breathtaking.", "answer": "homelessness = le fait d'être sans-abri (home + less + ness) ; unaffordable = trop cher, inabordable (un + afford + able) ; to outnumber = être plus nombreux que (out + number) ; breathtaking = à couper le souffle (breath + taking)." },
+          { "question": "Fait ou opinion ? a) The bridge was built in 1932. b) This decision is a disgrace. c) According to the police, 300 people attended. d) Surely, the mayor should resign.", "answer": "a) fait (date, verbe au passif au prétérit) ; b) opinion (nom très fort : disgrace = une honte) ; c) fait rapporté, attribué à une source (according to) ; d) opinion (surely, modal should)." },
+          { "question": "Traduis correctement : « Actually, he eventually realised that the library was closed. »", "answer": "En fait, il s'est finalement rendu compte que la bibliothèque était fermée. (Trois faux amis : actually, eventually, realise ; library = bibliothèque.)" },
+          { "question": "Dans le texte sur Millbrook, relève deux connecteurs qui marquent une opposition et explique leur rôle.", "answer": "Instead (au lieu de cela) oppose ce qu'on attendait (la fermeture) à ce qui s'est passé (la mobilisation). Though / Yet introduisent une nuance : tout le monde n'est pas d'accord, et pourtant la bibliothèque n'a jamais été aussi fréquentée." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment l'anglais de 1re compte-t-il pour le bac (candidats scolaires) ?", "choix": ["Par une épreuve finale de 4 heures", "Par le contrôle continu (moyennes annuelles)", "Il ne compte pas", "Par un oral unique en fin de 1re"], "reponse": 1, "explication": "Les LVA et LVB sont évaluées par le contrôle continu : moyennes annuelles de 1re et de terminale." },
+    { "question": "Que signifie « actually » ?", "choix": ["Actuellement", "Activement", "En fait", "Finalement"], "reponse": 2, "explication": "Actually = en fait ; actuellement = currently ou nowadays." },
+    { "question": "Par quoi commencer avant de lire le texte en détail ?", "choix": ["Le paratexte : titre, source, date, auteur", "La traduction du premier paragraphe", "Le dictionnaire pour chaque mot inconnu", "La conclusion de son compte rendu"], "reponse": 0, "explication": "Le paratexte permet de faire des hypothèses sur le contenu et le type de document." },
+    { "question": "Dans un compte rendu, que faut-il éviter ?", "choix": ["Présenter le document", "Indiquer qui pense quoi", "Respecter la langue demandée", "Ajouter des informations qui ne sont pas dans le texte"], "reponse": 3, "explication": "Le compte rendu restitue le texte : rien d'inventé, pas d'avis personnel sauf si la consigne le demande." },
+    { "question": "« Unpleasant » se comprend grâce à :", "choix": ["La composition", "La dérivation (préfixe un-)", "Un faux ami", "Le contexte seulement"], "reponse": 1, "explication": "Le préfixe un- donne le contraire : unpleasant = désagréable." },
+    { "question": "« Some critics argue that the plan is too expensive » exprime :", "choix": ["L'avis de certains critiques rapporté par l'auteur", "L'avis personnel de l'auteur", "Un fait chiffré", "Une question"], "reponse": 0, "explication": "Le verbe introducteur argue rapporte le point de vue d'autres personnes, pas forcément celui de l'auteur." }
+  ],
+  "sources": [
+    { "titre": "Évaluations ponctuelles de langues vivantes A et B (note de service, BO n° 30 du 23 juillet 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo30/MENE2618195N" },
+    { "titre": "Éduscol : modalités d'évaluation des langues vivantes au bac général et technologique", "url": "https://eduscol.education.gouv.fr/5664/modalites-d-evaluation-de-langues-vivantes-aux-baccalaureats-general-et-technologique-et-attestation-de-langues" },
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

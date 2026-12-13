@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "id": "anglais/methode-expression-orale",
+  "titre": "Méthode : l'expression orale et l'interaction",
+  "theme": "Méthode",
+  "resume": "Prendre la parole en anglais : exposé en continu, échange avec l'examinateur, débat et médiation. Format de l'oral de référence, critères, préparation en 10 minutes, phrases utiles, prononciation et exercices.",
+  "dureeMin": 40,
+  "motsCles": ["expression orale", "oral", "prise de parole en continu", "interaction", "médiation", "débat", "exposé", "prononciation", "accent de mot", "ETLV", "méthode", "bac"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En 1re, l'oral est évalué en **contrôle continu** : exposés, présentations de documents, débats, jeux de rôle. Il compte autant que l'écrit dans ton niveau.",
+          "L'oral de référence (évaluations ponctuelles de fin de cycle) dure **10 minutes**, après **10 minutes de préparation** : tu choisis entre **deux axes**, on te propose **deux documents** (images ou citations), tu expliques pendant **5 minutes au plus** lequel illustre le mieux l'axe et pourquoi, puis l'échange s'élargit.",
+          "Quatre critères : **parler en continu** (organiser et argumenter), **interagir** (réagir, relancer), **correction** (langue et prononciation compréhensibles), **richesse** (vocabulaire, structures).",
+          "Les clés : des **notes en mots-clés**, un propos **structuré** et relié à l'**axe**, des **références culturelles** précises, une voix claire avec les bons **accents de mots**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Voie technologique",
+        "text": "Dans la voie technologique, l'une des deux langues porte aussi l'**enseignement technologique en langue vivante (ETLV)**, évalué surtout à l'oral avec le professeur de spécialité. Dans le format de référence, l'oral d'ETLV dure 10 minutes sans préparation : une présentation de 5 minutes au plus, à partir de ressources que tu as produites (projet, organisation, fait social, situation professionnelle selon ta série), puis un entretien avec deux professeurs."
+      },
+      { "type": "partie", "title": "Parler en continu", "subtitle": "Préparer et présenter" },
+      {
+        "type": "methode",
+        "title": "Préparer un oral en 10 minutes",
+        "steps": [
+          "**Je choisis l'axe** que je connais le mieux (références, vocabulaire) plutôt que le document qui me plaît au premier regard.",
+          "**J'observe les deux documents** (2 minutes) : je les décris mentalement et je cherche leur lien avec l'axe et avec ce que j'ai étudié en classe.",
+          "**Je choisis** le document qui illustre le mieux l'axe et je trouve **deux ou trois raisons** ; je prévois aussi une phrase sur l'autre document pour comparer.",
+          "**Je note un plan en mots-clés**, jamais de phrases complètes (sinon je lis) : introduction / raisons + exemples / comparaison / conclusion.",
+          "**Je prépare ma première phrase** en entier : elle donne confiance. Et deux références culturelles précises (œuvre, date, personne) à placer.",
+          "**Je garde une minute** pour relire les mots difficiles à prononcer et prévoir les questions possibles."
+        ],
+        "example": "Axe choisi : Art et pouvoir. Documents : une photo de l'affiche Hope (2008) et une citation d'Orwell (« All animals are equal, but some animals are more equal than others »). Notes : intro = axe : art strengthens or challenges power / doc choisi = Orwell → challenges power, satire, Animal Farm 1945 / why = universal, warns against hypocrisy of leaders / other doc = Hope → art helps to win power / conclusion = art is never neutral."
+      },
+      {
+        "type": "exemple",
+        "title": "Le début d'une prise de parole modèle",
+        "statement": "À partir des notes ci-dessus, formule l'introduction et la première partie (environ une minute).",
+        "solution": "I have chosen the axis « Art and power ». This axis raises the question of how art can represent, strengthen or challenge those in power. Of the two documents, I think George Orwell's quotation illustrates it best. It comes from Animal Farm, a novel published in 1945, in which pigs take control of a farm after a revolution and then betray its ideals. The sentence « All animals are equal, but some animals are more equal than others » is ironic: it shows that leaders often claim equality while keeping privileges for themselves. That's why I find it so powerful: thanks to satire, literature can expose the hypocrisy of power. On the other hand, the Hope poster shows the opposite relationship: here, art was used to help a candidate win an election…"
+      },
+      { "type": "partie", "title": "Interagir et faire de la médiation", "subtitle": "Échanger avec l'examinateur ou en groupe" },
+      {
+        "type": "tableau",
+        "title": "Phrases utiles pour l'interaction",
+        "columns": ["Pour…", "Expressions"],
+        "rows": [
+          ["Gagner du temps", "That's an interesting question. / Let me think for a second. / Well, it depends."],
+          ["Faire répéter, clarifier", "Could you repeat the question, please? / Do you mean that…? / Sorry, I'm not sure I follow you."],
+          ["Donner son avis", "In my opinion, … / As far as I'm concerned, … / I'm convinced that…"],
+          ["Être d'accord", "I totally agree with you. / That's a valid point. / You're right about…"],
+          ["Être en désaccord poliment", "I see your point, but… / I'm not sure I agree. / Let's agree to disagree."],
+          ["Nuancer", "To some extent, … / It's true that…, yet… / On the one hand…, on the other hand…"],
+          ["Se reprendre", "Sorry, I mean… / Let me rephrase that. / What I wanted to say is…"],
+          ["Relancer le débat", "What do you think about…? / Can you give an example? / What would happen if…?"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La médiation : transmettre pour quelqu'un d'autre",
+        "text": "La **médiation** est une activité à part entière du programme : il s'agit de rendre accessible à quelqu'un une information qu'il ne comprend pas, par exemple résumer en anglais un texte lu en français (ou l'inverse), expliquer à un camarade une référence culturelle, ou présenter pour un public étranger une affiche, une chanson, une fête.\n\nPour réussir : **sélectionne** l'essentiel (pas tout traduire), **reformule** avec des mots simples, **explique** l'implicite culturel (qui est cette personne ? pourquoi cette date est importante ?), **vérifie** que ton interlocuteur a compris (Does that make sense? Is it clear?). Exemple : « Every year, on 17th March, people celebrate St Patrick's Day. It commemorates Saint Patrick, who, according to tradition, brought Christianity to Ireland, and today it is a celebration of Irish culture all over the world. »"
+      },
+      {
+        "type": "tableau",
+        "title": "Prononciation : les accents de mots à ne pas rater",
+        "columns": ["Mot", "Accent", "Remarque"],
+        "rows": [
+          ["photograph / photographer / photographic", "PHOtograph, phoTOgrapher, photoGRAPHic", "L'accent change avec le suffixe"],
+          ["develop, event, mistake", "deVELop, eVENT, misTAKE", "Pas d'accent sur la première syllabe"],
+          ["economy / economic", "eCOnomy, ecoNOmic", "Le suffixe -ic attire l'accent juste avant lui"],
+          ["a record / to record", "a REcord, to reCORD", "Nom : accent au début ; verbe : à la fin"],
+          ["to separate / separate (adj.)", "-ate prononcé /eɪt/ dans le verbe, /ɪt/ (ou /ət/) dans l'adjectif", "Règle citée par le programme (suffixe -ate)"],
+          ["comfortable, vegetable", "COMFtable, VEGtable", "Syllabes réduites à l'oral"],
+          ["walked, wanted, played", "/t/, /ɪd/, /d/", "-ed se prononce /ɪd/ seulement après t ou d"]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Erreurs fréquentes à l'oral",
+        "items": [
+          "**Lire ses notes** : l'examinateur veut t'entendre parler, pas réciter. Des mots-clés, et un regard vers lui.",
+          "**Décrire sans analyser** : la description doit servir ton argumentation, pas l'occuper entièrement.",
+          "**Oublier l'axe** : rappelle-le dans l'introduction et dans la conclusion.",
+          "**Le « h » muet à la française** : prononce le h de have, history, house ; mais pas celui de hour, honest, honour.",
+          "**Les questions de l'examinateur ne sont pas des pièges** : elles t'aident à développer. Réponds avec plus de deux mots."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour être à l'aise",
+        "items": [
+          "Prépare pour **chaque axe** une fiche de trois références précises et dix mots-clés : tu ne seras jamais pris au dépourvu.",
+          "**Enregistre-toi** sur ton téléphone pendant 3 minutes, puis réécoute : tu entendras tes hésitations et tes mots mal prononcés.",
+          "Utilise des **îlots de sécurité** : quelques phrases maîtrisées (I'd like to focus on…, This leads me to…) pour te donner le temps de réfléchir.",
+          "Une **erreur corrigée** (Sorry, I mean…) n'est pas pénalisante : elle montre que tu contrôles ta langue."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Réagis poliment en désaccord à : « Social networks only have negative effects on teenagers. »", "answer": "Exemple : I see your point, and it's true that some teenagers spend too much time on their phones. However, I'm not sure I agree that the effects are only negative: social networks also help young people keep in touch with friends abroad or discover causes they care about." },
+          { "question": "Fais de la médiation : explique en anglais, en 3 phrases, à un correspondant ce qu'est le 14 Juillet.", "answer": "Exemple : The 14th of July is France's national day. It commemorates the storming of the Bastille, a royal prison in Paris, on 14 July 1789, at the beginning of the French Revolution. Today, there is a military parade in Paris and fireworks all over the country." },
+          { "question": "Indique la syllabe accentuée : technology, technological, to present, a present, politics, political.", "answer": "techNOlogy, technoLOgical, to preSENT, a PREsent, POlitics, poLItical." },
+          { "question": "Formule une conclusion d'une ou deux phrases pour un oral sur l'axe L'être humain et la nature.", "answer": "Exemple : To conclude, these documents show that human beings can either exploit nature or learn to live in harmony with it. In my opinion, national parks like Yellowstone prove that protecting nature is possible, but it has become urgent with climate change." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans l'oral de référence, combien de temps dure la prise de parole en continu au maximum ?", "choix": ["2 minutes", "5 minutes", "10 minutes", "15 minutes"], "reponse": 1, "explication": "Le candidat explique pendant cinq minutes maximum quel document illustre le mieux l'axe ; l'entretien suit." },
+    { "question": "Que faut-il écrire au brouillon pendant la préparation ?", "choix": ["Tout le texte rédigé", "Rien du tout", "Des mots-clés et un plan", "Une traduction des documents"], "reponse": 2, "explication": "Des mots-clés évitent de lire et permettent de parler naturellement." },
+    { "question": "Quelle expression permet de faire répéter poliment ?", "choix": ["Could you repeat the question, please?", "What?", "Repeat!", "I don't care."], "reponse": 0, "explication": "Could you… please? est la forme polie adaptée à un examen." },
+    { "question": "Dans quel mot le h est-il muet ?", "choix": ["history", "house", "happy", "honest"], "reponse": 3, "explication": "Honest, hour, honour, heir ont un h muet ; ailleurs, on prononce le h." },
+    { "question": "Qu'est-ce que la médiation ?", "choix": ["Traduire mot à mot un texte", "Rendre une information accessible à quelqu'un qui ne la comprend pas", "Lire un texte à voix haute", "Corriger les erreurs d'un camarade"], "reponse": 1, "explication": "On sélectionne, reformule et explique (y compris l'implicite culturel) pour un interlocuteur." },
+    { "question": "Où est l'accent dans « photographer » ?", "choix": ["Sur la 1re syllabe (pho)", "Sur la 2e syllabe (to)", "Sur la 3e syllabe (gra)", "Sur la dernière syllabe (pher)"], "reponse": 1, "explication": "phoTOgrapher, mais PHOtograph et photoGRAPHic." }
+  ],
+  "sources": [
+    { "titre": "Évaluations ponctuelles de langues vivantes A et B (note de service, BO n° 30 du 23 juillet 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo30/MENE2618195N" },
+    { "titre": "Éduscol : grilles d'évaluation des compétences en langues vivantes", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/grilles-d-evaluation-des-competences-en-lva-b-c-97680.pdf" },
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

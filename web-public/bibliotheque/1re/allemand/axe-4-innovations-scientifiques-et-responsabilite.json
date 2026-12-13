@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "id": "allemand/axe-4-innovations-scientifiques-et-responsabilite",
+  "titre": "Axe 4 : Innovations scientifiques et responsabilité",
+  "theme": "Axes culturels",
+  "resume": "Grandes inventions et découvertes allemandes, responsabilité des scientifiques, femmes de science oubliées, rivalité Koch-Pasteur, industrie automobile en crise : vocabulaire traduit, repères vérifiés, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["innovations scientifiques","Erfindung", "Fortschritt", "Verantwortung", "Albert Einstein", "Lise Meitner", "Özlem Türeci", "BioNTech", "Robert Koch", "Pasteur", "Fritz Haber", "Dieselgate", "Die Physiker", "Wilhelm Röntgen"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Les pays germanophones ont donné au monde de grands savants, dont **Albert Einstein**. Mais l'usage des découvertes pose des **questions éthiques** : quelle est la **responsabilité** du scientifique ?",
+        "Quatre objets d'étude possibles : les **inventions allemandes** au service de l'humanité ; **Das Auto**, fleuron industriel ou modèle en crise ; **Lise Meitner, Özlem Türeci** : les femmes, grandes oubliées de la science ? ; **Koch contre Pasteur**, un duel scientifique franco-allemand.",
+        "Repères à connaître : **Gutenberg**, **Benz** (1886), **Röntgen** (1895), l'**aspirine** (1897), **Einstein**, **Fritz Haber** et les gaz de combat (1915), la **fission nucléaire** (1938), **Koch** (bacille de la tuberculose, 1882), **BioNTech** (2020), le **Dieselgate** (2015).",
+        "Pour en parler : le **passif** (Das Aspirin wurde 1897 entwickelt), **verantwortlich sein für + acc.**, **je … desto**, **einerseits … andererseits** et le **subjonctif II** pour imaginer."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**Fortschritt um jeden Preis?** Une même découverte peut sauver ou tuer : la chimie de Fritz Haber nourrit le monde (engrais) et produit des gaz de combat ; la fission nucléaire mène à la bombe atomique. La pièce **Die Physiker** du Suisse Friedrich Dürrenmatt (1962) pose la question : un savant peut-il cacher une découverte dangereuse ?" },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Wortschatz" },
+      { "type": "definitions", "title": "Chercher, inventer, découvrir", "items": [
+        { "term": "die Erfindung (-en) / erfinden (erfand, erfunden)", "definition": "l'invention / inventer. **Der Erfinder, die Erfinderin** : l'inventeur, l'inventrice." },
+        { "term": "die Entdeckung (-en) / entdecken", "definition": "la découverte / découvrir (ce qui existait déjà : un bacille, des rayons)." },
+        { "term": "forschen / die Forschung", "definition": "faire de la recherche / la recherche. **Der Forscher, die Forscherin** : le chercheur, la chercheuse. **An etwas (dat.) forschen** : faire des recherches sur." },
+        { "term": "die Wissenschaft (-en) / der Wissenschaftler (-)", "definition": "la science / le scientifique. **Wissenschaftlich** : scientifique." },
+        { "term": "der Fortschritt (-e)", "definition": "le progrès. **Fortschrittlich** : progressiste, avancé." },
+        { "term": "das Patent (-e) / patentieren lassen", "definition": "le brevet / faire breveter." },
+        { "term": "der Nobelpreis / jm den Nobelpreis verleihen", "definition": "le prix Nobel / décerner le prix Nobel à quelqu'un. **Den Nobelpreis bekommen** : le recevoir." },
+        { "term": "die Kernspaltung / die Atombombe", "definition": "la fission nucléaire / la bombe atomique." }
+      ] },
+      { "type": "definitions", "title": "Santé, éthique, automobile", "items": [
+        { "term": "die Verantwortung / verantwortlich sein für + acc.", "definition": "la responsabilité / être responsable de. **Verantwortung übernehmen** : assumer ses responsabilités." },
+        { "term": "die Ethik / ethisch", "definition": "l'éthique / éthique. **Moralisch vertretbar** : moralement défendable." },
+        { "term": "die Krankheit (-en) / heilen", "definition": "la maladie / guérir. **An einer Krankheit leiden / sterben** : souffrir / mourir d'une maladie." },
+        { "term": "der Impfstoff (-e) / sich impfen lassen", "definition": "le vaccin / se faire vacciner. **Der Erreger** : l'agent pathogène." },
+        { "term": "der Autohersteller (-)", "definition": "le constructeur automobile. **Die Autoindustrie** : l'industrie automobile." },
+        { "term": "der Verbrennungsmotor / das E-Auto", "definition": "le moteur thermique / la voiture électrique." },
+        { "term": "der CO2-Ausstoß / die Abgase", "definition": "les émissions de CO2 / les gaz d'échappement. **Der Abgasskandal** : le scandale des émissions (Dieselgate)." },
+        { "term": "das Statussymbol (-e)", "definition": "le symbole de réussite sociale (la voiture en Allemagne)." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Das muss man wissen" },
+      { "type": "chronologie", "title": "Inventions et découvertes", "items": [
+        { "date": "Vers 1450", "event": "**Johannes Gutenberg** met au point à Mayence l'imprimerie à caractères mobiles." },
+        { "date": "1882", "event": "**Robert Koch** annonce à Berlin la découverte du bacille de la tuberculose (24 mars, aujourd'hui Journée mondiale de la tuberculose)." },
+        { "date": "1886", "event": "**Carl Benz** fait breveter sa « voiture à moteur » ; en 1888, **Bertha Benz** fait le premier long trajet en automobile (Mannheim-Pforzheim)." },
+        { "date": "1895", "event": "**Wilhelm Conrad Röntgen** découvre les rayons X à Wurtzbourg ; il reçoit le premier prix Nobel de physique (1901)." },
+        { "date": "1897", "event": "**Felix Hoffmann**, chimiste chez **Bayer**, met au point l'acide acétylsalicylique, vendu sous le nom d'**Aspirin**." },
+        { "date": "1905", "event": "**Albert Einstein** publie la relativité restreinte (E = mc²) ; prix Nobel de physique 1921." },
+        { "date": "1908", "event": "**Melitta Bentz**, à Dresde, invente le filtre à café en papier." },
+        { "date": "1938", "event": "Otto Hahn et Fritz Strassmann découvrent la fission de l'uranium ; Lise Meitner, exilée en Suède, en donne l'explication physique." },
+        { "date": "1941", "event": "**Konrad Zuse** présente le Z3, premier ordinateur programmable en état de marche." },
+        { "date": "2020", "event": "Le vaccin à ARN messager de **BioNTech** (Mayence), développé avec Pfizer, est le premier autorisé contre le Covid-19 (décembre)." }
+      ] },
+      { "type": "definitions", "title": "Savants face à leur responsabilité", "items": [
+        { "term": "Fritz Haber et Clara Immerwahr", "definition": "Haber met au point la synthèse de l'ammoniac (engrais) et reçoit le prix Nobel de chimie (1918). Mais il dirige aussi la guerre chimique : gaz chloré à Ypres, en avril 1915. Sa femme **Clara Immerwahr**, première Allemande docteure en chimie (1900), opposée à ces travaux, se suicide en mai 1915." },
+        { "term": "Albert Einstein", "definition": "Pacifiste, d'origine juive, il quitte l'Allemagne en 1933 pour les États-Unis. En 1939, il signe une lettre au président Roosevelt qui avertit du risque d'une bombe allemande ; il le regrettera plus tard." },
+        { "term": "Lise Meitner (1878-1968)", "definition": "Physicienne autrichienne, elle travaille trente ans à Berlin avec Otto Hahn. D'origine juive, elle fuit en 1938. Elle explique la fission, mais **seul Hahn reçoit le prix Nobel** de chimie (1944). Elle refuse de participer à la bombe atomique. L'élément 109 s'appelle le **meitnérium**." },
+        { "term": "Özlem Türeci", "definition": "Médecin née en 1967 en Basse-Saxe, fille d'un médecin turc. Avec son mari **Uğur Şahin**, elle cofonde BioNTech (2008) et développe le premier vaccin à ARN messager contre le Covid-19. Les médias ont souvent mis son mari au premier plan." },
+        { "term": "Die Physiker (Dürrenmatt, 1962)", "definition": "Comédie grinçante : le physicien Möbius se fait passer pour fou et vit dans un asile pour que sa découverte ne soit pas utilisée contre l'humanité. Mais la directrice s'en empare. Morale : une découverte ne peut pas être « oubliée »." }
+      ] },
+      { "type": "definitions", "title": "Koch contre Pasteur", "items": [
+        { "term": "Le contexte", "definition": "Après la guerre franco-prussienne de 1870-1871, la rivalité entre la France et l'Allemagne touche aussi la science. **Louis Pasteur** renvoie son titre de docteur honoris causa de l'université de Bonn ; il s'oppose violemment à **Robert Koch** lors d'un congrès à Genève en 1882." },
+        { "term": "Robert Koch (1843-1910)", "definition": "Médecin de campagne devenu star mondiale : il identifie les bacilles de la tuberculose (1882) et du choléra (1883-1884) et fixe une méthode pour prouver qu'un microbe cause une maladie. Prix Nobel de médecine (1905). L'**Institut Robert Koch** de Berlin (fondé en 1891) a joué un rôle central pendant la pandémie de Covid-19." },
+        { "term": "Louis Pasteur (1822-1895)", "definition": "Chimiste français : pasteurisation, vaccin contre la rage (1885). L'**Institut Pasteur** ouvre à Paris en 1888. Les deux savants, rivaux, ont fondé ensemble la microbiologie moderne." },
+        { "term": "Charité", "definition": "Grand hôpital universitaire de Berlin (fondé en 1710). La série télévisée **Charité** (ARD, à partir de 2017) montre Koch, Ehrlich et Behring au travail vers 1890." }
+      ] },
+      { "type": "definitions", "title": "Das Auto : fierté et crise", "items": [
+        { "term": "Autoland Deutschland", "definition": "Volkswagen, Mercedes-Benz, BMW, Porsche, Audi : l'automobile est un pilier de l'économie et un **Statussymbol**. Sur une grande partie des **Autobahnen**, il n'existe pas de limitation générale de vitesse (vitesse conseillée : 130 km/h), un débat récurrent." },
+        { "term": "Dieselgate (2015)", "definition": "En septembre 2015, on découvre que **Volkswagen** a équipé environ 11 millions de véhicules diesel d'un logiciel qui truquait les tests de pollution. Le scandale abîme l'image de l'industrie allemande." },
+        { "term": "La transition", "definition": "En 2023, l'UE a décidé que les voitures neuves vendues à partir de 2035 ne devraient plus émettre de CO2 : un objectif très discuté en Allemagne. L'usine Tesla de **Grünheide** (Brandebourg, 2022) a suscité des débats sur l'eau et la forêt. Beaucoup de jeunes urbains renoncent à la voiture (Fahrradstraßen, Carsharing)." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Nützliche Strukturen" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["présenter une invention", "passif prétérit + von", "Das Aspirin **wurde** 1897 bei Bayer **entwickelt**. Die Röntgenstrahlen **wurden** 1895 **von** Röntgen **entdeckt**."],
+        ["parler de responsabilité", "verantwortlich sein für + acc.", "Ein Forscher ist auch **für die Folgen** seiner Erfindung **verantwortlich**."],
+        ["peser le pour et le contre", "einerseits … andererseits", "**Einerseits** hat Haber Millionen Menschen ernährt, **andererseits** hat er Giftgas entwickelt."],
+        ["mettre en corrélation", "je + comparatif …, desto + comparatif …", "**Je** schneller man fährt, **desto** mehr CO2 stößt man aus."],
+        ["imaginer le passé autrement", "subjonctif II passé", "**Hätte** Lise Meitner den Nobelpreis **bekommen**, **wäre** sie heute bekannter."],
+        ["recommander", "man sollte / man müsste", "**Man sollte** die Forschung besser kontrollieren."]
+      ] },
+      { "type": "methode", "title": "Rendre compte en français d'un document allemand (médiation)", "steps": [
+        "Je lis ou j'écoute le document en entier et je repère : qui, quoi, où, quand, pourquoi (W-Fragen).",
+        "Je souligne les chiffres, dates et noms propres, et les mots qui expriment une opinion.",
+        "Je reformule en français l'essentiel, dans l'ordre logique, sans traduire mot à mot.",
+        "Je précise le point de vue de l'auteur s'il y en a un (l'auteur salue, critique, s'inquiète…).",
+        "J'ajoute si besoin une explication culturelle pour mon lecteur français (ce qu'est le RKI, BioNTech…)."
+      ], "example": "Texte imaginé : « Die Firma BioNTech wurde 2008 in Mainz gegründet. Im Dezember 2020 wurde ihr Impfstoff gegen Covid-19 als erster zugelassen. Hinter dem Erfolg stehen Özlem Türeci und Uğur Şahin, die beide türkische Wurzeln haben. » → Compte rendu : L'entreprise BioNTech, créée à Mayence en 2008, a obtenu en décembre 2020 la première autorisation pour un vaccin contre le Covid-19. Ce succès est dû à un couple de chercheurs d'origine turque, Özlem Türeci et Uğur Şahin." },
+      { "type": "attention", "title": "", "items": [
+        "**Erfinden** (inventer ce qui n'existait pas : le moteur) ≠ **entdecken** (découvrir ce qui existait : un bacille, l'Amérique).",
+        "**Erfinden** et **entdecken** ont des préfixes **inséparables** : pas de ge- au participe (erfunden, entdeckt).",
+        "Après **je + comparatif**, le verbe va à la fin ; après **desto + comparatif**, le verbe conjugué vient tout de suite : Je mehr man forscht, desto mehr **weiß** man.",
+        "**Die Wissenschaft** (la science) ≠ **das Wissen** (le savoir) ≠ **die Wissenschaftlerin** (la scientifique)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au passif : « Wilhelm Conrad Röntgen entdeckte 1895 die Röntgenstrahlen. »", "answer": "**Die Röntgenstrahlen wurden 1895 von Wilhelm Conrad Röntgen entdeckt.** Sujet pluriel → wurden ; l'agent avec von + datif." },
+        { "question": "Reliez avec je … desto : « Die Autos sind schwer. Sie verbrauchen viel Energie. »", "answer": "**Je schwerer die Autos sind, desto mehr Energie verbrauchen sie.** Verbe à la fin après je, verbe conjugué juste après le groupe desto + comparatif." },
+        { "question": "Traduisez : « Lise Meitner n'a jamais reçu le prix Nobel, alors qu'elle avait expliqué la fission. »", "answer": "**Lise Meitner hat nie den Nobelpreis bekommen, obwohl sie die Kernspaltung erklärt hatte.** Obwohl + verbe à la fin ; plus-que-parfait (hatte erklärt) pour l'action antérieure." },
+        { "question": "Complétez avec erfinden ou entdecken au prétérit : « Robert Koch … 1882 den Tuberkulose-Erreger. Carl Benz … das Automobil. »", "answer": "**entdeckte** (le bacille existait déjà) ; **erfand** (l'automobile n'existait pas)." },
+        { "question": "Médiation : expliquez en français à un camarade pourquoi on parle d'un « duel » entre Koch et Pasteur.", "answer": "Après la guerre de 1870-1871, la France et l'Allemagne sont rivales. Koch (Allemand) et Pasteur (Français) travaillent tous deux sur les microbes et se disputent publiquement, notamment à Genève en 1882 ; chacun défend aussi l'honneur scientifique de son pays. Leur rivalité a pourtant fait avancer la médecine." },
+        { "question": "Expression écrite (10 à 12 lignes) : Ist ein Wissenschaftler für die Folgen seiner Erfindungen verantwortlich?", "answer": "Plan possible : introduction (Fortschritt und Gefahren) ; oui (Fritz Haber und das Giftgas, Einstein und die Atombombe, Die Physiker von Dürrenmatt) ; mais (die Politik und die Wirtschaft entscheiden über die Nutzung ; ohne Forschung gäbe es keine Impfstoffe) ; conclusion (Einerseits …, andererseits … ; Man sollte …). Pensez au passif et au subjonctif II." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui a découvert les rayons X en 1895 ?", "choix": ["Robert Koch", "Albert Einstein", "Wilhelm Conrad Röntgen", "Carl Benz"], "reponse": 2, "explication": "Röntgen, à Wurtzbourg ; en allemand, on dit encore « röntgen » pour « faire une radio »." },
+    { "question": "Pourquoi Lise Meitner est-elle un exemple de « femme oubliée de la science » ?", "choix": ["Elle n'a jamais publié", "Elle a expliqué la fission nucléaire, mais seul Otto Hahn a reçu le prix Nobel", "Elle a inventé l'aspirine sans être reconnue", "Elle a fondé BioNTech"], "reponse": 1, "explication": "Hahn reçoit seul le prix Nobel de chimie 1944 ; Meitner, exilée en Suède, avait donné l'interprétation physique de la fission." },
+    { "question": "Qu'a découvert Robert Koch en 1882 ?", "choix": ["Le bacille de la tuberculose", "Le vaccin contre la rage", "La pénicilline", "Les rayons X"], "reponse": 0, "explication": "Le 24 mars 1882 ; le vaccin contre la rage est de Pasteur (1885)." },
+    { "question": "Que révèle le « Dieselgate » de 2015 ?", "choix": ["Une panne géante des autoroutes", "Une grève chez BMW", "La fin du moteur diesel en Allemagne", "Un logiciel de Volkswagen qui truquait les tests de pollution"], "reponse": 3, "explication": "Environ 11 millions de véhicules étaient concernés dans le monde." },
+    { "question": "Complétez : « Das Aspirin … 1897 bei Bayer entwickelt. »", "choix": ["wurde", "wird", "hat", "war worden"], "reponse": 0, "explication": "Passif prétérit : wurde + participe II." },
+    { "question": "Pourquoi Fritz Haber est-il un savant controversé ?", "choix": ["Il a volé les travaux de Koch", "Il a inventé les engrais azotés mais a aussi dirigé la guerre chimique en 1915", "Il a refusé le prix Nobel", "Il a construit la bombe atomique"], "reponse": 1, "explication": "Son procédé nourrit le monde, mais il a organisé l'emploi du gaz chloré à Ypres." },
+    { "question": "Complétez : « Je mehr man forscht, desto mehr … man. »", "choix": ["wissen", "weiß", "gewusst", "zu wissen"], "reponse": 1, "explication": "Après desto + comparatif, le verbe conjugué vient tout de suite : desto mehr weiß man." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Allemand, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65234/download" },
+    { "titre": "Livret d'accompagnement du programme d'allemand, lycée (Eduscol, 2026) : séquence Koch et Pasteur", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/2026-livretaccompagnement-allemand-lyceet-secondepremiereterminale-130974.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

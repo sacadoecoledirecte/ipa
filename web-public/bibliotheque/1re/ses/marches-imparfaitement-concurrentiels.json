@@ -1,0 +1,234 @@
+{
+  "format": 1,
+  "id": "ses/marches-imparfaitement-concurrentiels",
+  "titre": "Comment les marchés imparfaitement concurrentiels fonctionnent-ils ?",
+  "theme": "Science économique",
+  "resume": "Les sources du pouvoir de marché, le monopole faiseur de prix et son inefficacité (exemple chiffré), l'oligopole et le dilemme du prisonnier, la politique de la concurrence (fusions, ententes, abus de position dominante).",
+  "dureeMin": 50,
+  "motsCles": ["pouvoir de marché", "monopole", "oligopole", "faiseur de prix", "barrières à l'entrée", "entente", "dilemme du prisonnier", "politique de la concurrence", "abus de position dominante", "fusions-acquisitions", "Autorité de la concurrence"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Sur la plupart des marchés réels, certaines entreprises ont un **pouvoir de marché** : elles peuvent fixer un prix supérieur au prix de concurrence sans perdre tous leurs clients.",
+          "Ce pouvoir vient de trois sources principales : un **nombre limité d'offreurs**, des **ententes** entre concurrents et des **barrières à l'entrée** qui empêchent de nouveaux concurrents d'arriver.",
+          "Le **monopole** est **faiseur de prix**. Il peut être **naturel** (réseau), **institutionnel** (créé par la loi) ou **d'innovation** (brevet).",
+          "L'équilibre du monopole n'est **pas efficace** : prix plus élevé et quantité plus faible qu'en concurrence, donc surplus du consommateur réduit et **perte sèche** pour la société.",
+          "En **oligopole**, quelques firmes interdépendantes ont intérêt à s'entendre : le **dilemme du prisonnier** montre que, chacune jouant seule, elles aboutissent à un résultat moins bon pour elles qu'avec une entente.",
+          "La **politique de la concurrence** (Autorité de la concurrence, Commission européenne) contrôle les **fusions-acquisitions**, sanctionne les **ententes illicites** et les **abus de position dominante** : elle augmente le **surplus du consommateur**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Lorsque les entreprises ne sont plus « preneuses de prix », comment fixent-elles leurs prix et leurs quantités, et pourquoi les pouvoirs publics doivent-ils intervenir ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Pouvoir de marché", "definition": "Capacité d'une entreprise à influencer le prix, en le fixant au-dessus de ce qu'il serait en concurrence, sans perdre toute sa clientèle." },
+          { "term": "Monopole", "definition": "Marché sur lequel il n'y a qu'un seul offreur face à de nombreux demandeurs." },
+          { "term": "Faiseur de prix", "definition": "Entreprise qui choisit son prix, sous la contrainte de la demande : plus le prix est élevé, moins elle vend." },
+          { "term": "Oligopole", "definition": "Marché dominé par un petit nombre d'offreurs interdépendants : la décision de chacun dépend de celle des autres." },
+          { "term": "Barrière à l'entrée", "definition": "Obstacle qui empêche ou freine l'arrivée de nouveaux concurrents : coûts fixes énormes, brevet, autorisation légale, contrôle d'une ressource, notoriété d'une marque." },
+          { "term": "Entente (cartel)", "definition": "Accord entre entreprises concurrentes pour limiter la concurrence (fixer les prix, se partager les clients ou les territoires). Elle est en principe interdite." },
+          { "term": "Abus de position dominante", "definition": "Comportement d'une entreprise dominante qui utilise sa puissance pour évincer ses concurrents ou exploiter ses clients (prix abusifs, favoritisme de ses propres services)." },
+          { "term": "Fusion-acquisition", "definition": "Regroupement de deux entreprises en une seule (fusion) ou prise de contrôle d'une entreprise par une autre (acquisition)." },
+          { "term": "Politique de la concurrence", "definition": "Ensemble des règles et décisions publiques qui visent à préserver une concurrence effective sur les marchés." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "D'où vient le pouvoir de marché ?",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "liste",
+        "title": "Les trois sources du pouvoir de marché",
+        "items": [
+          "**Un nombre limité d'offreurs** : moins il y a de concurrents, plus chacun peut peser sur le prix. Le cas extrême est le monopole.",
+          "**Les ententes** : des concurrents qui s'accordent sur les prix se comportent comme un monopole. Exemple : en décembre 2014, l'Autorité de la concurrence a sanctionné à hauteur d'environ **951 millions d'euros** deux ententes sur les prix entre fabricants de produits d'entretien et d'hygiène (pratiques de 2003 à 2006).",
+          "**Les barrières à l'entrée** : coûts fixes très élevés (construire un réseau ferré), **brevets** (protection d'une invention pendant 20 ans au plus), autorisations légales, contrôle d'une ressource rare, fidélité à une marque, effets de réseau (un réseau social attire parce que tout le monde y est déjà)."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les trois types de monopole",
+        "columns": ["Type", "Origine", "Exemple"],
+        "rows": [
+          ["Monopole naturel", "Les coûts fixes sont si élevés qu'une seule entreprise produit moins cher que plusieurs (on ne construit pas deux réseaux)", "Réseau de transport d'électricité, réseau ferré, distribution d'eau dans une ville"],
+          ["Monopole institutionnel", "La loi réserve l'activité à une seule organisation", "L'émission des billets en euros, réservée à l'Eurosystème (BCE et banques centrales nationales)"],
+          ["Monopole d'innovation", "L'entreprise est la seule à proposer un produit nouveau, souvent protégé par un brevet", "Un laboratoire pharmaceutique et son nouveau médicament breveté"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le monopole, faiseur de prix et inefficace",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Un prix plus élevé, une quantité plus faible",
+        "text": "Le monopole n'a pas de concurrent : il choisit son prix. Mais il reste **contraint par la demande** : s'il augmente son prix, il vend moins. Il cherche donc le couple prix-quantité qui **maximise son profit**, ce qui le conduit à vendre **plus cher et en plus petite quantité** qu'un marché concurrentiel.\n\nCette situation n'est **pas efficace** :\n\nune partie du surplus du consommateur est **transférée** au monopole sous forme de profit ;\n\nune autre partie **disparaît** : des consommateurs qui auraient acheté au prix de concurrence (qui couvre le coût de production) renoncent à acheter. C'est la **perte sèche**.\n\nAttention : un monopole d'innovation peut se justifier. Le profit temporaire permis par le brevet récompense l'effort de recherche ; sans lui, les entreprises inventeraient moins."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple chiffré : monopole contre concurrence",
+        "statement": "Un bien coûte 20 € à produire par unité (coût marginal constant, pas de coût fixe). La demande est donnée par Q = 100 − P (Q en milliers d'unités). Comparer le prix choisi par un monopole et le prix de concurrence.",
+        "solution": "**Le monopole** calcule son profit (P − 20) × Q pour chaque prix :\nP = 80 € : Q = 20, profit = 60 × 20 = 1 200 ;\nP = 70 € : Q = 30, profit = 50 × 30 = 1 500 ;\nP = 60 € : Q = 40, profit = 40 × 40 = **1 600** ;\nP = 50 € : Q = 50, profit = 30 × 50 = 1 500 ;\nP = 40 € : Q = 60, profit = 20 × 60 = 1 200.\nIl choisit **P = 60 €** et vend **40 000 unités**.\n\n**En concurrence**, le prix descend jusqu'au coût marginal : **P = 20 €**, Q = 80 000 unités.\n\n**Surplus du consommateur** (aire du triangle sous la demande, la demande s'annulant à P = 100 €) : en concurrence, (100 − 20) × 80 / 2 = **3 200** milliers d'euros ; en monopole, (100 − 60) × 40 / 2 = **800**.\n\n**Bilan** : les consommateurs perdent 2 400. Le monopole en récupère 1 600 (son profit) ; les **800** restants sont une **perte sèche** : (60 − 20) × (80 − 40) / 2 = 800. Le monopole n'est pas efficace."
+      },
+      {
+        "type": "partie",
+        "title": "L'oligopole et la tentation de l'entente",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "Des firmes interdépendantes",
+        "text": "En oligopole, chaque entreprise doit **anticiper la réaction de ses concurrentes** : si elle baisse ses prix, les autres risquent de la suivre (guerre des prix) ; si elle les augmente seule, elle perd des clients. Exemples : téléphonie mobile en France (quatre opérateurs depuis l'arrivée de Free Mobile en 2012), constructeurs d'avions de ligne (Airbus et Boeing), grande distribution.\n\nLa **théorie des jeux** étudie ces situations d'interdépendance. Son exemple le plus célèbre est le **dilemme du prisonnier** : deux joueurs qui ne peuvent pas se faire confiance choisissent chacun la stratégie la plus sûre pour lui, et aboutissent ensemble à un résultat moins bon que s'ils avaient coopéré."
+      },
+      {
+        "type": "tableau",
+        "title": "Le dilemme du prisonnier appliqué à deux firmes (profits en millions d'euros : A ; B)",
+        "columns": ["", "B fixe un prix élevé", "B fixe un prix bas"],
+        "rows": [
+          ["A fixe un prix élevé", "10 ; 10", "2 ; 14"],
+          ["A fixe un prix bas", "14 ; 2", "5 ; 5"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Lire la matrice : pourquoi les firmes ont intérêt à s'entendre",
+        "steps": [
+          "Si B fixe un prix élevé, A gagne plus avec un prix bas (14 au lieu de 10).",
+          "Si B fixe un prix bas, A gagne aussi plus avec un prix bas (5 au lieu de 2).",
+          "Quoi que fasse B, A a donc intérêt à baisser son prix ; B fait le même raisonnement.",
+          "Résultat : les deux fixent un prix bas et gagnent 5 chacune, alors qu'elles gagneraient 10 avec un prix élevé.",
+          "Pour sortir du dilemme, les firmes sont tentées de former une **entente** sur des prix élevés, au détriment des consommateurs : c'est pourquoi la loi l'interdit."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "La politique de la concurrence",
+        "subtitle": "Partie IV"
+      },
+      {
+        "type": "tableau",
+        "title": "Les trois missions de la politique de la concurrence",
+        "columns": ["Mission", "Ce que font les autorités", "Exemple"],
+        "rows": [
+          ["Contrôler les fusions-acquisitions", "Autoriser, autoriser sous conditions ou interdire un rapprochement qui créerait une entreprise trop puissante", "En février 2019, la Commission européenne a interdit la fusion entre Siemens et Alstom (trains à grande vitesse, signalisation)"],
+          ["Lutter contre les ententes illicites", "Enquêter et infliger des amendes (jusqu'à 10 % du chiffre d'affaires mondial) ; la clémence réduit ou supprime l'amende de l'entreprise qui dénonce l'entente", "Décision du 18 décembre 2014 de l'Autorité de la concurrence : environ 951 millions d'euros d'amendes pour deux ententes sur les produits d'entretien et d'hygiène"],
+          ["Sanctionner les abus de position dominante", "Interdire à une entreprise dominante d'écarter ses concurrents ou d'exploiter ses clients", "Google condamné en 2017 par la Commission européenne à 2,42 milliards d'euros pour avoir favorisé son comparateur de prix ; amende confirmée par la Cour de justice de l'UE le 10 septembre 2024"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi la politique de la concurrence augmente le surplus du consommateur",
+        "text": "En empêchant les entreprises d'acquérir ou d'abuser d'un pouvoir de marché, la politique de la concurrence rapproche les marchés de la situation concurrentielle : **les prix baissent, les quantités échangées augmentent**, et le choix comme la qualité s'améliorent. Le surplus du consommateur augmente et la perte sèche diminue.\n\nEn France, elle est menée par l'**Autorité de la concurrence** ; dans l'Union européenne, par la **Commission européenne** (pour les affaires qui touchent plusieurs pays), sous le contrôle des juges.\n\nElle fait aussi débat : certains estiment qu'elle empêche la formation de « champions européens » capables de rivaliser avec les géants américains et chinois (c'était l'argument en faveur de la fusion Siemens-Alstom)."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Dire que le monopole fixe le prix « qu'il veut » : il est **contraint par la demande**, un prix trop élevé lui fait perdre des ventes.",
+          "Confondre **entente** (accord entre concurrents) et **abus de position dominante** (comportement d'une seule entreprise dominante).",
+          "Croire qu'une position dominante est interdite : seul son **abus** est sanctionné.",
+          "Oublier que la perte sèche n'est gagnée par personne : ce n'est pas le profit du monopole.",
+          "Penser que tout monopole est néfaste : le monopole naturel évite de construire des réseaux en double, le brevet encourage l'innovation."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Les trois types de monopole : **N-I-I** (Naturel, Institutionnel, Innovation), chacun avec un exemple.",
+          "Pour le dilemme du prisonnier, raisonne ligne par ligne : « si l'autre fait X, que vaut-il mieux pour moi ? ».",
+          "Les trois missions de la politique de la concurrence : **fusions, ententes, abus**."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les marchés imparfaitement concurrentiels",
+        "branches": [
+          { "title": "Pouvoir de marché", "items": ["Peu d'offreurs", "Ententes", "Barrières à l'entrée"] },
+          { "title": "Monopole", "items": ["Faiseur de prix", "Naturel, institutionnel, d'innovation", "Prix plus haut, perte sèche"] },
+          { "title": "Oligopole", "items": ["Firmes interdépendantes", "Dilemme du prisonnier", "Tentation de l'entente"] },
+          { "title": "Politique de la concurrence", "items": ["Contrôle des fusions", "Amendes contre les ententes", "Sanction des abus de position dominante"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Présentez deux sources du pouvoir de marché en les illustrant.",
+            "answer": "Les barrières à l'entrée : un laboratoire qui détient un brevet sur un médicament est protégé de la concurrence pendant la durée du brevet (20 ans au plus) ; il peut vendre plus cher. Les ententes : des concurrents qui s'accordent sur les prix se comportent comme un monopole ; c'est ce qu'ont fait des fabricants de produits d'entretien et d'hygiène entre 2003 et 2006, sanctionnés en 2014 par l'Autorité de la concurrence."
+          },
+          {
+            "question": "Pourquoi le monopole est-il qualifié de « faiseur de prix » ? Pourquoi son équilibre n'est-il pas efficace ?",
+            "answer": "Seul offreur, le monopole choisit son prix au lieu de le subir, dans la limite de ce que les consommateurs acceptent de payer. Pour maximiser son profit, il fixe un prix plus élevé et vend une quantité plus faible qu'en concurrence. Une partie du surplus des consommateurs devient son profit, et une autre partie disparaît : des échanges qui auraient profité aux deux parties n'ont pas lieu. C'est la perte sèche : l'équilibre n'est pas efficace."
+          },
+          {
+            "question": "Deux stations de ski voisines choisissent le prix de leur forfait. Profits (A ; B) : prix élevé/prix élevé : 8 ; 8 ; prix élevé/prix bas : 3 ; 11 ; prix bas/prix élevé : 11 ; 3 ; prix bas/prix bas : 4 ; 4. Quelle sera l'issue sans coopération ? Pourquoi les stations pourraient-elles être tentées de s'entendre ?",
+            "answer": "Pour A : si B fixe un prix élevé, A gagne 11 avec un prix bas contre 8 ; si B fixe un prix bas, A gagne 4 avec un prix bas contre 3. A choisit donc toujours un prix bas, et B fait le même raisonnement. Sans coopération, les deux fixent un prix bas et gagnent 4 chacune. Avec un accord sur un prix élevé, elles gagneraient 8 chacune : elles sont tentées de former une entente, interdite car elle nuit aux skieurs."
+          },
+          {
+            "question": "Montrez que la politique de la concurrence profite aux consommateurs.",
+            "answer": "La politique de la concurrence empêche les fusions qui créeraient des entreprises trop puissantes, sanctionne les ententes sur les prix et les abus de position dominante. Elle maintient ainsi plusieurs entreprises en concurrence et limite leur pouvoir de marché. Les prix sont plus bas, les quantités échangées plus élevées et le choix plus large : le surplus du consommateur augmente. Exemple : la condamnation de Google en 2017 (2,42 milliards d'euros) visait à rétablir la concurrence entre comparateurs de prix."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Un réseau de distribution d'eau dans une ville est un exemple de :",
+      "choix": ["monopole d'innovation", "concurrence parfaite", "monopole naturel", "oligopole"],
+      "reponse": 2,
+      "explication": "Les coûts fixes du réseau sont si élevés qu'il serait absurde de construire deux réseaux : une seule entreprise produit moins cher."
+    },
+    {
+      "question": "Par rapport à la concurrence, un monopole fixe en général :",
+      "choix": ["un prix plus élevé et une quantité plus faible", "un prix plus bas et une quantité plus forte", "le même prix", "un prix égal à son coût marginal"],
+      "reponse": 0,
+      "explication": "C'est ce qui maximise son profit, au détriment du surplus des consommateurs."
+    },
+    {
+      "question": "La perte sèche due au monopole correspond :",
+      "choix": ["au profit du monopole", "aux impôts payés par le monopole", "aux coûts fixes", "aux gains à l'échange qui disparaissent parce que certains échanges n'ont plus lieu"],
+      "reponse": 3,
+      "explication": "Elle n'est récupérée par personne : c'est une perte pour la société."
+    },
+    {
+      "question": "Dans le dilemme du prisonnier appliqué à deux firmes, pourquoi aboutissent-elles à des prix bas ?",
+      "choix": ["Parce que l'État les y oblige", "Parce que chacune a intérêt à baisser son prix quoi que fasse l'autre", "Parce que leurs coûts sont nuls", "Parce qu'elles ont signé une entente"],
+      "reponse": 1,
+      "explication": "Le prix bas est la meilleure stratégie individuelle dans tous les cas, même si le prix élevé serait meilleur pour les deux ensemble."
+    },
+    {
+      "question": "Qu'est-ce qu'un abus de position dominante ?",
+      "choix": ["Le fait d'avoir une part de marché importante", "Un accord secret entre concurrents", "L'utilisation par une entreprise dominante de sa puissance pour évincer ses concurrents ou exploiter ses clients", "Une fusion entre deux entreprises"],
+      "reponse": 2,
+      "explication": "Être dominant n'est pas interdit ; en abuser l'est."
+    },
+    {
+      "question": "Quelle autorité a interdit la fusion Siemens-Alstom en 2019 ?",
+      "choix": ["La Commission européenne", "La Banque centrale européenne", "L'Insee", "Le Conseil constitutionnel"],
+      "reponse": 0,
+      "explication": "La Commission européenne contrôle les grandes concentrations qui concernent plusieurs pays de l'Union."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Cour de justice de l'UE, communiqué du 10 septembre 2024 sur l'affaire Google Shopping", "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240135fr.pdf" },
+    { "titre": "Campus de l'innovation pour les lycées (Collège de France) : les marchés imparfaitement concurrentiels", "url": "https://campus-innovation-lycees.fr/chapitre-2-comment-les-marches-imparfaitement-concurrentiels-fonctionnent-ils/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

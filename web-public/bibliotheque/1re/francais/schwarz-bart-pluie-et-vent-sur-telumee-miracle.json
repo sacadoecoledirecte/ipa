@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "id": "francais/schwarz-bart-pluie-et-vent-sur-telumee-miracle",
+  "titre": "Schwarz-Bart, Pluie et vent sur Télumée Miracle — parcours « tisser les mémoires, habiter le monde »",
+  "theme": "Le roman et le récit du Moyen Âge au XXIe siècle",
+  "resume": "Simone Schwarz-Bart et la Guadeloupe après l'esclavage, la structure et le résumé du roman (1972), la lignée des femmes Lougandor, les thèmes, le parcours et des pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["Schwarz-Bart", "Télumée Miracle", "Pluie et vent", "tisser les mémoires", "Guadeloupe", "Reine Sans Nom", "esclavage", "mémoire", "Antilles", "transmission"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Simone Schwarz-Bart** (née en 1938), romancière de la **Guadeloupe**, publie **Pluie et vent sur Télumée Miracle** en **1972** (Seuil) ; le roman reçoit le Grand prix des lectrices de Elle.",
+        "**Télumée**, devenue vieille, raconte sa vie et celle des femmes de sa lignée, les **Lougandor**, dans la Guadeloupe rurale qui suit l'**abolition de l'esclavage** (1848).",
+        "Deux parties : « **Présentation des miens** » (les ancêtres) et « **Histoire de ma vie** » (le récit de Télumée).",
+        "Malgré la misère, la violence des hommes et des maîtres, les deuils, Télumée apprend de sa grand-mère **Reine Sans Nom** à rester **debout** : le roman célèbre la **dignité**, la **transmission** et la beauté du monde.",
+        "Parcours **« tisser les mémoires, habiter le monde »** : comment la littérature relie les générations et permet de trouver sa place dans un monde marqué par l'histoire."
+      ] },
+      { "type": "partie", "title": "L'autrice et le contexte", "subtitle": "La Guadeloupe après l'esclavage" },
+      { "type": "liste", "title": "Simone Schwarz-Bart en quelques repères", "items": [
+        "Née en **1938** (elle a indiqué tantôt Saintes, en Charente-Maritime, tantôt Pointe-à-Pitre), elle grandit en **Guadeloupe**.",
+        "Épouse de l'écrivain **André Schwarz-Bart** (prix Goncourt 1959 pour Le Dernier des Justes), avec qui elle écrit Un plat de porc aux bananes vertes (1967).",
+        "**Pluie et vent sur Télumée Miracle** (1972) est son premier roman écrit seule ; elle publie ensuite Ti Jean L'horizon (1979).",
+        "Le personnage de Reine Sans Nom s'inspire d'une femme réelle de Guadeloupe."
+      ] },
+      { "type": "encadre", "label": "Contexte historique", "text": "En Guadeloupe, l'esclavage est aboli définitivement en **1848**. Les anciens esclaves deviennent libres, mais restent pauvres et dépendants des **békés** (descendants des colons blancs), propriétaires des plantations de **canne à sucre** et des usines. Le roman se déroule dans cette société marquée par la mémoire de l'esclavage, le travail dur des champs, les grèves réprimées, mais aussi par une riche culture **créole** : contes, chants, savoirs des plantes, veillées." },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Structure et résumé" },
+      { "type": "etapes", "title": "Première partie : « Présentation des miens »", "steps": [
+        "**Minerve**, l'arrière-grand-mère, ancienne esclave, s'installe à L'Abandonnée après l'abolition : elle fonde la lignée des Lougandor.",
+        "Sa fille **Toussine** épouse le pêcheur **Jérémie** ; après la mort de leur fille dans un incendie, elle sombre, puis se relève : on l'appelle désormais **Reine Sans Nom**.",
+        "**Victoire**, fille de Toussine et mère de Télumée, a deux filles, Régina et Télumée ; le père, Angebert, est tué."
+      ] },
+      { "type": "etapes", "title": "Seconde partie : « Histoire de ma vie »", "steps": [
+        "Télumée est confiée à sa grand-mère **Reine Sans Nom**, qui lui transmet contes, sagesse et fierté ; elle rencontre **Man Cia**, guérisseuse et sorcière, amie de sa grand-mère.",
+        "Jeune fille, elle travaille comme domestique chez des békés, les **Desaragne**, qui la méprisent, puis revient au village de **Fond-Zombi**.",
+        "Elle vit un grand amour avec **Élie**, qui, brisé par la misère, devient violent et la chasse.",
+        "Reine Sans Nom meurt ; Man Cia disparaît. Télumée travaille dans les champs de canne et connaît le désespoir.",
+        "**Amboise** l'aide à se relever ; il meurt lors de la répression d'une grève contre l'usine.",
+        "Devenue guérisseuse, Télumée adopte la petite **Sonore**, que lui enlève l'**ange Médard** ; quand il revient pour la tuer, c'est lui qui meurt : on la surnomme alors **Télumée Miracle**.",
+        "Vieille, seule dans son jardin, elle raconte son histoire et attend la mort avec sérénité."
+      ] },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "Télumée", "definition": "Narratrice. Femme qui traverse toutes les épreuves sans perdre sa dignité ; le surnom « Miracle » dit sa capacité à survivre." },
+        { "term": "Reine Sans Nom (Toussine)", "definition": "Grand-mère de Télumée, figure de sagesse et de résistance ; elle transmet l'art de « tenir » malgré le malheur." },
+        { "term": "Man Cia", "definition": "Guérisseuse liée aux plantes et au monde invisible ; seconde guide de Télumée." },
+        { "term": "Élie", "definition": "Premier amour de Télumée ; la misère et l'alcool le rendent violent." },
+        { "term": "Amboise", "definition": "Second compagnon de Télumée, homme sage, mort pendant une grève." },
+        { "term": "L'ange Médard", "definition": "Homme rejeté par tous, que Télumée recueille et qui la trahit." }
+      ] },
+      { "type": "partie", "title": "Thèmes et écriture", "subtitle": "Comprendre l'œuvre" },
+      { "type": "liste", "title": "Les grands thèmes", "items": [
+        "La **lignée féminine** : quatre générations de femmes qui se transmettent force et dignité.",
+        "La **mémoire de l'esclavage** : présente dans les corps, les noms, les rapports avec les békés.",
+        "La **résistance** au malheur : ne pas se laisser abattre, rester debout comme un arbre dans la tempête (« pluie et vent »).",
+        "La **nature** antillaise : mornes, rivières, jardins, vent et pluie, présents dans les images.",
+        "La **communauté** : solidarité du village, mais aussi rumeurs, violences et jalousies.",
+        "La **parole** créole : contes, proverbes, images, rythme oral de la narration."
+      ] },
+      { "type": "texte", "title": "Une écriture de la parole", "text": "Le roman est raconté à la **première personne** par Télumée âgée : c'est un récit de **mémoire**, qui va du passé lointain des ancêtres jusqu'au présent de la narratrice. Simone Schwarz-Bart écrit en français, mais un français nourri de **créole** : images, proverbes, expressions et rythmes de la langue orale. On a l'impression d'écouter une conteuse.\n\nLe titre associe la **pluie** et le **vent**, éléments de la nature antillaise et images des épreuves, au **miracle** d'une vie qui tient debout. L'incipit le dit dès la première phrase : « Le pays dépend bien souvent du cœur de l'homme » ; la manière d'habiter le monde dépend de la force intérieure." },
+      { "type": "partie", "title": "Le parcours : tisser les mémoires, habiter le monde", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "texte", "title": "Deux verbes au cœur du parcours", "text": "**Tisser les mémoires**, c'est relier les fils des générations : les histoires des ancêtres, les contes, les souvenirs de l'esclavage, pour que le passé ne soit pas perdu. **Habiter le monde**, c'est trouver sa place sur une terre, malgré la violence de l'histoire, et y vivre avec dignité.\n\nPour le parcours, on peut lire : **Aimé Césaire**, Cahier d'un retour au pays natal (1939) ; **Édouard Glissant**, Le Quatrième Siècle (1964) ; **Maryse Condé**, Moi, Tituba sorcière… (1986) ; **Patrick Chamoiseau**, Texaco (1992, prix Goncourt) ; ou, ailleurs, **Toni Morrison**, Beloved (1987), sur la mémoire de l'esclavage aux États-Unis, et **Annie Ernaux**, Les Années (2008), qui tisse mémoire personnelle et mémoire collective." },
+      { "type": "plan", "title": "Piste de dissertation : « Pluie et vent sur Télumée Miracle est-il un roman du malheur ? »", "parts": [
+        { "title": "I. Une vie frappée par le malheur", "points": ["Misère, travail des champs, mépris des békés.", "Violence des hommes (Élie, Médard) et deuils (Reine Sans Nom, Amboise).", "Le poids de l'esclavage dans la mémoire."] },
+        { "title": "II. Mais un roman de la résistance", "points": ["L'héritage de Reine Sans Nom : rester debout.", "La solidarité et les savoirs (Man Cia, la communauté).", "Le surnom « Miracle » : survivre et se relever."] },
+        { "title": "III. Un chant qui célèbre la vie", "points": ["La beauté de la nature antillaise.", "La parole conteuse qui transmet la mémoire.", "Une sérénité finale : habiter le monde malgré tout."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "L'œuvre est **protégée par le droit d'auteur** : ne cite que des passages très courts et exacts, tirés de ton édition.",
+        "Ne confonds pas l'autrice et la narratrice : **Télumée** est un personnage de fiction.",
+        "Les Lougandor : Minerve (arrière-grand-mère), Toussine dite Reine Sans Nom (grand-mère), Victoire (mère), Télumée.",
+        "Ne réduis pas le roman à un récit de souffrances : c'est aussi un roman de la **joie**, de la nature et de la **transmission**."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Quelle est la structure du roman ?", "answer": "Deux parties : « **Présentation des miens** », courte, qui raconte l'histoire des ancêtres de Télumée (Minerve, Toussine, Victoire), et « **Histoire de ma vie** », plus longue, où Télumée raconte sa propre existence, de l'enfance auprès de Reine Sans Nom jusqu'à sa vieillesse." },
+        { "question": "Que transmet Reine Sans Nom à Télumée ?", "answer": "Elle lui transmet la **mémoire** de la famille et de l'esclavage, les **contes**, et surtout une sagesse : supporter le malheur sans se laisser détruire, garder sa dignité et sa fierté, rester debout malgré la pluie et le vent." },
+        { "question": "Pourquoi Télumée est-elle surnommée « Miracle » ?", "answer": "Parce qu'elle survit à toutes les épreuves, et notamment à l'ange Médard, revenu pour la tuer après lui avoir enlevé Sonore : c'est lui qui meurt. Le surnom dit sa capacité extraordinaire à se relever." },
+        { "question": "Sujet : « En quoi ce roman tisse-t-il les mémoires ? » Propose deux axes.", "answer": "Axe 1 : une mémoire **familiale**, transmise de femme en femme (lignée des Lougandor, récits de Reine Sans Nom, narration de Télumée âgée). Axe 2 : une mémoire **collective**, celle de l'esclavage et de la société antillaise (békés, plantations, grèves), portée par une parole nourrie de créole, de contes et de proverbes." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année paraît le roman ?", "choix": ["1948", "1959", "1972", "1992"], "reponse": 2, "explication": "En 1972, aux éditions du Seuil." },
+    { "question": "Qui est Reine Sans Nom ?", "choix": ["La grand-mère de Télumée", "Sa mère", "Sa sœur", "Une béké"], "reponse": 0, "explication": "Toussine, la grand-mère, surnommée Reine Sans Nom." },
+    { "question": "Où se déroule le roman ?", "choix": ["En Martinique", "En Haïti", "En Guyane", "En Guadeloupe"], "reponse": 3, "explication": "Dans la Guadeloupe rurale, après l'abolition de 1848." },
+    { "question": "Quel est le titre de la première partie ?", "choix": ["Histoire de ma vie", "Présentation des miens", "Pluie et vent", "Fond-Zombi"], "reponse": 1, "explication": "« Présentation des miens » ; la seconde partie est « Histoire de ma vie »." },
+    { "question": "Qui est Man Cia ?", "choix": ["Une patronne béké", "La sœur de Télumée", "Une guérisseuse amie de Reine Sans Nom", "La fille adoptive de Télumée"], "reponse": 2, "explication": "Guérisseuse liée aux plantes et au monde invisible." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Tisser les mémoires, habiter le monde", "La célébration du monde", "Dévoiler les rouages de la société", "Héroïsme et amour"], "reponse": 0, "explication": "« Tisser les mémoires, habiter le monde », dans les deux voies." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Pluie et vent sur Télumée Miracle (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Pluie_et_vent_sur_T%C3%A9lum%C3%A9e_Miracle" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

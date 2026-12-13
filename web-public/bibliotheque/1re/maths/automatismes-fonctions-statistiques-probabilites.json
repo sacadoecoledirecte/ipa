@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "id": "maths/automatismes-fonctions-statistiques-probabilites",
+  "titre": "Automatismes : fonctions et graphiques, statistiques, probabilités",
+  "theme": "Automatismes",
+  "resume": "Les réflexes graphiques et statistiques à avoir sans calculatrice : résolution graphique, signe et variations lus sur une courbe, équation réduite d'une droite, indicateurs statistiques, probabilités conditionnelles dans un tableau croisé ou un arbre.",
+  "dureeMin": 35,
+  "motsCles": ["automatismes", "lecture graphique", "résolution graphique", "équation réduite", "coefficient directeur", "moyenne", "médiane", "quartiles", "écart type", "tableau croisé", "arbre pondéré", "probabilité conditionnelle"],
+  "fiche": {
+    "label": "Fiche d'automatismes",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Les solutions de f(x) = k sont les **abscisses** des points d'intersection de la courbe de f avec la droite horizontale d'équation y = k ; celles de f(x) < k sont les abscisses des points de la courbe situés **strictement en dessous** de cette droite.",
+        "f(x) > 0 là où la courbe est **au-dessus de l'axe des abscisses**, f(x) < 0 là où elle est en dessous.",
+        "Une droite non verticale a une **équation réduite** y = mx + p : p est l'**ordonnée à l'origine**, m le **coefficient directeur** : m = (yB − yA)/(xB − xA).",
+        "La **moyenne** et la **médiane** résument une série ; l'**écart interquartile** Q3 − Q1 et l'**écart type** mesurent sa dispersion.",
+        "P(A ∩ B), P_A(B) et P_B(A) sont trois nombres différents : dans un tableau croisé, on divise par l'effectif **total** pour P(A ∩ B), par l'effectif de **A** pour P_A(B), par celui de **B** pour P_B(A)."
+      ] },
+      { "type": "partie", "title": "Fonctions et représentations", "subtitle": "Lire et tracer" },
+      { "type": "methode", "title": "Résoudre graphiquement une équation ou une inéquation", "steps": [
+        "Tracer (ou repérer) la droite horizontale d'équation y = k.",
+        "Pour f(x) = k : lire les abscisses des points d'intersection avec la courbe.",
+        "Pour f(x) < k ou f(x) > k : repérer les parties de la courbe en dessous ou au-dessus de la droite et lire les intervalles d'abscisses correspondants.",
+        "Décider si les bornes sont incluses (inégalité large) ou exclues (inégalité stricte), et écrire l'ensemble des solutions."
+      ], "example": "La courbe de la fonction carré coupe la droite y = 4 aux points d'abscisses −2 et 2, et elle est en dessous entre ces deux points : x² = 4 a pour solutions −2 et 2, et x² < 4 a pour ensemble de solutions ]−2 ; 2[." },
+      { "type": "liste", "title": "Lire un tableau de signes ou de variations sur une courbe", "items": [
+        "Le **signe** de f se lit par rapport à l'axe des abscisses : les valeurs où la courbe coupe l'axe sont les zéros de f, à placer dans le tableau.",
+        "Les **variations** se lisent de gauche à droite : la courbe monte (f croissante) ou descend (f décroissante). Le tableau indique les bornes et les valeurs des extremums.",
+        "On donne toujours les **abscisses** pour les intervalles et les **ordonnées** pour les valeurs de f : ne pas les confondre."
+      ] },
+      { "type": "formules", "title": "Droites du plan", "items": [
+        { "formula": "y = mx + p", "legend": "Équation réduite d'une droite non verticale : m coefficient directeur, p ordonnée à l'origine (la droite coupe l'axe des ordonnées au point (0 ; p))." },
+        { "formula": "m = (yB − yA)/(xB − xA)", "legend": "Coefficient directeur de la droite (AB), si xA ≠ xB. Quand x augmente de 1, y augmente de m." },
+        { "formula": "p = yA − m × xA", "legend": "On trouve p en écrivant que A est sur la droite." },
+        { "formula": "x = c", "legend": "Équation d'une droite verticale : elle n'a pas d'équation réduite de la forme y = mx + p." }
+      ] },
+      { "type": "methode", "title": "Tracer une droite", "steps": [
+        "Avec l'équation réduite y = mx + p : placer le point (0 ; p).",
+        "Depuis ce point, avancer de 1 vers la droite et monter de m (descendre si m < 0) pour obtenir un deuxième point ; si m est une fraction a/b, avancer de b et monter de a.",
+        "Avec un point et le coefficient directeur : partir du point donné et procéder de la même façon.",
+        "Tracer la droite passant par les deux points."
+      ], "example": "y = −2x + 3 : on place (0 ; 3), on avance de 1 et on descend de 2 : (1 ; 1). Droite passant par A(1 ; 2) de coefficient directeur 1/2 : on avance de 2 et on monte de 1, d'où le point (3 ; 3)." },
+      { "type": "exemple", "title": "Équation d'une droite passant par deux points", "statement": "Déterminer l'équation réduite de la droite (AB) avec A(−1 ; 5) et B(3 ; −3).", "solution": "m = (−3 − 5)/(3 − (−1)) = −8/4 = −2. Puis p = yA − m × xA = 5 − (−2) × (−1) = 5 − 2 = 3. La droite (AB) a pour équation y = −2x + 3. Vérification avec B : −2 × 3 + 3 = −3." },
+      { "type": "partie", "title": "Statistiques", "subtitle": "Lire, calculer, interpréter" },
+      { "type": "definitions", "title": "Indicateurs à connaître", "items": [
+        { "term": "Moyenne", "definition": "Somme des valeurs divisée par l'effectif total ; avec des effectifs ou des coefficients, c'est une moyenne pondérée : (n₁x₁ + … + nₖxₖ)/(n₁ + … + nₖ)." },
+        { "term": "Médiane", "definition": "Valeur qui partage la série rangée dans l'ordre croissant en deux groupes de même effectif : au moins la moitié des valeurs lui sont inférieures ou égales, au moins la moitié supérieures ou égales." },
+        { "term": "Quartiles Q1 et Q3", "definition": "Q1 est la plus petite valeur de la série telle qu'au moins 25 % des valeurs lui soient inférieures ou égales ; Q3, la plus petite telle qu'au moins 75 % le soient." },
+        { "term": "Étendue, écart interquartile", "definition": "Étendue = valeur maximale − valeur minimale ; écart interquartile = Q3 − Q1 (dispersion de la moitié centrale des valeurs)." },
+        { "term": "Écart type", "definition": "Mesure de la dispersion des valeurs autour de la moyenne, dans la même unité que les données : plus il est grand, plus les valeurs sont dispersées." },
+        { "term": "Diagramme en boîte", "definition": "Représente minimum, Q1, médiane, Q3 et maximum : il permet de comparer rapidement deux séries." }
+      ] },
+      { "type": "exemple", "title": "Calculer les indicateurs d'une série", "statement": "Série : 4 ; 7 ; 8 ; 10 ; 10 ; 12 ; 15 ; 18. Calculer la moyenne, la médiane, les quartiles, l'étendue et l'écart interquartile.", "solution": "Moyenne : 84/8 = 10,5. Effectif pair (8) : la médiane est la moyenne des 4e et 5e valeurs, (10 + 10)/2 = 10. Q1 : 25 % de 8 = 2, c'est la 2e valeur, 7. Q3 : 75 % de 8 = 6, c'est la 6e valeur, 12. Étendue : 18 − 4 = 14. Écart interquartile : 12 − 7 = 5." },
+      { "type": "astuce", "title": "Bien lire un graphique", "items": [
+        "Repérer l'origine du repère, les unités et les graduations : un axe qui ne commence pas à 0 exagère les écarts.",
+        "Dans un histogramme, vérifier si les classes ont la même amplitude.",
+        "Diagramme circulaire : angle = fréquence × 360°, donc 25 % correspond à 90° et 10 % à 36°.",
+        "Passer du graphique aux données et inversement : toujours écrire l'unité."
+      ] },
+      { "type": "partie", "title": "Probabilités", "subtitle": "Tableaux croisés et arbres pondérés" },
+      { "type": "tableau", "title": "Exemple de tableau croisé d'effectifs (200 élèves)", "columns": ["", "Demi-pensionnaire (D)", "Externe", "Total"], "rows": [
+        ["Fille (F)", "60", "40", "100"],
+        ["Garçon", "50", "50", "100"],
+        ["Total", "110", "90", "200"]
+      ] },
+      { "type": "methode", "title": "Calculer une probabilité dans un tableau croisé", "steps": [
+        "Repérer la population dans laquelle on tire au sort : tout le monde, ou seulement les individus d'un groupe (« sachant que… », « parmi… »).",
+        "Diviser l'effectif cherché par l'effectif de cette population.",
+        "Vérifier que le résultat est entre 0 et 1."
+      ], "example": "Avec le tableau ci-dessus, on choisit un élève au hasard. P(F ∩ D) = 60/200 = 0,3. Sachant que c'est une fille : P_F(D) = 60/100 = 0,6. Sachant que c'est un demi-pensionnaire : P_D(F) = 60/110 = 6/11." },
+      { "type": "exemple", "title": "Utiliser un arbre pondéré", "statement": "P(A) = 0,4, P_A(B) = 0,5 et P_Ā(B) = 0,2. Calculer P(A ∩ B), P(B) et P_B(A).", "solution": "On multiplie le long d'un chemin : P(A ∩ B) = 0,4 × 0,5 = 0,2 et P(Ā ∩ B) = 0,6 × 0,2 = 0,12. On additionne les chemins qui mènent à B : P(B) = 0,2 + 0,12 = 0,32. Enfin P_B(A) = P(A ∩ B)/P(B) = 0,2/0,32 = 0,625." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Résoudre f(x) = 3 (on cherche des abscisses) n'est pas calculer f(3) (on cherche une ordonnée).",
+        "Une inéquation stricte exclut les bornes : crochets tournés vers l'extérieur.",
+        "Un coefficient directeur se calcule « différence des y sur différence des x », dans le même ordre en haut et en bas.",
+        "La moyenne est sensible aux valeurs extrêmes, la médiane beaucoup moins.",
+        "P_A(B) n'est pas P(A ∩ B) : la première se calcule parmi les individus de A, la seconde parmi tous."
+      ] },
+      { "type": "exercices", "title": "Questions flash corrigées (sans calculatrice)", "items": [
+        { "question": "Donner l'équation réduite de la droite passant par (0 ; −1) et (2 ; 5).", "answer": "m = (5 − (−1))/(2 − 0) = 6/2 = 3 et p = −1 : y = 3x − 1." },
+        { "question": "Le point A(2 ; 7) appartient-il à la droite d'équation y = 3x + 1 ?", "answer": "3 × 2 + 1 = 7 : oui, A est sur la droite." },
+        { "question": "La courbe de f, définie sur [−3 ; 5], coupe l'axe des abscisses en −3 et en 1, est au-dessus de l'axe sur ]−3 ; 1[ et en dessous sur ]1 ; 5]. Donner le signe de f.", "answer": "f(x) = 0 pour x = −3 et x = 1 ; f(x) > 0 sur ]−3 ; 1[ ; f(x) < 0 sur ]1 ; 5]." },
+        { "question": "Calculer la moyenne de 5 ; 8 ; 11 ; 12 ; 14.", "answer": "50/5 = 10." },
+        { "question": "Donner la médiane de la série 3 ; 9 ; 4 ; 12 ; 7 ; 15.", "answer": "Rangée : 3 ; 4 ; 7 ; 9 ; 12 ; 15. Six valeurs : médiane = (7 + 9)/2 = 8." },
+        { "question": "Un élève a 14 (coefficient 3) et 8 (coefficient 1). Quelle est sa moyenne ?", "answer": "(14 × 3 + 8 × 1)/4 = 50/4 = 12,5." },
+        { "question": "Dans un diagramme circulaire, quel angle représente 25 % ?", "answer": "0,25 × 360° = 90°." },
+        { "question": "Avec le tableau croisé de la fiche, on choisit un demi-pensionnaire au hasard. Probabilité que ce soit une fille ?", "answer": "60/110 = 6/11." },
+        { "question": "Dans un arbre, P(A) = 0,3 et P_A(B) = 0,6. Que vaut P(A ∩ B) ?", "answer": "P(A ∩ B) = P(A) × P_A(B) = 0,3 × 0,6 = 0,18." },
+        { "question": "Résoudre graphiquement x² > 9, sachant que la parabole y = x² coupe la droite y = 9 en x = −3 et x = 3.", "answer": "La parabole est au-dessus de la droite à l'extérieur de ces points : ]−∞ ; −3[ ∪ ]3 ; +∞[." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le coefficient directeur de la droite passant par A(1 ; 4) et B(3 ; 10) ?", "choix": ["6", "3", "1/3", "2"], "reponse": 1, "explication": "(10 − 4)/(3 − 1) = 6/2 = 3." },
+    { "question": "La droite d'équation y = −x + 2 coupe l'axe des ordonnées au point :", "choix": ["(2 ; 0)", "(0 ; −1)", "(−1 ; 2)", "(0 ; 2)"], "reponse": 3, "explication": "Pour x = 0, y = 2 : c'est l'ordonnée à l'origine." },
+    { "question": "Pour résoudre graphiquement f(x) = 5, on lit :", "choix": ["les abscisses des points de la courbe d'ordonnée 5", "l'ordonnée du point d'abscisse 5", "les points où la courbe coupe l'axe des abscisses", "la valeur f(0)"], "reponse": 0, "explication": "On cherche les x tels que f(x) = 5 : ce sont des abscisses." },
+    { "question": "Quelle est la médiane de 2 ; 5 ; 6 ; 9 ; 20 ?", "choix": ["8,4", "9", "6", "5,5"], "reponse": 2, "explication": "Cinq valeurs rangées : la médiane est la 3e, 6. (8,4 est la moyenne.)" },
+    { "question": "Dans un groupe de 50 personnes, 20 portent des lunettes, dont 5 sont gauchères. On choisit au hasard une personne à lunettes. Probabilité qu'elle soit gauchère ?", "choix": ["5/50", "1/4", "20/50", "1/5"], "reponse": 1, "explication": "On tire parmi les 20 porteurs de lunettes : 5/20 = 1/4." },
+    { "question": "P(A) = 0,5 et P_A(B) = 0,4. Alors P(A ∩ B) vaut :", "choix": ["0,9", "0,1", "0,8", "0,2"], "reponse": 3, "explication": "P(A ∩ B) = P(A) × P_A(B) = 0,5 × 0,4 = 0,2." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Probabilité conditionnelle (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Probabilit%C3%A9_conditionnelle" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

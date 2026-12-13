@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "id": "histoire/societes-en-guerre-1914-1918",
+  "titre": "Les sociétés en guerre : des civils acteurs et victimes de la guerre",
+  "theme": "Thème 4 : La Première Guerre mondiale et la fin des empires européens",
+  "resume": "Une guerre longue qui mobilise les sociétés, les économies, les sciences et les techniques : rôle des civils et des femmes, souffrances de l'arrière, génocide des Arméniens, lassitude et grèves de 1917.",
+  "dureeMin": 45,
+  "motsCles": ["guerre totale", "mobilisation", "économie de guerre", "femmes dans la guerre", "munitionnettes", "Marie Curie", "génocide des Arméniens", "24 mai 1915", "crimes contre l'humanité", "grèves de 1917", "propagande", "civils", "arrière"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La Première Guerre mondiale est une **guerre longue** qui implique les **sociétés**, les **économies**, les **sciences** et les **techniques** : on parle de **guerre totale**.",
+          "L'**État** dirige l'économie de guerre, finance le conflit par l'emprunt et l'impôt, encadre l'opinion par la **propagande** et la **censure**.",
+          "Les **civils** sont **acteurs** (ouvriers, paysannes, **munitionnettes**, infirmières, savants comme **Marie Curie**) et **victimes** (occupation, bombardements, privations, deuils).",
+          "La mobilisation des femmes a des **conséquences à court et long terme** sur leur place dans la société, mais leur émancipation reste limitée en France (pas de droit de vote).",
+          "Dans l'Empire ottoman, le **génocide des Arméniens** (1915-1916) fait environ 1,2 à 1,5 million de victimes ; le **24 mai 1915**, la Triple-Entente dénonce des « crimes contre l'humanité et la civilisation ».",
+          "En **1917**, la lassitude s'exprime par des **grèves** à l'arrière et des **mutineries** au front."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les sociétés sont-elles mobilisées dans une guerre longue, et en quoi les civils en sont-ils à la fois des acteurs et des victimes ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "1894-1896", "event": "**Massacres hamidiens** : environ 200 000 Arméniens tués dans l'Empire ottoman." },
+          { "date": "Août 1914", "event": "Union sacrée ; appel du président du Conseil Viviani aux femmes des campagnes ; exactions allemandes contre les civils en Belgique et dans le nord de la France." },
+          { "date": "Fin 1914", "event": "Marie Curie organise des **voitures radiologiques** pour les hôpitaux du front." },
+          { "date": "24-25 avril 1915", "event": "Arrestation des élites arméniennes de Constantinople : début du **génocide des Arméniens**." },
+          { "date": "24 mai 1915", "event": "**Déclaration de la Triple-Entente** contre les massacres d'Arméniens." },
+          { "date": "27 mai 1915", "event": "Loi ottomane de **déportation** des Arméniens." },
+          { "date": "Mai 1915", "event": "Création en France d'un sous-secrétariat d'État à l'Artillerie et aux Munitions, confié à **Albert Thomas**." },
+          { "date": "1916-1917", "event": "En Allemagne, le blocus provoque la faim (« hiver des rutabagas »)." },
+          { "date": "Février 1917", "event": "Grèves et manifestations de femmes à Petrograd : début de la révolution russe." },
+          { "date": "Mai-juin 1917", "event": "**Grèves** des ouvrières de la couture (**midinettes**) puis des munitionnettes à Paris ; **mutineries** dans l'armée française." },
+          { "date": "11 juin 1917", "event": "Loi accordant la « **semaine anglaise** » (samedi après-midi libre) aux ouvrières de l'habillement." },
+          { "date": "1918-1919", "event": "Pandémie de **grippe espagnole**." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Guerre totale", "definition": "Guerre qui mobilise toutes les ressources humaines, économiques, scientifiques et morales d'un pays, et où la distinction entre combattants et civils s'efface en partie." },
+          { "term": "Arrière", "definition": "Les territoires et la population civile éloignés du front, qui soutiennent l'effort de guerre." },
+          { "term": "Économie de guerre", "definition": "Organisation de l'économie au service de la guerre : l'État fixe les priorités, répartit matières premières et main-d'œuvre, oriente les usines vers l'armement." },
+          { "term": "Munitionnette", "definition": "Ouvrière employée dans une usine d'armement pour fabriquer des obus et des munitions." },
+          { "term": "Propagande", "definition": "Ensemble des moyens utilisés pour influencer l'opinion (affiches, presse, cinéma) et maintenir le moral." },
+          { "term": "Censure", "definition": "Contrôle des informations par l'État : la presse ne peut publier ce qui nuirait au moral ou renseignerait l'ennemi." },
+          { "term": "Bourrage de crâne", "definition": "Expression des soldats pour dénoncer les mensonges de la presse et de la propagande sur la réalité de la guerre." },
+          { "term": "Génocide", "definition": "Extermination volontaire et programmée d'un groupe humain en raison de son appartenance nationale, ethnique ou religieuse. Le mot est créé en 1944 par le juriste Raphael Lemkin." },
+          { "term": "Crime contre l'humanité", "definition": "Crime grave commis contre des civils de manière massive ou systématique. L'expression apparaît dans la déclaration du 24 mai 1915, mais la notion juridique ne s'impose qu'après 1945." },
+          { "term": "Mutinerie", "definition": "Refus collectif d'obéir des soldats ; en 1917, beaucoup refusent de remonter à l'assaut, sans pour autant abandonner la défense du pays." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Marie Curie (1867-1934)", "definition": "Physicienne et chimiste, prix Nobel de physique (1903) et de chimie (1911), elle met la radiologie au service des blessés pendant la guerre." },
+          { "term": "Albert Thomas (1878-1932)", "definition": "Socialiste, chargé à partir de 1915 de la production d'armement en France (puis ministre de l'Armement), symbole de l'union sacrée." },
+          { "term": "Les Jeunes-Turcs (CUP)", "definition": "Comité Union et Progrès, au pouvoir dans l'Empire ottoman ; ses dirigeants (Talaat, Enver, Djemal) organisent le génocide des Arméniens." },
+          { "term": "Georges Clemenceau (1841-1929)", "definition": "Président du Conseil à partir de novembre 1917, il incarne la volonté de mener la guerre jusqu'à la victoire et réprime le défaitisme." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Mobiliser les économies, les sciences et les techniques",
+        "subtitle": "Une guerre totale"
+      },
+      {
+        "type": "texte",
+        "title": "L'État au cœur de l'économie de guerre",
+        "text": "La guerre devait être courte. Dès l'automne 1914, les armées manquent d'obus : il faut **réorganiser toute l'économie**. L'**État** intervient comme jamais : il fixe les priorités, répartit les matières premières et la main-d'œuvre, passe des commandes aux industriels. En France, le socialiste **Albert Thomas** dirige à partir de 1915 la production d'armement. Les usines se convertissent (Renault, Citroën) ; on rappelle du front des ouvriers qualifiés, on embauche des **femmes**, des **travailleurs coloniaux** et étrangers, des prisonniers. En Allemagne, l'État organise la répartition des matières premières pour résister au **blocus**.\n\nLa guerre coûte très cher. Les États l'**financent** par des **emprunts** auprès de la population (« Pour la France, versez votre or »), par l'impôt (l'impôt sur le revenu est appliqué en France à partir de 1916), par la création de monnaie, qui provoque l'**inflation**, et, pour les Alliés, par des prêts des États-Unis.\n\nLes **sciences et les techniques** sont mobilisées : chimistes qui mettent au point les **gaz de combat** (Fritz Haber en Allemagne), progrès de l'**aviation**, des **chars**, de la radio, mais aussi de la **chirurgie** réparatrice, de la transfusion et de la **radiologie**, grâce notamment à **Marie Curie**."
+      },
+      {
+        "type": "texte",
+        "title": "Encadrer les esprits",
+        "text": "Pour maintenir le moral, l'État pratique la **propagande** (affiches, presse, cartes postales, cinéma) et la **censure**. La presse exalte l'héroïsme des soldats et diabolise l'ennemi ; les soldats dénoncent ce « **bourrage de crâne** ». Le journal satirique Le Canard enchaîné naît en 1915 pour s'en moquer. L'école, les Églises et les associations participent à cette culture de guerre."
+      },
+      {
+        "type": "partie",
+        "title": "Des civils acteurs et victimes",
+        "subtitle": "L'arrière et les territoires occupés"
+      },
+      {
+        "type": "texte",
+        "title": "La mobilisation des civils et la place des femmes",
+        "text": "Les **civils** sont des **acteurs** de la guerre. Dès août 1914, le président du Conseil Viviani appelle les femmes à remplacer les hommes dans les champs : « Remplacez sur le champ du travail ceux qui sont sur le champ de bataille. » Les **paysannes** font tourner les exploitations. Dans les villes, des centaines de milliers de femmes entrent dans les usines d'armement (**munitionnettes**), les transports, les bureaux, les écoles. D'autres sont **infirmières** ou « **marraines de guerre** » qui écrivent aux soldats. Les enfants participent aux collectes.\n\nÀ **court terme**, beaucoup de femmes gagnent en responsabilités et en autonomie ; mais elles sont moins payées que les hommes et, à la démobilisation, la plupart doivent quitter leur emploi pour le rendre aux soldats. Le **deuil** frappe des centaines de milliers de veuves. À **long terme**, les évolutions sont contrastées : au Royaume-Uni, en Allemagne et aux États-Unis, les femmes obtiennent le **droit de vote** entre 1918 et 1920 ; en France, le Sénat le refuse, et une loi de 1920 réprime la contraception et l'avortement pour relancer la natalité. Le travail féminin dans le tertiaire et l'accès aux études progressent cependant."
+      },
+      {
+        "type": "texte",
+        "title": "Les souffrances des civils",
+        "text": "Les **civils** sont aussi des **victimes**. En août-septembre 1914, l'armée allemande tue plusieurs milliers de civils en **Belgique** et dans le **nord de la France**. Dans les régions **occupées**, la population subit réquisitions, travail forcé, déportations et pénuries. Des millions de **réfugiés** fuient les combats. Les villes sont bombardées (Paris, Londres, Reims). En Allemagne et en Autriche-Hongrie, le **blocus** provoque la faim. Partout, l'**inflation** et la vie chère frappent les plus modestes. À la fin de la guerre, la **grippe espagnole** fait des millions de morts dans le monde.\n\nLe sort le plus terrible est celui des **Arméniens** de l'Empire ottoman, victimes d'un **génocide**."
+      },
+      {
+        "type": "partie",
+        "title": "Le génocide des Arméniens",
+        "subtitle": "1915-1916"
+      },
+      {
+        "type": "texte",
+        "title": "Des massacres de 1894-1896 à l'extermination",
+        "text": "Les **Arméniens** sont une minorité chrétienne de l'Empire ottoman, installée surtout en Anatolie orientale. Ils subissent déjà des discriminations et, de **1894 à 1896**, des **massacres** ordonnés sous le sultan Abdülhamid II (environ 200 000 morts), puis de nouveaux massacres à Adana en 1909. Au pouvoir depuis 1908, les **Jeunes-Turcs** du Comité Union et Progrès développent un nationalisme turc qui voit dans les Arméniens une menace.\n\nL'entrée en guerre de l'Empire ottoman (novembre 1914) aux côtés de l'Allemagne change la situation. Après des défaites face à la Russie, le gouvernement accuse les Arméniens de trahison. Dans la nuit du **24 au 25 avril 1915**, des centaines d'intellectuels et de notables arméniens sont arrêtés à Constantinople, puis assassinés. À partir de la loi du **27 mai 1915**, les Arméniens sont **déportés** vers les déserts de Syrie : les hommes sont souvent massacrés sur place, les femmes, les enfants et les vieillards meurent en route de faim, de soif, d'épuisement ou sous les coups. Environ **1,2 à 1,5 million d'Arméniens** périssent, soit environ les deux tiers de ceux qui vivaient dans l'Empire.\n\nLa guerre sert à la fois de **contexte** et de **prétexte** : elle isole l'Empire, permet de présenter les Arméniens comme des ennemis de l'intérieur et de masquer les crimes. Ceux-ci sont connus en Europe par des diplomates, des missionnaires et des survivants. La France a reconnu le génocide par une loi en 2001 ; la Turquie refuse toujours de le qualifier ainsi."
+      },
+      {
+        "type": "partie",
+        "title": "1917 : lassitude, grèves et contestations",
+        "subtitle": "Une année de crise"
+      },
+      {
+        "type": "texte",
+        "title": "Les grèves de l'année 1917",
+        "text": "En 1917, la guerre semble sans fin. Les pertes immenses, la **vie chère**, les privations et l'exemple de la **révolution russe** nourrissent la **lassitude**. Des **grèves** éclatent dans tous les pays en guerre : en Russie (Petrograd, février 1917, à l'origine de la révolution), en Allemagne (avril 1917, puis janvier 1918), au Royaume-Uni, en Italie.\n\nEn France, en **mai 1917**, les ouvrières de la couture parisienne, les « **midinettes** », se mettent en grève pour obtenir une indemnité de vie chère et la « **semaine anglaise** » (le samedi après-midi libre). Le mouvement s'étend en juin aux **munitionnettes** des usines d'armement. Les revendications sont surtout **matérielles**, mais certains cortèges crient aussi leur refus de la guerre. Les grévistes obtiennent en partie satisfaction : une loi du **11 juin 1917** accorde la semaine anglaise aux ouvrières de l'habillement.\n\nAu même moment, après l'échec du Chemin des Dames, des **mutineries** touchent une grande partie de l'armée française. Le général Pétain y répond par des condamnations (554 condamnations à mort, dont 49 exécutées selon les chiffres officiels) mais aussi par une amélioration des permissions, du ravitaillement et du repos. À partir de novembre 1917, **Clemenceau** mobilise le pays jusqu'à la victoire et pourchasse les « défaitistes »."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "La guerre devient longue : il faut mobiliser toutes les ressources du pays.",
+          "L'État dirige l'économie, finance la guerre (emprunts, impôts, monnaie) et encadre l'opinion (propagande, censure).",
+          "Les civils, et surtout les femmes, remplacent les hommes dans les champs, les usines et les services.",
+          "Les civils subissent occupation, bombardements, privations, inflation et deuils.",
+          "La guerre sert de contexte et de prétexte au génocide des Arméniens (1915-1916).",
+          "En 1917, lassitude et vie chère provoquent grèves et mutineries.",
+          "Après la guerre : des femmes plus présentes dans la vie sociale, mais une émancipation limitée en France ; une mémoire durable du génocide."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["Marie Curie dans la guerre", "Dès 1914, elle crée des **voitures radiologiques** (18 unités mobiles, les « petites Curies ») et contribue à installer environ 150 postes de radiologie dans les hôpitaux. Elle forme des femmes manipulatrices, conduit elle-même (permis obtenu en 1916) et travaille avec sa fille Irène. La radiographie permet de localiser balles et éclats avant d'opérer.", "La mobilisation de la science et des savants dans une guerre totale, et le rôle des femmes à l'arrière et près du front."],
+          ["24 mai 1915 : la déclaration de la Triple Entente", "La France, le Royaume-Uni et la Russie dénoncent publiquement les massacres d'Arméniens comme de « nouveaux crimes de la Turquie contre l'humanité et la civilisation » et annoncent qu'ils tiendront personnellement responsables les membres du gouvernement ottoman et leurs agents.", "Les Alliés connaissent les massacres dès 1915. Le texte annonce l'idée de crime contre l'humanité et de responsabilité individuelle des dirigeants, qui ne s'imposera qu'après 1945."],
+          ["Les grèves de l'année 1917", "Grèves des midinettes (mai) puis des munitionnettes (juin) à Paris pour la vie chère et la semaine anglaise ; grèves en Russie, en Allemagne, au Royaume-Uni, en Italie. Loi du 11 juin 1917 sur la semaine anglaise dans l'habillement.", "La lassitude des sociétés dans une guerre longue, le rôle des femmes dans les luttes sociales et les limites de l'union sacrée."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « Les civils dans la Première Guerre mondiale, acteurs et victimes »",
+        "parts": [
+          { "title": "I. Des sociétés entièrement mobilisées", "points": ["A. L'État et l'économie de guerre", "B. La mobilisation des sciences et des techniques (Marie Curie)", "C. Propagande et censure"] },
+          { "title": "II. Les civils, acteurs de la guerre", "points": ["A. Le travail des femmes (paysannes, munitionnettes, infirmières)", "B. Les conséquences sur la place des femmes, à court et à long terme"] },
+          { "title": "III. Les civils, victimes de la guerre", "points": ["A. Occupation, bombardements, privations et deuils", "B. Le génocide des Arméniens (1915-1916)", "C. 1917 : lassitude, grèves et mutineries"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Le génocide des Arméniens n'est pas un « effet de la guerre » au hasard : c'est une **extermination organisée** par le pouvoir jeune-turc, dont la guerre est le contexte et le prétexte.",
+          "Ne date pas le mot « génocide » de 1915 : il est créé en **1944** (Lemkin). En 1915, la déclaration parle de « crimes contre l'humanité et la civilisation ».",
+          "La guerre n'émancipe pas complètement les femmes : en France, elles **n'obtiennent pas le droit de vote** après 1918 et la plupart perdent leur emploi à la démobilisation.",
+          "Les grèves de 1917 sont surtout des grèves pour les **salaires et les conditions de travail**, pas d'abord des mouvements contre la guerre.",
+          "Ne confonds pas les **grèves** (à l'arrière, civiles) et les **mutineries** (au front, militaires), même si elles ont lieu au même moment."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Acteurs / victimes : construis toujours ta réponse avec ces deux mots du titre du chapitre.",
+          "Le génocide des Arméniens en trois dates : **24 avril 1915** (arrestations), **24 mai 1915** (déclaration alliée), **27 mai 1915** (loi de déportation).",
+          "Marie Curie : 2 prix Nobel (1903, 1911), 18 « petites Curies »."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi parle-t-on de « guerre totale » ?", "answer": "Parce que la guerre mobilise toutes les ressources des pays : les hommes au front, les civils à l'arrière (usines, champs), l'économie dirigée par l'État, les finances (emprunts, impôts), les sciences et les techniques, et les esprits (propagande, censure). Les civils deviennent aussi des cibles (occupation, bombardements, blocus), et la distinction entre front et arrière s'efface en partie." },
+          { "question": "Montre que Marie Curie est une actrice de la guerre.", "answer": "Dès 1914, Marie Curie met la radiologie au service des blessés : elle équipe des voitures radiologiques (les « petites Curies »), contribue à installer des postes de radiologie dans les hôpitaux, forme des femmes à manipuler les appareils et se rend elle-même près du front avec sa fille Irène. Les radiographies permettent de localiser balles et éclats et de mieux opérer. Elle illustre la mobilisation de la science et des femmes dans la guerre." },
+          { "question": "Explique le lien entre la guerre et le génocide des Arméniens.", "answer": "Les Arméniens, minorité chrétienne, sont déjà persécutés avant 1914 (massacres de 1894-1896 et 1909). La guerre fournit un contexte et un prétexte : après des défaites contre la Russie, les Jeunes-Turcs accusent les Arméniens de trahison. À partir d'avril 1915 (arrestations des élites) et de la loi de déportation du 27 mai 1915, ils organisent déportations et massacres, qui font 1,2 à 1,5 million de victimes. La guerre isole l'Empire et facilite la dissimulation des crimes, même si les Alliés les dénoncent dès le 24 mai 1915." },
+          { "question": "Quelles sont les conséquences de la guerre sur la place des femmes ?", "answer": "À court terme : elles remplacent les hommes dans les champs, les usines (munitionnettes), les transports, les bureaux ; elles gagnent en autonomie, mais restent moins payées et doivent souvent rendre leur emploi en 1918-1919. Beaucoup sont en deuil. À long terme : droit de vote au Royaume-Uni, en Allemagne, aux États-Unis, mais pas en France ; politique nataliste en France (loi de 1920) ; progrès du travail féminin dans le tertiaire et de l'accès aux études. Le bilan est donc contrasté." },
+          { "question": "Question problématisée : en quoi l'année 1917 est-elle une année de crise pour les sociétés en guerre ?", "answer": "Introduction : la guerre dure depuis presque trois ans. Partie 1 : les causes de la lassitude (pertes énormes, échec des offensives, vie chère, privations, exemple de la révolution russe). Partie 2 : les manifestations de la crise (grèves en Russie, en Allemagne, au Royaume-Uni, en France avec les midinettes et les munitionnettes ; mutineries dans l'armée française). Partie 3 : les réponses (concessions comme la semaine anglaise et l'amélioration du sort des soldats, mais aussi répression ; reprise en main par Clemenceau en novembre 1917). Conclusion : les sociétés tiennent, mais 1917 montre les limites de l'union sacrée." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que désigne le terme « munitionnette » ?", "choix": ["Une infirmière militaire", "Une ouvrière des usines d'armement", "Une marraine de guerre", "Une paysanne"], "reponse": 1, "explication": "Des centaines de milliers de femmes fabriquent des obus et des munitions pendant la guerre." },
+    { "question": "Comment Marie Curie participe-t-elle à l'effort de guerre ?", "choix": ["Elle invente les gaz de combat", "Elle dirige une usine d'obus", "Elle crée des voitures radiologiques pour soigner les blessés", "Elle commande un hôpital militaire allemand"], "reponse": 2, "explication": "Les « petites Curies » permettent de radiographier les blessés près du front." },
+    { "question": "Que dénonce la déclaration de la Triple-Entente du 24 mai 1915 ?", "choix": ["Les crimes contre les Arméniens dans l'Empire ottoman", "La guerre sous-marine allemande", "Les mutineries françaises", "L'invasion de la Belgique"], "reponse": 0, "explication": "Elle parle de « crimes contre l'humanité et la civilisation » et menace les responsables ottomans." },
+    { "question": "Combien d'Arméniens périssent environ dans le génocide ?", "choix": ["50 000", "200 000", "500 000", "1,2 à 1,5 million"], "reponse": 3, "explication": "Environ les deux tiers des Arméniens de l'Empire ottoman périssent en 1915-1916." },
+    { "question": "Que réclament les midinettes en grève en mai 1917 ?", "choix": ["La fin immédiate de la guerre", "Le droit de vote", "Une indemnité de vie chère et la semaine anglaise", "La journée de 6 heures"], "reponse": 2, "explication": "Leurs revendications sont surtout matérielles ; une loi du 11 juin 1917 leur accorde la semaine anglaise." },
+    { "question": "Qui dirige la production d'armement en France à partir de 1915 ?", "choix": ["Albert Thomas", "Georges Clemenceau", "Philippe Pétain", "Raymond Poincaré"], "reponse": 0, "explication": "Le socialiste Albert Thomas est chargé de l'artillerie et des munitions, puis ministre de l'Armement." },
+    { "question": "Après la guerre, les Françaises obtiennent-elles le droit de vote ?", "choix": ["Oui, dès 1918", "Oui, en 1919", "Non, le Sénat le refuse ; elles votent pour la première fois en 1945", "Oui, mais seulement les veuves de guerre"], "reponse": 2, "explication": "Contrairement aux Britanniques, aux Allemandes ou aux Américaines, les Françaises doivent attendre 1944-1945." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La Première Guerre mondiale, le « suicide de l'Europe » et la fin des empires européens", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra21lyceeg1histtheme4premiere-gmfin-emp-euro-70665.pdf" },
+    { "titre": "Génocide arménien (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Génocide_arménien" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

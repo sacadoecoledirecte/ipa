@@ -1,0 +1,244 @@
+{
+  "format": 1,
+  "id": "geographie/france-des-espaces-ruraux-multifonctionnels",
+  "titre": "La France : des espaces ruraux multifonctionnels, entre initiatives locales et politiques européennes",
+  "theme": "Thème 3 : Les espaces ruraux : multifonctionnalité ou fragmentation ?",
+  "resume": "Les espaces ruraux français se transforment : mutations agricoles, pression urbaine, vieillissement et renouveau des populations. Les enjeux d'aménagement mobilisent des acteurs du local à l'Union européenne (PAC, LEADER, France Services, Agenda rural).",
+  "dureeMin": 50,
+  "motsCles": ["espaces ruraux", "France", "multifonctionnalité", "PAC", "LEADER", "périurbanisation", "recensement agricole", "Agenda rural", "France Services", "développement rural", "artificialisation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Selon la définition de l'Insee de 2020, **88 %** des communes françaises sont **rurales** et elles regroupent **33 %** de la population (données de 2017). La France rurale n'est donc pas marginale.",
+          "**Les systèmes agricoles se transforment** : **389 000** exploitations en 2020 contre 490 000 en 2010 (−21 %), plus grandes (69 hectares en moyenne en métropole) et plus spécialisées ; l'agriculture ne représente plus que **2,5 %** des emplois en 2023.",
+          "**Les fonctions se diversifient** : résidentielle, touristique, industrielle, énergétique, environnementale. La **pression urbaine** augmente autour des villes (périurbanisation, artificialisation des sols).",
+          "**Les populations changent** : vieillissement dans les campagnes isolées, mais **renouveau** dans beaucoup d'autres grâce à l'arrivée de périurbains, de retraités, de néo-ruraux et de télétravailleurs.",
+          "**Les enjeux d'aménagement** : soutenir l'agriculture, équiper en numérique, maintenir services publics et médecins, protéger l'environnement.",
+          "**Les acteurs agissent à toutes les échelles** : initiatives locales (communes, intercommunalités, parcs naturels régionaux, associations), État (Agenda rural de 2019, France Services, France Ruralités) et Union européenne (**PAC**, programme **LEADER**)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les espaces ruraux français deviennent-ils multifonctionnels, et comment les acteurs, du local à l'européen, accompagnent-ils leurs transformations ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Commune rurale (Insee)", "definition": "Depuis 2020, l'Insee définit le rural à partir de la **grille communale de densité** : sont rurales les communes peu denses ou très peu denses. Il distingue le rural sous influence d'un pôle urbain (périurbain) et le rural autonome." },
+          { "term": "Multifonctionnalité", "definition": "Coexistence de plusieurs fonctions (agricole, résidentielle, touristique, industrielle, environnementale) sur un même espace." },
+          { "term": "Artificialisation des sols", "definition": "Transformation de terres agricoles ou naturelles en sols bâtis ou revêtus (logements, routes, zones commerciales). La loi Climat et résilience de 2021 fixe l'objectif de « zéro artificialisation nette » en 2050." },
+          { "term": "PAC", "definition": "Politique agricole commune de l'Union européenne, créée en 1962. Son premier pilier aide les revenus et les marchés agricoles, son second pilier finance le développement rural (fonds FEADER)." },
+          { "term": "LEADER", "definition": "Programme européen lancé en 1991 qui finance des projets de développement rural choisis par des acteurs locaux réunis en groupes d'action locale (GAL)." },
+          { "term": "Parc naturel régional", "definition": "Territoire rural au patrimoine naturel et culturel remarquable, dont les communes s'engagent par une charte à concilier protection et développement économique." },
+          { "term": "Désert médical", "definition": "Territoire où l'accès aux médecins est difficile, à cause de leur faible nombre ou de leur éloignement." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces ruraux en mutation",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Des systèmes agricoles transformés",
+        "text": "Depuis les années 1950, l'agriculture française s'est **modernisée** : mécanisation, engrais, remembrement, spécialisation régionale (céréales dans le Bassin parisien, élevage intensif en Bretagne, vignobles du Bordelais, de la Champagne ou de la Bourgogne). La France est aujourd'hui le premier producteur agricole de l'Union européenne.\n\nLe nombre d'exploitations ne cesse de baisser : selon le recensement agricole, la France métropolitaine comptait **389 000 exploitations en 2020**, contre 490 000 en 2010, soit 21 % de moins. Elles sont plus grandes (69 hectares en moyenne en métropole, contre 55 en 2010). L'agriculture ne représente plus que 2,5 % des emplois en 2023 (Insee), et beaucoup d'agriculteurs approchent de la retraite.\n\nLes **fonctions productives se diversifient** : agriculture biologique, vente directe et circuits courts, produits sous signe de qualité, agritourisme, production d'énergie (méthanisation, panneaux solaires sur les bâtiments agricoles), mais aussi industries agroalimentaires et petites entreprises artisanales."
+      },
+      {
+        "type": "texte",
+        "title": "Une pression urbaine croissante et des populations qui changent",
+        "text": "Les **liens avec les villes** se renforcent : avec la **périurbanisation**, de nombreux actifs habitent à la campagne et travaillent en ville ; les campagnes proches des métropoles voient leurs terres agricoles grignotées par les lotissements et les zones d'activités. C'est pour limiter cette **artificialisation** que la loi Climat et résilience de 2021 fixe l'objectif de zéro artificialisation nette en 2050.\n\nLes **populations rurales** évoluent de façon contrastée. Après un siècle d'**exode rural**, beaucoup de communes rurales regagnent des habitants depuis les dernières décennies du XXe siècle, grâce aux arrivées de périurbains, de retraités et de **néo-ruraux** ; la crise sanitaire de 2020 et le **télétravail** ont renforcé l'intérêt pour la campagne. Mais les espaces ruraux les plus isolés (montagnes, centre de la France) continuent de **vieillir** et parfois de perdre des habitants.\n\nLes **dynamiques démographiques et résidentielles** se diversifient donc : rural périurbain très dynamique, rural touristique et littoral attractif, rural isolé en difficulté."
+      },
+      {
+        "type": "tableau",
+        "title": "Des espaces ruraux français très différents",
+        "columns": ["Type d'espace rural", "Exemple", "Dynamiques"],
+        "rows": [
+          ["Rural périurbain", "Campagnes autour de Paris, Lyon, Toulouse, Nantes", "Croissance de la population, fonction résidentielle, pression foncière, conflits d'usages."],
+          ["Rural agricole productif", "Beauce, plaines du Bassin parisien, Bretagne", "Grandes exploitations, agriculture exportatrice, industries agroalimentaires, peu d'habitants agricoles."],
+          ["Rural touristique et résidentiel", "Littoraux, Alpes, Provence, Dordogne", "Résidences secondaires, tourisme, retraités, prix du logement élevés."],
+          ["Rural isolé et peu dense", "Lozère (le département le moins peuplé), montagnes du Massif central", "Vieillissement, recul des services, mais initiatives locales et attrait de la nature."]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des enjeux d'aménagement et de développement rural",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "liste",
+        "title": "Les principaux enjeux",
+        "items": [
+          "**Valoriser et soutenir l'agriculture** : revenus des agriculteurs, installation des jeunes, transition écologique, protection des terres agricoles.",
+          "**Équiper en numérique** : le très haut débit et la téléphonie mobile sont indispensables pour les entreprises, les services en ligne et le **télétravail**.",
+          "**Protéger l'environnement** : biodiversité, eau, paysages, adaptation au changement climatique (sécheresses, incendies).",
+          "**Maintenir et réorganiser les services publics** : écoles, bureaux de poste, médecins (lutte contre les **déserts médicaux**), transports.",
+          "**Développer de nouvelles activités** : tourisme, énergies renouvelables, artisanat, économie de proximité, tiers-lieux."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des acteurs du local à l'Europe",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "tableau",
+        "title": "Qui agit pour les espaces ruraux ?",
+        "columns": ["Échelle", "Acteurs", "Exemples d'actions"],
+        "rows": [
+          ["Locale", "Communes, intercommunalités, parcs naturels régionaux, associations, agriculteurs, habitants", "Maisons de santé, tiers-lieux, circuits courts, chartes de parcs, fêtes et marchés locaux."],
+          ["Régionale et départementale", "Régions, départements", "Transports scolaires et cars régionaux, aides aux entreprises, réseaux numériques."],
+          ["Nationale", "État, Agence nationale de la cohésion des territoires", "Agenda rural (2019, 181 mesures), réseau France Services (environ 2 800 lieux en 2025), plan France Ruralités (2023) et programme Villages d'avenir, zonage France Ruralités Revitalisation (2024)."],
+          ["Européenne", "Union européenne", "PAC : 9,1 milliards d'euros par an pour l'agriculture française sur 2023-2027 ; FEADER et programme LEADER pour les projets de développement local."]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Initiatives locales et politiques européennes : une articulation",
+        "text": "Le programme insiste sur l'**articulation** entre les échelles. Le programme européen **LEADER** en est un bon exemple : l'Union européenne fournit des fonds, mais ce sont des **groupes d'action locale**, réunissant élus, associations et entreprises d'un territoire, qui choisissent les projets (une épicerie de village, un sentier de randonnée, un atelier de transformation de produits agricoles).\n\nDe même, la **PAC** est décidée à Bruxelles, mais appliquée par un plan stratégique national ; une partie de son second pilier est gérée par les régions.\n\nLes **parcs naturels régionaux** associent communes, région et État autour d'une charte qui concilie protection et développement. Le réseau **France Services**, financé par l'État, s'appuie souvent sur des communes ou des associations pour rapprocher les démarches administratives des habitants."
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : les espaces ruraux français, entre multifonctionnalité et contrastes (légende organisée)",
+        "parts": [
+          {
+            "title": "Des espaces ruraux sous l'influence des villes",
+            "points": [
+              "Auréoles orange autour des métropoles : rural périurbain en croissance (Paris, Lyon, Toulouse, Bordeaux, Nantes, Rennes, Lille, Marseille).",
+              "Flèches orange : périurbanisation et pression foncière."
+            ]
+          },
+          {
+            "title": "Des espaces ruraux productifs",
+            "points": [
+              "Plage vert foncé : grandes régions céréalières (Bassin parisien, Beauce).",
+              "Plage vert clair : élevage intensif et agroalimentaire (Bretagne, Pays de la Loire).",
+              "Petites grappes violettes : grands vignobles (Bordelais, Champagne, Bourgogne, vallée du Rhône)."
+            ]
+          },
+          {
+            "title": "Des espaces ruraux résidentiels, touristiques et protégés",
+            "points": [
+              "Plage jaune : rural touristique et résidentiel (littoraux, Alpes, Provence, Dordogne).",
+              "Contours verts : exemples de parcs naturels."
+            ]
+          },
+          {
+            "title": "Des espaces ruraux fragiles",
+            "points": [
+              "Hachures grises : rural peu dense et vieillissant (Massif central, centre de la France, montagnes des Pyrénées et du Jura en partie).",
+              "Cartouches outre-mer : agriculture d'exportation (banane, canne) et rural sous pression urbaine."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Construire la légende d'un croquis sur la France",
+        "steps": [
+          "Partir de la problématique et en tirer **trois idées** qui deviendront les trois parties de la légende.",
+          "Pour chaque idée, lister les phénomènes à montrer et les classer : surfaces, lieux, flux.",
+          "Associer à chaque phénomène un **figuré** : plage de couleur pour une région, symbole pour un lieu, flèche pour un mouvement, hachures pour superposer une information.",
+          "Hiérarchiser avec l'intensité des couleurs (foncé pour le plus intense) et la taille des symboles.",
+          "Ne pas oublier l'outre-mer dans des cartouches, ni la nomenclature (grandes villes, régions citées)."
+        ],
+        "example": "Sujet : « Les espaces ruraux français : des espaces multifonctionnels ». Partie I : la pression urbaine (auréoles orange autour des métropoles, flèches de périurbanisation). Partie II : les espaces agricoles productifs (plages vertes de deux intensités, symboles des vignobles). Partie III : les espaces touristiques, protégés ou fragiles (plage jaune, contours de parcs, hachures grises)."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Réduire le rural français à l'agriculture : les agriculteurs y sont minoritaires.",
+          "Présenter toutes les campagnes comme en déclin : beaucoup gagnent des habitants.",
+          "Oublier l'Europe : la PAC et le programme LEADER sont des acteurs majeurs du développement rural.",
+          "Confondre les deux piliers de la PAC : le premier soutient les revenus agricoles, le second le développement rural.",
+          "Écrire les chiffres sans leur date : 389 000 exploitations, c'est le recensement agricole de 2020."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les espaces ruraux français",
+        "branches": [
+          { "title": "Poids", "items": ["88 % des communes", "33 % de la population (2017)"] },
+          { "title": "Agriculture", "items": ["389 000 exploitations (2020)", "−21 % en dix ans", "2,5 % des emplois (2023)"] },
+          { "title": "Mutations", "items": ["Pression urbaine", "Vieillissement et renouveau", "Télétravail"] },
+          { "title": "Enjeux", "items": ["Agriculture", "Numérique", "Services publics, santé", "Environnement"] },
+          { "title": "Acteurs", "items": ["Communes, PNR", "État : Agenda rural, France Services", "UE : PAC, LEADER"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Montrer avec deux chiffres datés que l'agriculture française se transforme.",
+            "answer": "Le nombre d'exploitations est passé de 490 000 en 2010 à 389 000 en 2020 (−21 %), et leur taille moyenne de 55 à 69 hectares en métropole (recensement agricole). Les exploitations sont donc moins nombreuses, plus grandes et plus spécialisées. L'agriculture ne représente plus que 2,5 % des emplois en 2023."
+          },
+          {
+            "question": "Pourquoi peut-on parler de renouveau de certaines campagnes françaises ?",
+            "answer": "Après un long exode rural, beaucoup de communes rurales regagnent des habitants : périurbains qui travaillent en ville, retraités, néo-ruraux attirés par le cadre de vie et des logements moins chers, télétravailleurs depuis 2020. De nouvelles activités apparaissent (tourisme, artisanat, énergies renouvelables, circuits courts)."
+          },
+          {
+            "question": "Expliquer comment le programme LEADER articule politique européenne et initiatives locales.",
+            "answer": "LEADER est un programme européen de développement rural lancé en 1991 et financé notamment par le FEADER, second pilier de la PAC. Mais les projets sont choisis localement par des groupes d'action locale (élus, associations, entreprises), selon une stratégie propre à leur territoire. L'Europe finance, les acteurs locaux décident."
+          },
+          {
+            "question": "Citer trois actions de l'État en faveur des espaces ruraux.",
+            "answer": "L'Agenda rural de 2019 (181 mesures) ; le réseau France Services, qui rapproche les démarches administratives des habitants (environ 2 800 lieux en 2025, dont une majorité en milieu rural) ; le plan France Ruralités (2023), avec le programme Villages d'avenir et le zonage France Ruralités Revitalisation (2024)."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Selon l'Insee (définition de 2020), quelle part des communes françaises est rurale ?",
+      "choix": ["33 %", "50 %", "88 %", "97 %"],
+      "reponse": 2,
+      "explication": "88 % des communes sont rurales ; elles regroupent 33 % de la population (données de 2017)."
+    },
+    {
+      "question": "Combien d'exploitations agricoles la France métropolitaine comptait-elle en 2020 ?",
+      "choix": ["Environ 389 000", "Environ 39 000", "Environ 1 million", "Environ 3,9 millions"],
+      "reponse": 0,
+      "explication": "Le recensement agricole de 2020 en compte 389 000, contre 490 000 en 2010."
+    },
+    {
+      "question": "Que finance le second pilier de la PAC ?",
+      "choix": ["Les retraites des agriculteurs", "Le développement rural", "Les autoroutes", "Les universités"],
+      "reponse": 1,
+      "explication": "Le second pilier, financé par le FEADER, soutient le développement rural (dont le programme LEADER)."
+    },
+    {
+      "question": "Quel réseau rapproche les démarches administratives des habitants, notamment ruraux ?",
+      "choix": ["Action cœur de ville", "Pôles de compétitivité", "France 2030", "France Services"],
+      "reponse": 3,
+      "explication": "Environ 2 800 lieux France Services étaient labellisés en 2025, en majorité en milieu rural."
+    },
+    {
+      "question": "Quelle loi de 2021 fixe l'objectif de « zéro artificialisation nette » en 2050 ?",
+      "choix": ["La loi Climat et résilience", "La loi MAPTAM", "La loi NOTRe", "La loi SRU"],
+      "reponse": 0,
+      "explication": "La loi Climat et résilience (2021) vise à freiner la consommation de terres agricoles et naturelles."
+    },
+    {
+      "question": "Qui choisit les projets financés par le programme européen LEADER ?",
+      "choix": ["La Commission européenne seule", "Le ministère de l'Agriculture", "Des groupes d'action locale", "Les préfets"],
+      "reponse": 2,
+      "explication": "Les groupes d'action locale (GAL) réunissent élus, associations et entreprises d'un territoire et sélectionnent les projets."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Insee : une nouvelle définition du rural pour mieux rendre compte des réalités des territoires (2021)", "url": "https://insee.fr/fr/statistiques/5039991" },
+    { "titre": "Insee : 1970-2020, des exploitations agricoles moins nombreuses, plus grandes et plus spécialisées", "url": "https://www.insee.fr/fr/statistiques/7728893" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

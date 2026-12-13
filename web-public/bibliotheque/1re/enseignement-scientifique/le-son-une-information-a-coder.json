@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/le-son-une-information-a-coder",
+  "titre": "Le son, une information à coder",
+  "theme": "Thème 4 : Son, musique et audition",
+  "resume": "Numériser un son : échantillonnage et quantification, choix des paramètres, taille d'un fichier audio, compression avec ou sans perte, taux de compression, enjeux énergétiques du numérique.",
+  "dureeMin": 40,
+  "motsCles": ["numérisation", "échantillonnage", "fréquence d'échantillonnage", "quantification", "bit", "octet", "taille d'un fichier audio", "compression", "MP3", "taux de compression"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un micro transforme le son en **signal analogique** (qui varie de façon continue). Pour le **numériser**, on le **discrétise** : **échantillonnage** (mesures à intervalles de temps réguliers) puis **quantification** (chaque mesure est arrondie à une valeur codée sur n bits).",
+          "Plus la **fréquence d'échantillonnage** est élevée et plus la **quantification** est fine, plus la numérisation est **fidèle**, mais plus le **fichier audio** est **gros**.",
+          "Taille d'un fichier non compressé (en bits) = fréquence d'échantillonnage × nombre de bits par échantillon × durée × nombre de voies.",
+          "La **compression** diminue la taille d'un fichier pour faciliter son stockage et sa transmission. Les techniques propres au son, dites **avec perte** (MP3, AAC…), éliminent les informations auxquelles l'oreille est peu sensible.",
+          "Une quantité énorme de fichiers audio et vidéo est échangée : cela demande des capacités de stockage croissantes et de l'**énergie**."
+        ]
+      },
+      { "type": "partie", "title": "Numériser un son", "subtitle": "Échantillonnage et quantification" },
+      {
+        "type": "etapes",
+        "title": "De la vibration de l'air au fichier",
+        "steps": [
+          "Le microphone transforme la vibration de l'air en un signal électrique **analogique** : une tension qui varie de façon continue.",
+          "**Échantillonnage** : on mesure cette tension à intervalles de temps réguliers Te ; on prend fe = 1 / Te mesures par seconde.",
+          "**Quantification** : chaque mesure est arrondie à l'une des 2ⁿ valeurs possibles, codée par un nombre binaire de n bits.",
+          "La suite de nombres binaires est enregistrée dans un fichier : c'est le **signal numérique**.",
+          "À l'écoute, un convertisseur reconstruit un signal analogique qui fait vibrer la membrane du haut-parleur ou de l'écouteur."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Signal analogique", "definition": "Signal qui varie de façon continue, comme la vibration sonore elle-même." },
+          { "term": "Signal numérique", "definition": "Suite de nombres (codés en binaire) : le signal n'est connu qu'à certains instants et pour certaines valeurs." },
+          { "term": "Fréquence d'échantillonnage fe", "definition": "Nombre d'échantillons (de mesures) par seconde, en hertz (Hz). fe = 1 / Te, où Te est la période d'échantillonnage." },
+          { "term": "Quantification", "definition": "Nombre de bits n utilisés pour coder chaque échantillon : 2ⁿ valeurs possibles. Plus n est grand, plus l'arrondi est fin." },
+          { "term": "Bit et octet", "definition": "Un bit est un chiffre binaire (0 ou 1) ; un octet est un groupe de 8 bits." },
+          { "term": "Voies", "definition": "Nombre de signaux enregistrés en même temps : 1 en mono, 2 en stéréo (gauche et droite)." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "fe = 1 / Te", "legend": "fe en Hz, Te en secondes. Exemple : fe = 44 100 Hz correspond à Te ≈ 22,7 µs." },
+          { "formula": "Nombre de valeurs possibles = 2ⁿ", "legend": "n : nombre de bits par échantillon. 8 bits : 256 valeurs ; 16 bits : 65 536 ; 24 bits : 16 777 216." },
+          { "formula": "Taille (en bits) = fe × n × Δt × nombre de voies", "legend": "fe en Hz, n en bits, Δt en secondes. Diviser par 8 pour obtenir des octets." },
+          { "formula": "Débit (en bit/s) = fe × n × nombre de voies", "legend": "Nombre de bits à lire ou à transmettre chaque seconde. Pour un CD : 1 411 200 bit/s, soit environ 1 411 kbit/s." },
+          { "formula": "1 octet = 8 bits ; 1 ko = 10³ octets ; 1 Mo = 10⁶ octets ; 1 Go = 10⁹ octets", "legend": "On rencontre aussi 1 Kio = 1 024 octets (et 1 Mio = 1 024 Kio) : vérifie la convention utilisée dans l'énoncé." }
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Critère",
+        "title": "Le critère de Shannon-Nyquist",
+        "text": "Pour numériser correctement un signal, la fréquence d'échantillonnage doit valoir **au moins le double** de la plus grande fréquence qu'il contient : fe ≥ 2 × fmax (en pratique un peu plus). Sinon, les fréquences élevées sont mal restituées et des sons parasites apparaissent.",
+        "example": "L'oreille humaine perçoit les sons jusqu'à environ 20 000 Hz : il faut fe ≥ 40 000 Hz. C'est pourquoi le CD audio utilise fe = 44 100 Hz."
+      },
+      {
+        "type": "methode",
+        "title": "Justifier le choix des paramètres de numérisation d'un son",
+        "steps": [
+          "Je repère la plus grande fréquence fmax qu'il faut conserver (environ 20 kHz pour de la musique, quelques kHz pour la voix au téléphone).",
+          "Je choisis fe ≥ 2 × fmax.",
+          "Je choisis le nombre de bits n : plus il est grand, plus le signal numérique est proche du signal analogique (moins de bruit d'arrondi).",
+          "Je vérifie que la taille du fichier ou le débit restent acceptables pour l'usage (stockage, transmission)."
+        ],
+        "example": "Au téléphone, on veut surtout comprendre la parole, dont les fréquences utiles restent en dessous de 4 000 Hz : fe = 8 000 Hz suffit, avec 8 bits et une seule voie, d'où un débit faible (64 000 bit/s). Pour la musique, on veut toutes les fréquences audibles (jusqu'à 20 kHz) : le CD utilise 44,1 kHz, 16 bits et 2 voies."
+      },
+      {
+        "type": "tableau",
+        "title": "Exemples de paramètres de numérisation",
+        "columns": ["Usage", "Fréquence d'échantillonnage", "Quantification", "Voies"],
+        "rows": [
+          ["Téléphonie classique", "8 kHz", "8 bits", "1 (mono)"],
+          ["CD audio", "44,1 kHz", "16 bits", "2 (stéréo)"],
+          ["Studio d'enregistrement", "48 ou 96 kHz", "24 bits", "2 ou plus"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Estimer la taille d'un fichier audio",
+        "steps": [
+          "Je convertis la durée en secondes.",
+          "Je multiplie fe × n × durée × nombre de voies : j'obtiens la taille en bits.",
+          "Je divise par 8 pour avoir des octets, puis j'exprime le résultat en ko, Mo ou Go."
+        ],
+        "example": "Une chanson de 3 min en qualité CD : Δt = 180 s. Taille = 44 100 × 16 × 180 × 2 = 254 016 000 bits. En octets : 254 016 000 / 8 = 31 752 000 octets, soit environ 31,8 Mo."
+      },
+      { "type": "partie", "title": "Compresser un fichier audio", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "",
+        "items": [
+          { "term": "Compression", "definition": "Opération qui diminue la taille d'un fichier pour faciliter son stockage et sa transmission." },
+          { "term": "Compression sans perte", "definition": "Le fichier d'origine peut être retrouvé exactement (formats FLAC, ZIP). La réduction de taille est limitée." },
+          { "term": "Compression avec perte", "definition": "Des informations sont définitivement supprimées (formats MP3, AAC). La réduction est forte, mais on ne peut plus retrouver le fichier d'origine." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Comment fonctionne la compression avec perte ?",
+        "text": "Les techniques de compression propres au son s'appuient sur le fonctionnement de l'oreille (la psychoacoustique). Elles éliminent les informations que l'on n'entend pas ou mal : les fréquences en dehors du domaine audible, les sons très faibles, et surtout les sons **masqués** par un son plus fort de fréquence voisine.\n\nOn caractérise un fichier compressé par son **débit** : un MP3 à 128 kbit/s demande environ 11 fois moins de données qu'un CD (1 411 kbit/s). Plus le débit est élevé, meilleure est la qualité, mais plus le fichier est lourd. Compresser plusieurs fois un fichier avec perte le dégrade un peu plus à chaque fois."
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "τ = taille du fichier compressé / taille du fichier initial", "legend": "Taux de compression, sans unité, souvent exprimé en pourcentage : plus τ est petit, plus la compression est forte. Certains documents utilisent l'inverse (taille initiale / taille compressée) ou 1 − τ : lis toujours la définition donnée dans l'énoncé." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer et comparer des taux de compression",
+        "steps": [
+          "J'exprime les deux tailles dans la même unité (ou les deux débits).",
+          "Je calcule τ = taille compressée / taille initiale.",
+          "Je compare les taux et je discute la qualité : un taux plus petit veut dire un fichier plus léger, mais souvent plus de perte."
+        ],
+        "example": "La chanson de 3 min fait 31,8 Mo en qualité CD. En MP3 à 128 kbit/s : 128 000 × 180 = 23 040 000 bits = 2 880 000 octets ≈ 2,9 Mo. τ = 2,9 / 31,8 ≈ 0,091, soit environ 9 % : le fichier est environ 11 fois plus petit. Un fichier FLAC (sans perte) de la même chanson de 18 Mo aurait τ = 18 / 31,8 ≈ 57 %."
+      },
+      { "type": "partie", "title": "Les enjeux du numérique", "subtitle": "" },
+      {
+        "type": "liste",
+        "title": "Numérique, énergie et environnement",
+        "items": [
+          "Stocker et transmettre des fichiers mobilise des **centres de données**, des **réseaux** et des **appareils** qui consomment de l'électricité. La vidéo représente la plus grande part des données échangées sur Internet.",
+          "La **fabrication** des appareils (smartphones, ordinateurs, écrans) demande de l'énergie et des métaux : c'est une grande part de l'empreinte environnementale du numérique.",
+          "Des gestes limitent cet impact : garder ses appareils plus longtemps, choisir une qualité adaptée à l'écran, écouter de la musique sans la vidéo, préférer le Wi-Fi au réseau mobile quand c'est possible.",
+          "L'**obsolescence des supports** (disquettes, cassettes, CD gravés, formats que plus aucun lecteur ne lit) oblige à recopier régulièrement les données pour ne pas les perdre."
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Histoire des sciences : de l'analogique au numérique",
+        "items": [
+          { "date": "1857", "event": "Édouard-Léon **Scott de Martinville** invente le phonautographe, qui trace la vibration du son sur du papier, sans pouvoir la rejouer." },
+          { "date": "1877", "event": "Charles **Cros** décrit un appareil pour enregistrer et reproduire les sons ; Thomas **Edison** construit le phonographe, qui enregistre et rejoue le son sur un cylindre." },
+          { "date": "1887", "event": "Emile Berliner invente le gramophone, avec un disque plat : l'ancêtre du disque vinyle." },
+          { "date": "Années 1930", "event": "Développement de l'enregistrement sur bande magnétique." },
+          { "date": "1948-1949", "event": "Claude **Shannon** fonde la théorie de l'information et démontre les conditions d'un échantillonnage fidèle." },
+          { "date": "1982", "event": "Lancement commercial du CD audio (Philips et Sony) : la musique est stockée sous forme numérique." },
+          { "date": "Années 1990", "event": "Le format **MP3**, mis au point notamment par l'institut allemand Fraunhofer, permet de compresser fortement les fichiers audio ; puis viennent le téléchargement et l'écoute en ligne (streaming)." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas **bits** et **octets** : 1 octet = 8 bits. Les débits sont souvent en bits par seconde, les tailles de fichiers en octets.",
+          "N'oublie pas le **nombre de voies** (× 2 en stéréo) et convertis la durée en **secondes**.",
+          "Une fréquence d'échantillonnage trop faible ne rend pas seulement le son « moins précis » : elle fait disparaître les aigus et crée des sons parasites.",
+          "Une compression avec perte est **irréversible** : on ne retrouve jamais le fichier d'origine.",
+          "Le taux de compression peut être défini de plusieurs façons : utilise celle de l'énoncé."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Combien de valeurs différentes peut-on coder avec une quantification sur 8 bits ? Sur 16 bits ?", "answer": "8 bits : 2⁸ = 256 valeurs. 16 bits : 2¹⁶ = 65 536 valeurs. La quantification sur 16 bits est 256 fois plus fine." },
+          { "question": "Calculer la taille d'un enregistrement mono d'une minute, échantillonné à 22 050 Hz sur 8 bits.", "answer": "Taille = 22 050 × 8 × 60 × 1 = 10 584 000 bits. En octets : 10 584 000 / 8 = 1 323 000 octets, soit environ 1,3 Mo." },
+          { "question": "Justifier le choix de 44,1 kHz comme fréquence d'échantillonnage du CD audio.", "answer": "L'oreille humaine perçoit les sons jusqu'à environ 20 000 Hz. D'après le critère de Shannon-Nyquist, il faut fe ≥ 2 × 20 000 = 40 000 Hz. 44 100 Hz respecte ce critère avec une petite marge : toutes les fréquences audibles sont restituées." },
+          { "question": "Un fichier MP3 a un débit de 192 kbit/s. Calculer son taux de compression par rapport à la qualité CD (1 411,2 kbit/s).", "answer": "Pour une même durée, les tailles sont proportionnelles aux débits : τ = 192 / 1 411,2 ≈ 0,136, soit environ 14 %. Le fichier MP3 est environ 7 fois plus petit." },
+          { "question": "Une playlist contient 1 000 chansons de 4 min. Comparer l'espace nécessaire en qualité CD (1 411 200 bit/s) et en MP3 à 128 kbit/s.", "answer": "Une chanson dure 240 s. CD : 1 411 200 × 240 / 8 = 42 336 000 octets ≈ 42,3 Mo par chanson, soit environ 42 Go pour 1 000 chansons. MP3 : 128 000 × 240 / 8 = 3 840 000 octets ≈ 3,84 Mo par chanson, soit environ 3,8 Go. La compression divise la place nécessaire par environ 11." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qu'est-ce que l'échantillonnage d'un signal sonore ?", "choix": ["Arrondir chaque mesure à une valeur codée sur n bits", "Mesurer le signal à intervalles de temps réguliers", "Supprimer les sons inaudibles", "Amplifier le signal"], "reponse": 1, "explication": "On prélève fe valeurs par seconde ; l'arrondi de chaque valeur, c'est la quantification." },
+    { "question": "Avec une quantification sur 16 bits, combien de valeurs différentes sont possibles ?", "choix": ["16", "256", "65 536", "32"], "reponse": 2, "explication": "2¹⁶ = 65 536 valeurs possibles." },
+    { "question": "Pour numériser fidèlement un son contenant des fréquences jusqu'à 20 kHz, il faut une fréquence d'échantillonnage d'au moins :", "choix": ["40 kHz", "10 kHz", "20 kHz", "200 kHz"], "reponse": 0, "explication": "Critère de Shannon-Nyquist : fe ≥ 2 × fmax = 40 kHz (le CD utilise 44,1 kHz)." },
+    { "question": "Quelle est la taille d'un enregistrement stéréo de 10 s, à 44 100 Hz et 16 bits ?", "choix": ["705 600 bits", "1 764 000 octets", "441 000 octets", "14 112 000 octets"], "reponse": 1, "explication": "44 100 × 16 × 10 × 2 = 14 112 000 bits, soit 14 112 000 / 8 = 1 764 000 octets." },
+    { "question": "Que fait une compression audio « avec perte » comme le MP3 ?", "choix": ["Elle permet de retrouver exactement le fichier d'origine", "Elle augmente la fréquence d'échantillonnage", "Elle double la taille du fichier", "Elle supprime surtout des informations auxquelles l'oreille est peu sensible"], "reponse": 3, "explication": "Elle exploite le fonctionnement de l'oreille (sons masqués, inaudibles) ; la perte est irréversible." },
+    { "question": "Un fichier de 40 Mo est compressé en un fichier de 4 Mo. Son taux de compression (taille compressée / taille initiale) vaut :", "choix": ["10 %", "90 %", "4 %", "36 %"], "reponse": 0, "explication": "τ = 4 / 40 = 0,10, soit 10 % : le fichier est 10 fois plus petit." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Échantillonnage (signal) (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89chantillonnage_(signal)" },
+    { "titre": "Compression de données (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Compression_de_donn%C3%A9es" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

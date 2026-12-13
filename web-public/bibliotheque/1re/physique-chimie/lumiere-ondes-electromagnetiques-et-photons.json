@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "id": "physique-chimie/lumiere-ondes-electromagnetiques-et-photons",
+  "titre": "La lumière : modèle ondulatoire et modèle particulaire",
+  "theme": "Ondes et signaux",
+  "resume": "Domaines des ondes électromagnétiques, relation λ = c / ν, le photon et son énergie E = h × ν, niveaux d'énergie quantifiés des atomes, absorption et émission, interprétation des spectres de raies.",
+  "dureeMin": 45,
+  "motsCles": ["onde électromagnétique", "photon", "énergie d'un photon", "constante de Planck", "fréquence", "longueur d'onde", "niveaux d'énergie", "spectre de raies", "émission", "absorption"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Modèle ondulatoire** : la lumière est une **onde électromagnétique**, qui se propage même dans le vide, à la célérité **c = 3,00 × 10⁸ m·s⁻¹**. Sa longueur d'onde et sa fréquence sont liées par **λ = c / ν**.",
+          "Les ondes électromagnétiques forment un **spectre** très large : rayons gamma, rayons X, ultraviolet, **visible (400 à 800 nm environ)**, infrarouge, micro-ondes, ondes radio.",
+          "**Modèle particulaire** : la lumière est aussi un flux de **photons**, particules sans masse transportant chacune l'énergie **E = h × ν = h × c / λ**, avec h = 6,63 × 10⁻³⁴ J·s.",
+          "L'énergie d'un atome est **quantifiée** : elle ne peut prendre que certaines valeurs, les **niveaux d'énergie**.",
+          "Un atome **absorbe** ou **émet** un photon seulement si l'énergie du photon est exactement égale à l'écart entre deux niveaux : **ΔE = h × ν**. D'où les **spectres de raies**, signature de chaque élément."
+        ]
+      },
+      { "type": "partie", "title": "Le modèle ondulatoire", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Formules",
+        "items": [
+          { "formula": "λ = c / ν", "legend": "λ : longueur d'onde dans le vide (m) ; c = 3,00 × 10⁸ m·s⁻¹ ; ν (lettre grecque « nu ») : fréquence (Hz). Dans l'air, on utilise la même valeur de c en bonne approximation." },
+          { "formula": "E = h × ν = h × c / λ", "legend": "Énergie d'un photon (J) ; h = 6,63 × 10⁻³⁴ J·s (constante de Planck)." },
+          { "formula": "1 eV = 1,60 × 10⁻¹⁹ J", "legend": "L'électronvolt, unité d'énergie adaptée à l'échelle atomique." },
+          { "formula": "ΔE = E_sup − E_inf = h × ν", "legend": "Énergie du photon absorbé ou émis lors d'une transition entre deux niveaux d'énergie d'un atome." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Domaines des ondes électromagnétiques (limites conventionnelles et approximatives)",
+        "columns": ["Domaine", "Longueur d'onde dans le vide", "Exemples d'utilisation"],
+        "rows": [
+          ["Rayons gamma", "moins de 10 pm environ", "radiothérapie, émis par certains noyaux radioactifs"],
+          ["Rayons X", "de 10 pm à 10 nm environ", "radiographie, scanner médical"],
+          ["Ultraviolet", "de 10 nm à 400 nm", "bronzage, stérilisation, lampes UV"],
+          ["Visible", "de 400 nm (violet) à 800 nm (rouge)", "vision, éclairage, photographie"],
+          ["Infrarouge", "de 800 nm à 1 mm", "caméras thermiques, télécommandes, fibres optiques"],
+          ["Micro-ondes", "de 1 mm à 1 m environ", "four à micro-ondes (2,45 GHz, λ ≈ 12 cm), wifi (2,4 GHz et 5 GHz), téléphonie mobile, radar"],
+          ["Ondes radio", "au-delà de 1 m environ", "radio FM (vers 100 MHz, λ ≈ 3 m), radio AM"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Identifier le domaine d'une onde électromagnétique",
+        "steps": [
+          "Si l'on connaît la fréquence, je calcule la longueur d'onde dans le vide : λ = c / ν (ν en Hz).",
+          "Je convertis λ dans une unité parlante (nm, µm, mm, cm, m).",
+          "Je situe la valeur sur l'échelle des longueurs d'onde pour trouver le domaine."
+        ],
+        "example": "Un routeur wifi émet à 2,4 GHz : λ = 3,00 × 10⁸ / 2,4 × 10⁹ = 0,125 m = 12,5 cm. C'est le domaine des micro-ondes. Une radiation de fréquence 5,0 × 10¹⁴ Hz a pour longueur d'onde λ = 3,00 × 10⁸ / 5,0 × 10¹⁴ = 6,0 × 10⁻⁷ m = 600 nm : elle est visible (orangée)."
+      },
+      { "type": "partie", "title": "Le modèle particulaire : le photon", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Pourquoi un second modèle ?",
+        "text": "Le modèle ondulatoire explique bien la propagation de la lumière, mais pas certaines interactions entre la lumière et la matière : par exemple, une lumière rouge, même très intense, ne peut pas provoquer certaines réactions qu'une faible lumière ultraviolette déclenche. Au début du XXᵉ siècle, Planck puis Einstein (1905) ont proposé que la lumière échange de l'énergie avec la matière par « paquets » : les photons.\n\nPlus la fréquence est grande (plus λ est petite), plus chaque photon transporte d'énergie. Un photon ultraviolet est plus énergétique qu'un photon visible, qui l'est plus qu'un photon infrarouge. Les deux modèles, ondulatoire et particulaire, sont complémentaires : on choisit celui qui décrit le mieux le phénomène étudié."
+      },
+      {
+        "type": "exemple",
+        "title": "Énergie d'un photon visible",
+        "statement": "Calculer l'énergie d'un photon de longueur d'onde 500 nm, en joules puis en électronvolts.",
+        "solution": "E = h × c / λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / (500 × 10⁻⁹) ≈ 3,98 × 10⁻¹⁹ J. En électronvolts : 3,98 × 10⁻¹⁹ / 1,60 × 10⁻¹⁹ ≈ 2,49 eV. Les photons visibles ont des énergies comprises entre environ 1,6 eV (rouge, 800 nm) et 3,1 eV (violet, 400 nm)."
+      },
+      { "type": "partie", "title": "Interaction lumière-matière", "subtitle": "Niveaux d'énergie et spectres" },
+      {
+        "type": "etapes",
+        "title": "Absorption et émission d'un photon par un atome",
+        "steps": [
+          "L'atome est dans un niveau d'énergie donné ; le plus bas est l'**état fondamental**, les autres sont des **états excités**.",
+          "**Absorption** : un photon d'énergie exactement égale à E_sup − E_inf est absorbé, l'atome passe au niveau supérieur. Un photon d'une autre énergie n'est pas absorbé.",
+          "L'atome excité est instable : il revient vers un niveau inférieur (désexcitation).",
+          "**Émission** : il émet alors un photon d'énergie ΔE = E_sup − E_inf, donc de longueur d'onde λ = h × c / ΔE bien précise."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter un diagramme de niveaux d'énergie",
+        "steps": [
+          "Je repère les deux niveaux concernés par la transition et je calcule ΔE = E_sup − E_inf (valeur positive).",
+          "Je convertis ΔE en joules si nécessaire (× 1,60 × 10⁻¹⁹).",
+          "Je calcule λ = h × c / ΔE (ou ν = ΔE / h).",
+          "Je convertis λ en nm et je situe la radiation (UV, visible, IR) ; je la compare au spectre observé."
+        ],
+        "example": "Niveaux de l'atome d'hydrogène : E₁ = −13,6 eV ; E₂ = −3,40 eV ; E₃ = −1,51 eV ; E₄ = −0,85 eV. Transition de E₃ vers E₂ : ΔE = −1,51 − (−3,40) = 1,89 eV = 1,89 × 1,60 × 10⁻¹⁹ ≈ 3,02 × 10⁻¹⁹ J. λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 3,02 × 10⁻¹⁹ ≈ 6,58 × 10⁻⁷ m, soit environ 658 nm : c'est la raie rouge de l'hydrogène (mesurée à 656 nm, l'écart vient des arrondis)."
+      },
+      {
+        "type": "liste",
+        "title": "Interpréter les spectres de raies",
+        "items": [
+          "Un gaz d'atomes excités (lampe à vapeur de sodium, de mercure, tube d'hydrogène) émet un **spectre de raies d'émission** : des raies colorées sur fond noir, une par transition possible.",
+          "Un gaz froid traversé par de la lumière blanche absorbe les mêmes radiations : **spectre de raies d'absorption**, des raies noires sur fond coloré, aux mêmes longueurs d'onde.",
+          "Comme les niveaux d'énergie sont propres à chaque élément, le spectre est sa **signature** : c'est ainsi qu'on identifie les éléments présents dans l'atmosphère des étoiles.",
+          "On peut obtenir le spectre d'une source spectrale avec un spectroscope à réseau ou un spectromètre relié à un ordinateur."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Dans E = h × c / λ, la longueur d'onde doit être en **mètres** : 500 nm = 500 × 10⁻⁹ m.",
+          "L'énergie d'un photon **augmente** quand la longueur d'onde **diminue** : E et λ sont inversement proportionnelles.",
+          "Les niveaux d'énergie d'un atome sont **négatifs** ; ΔE, l'énergie du photon, est la différence (positive) entre le niveau le plus haut et le plus bas.",
+          "Un atome n'absorbe pas « un peu » d'un photon : c'est **tout ou rien**, et seulement pour les énergies qui correspondent exactement à une transition.",
+          "La fréquence se note ν (nu) en physique ; ne la confonds pas avec la vitesse v."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un four à micro-ondes fonctionne à 2,45 GHz. Calculer la longueur d'onde du rayonnement.", "answer": "λ = c / ν = 3,00 × 10⁸ / 2,45 × 10⁹ ≈ 0,122 m = 12,2 cm (domaine des micro-ondes)." },
+          { "question": "Calculer l'énergie (en eV) d'un photon de la raie jaune du sodium, λ = 589 nm.", "answer": "E = h × c / λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 589 × 10⁻⁹ ≈ 3,38 × 10⁻¹⁹ J, soit 3,38 × 10⁻¹⁹ / 1,60 × 10⁻¹⁹ ≈ 2,11 eV." },
+          { "question": "Avec les niveaux de l'hydrogène donnés dans la fiche, calculer la longueur d'onde émise lors de la transition de E₄ vers E₂. Dans quel domaine se trouve-t-elle ?", "answer": "ΔE = −0,85 − (−3,40) = 2,55 eV = 4,08 × 10⁻¹⁹ J. λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 4,08 × 10⁻¹⁹ ≈ 4,88 × 10⁻⁷ m ≈ 488 nm : domaine visible (bleu-vert). C'est la raie Hβ, mesurée à 486 nm." },
+          { "question": "La transition de E₂ vers E₁ de l'hydrogène produit-elle une lumière visible ?", "answer": "ΔE = −3,40 − (−13,6) = 10,2 eV = 1,63 × 10⁻¹⁸ J. λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸ / 1,63 × 10⁻¹⁸ ≈ 1,22 × 10⁻⁷ m = 122 nm : c'est de l'ultraviolet, invisible." },
+          { "question": "Un atome d'hydrogène dans l'état E₂ reçoit un photon de 2,00 eV. Peut-il l'absorber ?", "answer": "Il faudrait qu'il existe un niveau d'énergie E₂ + 2,00 = −3,40 + 2,00 = −1,40 eV. Ce niveau n'existe pas (E₃ = −1,51 eV, E₄ = −0,85 eV) : le photon n'est pas absorbé." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "La relation entre longueur d'onde et fréquence d'une onde électromagnétique dans le vide est :", "choix": ["λ = c × ν", "λ = ν / c", "λ = h × ν", "λ = c / ν"], "reponse": 3, "explication": "λ = c / ν, avec c = 3,00 × 10⁸ m·s⁻¹." },
+    { "question": "Le domaine visible s'étend environ de :", "choix": ["400 nm à 800 nm", "4 nm à 8 nm", "400 µm à 800 µm", "1 mm à 1 m"], "reponse": 0, "explication": "Du violet (400 nm) au rouge (800 nm)." },
+    { "question": "L'énergie d'un photon :", "choix": ["augmente avec la longueur d'onde", "est la même pour tous les photons", "augmente avec la fréquence", "ne dépend que de l'intensité de la lumière"], "reponse": 2, "explication": "E = h × ν : proportionnelle à la fréquence, donc inversement proportionnelle à λ." },
+    { "question": "Quel photon est le plus énergétique ?", "choix": ["Un photon infrarouge", "Un photon ultraviolet", "Un photon rouge", "Un photon micro-onde"], "reponse": 1, "explication": "L'ultraviolet a la plus petite longueur d'onde des quatre, donc l'énergie la plus grande." },
+    { "question": "Un atome passe du niveau E₃ = −1,51 eV au niveau E₂ = −3,40 eV. Il :", "choix": ["absorbe un photon de 1,89 eV", "émet un photon de 4,91 eV", "absorbe un photon de 4,91 eV", "émet un photon de 1,89 eV"], "reponse": 3, "explication": "Il descend vers un niveau inférieur : il émet un photon d'énergie −1,51 − (−3,40) = 1,89 eV." },
+    { "question": "Pourquoi le spectre d'émission d'un gaz d'atomes est-il formé de raies ?", "choix": ["Parce que les niveaux d'énergie des atomes sont quantifiés", "Parce que le gaz est chaud", "Parce que la lumière blanche est filtrée", "Parce que les atomes sont colorés"], "reponse": 0, "explication": "Seules certaines valeurs de ΔE existent, donc seules certaines longueurs d'onde sont émises." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Spectre électromagnétique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Spectre_%C3%A9lectromagn%C3%A9tique" },
+    { "titre": "Photon (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Photon" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

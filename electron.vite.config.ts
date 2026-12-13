@@ -15,6 +15,8 @@ const CSP = [
   "script-src 'self'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
+  // Vidéos des fiches de révision (lecteur YouTube sans cookies, chargé seulement au clic).
+  "frame-src https://www.youtube-nocookie.com",
   "font-src 'self' data:",
   "connect-src 'self'",
   "worker-src 'self' blob:",

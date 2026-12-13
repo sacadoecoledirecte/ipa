@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "id": "allemand/les-subordonnees-relatives",
+  "titre": "Les subordonnées relatives",
+  "theme": "Grammaire",
+  "resume": "Les pronoms relatifs der, die, das (dont denen, dessen, deren), le choix du genre et du cas, la relative avec préposition (mit der, für den), les relatives en was et en wo- (alles, was … ; etwas, worüber …) et en wo pour un lieu. Tableau, méthode, pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["relatives", "pronom relatif", "der die das", "dessen", "deren", "denen", "relative avec préposition", "was", "wofür", "worüber", "subordonnée relative"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le pronom relatif prend le **genre et le nombre** de son **antécédent** (le nom qu'il reprend), mais son **cas** dépend de sa **fonction dans la relative** : der Mann, **den** ich kenne (accusatif : complément de kennen).",
+        "Les pronoms relatifs ressemblent à l'article défini, sauf au **datif pluriel** (**denen**) et au **génitif** (**dessen, deren**).",
+        "La relative est encadrée de **virgules** et son **verbe conjugué est à la fin** : Die Stadt, in der ich **wohne**, ist schön.",
+        "Après **alles, nichts, etwas, vieles, das** (démonstratif) ou un superlatif neutre, on emploie **was** ; avec une préposition, **wo(r)- + préposition** : etwas, **worüber** ich oft nachdenke."
+      ] },
+      { "type": "tableau", "title": "Les pronoms relatifs", "columns": ["Cas", "Masculin", "Féminin", "Neutre", "Pluriel"], "rows": [
+        ["Nominatif", "der", "die", "das", "die"],
+        ["Accusatif", "den", "die", "das", "die"],
+        ["Datif", "dem", "der", "dem", "**denen**"],
+        ["Génitif", "**dessen**", "**deren**", "**dessen**", "**deren**"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Choisir le pronom relatif", "text": "**Genre et nombre** : ceux de l'antécédent. **Cas** : celui qu'exige la fonction du pronom dans la relative (sujet → nominatif ; complément d'objet → accusatif ; complément d'un verbe à datif → datif ; complément du nom → génitif).", "example": "Der Künstler, der (nom.) ins Exil ging, … / Der Künstler, den (acc.) die Nazis verfolgten, … / Der Künstler, dem (dat.) man half, … / Der Künstler, dessen (gén.) Bücher verbrannt wurden, …" },
+      { "type": "propriete", "label": "Règle", "title": "La relative avec préposition", "text": "Si le verbe de la relative se construit avec une préposition, celle-ci se place **avant** le pronom relatif, qui prend le cas imposé par la préposition : sprechen **mit** + datif → die Frau, **mit der** ich gesprochen habe.", "example": "Viele Russlanddeutsche, mit denen ich mich unterhalten habe, fühlten sich in ihrer neuen Heimat fremd. Das Projekt, für das wir uns engagieren, ist wichtig. Die Stadt, in der Bach lange lebte, heißt Leipzig." },
+      { "type": "propriete", "label": "Règle", "title": "Dessen et deren : le complément du nom", "text": "**Dessen** (antécédent masculin ou neutre) et **deren** (antécédent féminin ou pluriel) traduisent « dont » quand il signifie « de qui, de quoi » (possession). Le nom qui suit se décline normalement, **sans article**.", "example": "Der Schriftsteller, dessen Romane verboten wurden, ging ins Exil. Die Forscherin, deren Arbeit lange vergessen war, wird heute gefeiert. Die Familien, deren Kinder hier zur Schule gehen, …" },
+      { "type": "tableau", "title": "Relatives en was, wo- et wo", "columns": ["Antécédent", "Pronom", "Exemple"], "rows": [
+        ["alles, nichts, etwas, vieles, manches, das (démonstratif)", "was", "Das ist **alles, was** ich weiß. **Das, was** er gestern erzählt hat, hat alle überrascht."],
+        ["superlatif neutre (das Beste, das Schönste…)", "was", "Das ist **das Beste, was** du tun kannst."],
+        ["toute la proposition précédente", "was", "Er kam zu spät, **was** alle ärgerte."],
+        ["même cas + verbe prépositionnel", "wo(r)- + préposition", "Das ist **etwas, worüber** ich oft nachdenke. Er hat gewonnen, **worauf** er sehr stolz ist."],
+        ["un lieu", "wo (ou in dem, in der…)", "Die Stadt, **wo** (= in der) ich geboren bin, liegt am Rhein."]
+      ] },
+      { "type": "propriete", "label": "À reconnaître (B1+)", "title": "Le relatif en wo- après un nom", "text": "Dans un style plus courant, on rencontre aussi **wo(r)- + préposition** après un nom de chose : Das Thema, **wofür** wir uns interessieren, ist aktuell (= für das wir uns interessieren). À l'écrit, la forme **préposition + der / die / das** reste la plus sûre.", "example": "Die Frage, worüber wir diskutiert haben, … = Die Frage, über die wir diskutiert haben, …" },
+      { "type": "methode", "title": "Construire une relative en 4 étapes", "steps": [
+        "Je trouve l'antécédent et son genre / nombre (die Stadt → féminin singulier).",
+        "Je cherche la fonction du pronom dans la relative : sujet, COD, datif, complément du nom, ou complément d'une préposition.",
+        "Je choisis le pronom (préposition d'abord s'il y en a une) : in + datif → in der.",
+        "J'écris la relative avec le verbe conjugué à la fin, entre virgules, juste après l'antécédent si possible."
+      ], "example": "« La ville dans laquelle Goethe est né s'appelle Francfort. » → die Stadt (fém.) ; geboren sein in + datif (lieu) → in der → Die Stadt, in der Goethe geboren wurde, heißt Frankfurt." },
+      { "type": "attention", "title": "", "items": [
+        "Le pronom relatif **ne peut jamais être omis** (contrairement à l'anglais) : Der Film, **den** ich gesehen habe (et non « der Film ich gesehen habe »).",
+        "Datif pluriel : **denen** (et non « den ») : die Leute, mit **denen** ich arbeite.",
+        "**Dessen / deren** ne sont jamais suivis d'un article : der Autor, dessen Buch (et non « dessen das Buch »).",
+        "Après **alles, nichts, etwas, das**, c'est **was** et non das : alles, **was** du sagst.",
+        "Ne pas confondre le pronom relatif **das** et la conjonction **dass** : Das Buch, **das** ich lese / Ich weiß, **dass** du liest."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec le pronom relatif : « Der Roman, … ich gerade lese, spielt in Berlin. » / « Die Frau, … das Buch geschrieben hat, lebt in Wien. »", "answer": "**den** (masculin, COD de lese → accusatif) ; **die** (féminin, sujet → nominatif)." },
+        { "question": "Reliez avec une relative : « Die Studenten sind sehr nett. Ich wohne mit ihnen in einer WG. »", "answer": "**Die Studenten, mit denen ich in einer WG wohne, sind sehr nett.** Mit + datif pluriel → mit denen." },
+        { "question": "Reliez avec dessen ou deren : « Lise Meitner war eine Physikerin. Ihre Arbeit wurde lange nicht anerkannt. »", "answer": "**Lise Meitner war eine Physikerin, deren Arbeit lange nicht anerkannt wurde.** Antécédent féminin → deren." },
+        { "question": "Complétez avec was ou das : « Das ist alles, … ich weiß. » / « Das Haus, … du siehst, ist alt. »", "answer": "**was** (après alles) ; **das** (antécédent neutre das Haus)." },
+        { "question": "Complétez avec un relatif en wo- : « Er hat den Preis gewonnen, … er sehr stolz ist. » (stolz sein auf)", "answer": "**worauf** : la relative reprend toute la proposition précédente, et stolz sein se construit avec auf." },
+        { "question": "Traduisez : « Les artistes dont les livres ont été brûlés en 1933 ont souvent dû s'exiler. »", "answer": "**Die Künstler, deren Bücher 1933 verbrannt wurden, mussten oft ins Exil gehen.** Antécédent pluriel → deren ; passif prétérit ; verbe à la fin de la relative." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Das ist der Mann, … ich gestern gesehen habe. »", "choix": ["der", "dem", "den", "dessen"], "reponse": 2, "explication": "Masculin (der Mann), complément d'objet de sehen : accusatif → den." },
+    { "question": "Complétez : « Die Kinder, … ich helfe, sind sehr motiviert. »", "choix": ["denen", "den", "die", "deren"], "reponse": 0, "explication": "Helfen + datif ; datif pluriel du relatif : denen." },
+    { "question": "Complétez : « Der Autor, … Bücher verboten wurden, emigrierte. »", "choix": ["deren", "den", "dem", "dessen"], "reponse": 3, "explication": "Antécédent masculin + complément du nom : dessen." },
+    { "question": "Complétez : « Das ist das Beste, … du machen kannst. »", "choix": ["das", "was", "dass", "wo"], "reponse": 1, "explication": "Après un superlatif neutre substantivé : was." },
+    { "question": "Complétez : « Die Stadt, in … ich wohne, ist klein. »", "choix": ["die", "dem", "der", "den"], "reponse": 2, "explication": "Lieu (wo ?) : in + datif ; antécédent féminin → in der." },
+    { "question": "Où se place le verbe conjugué dans une relative ?", "choix": ["En 2e position", "À la fin", "En 1re position", "Après le pronom relatif"], "reponse": 1, "explication": "La relative est une subordonnée : verbe conjugué à la fin." },
+    { "question": "Complétez : « Das ist etwas, … ich mich sehr freue. » (sich freuen über)", "choix": ["über das", "darüber", "worüber", "über was"], "reponse": 2, "explication": "Après etwas avec un verbe prépositionnel : wo(r)- + préposition → worüber." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Propädeutische Grammatik ProGr@mm (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/progr@mm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

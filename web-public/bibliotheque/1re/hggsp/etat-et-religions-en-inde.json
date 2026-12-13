@@ -1,0 +1,319 @@
+{
+  "format": 1,
+  "id": "hggsp/etat-et-religions-en-inde",
+  "titre": "État et religions en Inde",
+  "theme": "Thème 5 : Analyser les relations entre États et religions",
+  "resume": "Objet de travail conclusif : un État laïque (sécularisme indien) dans une société très religieuse, de la Partition de 1947 à la montée du nationalisme hindou (BJP, Ayodhya, loi sur la citoyenneté de 2019).",
+  "dureeMin": 50,
+  "motsCles": [
+    "Inde",
+    "sécularisme",
+    "Constitution de 1950",
+    "Partition",
+    "Nehru",
+    "Ambedkar",
+    "hindutva",
+    "nationalisme hindou",
+    "BJP",
+    "RSS",
+    "Narendra Modi",
+    "Ayodhya",
+    "musulmans",
+    "communalisme",
+    "Cachemire"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'Inde est un pays **très religieux et très divers** : au recensement de 2011, 79,8 % d'hindous, 14,2 % de musulmans (environ 172 millions), 2,3 % de chrétiens, 1,7 % de sikhs, ainsi que des bouddhistes, des jaïns et des parsis.",
+          "L'indépendance (1947) s'accompagne de la **Partition** entre l'Inde et le Pakistan, créé pour les musulmans : violences de masse, plus de 10 millions de déplacés et plusieurs centaines de milliers de morts.",
+          "Contre le modèle d'un État religieux, **Nehru** et **Ambedkar** font de l'Inde un État **séculier** : la **Constitution** (en vigueur le 26 janvier 1950) garantit la liberté religieuse et l'égalité des citoyens quelle que soit leur religion.",
+          "Le **sécularisme indien** n'est pas une séparation à la française : l'État **respecte toutes les religions à égale distance**, mais il intervient (réformes, gestion de temples) et laisse à chaque communauté son **droit personnel** (mariage, divorce, héritage).",
+          "Depuis les années 1980, le **nationalisme hindou** (hindutva), porté par le **RSS** et le **BJP**, conteste ce modèle : destruction de la mosquée d'**Ayodhya** (1992), émeutes du Gujarat (2002), gouvernement de **Narendra Modi** depuis 2014.",
+          "Les mesures prises depuis 2019 (fin de l'autonomie du **Cachemire**, loi sur la **citoyenneté** qui exclut les musulmans, temple de Ram à Ayodhya en 2024) font débat : l'Inde reste séculière dans sa Constitution, mais la place des minorités, surtout musulmane, est fragilisée."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'État indien, séculier depuis 1950, gère-t-il la diversité religieuse d'une société où la religion reste un puissant facteur d'identité et un enjeu politique et géopolitique ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          {
+            "term": "Sécularisme indien",
+            "definition": "Principe constitutionnel : l'État n'a pas de religion officielle, traite également toutes les religions et garantit la liberté de culte. Il ne se tient pas à l'écart des religions mais à « égale distance » d'elles, et peut intervenir pour les réformer."
+          },
+          {
+            "term": "Communalisme",
+            "definition": "En Inde, idéologie qui fait de la communauté religieuse la base de l'identité politique et oppose les communautés entre elles (hindous contre musulmans, par exemple). Les « violences communalistes » sont les émeutes entre communautés."
+          },
+          {
+            "term": "Hindutva",
+            "definition": "« Hindouité » : idéologie nationaliste exposée par V. D. Savarkar (1923), selon laquelle la nation indienne est d'abord hindoue. Les minorités musulmane et chrétienne y sont vues comme d'origine étrangère."
+          },
+          {
+            "term": "RSS",
+            "definition": "Rashtriya Swayamsevak Sangh (« Association des volontaires nationaux »), organisation nationaliste hindoue fondée en 1925 ; elle encadre des millions de militants et a donné naissance au BJP."
+          },
+          {
+            "term": "BJP",
+            "definition": "Bharatiya Janata Party (« Parti du peuple indien »), parti nationaliste hindou fondé en 1980, au pouvoir de 1998 à 2004 puis depuis 2014 avec Narendra Modi."
+          },
+          {
+            "term": "Droit personnel",
+            "definition": "Droit de la famille (mariage, divorce, héritage, adoption) propre à chaque communauté religieuse : droit hindou, droit musulman, droit chrétien… L'Inde n'a pas de code civil commun à tous."
+          },
+          {
+            "term": "Code civil uniforme",
+            "definition": "Code de la famille commun à tous les citoyens, que la Constitution (article 44) fixe comme un objectif. Il est réclamé par le BJP et redouté par une partie des musulmans, qui y voient une menace pour leur droit personnel."
+          },
+          {
+            "term": "Dalits",
+            "definition": "Nom que se donnent les anciens « intouchables », au bas de la hiérarchie des castes. L'intouchabilité est abolie par la Constitution (article 17)."
+          }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Un État séculier né dans la violence religieuse",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1885", "event": "Fondation du **Congrès national indien**, qui se veut le parti de tous les Indiens." },
+          { "date": "1906", "event": "Fondation de la **Ligue musulmane**." },
+          { "date": "1923", "event": "V. D. Savarkar définit l'**hindutva** ; le **RSS** est fondé en 1925." },
+          { "date": "1940", "event": "Résolution de Lahore : la Ligue musulmane de **Jinnah** réclame un État pour les musulmans (théorie des « deux nations »)." },
+          { "date": "14-15 août 1947", "event": "Indépendance et **Partition** : naissance du Pakistan et de l'Union indienne ; exodes et massacres." },
+          { "date": "30 janvier 1948", "event": "**Gandhi** est assassiné par Nathuram Godse, un nationaliste hindou qui lui reproche sa politique envers les musulmans." },
+          { "date": "26 janvier 1950", "event": "Entrée en vigueur de la **Constitution** préparée par le comité présidé par B. R. **Ambedkar**." },
+          { "date": "1955-1956", "event": "**Hindu Code Bills** : l'État réforme le droit de la famille hindou (monogamie, divorce, héritage des filles)." },
+          { "date": "1976", "event": "Le mot « **séculier** » (secular) est ajouté au préambule de la Constitution." },
+          { "date": "1984", "event": "Assaut de l'armée contre le Temple d'or d'Amritsar (juin), assassinat d'**Indira Gandhi** par ses gardes du corps sikhs (31 octobre), massacres de sikhs à Delhi." },
+          { "date": "1985-1986", "event": "Affaire **Shah Bano** : la Cour suprême accorde une pension à une musulmane divorcée ; le gouvernement de Rajiv Gandhi fait voter une loi qui annule en pratique cette décision." },
+          { "date": "6 décembre 1992", "event": "Des militants nationalistes hindous détruisent la **mosquée de Babri** à Ayodhya ; émeutes meurtrières." },
+          { "date": "2002", "event": "**Émeutes du Gujarat** : plus de 1 000 morts, en majorité musulmans ; Narendra Modi dirige alors cet État." },
+          { "date": "2014", "event": "Le **BJP** gagne seul la majorité absolue ; **Narendra Modi** devient Premier ministre (réélu en 2019 et en 2024)." },
+          { "date": "2019", "event": "Fin de l'autonomie du **Jammu-et-Cachemire** (août), arrêt de la Cour suprême sur Ayodhya (novembre), loi sur la **citoyenneté** (décembre)." },
+          { "date": "22 janvier 2024", "event": "Narendra Modi inaugure le **temple de Ram** à Ayodhya, sur le site de l'ancienne mosquée." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La Partition : religion et naissance des États",
+        "text": "Dans l'Inde britannique, le **Congrès national indien** de **Gandhi** et **Nehru** défend l'idée d'une seule nation indienne rassemblant toutes les religions. La **Ligue musulmane** de **Muhammad Ali Jinnah** estime au contraire que les musulmans, minoritaires, forment une nation à part : c'est la **théorie des deux nations**, qui aboutit en 1940 à la revendication d'un État musulman.\n\nEn août 1947, les Britanniques partagent le sous-continent : le **Pakistan** (en deux parties, à l'ouest et à l'est) regroupe les régions à majorité musulmane ; l'**Union indienne** le reste. Les nouvelles frontières coupent le Pendjab et le Bengale. La **Partition** provoque l'un des plus grands déplacements de population du XXe siècle (plus de 10 millions de personnes) et des **massacres** entre hindous, sikhs et musulmans (plusieurs centaines de milliers de morts). Le conflit sur le **Cachemire**, principauté à majorité musulmane rattachée à l'Inde, provoque la première guerre indo-pakistanaise (1947-1949).\n\nCette naissance dans la violence pèse sur la suite : le Pakistan devient une **République islamique** (1956) ; l'Inde, qui garde une forte minorité musulmane, choisit au contraire de ne pas fonder la nation sur la religion. L'assassinat de **Gandhi** par un nationaliste hindou, le 30 janvier 1948, montre pourtant que ce choix est contesté dès le départ."
+      },
+      {
+        "type": "texte",
+        "title": "La Constitution de 1950 : un sécularisme original",
+        "text": "La **Constitution**, rédigée par une assemblée où domine le Congrès et par un comité présidé par **B. R. Ambedkar**, juriste issu d'une famille d'« intouchables », entre en vigueur le **26 janvier 1950**. Elle ne crée **aucune religion d'État**. Elle interdit toute discrimination fondée sur la religion, la caste ou le sexe (article 15), **abolit l'intouchabilité** (article 17), garantit à chacun la liberté de conscience et le droit de pratiquer et de **propager** sa religion (article 25) et protège les droits culturels et éducatifs des **minorités** (articles 29 et 30).\n\nCe **sécularisme** ne sépare pas strictement l'État et les religions. L'État se veut à **égale distance** de toutes, mais il peut **intervenir** pour réformer les pratiques religieuses au nom de l'égalité : ouverture des temples hindous aux dalits, réforme du droit de la famille hindou par les **Hindu Code Bills** (1955-1956). Plusieurs États fédérés administrent aussi de grands temples hindous. Enfin, chaque communauté garde son **droit personnel** : l'objectif d'un **code civil uniforme** (article 44) n'est pas imposé, pour ne pas inquiéter les minorités.\n\nLe mot « séculier » n'est ajouté au préambule qu'en **1976**, sous Indira Gandhi. En 1994, la Cour suprême juge que le sécularisme fait partie de la « **structure de base** » de la Constitution, qu'aucune révision ne peut supprimer."
+      },
+      {
+        "type": "partie",
+        "title": "Un sécularisme contesté par le nationalisme hindou",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Les tensions communautaires et les crises du sécularisme",
+        "text": "Malgré la Constitution, les **violences communalistes** se répètent. Dans les années 1980, le sécularisme est fragilisé par le parti du Congrès lui-même. Au **Pendjab**, un mouvement séparatiste sikh se renforce : en juin **1984**, l'armée donne l'assaut au **Temple d'or** d'Amritsar, où sont retranchés des militants armés ; le 31 octobre, **Indira Gandhi** est assassinée par deux de ses gardes du corps sikhs, et des émeutes tuent environ 3 000 sikhs à Delhi.\n\nEn **1985**, dans l'**affaire Shah Bano**, la Cour suprême accorde une pension à une musulmane divorcée en appliquant le droit commun. Sous la pression de dirigeants musulmans conservateurs, le gouvernement de **Rajiv Gandhi** fait voter en 1986 une loi qui revient sur cette décision. Les nationalistes hindous dénoncent alors un « pseudo-sécularisme » qui favoriserait les minorités."
+      },
+      {
+        "type": "texte",
+        "title": "La montée du nationalisme hindou",
+        "text": "L'idéologie de l'**hindutva**, formulée par **Savarkar** en 1923, est portée par le **RSS** (fondé en 1925) et ses organisations sœurs, dont le **BJP** (1980). Pour elle, l'Inde est d'abord une nation **hindoue** ; les musulmans et les chrétiens doivent s'y fondre.\n\nLe BJP grandit en mobilisant autour d'**Ayodhya**, ville que de nombreux hindous considèrent comme le lieu de naissance du dieu **Ram**. Une **mosquée** y avait été construite au XVIe siècle, sous le premier empereur moghol Babur. Le **6 décembre 1992**, des militants nationalistes hindous la **détruisent** ; les émeutes qui suivent font environ 2 000 morts dans le pays. En **2002**, après l'incendie d'un train qui tue des pèlerins hindous à Godhra, des **émeutes au Gujarat** font plus de 1 000 morts, surtout musulmans ; **Narendra Modi** dirige alors le Gujarat.\n\nLe BJP gouverne de 1998 à 2004 avec Atal Bihari Vajpayee, puis remporte seul la majorité absolue en **2014** avec **Narendra Modi**, réélu en 2019. En 2024, il perd sa majorité absolue mais Modi reste Premier ministre grâce à ses alliés."
+      },
+      {
+        "type": "texte",
+        "title": "Depuis 2014 : une Inde plus hindoue ?",
+        "text": "Le gouvernement Modi ne change pas la Constitution séculière, mais plusieurs décisions donnent un poids croissant à l'identité hindoue. En **août 2019**, il supprime l'**autonomie** du **Jammu-et-Cachemire**, seul État à majorité musulmane (article 370). En **novembre 2019**, la **Cour suprême** attribue le terrain d'Ayodhya à la construction d'un temple hindou et offre un autre terrain aux musulmans pour une mosquée ; le **temple de Ram** est inauguré par Modi le **22 janvier 2024**. En **décembre 2019**, la **loi sur la citoyenneté** (CAA) facilite la naturalisation des réfugiés hindous, sikhs, bouddhistes, jaïns, parsis et chrétiens venus d'Afghanistan, du Bangladesh et du Pakistan, mais **pas des musulmans** : elle provoque de grandes manifestations, au nom de l'égalité des citoyens.\n\nD'autres mesures font débat : lois de plusieurs États contre les **conversions** jugées forcées, interdiction de l'abattage des vaches, réforme de la gestion des **waqf** (biens religieux musulmans) en 2025, adoption d'un **code civil uniforme** dans l'État d'Uttarakhand (2024). Pour leurs partisans, ces mesures mettent fin à des privilèges et rétablissent l'égalité ; pour leurs adversaires, elles font des musulmans des citoyens de seconde zone. Le débat montre que le sécularisme indien reste vivant (rôle de la Cour suprême, manifestations, élections) mais fragilisé."
+      },
+      {
+        "type": "partie",
+        "title": "Religion et géopolitique de l'Inde",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "liste",
+        "title": "La religion dans les relations extérieures",
+        "items": [
+          "Le conflit avec le **Pakistan** est né de la Partition sur une base religieuse ; il porte surtout sur le **Cachemire** : guerres de 1947-1949, 1965, 1971 (indépendance du Bangladesh) et conflit de Kargil (1999). Les deux États ont l'arme nucléaire (essais de 1998).",
+          "Les **attentats** commis par des groupes islamistes basés au Pakistan (Bombay en 2008, Pahalgam au Cachemire en avril 2025) entraînent des crises militaires entre les deux pays.",
+          "La loi de 2019 sur la citoyenneté vise les minorités non musulmanes des pays voisins : elle mêle politique intérieure et regard sur les voisins musulmans.",
+          "L'Inde utilise aussi la religion comme **soft power** : le yoga (journée internationale du yoga adoptée par l'ONU en 2014), le bouddhisme né en Inde, la diaspora hindoue."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Deux visions de l'Inde",
+        "columns": ["", "Sécularisme (Nehru, Ambedkar, Congrès)", "Hindutva (Savarkar, RSS, BJP)"],
+        "rows": [
+          ["Qui forme la nation ?", "Tous les citoyens, quelle que soit leur religion", "D'abord les hindous ; les minorités doivent s'y fondre"],
+          ["Rôle de l'État", "Égale distance envers toutes les religions, réformes au nom de l'égalité", "Défendre la culture et la majorité hindoues"],
+          ["Droit de la famille", "Droits personnels des communautés, code uniforme comme objectif lointain", "Code civil uniforme, fin des « privilèges » des minorités"],
+          ["Symboles", "Constitution de 1950, Gandhi et Nehru", "Ayodhya, temple de Ram (2024)"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « L'Inde, un État séculier face à la question religieuse »",
+        "parts": [
+          {
+            "title": "I. Un État séculier fondé contre la division religieuse (1947-1950)",
+            "points": [
+              "A. La Partition de 1947, une naissance dans la violence religieuse",
+              "B. La Constitution de 1950 : liberté religieuse et égalité des citoyens",
+              "C. Un sécularisme original : égale distance, réformes et droits personnels"
+            ]
+          },
+          {
+            "title": "II. Un sécularisme fragilisé (années 1980-2000)",
+            "points": [
+              "A. Les crises des années 1980 : Pendjab, affaire Shah Bano",
+              "B. La montée du nationalisme hindou : RSS, BJP, hindutva",
+              "C. Ayodhya (1992) et le Gujarat (2002) : les violences communalistes"
+            ]
+          },
+          {
+            "title": "III. Une Inde plus hindoue depuis 2014 ?",
+            "points": [
+              "A. Les décisions du gouvernement Modi (Cachemire, loi sur la citoyenneté, temple de Ram)",
+              "B. Des contre-pouvoirs : Cour suprême, manifestations, élections de 2024",
+              "C. Une question aussi géopolitique : le Pakistan et le Cachemire"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réussir la composition sur l'objet de travail conclusif",
+        "steps": [
+          "J'analyse le sujet : je repère les mots « État », « religions » et les dates, et je définis le sécularisme indien.",
+          "Je formule une problématique qui oppose le principe (État séculier) et la réalité (société religieuse, nationalisme hindou).",
+          "Je construis un plan chronologique ou thématique en deux ou trois parties.",
+          "Dans chaque partie, je cite des exemples précis et datés (Constitution de 1950, Ayodhya 1992, loi de 2019).",
+          "Je conclus en répondant à la problématique et en ouvrant sur la comparaison avec la Turquie ou les États-Unis."
+        ],
+        "example": "Sujet : « Le sécularisme indien est-il menacé ? ». Problématique : l'État indien, séculier depuis 1950, peut-il encore garantir l'égalité de toutes les religions face au nationalisme hindou ? Partie 1 : un sécularisme inscrit dans la Constitution. Partie 2 : un sécularisme contesté depuis les années 1980. Partie 3 : des décisions récentes qui font débat, mais des contre-pouvoirs qui demeurent."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Le sécularisme indien n'est **pas** la laïcité française : l'État indien ne se tient pas à l'écart des religions, il les traite à égalité et peut intervenir dans leurs affaires.",
+          "L'Inde n'est **pas** une République hindoue : la Constitution reste séculière, même sous le BJP. C'est le **Pakistan** qui est une République islamique.",
+          "Les musulmans ne sont pas une petite minorité : environ **172 millions** en 2011, l'une des plus grandes populations musulmanes du monde.",
+          "Ne confonds pas **RSS** (organisation fondée en 1925) et **BJP** (parti politique fondé en 1980, lié au RSS).",
+          "Gandhi n'a pas été tué par un musulman mais par un **nationaliste hindou** (1948)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Quatre dates de la construction : **1947** (Partition), **1948** (Gandhi), **1950** (Constitution), **1976** (« séculier » dans le préambule).",
+          "Quatre dates de la contestation : **1992** (Ayodhya), **2002** (Gujarat), **2014** (Modi), **2019** (Cachemire et citoyenneté).",
+          "Formule à placer : l'État indien est à « **égale distance** » de toutes les religions."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Pourquoi l'Inde choisit-elle d'être un État séculier en 1950 ?",
+            "answer": "Parce que la Partition de 1947, fondée sur la théorie des deux nations, a provoqué des massacres et l'exode de plus de 10 millions de personnes. Les dirigeants du Congrès (Nehru) et Ambedkar veulent une nation fondée sur la citoyenneté et non sur la religion, pour garantir l'unité d'un pays très divers (hindous, musulmans, sikhs, chrétiens…). La Constitution de 1950 garantit donc la liberté religieuse, l'égalité des citoyens et les droits des minorités, sans religion d'État."
+          },
+          {
+            "question": "En quoi le sécularisme indien est-il différent de la laïcité française ?",
+            "answer": "En France, la loi de 1905 sépare les Églises et l'État : l'État est neutre et ne s'occupe pas des cultes. En Inde, l'État n'a pas de religion officielle mais se tient à égale distance de toutes : il peut intervenir dans les affaires religieuses (réforme du droit hindou, accès des dalits aux temples, administration de temples) et laisse à chaque communauté son droit personnel pour la famille."
+          },
+          {
+            "question": "Montre que l'affaire d'Ayodhya illustre la montée du nationalisme hindou.",
+            "answer": "Ayodhya est considérée par de nombreux hindous comme le lieu de naissance de Ram ; une mosquée y avait été bâtie au XVIe siècle. Le BJP et les organisations liées au RSS ont fait de la construction d'un temple un combat politique : en 1992, des militants détruisent la mosquée, ce qui entraîne des émeutes meurtrières. En 2019, la Cour suprême attribue le site aux hindous et, en 2024, Narendra Modi inaugure le temple de Ram : l'État lui-même s'associe à un symbole religieux hindou."
+          },
+          {
+            "question": "Pourquoi la loi sur la citoyenneté de 2019 est-elle critiquée ?",
+            "answer": "Elle facilite la naturalisation des réfugiés de six religions venus d'Afghanistan, du Bangladesh et du Pakistan, mais exclut les musulmans. Ses adversaires estiment qu'elle introduit un critère religieux dans la citoyenneté, contraire à l'égalité garantie par la Constitution séculière ; elle a provoqué de grandes manifestations en 2019-2020. Le gouvernement répond qu'elle protège des minorités persécutées dans des pays musulmans."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle est la religion de la majorité de la population indienne ?",
+      "choix": ["L'islam", "L'hindouisme", "Le bouddhisme", "Le sikhisme"],
+      "reponse": 1,
+      "explication": "Près de 80 % d'hindous au recensement de 2011, et environ 14 % de musulmans."
+    },
+    {
+      "question": "Que se passe-t-il en août 1947 ?",
+      "choix": ["L'adoption de la Constitution", "La destruction de la mosquée d'Ayodhya", "L'indépendance et la Partition entre l'Inde et le Pakistan", "L'assassinat de Gandhi"],
+      "reponse": 2,
+      "explication": "La Partition fonde le Pakistan pour les musulmans et provoque exodes et massacres."
+    },
+    {
+      "question": "Qui préside le comité de rédaction de la Constitution indienne ?",
+      "choix": ["B. R. Ambedkar", "Muhammad Ali Jinnah", "V. D. Savarkar", "Narendra Modi"],
+      "reponse": 0,
+      "explication": "Juriste issu d'une famille d'« intouchables », il fait abolir l'intouchabilité (article 17)."
+    },
+    {
+      "question": "Qu'est-ce qui caractérise le sécularisme indien ?",
+      "choix": ["Une religion d'État hindoue", "L'interdiction de toute religion en public", "Une stricte séparation comme en France", "L'égale distance de l'État envers toutes les religions"],
+      "reponse": 3,
+      "explication": "L'État n'a pas de religion officielle mais peut intervenir dans les affaires religieuses."
+    },
+    {
+      "question": "Que désigne l'hindutva ?",
+      "choix": ["Une fête religieuse", "L'idéologie selon laquelle la nation indienne est d'abord hindoue", "Le droit de la famille hindou", "Un parti politique fondé en 1885"],
+      "reponse": 1,
+      "explication": "Formulée par Savarkar en 1923, elle inspire le RSS et le BJP."
+    },
+    {
+      "question": "Que se passe-t-il à Ayodhya le 6 décembre 1992 ?",
+      "choix": ["La mosquée de Babri est détruite par des militants nationalistes hindous", "Le temple de Ram est inauguré", "La Cour suprême rend son arrêt", "Gandhi y est assassiné"],
+      "reponse": 0,
+      "explication": "Les émeutes qui suivent font environ 2 000 morts ; le temple est inauguré en 2024."
+    },
+    {
+      "question": "Pourquoi la loi sur la citoyenneté de 2019 est-elle contestée ?",
+      "choix": ["Elle supprime le droit de vote des femmes", "Elle interdit l'hindouisme", "Elle exclut les réfugiés musulmans de la naturalisation facilitée", "Elle rend l'anglais obligatoire"],
+      "reponse": 2,
+      "explication": "Ses adversaires y voient un critère religieux contraire à l'égalité des citoyens."
+    },
+    {
+      "question": "Quel État indien perd son autonomie en 2019 ?",
+      "choix": ["Le Gujarat", "Le Pendjab", "Le Kerala", "Le Jammu-et-Cachemire"],
+      "reponse": 3,
+      "explication": "Seul État à majorité musulmane, il perd le statut prévu par l'article 370."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf"
+    },
+    {
+      "titre": "Religion en Inde (Wikipédia)",
+      "url": "https://fr.wikipedia.org/wiki/Religion_en_Inde"
+    },
+    {
+      "titre": "Partition des Indes (Wikipédia)",
+      "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-13"
+}

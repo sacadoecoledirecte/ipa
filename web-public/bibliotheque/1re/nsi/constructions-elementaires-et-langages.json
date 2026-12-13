@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "nsi/constructions-elementaires-et-langages",
+  "titre": "Constructions élémentaires et diversité des langages",
+  "theme": "Langages et programmation",
+  "resume": "Les constructions présentes dans tous les langages (séquence, affectation, conditionnelle, boucles bornées et non bornées, appels de fonction), un même programme écrit en Python, JavaScript et Java, les styles de programmation et les langages qui ne sont pas des langages de programmation.",
+  "dureeMin": 40,
+  "motsCles": ["constructions élémentaires", "affectation", "conditionnelle", "boucle for", "boucle while", "fonction", "langage de programmation", "Python", "JavaScript", "Java", "paradigme", "compilé", "interprété"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Quelques **constructions élémentaires** suffisent pour écrire tous les algorithmes : la **séquence**, l'**affectation**, la **conditionnelle**, la **boucle bornée**, la **boucle non bornée** et l'**appel de fonction**.",
+        "On les retrouve dans presque tous les langages de programmation, avec une **syntaxe** différente : blocs délimités par l'**indentation** en Python, par des **accolades** en JavaScript, Java ou C.",
+        "Les langages diffèrent aussi par leur **style** (impératif, fonctionnel, objet, logique, événementiel), leur **typage** et leur mode d'exécution (**interprété** ou **compilé**).",
+        "**HTML**, **CSS** (langages de description) et **SQL** (langage de requêtes) sont des langages informatiques, mais **pas des langages de programmation** au sens de ce chapitre.",
+        "Face à un nouveau langage, on cherche les **traits communs** (les constructions élémentaires) et les **traits particuliers** (syntaxe, types, bibliothèques)."
+      ] },
+      { "type": "partie", "title": "Les constructions élémentaires", "subtitle": "Le socle commun" },
+      { "type": "definitions", "title": "Les six constructions", "items": [
+        { "term": "Séquence", "definition": "Les instructions s'exécutent l'une après l'autre, dans l'ordre où elles sont écrites." },
+        { "term": "Affectation", "definition": "Donner une valeur à une variable : `total = 0`, puis `total = total + k` (on calcule à droite, puis on range à gauche)." },
+        { "term": "Conditionnelle", "definition": "Exécuter des instructions seulement si une condition est vraie : `if … elif … else`." },
+        { "term": "Boucle bornée", "definition": "Répéter un nombre de fois **connu à l'avance** : `for k in range(5)`." },
+        { "term": "Boucle non bornée", "definition": "Répéter **tant qu'**une condition est vraie, sans savoir à l'avance combien de fois : `while n < 100`." },
+        { "term": "Appel de fonction", "definition": "Exécuter un bloc d'instructions nommé, avec des paramètres, et récupérer son résultat : `est_pair(k)`." }
+      ] },
+      { "type": "code", "title": "Les six constructions en Python", "language": "python", "code": "def est_pair(n):            # définition d'une fonction\n    return n % 2 == 0\n\ntotal = 0                   # affectation\nfor k in range(1, 6):       # boucle bornée : k = 1, 2, 3, 4, 5\n    if est_pair(k):         # conditionnelle et appel de fonction\n        total = total + k\n    else:\n        total = total - k\nprint(total)                # -3\n\nn = 1\nwhile n < 100:              # boucle non bornée\n    n = n * 3\nprint(n)                    # 243", "explanation": "La boucle for ajoute les nombres pairs et retranche les impairs : −1 + 2 − 3 + 4 − 5 = −3. La boucle while multiplie n par 3 tant qu'il est inférieur à 100 : n vaut 1, 3, 9, 27, 81, puis 243, qui arrête la boucle. Le tout est une séquence : les instructions sont exécutées de haut en bas." },
+      { "type": "partie", "title": "Un même programme, trois langages", "subtitle": "Traits communs et traits particuliers" },
+      { "type": "code", "title": "En Python", "language": "python", "code": "def somme(n):\n    s = 0\n    for i in range(1, n + 1):\n        s = s + i\n    return s\n\nprint(somme(10))   # 55", "explanation": "Les blocs sont définis par l'indentation et introduits par deux-points. Les variables n'ont pas de type déclaré : Python le détermine à l'exécution (typage dynamique). range(1, n + 1) va de 1 à n." },
+      { "type": "code", "title": "En JavaScript", "language": "javascript", "code": "function somme(n) {\n  let s = 0;\n  for (let i = 1; i <= n; i++) {\n    s = s + i;\n  }\n  return s;\n}\n\nconsole.log(somme(10));   // 55", "explanation": "Les blocs sont entre accolades et les instructions se terminent par un point-virgule. La boucle for a trois parties : initialisation (i = 1), condition (i <= n) et incrémentation (i++ ajoute 1 à i). let déclare une variable ; le typage reste dynamique." },
+      { "type": "code", "title": "En Java", "language": "java", "code": "public class Somme {\n    static int somme(int n) {\n        int s = 0;\n        for (int i = 1; i <= n; i++) {\n            s = s + i;\n        }\n        return s;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(somme(10));   // 55\n    }\n}", "explanation": "Java impose de déclarer le type de chaque variable et du résultat (int : entier) : c'est un typage statique, vérifié avant l'exécution. Tout programme est rangé dans une classe et commence par la méthode main. Le programme est compilé avant d'être exécuté." },
+      { "type": "tableau", "title": "Comparer la syntaxe", "columns": ["Construction", "Python", "JavaScript"], "rows": [
+        ["Affectation", "x = 5", "let x = 5;"],
+        ["Égalité, différence", "==, !=", "===, !=="],
+        ["Et, ou, non", "and, or, not", "&&, ||, !"],
+        ["Conditionnelle", "if x > 0: … else: …", "if (x > 0) { … } else { … }"],
+        ["Boucle bornée", "for i in range(10):", "for (let i = 0; i < 10; i++) { … }"],
+        ["Boucle non bornée", "while x < 100:", "while (x < 100) { … }"],
+        ["Fonction", "def f(x): return 2 * x", "function f(x) { return 2 * x; }"],
+        ["Afficher", "print(x)", "console.log(x);"],
+        ["Commentaire", "`# commentaire`", "`// commentaire`"]
+      ] },
+      { "type": "partie", "title": "La diversité des langages", "subtitle": "Styles et usages" },
+      { "type": "tableau", "title": "Les grands styles de programmation", "columns": ["Style", "Idée", "Exemples de langages"], "rows": [
+        ["Impératif", "Une suite d'instructions qui modifient des variables", "C, Python"],
+        ["Fonctionnel", "Le programme est une composition de fonctions, sans modification de variables", "OCaml, Haskell"],
+        ["Objet", "Des objets regroupent des données (attributs) et des actions (méthodes)", "Java, Python"],
+        ["Logique", "On décrit des faits et des règles ; le système cherche les solutions", "Prolog"],
+        ["Événementiel", "Le programme réagit à des événements (clic, message)", "JavaScript dans le navigateur, Scratch"]
+      ] },
+      { "type": "liste", "title": "Autres différences entre langages", "items": [
+        "**Interprété ou compilé** : un interpréteur lit et exécute le programme au fur et à mesure (Python, JavaScript) ; un compilateur le traduit d'abord en un programme exécutable (C) ou en code intermédiaire (Java).",
+        "**Typage** dynamique (Python, JavaScript : le type est connu à l'exécution) ou statique (Java, C : le type est déclaré et vérifié avant).",
+        "**Usage** : JavaScript pour les pages Web, Python pour le calcul et les données, C pour les systèmes et l'embarqué, SQL pour interroger les bases de données.",
+        "Beaucoup de langages permettent plusieurs styles : Python est impératif, mais aussi objet et en partie fonctionnel."
+      ] },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "En Python, l'**indentation fait partie du programme** : une ligne mal décalée change ce qui est dans la boucle ou la condition.",
+        "`=` affecte, `==` compare ; en JavaScript, on compare avec `===`.",
+        "Une boucle **while** dont la condition ne devient jamais fausse ne s'arrête pas : il faut qu'une variable de la condition change à chaque tour.",
+        "`range(1, n + 1)` s'arrête à n : la borne de droite est exclue.",
+        "HTML décrit une page, il ne contient ni boucle ni condition : ce n'est pas un langage de programmation."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Que s'affiche-t-il ? a = 7, b = 3, puis while a >= b: a = a - b, puis print(a).", "answer": "a vaut 7, puis 4, puis 1 ; 1 >= 3 est faux, la boucle s'arrête : le programme affiche 1, le reste de la division de 7 par 3." },
+        { "question": "Traduire en Python : let x = 5; if (x % 2 === 1) { console.log(\"impair\"); } else { console.log(\"pair\"); }", "answer": "x = 5, puis if x % 2 == 1: print(\"impair\"), sinon else: print(\"pair\"), avec les blocs indentés. Le programme affiche impair." },
+        { "question": "Combien de fois l'instruction c = c + 1 est-elle exécutée dans : for i in range(3): puis, à l'intérieur, for j in range(4): c = c + 1 ?", "answer": "La boucle intérieure fait 4 tours pour chacun des 3 tours de la boucle extérieure : 3 × 4 = 12 fois." },
+        { "question": "Quelle boucle choisir pour : afficher les 10 premiers multiples de 7 ? doubler une somme jusqu'à dépasser 1 000 ?", "answer": "Pour les 10 multiples, on connaît le nombre de tours : boucle bornée (for). Pour dépasser 1 000, on ne sait pas combien de doublements il faut : boucle non bornée (while)." },
+        { "question": "Que renvoie f(12), f(7) et f(5) si f renvoie \"grand\" quand x > 10, sinon \"moyen\" quand x > 5, sinon \"petit\" ?", "answer": "f(12) renvoie \"grand\" ; f(7) renvoie \"moyen\" (7 n'est pas > 10 mais est > 5) ; f(5) renvoie \"petit\" (5 n'est pas strictement supérieur à 5)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Laquelle n'est pas une construction élémentaire ?", "choix": ["L'affectation", "La boucle bornée", "La conditionnelle", "La balise HTML"], "reponse": 3, "explication": "Les balises HTML décrivent une page ; elles ne programment rien." },
+    { "question": "Quelle boucle utiliser quand on ne sait pas à l'avance combien de tours il faut ?", "choix": ["while", "for i in range(10)", "if", "def"], "reponse": 0, "explication": "La boucle non bornée tourne tant qu'une condition est vraie." },
+    { "question": "En JavaScript, les blocs d'instructions sont délimités par :", "choix": ["l'indentation", "des accolades { }", "des crochets [ ]", "le mot end"], "reponse": 1, "explication": "En Python, c'est l'indentation ; en JavaScript, Java ou C, des accolades." },
+    { "question": "Qu'est-ce que SQL ?", "choix": ["Un langage de description de pages", "Un système d'exploitation", "Un langage de requêtes pour les bases de données", "Un protocole réseau"], "reponse": 2, "explication": "SQL sert à interroger des bases de données ; ce n'est pas un langage de programmation généraliste." },
+    { "question": "Que vaut n après : n = 1 puis while n < 100: n = n * 3 ?", "choix": ["81", "100", "243", "300"], "reponse": 2, "explication": "1, 3, 9, 27, 81, puis 243 qui arrête la boucle." },
+    { "question": "En Java, `int s = 0;` montre que Java a un typage :", "choix": ["statique", "dynamique", "inexistant", "booléen"], "reponse": 0, "explication": "Le type de chaque variable est déclaré et vérifié avant l'exécution." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "D'autres outils de contrôle de flux (documentation Python)", "url": "https://docs.python.org/fr/3/tutorial/controlflow.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "id": "francais-bac/phrase-complexe",
+  "titre": "Les relations au sein de la phrase complexe",
+  "theme": "Grammaire",
+  "resume": "Phrase simple et phrase complexe ; propositions indépendantes, principales et subordonnées ; juxtaposition, coordination, subordination ; les grands types de subordonnées et la façon de trouver leur fonction.",
+  "dureeMin": 35,
+  "motsCles": ["phrase complexe", "proposition", "juxtaposition", "coordination", "subordination", "subordonnée", "conjonction de coordination", "conjonction de subordination", "complétive", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **proposition** est organisée autour d'un **verbe conjugué** : autant de verbes conjugués, autant de propositions.",
+          "Phrase **simple** = une seule proposition ; phrase **complexe** = plusieurs propositions.",
+          "Trois façons de relier des propositions : **juxtaposition** (ponctuation), **coordination** (conjonction de coordination), **subordination** (mot subordonnant).",
+          "Une **subordonnée** dépend d'une autre proposition et y occupe une **fonction** ; elle ne peut pas fonctionner seule.",
+          "Principales subordonnées : **relative**, **conjonctive complétive**, **conjonctive circonstancielle**, **interrogative indirecte**."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Les types de propositions",
+        "items": [
+          { "term": "Indépendante", "definition": "Elle ne dépend d'aucune autre et n'a pas de subordonnée : « Je partirai. » (Hugo)" },
+          { "term": "Principale", "definition": "Proposition dont dépend au moins une subordonnée : dans « je sais que tu m'attends », « je sais » est la principale." },
+          { "term": "Subordonnée", "definition": "Proposition qui dépend d'une autre et y a une fonction : « que tu m'attends » est complément d'objet direct de « sais »." },
+          { "term": "Juxtaposées", "definition": "Propositions placées côte à côte, séparées par une virgule, un point-virgule ou deux-points, sans mot de liaison." },
+          { "term": "Coordonnées", "definition": "Propositions reliées par une conjonction de coordination : mais, ou, et, or, ni, car, et « donc », traditionnellement rangé avec elles." }
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Méthode",
+        "title": "Délimiter les propositions",
+        "text": "Repère tous les verbes conjugués ; pour chacun, cherche son sujet et ses compléments ; place des crochets autour de chaque proposition ; repère enfin le signe ou le mot qui relie les propositions.",
+        "example": "« [J'irai par la forêt], [j'irai par la montagne]. » (Hugo) : deux propositions indépendantes juxtaposées. « [Je sais] [que tu m'attends]. » : une principale et une subordonnée complétive."
+      },
+      {
+        "type": "tableau",
+        "title": "Les trois façons de relier des propositions",
+        "columns": ["Relation", "Outils", "Exemple"],
+        "rows": [
+          ["Juxtaposition", "Virgule, point-virgule, deux-points", "Il pleut, je reste chez moi."],
+          ["Coordination", "Conjonctions de coordination (mais, ou, et, or, ni, car, donc) ; des adverbes de liaison (puis, pourtant, cependant…) jouent un rôle proche", "Il pleut, donc je reste chez moi."],
+          ["Subordination", "Pronoms relatifs, conjonctions de subordination (que, quand, si, parce que, bien que…), mots interrogatifs", "Je reste chez moi parce qu'il pleut."]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les grands types de subordonnées",
+        "subtitle": ""
+      },
+      {
+        "type": "tableau",
+        "title": "Reconnaître une subordonnée",
+        "columns": ["Subordonnée", "Mot introducteur", "Fonction habituelle", "Exemple"],
+        "rows": [
+          ["Relative", "Pronom relatif : qui, que, quoi, dont, où, lequel…", "Complément de l'antécédent (expansion du nom)", "un oiseau qui volait"],
+          ["Conjonctive complétive", "Conjonction « que », qui n'a pas de fonction dans la subordonnée", "Surtout complément d'objet ; parfois sujet, attribut, complément du nom", "Je sais que tu m'attends. (Hugo)"],
+          ["Conjonctive circonstancielle", "Conjonction ou locution : quand, parce que, pour que, si, bien que…", "Complément circonstanciel (temps, cause, but, condition…)", "Quand j'arriverai, je mettrai sur ta tombe… (Hugo)"],
+          ["Interrogative indirecte", "« si », mot interrogatif (qui, où, quand, comment, pourquoi…), « ce que », « ce qui »", "Complément d'objet d'un verbe comme demander, savoir, ignorer", "Je me demande où il va."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "À savoir",
+        "title": "Des subordonnées sans verbe conjugué",
+        "text": "Certaines subordonnées sont construites autour d'un infinitif ou d'un participe qui a son propre sujet : la subordonnée infinitive et la subordonnée participiale.",
+        "example": "J'entends les oiseaux chanter : « les oiseaux » est le sujet de l'infinitif « chanter ». Le soleil couché, nous rentrâmes : « le soleil » est le sujet du participe « couché »."
+      },
+      {
+        "type": "methode",
+        "title": "Trouver la fonction d'une subordonnée",
+        "steps": [
+          "**Supprime-la** : si la phrase reste correcte, la subordonnée est souvent circonstancielle ou relative ; si elle devient incomplète (« je sais »), c'est souvent une complétive complément d'objet.",
+          "**Remplace-la** : par « cela » (complétive complément d'objet), par un adjectif (relative), par un groupe prépositionnel ou un adverbe (circonstancielle).",
+          "**Déplace-la** : une circonstancielle peut souvent changer de place dans la phrase."
+        ],
+        "example": "« Quand j'arriverai, je mettrai sur ta tombe un bouquet » : on peut dire « À mon arrivée, je mettrai… » ou « Je mettrai… quand j'arriverai » : la subordonnée est complément circonstanciel de temps."
+      },
+      {
+        "type": "encadre",
+        "label": "Pour l'analyse littéraire",
+        "text": "Juxtaposer au lieu de coordonner ou de subordonner, c'est supprimer le lien logique explicite : on parle d'**asyndète**. Le lecteur doit reconstruire le rapport (cause, opposition, succession). Dans « Je suis venu, j'ai vu, j'ai vaincu », traduction d'une formule latine attribuée à César, la juxtaposition donne une impression de rapidité et de facilité."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Compter un infinitif ou un participe comme un verbe conjugué : dans « les voiles au loin descendant vers Harfleur » (Hugo), « descendant » ne forme pas une proposition conjuguée.",
+          "Confondre « que » conjonction (complétive) et « que » pronom relatif (relative).",
+          "Confondre coordination (et, mais…) et subordination (quand, parce que…).",
+          "Oublier qu'une même phrase peut combiner juxtaposition, coordination et subordination."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Combien de propositions dans : « Souvent, pour s'amuser, les hommes d'équipage / Prennent des albatros, vastes oiseaux des mers, / Qui suivent, indolents compagnons de voyage, / Le navire glissant sur les gouffres amers. » (Baudelaire) ?",
+            "answer": "Deux verbes conjugués (« Prennent », « suivent ») donc deux propositions : la principale « Souvent, pour s'amuser, les hommes d'équipage prennent des albatros, vastes oiseaux des mers » et la subordonnée relative « Qui suivent… le navire glissant sur les gouffres amers », complément de l'antécédent « albatros ». « s'amuser » (infinitif) et « glissant » (participe) ne sont pas des verbes conjugués."
+          },
+          {
+            "question": "Relie ces deux propositions par subordination, en exprimant la cause : « Il est resté chez lui. Il était malade. »",
+            "answer": "« Il est resté chez lui parce qu'il était malade. » ou « Comme il était malade, il est resté chez lui. »"
+          },
+          {
+            "question": "Nature et fonction de la subordonnée : « J'ignore pourquoi il est parti. »",
+            "answer": "Subordonnée interrogative indirecte, introduite par l'adverbe interrogatif « pourquoi » ; elle est complément d'objet direct du verbe « ignore »."
+          },
+          {
+            "question": "Juxtaposition, coordination ou subordination ? « Il voulait partir, mais il est resté. »",
+            "answer": "Coordination : les deux propositions sont reliées par la conjonction de coordination « mais », qui exprime l'opposition."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien de propositions compte une phrase qui contient trois verbes conjugués ?",
+      "choix": ["Une", "Deux", "Trois", "Cela dépend de la ponctuation"],
+      "reponse": 2,
+      "explication": "Chaque verbe conjugué forme le centre d'une proposition."
+    },
+    {
+      "question": "Quelle est la relation dans « Il pleut, je reste chez moi » ?",
+      "choix": ["Juxtaposition", "Coordination", "Subordination", "Apposition"],
+      "reponse": 0,
+      "explication": "Les deux propositions sont séparées par une virgule, sans mot de liaison."
+    },
+    {
+      "question": "Quel mot est une conjonction de subordination ?",
+      "choix": ["mais", "car", "et", "parce que"],
+      "reponse": 3,
+      "explication": "« Parce que » introduit une subordonnée de cause ; « mais », « car » et « et » sont des conjonctions de coordination."
+    },
+    {
+      "question": "Quelle est la fonction habituelle d'une subordonnée complétive ?",
+      "choix": ["Complément d'objet du verbe", "Complément circonstanciel", "Épithète", "Complément de l'antécédent"],
+      "reponse": 0,
+      "explication": "La complétive est le plus souvent complément d'objet : je sais que tu m'attends (je sais cela)."
+    },
+    {
+      "question": "Dans « Le soleil couché, nous rentrâmes », quelle est la subordonnée ?",
+      "choix": ["Une relative", "Une participiale", "Une interrogative indirecte", "Une complétive"],
+      "reponse": 1,
+      "explication": "« Le soleil couché » est construit autour d'un participe qui a son propre sujet : c'est une subordonnée participiale."
+    },
+    {
+      "question": "Comment appelle-t-on l'absence de mot de liaison entre des propositions ?",
+      "choix": ["Une anaphore", "Une asyndète", "Une ellipse", "Une litote"],
+      "reponse": 1,
+      "explication": "L'asyndète supprime les liens logiques explicites entre les propositions."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

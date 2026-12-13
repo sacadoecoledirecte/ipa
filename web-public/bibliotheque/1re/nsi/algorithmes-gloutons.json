@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "id": "nsi/algorithmes-gloutons",
+  "titre": "Les algorithmes gloutons",
+  "theme": "Algorithmique",
+  "resume": "Résoudre un problème d'optimisation en faisant à chaque étape le choix qui semble le meilleur : le rendu de monnaie et le problème du sac à dos, en Python, avec les cas où la méthode gloutonne donne la meilleure solution et ceux où elle échoue.",
+  "dureeMin": 40,
+  "motsCles": ["algorithme glouton", "optimisation", "rendu de monnaie", "sac à dos", "système canonique", "choix local", "solution optimale", "heuristique", "force brute"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **problème d'optimisation** consiste à chercher, parmi de nombreuses solutions possibles, la **meilleure** selon un critère (le moins de pièces, la plus grande valeur…).",
+        "Un **algorithme glouton** construit sa solution **étape par étape** en faisant à chaque fois le choix qui paraît **le meilleur sur le moment** (choix local), **sans jamais revenir en arrière**.",
+        "Il est **simple et rapide**, mais il ne donne **pas toujours** la solution optimale : il faut le vérifier pour chaque problème.",
+        "**Rendu de monnaie** : on rend à chaque étape la plus grande pièce qui ne dépasse pas la somme restante. Avec les pièces et billets en euros, c'est **optimal** (système **canonique**) ; avec les pièces 1, 3 et 4, rendre 6 donne 4 + 1 + 1 au lieu de 3 + 3.",
+        "**Sac à dos** : on prend les objets par ordre de **valeur par kilogramme** décroissante tant qu'ils rentrent ; la solution obtenue est bonne mais **pas toujours la meilleure**.",
+        "Tester toutes les combinaisons (force brute) donne l'optimum, mais leur nombre explose : **2ⁿ** sous-ensembles pour n objets."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Solution optimale", "definition": "Solution la meilleure possible pour le critère choisi." },
+        { "term": "Choix glouton (local)", "definition": "Choix qui semble le meilleur à l'étape en cours, sans tenir compte des étapes suivantes." },
+        { "term": "Système canonique", "definition": "Système de pièces pour lequel l'algorithme glouton de rendu de monnaie donne toujours le nombre minimal de pièces. Le système de l'euro est canonique." },
+        { "term": "Force brute", "definition": "Méthode qui essaie toutes les solutions possibles : toujours exacte, souvent beaucoup trop lente." }
+      ] },
+      { "type": "partie", "title": "Le rendu de monnaie", "subtitle": "Rendre le moins de pièces possible" },
+      { "type": "methode", "title": "Rendre la monnaie de façon gloutonne", "steps": [
+        "Je range les valeurs des pièces et billets dans l'ordre décroissant.",
+        "Tant qu'il reste une somme à rendre, je prends la plus grande valeur qui ne dépasse pas cette somme.",
+        "Je l'ajoute aux pièces rendues et je la retire de la somme.",
+        "Quand la somme restante vaut 0, j'ai terminé."
+      ], "example": "Rendre 2,87 € (287 centimes) avec 200, 100, 50, 20, 10, 5, 2 et 1 centimes : 200 (reste 87), 50 (reste 37), 20 (reste 17), 10 (reste 7), 5 (reste 2), 2 (reste 0). Six pièces : 2 €, 50 c, 20 c, 10 c, 5 c, 2 c." },
+      { "type": "code", "title": "Rendu de monnaie en Python", "language": "python", "code": "def rendu_monnaie(somme, pieces):\n    \"\"\"pieces : valeurs disponibles, dans l'ordre décroissant, la dernière valant 1.\n    Renvoie la liste des pièces choisies par l'algorithme glouton.\"\"\"\n    rendu = []\n    i = 0\n    while somme > 0:\n        if pieces[i] <= somme:\n            rendu.append(pieces[i])       # on rend cette pièce\n            somme = somme - pieces[i]\n        else:\n            i = i + 1                     # pièce trop grande : on passe à la suivante\n    return rendu\n\neuros = [200, 100, 50, 20, 10, 5, 2, 1]        # en centimes\nprint(rendu_monnaie(287, euros))   # [200, 50, 20, 10, 5, 2]\nprint(rendu_monnaie(6, [4, 3, 1]))  # [4, 1, 1] : 3 pièces, alors que 3 + 3 en utilise 2", "explanation": "On reste sur la même pièce tant qu'elle ne dépasse pas la somme restante, ce qui permet de la rendre plusieurs fois (43 € donne 20, 20, 2, 1). Les sommes sont en centimes, des entiers, pour éviter les erreurs d'arrondi des flottants. Comme la dernière pièce vaut 1, on peut toujours finir. La boucle se termine : à chaque tour, soit la somme diminue, soit i augmente, et i ne peut pas dépasser le dernier indice tant que la somme est positive." },
+      { "type": "exemple", "title": "Quand le glouton se trompe", "statement": "Avec des pièces de 25, 10 et 1 centimes, rendre 30 centimes.", "solution": "Le glouton prend 25 (reste 5), puis ne peut plus prendre 10 et rend cinq pièces de 1 : 6 pièces en tout. Or 10 + 10 + 10 n'utilise que 3 pièces. Le choix de la plus grosse pièce, qui semblait le meilleur au début, empêche d'atteindre l'optimum : ce système n'est pas canonique. Pour l'euro, on peut montrer que le glouton est toujours optimal." },
+      { "type": "partie", "title": "Le problème du sac à dos", "subtitle": "Maximiser une valeur sous une contrainte" },
+      { "type": "texte", "title": "Le problème", "text": "On dispose d'objets qui ont chacun une **masse** et une **valeur**, et d'un sac qui ne supporte qu'une **masse maximale**. Il faut choisir les objets à emporter pour que la **valeur totale soit la plus grande possible**, sans dépasser la masse maximale. Chaque objet est pris entier ou laissé.\n\nStratégie gloutonne courante : calculer pour chaque objet sa **valeur par kilogramme** (valeur / masse), trier les objets dans l'ordre décroissant de ce rapport, puis les prendre un par un s'ils rentrent encore dans le sac." },
+      { "type": "code", "title": "Sac à dos glouton en Python", "language": "python", "code": "def rapport(objet):\n    nom, masse, valeur = objet\n    return valeur / masse\n\ndef sac_glouton(objets, capacite):\n    \"\"\"objets : liste de triplets (nom, masse, valeur).\n    Renvoie les noms des objets choisis et leur valeur totale.\"\"\"\n    tries = sorted(objets, key=rapport, reverse=True)\n    choisis = []\n    total = 0\n    for nom, masse, valeur in tries:\n        if masse <= capacite:          # l'objet rentre encore\n            choisis.append(nom)\n            capacite = capacite - masse\n            total = total + valeur\n    return choisis, total\n\nobjets = [(\"A\", 6, 30), (\"B\", 5, 20), (\"C\", 5, 20)]\nprint(sac_glouton(objets, 10))     # (['A'], 30)", "explanation": "Les objets sont triés par valeur par kilogramme décroissante (A : 5 €/kg ; B et C : 4 €/kg). A est pris (6 kg, il reste 4 kg), puis B et C (5 kg chacun) ne rentrent plus : valeur 30 €. Pourtant, B et C ensemble pèsent exactement 10 kg et valent 40 € : le glouton n'a pas trouvé l'optimum. Le tri coûte de l'ordre de n × log(n) et le parcours est linéaire : l'algorithme est rapide." },
+      { "type": "tableau", "title": "Glouton ou force brute ?", "columns": ["", "Algorithme glouton", "Force brute (toutes les combinaisons)"], "rows": [
+        ["Résultat", "Une bonne solution, pas toujours la meilleure", "Toujours la meilleure"],
+        ["Rapidité", "Très rapide : un tri puis un parcours", "2ⁿ combinaisons pour n objets : 1 048 576 pour 20 objets, plus d'un milliard pour 30"],
+        ["Rendu de monnaie en euros", "Optimal", "Optimal, mais inutilement lent"],
+        ["Sac à dos", "Pas toujours optimal", "Optimal, impraticable pour beaucoup d'objets"]
+      ] },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Glouton ne veut pas dire optimal : un **contre-exemple** suffit à montrer qu'une stratégie gloutonne n'est pas toujours la meilleure.",
+        "Un algorithme glouton ne revient **jamais** sur un choix déjà fait : c'est ce qui le rend rapide, et parfois mauvais.",
+        "Pour le rendu de monnaie, les pièces doivent être triées dans l'ordre **décroissant** ; il faut pouvoir rendre la plupart des sommes (pièce de 1).",
+        "Travailler en **centimes** (entiers) plutôt qu'en euros (flottants) évite des erreurs comme 0,1 + 0,2 ≠ 0,3.",
+        "Pour le sac à dos, trier par valeur seule ou par masse seule donne d'autres solutions gloutonnes, elles non plus pas toujours optimales."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Avec des billets et pièces de 20, 10, 5, 2 et 1 €, quelle somme rend l'algorithme glouton pour 43 € ? Est-ce optimal ?", "answer": "20 (reste 23), 20 (reste 3), 2 (reste 1), 1 : quatre billets et pièces [20, 20, 2, 1]. C'est optimal, ce système étant canonique comme celui de l'euro." },
+        { "question": "Avec les pièces 1, 3 et 4, montrer que l'algorithme glouton n'est pas optimal pour rendre 6.", "answer": "Le glouton prend 4 (reste 2), puis 1 et 1 : 3 pièces. Or 3 + 3 = 6 n'utilise que 2 pièces. Ce contre-exemple montre que le système (1, 3, 4) n'est pas canonique." },
+        { "question": "Sac de 8 kg. Objets : lampe (2 kg, 30 €), tente (5 kg, 60 €), réchaud (3 kg, 40 €), livre (1 kg, 5 €), pull (2 kg, 25 €). Appliquer le glouton par valeur par kilogramme.", "answer": "Rapports : lampe 15 €/kg, réchaud environ 13,3, pull 12,5, tente 12, livre 5. On prend la lampe (reste 6 kg), le réchaud (reste 3 kg), le pull (reste 1 kg) ; la tente ne rentre pas ; le livre rentre (reste 0). Valeur : 30 + 40 + 25 + 5 = 100 €. Ici, c'est aussi la meilleure valeur possible (tente + réchaud donnent également 100 €)." },
+        { "question": "Combien de sous-ensembles faut-il examiner pour résoudre par force brute un sac à dos de 20 objets ? Et de 40 objets ?", "answer": "Chaque objet est pris ou non : 2²⁰ = 1 048 576 sous-ensembles pour 20 objets ; 2⁴⁰, soit plus de mille milliards, pour 40 objets. C'est pour cela qu'on se contente souvent d'un algorithme glouton rapide." },
+        { "question": "Quelle propriété du rendu de monnaie fait que la boucle while se termine ?", "answer": "À chaque tour, soit la somme restante diminue (une pièce est rendue), soit l'indice i augmente. Comme la dernière pièce vaut 1, i ne dépasse jamais le dernier indice tant que la somme est positive, et la somme ne peut pas diminuer indéfiniment en restant positive." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Un algorithme glouton :", "choix": ["essaie toutes les solutions", "fait à chaque étape le choix qui semble le meilleur sur le moment", "revient en arrière quand il se trompe", "trie toujours par ordre croissant"], "reponse": 1, "explication": "Il fait des choix locaux, sans retour en arrière." },
+    { "question": "Pour rendre 9 € avec 5, 2 et 1 €, que rend l'algorithme glouton ?", "choix": ["5, 2, 2", "5, 2, 1, 1", "2, 2, 2, 2, 1", "5, 1, 1, 1, 1"], "reponse": 0, "explication": "5 (reste 4), 2 (reste 2), 2 (reste 0)." },
+    { "question": "Avec les pièces 1, 3 et 4, combien de pièces le glouton rend-il pour 6 ?", "choix": ["2", "6", "3", "4"], "reponse": 2, "explication": "4 + 1 + 1 : 3 pièces, alors que 3 + 3 en utilise 2." },
+    { "question": "Un algorithme glouton donne-t-il toujours la solution optimale ?", "choix": ["Oui, toujours", "Jamais", "Seulement s'il est écrit en Python", "Non, cela dépend du problème"], "reponse": 3, "explication": "Il est optimal pour le rendu de monnaie en euros, pas pour le sac à dos en général." },
+    { "question": "Pour le sac à dos, quel critère glouton est courant ?", "choix": ["La valeur par kilogramme, de la plus grande à la plus petite", "L'ordre alphabétique des objets", "La masse, de la plus grande à la plus petite", "Le hasard"], "reponse": 0, "explication": "On prend d'abord les objets qui rapportent le plus pour leur masse." },
+    { "question": "Combien de sous-ensembles possibles pour 10 objets ?", "choix": ["10", "100", "1 024", "20"], "reponse": 2, "explication": "2¹⁰ = 1 024 : chaque objet est pris ou non." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Algorithme glouton (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Algorithme_glouton" },
+    { "titre": "Problème du rendu de monnaie (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_rendu_de_monnaie" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

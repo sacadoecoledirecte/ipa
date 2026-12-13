@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "physique-chimie/couleurs-synthese-additive-et-soustractive",
+  "titre": "Couleurs : synthèse additive, synthèse soustractive et couleur des objets",
+  "theme": "Ondes et signaux",
+  "resume": "Lumière blanche et couleurs complémentaires, synthèse additive (écrans) et soustractive (filtres, encres), couleur perçue d'un objet selon la lumière reçue (absorption, diffusion, transmission) et vision des couleurs.",
+  "dureeMin": 35,
+  "motsCles": ["synthèse additive", "synthèse soustractive", "couleurs complémentaires", "couleur des objets", "filtre coloré", "absorption", "diffusion", "trichromie", "cônes", "lumière blanche"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Synthèse additive** (superposition de lumières, écrans) : rouge + vert + bleu = **blanc** ; rouge + vert = **jaune** ; rouge + bleu = **magenta** ; vert + bleu = **cyan**.",
+          "Deux lumières colorées sont **complémentaires** si leur superposition donne du blanc : rouge et cyan, vert et magenta, bleu et jaune.",
+          "**Synthèse soustractive** (filtres, peintures, encres) : on part de la lumière blanche et chaque filtre ou pigment **absorbe** une partie de la lumière. Cyan + magenta + jaune = **noir**.",
+          "Un objet **diffuse** (ou transmet) une partie de la lumière qu'il reçoit et **absorbe** le reste : sa couleur perçue dépend **à la fois** de l'objet et de la lumière qui l'éclaire.",
+          "L'œil possède **trois types de cônes**, sensibles surtout au rouge, au vert et au bleu : c'est la **trichromie**, qui permet de reproduire les couleurs avec trois lumières seulement."
+        ]
+      },
+      { "type": "partie", "title": "Synthèse additive et synthèse soustractive", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Synthèse additive (lumières)",
+        "columns": ["Lumières superposées", "Couleur obtenue", "Couleur complémentaire de la 3e primaire"],
+        "rows": [
+          ["rouge + vert", "jaune", "jaune est complémentaire du bleu"],
+          ["rouge + bleu", "magenta", "magenta est complémentaire du vert"],
+          ["vert + bleu", "cyan", "cyan est complémentaire du rouge"],
+          ["rouge + vert + bleu", "blanc", ""]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Synthèse soustractive (filtres ou encres, éclairés en lumière blanche)",
+        "columns": ["Filtre ou encre", "Lumière absorbée", "Lumière transmise ou diffusée"],
+        "rows": [
+          ["cyan", "rouge", "vert + bleu"],
+          ["magenta", "vert", "rouge + bleu"],
+          ["jaune", "bleu", "rouge + vert"],
+          ["cyan + jaune", "rouge et bleu", "vert"],
+          ["cyan + magenta", "rouge et vert", "bleu"],
+          ["magenta + jaune", "vert et bleu", "rouge"],
+          ["cyan + magenta + jaune", "rouge, vert et bleu", "rien : noir"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Choisir le bon modèle",
+        "steps": [
+          "Si l'on **superpose des lumières** (projecteurs, pixels d'un écran), j'utilise la synthèse additive : j'ajoute les composantes rouge, verte, bleue.",
+          "Si la lumière **traverse des filtres** ou **se réfléchit sur des pigments** (peinture, encre d'imprimante), j'utilise la synthèse soustractive : je retire de la lumière incidente ce que chaque filtre ou pigment absorbe.",
+          "Je décompose toujours les couleurs en rouge (R), vert (V), bleu (B) pour raisonner."
+        ],
+        "example": "Un pixel d'écran qui paraît jaune allume ses sous-pixels rouge et vert (synthèse additive). Une imprimante obtient du vert en superposant des encres cyan et jaune : le cyan absorbe le rouge, le jaune absorbe le bleu, il ne reste que le vert (synthèse soustractive)."
+      },
+      { "type": "partie", "title": "La couleur des objets", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Ce que fait un objet de la lumière reçue",
+        "items": [
+          { "term": "Absorption", "definition": "Une partie de la lumière reçue est absorbée par l'objet (et convertie en énergie thermique)." },
+          { "term": "Diffusion", "definition": "Une partie de la lumière est renvoyée dans toutes les directions par un objet opaque : c'est elle qui entre dans notre œil et donne sa couleur à l'objet." },
+          { "term": "Transmission", "definition": "Une partie de la lumière traverse un objet transparent ou translucide (filtre, vitrail, liquide coloré)." },
+          { "term": "Couleur perçue", "definition": "Résultat de la synthèse additive des lumières diffusées (ou transmises) qui parviennent à l'œil." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Prévoir la couleur perçue d'un objet",
+        "steps": [
+          "Je décompose la lumière incidente en R, V, B.",
+          "Je décompose la couleur de l'objet en lumière blanche : par exemple un objet jaune diffuse R et V et absorbe B.",
+          "Je garde seulement les composantes à la fois présentes dans la lumière incidente et diffusées par l'objet.",
+          "Je fais la synthèse additive de ce qui reste ; s'il ne reste rien, l'objet paraît noir."
+        ],
+        "example": "Un objet jaune (diffuse R et V) éclairé en lumière rouge (R) : il diffuse R, il paraît rouge. Éclairé en lumière bleue (B) : il absorbe B et ne diffuse rien, il paraît noir. Éclairé en lumière magenta (R + B) : il diffuse R seulement, il paraît rouge."
+      },
+      {
+        "type": "texte",
+        "title": "La vision des couleurs",
+        "text": "La rétine contient des bâtonnets, très sensibles mais qui ne distinguent pas les couleurs, et trois types de cônes dont les sensibilités sont maximales dans des domaines différents du visible (vers le rouge, le vert et le bleu). Le cerveau compare les signaux des trois types de cônes pour construire la couleur perçue.\n\nC'est pourquoi un mélange de lumières rouge et verte peut donner exactement la même sensation qu'une lumière jaune monochromatique : les cônes sont stimulés de la même façon. Les écrans exploitent cette trichromie avec trois sous-pixels rouge, vert et bleu ; les imprimantes utilisent des encres cyan, magenta et jaune, auxquelles on ajoute du noir pour des noirs plus profonds."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "En synthèse **additive**, rouge + vert donne **jaune** (et non marron) ; en mélangeant des peintures, on fait de la synthèse **soustractive** et les résultats sont différents.",
+          "Un filtre ne « colore » pas la lumière : il **retire** (absorbe) une partie de la lumière qu'il reçoit.",
+          "Un objet n'a pas de couleur « en soi » : un citron paraît noir s'il n'est éclairé qu'en lumière bleue.",
+          "Les primaires de la synthèse additive sont rouge, vert, bleu ; celles de la synthèse soustractive sont cyan, magenta, jaune.",
+          "Un objet blanc diffuse toutes les lumières : il prend la couleur de la lumière qui l'éclaire."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Quelle couleur obtient-on en superposant sur un écran blanc les faisceaux de projecteurs rouge et bleu ? Puis en ajoutant un faisceau vert ?", "answer": "Rouge + bleu = magenta (synthèse additive). En ajoutant le vert : rouge + vert + bleu = blanc." },
+          { "question": "On éclaire en lumière blanche un filtre magenta suivi d'un filtre jaune. Quelle lumière sort ?", "answer": "Le filtre magenta absorbe le vert : il transmet R + B. Le filtre jaune absorbe le bleu : il ne laisse passer que R. La lumière qui sort est rouge." },
+          { "question": "Un tee-shirt cyan est éclairé par une lumière magenta. Quelle couleur paraît-il avoir ?", "answer": "Lumière magenta = R + B. Un objet cyan diffuse V et B et absorbe R. Il ne diffuse donc que le bleu : le tee-shirt paraît bleu." },
+          { "question": "Sur une scène, un projecteur vert éclaire un drapeau français (bleu, blanc, rouge). Décrire ce que voit le public.", "answer": "La bande bleue absorbe le vert : elle paraît noire. La bande blanche diffuse toutes les couleurs : elle paraît verte. La bande rouge absorbe le vert : elle paraît noire. On voit une bande verte entre deux bandes noires." },
+          { "question": "Pourquoi les imprimantes utilisent-elles des encres cyan, magenta et jaune et non rouge, vert et bleu ?", "answer": "Les encres fonctionnent par synthèse soustractive : chacune doit absorber une seule des trois composantes R, V, B de la lumière blanche. Le cyan absorbe le rouge, le magenta le vert, le jaune le bleu : en les combinant, on contrôle séparément chaque composante. Une encre rouge, elle, absorberait à la fois le vert et le bleu." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En synthèse additive, rouge + vert donne :", "choix": ["jaune", "marron", "cyan", "blanc"], "reponse": 0, "explication": "Superposition de lumières rouge et verte : jaune." },
+    { "question": "La couleur complémentaire du bleu est :", "choix": ["le rouge", "le cyan", "le jaune", "le magenta"], "reponse": 2, "explication": "Bleu + jaune (= rouge + vert) donne du blanc." },
+    { "question": "Un filtre cyan éclairé en lumière blanche absorbe :", "choix": ["le bleu", "le vert", "le cyan", "le rouge"], "reponse": 3, "explication": "Il transmet vert + bleu, donc il absorbe le rouge, sa couleur complémentaire." },
+    { "question": "Un objet rouge éclairé en lumière verte paraît :", "choix": ["rouge", "noir", "vert", "jaune"], "reponse": 1, "explication": "Il ne diffuse que le rouge, absent de la lumière incidente : il ne renvoie rien." },
+    { "question": "La synthèse soustractive des trois encres cyan, magenta et jaune donne :", "choix": ["du blanc", "du gris clair", "du noir", "du vert"], "reponse": 2, "explication": "Toutes les composantes R, V et B sont absorbées." },
+    { "question": "La trichromie s'explique par :", "choix": ["les trois types de cônes de la rétine", "les trois couches de la peau", "trois longueurs d'onde seulement dans la lumière blanche", "les bâtonnets"], "reponse": 0, "explication": "Trois types de cônes, sensibles surtout au rouge, au vert et au bleu." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Synthèse additive (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Synth%C3%A8se_additive" },
+    { "titre": "Synthèse soustractive (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Synth%C3%A8se_soustractive" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

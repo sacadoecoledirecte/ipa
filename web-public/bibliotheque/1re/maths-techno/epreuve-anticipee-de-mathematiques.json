@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "id": "maths-techno/epreuve-anticipee-de-mathematiques",
+  "titre": "Préparer l'épreuve anticipée de mathématiques (voie technologique)",
+  "theme": "Épreuve anticipée",
+  "resume": "Format exact de l'épreuve anticipée de maths de fin de 1re technologique (2 h, sans calculatrice, automatismes et exercices), domaines au programme, conseils de rédaction et entraînement corrigé.",
+  "dureeMin": 60,
+  "motsCles": ["épreuve anticipée de mathématiques", "bac technologique", "automatismes", "questions flash", "sans calculatrice", "sujet zéro", "dérivation", "suites", "probabilités", "maîtrise de la langue", "révisions"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Tous les élèves de 1re générale et technologique passent une **épreuve écrite anticipée de mathématiques** en fin d'année (juin), en plus des épreuves anticipées de français. La première a eu lieu en juin 2026.",
+        "Durée **2 heures**, **coefficient 2**, **calculatrice interdite** pendant toute l'épreuve.",
+        "**Première partie (6 points)** : des **automatismes**, sous forme de questions à réponses courtes.",
+        "**Deuxième partie (14 points)** : **deux ou trois exercices indépendants**.",
+        "La **maîtrise de la langue** compte pour **2 points sur 20** : orthographe, construction des phrases, vocabulaire juste, raisonnement bien organisé.",
+        "En voie technologique, le sujet est le même pour toutes les séries : il porte sur les **domaines communs** du programme de 1re (vocabulaire ensembliste et logique, automatismes, analyse, statistiques et probabilités)."
+      ] },
+      { "type": "encadre", "label": "Textes officiels", "text": "L'épreuve est définie par la note de service du 11 septembre 2026 (Bulletin officiel spécial n° 4 du 17 septembre 2026). Elle s'applique à partir de l'année scolaire 2026-2027, pour les épreuves présentées au titre de la session 2028 du bac : c'est celle des élèves de 1re de 2026-2027. Elle remplace la note du 10 juin 2025, qui prévoyait un QCM pour la première partie : les sujets zéro publiés par le ministère gardent ce format QCM, mais restent un bon entraînement." },
+      { "type": "tableau", "title": "Le sujet en un coup d'œil", "columns": ["Partie", "Contenu", "Points"], "rows": [
+        ["Première partie", "Automatismes : liste de questions à réponses courtes (calcul, pourcentages, évolutions, fonctions et graphiques, statistiques, probabilités)", "6"],
+        ["Deuxième partie", "Deux ou trois exercices indépendants, à rédiger", "14"],
+        ["Dans la note", "Maîtrise de la langue : orthographe, syntaxe, lexique, organisation du raisonnement", "2 points sur les 20"],
+        ["Oral de contrôle (second groupe)", "20 min de préparation et 20 min d'entretien, au moins deux exercices sur des parties différentes du programme, sans calculatrice", "—"]
+      ] },
+      { "type": "carte", "center": "Les domaines de ton sujet", "branches": [
+        { "title": "Ensembles et logique", "items": ["∈, ⊂, ∩, ∪, complémentaire", "Intervalles", "Contre-exemple, réciproque", "Condition nécessaire ou suffisante"] },
+        { "title": "Automatismes", "items": ["Pourcentages et évolutions", "Fractions, puissances", "Calcul littéral, équations", "Lectures graphiques, droites", "Statistiques et probabilités"] },
+        { "title": "Analyse", "items": ["Suites arithmétiques et géométriques", "Taux de variation", "Polynômes de degré 2", "Nombre dérivé, tangente", "Dérivée et variations"] },
+        { "title": "Statistiques et probabilités", "items": ["Nuage de points, ajustement affine", "Probabilités conditionnelles, indépendance", "Probabilités totales", "Épreuves de Bernoulli", "Variable aléatoire, espérance"] }
+      ] },
+      { "type": "encadre", "label": "Hors épreuve", "text": "L'algorithmique (et, en STD2A, les activités géométriques) ne figure pas dans la liste des domaines évalués. Un exercice peut cependant demander une formule de tableur à étirer, par exemple pour calculer les termes d'une suite : les sujets zéro de la voie technologique en contiennent une." },
+      { "type": "partie", "title": "Réussir les automatismes", "subtitle": "6 points, sans calculatrice" },
+      { "type": "astuce", "title": "Les réflexes à avoir", "items": [
+        "Connaître par cœur les équivalences 1/2 = 0,5 = 50 %, 1/4 = 25 %, 3/4 = 75 %, 1/5 = 20 %, 1/10 = 10 %.",
+        "Traduire tout pourcentage d'évolution en **coefficient multiplicateur** : +5 % donne × 1,05, −20 % donne × 0,8.",
+        "Pour multiplier ou diviser sans calculatrice, simplifier d'abord (fractions, puissances de 10) et estimer un **ordre de grandeur** pour contrôler.",
+        "Sur un graphique, lire d'abord les **unités** et l'**échelle**.",
+        "Avant de répondre « P_A(B) », se demander : quelle est la population de référence ?",
+        "Une réponse courte doit être **exacte et complète** : unité, signe, forme demandée (fraction, pourcentage)."
+      ] },
+      { "type": "exercices", "title": "Entraînement : 12 questions flash (sans calculatrice)", "items": [
+        { "question": "Calculer 20 % de 45.", "answer": "Un cinquième de 45 : 9." },
+        { "question": "Un prix passe de 200 € à 250 €. Quel est le taux d'évolution ?", "answer": "250/200 = 1,25 : hausse de 25 %." },
+        { "question": "Un prix baisse de 20 %. Quelle hausse le ramène à sa valeur de départ ?", "answer": "1/0,8 = 1,25 : une hausse de 25 %." },
+        { "question": "Calculer 5/6 − 1/3.", "answer": "5/6 − 2/6 = 3/6 = 1/2." },
+        { "question": "Écrire 3 × 10⁴ × 2 × 10⁻⁶ en écriture scientifique.", "answer": "6 × 10⁻²." },
+        { "question": "Factoriser x² − 25.", "answer": "(x − 5)(x + 5)." },
+        { "question": "A = {1 ; 2 ; 3 ; 4} et B = {3 ; 4 ; 5}. Donner A ∩ B et A ∪ B.", "answer": "A ∩ B = {3 ; 4} ; A ∪ B = {1 ; 2 ; 3 ; 4 ; 5}." },
+        { "question": "Résoudre (x − 3)(2x + 8) = 0.", "answer": "x = 3 ou x = −4." },
+        { "question": "f(x) = x³ − 2x. Calculer f′(x) puis f′(2).", "answer": "f′(x) = 3x² − 2 ; f′(2) = 12 − 2 = 10." },
+        { "question": "(uₙ) est arithmétique, u₀ = 7 et r = −2. Calculer u₁₀.", "answer": "7 + 10 × (−2) = −13." },
+        { "question": "P(A) = 0,4 et P_A(B) = 0,5. Calculer P(A ∩ B).", "answer": "0,4 × 0,5 = 0,2." },
+        { "question": "X vaut 0 ou 10 avec les probabilités 0,7 et 0,3. Calculer E(X).", "answer": "0 × 0,7 + 10 × 0,3 = 3." }
+      ] },
+      { "type": "partie", "title": "Réussir les exercices", "subtitle": "14 points, rédaction comprise" },
+      { "type": "methode", "title": "Rédiger une réponse qui rapporte tous les points", "steps": [
+        "Lire tout l'exercice avant de commencer : les questions s'enchaînent et la suite donne souvent des indices (une dérivée factorisée « admise », un tableau de valeurs).",
+        "Écrire le calcul **avant** le résultat, avec une phrase qui dit ce qu'on calcule.",
+        "Justifier avec le vocabulaire du cours : raison, coefficient multiplicateur, nombre dérivé, tangente, signe de la dérivée, probabilité conditionnelle, indépendance, espérance.",
+        "Terminer chaque question par une **phrase de conclusion** qui répond dans le contexte, avec l'unité.",
+        "Quand une question dit « on admet que… », utiliser ce résultat même si la question précédente n'a pas abouti.",
+        "Relire l'orthographe et les accords : 2 points sur 20 portent sur la langue."
+      ], "example": "Mauvaise réponse : « 3(x − 1)(x − 3) donc ça monte puis ça descend ». Bonne réponse : « f′(x) = 3(x − 1)(x − 3) est positive sur [0 ; 1[, négative sur ]1 ; 3[ et positive sur ]3 ; 4]. Donc f est croissante sur [0 ; 1], décroissante sur [1 ; 3] et croissante sur [3 ; 4]. »" },
+      { "type": "exemple", "title": "Exercice type : étude d'une fonction", "statement": "f est définie sur [0 ; 4] par f(x) = x³ − 6x² + 9x + 1. a) Calculer f′(x) et vérifier que f′(x) = 3(x − 1)(x − 3). b) Étudier le signe de f′(x) et dresser le tableau de variations de f. c) Déterminer l'équation de la tangente à la courbe au point d'abscisse 0.", "solution": "a) f′(x) = 3x² − 12x + 9. Et 3(x − 1)(x − 3) = 3(x² − 4x + 3) = 3x² − 12x + 9 : c'est bien égal. b) Coefficient 3 > 0, racines 1 et 3 : f′(x) > 0 sur [0 ; 1[ et ]3 ; 4], f′(x) < 0 sur ]1 ; 3[. Valeurs : f(0) = 1, f(1) = 1 − 6 + 9 + 1 = 5, f(3) = 27 − 54 + 27 + 1 = 1, f(4) = 64 − 96 + 36 + 1 = 5. f croît de 1 à 5 sur [0 ; 1], décroît de 5 à 1 sur [1 ; 3], croît de 1 à 5 sur [3 ; 4]. c) f(0) = 1 et f′(0) = 9 : la tangente a pour équation **y = 9x + 1**." },
+      { "type": "attention", "title": "Erreurs qui coûtent cher le jour J", "items": [
+        "Additionner des pourcentages d'évolution au lieu de multiplier les coefficients.",
+        "Confondre le signe de f′ (qui donne les variations) et le signe de f.",
+        "Confondre P_A(B) et P_B(A), ou oublier qu'une branche de deuxième niveau d'un arbre porte une probabilité conditionnelle.",
+        "Oublier l'unité ou la phrase de conclusion.",
+        "Donner un rang de seuil sans vérifier le rang précédent."
+      ] },
+      { "type": "astuce", "title": "Plan de révision", "items": [
+        "Faire chaque jour 5 à 10 minutes de questions flash, sans calculatrice, sur tous les domaines d'automatismes.",
+        "Refaire les sujets zéro de la voie technologique publiés par le ministère en temps limité (2 h), en ignorant les propositions du QCM pour s'entraîner aux réponses courtes.",
+        "Revoir en priorité les savoir-faire qui reviennent souvent : suites et seuil, dérivée et tableau de variations, tangente, arbre et probabilités totales, espérance.",
+        "Préparer une page « réflexes » : formules d'évolution, suites, dérivées, équation de tangente, probabilités."
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la durée de l'épreuve anticipée de mathématiques ?", "choix": ["1 heure", "3 heures", "2 heures", "4 heures"], "reponse": 2, "explication": "L'épreuve écrite dure 2 heures." },
+    { "question": "La calculatrice est-elle autorisée ?", "choix": ["Non, pour toute l'épreuve", "Oui, pour toute l'épreuve", "Seulement en deuxième partie", "Seulement en mode examen"], "reponse": 0, "explication": "L'usage de la calculatrice n'est pas autorisé pour l'ensemble de l'épreuve." },
+    { "question": "Combien de points rapporte la deuxième partie (exercices) ?", "choix": ["6 points", "10 points", "20 points", "14 points"], "reponse": 3, "explication": "Première partie : 6 points ; deuxième partie : 14 points." },
+    { "question": "Quel domaine ne fait pas partie de ceux évalués pour la voie technologique ?", "choix": ["Statistiques et probabilités", "Algorithmique et programmation", "Analyse", "Vocabulaire ensembliste et logique"], "reponse": 1, "explication": "La note de service cite vocabulaire ensembliste et logique, automatismes, analyse, statistiques et probabilités." },
+    { "question": "Combien de points sur 20 portent sur la maîtrise de la langue ?", "choix": ["2", "0", "1", "4"], "reponse": 0, "explication": "Deux points sur vingt." },
+    { "question": "Le sujet de la voie technologique est-il différent selon la série (STMG, STI2D…) ?", "choix": ["Oui, un sujet par série", "Oui, sauf pour STMG", "Non, il porte sur les domaines communs à toutes les séries", "Il n'y a pas d'épreuve en voie technologique"], "reponse": 2, "explication": "Un seul sujet pour la voie technologique, sur les domaines communs du programme." }
+  ],
+  "sources": [
+    { "titre": "Épreuve terminale anticipée de mathématiques, note de service du 11 septembre 2026 (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N" },
+    { "titre": "Épreuve anticipée de mathématiques en classe de première (ministère de l'Éducation nationale, sujets zéro)", "url": "https://www.education.gouv.fr/reussir-au-lycee/epreuve-anticipee-de-mathematiques-en-classe-de-premiere-450607" },
+    { "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

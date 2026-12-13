@@ -1,0 +1,159 @@
+{
+  "format": 1,
+  "id": "svt/humanite-et-services-ecosystemiques",
+  "titre": "L'humanité et les écosystèmes : services écosystémiques et gestion",
+  "theme": "Écosystèmes et services environnementaux",
+  "resume": "L'espèce humaine, élément des écosystèmes : ses interactions, ses impacts et la crise de la biodiversité, les services écosystémiques (approvisionnement, régulation, culture), le débat sur leur valeur et l'ingénierie écologique pour une gestion durable.",
+  "dureeMin": 40,
+  "motsCles": ["services écosystémiques", "biodiversité", "espèce invasive", "pollinisation", "gestion durable", "ingénierie écologique", "restauration écologique", "compensation écologique", "forêt", "changement climatique", "une seule santé"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'**espèce humaine** est un élément parmi d'autres des écosystèmes qu'elle a colonisés. Elle y vit en interaction avec des espèces **parasites, commensales, domestiquées et exploitées**.",
+          "Elle modifie la plupart des écosystèmes : **exploitation** des ressources, modification du biotope **local** (sylviculture, érosion des sols) ou **global** (changement climatique, introduction d'espèces invasives). Il en résulte une **perte mondiale de biodiversité**, néfaste aussi pour les activités humaines.",
+          "L'humanité tire pourtant un grand bénéfice de fonctions assurées gratuitement par les écosystèmes : les **services écosystémiques** d'**approvisionnement**, de **régulation** et **culturels**. Notre **santé** dépend de celle des écosystèmes.",
+          "La **connaissance scientifique** des écosystèmes (l'écologie) permet une **gestion rationnelle** des ressources, qui concilie activité économique et maintien des services écosystémiques.",
+          "L'**ingénierie écologique** regroupe les techniques pour exploiter, modifier ou **réparer** les écosystèmes afin d'en tirer durablement des bénéfices : conservation, restauration, compensation écologique."
+        ]
+      },
+      { "type": "partie", "title": "L'espèce humaine dans les écosystèmes", "subtitle": "D'une vision centrée sur l'humain à une vision écocentrée" },
+      {
+        "type": "tableau",
+        "title": "Les interactions de l'humain avec les autres espèces",
+        "columns": ["Type d'espèce", "Relation avec l'humain", "Exemples"],
+        "rows": [
+          ["Parasites", "Ils vivent aux dépens de l'humain", "Le parasite du paludisme (transmis par un moustique), les tiques qui transmettent la maladie de Lyme"],
+          ["Commensales", "Elles profitent de l'environnement humain sans lui nuire directement", "La souris domestique, le moineau, de nombreuses bactéries de notre microbiote"],
+          ["Domestiquées", "Sélectionnées et élevées ou cultivées par l'humain", "Le blé, la vache, le chien"],
+          ["Exploitées", "Prélevées dans la nature", "Les arbres pour le bois, les poissons de mer, les champignons cueillis"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Comment l'humain modifie les écosystèmes",
+        "columns": ["Action", "Exemples", "Conséquences possibles"],
+        "rows": [
+          ["Exploitation des ressources", "Déforestation, surpêche", "Disparition d'habitats, effondrement de populations"],
+          ["Modification du biotope local", "Sylviculture intensive, drainage des zones humides, sols laissés nus", "Érosion des sols, perte d'espèces, pollution des eaux"],
+          ["Modification du biotope global", "Changement climatique lié aux gaz à effet de serre", "Sécheresses, dépérissement d'arbres, déplacement des espèces vers le nord ou en altitude"],
+          ["Introduction d'espèces invasives", "Frelon asiatique, arrivé en France vers 2004 ; renouée du Japon", "Concurrence ou prédation sur les espèces locales (le frelon asiatique s'attaque aux abeilles)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une crise de la biodiversité",
+        "text": "En 2019, l'IPBES, le groupe international d'experts sur la biodiversité, a estimé qu'environ **un million d'espèces** animales et végétales sont menacées d'extinction. Il identifie cinq causes directes principales : les changements d'**usage des terres et de la mer** (destruction des habitats), l'**exploitation directe** des organismes (chasse, pêche, cueillette), le **changement climatique**, les **pollutions** et les **espèces exotiques envahissantes**.\n\nCette perte de biodiversité a des conséquences néfastes pour les activités humaines : baisse de la production (pêche, agriculture privée de pollinisateurs), pollution des eaux, développement de maladies."
+      },
+      { "type": "partie", "title": "Les services écosystémiques", "subtitle": "Ce que les écosystèmes nous apportent gratuitement" },
+      {
+        "type": "tableau",
+        "title": "Trois catégories de services",
+        "columns": ["Service", "Définition", "Exemples en forêt et ailleurs"],
+        "rows": [
+          ["Approvisionnement", "Les produits que l'on tire des écosystèmes", "Bois, champignons, fruits et graines, gibier, pollinisation des cultures (au programme, elle est rangée ici)"],
+          ["Régulation", "Les processus naturels qui améliorent nos conditions de vie", "Épuration de l'eau et de l'air, lutte contre l'érosion et les crues, régulation des ravageurs et des maladies, recyclage de la matière organique, **stockage du carbone**"],
+          ["Culturels", "Les bénéfices non matériels", "Promenade et loisirs, beauté des paysages, valeur patrimoniale, inspiration, éducation"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Notre santé dépend de celle des écosystèmes",
+        "text": "De nombreux médicaments sont issus de molécules découvertes chez des êtres vivants (plantes, champignons, bactéries). Des écosystèmes en bon état filtrent l'eau que nous buvons et l'air que nous respirons.\n\nÀ l'inverse, la dégradation des écosystèmes favorise certaines maladies : la majorité des maladies infectieuses émergentes sont des **zoonoses**, transmises par des animaux, et la destruction des habitats multiplie les contacts entre la faune sauvage, les animaux d'élevage et les humains. L'approche « **Une seule santé** » considère ensemble la santé humaine, la santé animale et celle des écosystèmes."
+      },
+      {
+        "type": "encadre",
+        "label": "Le débat : faut-il donner un prix à la nature ?",
+        "text": "Certains économistes calculent la valeur monétaire des services écosystémiques. Par exemple, l'IPBES a estimé en 2016 que la production agricole mondiale dépendant des pollinisateurs vaut chaque année entre 235 et 577 milliards de dollars. **Pour** : un chiffre rend visibles des services gratuits, souvent oubliés dans les décisions économiques et politiques. **Contre** : beaucoup de services sont difficiles à chiffrer, la nature a une valeur en elle-même, et un prix pourrait laisser croire qu'un écosystème détruit est remplaçable par de l'argent."
+      },
+      { "type": "partie", "title": "Gérer durablement les écosystèmes", "subtitle": "La science au service des décisions" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Gestion durable", "definition": "Exploitation d'un écosystème qui permet d'en tirer des ressources aujourd'hui sans compromettre ses fonctions et ses services pour l'avenir." },
+          { "term": "Ingénierie écologique", "definition": "Ensemble des techniques qui visent à manipuler, modifier, exploiter ou réparer les écosystèmes pour en tirer durablement le maximum de bénéfices." },
+          { "term": "Conservation", "definition": "Protection d'espèces ou d'espaces (parcs nationaux, réserves naturelles), parfois reliés par des corridors écologiques." },
+          { "term": "Restauration écologique", "definition": "Aider un écosystème dégradé à retrouver son fonctionnement : redonner ses méandres à une rivière, replanter des haies, réhabiliter une zone humide." },
+          { "term": "Compensation écologique", "definition": "Recréer ou améliorer ailleurs un milieu équivalent à celui qu'un aménagement a détruit. En France, elle n'intervient qu'en dernier recours, après avoir cherché à **éviter** puis **réduire** les impacts (séquence « éviter, réduire, compenser »)." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La forêt, un écosystème aménagé",
+        "text": "La plupart des forêts actuelles, en France comme ailleurs, reflètent aussi un **projet d'aménagement** humain : choix des essences, coupes, plantations. Par exemple, une grande partie de la forêt des Landes a été plantée de pins maritimes au XIXe siècle pour assainir et exploiter des terres humides. La forêt couvre aujourd'hui environ un tiers du territoire métropolitain.\n\nUne gestion fondée sur l'écologie cherche à concilier la production de bois et les autres services : mélanger les essences pour mieux résister aux maladies et aux sécheresses, laisser du bois mort utile à la biodiversité, éviter de laisser les sols nus. La démarche scientifique permet une gestion **éclairée et modulable** : on observe, on mesure, on ajuste les pratiques en fonction des résultats."
+      },
+      {
+        "type": "methode",
+        "title": "Analyser des données avant et après une perturbation",
+        "steps": [
+          "Je repère la perturbation (incendie, coupe, tempête, pollution) et sa date.",
+          "Je compare une même mesure (nombre d'espèces, biomasse, couverture végétale…) avant, juste après, puis plusieurs années après la perturbation.",
+          "Je compare si possible avec une zone témoin non perturbée, suivie avec le même protocole.",
+          "Je conclus : l'écosystème revient-il vers son état initial (résilience) ? En combien de temps ? Ou a-t-il basculé vers un autre état ?"
+        ],
+        "example": "Une parcelle compte 35 espèces végétales avant un incendie, 8 l'année suivante, 25 au bout de 5 ans et 33 au bout de 15 ans ; la zone témoin reste vers 35. La richesse se reconstitue progressivement : l'écosystème est résilient face à cet incendie isolé."
+      },
+      {
+        "type": "methode",
+        "title": "Rédiger une synthèse argumentée",
+        "steps": [
+          "Je lis la question et j'en souligne les mots-clés ; je reformule le problème posé dans une courte **introduction**.",
+          "Je fais au brouillon la liste des connaissances utiles et je les regroupe en deux ou trois parties logiques.",
+          "Dans chaque partie, j'énonce une idée, je l'explique avec le vocabulaire précis et je l'appuie sur un **exemple** (ou sur un document s'il y en a).",
+          "Je relie les parties par des connecteurs (d'abord, de plus, ainsi, cependant…). Un schéma légendé peut compléter le texte.",
+          "Je termine par une **conclusion** qui répond clairement à la question. Je relis l'orthographe : elle est notée."
+        ],
+        "example": "Question : « Montrer que l'humanité dépend des écosystèmes et que la science peut aider à les gérer durablement. » Plan possible : partie 1, les services rendus (approvisionnement, régulation, culture) avec l'exemple de la forêt ; partie 2, les impacts humains et la perte de biodiversité ; partie 3, la gestion durable et l'ingénierie écologique (restauration, compensation)."
+      },
+      {
+        "type": "astuce",
+        "title": "Pour le bac",
+        "items": [
+          "À partir de la session 2027, l'écrit de SVT du bac (noté sur 15) comprend un exercice de **texte argumenté** (6 points), un exercice de **raisonnement sur documents** (7 points) et **2 points** pour l'orthographe et la syntaxe ; l'épreuve pratique compte pour 5 points sur 20.",
+          "L'épreuve porte sur le programme de terminale, mais les notions de 1re peuvent être utilisées : ce chapitre reste utile.",
+          "Retiens les trois catégories de services avec un exemple forestier pour chacune : bois (approvisionnement), stockage du carbone (régulation), promenade (culturel)."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas **service écosystémique** (un bénéfice pour l'humain) et **fonction** de l'écosystème (un processus, comme la photosynthèse, qui existe même sans humains).",
+          "Une espèce **invasive** n'est pas seulement une espèce nouvelle : elle s'étend rapidement et perturbe l'écosystème.",
+          "La compensation écologique n'est pas un « droit à détruire » : elle vient en dernier, après avoir évité et réduit les impacts.",
+          "L'humain ne se place pas « au-dessus » des écosystèmes : le programme demande de le considérer comme **un de leurs éléments**, en interdépendance avec les autres espèces."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Classer ces bénéfices selon le type de service écosystémique : récolte de champignons ; réduction des crues par une zone humide ; randonnée en forêt ; pollinisation des pommiers.", "answer": "Récolte de champignons : approvisionnement. Réduction des crues : régulation. Randonnée : service culturel. Pollinisation des pommiers : approvisionnement (selon le classement du programme ; certains auteurs la rangent dans la régulation)." },
+          { "question": "Le frelon asiatique, arrivé en France vers 2004, s'attaque aux abeilles. Montrer qu'il peut menacer un service écosystémique.", "answer": "Le frelon asiatique est une espèce invasive qui chasse les abeilles près des ruches. En diminuant les populations d'abeilles, il réduit la pollinisation des plantes cultivées et sauvages. Or la pollinisation est un service écosystémique dont dépend une grande partie de la production agricole (fruits, légumes). Il menace aussi la production de miel." },
+          { "question": "Donner un argument pour et un argument contre la monétarisation des services écosystémiques.", "answer": "Pour : chiffrer la valeur d'un service (par exemple la pollinisation) le rend visible dans les décisions économiques et peut justifier sa protection. Contre : de nombreux services, comme la valeur culturelle d'un paysage, sont difficiles à chiffrer, et donner un prix peut laisser croire qu'un écosystème détruit peut être remplacé par de l'argent." },
+          { "question": "Une commune veut construire une route qui traverse une zone humide. Comment la démarche « éviter, réduire, compenser » s'applique-t-elle ?", "answer": "D'abord éviter : étudier un autre tracé qui contourne la zone humide. Si c'est impossible, réduire : limiter l'emprise du chantier, construire des passages pour la faune, éviter les périodes de reproduction. En dernier recours, compenser : restaurer ou recréer ailleurs une zone humide aux fonctions équivalentes, et suivre son évolution scientifiquement." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est un exemple de service de régulation ?", "choix": ["La production de bois", "Le stockage du carbone par une forêt", "La randonnée", "La cueillette de fruits"], "reponse": 1, "explication": "La fixation du carbone, l'épuration de l'eau ou la lutte contre l'érosion sont des services de régulation." },
+    { "question": "Comment le programme considère-t-il l'espèce humaine ?", "choix": ["Comme extérieure aux écosystèmes", "Comme la seule espèce qui compte", "Comme un élément des écosystèmes parmi d'autres", "Comme une espèce sans impact"], "reponse": 2, "explication": "L'humain vit en interaction et en interdépendance avec les autres espèces." },
+    { "question": "Le frelon asiatique en France est un exemple :", "choix": ["d'espèce domestiquée", "d'espèce commensale", "d'espèce endémique protégée", "d'espèce invasive introduite"], "reponse": 3, "explication": "Introduit vers 2004, il s'est rapidement étendu et menace les abeilles." },
+    { "question": "Qu'est-ce que l'ingénierie écologique ?", "choix": ["Des techniques pour exploiter, modifier ou réparer durablement les écosystèmes", "La construction de routes en forêt", "Le calcul du prix des espèces", "L'étude des roches"], "reponse": 0, "explication": "Conservation, restauration et compensation en font partie." },
+    { "question": "Selon l'IPBES (2019), combien d'espèces sont menacées d'extinction ?", "choix": ["Environ 1 000", "Environ 10 000", "Environ un million", "Environ un milliard"], "reponse": 2, "explication": "Environ un million d'espèces animales et végétales seraient menacées." },
+    { "question": "Dans la séquence « éviter, réduire, compenser », que fait-on en premier ?", "choix": ["Compenser", "Éviter les impacts", "Réduire les impacts", "Payer une amende"], "reponse": 1, "explication": "La compensation n'intervient qu'en dernier recours." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Épreuve terminale de spécialité SVT, session 2027 (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622653N" },
+    { "titre": "Évaluation mondiale de la biodiversité (IPBES, 2019)", "url": "https://www.ipbes.net/global-assessment" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "id": "francais/ponge-la-rage-de-l-expression",
+  "titre": "Ponge, La rage de l'expression — parcours « dans l'atelier du poète »",
+  "theme": "La poésie du XIXe au XXIe siècle",
+  "resume": "Francis Ponge et son projet, les sept textes de La rage de l'expression, la méthode de l'atelier (notes, reprises, échecs), le parcours et des pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["Ponge", "La rage de l'expression", "dans l'atelier du poète", "Le Parti pris des choses", "Berges de la Loire", "La Guêpe", "L'Œillet", "Le Mimosa", "poème en prose", "objet"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Francis Ponge** (1899-1988) veut faire parler les **choses** (une guêpe, un œillet, un mimosa, un bois de pins) au lieu de parler de lui : c'est le « **parti pris des choses** ».",
+        "**La rage de l'expression** paraît en **1952** (éditions Mermod, Lausanne). Elle réunit **sept textes** écrits entre **1938 et 1944**.",
+        "Ponge n'y livre pas des poèmes finis mais son **atelier** : notes datées, brouillons, versions successives, hésitations et même **échecs**.",
+        "La « **rage** » est double : un désir violent de trouver les mots justes et une colère contre le langage tout fait, qui trahit les choses.",
+        "Parcours **« dans l'atelier du poète »** : comment s'écrit un poème, quelle est la part du travail, de la recherche et de la réécriture."
+      ] },
+      { "type": "encadre", "label": "Au programme", "text": "Voie générale : **La rage de l'expression**, avec le parcours « dans l'atelier du poète ».\n\nVoie technologique : même parcours, sur une partie du recueil, de « **Berges de la Loire** » à « **Le Mimosa** » inclus (les cinq premiers textes). Vérifie avec ton professeur la partie étudiée en classe." },
+      { "type": "partie", "title": "L'auteur et son projet", "subtitle": "Contexte" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1899", "event": "Naissance de Francis Ponge à **Montpellier**." },
+        { "date": "1938-1944", "event": "Écriture des sept textes de La rage de l'expression, en partie pendant la **Seconde Guerre mondiale**." },
+        { "date": "1942", "event": "**Le Parti pris des choses** (Gallimard) : courts poèmes en prose sur des objets ordinaires (le cageot, l'huître, la bougie, le pain)." },
+        { "date": "1948", "event": "**Proêmes**, textes de réflexion sur sa poétique." },
+        { "date": "1952", "event": "**La rage de l'expression**, éditions Mermod, à Lausanne (Suisse)." },
+        { "date": "1971", "event": "**La Fabrique du pré** : Ponge publie encore les étapes de la fabrication d'un texte." },
+        { "date": "1988", "event": "Mort de Francis Ponge." }
+      ] },
+      { "type": "texte", "title": "Un poète contre le lyrisme", "text": "Ponge se méfie de la poésie qui exprime les sentiments du poète. Il préfère se tourner vers le **monde muet des choses**, que le langage ordinaire décrit mal, avec des images usées. Son but : inventer, pour chaque objet, une forme de texte qui lui ressemble, une sorte de « définition-description » à la fois exacte et poétique.\n\nDans Le Parti pris des choses (1942), il donne des textes courts et achevés. Dans La rage de l'expression, il fait l'inverse : il **ouvre son atelier**. Le lecteur voit le poète chercher, se corriger, consulter le dictionnaire (notamment le **Littré**), jouer sur les sons et l'origine des mots, renoncer parfois. Le livre est un journal de travail autant qu'une œuvre." },
+      { "type": "tableau", "title": "Les sept textes du recueil (dans l'ordre)", "columns": ["Texte", "Ce qu'il montre"], "rows": [
+        ["**Berges de la Loire**", "Texte court, daté de mai 1941, qui sert de **programme** : le poète s'engage à rester fidèle à l'objet plutôt qu'aux belles trouvailles de mots."],
+        ["**La Guêpe**", "Fragments sur l'insecte : son vol, son bourdonnement, son dard ; le texte cherche à imiter son énergie électrique et piquante."],
+        ["**Notes prises pour un oiseau**", "Notes accumulées, ébauches, reprises : l'oiseau échappe sans cesse aux mots."],
+        ["**L'Œillet**", "Le défi de la fleur au langage : définitions, recherches de sons et d'étymologies, variantes successives."],
+        ["**Le Mimosa**", "Le poète avoue un attachement personnel à cette fleur, qui rend la description difficile : la subjectivité gêne l'exactitude."],
+        ["**Le Carnet du bois de pins**", "Carnet daté, écrit en 1940 : longue recherche, plusieurs versions, réflexions sur l'échec et le plaisir du travail."],
+        ["**La Mounine**", "Sous-titre : « Note après coup sur un ciel de Provence » ; tentative de saisir un ciel vu depuis un lieu-dit provençal."]
+      ] },
+      { "type": "partie", "title": "Comprendre la méthode", "subtitle": "L'atelier du poète" },
+      { "type": "definitions", "title": "Notions clés", "items": [
+        { "term": "Parti pris des choses", "definition": "Choisir de se mettre du côté des objets, de les regarder vraiment, au lieu de les utiliser pour parler de soi." },
+        { "term": "Atelier", "definition": "Le lieu du travail de l'artiste. Ici, le texte montre ses propres étapes : notes, essais, ratures, versions." },
+        { "term": "Avant-texte", "definition": "Ensemble des brouillons et des versions qui précèdent le texte final ; Ponge les publie au lieu de les cacher." },
+        { "term": "Poème en prose", "definition": "Forme choisie par Ponge : pas de vers ni de rimes, mais un travail précis du rythme, des sons et des images." },
+        { "term": "Rage de l'expression", "definition": "Le désir acharné, presque furieux, de trouver l'expression juste ; mais aussi la colère contre les mots usés." },
+        { "term": "Matérialité du mot", "definition": "Ponge traite le mot comme une chose : sa forme, ses sons, son étymologie doivent ressembler à l'objet décrit." }
+      ] },
+      { "type": "citation", "text": "Relever le défi des choses au langage.", "author": "Francis Ponge, « L'Œillet », La rage de l'expression", "comment": "Les choses « défient » les mots : le poète doit relever ce défi en inventant une expression qui soit à la hauteur de l'objet." },
+      { "type": "analyse", "title": "Quelques procédés typiques de l'atelier", "items": [
+        { "quote": "ne jamais sacrifier l'objet de mon étude", "device": "Engagement à la première personne (« Berges de la Loire »)", "meaning": "Le poète se fixe une **règle morale** : l'exactitude envers la chose passe avant la beauté des formules." },
+        { "quote": "Relever le défi des choses au langage", "device": "Phrase infinitive, sans sujet, comme une consigne", "meaning": "Le texte s'ouvre comme un programme de travail : l'écriture est une **épreuve**, un combat." },
+        { "quote": "La Mounine ou Note après coup sur un ciel de Provence", "device": "Titre double, mot « Note »", "meaning": "Le titre lui-même affiche le **caractère inachevé**, provisoire, de l'écriture." }
+      ] },
+      { "type": "liste", "title": "Ce que montrent les brouillons publiés", "items": [
+        "La **datation** des notes : on suit le temps du travail, jour après jour.",
+        "Les **reprises** d'une même phrase avec de petites variantes : le style se cherche.",
+        "Le recours au **dictionnaire** et à l'**étymologie** pour fonder la description.",
+        "Les jeux de **sons** (allitérations, rimes intérieures) pour imiter l'objet (le bourdonnement de la guêpe).",
+        "Les **aveux d'échec** : le poète reconnaît que l'objet lui échappe, ce qui fait partie de l'œuvre."
+      ] },
+      { "type": "partie", "title": "Le parcours : dans l'atelier du poète", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "texte", "title": "D'autres ateliers de poètes", "text": "Le parcours invite à découvrir comment d'autres poètes ont montré ou commenté leur travail : les **projets de préface** de Baudelaire pour Les Fleurs du mal, les **variantes** d'un même poème chez Rimbaud ou Apollinaire, les réflexions de **Paul Valéry** sur la naissance d'un poème (« Au sujet du Cimetière marin », 1933), la page travaillée comme un espace chez **Mallarmé**, ou les textes d'**Aragon** sur sa manière d'écrire (Je n'ai jamais appris à écrire ou les incipit, 1969).\n\nOn peut aussi lire d'autres poètes des choses, comme **Guillevic** (Terraqué, 1942), qui partage avec Ponge l'attention aux objets et aux éléments." },
+      { "type": "citation", "text": "Le parti pris des choses égale compte tenu des mots.", "author": "Francis Ponge, « My creative method » (Méthodes)", "comment": "Formule-clé : respecter les choses, c'est aussi tenir compte de la matière des mots, de leurs sons et de leur histoire." },
+      { "type": "plan", "title": "Piste de dissertation : « La rage de l'expression montre-t-elle un échec de l'écriture ? »", "parts": [
+        { "title": "I. Une œuvre qui expose ses difficultés", "points": ["Les choses résistent au langage (« L'Œillet », « Le Mimosa »).", "Les textes restent des notes, des carnets, des versions.", "Le poète avoue ses doutes et ses impasses."] },
+        { "title": "II. Mais l'échec devient la matière même du livre", "points": ["Montrer l'atelier, c'est faire de la recherche une œuvre.", "Le lecteur participe à la fabrication du sens.", "Chaque essai éclaire un aspect nouveau de l'objet."] },
+        { "title": "III. Une réussite poétique nouvelle", "points": ["Une poésie exacte et inventive (jeux de sons, étymologies).", "Une leçon de regard : voir vraiment les choses ordinaires.", "Une conception moderne de la poésie comme travail, non comme inspiration."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne confonds pas **La rage de l'expression** (1952, l'atelier, les brouillons) avec **Le Parti pris des choses** (1942, textes courts et achevés).",
+        "Ponge n'est pas un poète **lyrique** au sens romantique : le « je » est celui du travailleur, pas celui qui confie ses états d'âme.",
+        "L'œuvre est encore **protégée par le droit d'auteur** : en citation, garde des passages très courts et exacts, tirés de ton édition.",
+        "Ne dis pas que les textes sont « ratés » : l'inachèvement est un **choix** de publication."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Que signifie le titre « La rage de l'expression » ?", "answer": "La « rage » désigne d'abord un **désir passionné et obstiné** d'exprimer exactement les choses ; elle suggère aussi une forme de **colère** contre le langage usé, qui ne rend pas justice aux objets. Le titre annonce une écriture de combat et de recherche." },
+        { "question": "En quoi ce recueil est-il un « atelier » ?", "answer": "Ponge publie les **étapes** de son travail : notes datées, essais successifs, variantes, recherches dans le dictionnaire, réflexions sur ses difficultés. Le lecteur voit le texte se fabriquer, comme on visiterait l'atelier d'un peintre." },
+        { "question": "Pourquoi « Berges de la Loire » est-il placé en tête du recueil ?", "answer": "Ce texte court fonctionne comme une **déclaration de principe** : le poète s'y engage à rester fidèle à l'objet observé plutôt que de chercher des effets de style. Il éclaire toute la méthode des textes suivants." },
+        { "question": "Sujet : « Peut-on dire que, dans La rage de l'expression, l'objet compte plus que le poète ? » Donne une problématique et deux grandes idées.", "answer": "Problématique : le parti pris des choses efface-t-il vraiment le poète ? Idée 1 : oui, l'objet est au centre (description, exactitude, refus du lyrisme, la chose impose sa loi). Idée 2 : mais le poète est très présent comme **travailleur** : ses doutes, ses choix, son attachement personnel (dans « Le Mimosa ») et son plaisir d'écrire font partie de l'œuvre. On peut conclure que Ponge invente un nouveau rapport entre le sujet et le monde." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année paraît La rage de l'expression ?", "choix": ["1942", "1952", "1938", "1971"], "reponse": 1, "explication": "1952, chez Mermod à Lausanne ; les textes datent de 1938-1944." },
+    { "question": "Combien de textes composent le recueil ?", "choix": ["Sept", "Cinq", "Douze", "Vingt-deux"], "reponse": 0, "explication": "Sept : de « Berges de la Loire » à « La Mounine »." },
+    { "question": "Quel texte ouvre le recueil et sert de programme ?", "choix": ["La Guêpe", "Le Mimosa", "Berges de la Loire", "La Mounine"], "reponse": 2, "explication": "« Berges de la Loire », texte court de 1941." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Émancipations créatrices", "Alchimie poétique", "La poésie, la nature, l'intime", "Dans l'atelier du poète"], "reponse": 3, "explication": "« Dans l'atelier du poète » : la poésie comme travail visible." },
+    { "question": "Que publie Ponge dans ce recueil, contrairement à l'usage ?", "choix": ["Ses brouillons et ses versions successives", "Des poèmes en alexandrins", "Des chansons", "Des lettres d'amour"], "reponse": 0, "explication": "Il montre les étapes de son travail, avec ses hésitations et ses échecs." },
+    { "question": "Quel recueil de 1942 réunit des textes courts sur des objets ordinaires ?", "choix": ["Proêmes", "Alcools", "Le Parti pris des choses", "Paroles"], "reponse": 2, "explication": "Le Parti pris des choses (le cageot, l'huître, la bougie…)." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "La rage de l'expression, fiche de lecture (Encyclopædia Universalis)", "url": "https://www.universalis.fr/encyclopedie/la-rage-de-l-expression/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

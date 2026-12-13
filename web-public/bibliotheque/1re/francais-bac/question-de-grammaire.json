@@ -1,0 +1,185 @@
+{
+  "format": 1,
+  "id": "francais-bac/question-de-grammaire",
+  "titre": "La question de grammaire à l'oral : méthode et exemples",
+  "theme": "L'oral",
+  "resume": "Ce que l'on attend à la question de grammaire de l'oral : notions au programme, forme des questions, méthode pour répondre en deux minutes et exemples corrigés sur des textes de Hugo et Baudelaire.",
+  "dureeMin": 30,
+  "motsCles": ["question de grammaire", "oral du bac de français", "analyse syntaxique", "proposition", "subordonnée", "interrogation", "négation", "transformation", "nature et fonction"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La question t'est donnée **par écrit au début de la préparation** et porte **uniquement sur le passage** que tu expliques.",
+          "Elle vise **l'analyse syntaxique d'une courte phrase ou d'une partie de phrase** et vaut **2 points**.",
+          "La réponse est **brève et précise** (environ 2 minutes) : on n'attend ni développement sur le style ni lien avec l'interprétation.",
+          "Elle peut porter sur les notions de grammaire étudiées **dès la seconde** comme sur celles de **première**."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les notions au programme",
+        "columns": ["Notion", "Étudiée", "Ce qu'on peut te demander"],
+        "rows": [
+          ["Les accords dans le groupe nominal et entre le sujet et le verbe", "Dès la 2de", "Identifier le sujet d'un verbe, justifier un accord."],
+          ["Le verbe : valeurs des temps et des modes, concordance des temps", "Dès la 2de", "Seulement en lien avec la subordination : justifier le mode ou le temps d'une subordonnée."],
+          ["Les relations au sein de la phrase complexe", "Dès la 2de", "Délimiter les propositions et dire comment elles sont reliées : juxtaposition, coordination, subordination."],
+          ["Les subordonnées relatives", "Dès la 2de", "Identifier la relative, son antécédent, la fonction du pronom relatif."],
+          ["Les subordonnées conjonctives circonstancielles", "1re", "Identifier la subordonnée et sa valeur (cause, conséquence, but, condition, concession), la transformer."],
+          ["L'interrogation", "1re", "Directe ou indirecte, totale ou partielle, nature et fonction du mot interrogatif ; transformation."],
+          ["L'expression de la négation", "1re", "Identifier les éléments de la négation, dire ce qu'elle nie, repérer la restriction « ne… que »."],
+          ["Le lexique", "2de et 1re", "Il se prête difficilement à une question d'analyse syntaxique."]
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "À savoir",
+        "text": "D'après Eduscol, la question nomme explicitement la notion et utilise des verbes précis : identifiez, analysez, transformez, justifiez, expliquez. Elle ne peut pas être du type « faites toutes les remarques sur cette phrase ». Les effets de l'interrogation ou de la négation dans la situation de parole (leur « pragmatique ») ne sont pas l'objet de cette question. La référence pour le vocabulaire est la terminologie grammaticale officielle publiée sur Eduscol."
+      },
+      {
+        "type": "methode",
+        "title": "Répondre en cinq temps",
+        "steps": [
+          "Lis la question ; souligne le verbe de consigne et la notion visée.",
+          "Recopie au brouillon la phrase ou la partie de phrase concernée.",
+          "Repère les **verbes conjugués** : un verbe conjugué = une proposition. Délimite les propositions avec des crochets.",
+          "Identifie ce qui est demandé avec le vocabulaire exact : **nature** (classe du mot, type de proposition) et **fonction** (rôle dans la phrase).",
+          "Si une transformation est demandée, écris la phrase transformée en entier et dis en une phrase ce qui a changé."
+        ],
+        "example": ""
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple corrigé : la phrase complexe",
+        "statement": "« Et quand j'arriverai, je mettrai sur ta tombe / Un bouquet de houx vert et de bruyère en fleur. » (Hugo, « Demain, dès l'aube… », v. 11-12). Question : délimitez les propositions et précisez le rôle de la subordonnée.",
+        "solution": "Il y a deux verbes conjugués (« arriverai », « mettrai ») donc deux propositions. [je mettrai sur ta tombe un bouquet de houx vert et de bruyère en fleur] est la proposition principale. [quand j'arriverai] est une proposition subordonnée conjonctive circonstancielle de temps, introduite par la conjonction de subordination « quand » ; elle est complément circonstanciel de temps du verbe « mettrai ». La conjonction de coordination « Et » relie cette principale à la proposition précédente du poème (« Je ne regarderai ni… »)."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple corrigé : la subordonnée complétive",
+        "statement": "« je sais que tu m'attends » (Hugo, v. 2). Question : analysez la proposition subordonnée et expliquez pourquoi « que » n'est pas ici un pronom relatif.",
+        "solution": "« que tu m'attends » est une proposition subordonnée conjonctive complétive, introduite par la conjonction de subordination « que » ; elle est complément d'objet direct du verbe « sais » (on peut la remplacer par « cela » : je sais cela). « Que » n'est pas un pronom relatif : il n'a pas d'antécédent et n'a aucune fonction dans la subordonnée, il sert seulement à l'introduire."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple corrigé : la négation",
+        "statement": "« Je ne regarderai ni l'or du soir qui tombe, / Ni les voiles au loin descendant vers Harfleur » (Hugo, v. 9-10). Question : analysez la négation dans cette proposition.",
+        "solution": "La négation est formée de l'adverbe « ne », placé devant le verbe « regarderai », et de la conjonction « ni », répétée devant chacun des deux compléments d'objet directs coordonnés (« l'or du soir qui tombe » et « les voiles… »). Elle porte sur ces deux compléments de même fonction : le poète refuse de regarder l'un comme l'autre."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple corrigé : l'interrogation et sa transformation",
+        "statement": "Phrase : « Que cherches-tu dans ces livres ? » Question : analysez l'interrogation, puis transformez-la en interrogation indirecte introduite par « Je te demande ».",
+        "solution": "C'est une interrogation directe partielle : elle porte sur le complément d'objet direct du verbe, représenté par le pronom interrogatif « que » ; le sujet « tu » est inversé et la phrase se termine par un point d'interrogation. Transformation : « Je te demande ce que tu cherches dans ces livres. » La subordonnée interrogative indirecte est introduite par « ce que » ; le sujet reprend sa place devant le verbe et le point d'interrogation disparaît."
+      },
+      {
+        "type": "tableau",
+        "title": "Le vocabulaire à employer",
+        "columns": ["Pour dire…", "Termes exacts"],
+        "rows": [
+          ["la nature d'un mot", "nom, déterminant, adjectif, pronom, verbe, adverbe, préposition, conjonction de coordination, conjonction de subordination, interjection"],
+          ["la fonction d'un mot ou d'un groupe", "sujet, complément d'objet direct ou indirect, attribut du sujet, complément circonstanciel, complément du nom, épithète, apposition"],
+          ["le type de proposition", "indépendante, principale, subordonnée relative, subordonnée conjonctive complétive, subordonnée conjonctive circonstancielle, subordonnée interrogative indirecte"],
+          ["le lien entre les propositions", "juxtaposition, coordination, subordination"]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Répondre par une analyse de style ou une interprétation : ce n'est pas demandé.",
+          "Confondre « que » conjonction (sans fonction), « que » pronom relatif (avec antécédent) et « que » pronom interrogatif.",
+          "Oublier de délimiter les propositions avant d'analyser.",
+          "Rester muet : si tu bloques, dis ce que tu sais (nombre de verbes conjugués, mot subordonnant) ; l'examinateur peut t'aider, et une partie des points peut être accordée.",
+          "Ne pas préparer la question pendant les 30 minutes : réserve-lui environ 5 minutes."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Un verbe conjugué = une proposition : compte-les d'abord.",
+          "Pour trouver la fonction d'une subordonnée, remplace-la : par « cela » (complétive COD), par un adjectif (relative), par « alors » ou « pour cette raison » (circonstancielle).",
+          "Révise une notion par semaine sur des phrases des textes de ton récapitulatif."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Combien de propositions y a-t-il dans « Le Poëte est semblable au prince des nuées / Qui hante la tempête et se rit de l'archer » (Baudelaire) ? Analysez-les.",
+            "answer": "Trois verbes conjugués (« est », « hante », « rit ») donc trois propositions : la principale « Le Poëte est semblable au prince des nuées », puis deux subordonnées relatives coordonnées par « et » : « Qui hante la tempête » et « (qui) se rit de l'archer », le pronom relatif n'étant pas répété. « Qui » est sujet ; son antécédent est le nom « prince » (« le prince des nuées »)."
+          },
+          {
+            "question": "« J'irai par la forêt, j'irai par la montagne. » Comment les propositions sont-elles reliées ?",
+            "answer": "Ce sont deux propositions indépendantes juxtaposées : elles sont séparées par une virgule, sans mot de liaison."
+          },
+          {
+            "question": "Transformez en interrogation indirecte introduite par « Je me demande » : « Viendras-tu demain ? »",
+            "answer": "« Je me demande si tu viendras demain. » L'interrogation est totale : la subordonnée interrogative indirecte est introduite par la conjonction « si » ; l'inversion du sujet et le point d'interrogation disparaissent."
+          },
+          {
+            "question": "Analysez « ne… que » dans : « Il n'aime que la mer. »",
+            "answer": "« Ne… que » n'est pas une vraie négation mais une tournure restrictive : elle ne nie pas l'action, elle la limite. La phrase signifie « il aime seulement la mer »."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien de points vaut la question de grammaire ?",
+      "choix": ["1", "2", "4", "8"],
+      "reponse": 1,
+      "explication": "La question de grammaire est notée sur 2 points."
+    },
+    {
+      "question": "Sur quoi porte la question de grammaire ?",
+      "choix": ["Sur n'importe quel texte du récapitulatif", "Sur un passage du texte expliqué", "Sur l'œuvre choisie", "Sur une phrase inventée par l'examinateur"],
+      "reponse": 1,
+      "explication": "Elle ne peut concerner qu'un passage de l'extrait qui fait l'objet de l'explication."
+    },
+    {
+      "question": "Quelle question ne peut pas être posée ?",
+      "choix": ["Analysez la négation dans cette phrase.", "Identifiez la subordonnée et sa fonction.", "Transformez en interrogation indirecte.", "Faites toutes les remarques sur cette phrase."],
+      "reponse": 3,
+      "explication": "Les formulations trop larges sont exclues : la question est brève, précise et nomme la notion."
+    },
+    {
+      "question": "Dans « je sais que tu m'attends », quelle est la fonction de « que tu m'attends » ?",
+      "choix": ["Sujet", "Complément circonstanciel", "Complément d'objet direct", "Complément du nom"],
+      "reponse": 2,
+      "explication": "C'est une subordonnée complétive COD du verbe « sais » : je sais cela."
+    },
+    {
+      "question": "Quel est le premier réflexe pour analyser une phrase complexe ?",
+      "choix": ["Compter les verbes conjugués", "Chercher les figures de style", "Compter les syllabes", "Relever les adjectifs"],
+      "reponse": 0,
+      "explication": "Un verbe conjugué correspond à une proposition : on les compte pour délimiter les propositions."
+    },
+    {
+      "question": "Quelle notion est au programme de première (et non de seconde) ?",
+      "choix": ["Les accords sujet-verbe", "Les subordonnées relatives", "L'interrogation", "Les relations dans la phrase complexe"],
+      "reponse": 2,
+      "explication": "En 1re s'ajoutent l'interrogation, la négation et les subordonnées circonstancielles ; les autres notions sont étudiées dès la seconde."
+    },
+    {
+      "question": "Combien de temps environ consacrer à la réponse pendant l'épreuve ?",
+      "choix": ["30 secondes", "2 minutes", "6 minutes", "10 minutes"],
+      "reponse": 1,
+      "explication": "Eduscol indique que le temps consacré à la question de grammaire ne dépasse pas 2 minutes environ."
+    }
+  ],
+  "sources": [
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" },
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

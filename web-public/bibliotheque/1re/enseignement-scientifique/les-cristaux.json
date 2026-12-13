@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/les-cristaux",
+  "titre": "Les cristaux : des édifices ordonnés",
+  "theme": "Thème 1 : Une longue histoire de la matière",
+  "resume": "L'état cristallin avec l'exemple du chlorure de sodium, la maille et la masse volumique, les échelles de l'atome à la roche, les cristaux du vivant, les solides amorphes et le refroidissement des roches.",
+  "dureeMin": 40,
+  "motsCles": ["cristal", "état cristallin", "maille", "chlorure de sodium", "masse volumique", "minéral", "roche", "solide amorphe", "verre", "cristallographie"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Dans un **cristal**, les entités (atomes, ions ou molécules) sont empilées de façon **régulière et périodique** : c'est l'**état cristallin**. Exemple : le **chlorure de sodium** NaCl, empilement régulier d'ions Na⁺ et Cl⁻.",
+          "Le motif qui, répété dans les trois directions de l'espace, reconstitue tout le cristal s'appelle la **maille**.",
+          "La structure microscopique d'un cristal conditionne certaines propriétés macroscopiques, notamment sa **masse volumique** et sa forme.",
+          "Un même composé peut cristalliser selon **plusieurs structures** : le carbone donne le diamant ou le graphite.",
+          "Un **minéral** se caractérise par sa composition chimique et son organisation cristalline ; une **roche** est un assemblage de cristaux d'un ou de plusieurs minéraux.",
+          "Dans un solide **amorphe** comme le **verre**, les entités sont empilées **sans ordre**. Une lave refroidie très vite donne du verre ; un magma refroidi lentement donne de grands cristaux."
+        ]
+      },
+      { "type": "partie", "title": "L'état cristallin", "subtitle": "L'exemple du sel" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Cristal", "definition": "Solide dont les entités (atomes, ions, molécules) sont empilées de façon ordonnée et périodique dans les trois directions de l'espace." },
+          { "term": "Maille", "definition": "Petit volume (souvent un cube) qui, répété par translation, reconstitue tout le cristal. Pour NaCl, c'est un cube d'arête a ≈ 0,564 nm." },
+          { "term": "Solide amorphe", "definition": "Solide dont les entités sont empilées sans ordre géométrique : verre, obsidienne (verre volcanique)." },
+          { "term": "Minéral", "definition": "Solide naturel défini par sa composition chimique et sa structure cristalline : halite (NaCl), quartz (SiO₂), calcite (CaCO₃)." },
+          { "term": "Roche", "definition": "Assemblage de cristaux d'un même minéral (un calcaire pur est fait de calcite) ou de plusieurs minéraux (le granite contient du quartz, des feldspaths et des micas)." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "La maille du chlorure de sodium",
+        "text": "La maille du chlorure de sodium est un **cube**. Les ions chlorure Cl⁻ occupent les **8 sommets** et les **centres des 6 faces** du cube. Les ions sodium Na⁺ occupent les **milieux des 12 arêtes** et le **centre** du cube. Chaque ion Na⁺ est entouré de 6 ions Cl⁻, et chaque ion Cl⁻ de 6 ions Na⁺.\n\nUn ion placé sur un sommet est partagé entre 8 mailles voisines : il ne compte que pour 1/8 dans la maille. Sur une face, il est partagé entre 2 mailles (1/2) ; sur une arête, entre 4 mailles (1/4) ; au centre, il appartient à la maille seule (1).\n\nCette organisation cubique à l'échelle microscopique se retrouve à notre échelle : à la loupe, les grains de sel sont de petits cubes."
+      },
+      {
+        "type": "formules",
+        "title": "Compter et calculer",
+        "items": [
+          { "formula": "Contribution d'une entité : sommet 1/8 ; arête 1/4 ; face 1/2 ; centre 1", "legend": "Pour NaCl : Cl⁻ : 8 × 1/8 + 6 × 1/2 = 4 ; Na⁺ : 12 × 1/4 + 1 = 4. La maille contient donc 4 ions Na⁺ et 4 ions Cl⁻ (elle est électriquement neutre)." },
+          { "formula": "ρ = m(maille) / V(maille), avec V(maille) = a³", "legend": "ρ : masse volumique en kg/m³ ; m : masse de toutes les entités de la maille en kg ; a : arête du cube en m (1 nm = 10⁻⁹ m)." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Calculer la masse volumique du sel à partir de sa maille",
+        "statement": "La maille de NaCl est un cube d'arête a = 0,564 nm. Masses : m(Na⁺) = 3,82 × 10⁻²⁶ kg et m(Cl⁻) = 5,89 × 10⁻²⁶ kg. Calculer la masse volumique du chlorure de sodium.",
+        "solution": "La maille contient 4 Na⁺ et 4 Cl⁻. Sa masse : m = 4 × (3,82 × 10⁻²⁶ + 5,89 × 10⁻²⁶) = 4 × 9,71 × 10⁻²⁶ ≈ 3,88 × 10⁻²⁵ kg.\nSon volume : a = 0,564 nm = 5,64 × 10⁻¹⁰ m, donc V = a³ = (5,64 × 10⁻¹⁰)³ ≈ 1,79 × 10⁻²⁸ m³.\nMasse volumique : ρ = m / V ≈ 3,88 × 10⁻²⁵ / 1,79 × 10⁻²⁸ ≈ 2,17 × 10³ kg/m³.\nOn retrouve la valeur mesurée pour le sel (environ 2 160 kg/m³, soit 2,16 g/cm³) : la structure microscopique explique bien une propriété macroscopique."
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter une représentation 3D du cristal de NaCl",
+        "steps": [
+          "Je repère les deux sortes d'ions grâce à la légende (couleur, taille : Cl⁻ est plus gros que Na⁺).",
+          "Je repère la maille : le plus petit cube qui, répété, redonne tout le cristal.",
+          "Je compte les ions de la maille avec les contributions (sommet 1/8, arête 1/4, face 1/2, centre 1).",
+          "Je compte les voisins les plus proches d'un ion (6 pour NaCl).",
+          "Je relie la forme de la maille (cube) à la forme des cristaux visibles (petits cubes)."
+        ],
+        "example": "Sur le logiciel, les grosses sphères vertes (Cl⁻) sont aux sommets et aux centres des faces : 8 × 1/8 + 6 × 1/2 = 4. Les petites sphères violettes (Na⁺) sont aux milieux des arêtes et au centre : 12 × 1/4 + 1 = 4. Il y a autant d'ions Na⁺ que d'ions Cl⁻, ce qui correspond à la formule NaCl."
+      },
+      { "type": "partie", "title": "De l'atome à la roche", "subtitle": "Des échelles emboîtées" },
+      {
+        "type": "tableau",
+        "title": "Distinguer les niveaux d'organisation",
+        "columns": ["Niveau", "Taille ou définition", "Exemple"],
+        "rows": [
+          ["Atome, ion ou molécule", "Environ 0,1 nm (10⁻¹⁰ m)", "Ion Cl⁻ : rayon d'environ 0,18 nm"],
+          ["Maille", "De 0,1 nm à quelques nanomètres", "Cube de NaCl : arête de 0,564 nm"],
+          ["Cristal", "Du micromètre à plusieurs centimètres, parfois bien plus", "Grain de sel, cristal de quartz"],
+          ["Minéral", "Une espèce : composition chimique + structure cristalline", "Halite (NaCl), quartz (SiO₂), calcite (CaCO₃)"],
+          ["Roche", "Assemblage de cristaux, du centimètre à l'échelle du paysage", "Granite (quartz + feldspaths + micas), calcaire"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "Un composé, plusieurs structures",
+        "text": "Un composé de formule chimique donnée peut cristalliser selon **différents types de structures**. Ces cristaux ont alors des propriétés différentes.",
+        "example": "Le carbone pur donne le **diamant** (très dur, transparent, isolant électrique) et le **graphite** (tendre, noir, conducteur, utilisé dans les mines de crayon). Le carbonate de calcium CaCO₃ cristallise en **calcite** ou en **aragonite**."
+      },
+      {
+        "type": "liste",
+        "title": "Des cristaux chez les êtres vivants",
+        "items": [
+          "**Coquilles** des mollusques : cristaux de carbonate de calcium (calcite, aragonite).",
+          "**Os** et **émail des dents** : cristaux de phosphate de calcium (hydroxyapatite).",
+          "**Calculs** (rénaux, biliaires) : cristaux qui se forment anormalement dans l'organisme, par exemple d'oxalate de calcium dans les reins.",
+          "**Otolithes** de l'oreille interne : petits cristaux de carbonate de calcium qui participent au sens de l'équilibre."
+        ]
+      },
+      { "type": "partie", "title": "Cristallin ou amorphe ?", "subtitle": "Le rôle du refroidissement" },
+      {
+        "type": "texte",
+        "title": "Vitesse de refroidissement et structure des roches",
+        "text": "Quand un liquide refroidit **lentement**, les entités ont le temps de s'organiser : de **grands cristaux** se forment. Quand il refroidit **très vite**, elles se figent dans le désordre : on obtient un **verre** (solide amorphe). On le vérifie en classe avec du salol ou de la vanilline fondus, refroidis lentement ou brusquement.\n\nLe **granite** provient d'un magma refroidi lentement en profondeur : il est entièrement formé de cristaux visibles à l'œil nu (structure grenue). Le **basalte** provient d'une lave refroidie vite en surface : quelques cristaux, beaucoup de très petits cristaux (microlites) et du **verre** (structure microlitique). L'**obsidienne**, refroidie très brutalement, est presque entièrement vitreuse."
+      },
+      {
+        "type": "methode",
+        "title": "Relier la structure d'une roche à ses conditions de refroidissement",
+        "steps": [
+          "J'observe la roche (à l'œil nu, à la loupe ou au microscope) : tous les cristaux sont-ils visibles ? Y a-t-il une partie sans cristaux (verre) ?",
+          "Que des cristaux bien visibles : refroidissement **lent**, en profondeur (roche plutonique).",
+          "Peu de cristaux visibles, des microlites et du verre : refroidissement **rapide**, en surface (roche volcanique).",
+          "Je conclus en reliant la structure, la vitesse de refroidissement et le lieu de formation."
+        ],
+        "example": "Une lame mince montre quelques grands cristaux dans une pâte faite de minuscules cristaux en baguettes et de verre. Le verre indique que la lave s'est solidifiée très vite : c'est une roche volcanique refroidie en surface, par exemple un basalte."
+      },
+      { "type": "partie", "title": "Histoire des sciences", "subtitle": "Le développement de la cristallographie" },
+      {
+        "type": "chronologie",
+        "title": "",
+        "items": [
+          { "date": "1669", "event": "Nicolas **Sténon** remarque que les angles entre les faces des cristaux de quartz sont toujours les mêmes, quelle que soit leur taille." },
+          { "date": "Années 1780", "event": "René Just **Haüy**, en observant des fragments de calcite brisée, propose qu'un cristal est un empilement régulier de petites « briques » identiques : début de la cristallographie." },
+          { "date": "1912", "event": "Max **von Laue** montre que les cristaux diffractent les rayons X : c'est la preuve de leur organisation périodique (prix Nobel de physique 1914)." },
+          { "date": "1913", "event": "William Henry et William Lawrence **Bragg** déterminent par les rayons X la structure du chlorure de sodium (prix Nobel de physique 1915)." },
+          { "date": "1952-1953", "event": "Rosalind **Franklin** obtient par diffraction des rayons X des clichés de l'ADN qui aident James Watson et Francis Crick à proposer la double hélice (1953)." },
+          { "date": "1964", "event": "Dorothy **Hodgkin** reçoit le prix Nobel de chimie pour avoir déterminé par les rayons X la structure de molécules biologiques (pénicilline, vitamine B12)." }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Sciences et société",
+        "text": "L'**amiante** désigne des minéraux en fibres très fines. Inhalées, ces fibres se logent dans les poumons et peuvent provoquer des cancers des années plus tard : son usage est interdit en France depuis 1997. À l'inverse, les prétendus pouvoirs de guérison des cristaux (lithothérapie) n'ont jamais été démontrés : c'est une croyance, pas un savoir scientifique."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un ion placé sur un sommet du cube ne compte que pour **1/8** dans la maille : ne compte pas 1 ion par sommet.",
+          "Le « cristal » des verres et des lustres est en réalité un **verre** (au plomb) : c'est un solide **amorphe**, pas un cristal au sens scientifique.",
+          "Ne confonds pas **minéral** (une espèce chimique cristallisée) et **roche** (un assemblage de minéraux).",
+          "Pour obtenir ρ en kg/m³, mets l'arête a en mètres : 1 nm = 10⁻⁹ m. Et 1 g/cm³ = 1 000 kg/m³."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Dans une maille cubique, des ions Cl⁻ occupent les 8 sommets et les centres des 6 faces. Combien d'ions Cl⁻ appartiennent en propre à la maille ?", "answer": "Sommets : 8 × 1/8 = 1. Faces : 6 × 1/2 = 3. Total : 1 + 3 = 4 ions Cl⁻ par maille." },
+          { "question": "Classer du plus petit au plus grand : un cristal de quartz, un ion, un bloc de granite, une maille.", "answer": "Ion (environ 0,1 nm) < maille (environ 0,5 nm) < cristal de quartz (millimètres à centimètres) < bloc de granite (roche formée de nombreux cristaux)." },
+          { "question": "Le diamant et le graphite sont tous deux du carbone pur. Comment expliquer qu'ils aient des propriétés si différentes ?", "answer": "Ils ont la même composition chimique mais une organisation cristalline différente : les atomes de carbone ne sont pas disposés de la même façon. Or la structure microscopique conditionne les propriétés macroscopiques (dureté, couleur, conduction électrique)." },
+          { "question": "Le granite ne contient que des cristaux visibles à l'œil nu, alors que le basalte contient du verre. Expliquer cette différence.", "answer": "Le granite vient d'un magma refroidi lentement en profondeur : les cristaux ont eu le temps de grandir. Le basalte vient d'une lave refroidie rapidement en surface : une partie s'est figée sans s'organiser, d'où la présence de verre (solide amorphe)." },
+          { "question": "Un cristal de sel a la forme d'un cube de 1 mm de côté. Combien de mailles (a = 0,564 nm) sont alignées le long d'une arête ?", "answer": "1 mm = 10⁻³ m et a = 5,64 × 10⁻¹⁰ m. Nombre de mailles : 10⁻³ / 5,64 × 10⁻¹⁰ ≈ 1,8 × 10⁶, soit environ 1,8 million de mailles sur une seule arête de 1 mm." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qu'est-ce qui caractérise l'état cristallin ?", "choix": ["Un empilement désordonné d'entités", "Un empilement régulier et périodique d'entités", "La présence obligatoire de molécules d'eau", "Une forme toujours sphérique"], "reponse": 1, "explication": "Dans un cristal, les entités sont empilées de façon ordonnée et périodique ; dans un solide amorphe, sans ordre." },
+    { "question": "Combien d'ions Na⁺ et Cl⁻ contient une maille de chlorure de sodium ?", "choix": ["1 Na⁺ et 1 Cl⁻", "8 Na⁺ et 6 Cl⁻", "4 Na⁺ et 4 Cl⁻", "14 Na⁺ et 13 Cl⁻"], "reponse": 2, "explication": "Avec les contributions (sommet 1/8, face 1/2, arête 1/4, centre 1), on trouve 4 ions de chaque sorte." },
+    { "question": "Le verre est :", "choix": ["un solide amorphe", "un cristal cubique", "un minéral", "une roche plutonique"], "reponse": 0, "explication": "Dans le verre, les entités sont empilées sans ordre géométrique : c'est un solide amorphe." },
+    { "question": "Une roche volcanique qui contient du verre s'est formée par :", "choix": ["un refroidissement très lent en profondeur", "une évaporation de l'eau de mer", "une accumulation de coquilles", "un refroidissement rapide en surface"], "reponse": 3, "explication": "Le verre se forme quand la lave se solidifie trop vite pour que les entités s'organisent en cristaux." },
+    { "question": "Le diamant et le graphite :", "choix": ["ont des compositions chimiques différentes", "sont deux structures cristallines différentes du carbone", "sont deux roches", "sont des solides amorphes"], "reponse": 1, "explication": "Un même composé peut cristalliser selon différents types de structures : c'est le cas du carbone." },
+    { "question": "Qui a déterminé en 1913, grâce aux rayons X, la structure du chlorure de sodium ?", "choix": ["Marie Curie", "René Just Haüy", "Rosalind Franklin", "William Henry et William Lawrence Bragg"], "reponse": 3, "explication": "Les Bragg, père et fils, ont utilisé la diffraction des rayons X découverte par von Laue en 1912." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Chlorure de sodium (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Chlorure_de_sodium" },
+    { "titre": "Cristallographie (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Cristallographie" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

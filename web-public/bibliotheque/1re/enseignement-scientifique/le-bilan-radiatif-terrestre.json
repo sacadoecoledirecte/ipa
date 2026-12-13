@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/le-bilan-radiatif-terrestre",
+  "titre": "Le bilan radiatif terrestre",
+  "theme": "Thème 2 : Le Soleil, notre source d'énergie",
+  "resume": "Part de la puissance solaire qui atteint la Terre, albédo, rayonnement infrarouge de la surface, absorption par l'atmosphère et effet de serre, équilibre dynamique et température moyenne de la Terre.",
+  "dureeMin": 45,
+  "motsCles": ["bilan radiatif", "albédo", "effet de serre", "constante solaire", "rayonnement infrarouge", "gaz à effet de serre", "équilibre dynamique", "température moyenne", "absorption atmosphérique", "GIEC"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La proportion de la puissance émise par le Soleil qui atteint la Terre dépend du **rayon** de la Terre et de sa **distance** au Soleil : c'est une infime fraction, environ 4,5 × 10⁻¹⁰.",
+          "Une fraction de la puissance reçue, quantifiée par l'**albédo** terrestre moyen (environ 0,30), est renvoyée vers l'espace ; le reste est **absorbé** par l'atmosphère, les continents et les océans.",
+          "La surface terrestre émet un rayonnement **infrarouge** dont la puissance par m² augmente avec sa température.",
+          "L'atmosphère absorbe une grande partie de cet infrarouge et réémet de l'infrarouge vers l'espace et **vers le sol** : c'est l'**effet de serre**. Le sol reçoit de l'atmosphère une puissance du même ordre de grandeur que celle qu'il reçoit du Soleil.",
+          "À l'**équilibre dynamique**, la surface reçoit en moyenne autant de puissance qu'elle en perd : sa température moyenne reste constante (environ 15 °C, contre environ −18 °C sans effet de serre)."
+        ]
+      },
+      { "type": "partie", "title": "Ce que la Terre reçoit du Soleil", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Une infime fraction de la puissance solaire",
+        "text": "Le Soleil rayonne dans toutes les directions. À la distance D de la Terre, sa puissance P(Soleil) ≈ 3,8 × 10²⁶ W est répartie sur une sphère d'aire 4πD². La Terre intercepte cette lumière comme un disque de rayon R, d'aire πR².\n\nLa fraction reçue par la Terre est donc le rapport des deux aires : πR² / (4πD²) = R² / (4D²). Comme D est très grand devant R, cette fraction est minuscule.\n\nAu sommet de l'atmosphère, une surface perpendiculaire aux rayons reçoit environ 1 360 W/m² : c'est la **constante solaire**. Mais la Terre est une sphère : en moyenne sur toute sa surface (jour et nuit, rayons inclinés), chaque m² reçoit 4 fois moins, environ **340 W/m²**, car l'aire de la sphère (4πR²) vaut 4 fois celle du disque (πR²)."
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "fraction reçue = πR² / (4πD²) = R² / (4D²)", "legend": "R : rayon de la Terre (6,37 × 10⁶ m) ; D : distance Terre-Soleil (1,50 × 10¹¹ m). R et D dans la même unité ; la fraction n'a pas d'unité." },
+          { "formula": "P(Terre) = P(Soleil) × R² / (4D²)", "legend": "Puissance solaire reçue par la Terre, en watts (W), avec P(Soleil) ≈ 3,8 × 10²⁶ W." },
+          { "formula": "Moyenne par m² : 1 360 / 4 ≈ 340 W/m²", "legend": "La constante solaire (≈ 1 360 W/m²) divisée par 4 donne la puissance moyenne reçue par m² de la surface de la Terre, au sommet de l'atmosphère." },
+          { "formula": "P(absorbée) = (1 − A) × P(reçue)", "legend": "A : albédo, nombre sans unité entre 0 (tout est absorbé) et 1 (tout est renvoyé)." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Calculer la proportion de la puissance solaire qui atteint la Terre",
+        "statement": "Données : P(Soleil) = 3,8 × 10²⁶ W ; R = 6,37 × 10⁶ m ; D = 1,50 × 10¹¹ m. Calculer la fraction de la puissance solaire reçue par la Terre, puis cette puissance.",
+        "solution": "Fraction = R² / (4D²) = (6,37 × 10⁶)² / (4 × (1,50 × 10¹¹)²) = 4,06 × 10¹³ / 9,00 × 10²² ≈ 4,5 × 10⁻¹⁰.\nPuissance reçue : P(Terre) = 3,8 × 10²⁶ × 4,5 × 10⁻¹⁰ ≈ 1,7 × 10¹⁷ W.\nLa Terre ne reçoit donc qu'environ un demi-milliardième de la puissance du Soleil, mais cela représente des milliers de fois la consommation d'énergie de l'humanité."
+      },
+      {
+        "type": "definitions",
+        "title": "",
+        "items": [
+          { "term": "Albédo", "definition": "Fraction de la puissance solaire reçue qui est renvoyée (réfléchie ou diffusée) vers l'espace. C'est un nombre sans unité entre 0 et 1. L'albédo moyen de la Terre vaut environ 0,30 : 30 % de la puissance reçue repart directement vers l'espace." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Albédo de quelques surfaces (ordres de grandeur)",
+        "columns": ["Surface", "Albédo"],
+        "rows": [
+          ["Neige fraîche", "0,8 à 0,9"],
+          ["Nuages", "0,4 à 0,9 selon leur épaisseur"],
+          ["Glace de mer", "0,5 à 0,7"],
+          ["Sable, désert", "0,3 à 0,4"],
+          ["Forêt", "0,1 à 0,2"],
+          ["Océan", "0,05 à 0,1"],
+          ["Terre entière (moyenne)", "environ 0,30"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer la puissance absorbée connaissant l'albédo",
+        "steps": [
+          "Je repère la puissance reçue (totale en W, ou par m² en W/m²).",
+          "Je calcule la part absorbée : 1 − A.",
+          "Je multiplie : P(absorbée) = (1 − A) × P(reçue).",
+          "Je vérifie que le résultat est plus petit que la puissance reçue."
+        ],
+        "example": "La Terre reçoit 1,7 × 10¹⁷ W et son albédo vaut 0,30. P(absorbée) = (1 − 0,30) × 1,7 × 10¹⁷ = 0,70 × 1,7 × 10¹⁷ ≈ 1,2 × 10¹⁷ W. Par m² en moyenne : 0,70 × 340 ≈ 240 W/m²."
+      },
+      { "type": "partie", "title": "Ce que la Terre émet", "subtitle": "L'effet de serre" },
+      {
+        "type": "texte",
+        "title": "Rayonnement de la surface et rôle de l'atmosphère",
+        "text": "La surface terrestre, à environ 288 K (15 °C), se comporte comme un corps noir : elle émet dans l'**infrarouge** (λmax ≈ 10 µm d'après la loi de Wien), avec une puissance d'environ 390 W/m² d'après la loi de Stefan.\n\nLe diazote et le dioxygène, principaux gaz de l'air, absorbent très peu ce rayonnement. Mais certains gaz présents en faible quantité l'absorbent fortement : ce sont les **gaz à effet de serre** (vapeur d'eau, dioxyde de carbone CO₂, méthane CH₄, protoxyde d'azote N₂O, ozone O₃). En absorbant cet infrarouge, l'atmosphère s'échauffe et émet à son tour de l'infrarouge dans toutes les directions : vers l'espace, mais aussi **vers le sol**, qui est ainsi réchauffé. C'est l'**effet de serre**."
+      },
+      {
+        "type": "methode",
+        "title": "Commenter la courbe d'absorption de l'atmosphère",
+        "steps": [
+          "Je repère sur l'axe des longueurs d'onde les domaines ultraviolet, visible et infrarouge.",
+          "Je repère où l'absorption est forte (proche de 100 %) et quels gaz en sont responsables.",
+          "Je repère où l'atmosphère est transparente (absorption proche de 0).",
+          "Je relie au spectre du Soleil (maximum dans le visible) et à celui de la Terre (maximum vers 10 µm) pour conclure."
+        ],
+        "example": "La courbe montre que l'atmosphère absorbe presque tous les UV (grâce à l'ozone), laisse passer l'essentiel du visible et absorbe une grande partie de l'infrarouge (vapeur d'eau, CO₂), sauf une « fenêtre » entre environ 8 et 13 µm. Conclusion : la lumière du Soleil atteint en grande partie le sol, mais une grande partie de l'infrarouge émis par le sol est absorbée par l'atmosphère : c'est l'origine de l'effet de serre."
+      },
+      {
+        "type": "etapes",
+        "title": "Les flux à représenter sur un schéma (moyennes arrondies, en W/m²)",
+        "steps": [
+          "Le Soleil apporte en moyenne ≈ 340 W/m² au sommet de l'atmosphère.",
+          "≈ 100 W/m² sont renvoyés vers l'espace par les nuages, l'air et les surfaces claires (albédo ≈ 0,30).",
+          "≈ 80 W/m² sont absorbés par l'atmosphère et ≈ 160 W/m² par la surface.",
+          "La surface émet ≈ 400 W/m² d'infrarouge ; elle perd aussi ≈ 100 W/m² par l'évaporation de l'eau et par l'air chaud qui s'élève.",
+          "L'atmosphère absorbe la plus grande partie de l'infrarouge du sol et rayonne ≈ 340 W/m² vers le sol et ≈ 240 W/m² vers l'espace.",
+          "Bilan au sommet de l'atmosphère : 340 W/m² arrivent, 100 + 240 = 340 W/m² repartent."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Bilan moyen de la surface terrestre (valeurs arrondies d'après les bilans du GIEC)",
+        "columns": ["Échanges de la surface", "Puissance moyenne"],
+        "rows": [
+          ["Reçu du Soleil", "≈ 160 W/m²"],
+          ["Reçu de l'atmosphère (infrarouge)", "≈ 340 W/m²"],
+          ["Total reçu", "≈ 500 W/m²"],
+          ["Émis sous forme d'infrarouge", "≈ 400 W/m²"],
+          ["Perdu par évaporation et par l'air chaud qui s'élève", "≈ 100 W/m²"],
+          ["Total perdu", "≈ 500 W/m²"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "L'équilibre dynamique",
+        "text": "Un équilibre, qualifié de **dynamique**, est atteint lorsque la surface terrestre reçoit au total une puissance moyenne **égale** à celle qu'elle perd. Sa température moyenne est alors **constante**. Les échanges ne s'arrêtent jamais : ce qui entre compense exactement ce qui sort.",
+        "example": "C'est comme une baignoire dont le robinet et la bonde sont ouverts : si autant d'eau entre qu'il en sort, le niveau reste constant. Si on ferme un peu la bonde (plus d'effet de serre), le niveau monte jusqu'à un nouvel équilibre, plus haut : la température moyenne augmente."
+      },
+      {
+        "type": "exemple",
+        "title": "La température de la Terre sans effet de serre",
+        "statement": "Sans atmosphère absorbante, la surface devrait émettre autant qu'elle absorbe, soit environ 240 W/m². Avec la loi de Stefan (σ = 5,67 × 10⁻⁸ W·m⁻²·K⁻⁴), calculer sa température.",
+        "solution": "σ × T⁴ = 240, donc T⁴ = 240 / 5,67 × 10⁻⁸ ≈ 4,23 × 10⁹.\nT = racine quatrième de 4,23 × 10⁹ (on prend deux fois la racine carrée) : √(4,23 × 10⁹) ≈ 6,5 × 10⁴, puis √(6,5 × 10⁴) ≈ 255. Donc T ≈ 255 K, soit environ −18 °C.\nLa température moyenne réelle est d'environ 15 °C : l'effet de serre naturel apporte donc environ 33 °C."
+      },
+      {
+        "type": "liste",
+        "title": "Influence des différents facteurs sur la température moyenne",
+        "items": [
+          "**Albédo plus grand** (plus de neige, de glace, de nuages bas) : moins de puissance absorbée, la température moyenne baisse.",
+          "**Albédo plus petit** (fonte des glaces qui découvre l'océan sombre) : plus de puissance absorbée, la température monte. Cette fonte accentue alors le réchauffement : c'est une **rétroaction**.",
+          "**Plus de gaz à effet de serre** : l'atmosphère renvoie plus d'infrarouge vers le sol ; la surface se réchauffe jusqu'à un nouvel équilibre, à une température plus élevée."
+        ]
+      },
+      { "type": "partie", "title": "Histoire des sciences", "subtitle": "Vers la preuve d'une cause humaine au réchauffement" },
+      {
+        "type": "chronologie",
+        "title": "",
+        "items": [
+          { "date": "1824", "event": "Joseph **Fourier** suggère que l'atmosphère retient une partie de la chaleur de la Terre." },
+          { "date": "1856", "event": "Eunice **Foote** montre qu'un air riche en dioxyde de carbone s'échauffe davantage au Soleil." },
+          { "date": "1859-1861", "event": "John **Tyndall** mesure l'absorption du rayonnement infrarouge par la vapeur d'eau et le dioxyde de carbone." },
+          { "date": "1896", "event": "Svante **Arrhenius** calcule qu'un doublement du CO₂ de l'air réchaufferait la Terre de plusieurs degrés." },
+          { "date": "1958", "event": "Charles David **Keeling** commence les mesures continues du CO₂ à Mauna Loa (Hawaï) : la concentration augmente d'année en année." },
+          { "date": "1967", "event": "Syukuro **Manabe** et Richard Wetherald publient un des premiers modèles réalistes du climat (prix Nobel de physique 2021 pour Manabe)." },
+          { "date": "1988", "event": "Création du **GIEC** (Groupe d'experts intergouvernemental sur l'évolution du climat), qui fait la synthèse des travaux scientifiques." },
+          { "date": "2021", "event": "Le 6e rapport du GIEC conclut qu'il est sans équivoque que l'influence humaine a réchauffé l'atmosphère, l'océan et les terres." }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "La couche d'ozone",
+        "text": "L'ozone de la haute atmosphère (stratosphère) absorbe la plus grande partie des UV dangereux du Soleil. Des gaz fabriqués par l'humanité (les CFC des aérosols et des réfrigérateurs) l'ont détruit, surtout au-dessus de l'Antarctique. Le **protocole de Montréal** (1987) a interdit ces gaz : la couche d'ozone se reconstitue lentement et devrait retrouver son état des années 1980 vers le milieu du XXIe siècle selon les régions. Attention : le « trou » de la couche d'ozone n'est pas la cause du réchauffement climatique."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Effet de serre et trou de la couche d'ozone sont deux phénomènes **différents**.",
+          "L'effet de serre **naturel** est indispensable à la vie (sans lui, environ −18 °C) ; le problème actuel est son **renforcement** par les activités humaines.",
+          "Ne confonds pas la constante solaire (≈ 1 360 W/m², surface perpendiculaire aux rayons) et la moyenne sur toute la Terre (≈ 340 W/m², quatre fois moins).",
+          "Puissance absorbée = (1 − A) × puissance reçue, et non A × puissance reçue (A est la part **renvoyée**).",
+          "Les gaz à effet de serre absorbent surtout l'**infrarouge** émis par la Terre, pas la lumière visible du Soleil."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Mars est à 2,28 × 10¹¹ m du Soleil, la Terre à 1,50 × 10¹¹ m. Sachant que la puissance reçue par m² varie comme 1/D², estimer la constante solaire au niveau de Mars (1 360 W/m² pour la Terre).", "answer": "Rapport : (1,50 / 2,28)² ≈ (0,658)² ≈ 0,433. Constante solaire sur Mars ≈ 1 360 × 0,433 ≈ 589 W/m², soit environ 590 W/m², moins de la moitié de celle de la Terre." },
+          { "question": "Si l'albédo moyen de la Terre passait de 0,30 à 0,32, de combien varierait la puissance moyenne absorbée par m² (340 W/m² reçus) ?", "answer": "Avant : 0,70 × 340 = 238 W/m². Après : 0,68 × 340 ≈ 231 W/m². La puissance absorbée diminuerait d'environ 7 W/m² : la Terre aurait tendance à se refroidir." },
+          { "question": "La surface terrestre émet environ 400 W/m² alors qu'elle ne reçoit qu'environ 160 W/m² du Soleil. Comment est-ce possible sans qu'elle se refroidisse ?", "answer": "Elle reçoit aussi environ 340 W/m² d'infrarouge émis par l'atmosphère (effet de serre). Au total, elle reçoit environ 500 W/m² et en perd autant (400 par rayonnement + 100 par évaporation et par l'air chaud qui s'élève) : c'est l'équilibre dynamique, sa température moyenne reste constante." },
+          { "question": "Expliquer pourquoi la fonte de la banquise arctique accélère le réchauffement de cette région.", "answer": "La glace a un albédo élevé (0,5 à 0,7) : elle renvoie une grande partie de la lumière. L'océan libre de glace est sombre (albédo environ 0,06) et absorbe presque tout. Quand la glace fond, la région absorbe plus de puissance, se réchauffe davantage, ce qui fait fondre encore plus de glace : c'est une rétroaction positive." },
+          { "question": "Calculer la puissance émise par m² par une surface à 15 °C (σ = 5,67 × 10⁻⁸ W·m⁻²·K⁻⁴).", "answer": "T = 15 + 273 = 288 K. P/S = σ × T⁴ = 5,67 × 10⁻⁸ × 288⁴ ≈ 5,67 × 10⁻⁸ × 6,88 × 10⁹ ≈ 390 W/m²." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "L'albédo moyen de la Terre vaut environ :", "choix": ["0,03", "0,90", "0,30", "3,0"], "reponse": 2, "explication": "Environ 30 % de la puissance solaire reçue est renvoyée vers l'espace." },
+    { "question": "Quelle surface a l'albédo le plus élevé ?", "choix": ["La neige fraîche", "L'océan", "Une forêt", "Le sable"], "reponse": 0, "explication": "La neige fraîche renvoie 80 à 90 % de la lumière reçue ; l'océan moins de 10 %." },
+    { "question": "Dans quel domaine la surface terrestre émet-elle l'essentiel de son rayonnement ?", "choix": ["Ultraviolet", "Visible", "Rayons X", "Infrarouge"], "reponse": 3, "explication": "À 288 K, la loi de Wien donne λmax ≈ 10 µm : c'est de l'infrarouge." },
+    { "question": "Qu'est-ce que l'effet de serre ?", "choix": ["La destruction de l'ozone par les CFC", "L'absorption de l'infrarouge terrestre par certains gaz de l'atmosphère, qui en réémettent vers le sol", "La réflexion de la lumière solaire par les nuages", "La production de chaleur par les centrales"], "reponse": 1, "explication": "Les gaz à effet de serre absorbent l'infrarouge du sol et en renvoient une partie vers la surface, qui est réchauffée." },
+    { "question": "Pourquoi la puissance moyenne reçue par m² (≈ 340 W/m²) est-elle 4 fois plus petite que la constante solaire ?", "choix": ["Parce que l'atmosphère absorbe les trois quarts", "Parce que l'albédo vaut 0,75", "Parce que l'aire de la sphère vaut 4 fois celle du disque qui intercepte la lumière", "Parce que la Terre est à 4 unités de distance du Soleil"], "reponse": 2, "explication": "La Terre intercepte la lumière sur un disque d'aire πR², mais la répartit sur une sphère d'aire 4πR²." },
+    { "question": "Sans effet de serre, la température moyenne de la surface terrestre serait d'environ :", "choix": ["+15 °C", "−18 °C", "−100 °C", "+33 °C"], "reponse": 1, "explication": "Le calcul avec la loi de Stefan donne environ 255 K, soit −18 °C, contre +15 °C en réalité." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Bilan radiatif de la Terre (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Bilan_radiatif_de_la_Terre" },
+    { "titre": "Effet de serre (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Effet_de_serre" }
+  ],
+  "videos": [
+    { "youtube": "iCGOlPkhKzA", "titre": "Le bilan radiatif terrestre en 1 minute 30", "chaine": "NOVELCLASS", "minutes": 2 },
+    { "youtube": "jkeB6rBhhTU", "titre": "Bilan radiatif terrestre", "chaine": "Mathrix", "minutes": 5 }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

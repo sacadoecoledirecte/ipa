@@ -1,0 +1,252 @@
+{
+  "format": 1,
+  "id": "geographie/chine-developpement-et-inegalites",
+  "titre": "La Chine : développement et inégalités",
+  "theme": "Thème conclusif : La Chine : des recompositions spatiales multiples",
+  "resume": "Un développement spectaculaire depuis 1978, une population qui diminue et vieillit, et des inégalités fortes entre villes et campagnes, entre littoral et intérieur, avec les chiffres officiels chinois de 2025, le hukou et les travailleurs migrants.",
+  "dureeMin": 45,
+  "motsCles": ["Chine", "développement", "inégalités", "hukou", "mingong", "politique de l'enfant unique", "vieillissement", "zones économiques spéciales", "Deng Xiaoping", "littoral et intérieur"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Depuis les **réformes de Deng Xiaoping (1978)**, la Chine est passée d'un pays pauvre et rural à la **deuxième économie du monde** (depuis 2010). En 2025, son PIB atteint environ **140 000 milliards de yuans** (+5,0 %).",
+          "Sa population **diminue** depuis 2022 : **1,405 milliard** d'habitants fin 2025, avec 7,92 millions de naissances pour 11,31 millions de décès. Elle **vieillit** : 23 % des Chinois ont 60 ans ou plus.",
+          "Ces évolutions s'expliquent en partie par la **politique de l'enfant unique** (de 1979-1980 à 2015), remplacée par deux enfants (2016) puis trois enfants (2021).",
+          "Les **inégalités** restent fortes : en 2025, le revenu disponible par habitant est **2,31 fois** plus élevé en ville (56 502 yuans) qu'à la campagne (24 456 yuans).",
+          "Les **contrastes spatiaux** opposent un **littoral** riche et ouvert sur le monde à un **intérieur** et un **Ouest** moins développés.",
+          "Le **hukou** (permis de résidence) crée des inégalités entre citadins et **travailleurs migrants** venus des campagnes (**301 millions** en 2025), qui n'ont pas tous les mêmes droits en ville."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la Chine s'est-elle développée aussi rapidement, et pourquoi ce développement s'accompagne-t-il de fortes inégalités sociales et spatiales ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Développement", "definition": "Amélioration des conditions de vie de la population (revenus, santé, éducation), qui ne se limite pas à la croissance économique." },
+          { "term": "Zone économique spéciale (ZES)", "definition": "Territoire où un État accorde des avantages (impôts réduits, règles assouplies) pour attirer les entreprises et les capitaux étrangers. Les premières ZES chinoises (Shenzhen, Zhuhai, Shantou, Xiamen) datent de 1980." },
+          { "term": "Hukou", "definition": "Système chinois d'enregistrement de la résidence, formalisé en 1958, qui rattache chaque habitant à un lieu et à un statut urbain ou rural. Il conditionne l'accès aux services publics (école, santé, retraite)." },
+          { "term": "Mingong", "definition": "Nom donné aux travailleurs migrants venus des campagnes pour travailler en ville, souvent sans hukou urbain." },
+          { "term": "Transition démographique", "definition": "Passage d'une situation de forte natalité et forte mortalité à une situation de faible natalité et faible mortalité. La Chine l'a achevée et sa population diminue désormais." },
+          { "term": "Vieillissement démographique", "definition": "Augmentation de la part des personnes âgées dans la population." },
+          { "term": "Inégalités socio-spatiales", "definition": "Différences de richesse, d'accès aux services et de conditions de vie entre groupes sociaux et entre territoires." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Un développement spectaculaire",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "De l'ouverture à la puissance",
+        "text": "En 1978, la Chine est un pays pauvre où plus de 80 % des habitants vivent à la campagne. **Deng Xiaoping** lance alors les **réformes et l'ouverture** : les paysans peuvent vendre une partie de leur production, les entreprises privées sont autorisées, et en 1980 les premières **zones économiques spéciales** s'ouvrent sur le littoral du Sud pour attirer les capitaux étrangers. On parle d'« économie socialiste de marché » : le Parti communiste garde le pouvoir politique et un fort contrôle sur l'économie.\n\nLa croissance est très rapide pendant trente ans. La Chine devient l'**atelier du monde**, entre à l'Organisation mondiale du commerce en 2001 et devient la deuxième économie du monde en 2010, derrière les États-Unis. Elle réalise aujourd'hui près de 30 % de la production manufacturière mondiale.\n\nElle monte aussi en gamme : grandes entreprises du numérique, des télécommunications, des voitures électriques et des panneaux solaires ; réseau de trains à grande vitesse le plus long du monde ; programme spatial.\n\nLes conditions de vie s'améliorent nettement : en 2021, le pouvoir annonce l'élimination de la **pauvreté absolue** dans les campagnes (selon le seuil national). Mais la croissance ralentit : 5,0 % en 2025."
+      },
+      {
+        "type": "tableau",
+        "title": "La Chine en chiffres (fin 2025, Bureau national des statistiques de Chine)",
+        "columns": ["Indicateur", "Valeur", "Ce que cela montre"],
+        "rows": [
+          ["Population", "1 404,89 millions", "Quatrième année de baisse : la Chine n'est plus le pays le plus peuplé du monde (dépassée par l'Inde en 2023, selon l'ONU)."],
+          ["Taux d'urbanisation", "67,89 %", "Deux Chinois sur trois vivent en ville."],
+          ["PIB", "140 187,9 milliards de yuans (+5,0 %)", "Deuxième économie du monde, croissance plus lente qu'avant."],
+          ["Part de l'agriculture dans le PIB", "6,7 %", "Industrie 35,6 %, services 57,7 % : une économie qui se tertiarise."],
+          ["Revenu disponible par habitant", "Villes : 56 502 yuans ; campagnes : 24 456 yuans", "Rapport de 2,31 : de fortes inégalités entre villes et campagnes."],
+          ["Personnes de 60 ans et plus", "323,38 millions (23,0 %)", "Un vieillissement rapide."],
+          ["Travailleurs migrants", "301,15 millions", "Une immense mobilité entre campagnes et villes."]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des évolutions démographiques décisives",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Une population qui diminue et vieillit",
+        "text": "Pour freiner la croissance démographique, le pouvoir impose à partir de **1979-1980** la **politique de l'enfant unique**, surtout appliquée en ville. Elle s'accompagne de contraintes fortes (amendes, avortements forcés) et provoque un **déséquilibre entre les sexes** (plus de garçons que de filles, car beaucoup de familles préféraient un fils).\n\nLa fécondité baisse fortement. Face au vieillissement, la règle est assouplie : **deux enfants** autorisés à partir de 2016, puis **trois** en 2021. Mais les naissances continuent de diminuer, car élever un enfant coûte cher (logement, études) et les jeunes se marient plus tard.\n\nEn **2022**, la population chinoise a baissé pour la première fois depuis le début des années 1960. Fin 2025, elle compte **1,405 milliard** d'habitants : il y a eu 7,92 millions de naissances (taux de natalité de 5,63 ‰) pour 11,31 millions de décès (8,04 ‰). Les personnes de 60 ans et plus représentent **23 %** de la population, celles de 65 ans et plus **15,9 %**.\n\nConséquences : moins d'actifs à l'avenir, financement des retraites et de la dépendance plus difficile, risque de « devenir vieux avant d'être riche »."
+      },
+      {
+        "type": "partie",
+        "title": "Des inégalités sociales et spatiales fortes",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "Les grandes inégalités chinoises",
+        "items": [
+          "**Entre villes et campagnes** : en 2025, un citadin dispose en moyenne d'un revenu 2,31 fois plus élevé qu'un rural. Les services (écoles, hôpitaux) sont aussi de meilleure qualité en ville.",
+          "**Entre le littoral et l'intérieur** : les provinces côtières (Guangdong, Jiangsu, Zhejiang, Shanghai, Pékin) concentrent la richesse, les industries et les investissements étrangers ; le Centre et surtout l'**Ouest** (Gansu, Guizhou, Tibet, Xinjiang) sont moins développés.",
+          "**À cause du hukou** : les migrants venus des campagnes travaillent en ville mais n'ont pas toujours accès aux mêmes droits que les citadins (écoles publiques pour leurs enfants, logement social, retraite).",
+          "**Entre générations et familles** : des millions d'enfants grandissent au village, élevés par leurs grands-parents, pendant que leurs parents travaillent en ville (« enfants laissés derrière »).",
+          "**Pour les minorités** : certaines régions peuplées de minorités (Tibet, Xinjiang) sont pauvres et étroitement contrôlées par le pouvoir central."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les politiques de réduction des inégalités",
+        "text": "Le pouvoir chinois cherche à réduire ces écarts, qui menacent la stabilité sociale. En **2000**, il lance la politique de **développement de l'Ouest** (grands travaux, routes, voies ferrées, aides aux investissements). Les villes de l'intérieur comme **Chongqing**, **Chengdu** ou **Wuhan** se développent rapidement et attirent des usines qui quittent la côte, où les salaires ont augmenté.\n\nLe **hukou** a été assoupli dans les petites et moyennes villes, mais il reste très restrictif dans les plus grandes métropoles (Pékin, Shanghai). Une stratégie de **revitalisation rurale** vise à moderniser les campagnes. L'élimination de la pauvreté absolue, annoncée en 2021, a reposé sur des transferts, des déplacements de villages et des investissements.\n\nLes résultats sont réels mais incomplets : les inégalités ont un peu diminué, mais restent parmi les plus fortes des grands pays."
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1949", "event": "Proclamation de la République populaire de Chine par Mao Zedong." },
+          { "date": "1958", "event": "Le système du hukou est formalisé." },
+          { "date": "1978", "event": "Deng Xiaoping lance les réformes et l'ouverture." },
+          { "date": "1979-1980", "event": "Début de la politique de l'enfant unique." },
+          { "date": "1980", "event": "Création des premières zones économiques spéciales (dont Shenzhen)." },
+          { "date": "2000", "event": "Lancement de la politique de développement de l'Ouest." },
+          { "date": "2001", "event": "Entrée de la Chine dans l'Organisation mondiale du commerce." },
+          { "date": "2010", "event": "La Chine devient la deuxième économie du monde." },
+          { "date": "2016 puis 2021", "event": "Deux, puis trois enfants autorisés par famille." },
+          { "date": "2021", "event": "Annonce de l'élimination de la pauvreté absolue (seuil national)." },
+          { "date": "2022", "event": "Première baisse de la population depuis le début des années 1960." }
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : développement et inégalités en Chine (légende organisée)",
+        "parts": [
+          {
+            "title": "Un littoral moteur du développement",
+            "points": [
+              "Plage rouge : les provinces littorales riches (de Pékin-Tianjin au Guangdong).",
+              "Grands carrés rouges : les trois grands pôles (Pékin-Tianjin, delta du Yangzi autour de Shanghai, delta de la rivière des Perles avec Shenzhen, Canton et Hong Kong).",
+              "Points rouges sur la côte du Sud : les premières zones économiques spéciales (1980)."
+            ]
+          },
+          {
+            "title": "Un intérieur en rattrapage",
+            "points": [
+              "Plage orange : la Chine centrale, en développement (Wuhan, Chongqing, Chengdu, Zhengzhou).",
+              "Flèches orange de la côte vers l'intérieur : déplacement d'usines et investissements publics (développement de l'Ouest)."
+            ]
+          },
+          {
+            "title": "Des périphéries plus pauvres et des migrations internes",
+            "points": [
+              "Plage jaune : l'Ouest peu peuplé, plus pauvre, avec des régions de minorités (Tibet, Xinjiang).",
+              "Flèches noires de l'intérieur vers la côte : migrations des mingong (301 millions de travailleurs migrants en 2025)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un document statistique (exemple : population et naissances)",
+        "steps": [
+          "Présenter : nature du document, source (ici le Bureau national des statistiques de Chine, source officielle), date, unités.",
+          "Décrire l'évolution générale, puis les détails (ruptures, valeurs extrêmes), toujours avec des chiffres.",
+          "Calculer si besoin : écart, solde, rapport (solde naturel = naissances − décès).",
+          "Expliquer avec le cours (politique de l'enfant unique, coût de l'éducation, urbanisation).",
+          "Critiquer : une source officielle d'un régime autoritaire peut être discutée ; les chiffres sont parfois provisoires."
+        ],
+        "example": "En 2025, la Chine compte 7,92 millions de naissances et 11,31 millions de décès. Le solde naturel est donc d'environ −3,4 millions : la population diminue (−2,41 ‰). Explication : la politique de l'enfant unique a durablement fait baisser la fécondité, et le coût du logement et des études décourage les familles d'avoir plusieurs enfants, malgré l'autorisation d'en avoir trois depuis 2021."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Dire que la Chine est le pays le plus peuplé du monde : l'Inde l'a dépassée en 2023 selon l'ONU, et la population chinoise diminue.",
+          "Confondre croissance et développement : le PIB a explosé, mais les inégalités et les problèmes sociaux restent forts.",
+          "Oublier le rôle de l'**État** et du Parti communiste, qui planifient et orientent le développement.",
+          "Croire que tout l'intérieur est pauvre : de grandes métropoles de l'intérieur (Chongqing, Chengdu, Wuhan) sont très dynamiques.",
+          "Écrire que la politique de l'enfant unique existe encore : elle a pris fin en 2015 (deux enfants en 2016, trois en 2021)."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Chine : développement et inégalités",
+        "branches": [
+          { "title": "Développement", "items": ["Réformes de 1978", "ZES en 1980", "2e économie du monde (2010)", "PIB +5,0 % en 2025"] },
+          { "title": "Démographie", "items": ["1,405 milliard fin 2025", "Baisse depuis 2022", "23 % de 60 ans et plus", "Enfant unique (1979-2015)"] },
+          { "title": "Inégalités sociales", "items": ["Revenu urbain 2,31 fois le revenu rural", "Hukou", "301 millions de migrants"] },
+          { "title": "Inégalités spatiales", "items": ["Littoral riche", "Centre en rattrapage", "Ouest pauvre"] },
+          { "title": "Politiques", "items": ["Développement de l'Ouest (2000)", "Revitalisation rurale", "Fin de la pauvreté absolue (2021)"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Qu'est-ce que le hukou et pourquoi crée-t-il des inégalités ?",
+            "answer": "Le hukou est le système d'enregistrement de la résidence, formalisé en 1958, qui rattache chaque Chinois à un lieu et à un statut urbain ou rural. Les migrants venus des campagnes qui travaillent en ville gardent souvent leur hukou rural : ils n'ont pas toujours accès aux écoles publiques, au logement social ou aux mêmes droits sociaux que les citadins. Cela crée deux catégories d'habitants dans une même ville."
+          },
+          {
+            "question": "Pourquoi la population chinoise diminue-t-elle ? Donner des chiffres.",
+            "answer": "Parce qu'il y a désormais moins de naissances que de décès : en 2025, 7,92 millions de naissances pour 11,31 millions de décès (Bureau national des statistiques de Chine). Cela s'explique par la politique de l'enfant unique (1979-1980 à 2015), qui a durablement fait baisser la fécondité, puis par le coût élevé du logement et des études, l'urbanisation et le recul de l'âge au mariage. La population baisse depuis 2022."
+          },
+          {
+            "question": "Décrire les contrastes entre le littoral et l'intérieur de la Chine.",
+            "answer": "Le littoral (de Pékin au Guangdong) concentre les grandes métropoles, les ports, les industries, les zones économiques spéciales ouvertes dès 1980 et les investissements étrangers : c'est la Chine la plus riche. L'intérieur et surtout l'Ouest (Gansu, Tibet, Xinjiang) sont moins peuplés, plus ruraux et plus pauvres. Depuis 2000, la politique de développement de l'Ouest et la hausse des salaires sur la côte favorisent un rattrapage de certaines villes de l'intérieur (Chongqing, Chengdu, Wuhan)."
+          },
+          {
+            "question": "Rédiger une introduction pour le sujet : « La Chine, un développement inégal ».",
+            "answer": "Fin 2025, le revenu disponible moyen d'un citadin chinois est 2,31 fois supérieur à celui d'un habitant des campagnes. Depuis les réformes lancées par Deng Xiaoping en 1978, la Chine est devenue la deuxième économie du monde, mais ce développement, c'est-à-dire l'amélioration des conditions de vie, n'a pas profité à tous de la même façon. Comment la Chine s'est-elle développée et pourquoi ce développement est-il si inégal ? Nous verrons d'abord les étapes d'un développement spectaculaire, puis les inégalités sociales et spatiales qu'il a creusées, enfin les politiques menées pour les réduire."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Qui lance les réformes et l'ouverture de la Chine en 1978 ?",
+      "choix": ["Mao Zedong", "Deng Xiaoping", "Xi Jinping", "Hu Jintao"],
+      "reponse": 1,
+      "explication": "Deng Xiaoping lance en 1978 les réformes économiques et l'ouverture du pays."
+    },
+    {
+      "question": "Combien d'habitants la Chine compte-t-elle fin 2025 ?",
+      "choix": ["Environ 1,2 milliard", "Environ 1,6 milliard", "Environ 1,405 milliard", "Environ 2 milliards"],
+      "reponse": 2,
+      "explication": "Le Bureau national des statistiques compte 1 404,89 millions d'habitants fin 2025, en baisse pour la quatrième année."
+    },
+    {
+      "question": "Qu'est-ce que le hukou ?",
+      "choix": ["Un système d'enregistrement de la résidence qui distingue statut urbain et rural", "Une zone économique spéciale", "Un plan quinquennal", "Une monnaie régionale"],
+      "reponse": 0,
+      "explication": "Le hukou rattache chaque habitant à un lieu et conditionne l'accès aux services publics."
+    },
+    {
+      "question": "En 2025, combien de fois le revenu disponible urbain est-il plus élevé que le revenu rural en Chine ?",
+      "choix": ["1,1 fois", "5 fois", "10 fois", "2,31 fois"],
+      "reponse": 3,
+      "explication": "56 502 yuans en ville contre 24 456 yuans à la campagne, soit un rapport de 2,31."
+    },
+    {
+      "question": "Depuis quelle année la population chinoise diminue-t-elle ?",
+      "choix": ["2022", "2000", "2010", "2025"],
+      "reponse": 0,
+      "explication": "La population a baissé en 2022 pour la première fois depuis le début des années 1960, et continue de baisser."
+    },
+    {
+      "question": "Quelle politique a été lancée en 2000 pour réduire les écarts régionaux ?",
+      "choix": ["La politique de l'enfant unique", "Les nouvelles routes de la soie", "Le développement de l'Ouest", "Le Grand Bond en avant"],
+      "reponse": 2,
+      "explication": "La politique de développement de l'Ouest finance infrastructures et investissements dans les provinces intérieures."
+    },
+    {
+      "question": "Quelle part de la population chinoise a 60 ans ou plus fin 2025 ?",
+      "choix": ["Environ 5 %", "Environ 23 %", "Environ 45 %", "Environ 60 %"],
+      "reponse": 1,
+      "explication": "323 millions de personnes ont 60 ans ou plus, soit 23,0 % de la population."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Bureau national des statistiques de Chine : communiqué statistique 2025 (février 2026)", "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html" },
+    { "titre": "Géoconfluences, glossaire : Hukou", "url": "https://geoconfluences.ens-lyon.fr/glossaire/hukou" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

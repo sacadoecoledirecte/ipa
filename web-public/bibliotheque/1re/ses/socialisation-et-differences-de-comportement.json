@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "id": "ses/socialisation-et-differences-de-comportement",
+  "titre": "Comment la socialisation contribue-t-elle à expliquer les différences de comportement des individus ?",
+  "theme": "Sociologie et science politique",
+  "resume": "Socialisation primaire et secondaire, instances et mécanismes, socialisation différenciée selon le milieu social et le genre, configurations familiales (Insee 2023) et trajectoires improbables (Lahire).",
+  "dureeMin": 45,
+  "motsCles": ["socialisation", "socialisation primaire", "socialisation secondaire", "instances de socialisation", "normes", "valeurs", "socialisation différenciée", "genre", "configurations familiales", "trajectoires improbables", "Lahire", "socialisation anticipatrice"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "La **socialisation** est le processus par lequel les individus **apprennent et intériorisent** des normes, des valeurs, des rôles, des façons d'agir, de penser et d'**anticiper l'avenir**.",
+          "Ces apprentissages sont **socialement situés** : ils varient selon le **milieu social**, le **genre**, le lieu, l'époque. Ils expliquent une grande partie des **différences de comportements, de goûts et d'aspirations**.",
+          "La **socialisation primaire** (enfance, surtout famille et école) est suivie de **socialisations secondaires** tout au long de la vie : **professionnelle**, **conjugale**, **politique**.",
+          "La **diversité des configurations familiales** modifie les conditions de la socialisation : en 2023, 67 % des enfants mineurs vivent avec leurs deux parents, 23 % dans une famille monoparentale et 10 % dans une famille recomposée (Insee).",
+          "Chacun reçoit des **influences multiples**, parfois contradictoires (famille, école, pairs, médias) : cette **pluralité** peut produire des **trajectoires improbables**, comme la réussite scolaire d'enfants de milieux populaires étudiée par Bernard Lahire."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi les individus n'agissent-ils pas tous de la même façon ? En quoi ce qu'ils ont appris tout au long de leur vie, dans des milieux différents, permet-il de le comprendre ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Socialisation", "definition": "Processus par lequel un individu apprend et intériorise les normes et les valeurs de la société et des groupes auxquels il appartient, et construit son identité sociale." },
+          { "term": "Norme sociale", "definition": "Règle de conduite, écrite ou non, qui indique comment se comporter dans une situation donnée (dire bonjour, faire la queue)." },
+          { "term": "Valeur", "definition": "Idéal collectif qui oriente les comportements (l'égalité, la liberté, le travail, la politesse)." },
+          { "term": "Rôle social", "definition": "Comportement attendu d'un individu en fonction de sa position (rôle d'élève, de parent, de médecin)." },
+          { "term": "Instance de socialisation", "definition": "Groupe ou institution qui participe à la socialisation : famille, école, groupe de pairs, médias et réseaux sociaux, monde du travail, associations." },
+          { "term": "Socialisation primaire", "definition": "Socialisation de l'enfance et de l'adolescence, qui forme la base de la personnalité sociale." },
+          { "term": "Socialisation secondaire", "definition": "Socialisation qui se poursuit à l'âge adulte et permet de s'adapter à de nouveaux contextes : travail, vie de couple, engagement politique." },
+          { "term": "Socialisation différenciée", "definition": "Socialisation qui varie selon le milieu social ou le genre et produit des façons d'être différentes." },
+          { "term": "Socialisation anticipatrice", "definition": "Fait d'adopter à l'avance les normes et les valeurs d'un groupe que l'on souhaite rejoindre (notion de Robert K. Merton)." },
+          { "term": "Trajectoire improbable", "definition": "Parcours qui s'écarte de ce que la position sociale d'origine rendait le plus probable (réussite scolaire en milieu populaire, échec en milieu favorisé)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une socialisation socialement située",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "citation",
+        "text": "L'éducation est une socialisation méthodique de la jeune génération.",
+        "author": "Émile Durkheim, Éducation et sociologie (recueil publié en 1922)",
+        "comment": "Pour Durkheim, la société transmet aux enfants les règles et les valeurs dont elle a besoin pour fonctionner. Les sociologues actuels insistent davantage sur le fait que l'enfant participe activement à sa socialisation et que celle-ci varie selon les milieux."
+      },
+      {
+        "type": "tableau",
+        "title": "Comment apprend-on ? Les mécanismes de la socialisation",
+        "columns": ["Mécanisme", "Principe", "Exemple"],
+        "rows": [
+          ["Inculcation", "Transmission explicite, souvent avec récompenses et sanctions", "« On dit merci », une punition pour un mensonge"],
+          ["Imitation", "Reproduire les comportements observés", "Un enfant qui imite ses parents qui lisent"],
+          ["Pratique et entraînement", "Apprendre en faisant régulièrement", "Les gestes d'un sport, d'un instrument, d'un métier"],
+          ["Interaction", "Ajuster son comportement aux réactions des autres", "Adopter le langage et les codes vestimentaires de son groupe d'amis"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des différences selon le milieu social et le genre",
+        "text": "Les individus intériorisent des **façons d'agir, de penser et d'anticiper l'avenir** qui dépendent de leur milieu. Dans les familles diplômées, les enfants sont souvent tôt familiarisés avec la lecture, les musées, les conversations sur l'actualité et les attentes de l'école : ces habitudes facilitent la réussite scolaire et nourrissent l'**ambition** de faire des études longues. Dans d'autres milieux, l'avenir peut être pensé de façon plus proche et plus concrète (un métier rapidement accessible). Ces différences touchent aussi les **goûts** (musique, alimentation, loisirs) : Pierre Bourdieu a montré dans *La Distinction* (1979) que les préférences culturelles sont liées à la position sociale.\n\nLa socialisation est aussi **différenciée selon le genre** : jouets, couleurs, activités encouragées, façons de parler aux enfants, attentes scolaires… Dès l'enfance, filles et garçons n'apprennent pas les mêmes rôles. Cela contribue à expliquer des comportements différents à l'âge adulte, par exemple dans les choix d'orientation (les filles restent minoritaires dans les filières d'ingénieurs) ou dans le partage des tâches domestiques.\n\nCes différences ne sont **ni naturelles ni individuelles** : elles sont produites par des apprentissages sociaux. C'est ce qui permet au sociologue de les expliquer."
+      },
+      {
+        "type": "partie",
+        "title": "La famille, une instance qui change",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Dans quelles familles vivent les enfants mineurs en France en 2023 ? (Insee)",
+        "columns": ["Type de famille", "Part des enfants mineurs"],
+        "rows": [
+          ["Famille « traditionnelle » (les deux parents et uniquement leurs enfants communs)", "67 %"],
+          ["Famille monoparentale (un seul parent, le plus souvent la mère)", "23 %"],
+          ["Famille recomposée (avec au moins un enfant né d'une union précédente)", "10 %"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des configurations familiales qui modifient la socialisation",
+        "text": "Les configurations familiales se sont diversifiées : familles monoparentales, recomposées, homoparentales, enfants en résidence alternée… Selon l'Insee, en 2023, **30 % des enfants mineurs** vivent avec un seul de leurs parents (en famille monoparentale ou recomposée avec un beau-parent).\n\nCes situations **modifient les conditions de la socialisation** :\n\n**le temps et les ressources** disponibles : un parent seul dispose souvent de moins de temps et de revenus pour accompagner la scolarité ou les loisirs ;\n\n**le nombre d'adultes de référence** : en famille recomposée, l'enfant côtoie des beaux-parents et des demi-frères et sœurs, qui peuvent transmettre des normes différentes ;\n\n**la circulation entre deux foyers** en résidence alternée, avec parfois des règles différentes chez chacun des parents ;\n\n**les modèles de genre** : un enfant élevé par sa mère seule voit une femme assumer à la fois l'emploi et l'éducation.\n\nAttention : ces configurations ne déterminent pas mécaniquement le destin des enfants ; elles changent les conditions de leur socialisation."
+      },
+      {
+        "type": "partie",
+        "title": "Socialisations secondaires et trajectoires improbables",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "tableau",
+        "title": "Trois socialisations secondaires",
+        "columns": ["Type", "Ce qui s'apprend", "Exemple"],
+        "rows": [
+          ["Professionnelle", "Les savoir-faire, le vocabulaire, les règles et les valeurs d'un métier", "Un interne en médecine apprend à annoncer un diagnostic grave et à gérer ses émotions face à la mort"],
+          ["Conjugale", "Des habitudes communes construites dans le couple : organisation de la vie quotidienne, goûts, amis, manière de voir le monde", "Un couple qui fixe ensemble ses règles de vie et réorganise ses loisirs"],
+          ["Politique", "Des opinions, un intérêt pour la politique, des façons de participer, au contact d'un parti, d'un syndicat, d'une association ou d'un événement marquant", "Un jeune qui s'engage dans une association écologiste et adopte de nouvelles pratiques militantes"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une socialisation plurielle",
+        "text": "La socialisation secondaire peut **prolonger** la socialisation primaire (un enfant de médecin devenu médecin retrouve des normes familières) ou la **transformer** (un enfant d'ouvriers devenu cadre doit apprendre d'autres codes). Elle s'appuie toujours sur les dispositions acquises dans l'enfance.\n\nSurtout, chaque individu reçoit des **influences multiples** : celles de ses deux parents, de ses grands-parents, de l'école, de ses amis, d'un entraîneur, d'un professeur, des médias. Ces influences ne vont pas toujours dans le même sens. Le sociologue **Bernard Lahire** (*Tableaux de familles*, 1995 ; *L'Homme pluriel*, 1998) a montré que cette **pluralité des influences socialisatrices** permet de comprendre des **trajectoires improbables** : par exemple, la réussite scolaire d'un enfant de milieu populaire soutenu par un membre de la famille qui valorise la lecture, ou par un enseignant.\n\nDes **transfuges de classe** ont raconté ces parcours et le décalage qu'ils ressentent entre leur milieu d'origine et leur nouveau milieu (Annie Ernaux, *La Place*, 1983 ; Didier Eribon, *Retour à Reims*, 2009). La **socialisation anticipatrice** y joue souvent un rôle : on adopte à l'avance les normes du groupe que l'on veut rejoindre."
+      },
+      {
+        "type": "etapes",
+        "title": "Raisonnement type : expliquer une différence de comportement par la socialisation",
+        "steps": [
+          "Je décris la différence observée (par exemple, les filles choisissent moins souvent les études d'ingénieur).",
+          "J'identifie les instances concernées (famille, école, pairs, médias).",
+          "Je montre ce qui a été appris (jouets, encouragements, modèles de rôles, image des métiers).",
+          "J'explique le mécanisme (inculcation, imitation, interaction) qui a produit ces dispositions.",
+          "Je nuance : la socialisation n'est pas un destin, des influences contraires peuvent produire d'autres trajectoires."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Présenter la socialisation comme un « dressage » : l'individu est **actif**, il interprète et peut résister à ce qu'on lui transmet.",
+          "Croire que la socialisation s'arrête à l'enfance : elle continue toute la vie (socialisations secondaires).",
+          "Expliquer les différences entre filles et garçons ou entre milieux par la « nature » ou le seul choix individuel : le sociologue cherche les **apprentissages sociaux**.",
+          "Dire qu'un enfant de famille monoparentale réussira forcément moins bien : les configurations familiales changent les **conditions** de la socialisation, elles ne fixent pas le destin.",
+          "Confondre **norme** (règle de conduite) et **valeur** (idéal qui la justifie)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Pour illustrer, pense à ta propre vie : ce que t'ont appris ta famille, ton collège, ton club de sport, tes amis.",
+          "Retiens deux auteurs : **Durkheim** (l'éducation comme socialisation méthodique) et **Lahire** (l'homme pluriel, les trajectoires improbables).",
+          "Les trois socialisations secondaires du programme : **professionnelle, conjugale, politique**."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "La socialisation",
+        "branches": [
+          { "title": "Définition", "items": ["Intérioriser normes et valeurs", "Façons d'agir, de penser, d'anticiper", "Socialement située"] },
+          { "title": "Différences", "items": ["Selon le milieu social", "Selon le genre", "Goûts, comportements, aspirations"] },
+          { "title": "Famille", "items": ["Traditionnelle : 67 % des enfants (2023)", "Monoparentale : 23 %", "Recomposée : 10 %"] },
+          { "title": "Socialisations secondaires", "items": ["Professionnelle", "Conjugale", "Politique"] },
+          { "title": "Pluralité", "items": ["Influences multiples", "Trajectoires improbables", "Lahire, transfuges de classe"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Distinguez socialisation primaire et socialisation secondaire en donnant un exemple de chacune.",
+            "answer": "La socialisation primaire se déroule pendant l'enfance et l'adolescence, principalement dans la famille et à l'école : un enfant apprend à parler, à respecter des horaires, à être poli. La socialisation secondaire se poursuit à l'âge adulte, dans de nouveaux contextes : un jeune infirmier apprend les gestes, le vocabulaire et les règles de son métier à l'hôpital (socialisation professionnelle). La seconde s'appuie sur la première, qu'elle peut prolonger ou transformer."
+          },
+          {
+            "question": "Selon l'Insee, en 2023, 23 % des enfants mineurs vivent dans une famille monoparentale. Rédigez une phrase de lecture, puis montrez comment cette configuration peut modifier la socialisation.",
+            "answer": "Lecture : en France, en 2023, selon l'Insee, 23 enfants mineurs sur 100 vivent dans une famille monoparentale, c'est-à-dire avec un seul de leurs parents, le plus souvent leur mère. Cette configuration modifie les conditions de la socialisation : le parent seul dispose souvent de moins de temps et de ressources économiques pour accompagner la scolarité ou les loisirs ; l'enfant peut être socialisé par d'autres adultes (grands-parents, l'autre parent en cas de garde partagée) ; il observe un parent qui assume seul les rôles domestiques et professionnels. Ces effets dépendent toutefois du milieu social et des ressources de la famille."
+          },
+          {
+            "question": "Montrez, à l'aide d'un exemple, que la socialisation est différenciée selon le genre.",
+            "answer": "Dès l'enfance, les jouets proposés diffèrent souvent : poupées et dînettes pour les filles, jeux de construction et voitures pour les garçons. Les parents et les enseignants encouragent parfois davantage la prise de parole et les sports collectifs chez les garçons, le calme et le soin chez les filles. Par inculcation et imitation, les enfants intériorisent ainsi des rôles différents, ce qui contribue à expliquer des écarts à l'âge adulte, par exemple dans l'orientation : les filles restent minoritaires dans les écoles d'ingénieurs."
+          },
+          {
+            "question": "Qu'est-ce qu'une trajectoire improbable ? Comment la sociologie l'explique-t-elle ?",
+            "answer": "C'est un parcours qui s'écarte de ce que l'origine sociale rendait le plus probable, comme la réussite d'un enfant de milieu populaire dans des études très sélectives. Bernard Lahire l'explique par la pluralité des influences socialisatrices : en plus de sa famille proche, l'individu peut être influencé par un grand-parent qui valorise la lecture, un professeur qui l'encourage, des amis d'un autre milieu. Ces influences peuvent l'amener à acquérir des dispositions favorables à l'école et à adopter à l'avance les normes du groupe qu'il rejoint (socialisation anticipatrice)."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "La socialisation est :",
+      "choix": ["un processus d'apprentissage et d'intériorisation des normes et des valeurs", "l'ensemble des aides sociales", "le fait d'avoir beaucoup d'amis", "une qualité innée"],
+      "reponse": 0,
+      "explication": "Elle dure toute la vie et varie selon les milieux."
+    },
+    {
+      "question": "Laquelle de ces situations relève d'une socialisation secondaire ?",
+      "choix": ["Un bébé apprend à parler", "Un enfant apprend à dire bonjour", "Une jeune avocate apprend les codes de son cabinet", "Un écolier apprend à lire"],
+      "reponse": 2,
+      "explication": "C'est une socialisation professionnelle, à l'âge adulte."
+    },
+    {
+      "question": "En 2023, quelle part des enfants mineurs vit dans une famille monoparentale en France (Insee) ?",
+      "choix": ["5 %", "10 %", "67 %", "23 %"],
+      "reponse": 3,
+      "explication": "23 % ; 10 % vivent en famille recomposée et 67 % en famille « traditionnelle »."
+    },
+    {
+      "question": "Adopter à l'avance les normes d'un groupe que l'on souhaite rejoindre, c'est :",
+      "choix": ["la socialisation primaire", "la socialisation anticipatrice", "la déviance", "l'inculcation"],
+      "reponse": 1,
+      "explication": "Notion de Robert K. Merton, souvent présente dans les trajectoires de mobilité sociale."
+    },
+    {
+      "question": "Quel sociologue a étudié les trajectoires improbables et « l'homme pluriel » ?",
+      "choix": ["Émile Durkheim", "Karl Marx", "Bernard Lahire", "Max Weber"],
+      "reponse": 2,
+      "explication": "Bernard Lahire, Tableaux de familles (1995) et L'Homme pluriel (1998)."
+    },
+    {
+      "question": "Un enfant qui reproduit les gestes de ses parents quand ils cuisinent apprend surtout par :",
+      "choix": ["inculcation", "sanction", "socialisation politique", "imitation"],
+      "reponse": 3,
+      "explication": "Il observe et reproduit, sans consigne explicite."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Insee : Dans quelles familles vivent les enfants en 2023 ? (février 2025)", "url": "https://www.insee.fr/fr/information/8326122" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

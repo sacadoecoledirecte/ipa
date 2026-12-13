@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "maths/suites-arithmetiques-et-geometriques",
+  "titre": "Suites arithmétiques et suites géométriques",
+  "theme": "Algèbre",
+  "resume": "Définitions, terme général, sens de variation et sommes de termes des suites arithmétiques et géométriques, avec les démonstrations au programme et la modélisation de croissances linéaires et exponentielles.",
+  "dureeMin": 50,
+  "motsCles": ["suite arithmétique", "suite géométrique", "raison", "terme général", "somme des termes", "1 + 2 + … + n", "croissance linéaire", "croissance exponentielle", "taux d'évolution", "intérêts composés", "suite auxiliaire"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Suite arithmétique** de raison r : on **ajoute** r à chaque étape, uₙ₊₁ = uₙ + r, et uₙ = u₀ + nr. Elle modélise une **croissance linéaire** (accroissements constants).",
+        "**Suite géométrique** de raison q : on **multiplie** par q à chaque étape, uₙ₊₁ = q × uₙ, et uₙ = u₀ × qⁿ. Elle modélise une **croissance exponentielle** : une évolution de t % par période donne q = 1 + t/100.",
+        "Plus généralement, uₙ = uₚ + (n − p)r pour une suite arithmétique et uₙ = uₚ × qⁿ⁻ᵖ pour une suite géométrique.",
+        "**1 + 2 + … + n = n(n + 1)/2** et, pour q ≠ 1, **1 + q + q² + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q)**.",
+        "Pour reconnaître la suite : différences uₙ₊₁ − uₙ constantes → arithmétique ; quotients uₙ₊₁/uₙ constants (termes non nuls) → géométrique."
+      ] },
+      { "type": "partie", "title": "Suites arithmétiques", "subtitle": "On ajoute toujours le même nombre" },
+      { "type": "propriete", "label": "Définition et propriété", "title": "Terme général d'une suite arithmétique", "text": "(uₙ) est arithmétique de raison r si, pour tout entier n, uₙ₊₁ = uₙ + r. Alors, pour tout n, uₙ = u₀ + nr, et pour tous entiers n et p, uₙ = uₚ + (n − p)r. Démonstration : u₁ = u₀ + r, u₂ = u₁ + r = u₀ + 2r… Pour arriver à uₙ, on a ajouté n fois r à u₀.", "example": "u₀ = 5 et r = 3 : uₙ = 5 + 3n, donc u₁₀ = 35. Les points (n ; uₙ) sont alignés sur la droite d'équation y = 3x + 5 : une suite arithmétique est la version « en escalier » d'une fonction affine." },
+      { "type": "liste", "title": "Sens de variation et limite", "items": [
+        "Si r > 0, la suite est strictement croissante ; si r < 0, strictement décroissante ; si r = 0, constante. En effet uₙ₊₁ − uₙ = r.",
+        "Si r > 0, les termes dépassent n'importe quel nombre : la suite tend vers +∞ ; si r < 0, elle tend vers −∞."
+      ] },
+      { "type": "propriete", "label": "Propriété", "title": "Somme des n premiers entiers", "text": "Pour tout entier n ≥ 1 : 1 + 2 + … + n = n(n + 1)/2. Démonstration : on écrit S = 1 + 2 + … + n puis S = n + (n − 1) + … + 1. En additionnant terme à terme, chaque colonne vaut n + 1 et il y a n colonnes : 2S = n(n + 1).", "example": "1 + 2 + … + 100 = 100 × 101/2 = 5 050. Plus généralement, une somme de termes consécutifs d'une suite arithmétique vaut (nombre de termes) × (premier terme + dernier terme)/2." },
+      { "type": "exemple", "title": "Retrouver une suite arithmétique et une somme", "statement": "(uₙ) est arithmétique avec u₃ = 11 et u₇ = 23. Déterminer la raison, u₀, uₙ puis la somme u₀ + u₁ + … + u₁₀.", "solution": "u₇ = u₃ + 4r, donc 23 = 11 + 4r et r = 3. u₀ = u₃ − 3r = 11 − 9 = 2, donc uₙ = 2 + 3n. u₁₀ = 32. La somme compte 11 termes : 11 × (2 + 32)/2 = 11 × 17 = 187." },
+      { "type": "partie", "title": "Suites géométriques", "subtitle": "On multiplie toujours par le même nombre" },
+      { "type": "propriete", "label": "Définition et propriété", "title": "Terme général d'une suite géométrique", "text": "(uₙ) est géométrique de raison q si, pour tout entier n, uₙ₊₁ = q × uₙ. Alors, pour tout n, uₙ = u₀ × qⁿ, et pour tous entiers n et p, uₙ = uₚ × qⁿ⁻ᵖ. Démonstration : u₁ = q × u₀, u₂ = q × u₁ = q² × u₀… Pour arriver à uₙ, on a multiplié n fois u₀ par q.", "example": "Un capital de 1 000 € placé à intérêts composés de 3 % par an vaut Cₙ = 1 000 × 1,03ⁿ euros au bout de n années : 1 030 € après un an, environ 1 060,90 € après deux ans." },
+      { "type": "tableau", "title": "Sens de variation de uₙ = u₀ × qⁿ quand u₀ > 0", "columns": ["Raison q", "Sens de variation", "Comportement (conjecturé)"], "rows": [
+        ["q > 1", "strictement croissante", "tend vers +∞"],
+        ["q = 1", "constante", "reste égale à u₀"],
+        ["0 < q < 1", "strictement décroissante", "tend vers 0"],
+        ["q < 0", "ni croissante ni décroissante (les signes alternent)", "pas de limite si q ≤ −1, tend vers 0 si −1 < q < 0"]
+      ] },
+      { "type": "propriete", "label": "Propriété", "title": "Somme des puissances de q", "text": "Pour tout réel q ≠ 1 et tout entier n : 1 + q + q² + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q). Démonstration : on pose S = 1 + q + … + qⁿ. Alors qS = q + q² + … + qⁿ⁺¹ et, en soustrayant, S − qS = 1 − qⁿ⁺¹, soit S(1 − q) = 1 − qⁿ⁺¹. On divise par 1 − q ≠ 0.", "example": "1 + 2 + 4 + … + 2¹⁰ = (1 − 2¹¹)/(1 − 2) = 2¹¹ − 1 = 2 047. Une somme de termes consécutifs d'une suite géométrique vaut (premier terme) × (1 − q^(nombre de termes))/(1 − q)." },
+      { "type": "formules", "title": "Récapitulatif", "items": [
+        { "formula": "uₙ₊₁ = uₙ + r ; uₙ = u₀ + nr ; uₙ = uₚ + (n − p)r", "legend": "Suite arithmétique de raison r." },
+        { "formula": "uₙ₊₁ = q × uₙ ; uₙ = u₀ × qⁿ ; uₙ = uₚ × qⁿ⁻ᵖ", "legend": "Suite géométrique de raison q." },
+        { "formula": "1 + 2 + … + n = n(n + 1)/2", "legend": "Somme des n premiers entiers non nuls." },
+        { "formula": "1 + q + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q)", "legend": "Pour q ≠ 1 ; il y a n + 1 termes." },
+        { "formula": "q = 1 + t/100", "legend": "Évolution de t % par période (t négatif pour une baisse)." }
+      ] },
+      { "type": "methode", "title": "Montrer qu'une suite est arithmétique ou géométrique", "steps": [
+        "Exprimer uₙ₊₁ en fonction de n (ou de uₙ).",
+        "Pour une suite arithmétique : calculer uₙ₊₁ − uₙ et montrer que le résultat ne dépend pas de n.",
+        "Pour une suite géométrique : écrire uₙ₊₁ sous la forme q × uₙ avec q indépendant de n (ou, si les termes ne sont pas nuls, montrer que uₙ₊₁/uₙ est constant).",
+        "Conclure en donnant la raison et le premier terme."
+      ], "example": "uₙ = 7 − 2n : uₙ₊₁ − uₙ = 7 − 2(n + 1) − 7 + 2n = −2. La suite est arithmétique de raison −2 et de premier terme 7. vₙ = 2ⁿ⁺¹/5 : vₙ₊₁ = 2ⁿ⁺²/5 = 2 × vₙ. La suite est géométrique de raison 2 et de premier terme v₀ = 2/5." },
+      { "type": "exemple", "title": "Utiliser une suite auxiliaire", "statement": "u₀ = 10 et uₙ₊₁ = 0,5uₙ + 3. On pose vₙ = uₙ − 6. Montrer que (vₙ) est géométrique, puis exprimer uₙ en fonction de n et conjecturer la limite de (uₙ).", "solution": "vₙ₊₁ = uₙ₊₁ − 6 = 0,5uₙ + 3 − 6 = 0,5uₙ − 3 = 0,5(uₙ − 6) = 0,5vₙ. (vₙ) est géométrique de raison 0,5 et de premier terme v₀ = 10 − 6 = 4. Donc vₙ = 4 × 0,5ⁿ et uₙ = vₙ + 6 = 6 + 4 × 0,5ⁿ. Comme 0,5ⁿ se rapproche de 0, (uₙ) semble tendre vers 6 : u₁ = 8, u₂ = 7, u₃ = 6,5, u₄ = 6,25." },
+      { "type": "exemple", "title": "Croissance linéaire ou exponentielle ?", "statement": "Un salaire de 2 000 € augmente chaque année soit de 50 € (offre A), soit de 2 % (offre B). On note aₙ et bₙ le salaire après n années. Exprimer aₙ et bₙ, puis trouver à partir de quelle année B devient plus avantageuse. On donne 1,02²² ≈ 1,5460 et 1,02²³ ≈ 1,5769.", "solution": "(aₙ) est arithmétique de raison 50 : aₙ = 2 000 + 50n. (bₙ) est géométrique de raison 1,02 : bₙ = 2 000 × 1,02ⁿ. Pour n = 22 : a₂₂ = 3 100 et b₂₂ ≈ 2 000 × 1,5460 = 3 092, donc A reste meilleure. Pour n = 23 : a₂₃ = 3 150 et b₂₃ ≈ 3 153,80, donc B est meilleure. B devient plus avantageuse à partir de la 23e année : une croissance exponentielle finit toujours par dépasser une croissance linéaire." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "uₙ = u₀ + nr si la suite commence à u₀ ; si elle commence à u₁, uₙ = u₁ + (n − 1)r et uₙ = u₁ × qⁿ⁻¹.",
+        "Compter le nombre de termes d'une somme : de u₀ à u₁₀, il y en a 11 ; de 1 à n, il y en a n.",
+        "Une hausse de 3 % par an donne q = 1,03, pas q = 3 ni q = 0,03.",
+        "Une suite géométrique de raison négative n'est pas monotone.",
+        "Ne pas confondre q × uₙ (géométrique) et uₙ + q (arithmétique)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "(uₙ) est arithmétique, u₀ = −3 et r = 4. Calculer u₁₀ puis u₀ + u₁ + … + u₁₀.", "answer": "u₁₀ = −3 + 10 × 4 = 37. La somme compte 11 termes : 11 × (−3 + 37)/2 = 11 × 17 = 187." },
+        { "question": "(uₙ) est géométrique, u₀ = 3 et q = 2. Calculer u₅ puis u₀ + u₁ + … + u₅.", "answer": "u₅ = 3 × 2⁵ = 96. Somme de 6 termes : 3 × (1 − 2⁶)/(1 − 2) = 3 × 63 = 189." },
+        { "question": "(uₙ) est géométrique de raison positive, avec u₂ = 12 et u₅ = 96. Trouver q et u₀.", "answer": "u₅ = u₂ × q³, donc q³ = 96/12 = 8 et q = 2. u₀ = u₂/q² = 12/4 = 3." },
+        { "question": "Une population de 2 000 bactéries diminue de 10 % par heure. Modéliser par une suite, puis calculer l'effectif après 3 heures.", "answer": "Baisse de 10 % : coefficient 0,9. pₙ = 2 000 × 0,9ⁿ (suite géométrique de raison 0,9). p₃ = 2 000 × 0,729 = 1 458 bactéries." },
+        { "question": "Calculer 1 + 3 + 5 + … + 99.", "answer": "Ce sont les termes de la suite arithmétique uₙ = 2n + 1 pour n allant de 0 à 49 : 50 termes. Somme = 50 × (1 + 99)/2 = 2 500." },
+        { "question": "u₀ = 1 et uₙ₊₁ = 0,5uₙ + 2. On pose vₙ = uₙ − 4. Montrer que (vₙ) est géométrique et en déduire uₙ en fonction de n.", "answer": "vₙ₊₁ = 0,5uₙ + 2 − 4 = 0,5(uₙ − 4) = 0,5vₙ : géométrique de raison 0,5, de premier terme v₀ = 1 − 4 = −3. Donc vₙ = −3 × 0,5ⁿ et uₙ = 4 − 3 × 0,5ⁿ. Vérification : u₁ = 4 − 1,5 = 2,5 = 0,5 × 1 + 2." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "(uₙ) est arithmétique avec u₀ = 4 et r = −2. Que vaut u₅ ?", "choix": ["−6", "−10", "14", "−128"], "reponse": 0, "explication": "u₅ = 4 + 5 × (−2) = −6." },
+    { "question": "(uₙ) est géométrique avec u₀ = 5 et q = 3. Que vaut u₃ ?", "choix": ["14", "45", "135", "15"], "reponse": 2, "explication": "u₃ = 5 × 3³ = 5 × 27 = 135." },
+    { "question": "Un loyer augmente de 2 % par an. La suite des loyers est :", "choix": ["arithmétique de raison 2", "géométrique de raison 1,02", "géométrique de raison 0,02", "arithmétique de raison 1,02"], "reponse": 1, "explication": "Une évolution à taux fixe se traduit par une multiplication par 1 + 0,02 = 1,02." },
+    { "question": "Que vaut 1 + 2 + … + 50 ?", "choix": ["2 500", "1 250", "2 550", "1 275"], "reponse": 3, "explication": "50 × 51/2 = 1 275." },
+    { "question": "Que vaut 1 + 3 + 9 + 27 + 81 ?", "choix": ["121", "243", "120", "81"], "reponse": 0, "explication": "Somme des puissances de 3 de 3⁰ à 3⁴ : (1 − 3⁵)/(1 − 3) = 242/2 = 121." },
+    { "question": "uₙ = 100 × 0,8ⁿ. La suite (uₙ) est :", "choix": ["strictement croissante", "constante", "strictement décroissante", "ni croissante ni décroissante"], "reponse": 2, "explication": "Géométrique de premier terme positif et de raison 0,8 comprise entre 0 et 1 : strictement décroissante." },
+    { "question": "Quelle suite est arithmétique ?", "choix": ["uₙ = n²", "uₙ = 5 − 4n", "uₙ = 2ⁿ", "uₙ = 1/n"], "reponse": 1, "explication": "uₙ₊₁ − uₙ = −4 pour tout n : arithmétique de raison −4." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Suite arithmétique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Suite_arithm%C3%A9tique" },
+    { "titre": "Suite géométrique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Suite_g%C3%A9om%C3%A9trique" }
+  ],
+  "videos": [
+    { "youtube": "05UHsy9G4M4", "titre": "Le cours : suites arithmétiques, suites géométriques", "chaine": "Yvan Monka", "minutes": 23 },
+    { "youtube": "zclZEPmFB64", "titre": "Les suites arithmétiques et géométriques", "chaine": "COACH-EXAM", "minutes": 8 }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

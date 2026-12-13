@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "id": "maths/listes-en-python",
+  "titre": "Algorithmique et programmation : les listes en Python",
+  "theme": "Algorithmique et programmation",
+  "resume": "Rappels sur les variables, les tests, les boucles et les fonctions, puis la notion nouvelle de 1re : la liste (création en extension, par ajouts ou en compréhension, indices, modification, parcours), avec des programmes commentés.",
+  "dureeMin": 40,
+  "motsCles": ["algorithmique", "Python", "liste", "liste en compréhension", "append", "indice", "boucle for", "boucle while", "fonction", "parcourir une liste", "programmation modulaire"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En 1re, on consolide les **variables**, l'**affectation** (notée ← en langage naturel, = en Python), les **instructions conditionnelles** (if), les **boucles** (for, while) et les **fonctions** (def … return).",
+        "La seule notion nouvelle est la **liste** : une suite ordonnée de valeurs, écrite entre crochets, par exemple L = [3, 7, 1].",
+        "Les **indices** commencent à **0** : L[0] est le premier élément, L[len(L) − 1] (ou L[-1]) le dernier ; len(L) donne le nombre d'éléments.",
+        "On crée une liste **en extension** ([2, 4, 6]), **par ajouts successifs** (L.append(x) dans une boucle) ou **en compréhension** ([k*k for k in range(5)]).",
+        "On **parcourt** une liste par ses indices (for i in range(len(L))) ou on **itère** directement sur ses éléments (for x in L).",
+        "**Programmation modulaire** : on découpe un problème en petites fonctions qu'on réutilise (une fonction moyenne sert à écrire une fonction variance)."
+      ] },
+      { "type": "partie", "title": "Rappels de seconde", "subtitle": "Variables, tests, boucles, fonctions" },
+      { "type": "tableau", "title": "Les instructions de base", "columns": ["Langage naturel", "Python", "Rôle"], "rows": [
+        ["a ← 5", "a = 5", "affectation : a prend la valeur 5"],
+        ["si a > 0 alors … sinon …", "if a > 0: … else: …", "instruction conditionnelle"],
+        ["pour k allant de 0 à n − 1", "for k in range(n):", "boucle bornée (n tours)"],
+        ["tant que u < 100", "while u < 100:", "boucle non bornée (on ne connaît pas le nombre de tours)"],
+        ["fonction f(x) … renvoyer y", "def f(x): … return y", "fonction avec paramètre et résultat"],
+        ["a = b ?", "a == b", "test d'égalité (ne pas confondre avec =)"]
+      ] },
+      { "type": "liste", "title": "Types de variables à connaître", "items": [
+        "**int** : entier (7, −3) ; **float** : nombre à virgule flottante (2.5 ; attention, Python écrit un point) ; 7 / 2 donne 3.5, toujours un float.",
+        "**str** : chaîne de caractères (\"bonjour\") ; **bool** : booléen, True ou False (résultat d'un test comme a > 0).",
+        "**list** : liste de valeurs, par exemple [1, 4, 9].",
+        "7 // 2 donne le quotient entier 3 et 7 % 2 le reste 1 : n % 2 == 0 teste si n est pair."
+      ] },
+      { "type": "partie", "title": "Les listes", "subtitle": "La notion nouvelle de 1re" },
+      { "type": "tableau", "title": "Manipuler une liste L", "columns": ["Instruction", "Effet", "Exemple avec L = [3, 7, 1, 9]"], "rows": [
+        ["len(L)", "nombre d'éléments", "4"],
+        ["L[i]", "élément d'indice i (de 0 à len(L) − 1)", "L[0] vaut 3, L[3] vaut 9"],
+        ["L[-1]", "dernier élément", "9"],
+        ["L[i] = v", "remplace l'élément d'indice i", "L[1] = 8 donne [3, 8, 1, 9]"],
+        ["L.append(v)", "ajoute v à la fin", "L.append(5) donne [3, 7, 1, 9, 5]"],
+        ["L.insert(i, v)", "insère v à l'indice i", "L.insert(0, 4) donne [4, 3, 7, 1, 9]"],
+        ["L.pop()", "retire le dernier élément et le renvoie", "renvoie 9, L devient [3, 7, 1]"],
+        ["del L[i]", "supprime l'élément d'indice i", "del L[0] donne [7, 1, 9]"],
+        ["L.remove(v)", "supprime la première occurrence de v", "L.remove(7) donne [3, 1, 9]"],
+        ["sum(L), max(L), min(L)", "somme, plus grand, plus petit élément", "20, 9, 1"]
+      ] },
+      { "type": "definitions", "title": "Trois façons de créer une liste", "items": [
+        { "term": "En extension", "definition": "On écrit tous les éléments : jours = [31, 28, 31, 30]. La liste vide s'écrit []." },
+        { "term": "Par ajouts successifs", "definition": "On part de la liste vide et on ajoute un élément à chaque tour de boucle avec append : c'est la méthode pour lister les termes d'une suite." },
+        { "term": "En compréhension", "definition": "On décrit les éléments par une formule, éventuellement avec une condition, comme un ensemble défini par une propriété : [k*k for k in range(1, 6)] donne [1, 4, 9, 16, 25] ; [k for k in range(1, 31) if k % 7 == 0] donne [7, 14, 21, 28]." }
+      ] },
+      { "type": "code", "title": "Liste des premiers termes d'une suite (ajouts successifs)", "language": "python", "code": "def termes(n):\n    u = 2              # premier terme u0\n    L = [u]\n    for k in range(n):\n        u = 0.5 * u + 3    # relation de récurrence\n        L.append(u)\n    return L\n\nprint(termes(4))   # [2, 4.0, 5.0, 5.5, 5.75]", "explanation": "La suite est définie par u₀ = 2 et uₙ₊₁ = 0,5uₙ + 3. La boucle fait n tours ; à chaque tour, on calcule le terme suivant et on l'ajoute à la fin de la liste. termes(4) renvoie les 5 termes u₀ à u₄." },
+      { "type": "code", "title": "Programmation modulaire : moyenne puis variance", "language": "python", "code": "def moyenne(L):\n    s = 0\n    for x in L:          # on itère sur les éléments\n        s = s + x\n    return s / len(L)\n\ndef variance(L):\n    m = moyenne(L)\n    return moyenne([(x - m) ** 2 for x in L])\n\nnotes = [12, 8, 15, 9, 16]\nprint(moyenne(notes), variance(notes))   # 12.0 10.0", "explanation": "La fonction variance réutilise la fonction moyenne : la variance est la moyenne des carrés des écarts à la moyenne. Ici les écarts sont 0, −4, 3, −3, 4, leurs carrés 0, 16, 9, 9, 16, de moyenne 50/5 = 10." },
+      { "type": "code", "title": "Parcourir une liste par ses indices", "language": "python", "code": "def positions(L, v):\n    P = []\n    for i in range(len(L)):   # i va de 0 à len(L) - 1\n        if L[i] == v:\n            P.append(i)\n    return P\n\nprint(positions([4, 10, 7, 10, 2], 10))   # [1, 3]", "explanation": "Quand on a besoin de la position d'un élément, on parcourt les indices i et on lit L[i]. La même fonction s'écrit en compréhension : [i for i in range(len(L)) if L[i] == v]." },
+      { "type": "methode", "title": "Écrire une fonction qui traite une liste", "steps": [
+        "Choisir le nom de la fonction, son paramètre (la liste) et ce qu'elle doit renvoyer.",
+        "Initialiser une variable résultat avant la boucle (0 pour une somme ou un compteur, [] pour une liste, L[0] pour un maximum).",
+        "Parcourir la liste : for x in L si seules les valeurs comptent, for i in range(len(L)) si les positions comptent.",
+        "Mettre à jour le résultat dans la boucle, puis le renvoyer avec return après la boucle (attention à l'indentation).",
+        "Tester la fonction à la main sur une petite liste."
+      ], "example": "Maximum d'une liste : def maximum(L): m = L[0], puis pour chaque x de L, si x > m alors m = x ; enfin return m. Avec [3, −1, 8, 8, 2], m vaut successivement 3, 3, 8, 8, 8 : la fonction renvoie 8." },
+      { "type": "attention", "title": "Erreurs classiques", "items": [
+        "Les indices commencent à 0 : une liste de 5 éléments a pour indices 0 à 4, et L[5] provoque une erreur.",
+        "range(n) va de 0 à n − 1 ; range(1, n + 1) va de 1 à n.",
+        "L.append(x) modifie la liste et ne renvoie rien : écrire L = L.append(x) efface la liste (L vaut alors None).",
+        "Ne pas confondre = (affectation) et == (test d'égalité).",
+        "Un return placé dans la boucle arrête la fonction dès le premier tour.",
+        "En Python, la virgule décimale s'écrit avec un point : 0.5 et non 0,5."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "On exécute : L = [] puis for k in range(5): L.append(2*k + 1). Que contient L ? Que donne ensuite M = [x for x in L if x > 4] et sum(M) ?", "answer": "k prend les valeurs 0, 1, 2, 3, 4, donc L = [1, 3, 5, 7, 9]. M garde les éléments strictement supérieurs à 4 : M = [5, 7, 9] et sum(M) = 21." },
+        { "question": "L = [3, 7, 1, 9]. Donner L après chacune de ces instructions exécutées dans l'ordre : L.append(5) ; L[1] = 8 ; L.pop() ; del L[0].", "answer": "[3, 7, 1, 9, 5], puis [3, 8, 1, 9, 5], puis [3, 8, 1, 9] (pop retire le dernier élément, 5), puis [8, 1, 9]." },
+        { "question": "Écrire en compréhension la liste des diviseurs positifs d'un entier n ≥ 1, puis donner le résultat pour n = 28.", "answer": "diviseurs = [d for d in range(1, n + 1) if n % d == 0]. Pour n = 28 : [1, 2, 4, 7, 14, 28]." },
+        { "question": "Écrire une fonction au_dessus(L) qui renvoie le nombre d'éléments de L strictement supérieurs à la moyenne de L, en réutilisant la fonction moyenne. Que renvoie au_dessus([12, 8, 15, 9, 16]) ?", "answer": "def au_dessus(L): m = moyenne(L) ; c = 0 ; pour chaque x de L, si x > m alors c = c + 1 ; return c. La moyenne vaut 12 ; seuls 15 et 16 sont strictement supérieurs, la fonction renvoie 2." },
+        { "question": "Que valent [1, 2, 3] + [4] et [1, 2, 3] * 2 en Python ?", "answer": "Le + met deux listes bout à bout : [1, 2, 3, 4]. Le * 2 répète la liste : [1, 2, 3, 1, 2, 3]. Ce ne sont pas des calculs sur les nombres." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "L = [5, 8, 2, 6]. Que vaut L[1] ?", "choix": ["5", "8", "2", "6"], "reponse": 1, "explication": "Les indices commencent à 0 : L[0] = 5 et L[1] = 8." },
+    { "question": "Que donne [k*k for k in range(4)] ?", "choix": ["[1, 4, 9, 16]", "[0, 1, 4, 9, 16]", "[0, 2, 4, 6]", "[0, 1, 4, 9]"], "reponse": 3, "explication": "range(4) donne 0, 1, 2, 3, dont les carrés sont 0, 1, 4, 9." },
+    { "question": "Quelle instruction ajoute 7 à la fin de la liste L ?", "choix": ["L.append(7)", "L = 7", "L[len(L)] = 7", "L.pop(7)"], "reponse": 0, "explication": "append ajoute un élément à la fin. L[len(L)] n'existe pas : erreur d'indice." },
+    { "question": "Si L contient 10 éléments, quel est l'indice du dernier ?", "choix": ["10", "11", "9", "0"], "reponse": 2, "explication": "Les indices vont de 0 à len(L) − 1 = 9." },
+    { "question": "Que renvoie len([4, 0, 4, 1]) ?", "choix": ["3", "4", "9", "5"], "reponse": 1, "explication": "len compte les éléments, doublons compris : il y en a 4." },
+    { "question": "Que contient [x for x in [3, 8, 1, 6] if x % 2 == 0] ?", "choix": ["[8, 6]", "[3, 1]", "[3, 8, 1, 6]", "[]"], "reponse": 0, "explication": "La condition x % 2 == 0 garde les nombres pairs : 8 et 6." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Tutoriel Python : structures de données, les listes (documentation officielle en français)", "url": "https://docs.python.org/fr/3/tutorial/datastructures.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

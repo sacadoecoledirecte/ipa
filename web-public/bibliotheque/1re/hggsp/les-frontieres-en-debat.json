@@ -1,0 +1,174 @@
+{
+  "format": 1,
+  "id": "hggsp/les-frontieres-en-debat",
+  "titre": "Les frontières en débat",
+  "theme": "Thème 3 : Étudier les divisions politiques du monde : les frontières",
+  "resume": "Reconnaître une frontière : la frontière germano-polonaise de 1939 à 1990, entre guerre et diplomatie. Dépasser les frontières : le droit de la mer, des règles communes à toutes les mers du globe (convention de Montego Bay, 1982).",
+  "dureeMin": 50,
+  "motsCles": ["frontière", "Oder-Neisse", "Pologne", "Allemagne", "Potsdam", "Willy Brandt", "Ostpolitik", "traité 2+4", "droit de la mer", "Montego Bay", "ZEE", "mer territoriale", "haute mer"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une frontière n'existe vraiment que lorsqu'elle est **reconnue** par les États voisins et par la communauté internationale : cette reconnaissance passe par la **guerre** ou par la **diplomatie**.",
+          "La **frontière germano-polonaise** est effacée en 1939 par l'invasion allemande, puis **déplacée vers l'ouest** en 1945 sur la ligne **Oder-Neisse**, ce qui entraîne l'expulsion de millions d'Allemands.",
+          "Elle est reconnue par la RDA en **1950**, par la RFA en **1970** (traité de Varsovie, **Ostpolitik** de Willy Brandt) et définitivement par l'Allemagne réunifiée en **1990** (traité « 2+4 », puis traité germano-polonais du 14 novembre 1990).",
+          "Le **droit de la mer** organise les espaces maritimes avec des **règles identiques** sur toutes les mers, quelle que soit la frontière : la **convention de Montego Bay** (1982) définit la mer territoriale (12 milles marins), la **zone économique exclusive** (200 milles) et la **haute mer**, libre et ouverte à tous.",
+          "Ce droit commun n'empêche pas les **conflits** (mer de Chine méridionale, Arctique, Méditerranée orientale), mais il fournit un cadre et des tribunaux pour les régler.",
+          "Les frontières sont donc des objets de **débats**, d'affrontements et de **négociations**, qui peuvent aboutir à des règles partagées."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment une frontière contestée finit-elle par être reconnue, et comment le droit international permet-il de dépasser les frontières sur les mers ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Reconnaissance d'une frontière", "definition": "Acceptation officielle d'un tracé par les États concernés, en général par un **traité** ratifié, qui rend la frontière légitime en droit international." },
+          { "term": "Ligne Oder-Neisse", "definition": "Frontière entre l'Allemagne et la Pologne depuis 1945, formée par l'Oder et la Neisse occidentale (Lusace)." },
+          { "term": "Ostpolitik", "definition": "« Politique à l'Est » du chancelier ouest-allemand **Willy Brandt** (1969-1974) : rapprochement avec l'URSS, la Pologne et la RDA, et reconnaissance des frontières issues de la guerre." },
+          { "term": "Expulsions (Vertreibung)", "definition": "Départs forcés de millions d'Allemands des territoires passés à la Pologne et d'autres pays d'Europe centrale et orientale après 1945." },
+          { "term": "Mille marin", "definition": "Unité de distance en mer : 1 mille marin = 1 852 mètres." },
+          { "term": "Mer territoriale", "definition": "Bande de mer de 12 milles marins au plus à partir de la côte, où l'État exerce sa pleine souveraineté (les navires étrangers y ont un droit de passage inoffensif)." },
+          { "term": "Zone économique exclusive (ZEE)", "definition": "Espace jusqu'à 200 milles marins des côtes, où l'État a des droits exclusifs sur les ressources (pêche, hydrocarbures, minerais), mais où la navigation reste libre." },
+          { "term": "Plateau continental", "definition": "Prolongement sous-marin du continent : l'État peut exploiter le sol et le sous-sol au-delà de 200 milles, jusqu'à 350 milles environ, s'il le prouve devant une commission de l'ONU." },
+          { "term": "Haute mer", "definition": "Espace au-delà des ZEE, libre et ouvert à tous les États (liberté de navigation, de pêche, de recherche)." },
+          { "term": "Zone internationale des fonds marins", "definition": "Fonds marins au-delà des plateaux continentaux, déclarés **patrimoine commun de l'humanité** et gérés par l'Autorité internationale des fonds marins (Kingston, Jamaïque)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Reconnaître la frontière : la frontière germano-polonaise de 1939 à 1990",
+        "subtitle": "Partie 1 · entre guerre et diplomatie"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1919", "event": "Le traité de Versailles recrée une **Pologne** indépendante, avec un accès à la mer (« corridor de Dantzig ») ; Dantzig devient ville libre." },
+          { "date": "23 août 1939", "event": "**Pacte germano-soviétique** : un protocole secret prévoit le partage de la Pologne." },
+          { "date": "Septembre 1939", "event": "Invasion de la Pologne par l'Allemagne (1er septembre) puis par l'URSS (17 septembre) : la Pologne disparaît de la carte." },
+          { "date": "Février 1945", "event": "Conférence de **Yalta** : la frontière orientale de la Pologne suivra à peu près la ligne Curzon ; la Pologne recevra des compensations à l'ouest." },
+          { "date": "Juillet-août 1945", "event": "Conférence de **Potsdam** : les territoires allemands à l'est de l'**Oder-Neisse** passent « sous administration polonaise » en attendant un traité de paix ; transferts de populations allemandes." },
+          { "date": "6 juillet 1950", "event": "**Traité de Zgorzelec** (Görlitz) : la RDA reconnaît la frontière Oder-Neisse." },
+          { "date": "7 décembre 1970", "event": "**Traité de Varsovie** : la RFA de **Willy Brandt** reconnaît la frontière ; le même jour, Brandt s'agenouille devant le monument aux héros du ghetto de Varsovie." },
+          { "date": "1975", "event": "**Acte final d'Helsinki** : les États européens reconnaissent l'inviolabilité des frontières." },
+          { "date": "12 septembre 1990", "event": "**Traité « 2+4 »** à Moscou : l'Allemagne réunifiée confirme ses frontières définitives." },
+          { "date": "14 novembre 1990", "event": "**Traité germano-polonais** de confirmation de la frontière, signé à Varsovie." },
+          { "date": "2004 et 2007", "event": "La Pologne entre dans l'Union européenne (2004) puis dans l'espace Schengen (fin 2007) : la frontière devient ouverte." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une frontière effacée puis déplacée par la guerre (1939-1945)",
+        "text": "Recréée en 1918-1919 après plus d'un siècle de disparition, la **Pologne** est revendiquée par l'Allemagne nazie, qui conteste le « corridor » donnant à la Pologne un accès à la Baltique. Par le **pacte germano-soviétique** (23 août 1939), Hitler et Staline se partagent secrètement le pays. L'invasion de **septembre 1939** efface la frontière : une partie de la Pologne est annexée au Reich, une autre devient le « Gouvernement général » occupé, l'est est annexé par l'URSS. Le pays subit une occupation d'une violence extrême et devient le lieu principal de la **Shoah**.\n\nÀ la fin de la guerre, les vainqueurs redessinent la carte. À **Yalta** (février 1945), Staline obtient de garder l'est de la Pologne ; en compensation, la Pologne est « **déplacée vers l'ouest** ». À **Potsdam** (juillet-août 1945), les territoires allemands situés à l'est de l'**Oder** et de la **Neisse** occidentale (Silésie, Poméranie, sud de la Prusse-Orientale) sont placés « sous administration polonaise » en attendant un traité de paix, qui ne sera jamais signé ; le nord de la Prusse-Orientale, avec Königsberg, devient soviétique (Kaliningrad). Breslau devient **Wrocław**, Stettin devient **Szczecin**, Dantzig devient **Gdańsk**.\n\nCe tracé s'accompagne d'immenses **déplacements de population** : plusieurs millions d'Allemands fuient ou sont expulsés de ces territoires (environ 12 millions pour l'ensemble de l'Europe centrale et orientale), tandis que des Polonais chassés des territoires annexés par l'URSS s'installent à leur place. La frontière est ainsi le résultat de la guerre et de la volonté des vainqueurs."
+      },
+      {
+        "type": "texte",
+        "title": "Une reconnaissance diplomatique progressive (1950-1990)",
+        "text": "Pendant la guerre froide, la frontière Oder-Neisse devient un enjeu entre les deux blocs. La **RDA**, alliée de l'URSS, la reconnaît dès le **traité de Zgorzelec** (6 juillet 1950), qui la présente comme une frontière « de paix et d'amitié ». La **RFA**, elle, la refuse : elle considère que seul un traité de paix avec une Allemagne réunifiée pourra fixer les frontières, et les associations d'Allemands expulsés pèsent dans sa vie politique.\n\nLe tournant vient avec l'**Ostpolitik** du chancelier social-démocrate **Willy Brandt**. Par le **traité de Varsovie** du **7 décembre 1970**, la RFA reconnaît que la ligne Oder-Neisse forme la frontière occidentale de la Pologne. Le même jour, Brandt s'agenouille devant le monument aux héros du ghetto de Varsovie : ce geste symbolique de reconnaissance des crimes nazis marque les esprits. En **1975**, l'Acte final d'Helsinki consacre l'**inviolabilité des frontières** en Europe.\n\nLa **réunification allemande** de 1990 rouvre la question : les Polonais craignent une remise en cause. Le **traité « 2+4 »** (les deux États allemands et les quatre vainqueurs), signé à Moscou le **12 septembre 1990**, affirme le caractère définitif des frontières de l'Allemagne unie. Le **14 novembre 1990**, l'Allemagne et la Pologne signent un traité qui **confirme la frontière**. Avec l'entrée de la Pologne dans l'Union européenne (2004) puis dans Schengen (2007), cette frontière née de la guerre devient une frontière ouverte de coopération."
+      },
+      {
+        "type": "partie",
+        "title": "Dépasser les frontières : le droit de la mer",
+        "subtitle": "Partie 2 · des règles identiques sur toutes les mers"
+      },
+      {
+        "type": "texte",
+        "title": "De la liberté des mers à la convention de Montego Bay",
+        "text": "Longtemps, la mer est restée en grande partie libre. En 1609, le juriste hollandais **Grotius** défend dans Mare liberum la **liberté des mers**. Les États ne contrôlent alors qu'une étroite bande côtière. Au XXe siècle, l'intérêt pour les ressources (pêche, pétrole offshore) pousse les États à étendre leurs droits : en 1945, les États-Unis revendiquent leur plateau continental ; en 1952, le Chili, le Pérou et l'Équateur réclament 200 milles de zone maritime.\n\nPour éviter l'anarchie, l'ONU organise de longues négociations qui aboutissent à la **convention des Nations unies sur le droit de la mer**, signée à **Montego Bay** (Jamaïque) le **10 décembre 1982** et entrée en vigueur le **16 novembre 1994**. Elle est souvent appelée la « constitution des océans ». Plus de 160 États l'ont ratifiée, mais pas les **États-Unis**, la **Turquie** ou **Israël**.\n\nSa grande nouveauté est d'appliquer des **règles identiques** à toutes les mers et à tous les océans : quel que soit le pays, la mesure se fait à partir des **lignes de base** de la côte, et les mêmes zones s'emboîtent. Plus on s'éloigne de la côte, moins l'État a de droits et plus la liberté domine. Au-delà des ZEE, la **haute mer** (près des deux tiers de la surface des océans) est ouverte à tous, et les grands fonds marins sont un **patrimoine commun de l'humanité**. Des institutions sont créées pour appliquer ce droit : le **Tribunal international du droit de la mer** (Hambourg), l'**Autorité internationale des fonds marins** (Kingston) et la **Commission des limites du plateau continental**."
+      },
+      {
+        "type": "tableau",
+        "title": "Les espaces maritimes selon la convention de Montego Bay",
+        "columns": ["Espace", "Largeur depuis la côte", "Droits de l'État côtier"],
+        "rows": [
+          ["Eaux intérieures", "En deçà des lignes de base (ports, baies)", "Souveraineté totale, comme sur la terre"],
+          ["Mer territoriale", "Jusqu'à 12 milles marins (environ 22 km)", "Souveraineté, mais droit de passage inoffensif des navires étrangers"],
+          ["Zone contiguë", "Jusqu'à 24 milles", "Contrôles douaniers, sanitaires, d'immigration"],
+          ["Zone économique exclusive", "Jusqu'à 200 milles (environ 370 km)", "Droits exclusifs sur les ressources ; navigation libre pour tous"],
+          ["Plateau continental étendu", "Au-delà de 200 milles, jusqu'à 350 milles environ, sur dossier", "Droits sur le sol et le sous-sol marins"],
+          ["Haute mer et Zone", "Au-delà des ZEE", "Aucun : liberté pour tous ; fonds marins patrimoine commun de l'humanité"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un droit commun qui n'efface pas les rivalités",
+        "text": "Le droit de la mer donne aux États côtiers d'immenses espaces : grâce à ses territoires d'outre-mer, la **France** possède une ZEE d'environ 10 millions de km², la deuxième du monde après celle des États-Unis. Mais il crée aussi des **conflits** quand les ZEE se chevauchent ou quand des États contestent les règles. En **mer de Chine méridionale**, la Chine revendique presque toute la mer à l'intérieur d'une « ligne en neuf traits » et construit des îles artificielles ; en **2016**, un tribunal arbitral saisi par les Philippines lui donne tort, mais Pékin refuse cette décision. En **Méditerranée orientale**, la Turquie conteste les ZEE de la Grèce et de Chypre, riches en gaz. Dans l'**Arctique**, le recul de la banquise attise les revendications sur les plateaux continentaux.\n\nLe droit de la mer continue d'évoluer pour protéger les océans : l'**accord sur la haute mer** (dit BBNJ), adopté à l'ONU en juin 2023 et entré en vigueur le 17 janvier 2026, permet de créer des aires marines protégées au-delà des juridictions nationales. Le droit international ne supprime pas les frontières maritimes, mais il les **encadre** par des règles communes et des tribunaux."
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « Comment les frontières sont-elles reconnues ou dépassées ? »",
+        "parts": [
+          { "title": "I. Des frontières imposées par la guerre", "points": ["A. 1939 : la frontière germano-polonaise effacée par l'invasion", "B. 1945 : une frontière déplacée vers l'ouest par les vainqueurs (Yalta, Potsdam)", "C. Des millions de personnes déplacées"] },
+          { "title": "II. Des frontières reconnues par la diplomatie", "points": ["A. La RDA (1950) et la RFA (1970, Ostpolitik) reconnaissent l'Oder-Neisse", "B. 1990 : traité 2+4 et traité germano-polonais", "C. D'une frontière de conflit à une frontière ouverte (UE, Schengen)"] },
+          { "title": "III. Des frontières dépassées par le droit de la mer", "points": ["A. De la liberté des mers à la convention de Montego Bay (1982)", "B. Des règles identiques sur toutes les mers : mer territoriale, ZEE, haute mer", "C. Un droit qui encadre les rivalités sans les supprimer (mer de Chine, Arctique)"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Étude critique d'un document : un traité",
+        "steps": [
+          "Je présente le traité : **signataires**, **date**, **lieu**, **contexte** (guerre froide, réunification…).",
+          "Je relève les **articles importants** et j'explique ce qu'ils changent.",
+          "Je replace le traité dans une **chronologie** : que reconnaît-il, que règle-t-il ?",
+          "Je montre sa **portée** (conséquences) et ses **limites** (ce qu'il ne règle pas, qui ne l'accepte pas).",
+          "Je réponds à la consigne dans une conclusion."
+        ],
+        "example": "Traité de Varsovie (7 décembre 1970) entre la RFA et la Pologne. Contexte : guerre froide, Ostpolitik de Willy Brandt, détente. Contenu : la RFA reconnaît la ligne Oder-Neisse comme frontière occidentale de la Pologne et renonce à toute revendication territoriale. Portée : réconciliation germano-polonaise, geste symbolique de Brandt au ghetto de Varsovie. Limite : la RFA précise que seule une Allemagne réunifiée pourra régler définitivement la question, ce qui sera fait en 1990."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne confonds pas la **RDA** (Allemagne de l'Est, qui reconnaît la frontière dès 1950) et la **RFA** (Allemagne de l'Ouest, qui la reconnaît en 1970).",
+          "À Potsdam, les territoires sont placés « sous administration polonaise » en attendant un traité de paix : la reconnaissance définitive n'intervient qu'en **1990**.",
+          "La ZEE n'est pas une zone de souveraineté totale : les autres États y gardent la **liberté de navigation**.",
+          "La convention de Montego Bay date de **1982**, mais elle n'entre en vigueur qu'en **1994** ; les États-Unis ne l'ont pas ratifiée."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les chiffres de la mer : **12** (mer territoriale), **24** (zone contiguë), **200** (ZEE), **350** (plateau étendu), en milles marins.",
+          "La frontière Oder-Neisse en quatre dates : 1945 (Potsdam), 1950 (RDA), 1970 (RFA), 1990 (Allemagne unie).",
+          "Le droit de la mer suit une règle simple : plus on s'éloigne de la côte, moins l'État a de droits."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi la frontière germano-polonaise est-elle déplacée vers l'ouest en 1945 ?", "answer": "À Yalta (février 1945), Staline obtient de conserver l'est de la Pologne, annexé en 1939. Pour compenser, les vainqueurs décident à Potsdam (juillet-août 1945) de placer sous administration polonaise les territoires allemands situés à l'est de l'Oder et de la Neisse (Silésie, Poméranie, sud de la Prusse-Orientale). C'est aussi une façon d'affaiblir l'Allemagne vaincue. Ce déplacement s'accompagne de l'expulsion de millions d'Allemands et de l'installation de Polonais venus de l'Est." },
+          { "question": "Explique le rôle de Willy Brandt dans la reconnaissance de la frontière Oder-Neisse.", "answer": "Chancelier de la RFA de 1969 à 1974, Willy Brandt mène l'Ostpolitik, une politique de rapprochement avec les pays de l'Est. Par le traité de Varsovie du 7 décembre 1970, la RFA reconnaît pour la première fois la ligne Oder-Neisse comme frontière occidentale de la Pologne. Le même jour, son agenouillement devant le monument aux héros du ghetto de Varsovie symbolise la reconnaissance des crimes nazis et ouvre la voie à la réconciliation." },
+          { "question": "Pourquoi la frontière germano-polonaise est-elle confirmée en 1990 ?", "answer": "La réunification allemande inquiète la Pologne, qui craint une remise en cause de la frontière, puisque la RFA avait toujours dit que seule une Allemagne réunie pourrait la fixer définitivement. Le traité 2+4 du 12 septembre 1990 affirme le caractère définitif des frontières de l'Allemagne unie, et le traité germano-polonais du 14 novembre 1990 confirme la ligne Oder-Neisse. La frontière est désormais reconnue par tous." },
+          { "question": "En quoi le droit de la mer permet-il de « dépasser les frontières » ?", "answer": "La convention de Montego Bay (1982) applique des règles identiques sur toutes les mers et tous les océans : chaque État côtier a une mer territoriale de 12 milles, une ZEE de 200 milles, mesurées de la même façon. Au-delà, la haute mer est libre pour tous et les grands fonds sont un patrimoine commun de l'humanité. Des tribunaux internationaux règlent les litiges. Le droit commun s'impose ainsi au-delà des frontières nationales, même si des États comme la Chine en mer de Chine méridionale contestent son application." },
+          { "question": "Question problématisée : les frontières sont-elles toujours le résultat de la force ?", "answer": "Souvent, les frontières naissent de la force : en 1939, l'invasion efface la Pologne ; en 1945, les vainqueurs déplacent la frontière germano-polonaise vers l'ouest. Mais une frontière doit être reconnue pour être stable : la diplomatie (traités de 1950, 1970 et 1990) transforme une frontière imposée en frontière acceptée, puis ouverte avec l'Union européenne. Le droit de la mer montre aussi que des règles communes négociées peuvent organiser les espaces au-delà des frontières. La force reste présente (mer de Chine), mais le droit et la négociation jouent un rôle décisif." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle conférence place les territoires allemands à l'est de l'Oder-Neisse sous administration polonaise ?", "choix": ["Yalta", "Potsdam", "Helsinki", "Munich"], "reponse": 1, "explication": "Potsdam (juillet-août 1945) ; Yalta avait prévu le principe de compensations à l'ouest." },
+    { "question": "Quand la RFA reconnaît-elle la frontière Oder-Neisse ?", "choix": ["En 1950", "En 1961", "En 1990", "En 1970"], "reponse": 3, "explication": "Par le traité de Varsovie du 7 décembre 1970 ; la RDA l'avait reconnue dès 1950." },
+    { "question": "Quel traité de 1990 fixe définitivement les frontières de l'Allemagne réunifiée ?", "choix": ["Le traité 2+4", "Le traité de Maastricht", "Le traité de Versailles", "Le traité de Rome"], "reponse": 0, "explication": "Signé à Moscou le 12 septembre 1990 par les deux Allemagnes et les quatre vainqueurs de 1945." },
+    { "question": "Quelle est la largeur maximale de la zone économique exclusive ?", "choix": ["12 milles marins", "24 milles marins", "200 milles marins", "350 milles marins"], "reponse": 2, "explication": "12 milles pour la mer territoriale, 24 pour la zone contiguë, 200 pour la ZEE." },
+    { "question": "Où a été signée la convention des Nations unies sur le droit de la mer en 1982 ?", "choix": ["À Montego Bay", "À New York", "À Genève", "À Hambourg"], "reponse": 0, "explication": "À Montego Bay, en Jamaïque, le 10 décembre 1982 ; Hambourg accueille le Tribunal international du droit de la mer." },
+    { "question": "Quel est le statut de la haute mer ?", "choix": ["Elle appartient à l'ONU", "Elle est partagée entre les grandes puissances", "Elle est libre et ouverte à tous les États", "Elle est interdite à la pêche"], "reponse": 2, "explication": "Liberté de navigation, de pêche et de recherche ; les grands fonds sont un patrimoine commun de l'humanité." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Convention des Nations unies sur le droit de la mer (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Convention_des_Nations_unies_sur_le_droit_de_la_mer" },
+    { "titre": "Ligne Oder-Neisse (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Ligne_Oder-Neisse" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

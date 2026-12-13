@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "id": "francais/chretien-de-troyes-le-chevalier-de-la-charrette",
+  "titre": "Chrétien de Troyes, Le Chevalier de la charrette",
+  "theme": "Le roman et le récit du Moyen Âge au XXIe siècle",
+  "resume": "Chrétien de Troyes et le roman courtois, le résumé des épisodes de Lancelot, l'amour courtois et l'héroïsme, les deux parcours (voie générale et voie technologique) et des pistes de dissertation.",
+  "dureeMin": 55,
+  "motsCles": ["Chrétien de Troyes", "Le Chevalier de la charrette", "Lancelot", "Guenièvre", "Méléagant", "amour courtois", "roman courtois", "invention de l'amour", "héroïsme et amour", "Moyen Âge"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Chrétien de Troyes**, poète du XIIe siècle, écrit **Lancelot ou le Chevalier de la charrette** entre **1176 et 1181** environ, à la demande de **Marie de Champagne**. Le roman est achevé par **Godefroi de Leigni**.",
+        "C'est un **roman en vers** (octosyllabes à rimes plates) écrit en **ancien français** ; le programme demande une **édition bilingue** (ancien français et traduction).",
+        "Intrigue : la reine **Guenièvre**, épouse du roi Arthur, est enlevée par **Méléagant** ; un chevalier d'abord sans nom, **Lancelot**, part la délivrer et accepte toutes les épreuves, même la **honte** de monter dans une charrette d'infamie.",
+        "Le roman met en scène l'**amour courtois** : le chevalier sert sa dame avec une obéissance totale ; l'amour devient la source de sa valeur héroïque, mais entre en conflit avec l'honneur et la raison.",
+        "Parcours : voie générale, **le roman et l'invention de l'amour** ; voie technologique, **héroïsme et amour**."
+      ] },
+      { "type": "partie", "title": "L'auteur et le contexte", "subtitle": "Le XIIe siècle" },
+      { "type": "texte", "title": "Chrétien de Troyes et la cour de Champagne", "text": "On sait peu de choses de **Chrétien de Troyes** (vers 1130 - vers 1185), sinon qu'il a vécu à la cour de **Champagne**, à Troyes, puis auprès du comte de Flandre. Il est l'inventeur du **roman arthurien** en français : Érec et Énide, Cligès, Yvain ou le Chevalier au lion, Lancelot ou le Chevalier de la charrette, Perceval ou le Conte du Graal (inachevé).\n\nDans le prologue, il explique que sa dame, **Marie de Champagne** (fille d'Aliénor d'Aquitaine et du roi Louis VII), lui a fourni la « matière » et le « sens » de l'œuvre, et que lui y a mis son travail. Ce sujet, l'amour adultère d'un chevalier pour la reine, vient des idéaux de la **fin'amor** chantée par les troubadours du Sud, que la cour de Champagne admirait.\n\nChrétien ne termine pas le roman : un clerc, **Godefroi de Leigni**, écrit la fin, à partir de l'emprisonnement de Lancelot dans une tour, avec l'accord de Chrétien. Il le signale dans les derniers vers : « Godefroiz de Leigni, li clers, / A parfinee La Charrete »." },
+      { "type": "definitions", "title": "Notions médiévales", "items": [
+        { "term": "Matière de Bretagne", "definition": "Ensemble des récits autour du roi **Arthur**, de la Table ronde, de Merlin et du Graal, venus des traditions celtiques." },
+        { "term": "Roman courtois", "definition": "Récit en vers du XIIe-XIIIe siècle qui raconte les aventures d'un chevalier, mêlant combats, merveilleux et amour, pour un public de cour." },
+        { "term": "Amour courtois (fin'amor)", "definition": "Code amoureux : le chevalier aime une dame souvent inaccessible (mariée, de rang supérieur), la sert comme un vassal sert son seigneur, se perfectionne par cet amour et lui obéit en tout." },
+        { "term": "Charrette", "definition": "Au Moyen Âge, elle servait à exposer les criminels à la honte publique, comme un pilori ambulant : y monter, c'est perdre son honneur." },
+        { "term": "Merveilleux", "definition": "Éléments surnaturels acceptés dans le récit : lit périlleux, pont de l'Épée, lions qui disparaissent, anneau magique." }
+      ] },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Résumé et personnages" },
+      { "type": "etapes", "title": "Les principaux épisodes", "steps": [
+        "À la cour d'Arthur, **Méléagant** annonce qu'il retient prisonniers des sujets du roi au royaume de **Gorre** ; **Keu**, le sénéchal, obtient d'escorter la reine pour le défier, mais il est vaincu et Guenièvre est emmenée.",
+        "Gauvain et un chevalier inconnu partent à sa recherche. Le chevalier, qui a perdu son cheval, rencontre un nain conduisant une **charrette** : il hésite **deux pas** avant d'y monter pour avoir des nouvelles de la reine. Amour l'emporte sur Raison.",
+        "Épreuves sur la route : le **lit périlleux**, le gué défendu, la demoiselle qui l'éprouve, le **peigne** de la reine avec ses cheveux d'or (il manque s'évanouir), la dalle du cimetière qu'il est seul à pouvoir soulever.",
+        "Pour entrer en Gorre, deux passages : Gauvain choisit le **pont sous l'eau**, Lancelot le **pont de l'Épée**, qu'il traverse mains et pieds nus, gravement blessé.",
+        "Combat contre Méléagant devant le roi **Bademagu**, père de celui-ci. La reine révèle enfin le nom du héros : **Lancelot du Lac**.",
+        "La reine reçoit froidement son sauveur : elle lui reproche d'avoir **hésité** avant de monter dans la charrette. Malentendus, faux bruits de mort, désespoir.",
+        "Réconciliation : **nuit d'amour** dans la chambre de la reine ; Lancelot s'est blessé aux doigts en arrachant les barreaux, et le sang sur les draps fait accuser Keu.",
+        "Au **tournoi de Noauz**, la reine lui ordonne de combattre « au pire » : il obéit et se couvre de ridicule, puis « au mieux » et triomphe.",
+        "Méléagant fait **emmurer** Lancelot dans une tour ; la sœur de Méléagant le délivre. Revenu à la cour d'Arthur, Lancelot tue Méléagant en combat singulier."
+      ] },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "Lancelot", "definition": "Chevalier d'une valeur exceptionnelle, longtemps anonyme (« le chevalier de la charrette »). Amant parfait, il obéit à sa dame jusqu'à l'humiliation." },
+        { "term": "Guenièvre", "definition": "Reine, épouse d'Arthur. Dame exigeante et capricieuse en apparence, elle met à l'épreuve l'amour de Lancelot." },
+        { "term": "Méléagant", "definition": "Fils du roi Bademagu, orgueilleux et déloyal, ravisseur de la reine : l'anti-chevalier." },
+        { "term": "Bademagu", "definition": "Roi de Gorre, sage et courtois, qui tente de modérer son fils." },
+        { "term": "Gauvain", "definition": "Neveu d'Arthur, modèle du chevalier accompli, mais qui échoue là où Lancelot réussit (pont sous l'eau)." },
+        { "term": "Keu", "definition": "Sénéchal d'Arthur, vantard et maladroit." },
+        { "term": "Arthur", "definition": "Roi de Logres, souverain affaibli qui laisse partir la reine par une promesse imprudente." }
+      ] },
+      { "type": "analyse", "title": "Scènes et procédés à connaître", "items": [
+        { "quote": "Godefroiz de Leigni, li clers, / A parfinee La Charrete", "device": "Signature finale du continuateur", "meaning": "Le roman a deux auteurs : Godefroi revendique la fin, ce qui rappelle que l'écriture médiévale est souvent collective." },
+        { "quote": "deux pas", "device": "Détail narratif (l'hésitation devant la charrette), débat allégorique entre Raison et Amour", "meaning": "Ce petit retard, que la reine lui reproche, montre l'exigence absolue de l'amour courtois : l'amant ne doit pas hésiter, même devant la honte." },
+        { "quote": "au noauz", "device": "Ordre paradoxal de la reine au tournoi de Noauz (en ancien français, « noauz » signifie « le pire »), jeu de mots sur le nom du lieu", "meaning": "Lancelot accepte de paraître lâche pour obéir : l'amour passe avant la gloire. Le roman interroge le rapport entre **héroïsme** et **soumission amoureuse**." }
+      ] },
+      { "type": "partie", "title": "Les parcours", "subtitle": "Voie générale et voie technologique" },
+      { "type": "texte", "title": "Voie générale : le roman et l'invention de l'amour", "text": "Le Chevalier de la charrette participe à l'**invention** d'une manière d'aimer qui a marqué toute la littérature occidentale : un amour **passion**, exclusif, qui transforme l'amant, le fait souffrir et donne sens à sa vie. Le roman lui-même, comme genre, se développe en racontant cet amour.\n\nPistes de lecture : **Tristan et Iseut** (XIIe siècle), amour fatal et adultère ; le **Roman de la Rose** de Guillaume de Lorris (XIIIe siècle), art d'aimer allégorique ; **La Princesse de Clèves** (1678), où l'héroïne renonce à la passion ; **Manon Lescaut** (1731) ; **Julie ou la Nouvelle Héloïse** (1761) ; Stendhal, **De l'amour** (1822) et la « cristallisation » ; **Belle du Seigneur** d'Albert Cohen (1968), qui montre l'usure de la passion." },
+      { "type": "texte", "title": "Voie technologique : héroïsme et amour", "text": "Le parcours interroge le lien entre la **prouesse** du chevalier et son **amour**. Chez Lancelot, l'amour est le moteur de l'héroïsme (il traverse le pont de l'Épée pour la reine), mais il l'oblige aussi à renoncer à l'honneur (la charrette, le tournoi « au pire »). Le héros courtois n'est plus seulement un guerrier : c'est un amant.\n\nPistes de lecture : **La Chanson de Roland** (vers 1100), héroïsme guerrier sans place pour l'amour ; **Tristan et Iseut** ; **Le Cid** de Corneille (1637), où Rodrigue doit choisir entre l'amour de Chimène et l'honneur de sa famille ; **Cyrano de Bergerac** d'Edmond Rostand (1897), héros qui aime en secret ; des récits et films d'aventure modernes où le héros combat pour celle ou celui qu'il aime." },
+      { "type": "plan", "title": "Piste de dissertation : « Lancelot est-il un héros ? »", "parts": [
+        { "title": "I. Un héros exceptionnel", "points": ["Des exploits surhumains : pont de l'Épée, lit périlleux, combats.", "Un élu : il soulève la dalle du cimetière, libère les captifs.", "Un modèle face à l'anti-chevalier Méléagant."] },
+        { "title": "II. Un héros paradoxal", "points": ["La honte de la charrette et l'anonymat.", "La soumission totale à la reine, jusqu'au ridicule (tournoi de Noauz).", "Les évanouissements et le désespoir amoureux."] },
+        { "title": "III. Un nouveau type de héros : le héros amoureux", "points": ["L'amour comme source de la prouesse.", "Une héroïsation de l'humilité et de la fidélité.", "Un modèle qui inspire la littérature romanesque jusqu'à nos jours."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Le héros reste **anonyme** pendant toute la première moitié du roman : c'est voulu, il n'existe d'abord que par son amour et ses actes.",
+        "L'amour de Lancelot et Guenièvre est **adultère** : la courtoisie célèbre un amour hors mariage, ce qui crée des tensions morales.",
+        "Ne confonds pas Le Chevalier de la charrette (Lancelot) et Yvain ou le Chevalier au lion, écrit à la même époque.",
+        "Cite le texte **dans la traduction** de ton édition bilingue, en indiquant éventuellement le vers en ancien français."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Pourquoi monter dans la charrette est-il un déshonneur ?", "answer": "Au Moyen Âge, la charrette servait à promener les **criminels** condamnés pour les exposer à la honte publique. Un chevalier qui y monte perd sa réputation : les gens qui le voient passer l'insultent. Lancelot accepte cette honte par amour pour la reine." },
+        { "question": "Pourquoi la reine accueille-t-elle froidement Lancelot ?", "answer": "Parce qu'il a **hésité deux pas** avant de monter dans la charrette : il a écouté un moment la Raison (la peur de la honte) avant d'obéir à l'Amour. Selon le code courtois, un amant parfait ne doit avoir aucune hésitation." },
+        { "question": "En quoi l'épisode du tournoi de Noauz est-il révélateur ?", "answer": "La reine ordonne à Lancelot de combattre « au pire » : il fait semblant d'être lâche et se fait moquer de tous. Puis, sur un nouvel ordre, il combat « au mieux » et triomphe. L'épisode montre que l'amour courtois exige une **obéissance absolue** et que la gloire du chevalier dépend de sa dame." },
+        { "question": "Sujet (voie générale) : « Peut-on dire que Le Chevalier de la charrette invente une nouvelle manière d'aimer ? » Donne une problématique et un plan.", "answer": "Problématique : en quoi l'amour de Lancelot pour Guenièvre définit-il un modèle amoureux nouveau, et avec quelles limites ? I. Un amour total et exclusif qui transforme le héros (épreuves, obéissance, culte de la dame). II. Un amour qui bouleverse les valeurs chevaleresques (honte assumée, rivalité avec l'honneur, adultère). III. Un modèle durable mais ambigu, repris et discuté par la littérature (Tristan, La Princesse de Clèves, Stendhal)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui a commandé le roman à Chrétien de Troyes ?", "choix": ["Aliénor d'Aquitaine", "Marie de Champagne", "Le roi Arthur", "Philippe Auguste"], "reponse": 1, "explication": "Marie de Champagne, fille d'Aliénor d'Aquitaine et de Louis VII." },
+    { "question": "Qui enlève la reine Guenièvre ?", "choix": ["Keu", "Bademagu", "Méléagant", "Gauvain"], "reponse": 2, "explication": "Méléagant, fils du roi de Gorre." },
+    { "question": "Quel pont traverse Lancelot ?", "choix": ["Le pont de l'Épée", "Le pont sous l'eau", "Le pont-levis de Camelot", "Le pont de Gorre"], "reponse": 0, "explication": "Le pont de l'Épée, qu'il franchit en se blessant ; Gauvain prend le pont sous l'eau." },
+    { "question": "Qui a achevé le roman ?", "choix": ["Marie de France", "Béroul", "Guillaume de Lorris", "Godefroi de Leigni"], "reponse": 3, "explication": "Le clerc Godefroi de Leigni, avec l'accord de Chrétien." },
+    { "question": "Que reproche Guenièvre à Lancelot ?", "choix": ["D'avoir tué Keu", "D'avoir hésité avant de monter dans la charrette", "D'être arrivé trop tard", "D'avoir aimé une autre femme"], "reponse": 1, "explication": "Il a hésité « deux pas » : l'amant courtois ne doit jamais hésiter." },
+    { "question": "Quel est le parcours de la voie technologique ?", "choix": ["Le roman et l'invention de l'amour", "Anatomie des passions", "Héroïsme et amour", "Mensonge et comédie"], "reponse": 2, "explication": "Voie technologique : « héroïsme et amour » ; voie générale : « le roman et l'invention de l'amour »." },
+    { "question": "En quels vers est écrit le roman ?", "choix": ["Octosyllabes", "Alexandrins", "Décasyllabes", "Vers libres"], "reponse": 0, "explication": "Des octosyllabes à rimes plates, vers habituel du roman courtois." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Le Chevalier de la charrette : l'œuvre, le parcours, voie générale (Éduscol)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra26lyceeg1francaischretientroyesoeuvreparcourspdf-126008.pdf" },
+    { "titre": "Lancelot ou le Chevalier de la charrette (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Lancelot_ou_le_Chevalier_de_la_charrette" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

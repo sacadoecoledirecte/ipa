@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "id": "allemand/la-place-du-verbe",
+  "titre": "La place du verbe et l'ordre des mots",
+  "theme": "Grammaire",
+  "resume": "Verbe conjugué en 2e position, « parenthèse » verbale, verbe à la fin dans la subordonnée, subordonnée en tête de phrase, coordination, place de nicht et des compléments, verbes à particule séparable ou inséparable. Règles, tableaux, pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["place du verbe", "ordre des mots", "verbe en deuxième position", "inversion", "subordonnée", "verbe à la fin", "particule séparable", "préfixe inséparable", "place de nicht", "conjonctions de coordination"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Dans la phrase déclarative, le **verbe conjugué est toujours en 2e position**. Si la 1re place est occupée par autre chose que le sujet (un complément, un adverbe, une subordonnée), le sujet passe **après** le verbe : Heute **fahre ich** nach Berlin.",
+        "Les autres parties du verbe (participe II, infinitif, particule séparable) vont **à la fin** : c'est la **parenthèse verbale** (Satzklammer). Ich **habe** gestern einen Film **gesehen**. Der Zug **kommt** um acht Uhr **an**.",
+        "Dans la **subordonnée** (dass, weil, wenn, obwohl, als, relative…), le **verbe conjugué va à la fin** : …, weil ich keine Zeit **habe**.",
+        "Une subordonnée placée **en tête** compte comme 1re place : le verbe principal vient **juste après la virgule** : Wenn es regnet, **bleiben** wir zu Hause."
+      ] },
+      { "type": "tableau", "title": "Les places dans la phrase déclarative", "columns": ["1re place", "2e place : verbe conjugué", "Milieu", "Fin : 2e partie du verbe"], "rows": [
+        ["Ich", "lerne", "seit drei Jahren Deutsch.", ""],
+        ["Seit drei Jahren", "lerne", "ich Deutsch.", ""],
+        ["Meine Großeltern", "sind", "1964 nach Köln", "gezogen."],
+        ["1964", "sind", "meine Großeltern nach Köln", "gezogen."],
+        ["Viele Deutsche", "wanderten", "im 19. Jahrhundert nach Amerika", "aus."],
+        ["Wir", "müssen", "die Natur besser", "schützen."],
+        ["Weil es regnet,", "bleiben", "wir heute zu Hause.", ""]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les phrases où le verbe est en 1re position", "text": "Le verbe conjugué ouvre la phrase dans : la **question fermée** (réponse oui / non) : **Kommst** du mit? ; l'**impératif** : **Hör** mal zu! / **Kommen** Sie bitte herein! ; et, à l'écrit soutenu, la **condition sans wenn** : **Hätte** ich Zeit, würde ich kommen (à reconnaître).", "example": "Wohnst du in Berlin? – Ja. / Wo wohnst du? – In Berlin. (Avec un mot interrogatif, le verbe est en 2e position.)" },
+      { "type": "propriete", "label": "Règle", "title": "Le verbe à la fin dans la subordonnée", "text": "Dans une subordonnée, le verbe **conjugué** est en **dernière** position, après l'infinitif ou le participe : …, dass er nach Berlin **gezogen ist** ; …, weil sie nicht **kommen kann**. Le verbe à particule séparable reste **soudé** : …, wenn der Zug **ankommt**. La subordonnée est toujours séparée par une **virgule**.", "example": "Ich weiß, dass Robert Koch 1882 den Tuberkulose-Erreger entdeckt hat. Obwohl sie keine Kolonien mehr hatte, blieb Deutschland eine Großmacht." },
+      { "type": "tableau", "title": "Coordonner ou subordonner ?", "columns": ["Type de mot", "Exemples", "Effet sur le verbe"], "rows": [
+        ["Conjonctions de coordination (place 0)", "und, aber, oder, denn, sondern", "aucun : l'ordre normal continue. …, **denn** ich **habe** keine Zeit."],
+        ["Adverbes de liaison (1re place)", "deshalb, deswegen, trotzdem, dann, danach, außerdem, also, sonst", "inversion : le verbe suit. …, **deshalb bleibe** ich zu Hause."],
+        ["Conjonctions de subordination", "dass, ob, weil, da, wenn, als, obwohl, bevor, nachdem, damit, während, seit(dem), bis, so dass", "verbe conjugué à la fin. …, **weil** ich keine Zeit **habe**."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "L'ordre des compléments au milieu de la phrase", "text": "Les **pronoms** viennent avant les **noms**. Entre deux pronoms : **accusatif avant datif** (Ich gebe **es ihm**). Entre deux noms : **datif avant accusatif** (Ich gebe **dem Kind das Buch**).\nPour les compléments circonstanciels, l'ordre habituel est : **temps – cause – manière – lieu** (« TeKaMoLo ») : Ich fahre **morgen wegen der Arbeit mit dem Zug nach Berlin**.", "example": "Der Lehrer erklärt den Schülern die Regel. → Der Lehrer erklärt sie ihnen." },
+      { "type": "propriete", "label": "Règle", "title": "La place de nicht", "text": "Pour nier **toute la phrase**, **nicht** se place le plus loin possible, mais **avant** la 2e partie du verbe, avant l'adjectif attribut et avant les compléments de lieu ou de direction : Ich habe ihn **nicht** gesehen. Das ist **nicht** richtig. Er fährt **nicht** nach Berlin.\nPour nier **un seul élément**, nicht se place juste devant lui, souvent avec **sondern** : **Nicht** ich habe angerufen, **sondern** mein Bruder.", "example": "Ich kenne den Film nicht. Ich bin nicht müde. Wir fahren nicht mit dem Auto, sondern mit dem Fahrrad." },
+      { "type": "tableau", "title": "Particules séparables et préfixes inséparables", "columns": ["Forme", "Séparables (accentués)", "Inséparables (non accentués)"], "rows": [
+        ["Exemples", "ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, weg-, zu-, zurück-, fern-", "be-, emp-, ent-, er-, ge-, miss-, ver-, zer-"],
+        ["Présent", "Er **wandert** nach Kanada **aus**.", "Er **verlässt** seine Heimat."],
+        ["Participe II", "aus**ge**wandert, an**ge**kommen", "verlassen, entdeckt, erfunden (pas de ge-)"],
+        ["Infinitif avec zu", "aus**zu**wandern", "**zu** verlassen"],
+        ["Subordonnée", "…, weil er **auswandert**.", "…, weil er seine Heimat **verlässt**."]
+      ] },
+      { "type": "definitions", "title": "Le sens de quelques particules (programme de 1re)", "items": [
+        { "term": "aus- (hors de)", "definition": "**aus/wandern** : émigrer ; **aus/leben** : vivre pleinement (seine Identität frei ausleben) ; **aus/steigen** : descendre, quitter (aus dem bürgerlichen Leben aussteigen)." },
+        { "term": "ein- (dans)", "definition": "**ein/wandern** : immigrer ; **ein/führen** : introduire ; **ein/treten** : entrer (in eine Partei eintreten)." },
+        { "term": "zurück- (en arrière)", "definition": "**zurück/kommen** : revenir ; **sich zurück/halten** : se retenir, rester en retrait ; **zurück/geben** : rendre." },
+        { "term": "um- (changement)", "definition": "**um/ziehen** : déménager ; **um/denken** : changer de façon de penser." }
+      ] },
+      { "type": "methode", "title": "Construire une phrase complexe sans erreur de place", "steps": [
+        "J'écris d'abord la phrase principale dans l'ordre simple : sujet + verbe conjugué + compléments + fin du verbe.",
+        "Si je mets un autre élément en 1re place, je fais passer le sujet après le verbe conjugué.",
+        "Pour la subordonnée, j'écris la conjonction, le sujet, les compléments, puis le verbe conjugué en dernier.",
+        "Si la subordonnée est en tête, j'enchaîne directement : virgule, verbe conjugué de la principale, sujet.",
+        "Je vérifie la parenthèse : participe, infinitif ou particule bien à la fin."
+      ], "example": "« Comme il voulait trouver du travail, mon grand-père a quitté la Turquie en 1965. » → Weil er Arbeit finden wollte, hat mein Großvater 1965 die Türkei verlassen." },
+      { "type": "attention", "title": "", "items": [
+        "Jamais deux éléments avant le verbe conjugué : « Heute ich fahre » est faux, on écrit **Heute fahre ich**.",
+        "**Denn** et **weil** veulent tous deux dire « car / parce que », mais **denn** ne change pas l'ordre (…, denn er **ist** krank) alors que **weil** rejette le verbe à la fin (…, weil er krank **ist**).",
+        "**Trotzdem** et **deshalb** sont des adverbes, pas des conjonctions de subordination : …, trotzdem **gehe** ich hin.",
+        "Dans la subordonnée, le verbe conjugué vient **après** l'infinitif ou le participe : …, dass er kommen **kann** (et non « kann kommen »)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Commencez par le complément souligné : « Viele Menschen kamen 2015 nach Deutschland. » (2015)", "answer": "**2015 kamen viele Menschen nach Deutschland.** Le verbe reste en 2e position, le sujet passe derrière." },
+        { "question": "Reliez avec weil, puis avec denn : « Er lernt Deutsch. Er möchte in Wien studieren. »", "answer": "**Er lernt Deutsch, weil er in Wien studieren möchte.** / **Er lernt Deutsch, denn er möchte in Wien studieren.**" },
+        { "question": "Reliez en commençant par la subordonnée : « Obwohl … (sie hat wenig Geld) – sie reist viel. »", "answer": "**Obwohl sie wenig Geld hat, reist sie viel.** Verbe à la fin dans la subordonnée, puis verbe principal juste après la virgule." },
+        { "question": "Mettez au parfait : « Der Zug kommt pünktlich an. » puis intégrez-la après « Ich hoffe, dass … ».", "answer": "**Der Zug ist pünktlich angekommen.** → **Ich hoffe, dass der Zug pünktlich angekommen ist.** Participe d'un verbe séparable : an-ge-kommen ; auxiliaire conjugué en dernier dans la subordonnée." },
+        { "question": "Remplacez les noms par des pronoms : « Ich zeige meinem Freund das Foto. »", "answer": "**Ich zeige es ihm.** Deux pronoms : accusatif (es) avant datif (ihm)." },
+        { "question": "Niez la phrase : « Ich habe den Film gesehen. » puis « Wir fahren mit dem Auto (… mit dem Fahrrad). »", "answer": "**Ich habe den Film nicht gesehen.** / **Wir fahren nicht mit dem Auto, sondern mit dem Fahrrad.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle phrase est correcte ?", "choix": ["Morgen fahre ich nach Wien.", "Morgen ich fahre nach Wien.", "Morgen ich nach Wien fahre.", "Fahre morgen ich nach Wien."], "reponse": 0, "explication": "Le verbe conjugué est en 2e position ; le sujet passe après lui." },
+    { "question": "Complétez : « Ich weiß, dass er nicht … »", "choix": ["kann kommen", "kommen kann", "kann zu kommen", "kommt kann"], "reponse": 1, "explication": "Dans la subordonnée, le verbe conjugué (kann) vient en dernier, après l'infinitif." },
+    { "question": "Quel mot NE rejette PAS le verbe à la fin ?", "choix": ["weil", "obwohl", "denn", "dass"], "reponse": 2, "explication": "Denn est une conjonction de coordination : l'ordre de la phrase ne change pas." },
+    { "question": "Quel est le participe II de « auswandern » ?", "choix": ["geauswandert", "auswandert", "ausgewandern", "ausgewandert"], "reponse": 3, "explication": "Particule séparable : ge- se place entre la particule et le verbe." },
+    { "question": "Complétez : « Wenn es regnet, … »", "choix": ["wir bleiben zu Hause", "bleiben wir zu Hause", "wir zu Hause bleiben", "zu Hause wir bleiben"], "reponse": 1, "explication": "La subordonnée occupe la 1re place : le verbe principal suit immédiatement." },
+    { "question": "Quel préfixe est inséparable ?", "choix": ["an-", "auf-", "ver-", "zurück-"], "reponse": 2, "explication": "Be-, emp-, ent-, er-, ge-, miss-, ver-, zer- sont inséparables : er verlässt, participe II verlassen (sans ge-)." },
+    { "question": "Remplacez par des pronoms : « Ich gebe dem Kind das Buch. »", "choix": ["Ich gebe ihm es.", "Ich gebe es ihm.", "Ich gebe es ihn.", "Ich ihm es gebe."], "reponse": 1, "explication": "Deux pronoms : l'accusatif (es) avant le datif (ihm)." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Wörterbuch der Konnektoren (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/konnektoren" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

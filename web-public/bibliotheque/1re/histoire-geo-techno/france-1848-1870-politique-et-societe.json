@@ -1,0 +1,240 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno/france-1848-1870-politique-et-societe",
+  "titre": "Politique et société en France sous la Deuxième République et le Second Empire (1848-1870)",
+  "theme": "Histoire · Thème 2 : Les transformations de la France de 1848 à 1870",
+  "resume": "1848 et le suffrage universel masculin, la rupture de juin 1848, le coup d'État et l'Empire autoritaire, l'industrialisation et l'urbanisation, la chute de l'Empire en 1870. Sujets d'étude : Victor Hugo et Schneider au Creusot.",
+  "dureeMin": 45,
+  "motsCles": ["Deuxième République", "Second Empire", "1848", "suffrage universel masculin", "Napoléon III", "coup d'État 1851", "industrialisation", "Victor Hugo", "Schneider", "Le Creusot", "droit de grève", "Haussmann"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En **février 1848**, une révolution renverse la monarchie de Juillet : la **Deuxième République** instaure le **suffrage universel masculin** (mars 1848) et **abolit l'esclavage** (27 avril 1848).",
+          "En **juin 1848**, la fermeture des Ateliers nationaux provoque une insurrection ouvrière écrasée par l'armée : c'est une **rupture** entre la République et une partie des ouvriers.",
+          "Élu président en décembre 1848, **Louis-Napoléon Bonaparte** fait un **coup d'État** le **2 décembre 1851** puis rétablit l'Empire en 1852 : il devient **Napoléon III**. Le **Second Empire** est d'abord un **régime autoritaire**, puis se libéralise à partir de 1860.",
+          "Sous le Second Empire, la France s'**industrialise** et s'**urbanise** : chemins de fer, banques, sidérurgie, grands travaux d'Haussmann à Paris. Les ouvriers obtiennent le **droit de grève** en **1864**.",
+          "La défaite contre la Prusse à **Sedan** (2 septembre 1870) fait tomber l'Empire : la République est proclamée le **4 septembre 1870**, et l'**Empire allemand** naît en janvier 1871."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la vie politique française oscille-t-elle entre République et Empire de 1848 à 1870, alors que l'économie et la société se transforment profondément ?"
+      },
+      {
+        "type": "partie",
+        "title": "1848 : l'affirmation des principes démocratiques",
+        "subtitle": "La Deuxième République"
+      },
+      {
+        "type": "texte",
+        "title": "Le « printemps » de la République",
+        "text": "Du **22 au 24 février 1848**, une révolution parisienne chasse le roi Louis-Philippe. Un **Gouvernement provisoire** (avec le poète Lamartine, le socialiste Louis Blanc) proclame la **République** et prend de grandes mesures démocratiques et sociales.\n\nLe **suffrage universel masculin** est instauré par un décret du **5 mars 1848** : le nombre d'électeurs passe d'environ 250 000 hommes (suffrage censitaire) à plus de 9 millions. Les libertés de la presse et de réunion sont rétablies. Le **27 avril 1848**, à l'initiative de **Victor Schœlcher**, l'**esclavage est aboli** dans les colonies françaises. Pour lutter contre le chômage, le gouvernement crée les **Ateliers nationaux**, qui donnent du travail aux chômeurs parisiens.\n\nEn avril 1848, les Français élisent une Assemblée constituante dominée par les républicains modérés et les conservateurs : les campagnes, majoritaires, se méfient des idées socialistes parisiennes."
+      },
+      {
+        "type": "texte",
+        "title": "La rupture de juin 1848 et la fin de la République",
+        "text": "En juin 1848, l'Assemblée décide de fermer les Ateliers nationaux, jugés coûteux. Du **23 au 26 juin 1848**, les ouvriers parisiens se soulèvent : l'insurrection est écrasée par l'armée du général **Cavaignac**. On compte plusieurs milliers de morts, des milliers d'arrestations et de nombreuses déportations en Algérie. Cette **rupture** éloigne durablement une partie des ouvriers de la République modérée.\n\nLa Constitution du 4 novembre 1848 confie le pouvoir exécutif à un **président élu pour quatre ans au suffrage universel masculin**. Le **10 décembre 1848**, **Louis-Napoléon Bonaparte**, neveu de Napoléon Ier, est élu avec environ 74 % des voix grâce au prestige de son nom et au vote paysan.\n\nL'Assemblée élue en 1849, dominée par les conservateurs du « parti de l'Ordre », restreint les libertés : la loi Falloux (1850) favorise l'enseignement catholique et la **loi du 31 mai 1850** prive environ trois millions d'hommes du droit de vote. Ne pouvant se représenter, le président fait un **coup d'État le 2 décembre 1851** : l'Assemblée est dissoute, la résistance républicaine réprimée (Paris, campagnes du Sud-Est), puis un **plébiscite** approuve massivement son coup de force."
+      },
+      {
+        "type": "partie",
+        "title": "Le Second Empire : un régime autoritaire qui se libéralise",
+        "subtitle": "1852-1870"
+      },
+      {
+        "type": "tableau",
+        "title": "Deux temps de l'Empire",
+        "columns": ["", "Empire autoritaire (1852-1860)", "Empire libéral (1860-1870)"],
+        "rows": [
+          ["Pouvoir", "L'empereur concentre le pouvoir ; le Corps législatif, élu au suffrage universel masculin, a peu de pouvoirs", "Le Corps législatif gagne des droits ; en janvier 1870, Émile Ollivier forme un gouvernement responsable devant lui"],
+          ["Élections", "Candidatures officielles soutenues par les préfets ; plébiscites", "Progrès de l'opposition républicaine aux élections de 1863 et 1869"],
+          ["Libertés", "Presse surveillée et censurée, opposants exilés (Victor Hugo)", "Droit de grève (1864), lois libérales sur la presse et les réunions (1868)"],
+          ["Soutiens", "Paysans, Église, milieux d'affaires", "L'empereur cherche le soutien des ouvriers et des libéraux ; plébiscite de mai 1870 largement favorable"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Une économie et une société transformées",
+        "items": [
+          "**Chemins de fer** : le réseau passe d'environ 3 200 km en 1851 à près de 17 000 km vers 1870 ; les grandes gares parisiennes deviennent le cœur d'un réseau en étoile.",
+          "**Industrialisation** : essor de la sidérurgie, des mines, de la mécanique et du textile ; de grandes entreprises se développent, comme **Schneider** au Creusot.",
+          "**Banques et commerce** : nouvelles banques de dépôt et d'affaires (Crédit lyonnais en 1863, Société générale en 1864), premiers grands magasins (Le Bon Marché) ; traité de libre-échange avec le Royaume-Uni (1860).",
+          "**Urbanisation** : l'exode rural fait grandir les villes. À Paris, le préfet **Haussmann** (1853-1870) perce de larges avenues, construit égouts, parcs et immeubles : la ville est modernisée, mais les ouvriers sont repoussés vers les quartiers périphériques.",
+          "**Monde ouvrier** : longues journées de travail, bas salaires, logements insalubres ; la **loi du 25 mai 1864** supprime le délit de coalition et reconnaît de fait le **droit de grève**. L'Association internationale des travailleurs est fondée à Londres en 1864.",
+          "**Vitrines de la modernité** : expositions universelles de Paris (1855 et 1867), inauguration du canal de Suez (1869)."
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "La chute du Second Empire (1870)",
+        "steps": [
+          "La Prusse de Bismarck veut unifier l'Allemagne autour d'elle.",
+          "Une crise diplomatique (dépêche d'Ems) pousse la France à déclarer la guerre à la Prusse le **19 juillet 1870**.",
+          "L'armée française, mal préparée, est battue ; Napoléon III est fait prisonnier à **Sedan** le **2 septembre 1870**.",
+          "Le **4 septembre 1870**, les républicains (dont Gambetta) proclament la **République** à l'Hôtel de Ville de Paris.",
+          "Le **18 janvier 1871**, l'**Empire allemand** est proclamé dans la galerie des Glaces de Versailles : la guerre a permis l'unité allemande.",
+          "Par le traité de Francfort (mai 1871), la France perd l'**Alsace et une partie de la Lorraine**."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : Victor Hugo sous la Deuxième République et le Second Empire",
+        "subtitle": "Comment Hugo devient une référence des républicains"
+      },
+      {
+        "type": "texte",
+        "title": "Du notable conservateur au proscrit républicain",
+        "text": "En 1848, **Victor Hugo** est déjà un écrivain célèbre et un ancien pair de France de la monarchie de Juillet. Élu **député de Paris en juin 1848**, il siège d'abord parmi les conservateurs et soutient la candidature de Louis-Napoléon Bonaparte à la présidence.\n\nIl évolue rapidement vers la gauche républicaine. À l'Assemblée législative (1849-1851), il dénonce la **misère** (discours du 9 juillet 1849), combat la loi Falloux et la loi du 31 mai 1850 qui restreint le suffrage universel, et s'oppose à la révision de la Constitution voulue par le président.\n\nAu moment du **coup d'État du 2 décembre 1851**, il tente d'organiser la résistance avec d'autres députés républicains, puis doit fuir à Bruxelles. Commence un **exil de près de dix-neuf ans** : à **Jersey** puis à **Guernesey** (à partir de 1855). Il y écrit contre l'empereur le pamphlet **Napoléon le Petit** (1852) et le recueil de poèmes **Les Châtiments** (1853), puis **Les Misérables** (1862).\n\nEn 1859, il refuse l'amnistie offerte par Napoléon III. Il ne rentre à Paris que le **5 septembre 1870**, au lendemain de la proclamation de la République. Son opposition intransigeante fait de lui un symbole : à sa mort, en 1885, la IIIe République lui offre des funérailles nationales et l'inhume au Panthéon."
+      },
+      {
+        "type": "citation",
+        "text": "Fidèle à l'engagement que j'ai pris vis-à-vis de ma conscience, je partagerai jusqu'au bout l'exil de la liberté. Quand la liberté rentrera, je rentrerai.",
+        "author": "Victor Hugo, déclaration en réponse à l'amnistie, Hauteville-House (Guernesey), 18 août 1859",
+        "comment": "Hugo refuse de rentrer tant que l'Empire autoritaire prive les Français de liberté. Il lie son retour au rétablissement de la République : c'est cette fidélité qui fait de lui une référence pour les républicains."
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : les établissements Schneider au Creusot",
+        "subtitle": "Industrialisation, transformation du travail et paternalisme"
+      },
+      {
+        "type": "texte",
+        "title": "Une ville-usine au cœur de l'industrialisation",
+        "text": "En **1836**, les frères **Adolphe et Eugène Schneider** rachètent les forges du **Creusot** (Saône-et-Loire), près de gisements de charbon et de fer. Après la mort d'Adolphe (1845), **Eugène Schneider** dirige seul l'entreprise. Le Creusot produit des **rails**, des **locomotives**, des machines à vapeur pour les navires, des charpentes métalliques ; l'usine s'équipe d'un puissant **marteau-pilon**. Elle profite de l'essor des chemins de fer sous le Second Empire.\n\nEugène Schneider est aussi un **homme politique** : député, brièvement ministre en 1851, puis **président du Corps législatif de 1867 à 1870**. Il est maire du Creusot : économie et pouvoir politique se confondent.\n\nLe travail se transforme : les ouvriers (environ 10 000 à la fin des années 1860) sont regroupés dans d'immenses ateliers, soumis à une discipline stricte et à des horaires longs. Schneider pratique le **paternalisme** : l'entreprise construit des logements, des écoles, un hôpital, organise une caisse de secours. Ces avantages attachent les ouvriers et leurs familles à l'entreprise, mais permettent aussi de les contrôler.\n\nEn **1870**, deux **grèves** éclatent (janvier et mars). La première commence après le renvoi de l'ouvrier **Adolphe Assi**, qui voulait confier la gestion de la caisse de secours aux ouvriers eux-mêmes. Schneider refuse de céder et l'État envoie la troupe. Ces grèves, possibles depuis la loi de 1864, montrent la naissance d'un mouvement ouvrier organisé."
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères chronologiques",
+        "items": [
+          { "date": "22-24 février 1848", "event": "Révolution, proclamation de la Deuxième République." },
+          { "date": "5 mars 1848", "event": "Suffrage universel masculin." },
+          { "date": "27 avril 1848", "event": "Abolition de l'esclavage." },
+          { "date": "23-26 juin 1848", "event": "Insurrection ouvrière de Juin, écrasée par l'armée." },
+          { "date": "10 décembre 1848", "event": "Louis-Napoléon Bonaparte élu président." },
+          { "date": "2 décembre 1851", "event": "Coup d'État ; Victor Hugo part en exil." },
+          { "date": "2 décembre 1852", "event": "Rétablissement de l'Empire : Napoléon III." },
+          { "date": "1853-1870", "event": "Travaux d'Haussmann à Paris." },
+          { "date": "25 mai 1864", "event": "Loi reconnaissant le droit de grève." },
+          { "date": "Janvier et mars 1870", "event": "Grèves au Creusot." },
+          { "date": "2 septembre 1870", "event": "Défaite de Sedan, Napoléon III prisonnier." },
+          { "date": "4 septembre 1870", "event": "Proclamation de la République à Paris." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions du programme",
+        "items": [
+          { "term": "Démocratie", "definition": "Régime où le pouvoir appartient au peuple, qui l'exerce par le vote et dispose de libertés (expression, presse, réunion)." },
+          { "term": "Suffrage universel masculin", "definition": "Droit de vote accordé à tous les hommes majeurs, sans condition de fortune (21 ans en 1848). Les femmes en sont exclues jusqu'en 1944." },
+          { "term": "Régime autoritaire", "definition": "Régime où le pouvoir est concentré entre les mains d'un chef, avec des libertés limitées et une opposition surveillée, même si des élections existent." },
+          { "term": "Plébiscite", "definition": "Vote par lequel le peuple approuve (ou rejette) une décision du chef de l'État ; Napoléon III l'utilise pour légitimer son pouvoir." },
+          { "term": "Industrialisation", "definition": "Développement de l'industrie grâce aux machines, aux nouvelles sources d'énergie (charbon, vapeur) et à de grandes usines." },
+          { "term": "Urbanisation", "definition": "Augmentation de la part de la population vivant en ville, liée ici à l'exode rural." },
+          { "term": "Droit de grève", "definition": "Droit des salariés de cesser collectivement le travail pour défendre leurs revendications ; reconnu en France par la loi du 25 mai 1864." },
+          { "term": "Paternalisme", "definition": "Attitude d'un patron qui prend en charge la vie de ses ouvriers (logement, école, santé) pour les attacher à l'entreprise et encadrer leur vie." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un document en histoire",
+        "steps": [
+          "Je présente le document : **nature** (discours, texte de loi, gravure, photographie), **auteur**, **date**, **contexte**.",
+          "Je relève les **informations** importantes en citant le document entre guillemets.",
+          "J'**explique** ces informations avec mes connaissances (dates, notions, acteurs).",
+          "Je prends du **recul** : point de vue de l'auteur, intérêt et limites du document.",
+          "Je réponds à la consigne par une courte conclusion."
+        ],
+        "example": "Document : déclaration de Victor Hugo du 18 août 1859. Nature : déclaration publique d'un écrivain exilé, à Guernesey. Contexte : Napoléon III vient d'accorder une amnistie aux proscrits. Information : Hugo refuse de rentrer (« Quand la liberté rentrera, je rentrerai »). Explication : sous l'Empire autoritaire, la presse est censurée et les opposants surveillés ; Hugo refuse de cautionner le régime né du coup d'État de 1851. Recul : c'est un texte engagé, qui construit l'image d'un Hugo symbole de la résistance républicaine."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Le suffrage de 1848 est **universel masculin** : les femmes ne votent pas.",
+          "Louis-Napoléon Bonaparte est d'abord **élu président de la République** (1848) avant de devenir empereur par un coup d'État (1851) et le rétablissement de l'Empire (1852).",
+          "Le Second Empire n'est pas une dictature immobile : il évolue vers un **Empire libéral** après 1860.",
+          "La loi de 1864 reconnaît le **droit de grève**, pas encore le droit syndical (1884).",
+          "Ne confonds pas **Napoléon Ier** (Premier Empire, 1804-1815) et son neveu **Napoléon III** (Second Empire, 1852-1870)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Citez deux mesures démocratiques de 1848 et expliquez leur importance.",
+            "answer": "Le suffrage universel masculin (5 mars 1848) fait passer le nombre d'électeurs d'environ 250 000 à plus de 9 millions : tous les hommes majeurs participent désormais à la vie politique. L'abolition de l'esclavage (27 avril 1848) applique enfin l'égalité des droits proclamée en 1789 aux populations des colonies."
+          },
+          {
+            "question": "Pourquoi parle-t-on de « rupture » pour juin 1848 ?",
+            "answer": "La fermeture des Ateliers nationaux provoque l'insurrection des ouvriers parisiens (23-26 juin 1848), réprimée dans le sang par l'armée de Cavaignac. La République, qui avait suscité de grands espoirs sociaux en février, tire sur les ouvriers : une partie du monde ouvrier se détourne alors de la République modérée."
+          },
+          {
+            "question": "Montrez que le Second Empire est un régime autoritaire qui conserve le suffrage universel.",
+            "answer": "Napoléon III concentre le pouvoir, fait surveiller la presse, exile ou arrête les opposants, et les préfets soutiennent des candidats officiels. Pourtant, le suffrage universel masculin est maintenu : les députés du Corps législatif sont élus et l'empereur fait approuver ses décisions par des plébiscites. Le vote existe, mais il est encadré et sert à légitimer le pouvoir."
+          },
+          {
+            "question": "En quoi l'exemple du Creusot montre-t-il les transformations économiques et sociales du Second Empire ?",
+            "answer": "Le Creusot devient une grande ville-usine produisant rails, locomotives et machines : c'est l'industrialisation liée au chemin de fer. Des milliers d'ouvriers y travaillent dans de grands ateliers ; le patron Eugène Schneider encadre leur vie (logements, écoles, caisse de secours) par le paternalisme et cumule pouvoir économique et politique. Les grèves de 1870, rendues légales par la loi de 1864, montrent l'affirmation du mouvement ouvrier."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle mesure est adoptée le 5 mars 1848 ?",
+      "choix": ["Le droit de grève", "Le suffrage universel masculin", "Le droit de vote des femmes", "La liberté syndicale"],
+      "reponse": 1,
+      "explication": "Le décret du 5 mars 1848 instaure le suffrage universel masculin."
+    },
+    {
+      "question": "Qui est à l'origine du décret d'abolition de l'esclavage du 27 avril 1848 ?",
+      "choix": ["Lamartine", "Cavaignac", "Victor Schœlcher", "Victor Hugo"],
+      "reponse": 2,
+      "explication": "Victor Schœlcher, sous-secrétaire d'État à la Marine, porte l'abolition définitive de l'esclavage."
+    },
+    {
+      "question": "Que se passe-t-il le 2 décembre 1851 ?",
+      "choix": ["Le coup d'État de Louis-Napoléon Bonaparte", "La proclamation de la Deuxième République", "La défaite de Sedan", "L'élection présidentielle"],
+      "reponse": 0,
+      "explication": "Le président dissout l'Assemblée et prend le pouvoir par la force ; l'Empire est rétabli un an plus tard."
+    },
+    {
+      "question": "Quelle loi de 1864 reconnaît de fait le droit de grève ?",
+      "choix": ["La loi Falloux", "La loi du 31 mai", "La loi Ollivier du 25 mai 1864", "La loi Le Chapelier"],
+      "reponse": 2,
+      "explication": "La loi du 25 mai 1864, préparée par Émile Ollivier, supprime le délit de coalition."
+    },
+    {
+      "question": "Où Victor Hugo vit-il la plus grande partie de son exil ?",
+      "choix": ["À Londres", "À Guernesey", "À Rome", "En Algérie"],
+      "reponse": 1,
+      "explication": "Après Bruxelles et Jersey, Hugo s'installe à Guernesey de 1855 à 1870."
+    },
+    {
+      "question": "Quelle défaite entraîne la chute du Second Empire ?",
+      "choix": ["Waterloo", "Sedan", "Verdun", "Solférino"],
+      "reponse": 1,
+      "explication": "Napoléon III est fait prisonnier à Sedan le 2 septembre 1870 ; la République est proclamée le 4 septembre."
+    },
+    {
+      "question": "Comment appelle-t-on la politique d'un patron qui fournit logements, écoles et soins à ses ouvriers pour encadrer leur vie ?",
+      "choix": ["Le libéralisme", "Le socialisme", "Le paternalisme", "Le syndicalisme"],
+      "reponse": 2,
+      "explication": "Le paternalisme, pratiqué par Schneider au Creusot, attache les ouvriers à l'entreprise tout en les contrôlant."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Victor Hugo, Actes et paroles, Pendant l'exil, 1859 (Wikisource)", "url": "https://fr.wikisource.org/wiki/Actes_et_paroles/Pendant_l%E2%80%99exil/1859" },
+    { "titre": "Deuxième République (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_R%C3%A9publique_(France)" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

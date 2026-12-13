@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "id": "espagnol/axe-2-diversite-et-inclusion",
+  "titre": "Axe 2 : Diversité et inclusion",
+  "theme": "Axes culturels",
+  "resume": "Vivre ensemble avec nos différences, minorités culturelles et pluralité des langues dans le monde hispanique : vocabulaire traduit, repères (langues cooficiales, peuples autochtones, inclusion), structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["diversité et inclusion", "discriminación", "prejuicios", "minorías", "lenguas cooficiales", "pueblos indígenas", "quechua", "guaraní", "Rigoberta Menchú", "convivencia"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'axe porte sur la **diversité humaine** (origines, langues, cultures, handicap, genre) et sur les moyens de **vivre ensemble** sans discrimination.",
+        "Trois objets d'étude possibles : **vivre ensemble avec nos différences**, **rendre visibles les minorités culturelles**, **la pluralité linguistique** dans les pays hispanophones.",
+        "En Espagne, le **castillan** est la langue officielle de l'État ; le **catalan**, le **galicien** et le **basque** sont **cooficiales** dans leurs communautés autonomes (Constitution de 1978).",
+        "En Amérique latine, des **langues autochtones** sont toujours vivantes : quechua, aymara, guarani, nahuatl, langues mayas… La Bolivie est un **État plurinational** depuis la Constitution de 2009.",
+        "Pour argumenter : **no creo que / es importante que / me indigna que + subjonctif**, **aunque** pour nuancer."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**¿Cómo convivir con nuestras diferencias?** L'Espagne et l'Amérique latine sont des mosaïques culturelles. Cette diversité est une richesse, mais les minorités (peuples autochtones, Afrodescendants, Gitans, personnes en situation de handicap…) restent parfois exclues ou invisibles. La littérature, le cinéma et les médias leur donnent une voix." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Vocabulario" },
+      { "type": "definitions", "title": "Différences et discriminations", "items": [
+        { "term": "la diversidad / diverso", "definition": "la diversité / divers. **La riqueza** : la richesse." },
+        { "term": "la diferencia / diferente", "definition": "la différence / différent." },
+        { "term": "la discriminación / discriminar", "definition": "la discrimination / discriminer." },
+        { "term": "los prejuicios", "definition": "les préjugés. **Los estereotipos** : les stéréotypes." },
+        { "term": "el racismo / racista", "definition": "le racisme / raciste." },
+        { "term": "la desigualdad / la igualdad", "definition": "l'inégalité / l'égalité. **La injusticia** : l'injustice." },
+        { "term": "el rechazo / rechazar", "definition": "le rejet / rejeter." },
+        { "term": "excluir / la exclusión", "definition": "exclure / l'exclusion. **El aislamiento** : l'isolement." },
+        { "term": "invisibilizar / visibilizar", "definition": "rendre invisible / rendre visible." }
+      ] },
+      { "type": "definitions", "title": "Inclusion et vivre ensemble", "items": [
+        { "term": "la tolerancia / tolerar", "definition": "la tolérance / tolérer." },
+        { "term": "la convivencia / convivir", "definition": "le vivre-ensemble / vivre ensemble." },
+        { "term": "integrar / la integración", "definition": "intégrer / l'intégration. **Sentirse integrado** : se sentir intégré." },
+        { "term": "sentirse representado", "definition": "se sentir représenté (dans les médias, en politique)." },
+        { "term": "las minorías", "definition": "les minorités. **Una minoría étnica** : une minorité ethnique." },
+        { "term": "los pueblos indígenas / originarios", "definition": "les peuples autochtones. **Los antepasados** : les ancêtres." },
+        { "term": "el mestizaje / mestizo", "definition": "le métissage / métis." },
+        { "term": "una persona con discapacidad", "definition": "une personne en situation de handicap. **La accesibilidad** : l'accessibilité." },
+        { "term": "la lengua materna / bilingüe", "definition": "la langue maternelle / bilingue. **Una lengua cooficial** : une langue officielle à côté de l'espagnol." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Lo que hay que saber" },
+      { "type": "definitions", "title": "La pluralité des langues", "items": [
+        { "term": "Las lenguas de España", "definition": "Selon l'article 3 de la **Constitution de 1978**, le castillan est la langue officielle de l'État et les autres langues espagnoles sont officielles dans leurs communautés autonomes : **catalán** (Catalogne, Baléares ; **valenciano** dans la Communauté valencienne), **gallego** (Galice), **euskera** ou basque (Pays basque, zone bascophone de Navarre), et l'**aranés** (val d'Aran)." },
+        { "term": "El quechua y el aimara", "definition": "Langues des Andes. Le **quechua** était la langue de l'Empire inca ; il est parlé par des millions de personnes au Pérou, en Bolivie et en Équateur (kichwa)." },
+        { "term": "El guaraní", "definition": "Langue autochtone **officielle au Paraguay** à côté de l'espagnol : une grande partie des Paraguayens est bilingue." },
+        { "term": "El náhuatl y las lenguas mayas", "definition": "Le **nahuatl** était la langue des Aztèques ; il est encore parlé au Mexique. Le Mexique reconnaît **68 groupes de langues autochtones**. Les langues mayas sont parlées au Guatemala et dans le sud du Mexique." },
+        { "term": "Bolivia, Estado Plurinacional", "definition": "La **Constitution de 2009** reconnaît comme langues officielles l'espagnol et **36 langues autochtones**." }
+      ] },
+      { "type": "definitions", "title": "Minorités et combats pour l'inclusion", "items": [
+        { "term": "Rigoberta Menchú", "definition": "Militante maya k'iche' du **Guatemala**, défenseure des droits des peuples autochtones, **prix Nobel de la paix en 1992**." },
+        { "term": "El pueblo gitano", "definition": "Les Gitans d'Espagne, présents depuis le XVe siècle, longtemps discriminés. Leur culture a nourri le **flamenco**, inscrit au patrimoine culturel immatériel de l'Unesco en 2010." },
+        { "term": "Los afrodescendientes", "definition": "Descendants des Africains réduits en esclavage à l'époque coloniale (Colombie, Cuba, Pérou…). **San Basilio de Palenque** (Colombie), fondé par des esclaves en fuite, est considéré comme le premier village libre d'Amérique." },
+        { "term": "La ONCE", "definition": "**Organización Nacional de Ciegos Españoles**, créée en 1938 : elle finance l'emploi et l'inclusion des personnes aveugles et handicapées grâce à sa loterie (el cupón)." },
+        { "term": "Campeones (2018)", "definition": "Film de **Javier Fesser** : un entraîneur doit diriger une équipe de basket de joueurs avec un handicap intellectuel. Goya du meilleur film (2019)." },
+        { "term": "El matrimonio igualitario", "definition": "L'Espagne autorise le mariage entre personnes de même sexe en **2005**, l'Argentine en **2010** (premier pays d'Amérique latine)." },
+        { "term": "Ni una menos", "definition": "Mouvement né en **Argentine en 2015** contre les violences faites aux femmes et les féminicides, repris dans tout le monde hispanique." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Estructuras útiles" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["donner un jugement", "es importante / necesario / injusto que + subjonctif", "**Es injusto que** algunas personas **sean** discriminadas por su origen."],
+        ["exprimer un sentiment", "me indigna / me sorprende que + subjonctif", "**Me indigna que** todavía **haya** tanto racismo."],
+        ["nier une opinion", "no creo que + subjonctif", "**No creo que** la diversidad **sea** un problema."],
+        ["nuancer, concéder", "aunque + indicatif (fait réel)", "**Aunque** la ley **protege** las lenguas indígenas, muchos jóvenes ya no las hablan."],
+        ["souhaiter", "ojalá + subjonctif", "**Ojalá** todos **puedan** sentirse integrados."],
+        ["décrire un état", "estar + participe", "Muchas minorías **están** invisibilizadas en los medios."],
+        ["insister", "lo + adjectif", "**Lo importante** es aceptar al otro tal como es."]
+      ] },
+      { "type": "methode", "title": "Prendre position dans un débat", "steps": [
+        "Je reformule la question pour montrer que je l'ai comprise (La pregunta es saber si…).",
+        "J'annonce clairement mon avis (Desde mi punto de vista… / Estoy a favor de… / Estoy en contra de…).",
+        "Je donne deux arguments, chacun avec un exemple culturel précis.",
+        "Je réponds à l'avis contraire en le nuançant (Es cierto que…, pero… / Aunque…).",
+        "Je conclus en reprenant mon avis (En conclusión / Por todo eso, pienso que…)."
+      ], "example": "La pregunta es saber si las lenguas indígenas tienen futuro. Desde mi punto de vista, sí. En primer lugar, algunos Estados las protegen: en Paraguay, el guaraní es lengua oficial y la mayoría de la población lo habla. Además, Bolivia reconoce 36 lenguas indígenas en su Constitución. Es cierto que muchos jóvenes prefieren el español para encontrar trabajo, pero internet y la música permiten visibilizar estas lenguas. Por eso, pienso que hablar dos idiomas es una riqueza." },
+      { "type": "attention", "title": "", "items": [
+        "En espagnol, les noms de **langues** et les adjectifs de nationalité prennent une **minuscule** : el catalán, el quechua, los peruanos.",
+        "**El idioma** est masculin (malgré le -a) ; **la lengua** est féminin.",
+        "On dit **una persona con discapacidad** ; le mot minusválido est vieilli et ressenti comme péjoratif.",
+        "Après **no creo que**, **es importante que**, **me indigna que** : toujours le **subjonctif**. Après **creo que** affirmatif : l'**indicatif**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez le verbe entre parenthèses à la bonne forme : « Es importante que todos (respetar) las diferencias. »", "answer": "**respeten** : es importante que entraîne le subjonctif présent (respetar → respete, respeten)." },
+        { "question": "Traduisez : « Je ne pense pas que la différence soit un danger. »", "answer": "**No creo que la diferencia sea un peligro.** (No creo que + subjonctif ; ser → sea.)" },
+        { "question": "Citez trois langues cooficiales d'Espagne et la région où chacune est parlée.", "answer": "**El catalán** en Cataluña (et aux Baléares ; valenciano dans la Comunidad Valenciana), **el gallego** en Galicia, **el euskera** en el País Vasco (et dans la zone bascophone de Navarre)." },
+        { "question": "Présentez Rigoberta Menchú en espagnol en deux phrases.", "answer": "Exemple : **Rigoberta Menchú es una mujer maya de Guatemala que lucha por los derechos de los pueblos indígenas. Recibió el Premio Nobel de la Paz en 1992.**" },
+        { "question": "Expression écrite (8 à 10 lignes) : ¿Basta una ley para acabar con la discriminación?", "answer": "Plan possible : 1) les lois sont nécessaires (matrimonio igualitario en España en 2005, reconocimiento de las lenguas indígenas en Bolivia) ; 2) mais elles ne suffisent pas : les préjugés persistent (racismo, exclusión de los gitanos o de los afrodescendientes) ; 3) le rôle de l'éducation, du cinéma (Campeones) et des mouvements citoyens (Ni una menos). Utilisez no creo que + subjonctif, aunque, es necesario que + subjonctif." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle langue est officielle au Paraguay à côté de l'espagnol ?", "choix": ["Le quechua", "Le nahuatl", "Le guarani", "L'aymara"], "reponse": 2, "explication": "Le guarani est cooficial au Paraguay, où une grande partie de la population est bilingue." },
+    { "question": "Quelle langue n'est PAS cooficial en Espagne ?", "choix": ["Le galicien", "Le basque", "Le catalan", "Le quechua"], "reponse": 3, "explication": "Le quechua est une langue andine (Pérou, Bolivie, Équateur)." },
+    { "question": "Qui a reçu le prix Nobel de la paix en 1992 ?", "choix": ["Rigoberta Menchú", "Frida Kahlo", "Violeta Parra", "Gabriela Mistral"], "reponse": 0, "explication": "Rigoberta Menchú, militante maya du Guatemala, a été récompensée pour son combat pour les droits des autochtones." },
+    { "question": "Complétez : « No creo que la sociedad … preparada. »", "choix": ["está", "esté", "estará", "estaba"], "reponse": 1, "explication": "No creo que entraîne le subjonctif : esté." },
+    { "question": "Que signifie « la convivencia » ?", "choix": ["La conviction", "La commodité", "Le vivre-ensemble", "La convocation"], "reponse": 2, "explication": "Convivir = vivre ensemble ; la convivencia = la cohabitation, le vivre-ensemble." },
+    { "question": "Depuis quelle Constitution la Bolivie se définit-elle comme un État plurinational ?", "choix": ["1825", "1978", "1992", "2009"], "reponse": 3, "explication": "La Constitution bolivienne de 2009 reconnaît l'espagnol et 36 langues autochtones comme officielles." },
+    { "question": "Quel film de Javier Fesser met en scène une équipe de basket de joueurs avec un handicap intellectuel ?", "choix": ["Campeones", "Volver", "Mar adentro", "Ocho apellidos vascos"], "reponse": 0, "explication": "Campeones (2018) a reçu le Goya du meilleur film." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Espagnol, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65258/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

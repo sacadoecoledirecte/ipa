@@ -10,6 +10,7 @@ import { sync } from '../core/sync'
 import { log } from './debug'
 import { registerIpc } from './ipc'
 import { electronPlatform } from './platform'
+import { APP_ORIGIN, handleAppScheme, registerAppScheme, startSchoolLink } from './site'
 
 // Une fois installée, l'icône est extraite de l'archive (les notifications Windows ont
 // besoin d'un vrai fichier sur le disque).
@@ -21,6 +22,8 @@ let tray: Tray | null = null
 let quitting = false
 
 app.setName('Sacado')
+// Les pages sont servies à app://sacado/ (fiches de révision + appli EcoleDirecte / Pronote, voir site.ts).
+registerAppScheme()
 // Indispensable pour que les notifications Windows s'affichent (en dev : chemin d'electron.exe).
 app.setAppUserModelId(app.isPackaged ? 'fr.sacado.app' : process.execPath)
 
@@ -30,8 +33,16 @@ const PALETTE = {
   dark: { bg: '#14120f', symbols: '#c9bfb2' }
 }
 
-function overlay(): Electron.TitleBarOverlay & { color: string } {
-  const p = nativeTheme.shouldUseDarkColors ? PALETTE.dark : PALETTE.light
+// Fiches de révision (portail) : leur fond crème, sous les boutons de la fenêtre.
+const PORTAL_PALETTE = {
+  light: { bg: '#fff8ef', symbols: '#6e675d' },
+  dark: { bg: '#15110d', symbols: '#c9bfb2' }
+}
+const PORTAL_URL = /^app:\/\/sacado\/(?:$|[?#]|fiches|reviser\/|ma-methode|connexion|inscription|mot-de-passe-oublie|compte|confidentialite)/
+
+function overlay(url = win && !win.isDestroyed() ? win.webContents.getURL() : ''): Electron.TitleBarOverlay & { color: string } {
+  const dark = nativeTheme.shouldUseDarkColors
+  const p = PORTAL_URL.test(url) && !url.includes('#mini') ? (dark ? PORTAL_PALETTE.dark : PORTAL_PALETTE.light) : dark ? PALETTE.dark : PALETTE.light
   return { color: p.bg, symbolColor: p.symbols, height: 40 }
 }
 
@@ -79,6 +90,8 @@ function guard(w: BrowserWindow): void {
     return { action: 'deny' }
   })
   w.webContents.on('will-navigate', (e, url) => {
+    // Entre les fiches de révision et l'appli EcoleDirecte / Pronote : on reste dans la fenêtre.
+    if (url.startsWith(`${APP_ORIGIN}/`)) return
     if (url !== w.webContents.getURL()) {
       e.preventDefault()
       openSafe(url)
@@ -90,7 +103,7 @@ function load(w: BrowserWindow, hash = ''): void {
   if (!app.isPackaged && process.env.ELECTRON_RENDERER_URL) {
     void w.loadURL(`${process.env.ELECTRON_RENDERER_URL}${hash ? `#${hash}` : ''}`)
   } else {
-    void w.loadFile(join(__dirname, '../renderer/index.html'), hash ? { hash } : undefined)
+    void w.loadURL(`${APP_ORIGIN}/${hash ? `#${hash}` : ''}`)
   }
 }
 
@@ -103,9 +116,9 @@ function createWindow(forceShow = false): void {
     show: false,
     title: 'Sacado',
     icon,
-    backgroundColor: overlay().color,
+    backgroundColor: overlay(`${APP_ORIGIN}/`).color,
     titleBarStyle: 'hidden',
-    titleBarOverlay: overlay(),
+    titleBarOverlay: overlay(`${APP_ORIGIN}/`),
     autoHideMenuBar: true,
     webPreferences
   })
@@ -122,6 +135,12 @@ function createWindow(forceShow = false): void {
     win = null
   })
   guard(win)
+  // Les boutons de la fenêtre prennent le fond du côté affiché (fiches ou école).
+  win.webContents.on('did-navigate', (_e, url) => {
+    if (!win || win.isDestroyed()) return
+    win.setTitleBarOverlay(overlay(url))
+    win.setBackgroundColor(overlay(url).color)
+  })
   load(win)
 }
 
@@ -155,7 +174,7 @@ function createMini(): void {
     show: false,
     title: 'Sacado — prochain cours',
     icon,
-    backgroundColor: overlay().color,
+    backgroundColor: overlay('').color,
     webPreferences
   })
   mini.setAlwaysOnTop(true, 'floating')
@@ -257,6 +276,7 @@ if (!app.requestSingleInstanceLock()) {
   app.whenReady().then(async () => {
     log(`Démarrage de Sacado ${app.getVersion()} (${app.isPackaged ? 'version installée' : 'développement'})`)
     await initStore()
+    handleAppScheme(join(__dirname, '../renderer'))
     Menu.setApplicationMenu(null)
     applySettings(settings.get())
 
@@ -265,7 +285,7 @@ if (!app.requestSingleInstanceLock()) {
         win.setTitleBarOverlay(overlay())
         win.setBackgroundColor(overlay().color)
       }
-      if (mini && !mini.isDestroyed()) mini.setBackgroundColor(overlay().color)
+      if (mini && !mini.isDestroyed()) mini.setBackgroundColor(overlay('').color)
     })
 
     registerIpc({ applySettings, toggleMini, broadcast })
@@ -288,6 +308,8 @@ if (!app.requestSingleInstanceLock()) {
 
     createWindow()
     if (settings.get().mini.visible) createMini()
+    // L'école reliée au compte Sacado (depuis un autre appareil) d'abord, puis la reconnexion automatique.
+    await startSchoolLink()
     await session.restore()
     sync.start()
   })

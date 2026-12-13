@@ -107,8 +107,8 @@ d'impression (les fiches passent par le PDF enregistré), redirections toujours 
 
 Sur le site, un bandeau propose automatiquement la bonne version selon l'appareil (liens dans
 `src/renderer/src/components/InstallBanner.tsx`, à mettre à jour à chaque nouvelle version) :
-[Windows](https://www.dropbox.com/scl/fi/y9ho9y1tgwr13hauw5h75/Sacado-Setup-0.9.0.exe?rlkey=9i5sf67nxifq8a9629rgzpzxh&st=jdtonztw&dl=1)
-· [Android](https://www.dropbox.com/scl/fi/spkrj6slr74opbwy4c3s6/Sacado-0.9.0.apk?rlkey=yma8sy1ccjf91gqn8oot1ygke&st=et06a58y&dl=1)
+[Windows](https://www.dropbox.com/scl/fi/wko4460fqbjympkzxhq7m/Sacado-Setup-0.10.0.exe?rlkey=vdjvgle9g631iyw3o0ae2a2dq&st=4xs3kn3u&dl=1)
+· [Android](https://www.dropbox.com/scl/fi/nvzfludqnnkse9axp0mlh/Sacado-0.10.0.apk?rlkey=tmp3jxpbtswqwnsflx559hsou&st=cam351r0&dl=1)
 · iPhone : Partager → Sur l'écran d'accueil.
 
 - **Windows** : lancer `release/Sacado-Setup-<version>.exe`. L'installateur n'est pas signé : Windows peut
@@ -186,6 +186,22 @@ npm run web:deploy
 En développement : `npx wrangler@4 d1 migrations apply sacado-partage --local`, puis `npx wrangler@4 dev`
 (port 8787) ; `npm run dev:web` envoie `/api` vers ce serveur local. Pour l'appli Windows de test :
 variable `SACADO_CLOUD_URL=http://127.0.0.1:8787`.
+
+### Comptes Sacado du portail de révision
+
+Le catalogue des fiches est public ; lire une fiche, réviser et « Ma méthode » demandent un **compte Sacado**
+(adresse e-mail + mot de passe, `server/accounts.mjs`, migration `0005_comptes.sql`). Le mot de passe ne
+quitte pas la page (PBKDF2 côté navigateur) ; la session est un cookie HttpOnly ; le Worker ne sert les
+fichiers `/bibliotheque/<niveau>/<matiere>/<chapitre>.json` qu'aux élèves connectés. La méthode, la
+progression et les fiches récentes suivent l'élève sur tous ses appareils.
+
+Les codes par e-mail (confirmer l'adresse, mot de passe oublié) partent par **Resend** (gratuit : 3 000
+e-mails par mois) : créer un compte sur resend.com, y ajouter le domaine `ed-sacado.com` (enregistrements DNS
+dans Cloudflare), créer une clé « envoi seulement », puis `npx wrangler@4 secret put RESEND_API_KEY`. Sans
+clé, l'inscription et la connexion marchent, mais pas « mot de passe oublié ».
+
+En local : `npx wrangler@4 dev --var MAIL_DEV:log-local-test` écrit les e-mails dans le terminal et affiche
+le code dans la page.
 
 ## L'appli Android
 

@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/la-terre-dans-l-univers",
+  "titre": "La Terre dans l'Univers",
+  "theme": "Thème 3 : La Terre, un astre singulier",
+  "resume": "Le mouvement de la Terre et la controverse du géocentrisme à l'héliocentrisme, le mouvement et les phases de la Lune, l'eau liquide et la zone d'habitabilité, les exoplanètes, la répartition et la gestion de l'eau douce.",
+  "dureeMin": 45,
+  "motsCles": ["héliocentrisme", "géocentrisme", "Copernic", "Galilée", "Kepler", "phases de la Lune", "référentiel", "zone d'habitabilité", "exoplanètes", "eau douce"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Observée dans un référentiel fixe par rapport aux étoiles (**héliocentrique**), la Terre parcourt en un an une trajectoire **quasi circulaire** autour du Soleil, à environ 150 millions de km.",
+          "Le passage d'une conception **géocentrique** (la Terre immobile au centre) à une conception **héliocentrique** est l'une des **controverses** majeures de l'histoire des sciences (XVIe-XVIIe siècles).",
+          "Dans le référentiel **géocentrique**, la Lune tourne autour de la Terre sur une trajectoire quasi circulaire ; son aspect (ses **phases**) varie selon sa position par rapport à la Terre et au Soleil. Elle tourne aussi sur elle-même et présente toujours la **même face** à la Terre.",
+          "La puissance reçue du Soleil, la distance au Soleil et la gravité de la Terre (qui retient l'atmosphère) permettent à la Terre de conserver de l'**eau liquide** à sa surface.",
+          "L'eau douce ne représente qu'environ **2,5 %** de l'eau terrestre ; elle est inégalement répartie dans l'espace et dans le temps, et seule une faible partie est directement potable : sa gestion et sa protection sont un enjeu pour l'humanité."
+        ]
+      },
+      { "type": "partie", "title": "Le mouvement de la Terre", "subtitle": "Du géocentrisme à l'héliocentrisme" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Référentiel", "definition": "Objet de référence par rapport auquel on décrit un mouvement. Un mouvement dépend du référentiel choisi." },
+          { "term": "Référentiel héliocentrique", "definition": "Centré sur le Soleil, avec des axes dirigés vers des étoiles lointaines : on y étudie le mouvement des planètes." },
+          { "term": "Référentiel géocentrique", "definition": "Centré sur la Terre, avec des axes dirigés vers des étoiles lointaines : on y étudie le mouvement de la Lune et des satellites." },
+          { "term": "Géocentrisme", "definition": "Modèle où la Terre, immobile, est au centre de l'Univers et où le Soleil, la Lune et les planètes tournent autour d'elle." },
+          { "term": "Héliocentrisme", "definition": "Modèle où le Soleil est au centre et où la Terre tourne autour de lui en un an, et sur elle-même en un jour." },
+          { "term": "Unité astronomique (UA)", "definition": "Distance moyenne Terre-Soleil : environ 150 millions de km (1,50 × 10¹¹ m)." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Deux modèles du système solaire",
+        "columns": ["Critère", "Géocentrisme", "Héliocentrisme"],
+        "rows": [
+          ["Centre", "La Terre, immobile", "Le Soleil ; la Terre tourne autour de lui et sur elle-même"],
+          ["Principaux défenseurs", "Aristote, Ptolémée (IIe siècle) ; position officielle de l'Église catholique au XVIIe siècle", "Aristarque de Samos (IIIe siècle av. J.-C.), Copernic, Galilée, Kepler, Newton"],
+          ["Mouvement des planètes", "Combinaisons de cercles (épicycles) autour de la Terre", "Orbites autour du Soleil (des ellipses, selon Kepler)"],
+          ["Arguments", "On ne sent pas la Terre bouger ; on ne voyait pas de décalage des étoiles au cours de l'année", "Explication plus simple des mouvements apparents des planètes ; phases de Vénus ; satellites de Jupiter"]
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Les grandes étapes de la controverse",
+        "items": [
+          { "date": "IIe siècle", "event": "**Ptolémée** rassemble dans l'Almageste un modèle géocentrique très élaboré, utilisé pendant plus de mille ans." },
+          { "date": "1543", "event": "Nicolas **Copernic** publie Des révolutions des orbes célestes : le Soleil est au centre, la Terre tourne autour de lui." },
+          { "date": "1572-1601", "event": "Tycho **Brahe** réalise les observations les plus précises de son temps, à l'œil nu. Il propose un système mixte : les planètes tournent autour du Soleil, qui tourne autour de la Terre." },
+          { "date": "1609-1610", "event": "**Galilée** observe le ciel à la lunette : relief de la Lune, quatre satellites tournant autour de Jupiter, phases complètes de Vénus." },
+          { "date": "1609 et 1619", "event": "Johannes **Kepler**, à partir des mesures de Tycho Brahe, montre que les planètes décrivent des ellipses dont le Soleil occupe un foyer." },
+          { "date": "1633", "event": "Galilée, jugé par l'Inquisition pour avoir défendu l'héliocentrisme, est condamné et doit renoncer publiquement à ses idées." },
+          { "date": "1687", "event": "Isaac **Newton** publie les Principia : la gravitation universelle explique le mouvement des planètes autour du Soleil." },
+          { "date": "1838", "event": "Friedrich Bessel mesure le petit décalage apparent d'une étoile au cours de l'année (parallaxe) : preuve directe du mouvement de la Terre autour du Soleil." },
+          { "date": "1851", "event": "Léon Foucault montre avec un pendule, au Panthéon à Paris, que la Terre tourne sur elle-même." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Interpréter des documents historiques pour discuter la théorie héliocentrique",
+        "steps": [
+          "Je repère l'auteur, la date, l'observation ou le raisonnement présenté.",
+          "Je regarde ce que prévoit chaque modèle (géocentrique, héliocentrique, éventuellement celui de Tycho Brahe) pour cette observation.",
+          "Je conclus : l'observation est-elle compatible avec un seul modèle, ou avec plusieurs ?",
+          "Je nuance : une seule observation suffit rarement ; c'est la convergence des preuves qui fait accepter un modèle."
+        ],
+        "example": "Dans le modèle de Ptolémée, Vénus reste toujours entre la Terre et le Soleil : on ne devrait la voir qu'en croissant, jamais presque pleine. Or Galilée observe toutes les phases de Vénus, et Vénus paraît petite quand elle est presque pleine et grande en croissant. Cela montre que Vénus tourne autour du Soleil : le modèle de Ptolémée est réfuté. Mais le système de Tycho Brahe explique aussi ces phases : les preuves décisives du mouvement de la Terre viendront plus tard (parallaxe des étoiles, 1838)."
+      },
+      {
+        "type": "exemple",
+        "title": "La vitesse de la Terre sur son orbite",
+        "statement": "La Terre décrit autour du Soleil un cercle de rayon R = 1,50 × 10¹¹ m en T = 365,25 jours. Calculer sa vitesse.",
+        "solution": "Longueur de l'orbite : 2πR = 2π × 1,50 × 10¹¹ ≈ 9,42 × 10¹¹ m.\nDurée : T = 365,25 × 24 × 3 600 ≈ 3,16 × 10⁷ s.\nVitesse : v = 2πR / T ≈ 9,42 × 10¹¹ / 3,16 × 10⁷ ≈ 3,0 × 10⁴ m/s, soit environ 30 km/s (plus de 100 000 km/h). Nous ne le ressentons pas, car nous nous déplaçons avec la Terre."
+      },
+      { "type": "partie", "title": "La Lune et ses phases", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Le mouvement de la Lune",
+        "text": "Dans le référentiel géocentrique, la Lune tourne autour de la Terre sur une trajectoire quasi circulaire, à environ 384 000 km. Elle fait un tour en 27,3 jours par rapport aux étoiles ; le cycle complet des phases (une lunaison) dure environ 29,5 jours, car pendant ce temps la Terre a avancé sur son orbite autour du Soleil.\n\nLa Lune est toujours éclairée à moitié par le Soleil, la moitié tournée vers lui. Selon sa position, nous voyons depuis la Terre une partie plus ou moins grande de cette moitié éclairée : ce sont les **phases**.\n\nLa Lune tourne sur elle-même dans le même temps qu'elle tourne autour de la Terre (rotation synchrone) : elle nous présente donc toujours la **même face**. Son orbite est inclinée d'environ 5° par rapport à celle de la Terre : c'est pourquoi il n'y a pas d'éclipse à chaque nouvelle lune ni à chaque pleine lune."
+      },
+      {
+        "type": "tableau",
+        "title": "Les phases de la Lune",
+        "columns": ["Position de la Lune", "Aspect vu de la Terre", "Quand la voir ?"],
+        "rows": [
+          ["Entre la Terre et le Soleil (presque alignés)", "Nouvelle lune : face éclairée tournée vers le Soleil, Lune invisible", "Elle se lève et se couche avec le Soleil"],
+          ["À 90° du Soleil, une semaine après la nouvelle lune", "Premier quartier : moitié droite éclairée (vue de l'hémisphère Nord)", "L'après-midi et le soir"],
+          ["La Terre entre le Soleil et la Lune (presque alignés)", "Pleine lune : disque entièrement éclairé", "Toute la nuit"],
+          ["À 90° du Soleil, une semaine avant la nouvelle lune", "Dernier quartier : moitié gauche éclairée (vue de l'hémisphère Nord)", "En seconde partie de nuit et le matin"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Interpréter l'aspect de la Lune selon sa position",
+        "steps": [
+          "Je dessine le Soleil loin d'un côté (rayons parallèles), la Terre au centre et la Lune sur son orbite.",
+          "Je colorie la moitié de la Lune tournée vers le Soleil : c'est la partie éclairée.",
+          "Je trace la moitié de la Lune tournée vers la Terre : c'est la partie visible depuis la Terre.",
+          "La partie à la fois éclairée et visible donne la phase."
+        ],
+        "example": "La Lune est à angle droit avec la direction du Soleil, une semaine après la nouvelle lune. La moitié éclairée regarde le Soleil ; la moitié visible regarde la Terre ; elles se recouvrent sur un quart de la Lune. Depuis la Terre, on voit donc la moitié du disque éclairée : c'est le premier quartier."
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "« La Lune ment » (hémisphère Nord) : quand elle a la forme d'un **D**, elle **croît** ; quand elle a la forme d'un **C**, elle **décroît**.",
+          "Le côté éclairé de la Lune est toujours tourné vers le Soleil.",
+          "Les phases ne sont pas dues à l'ombre de la Terre : l'ombre de la Terre sur la Lune, c'est une éclipse de Lune, qui n'a lieu qu'à la pleine lune."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Une controverse : l'origine de la Lune",
+        "text": "Plusieurs hypothèses ont été proposées : une Lune arrachée à une Terre tournant très vite, une Lune capturée, une Lune formée en même temps que la Terre. Aujourd'hui, l'hypothèse la plus admise est celle d'un **impact géant** : il y a environ 4,5 milliards d'années, un corps de la taille de Mars (appelé Théia) aurait percuté la jeune Terre, et les débris projetés auraient formé la Lune. Elle est appuyée par les roches rapportées par les missions Apollo, de composition très proche de celle du manteau terrestre."
+      },
+      { "type": "partie", "title": "Une planète avec de l'eau liquide", "subtitle": "Zone d'habitabilité et exoplanètes" },
+      {
+        "type": "texte",
+        "title": "Pourquoi de l'eau liquide sur Terre ?",
+        "text": "Pour que l'eau reste liquide en surface, il faut une température et une pression convenables. La température dépend de la **puissance reçue de l'étoile** (donc de sa luminosité et de la distance) et de l'**atmosphère** (effet de serre). La **gravité** de la planète doit être assez forte pour retenir une atmosphère.\n\nVénus, plus proche du Soleil, a une atmosphère très épaisse de CO₂ et un effet de serre intense : environ 460 °C en surface. Mars, plus lointaine et plus petite, a perdu l'essentiel de son atmosphère : son eau est surtout sous forme de glace. La Terre, à la bonne distance et assez massive, conserve des océans.\n\nLa **zone d'habitabilité** d'une étoile est l'ensemble des distances où une planète pourrait avoir de l'eau liquide à sa surface. Elle est plus proche d'une étoile peu lumineuse et plus éloignée d'une étoile très lumineuse. Depuis la découverte en 1995 de la première exoplanète autour d'une étoile semblable au Soleil (51 Pegasi b, par Michel Mayor et Didier Queloz, prix Nobel 2019), plus de 5 000 exoplanètes ont été confirmées, dont certaines dans la zone d'habitabilité de leur étoile."
+      },
+      {
+        "type": "methode",
+        "title": "Étudier des données sur les exoplanètes en lien avec la zone d'habitabilité",
+        "steps": [
+          "Je relève les limites de la zone d'habitabilité de l'étoile (en UA).",
+          "Je compare la distance de chaque planète à son étoile avec ces limites.",
+          "Je regarde les autres données : une masse ou un rayon proches de ceux de la Terre suggèrent une planète rocheuse capable de retenir une atmosphère.",
+          "Je conclus avec prudence : « potentiellement habitable » ne veut pas dire « habitée »."
+        ],
+        "example": "Données fictives, proches d'un système réel : la zone d'habitabilité d'une petite étoile rouge s'étend de 0,025 à 0,05 UA. La planète b est à 0,011 UA, la planète f à 0,038 UA, de rayon proche de celui de la Terre. Seule f est dans la zone d'habitabilité : elle pourrait avoir de l'eau liquide si elle possède une atmosphère adaptée, ce qui reste à vérifier."
+      },
+      { "type": "partie", "title": "L'eau douce, une ressource précieuse", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Répartition de l'eau sur Terre (environ 1,4 milliard de km³ au total)",
+        "columns": ["Réservoir", "Part de toute l'eau", "Part de l'eau douce"],
+        "rows": [
+          ["Eau salée (surtout les océans)", "≈ 97,5 %", "—"],
+          ["Eau douce, au total", "≈ 2,5 %", "100 %"],
+          ["Glaciers et calottes glaciaires", "≈ 1,7 %", "≈ 69 %"],
+          ["Eaux souterraines douces", "≈ 0,75 %", "≈ 30 %"],
+          ["Eaux de surface et autres (lacs, sols, sols gelés, atmosphère, rivières, êtres vivants)", "≈ 0,03 %", "≈ 1 %"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Estimer le volume d'une réserve d'eau douce",
+        "steps": [
+          "Je modélise la réserve par une forme simple : volume ≈ surface × profondeur (ou épaisseur) moyenne.",
+          "Pour une nappe souterraine, l'eau n'occupe que les vides de la roche : volume d'eau = volume de roche × porosité.",
+          "Je convertis dans une seule unité : 1 km² = 10⁶ m² ; 1 km³ = 10⁹ m³ ; 1 m³ = 1 000 L.",
+          "J'exprime le résultat avec un ordre de grandeur raisonnable."
+        ],
+        "example": "Le lac Léman a une surface d'environ 580 km² et une profondeur moyenne d'environ 154 m, soit 0,154 km. Volume ≈ 580 × 0,154 ≈ 89 km³, soit 8,9 × 10¹⁰ m³ ou 8,9 × 10¹³ L. C'est l'un des plus grands lacs d'Europe de l'Ouest."
+      },
+      {
+        "type": "liste",
+        "title": "Une ressource inégale à protéger",
+        "items": [
+          "**Inégale dans l'espace** : certains pays ont d'immenses réserves (Brésil, Russie, Canada…), d'autres sont arides.",
+          "**Inégale dans le temps** : saisons sèches, sécheresses, années de faibles pluies.",
+          "Le **stress hydrique** apparaît quand la demande en eau dépasse ou approche la ressource disponible. Dans le monde, l'agriculture représente environ 70 % des prélèvements d'eau douce.",
+          "Selon l'OMS et l'UNICEF, plus de 2 milliards de personnes n'ont pas accès à une eau potable gérée de façon sûre ; l'eau insalubre transmet des maladies (diarrhées, choléra).",
+          "**Protéger la ressource** : limiter les pollutions (nitrates, pesticides, rejets industriels), traiter les eaux usées, économiser l'eau, protéger les zones de captage."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un mouvement dépend du **référentiel** : la Lune tourne autour de la Terre dans le référentiel géocentrique.",
+          "Les phases de la Lune ne viennent **pas** de l'ombre de la Terre (ça, c'est une éclipse).",
+          "Montrer toujours la même face ne veut pas dire que la Lune ne tourne pas sur elle-même : elle tourne en 27,3 jours, autant que pour faire le tour de la Terre.",
+          "Une planète dans la zone d'habitabilité n'est pas forcément habitée, ni même habitable.",
+          "1 km³ = 10⁹ m³ = 10¹² L : attention aux conversions de volumes."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Ce soir, c'est la pleine lune. Quelle phase verra-t-on dans environ une semaine ? Et dans environ deux semaines ?", "answer": "Une lunaison dure environ 29,5 jours, soit environ 7,4 jours entre deux phases principales. Dans une semaine : dernier quartier. Dans deux semaines : nouvelle lune (Lune invisible)." },
+          { "question": "Expliquer pourquoi l'observation des phases complètes de Vénus par Galilée contredit le modèle de Ptolémée.", "answer": "Dans le modèle de Ptolémée, Vénus reste toujours entre la Terre et le Soleil : sa face éclairée serait presque toujours tournée à l'opposé de la Terre, et on ne la verrait qu'en croissant. Galilée la voit aussi presque pleine, ce qui n'est possible que si Vénus passe de l'autre côté du Soleil : elle tourne donc autour du Soleil." },
+          { "question": "Une nappe d'eau souterraine occupe une couche de sable de 100 km² de surface et de 20 m d'épaisseur. La porosité du sable vaut 10 %. Estimer le volume d'eau qu'elle contient.", "answer": "Surface : 100 km² = 1,0 × 10⁸ m². Volume de sable : 1,0 × 10⁸ × 20 = 2,0 × 10⁹ m³. Volume d'eau : 10 % de ce volume, soit 2,0 × 10⁸ m³ (200 millions de m³, ou 2,0 × 10¹¹ L)." },
+          { "question": "Pourquoi la Terre possède-t-elle des océans alors que Mars n'a presque plus d'eau liquide en surface ?", "answer": "La Terre est à une distance du Soleil qui lui donne une température compatible avec l'eau liquide, et elle est assez massive pour retenir une atmosphère épaisse (pression, effet de serre). Mars, plus loin du Soleil et plus petite, a une gravité plus faible : elle a perdu l'essentiel de son atmosphère ; sa surface est froide et la pression très basse, donc l'eau y est surtout sous forme de glace." },
+          { "question": "Sachant qu'environ 2,5 % de l'eau terrestre est douce et que 69 % de cette eau douce est sous forme de glace, quel pourcentage de toute l'eau de la Terre est de la glace d'eau douce ?", "answer": "0,69 × 2,5 % ≈ 1,7 % de toute l'eau de la Terre." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans quel référentiel la Terre décrit-elle une trajectoire quasi circulaire autour du Soleil ?", "choix": ["Le référentiel géocentrique", "Le référentiel héliocentrique", "Le référentiel terrestre", "Aucun"], "reponse": 1, "explication": "Le référentiel héliocentrique est centré sur le Soleil, avec des axes fixes par rapport aux étoiles." },
+    { "question": "Qui a publié en 1543 un modèle héliocentrique du système solaire ?", "choix": ["Ptolémée", "Galilée", "Nicolas Copernic", "Newton"], "reponse": 2, "explication": "Copernic, dans Des révolutions des orbes célestes." },
+    { "question": "Lors de la pleine lune :", "choix": ["la Terre est entre le Soleil et la Lune", "la Lune est entre la Terre et le Soleil", "la Lune est à 90° du Soleil", "la Lune est dans l'ombre de la Terre chaque mois"], "reponse": 0, "explication": "Nous voyons alors toute la face éclairée. Il n'y a éclipse que si l'alignement est presque parfait." },
+    { "question": "Pourquoi voit-on toujours la même face de la Lune ?", "choix": ["Parce que la Lune ne tourne pas sur elle-même", "Parce que la Terre ne tourne pas", "Parce que l'autre face n'est jamais éclairée", "Parce que la Lune tourne sur elle-même dans le même temps qu'elle fait le tour de la Terre"], "reponse": 3, "explication": "C'est la rotation synchrone : environ 27,3 jours pour les deux mouvements. La face cachée est éclairée à la nouvelle lune." },
+    { "question": "Qu'est-ce que la zone d'habitabilité d'une étoile ?", "choix": ["La zone où il y a forcément de la vie", "L'ensemble des distances où une planète pourrait avoir de l'eau liquide en surface", "La zone protégée des rayons UV", "La région où se trouvent les comètes"], "reponse": 1, "explication": "Elle dépend de la puissance émise par l'étoile ; être dans cette zone ne garantit ni la présence d'eau ni celle de la vie." },
+    { "question": "Quelle part de l'eau de la Terre est de l'eau douce ?", "choix": ["Environ 50 %", "Environ 25 %", "Environ 97,5 %", "Environ 2,5 %"], "reponse": 3, "explication": "Environ 97,5 % de l'eau est salée ; l'eau douce (2,5 %) est surtout sous forme de glace et d'eaux souterraines." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Héliocentrisme (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/H%C3%A9liocentrisme" },
+    { "titre": "Zone habitable (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Zone_habitable" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

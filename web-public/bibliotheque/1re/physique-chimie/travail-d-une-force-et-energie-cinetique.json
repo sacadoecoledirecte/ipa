@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "id": "physique-chimie/travail-d-une-force-et-energie-cinetique",
+  "titre": "Travail d'une force et théorème de l'énergie cinétique",
+  "theme": "L'énergie : conversions et transferts",
+  "resume": "Énergie cinétique d'un point matériel, travail d'une force constante (produit scalaire), travail du poids et d'une force de frottement, théorème de l'énergie cinétique et ses applications (distance de freinage, vitesse en bas d'une pente).",
+  "dureeMin": 50,
+  "motsCles": ["énergie cinétique", "travail d'une force", "produit scalaire", "théorème de l'énergie cinétique", "travail moteur", "travail résistant", "travail du poids", "frottements", "distance de freinage", "joule"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'**énergie cinétique** d'un système de masse m (point matériel) qui se déplace à la vitesse v vaut **Ec = ½ × m × v²** (en joules).",
+          "Le **travail** d'une force constante F⃗ lors d'un déplacement de A à B est le **produit scalaire** W_AB(F⃗) = F⃗ · AB⃗ = **F × AB × cos α**, où α est l'angle entre F⃗ et AB⃗.",
+          "Un travail positif est **moteur** (la force aide le mouvement), négatif il est **résistant** (la force s'y oppose), nul si la force est **perpendiculaire** au déplacement.",
+          "**Théorème de l'énergie cinétique** : la variation d'énergie cinétique entre A et B est égale à la somme des travaux de toutes les forces : **Ec(B) − Ec(A) = Σ W_AB(F⃗)**.",
+          "Travail du poids : **W_AB(P⃗) = m × g × (z_A − z_B)** (axe z vers le haut), indépendant du chemin suivi. Travail d'un frottement constant sur une trajectoire rectiligne : **W = −f × AB**."
+        ]
+      },
+      { "type": "partie", "title": "Énergie cinétique et travail", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Formules à connaître",
+        "items": [
+          { "formula": "Ec = ½ × m × v²", "legend": "Ec en J ; m en kg ; v en m·s⁻¹. L'énergie cinétique est toujours positive ou nulle." },
+          { "formula": "W_AB(F⃗) = F⃗ · AB⃗ = F × AB × cos α", "legend": "W en J ; F en N ; AB (longueur du déplacement) en m ; α : angle entre le vecteur force et le vecteur déplacement. Valable pour une force constante (même valeur, direction et sens)." },
+          { "formula": "W_AB(F⃗) = Fx × (x_B − x_A) + Fy × (y_B − y_A)", "legend": "Même produit scalaire calculé avec les coordonnées des vecteurs." },
+          { "formula": "W_AB(P⃗) = m × g × (z_A − z_B)", "legend": "Travail du poids (z vers le haut, g = 9,81 N·kg⁻¹). Positif quand le système descend, négatif quand il monte." },
+          { "formula": "W_AB(f⃗) = −f × AB", "legend": "Force de frottement de valeur constante f, opposée au déplacement sur une trajectoire rectiligne : α = 180°, cos α = −1." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Signe du travail selon l'angle α",
+        "columns": ["Angle α entre F⃗ et AB⃗", "cos α", "Travail", "Exemple"],
+        "rows": [
+          ["0 ≤ α < 90°", "positif", "moteur (W > 0)", "poids d'un objet qui tombe, traction d'un câble"],
+          ["α = 90°", "0", "nul", "réaction normale d'un sol horizontal, poids lors d'un déplacement horizontal"],
+          ["90° < α ≤ 180°", "négatif", "résistant (W < 0)", "frottements, poids d'un objet qui monte"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Travail d'une force de traction inclinée",
+        "statement": "Un enfant tire une luge sur 20 m en ligne droite, sur un sol horizontal, avec une corde qui fait un angle de 30° avec l'horizontale. La tension de la corde vaut 50 N. Calculer le travail de cette force, puis celui du poids de la luge.",
+        "solution": "W(T⃗) = T × AB × cos 30° = 50 × 20 × 0,866 ≈ 8,7 × 10² J : travail moteur.\nLe poids est vertical et le déplacement horizontal : α = 90°, donc W(P⃗) = 0 J."
+      },
+      { "type": "partie", "title": "Le théorème de l'énergie cinétique", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Théorème",
+        "title": "Théorème de l'énergie cinétique",
+        "text": "Dans un référentiel galiléen, la variation de l'énergie cinétique d'un système modélisé par un point matériel, entre deux positions A et B, est égale à la somme des travaux des forces qui s'exercent sur lui entre A et B : ΔEc = Ec(B) − Ec(A) = Σ W_AB(F⃗ᵢ).",
+        "example": "Si la somme des travaux est positive, le système accélère ; si elle est négative, il ralentit ; si elle est nulle, sa vitesse garde la même valeur."
+      },
+      {
+        "type": "methode",
+        "title": "Appliquer le théorème de l'énergie cinétique",
+        "steps": [
+          "Je définis le système, le référentiel, et les positions A (départ) et B (arrivée).",
+          "Je fais le bilan de toutes les forces (poids, réaction du support, frottements, traction…).",
+          "Je calcule le travail de chaque force entre A et B (attention au signe).",
+          "J'écris ½ m v_B² − ½ m v_A² = somme des travaux.",
+          "Je résous pour trouver l'inconnue (vitesse, distance, force) et je vérifie l'unité et la vraisemblance."
+        ],
+        "example": "Une skieuse de 70 kg part sans vitesse du haut d'une piste rectiligne de 200 m de long, avec un dénivelé de 50 m. Les frottements équivalent à une force constante de 40 N. W(P⃗) = 70 × 9,81 × 50 ≈ 3,43 × 10⁴ J ; W(f⃗) = −40 × 200 = −8,0 × 10³ J ; W(R⃗ₙ) = 0 (réaction perpendiculaire à la piste). Ec(B) = 0 + 3,43 × 10⁴ − 8,0 × 10³ ≈ 2,63 × 10⁴ J, donc v_B = √(2 × 2,63 × 10⁴ / 70) ≈ 27 m·s⁻¹, soit environ 99 km·h⁻¹."
+      },
+      {
+        "type": "exemple",
+        "title": "Distance de freinage",
+        "statement": "Une voiture de 1 200 kg roule à 90 km·h⁻¹ (25 m·s⁻¹) sur une route horizontale. Lors d'un freinage, la route exerce une force de frottement constante de 7,5 × 10³ N. Calculer la distance de freinage. Que devient-elle à 180 km·h⁻¹ ?",
+        "solution": "Système : la voiture. Le poids et la réaction normale sont perpendiculaires au déplacement (travail nul). Seul le frottement travaille : 0 − ½ m v² = −f × d, donc d = m × v² / (2f) = 1 200 × 25² / (2 × 7,5 × 10³) = 50 m.\nÀ 180 km·h⁻¹ (50 m·s⁻¹), la vitesse double donc v² est multiplié par 4 : d = 200 m. La distance de freinage est proportionnelle au carré de la vitesse."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Dans Ec = ½ m v², la vitesse est **au carré** et doit être en **m·s⁻¹** (90 km·h⁻¹ = 25 m·s⁻¹).",
+          "L'angle α est celui entre la **force** et le **déplacement**, pas forcément celui avec l'horizontale.",
+          "Le théorème fait intervenir **toutes** les forces, même celles dont le travail est nul : on les cite pour justifier qu'elles ne comptent pas.",
+          "Le travail du poids ne dépend que de la **différence d'altitude**, pas de la longueur ni de la forme du chemin.",
+          "Le travail est une grandeur **scalaire** (un nombre avec un signe), pas un vecteur."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Calculer l'énergie cinétique d'une voiture de 1 000 kg roulant à 90 km·h⁻¹, puis à 45 km·h⁻¹.", "answer": "90 km·h⁻¹ = 25 m·s⁻¹ : Ec = ½ × 1 000 × 25² ≈ 3,1 × 10⁵ J. 45 km·h⁻¹ = 12,5 m·s⁻¹ : Ec = ½ × 1 000 × 12,5² ≈ 7,8 × 10⁴ J, soit 4 fois moins (vitesse divisée par 2)." },
+          { "question": "Un objet tombe en chute libre d'une hauteur de 5,0 m sans vitesse initiale. Avec quelle vitesse touche-t-il le sol ?", "answer": "Seul le poids travaille : ½ m v² − 0 = m × g × h, donc v = √(2 g h) = √(2 × 9,81 × 5,0) ≈ 9,9 m·s⁻¹. Le résultat ne dépend pas de la masse." },
+          { "question": "On lance une balle verticalement vers le haut à 12 m·s⁻¹. En négligeant les frottements, quelle hauteur maximale atteint-elle au-dessus du point de lancement ?", "answer": "Au sommet, v = 0. Le poids effectue un travail résistant −m g h : 0 − ½ m × 12² = −m × 9,81 × h, donc h = 12² / (2 × 9,81) ≈ 7,3 m." },
+          { "question": "Un chariot est tiré sur 15 m en ligne droite par une force de 30 N inclinée de 25° par rapport au déplacement. Calculer le travail de cette force.", "answer": "W = F × AB × cos α = 30 × 15 × cos 25° ≈ 30 × 15 × 0,906 ≈ 4,1 × 10² J (travail moteur)." },
+          { "question": "Une voiture de 1 300 kg roulant à 50 km·h⁻¹ s'arrête sur 20 m. Quelle est la valeur de la force de freinage, supposée constante ?", "answer": "v = 50 / 3,6 ≈ 13,9 m·s⁻¹ ; Ec(A) = ½ × 1 300 × 13,9² ≈ 1,25 × 10⁵ J. Théorème : 0 − Ec(A) = −f × d, donc f = 1,25 × 10⁵ / 20 ≈ 6,3 × 10³ N." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "L'énergie cinétique d'un objet de 2,0 kg qui se déplace à 3,0 m·s⁻¹ vaut :", "choix": ["3,0 J", "6,0 J", "18 J", "9,0 J"], "reponse": 3, "explication": "Ec = ½ × 2,0 × 3,0² = 9,0 J." },
+    { "question": "Le travail d'une force perpendiculaire au déplacement est :", "choix": ["nul", "maximal", "toujours négatif", "égal à F × AB"], "reponse": 0, "explication": "cos 90° = 0 : la force ne travaille pas." },
+    { "question": "Le travail du poids d'un objet qui monte est :", "choix": ["moteur", "nul", "résistant", "toujours égal à m g"], "reponse": 2, "explication": "W = m g (z_A − z_B) < 0 quand z_B > z_A." },
+    { "question": "Si la vitesse d'une voiture double, son énergie cinétique :", "choix": ["double", "est multipliée par 4", "ne change pas", "est divisée par 2"], "reponse": 1, "explication": "Ec est proportionnelle à v² ; c'est pourquoi la distance de freinage est multipliée par 4." },
+    { "question": "Le théorème de l'énergie cinétique s'écrit :", "choix": ["Ec(B) − Ec(A) = somme des travaux des forces entre A et B", "Ec(A) + Ec(B) = 0", "Ec = m g z", "W = F × v"], "reponse": 0, "explication": "La variation d'énergie cinétique est égale à la somme des travaux de toutes les forces." },
+    { "question": "Une force de 100 N agit sur 5,0 m dans le sens exactement opposé au déplacement. Son travail vaut :", "choix": ["500 J", "20 J", "−500 J", "0 J"], "reponse": 2, "explication": "W = 100 × 5,0 × cos 180° = −500 J (travail résistant)." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Travail d'une force (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Travail_d%27une_force" },
+    { "titre": "Théorème de l'énergie cinétique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_l%27%C3%A9nergie_cin%C3%A9tique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

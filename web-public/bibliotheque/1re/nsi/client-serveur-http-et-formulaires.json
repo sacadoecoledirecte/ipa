@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "id": "nsi/client-serveur-http-et-formulaires",
+  "titre": "Client-serveur, HTTP et formulaires (GET et POST)",
+  "theme": "Interactions entre l'homme et la machine sur le Web",
+  "resume": "Le dialogue entre le navigateur et le serveur Web : requêtes et réponses HTTP, ce qui s'exécute sur le client ou sur le serveur, les cookies, le chiffrement avec HTTPS, et l'envoi d'un formulaire avec les méthodes GET et POST.",
+  "dureeMin": 45,
+  "motsCles": ["client", "serveur", "HTTP", "HTTPS", "requête", "réponse", "code de statut", "cookie", "formulaire", "GET", "POST", "URL", "chiffrement"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Sur le Web, le **client** (le navigateur) envoie une **requête HTTP** à un **serveur**, qui renvoie une **réponse** : un **code de statut** (200 si tout va bien, 404 si la page n'existe pas) et un contenu (page HTML, image…).",
+        "Certains programmes s'exécutent **sur le serveur** (fabriquer la page, consulter une base de données), d'autres **sur le client** (le JavaScript de la page, après sa réception).",
+        "HTTP est **sans état** : le serveur ne se souvient pas des requêtes précédentes. Les **cookies**, mémorisés par le navigateur et **renvoyés au serveur à chaque requête**, permettent de garder une session (connexion, panier).",
+        "Un **formulaire** envoie des paramètres au serveur. Avec **GET**, ils sont écrits **dans l'URL** après un « ? » (`?nom=Léa&classe=1G2`) ; avec **POST**, ils sont dans le **corps** de la requête et n'apparaissent pas dans l'URL.",
+        "**HTTPS** est HTTP **chiffré** (avec TLS) : personne ne peut lire ni modifier les échanges en chemin. Il est indispensable pour les mots de passe, les paiements et les données personnelles ; il est aujourd'hui utilisé sur presque tous les sites.",
+        "POST **ne chiffre rien** : sans HTTPS, des données envoyées en POST circulent en clair."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Client", "definition": "Programme qui demande une ressource : ici, le navigateur Web de l'utilisateur." },
+        { "term": "Serveur", "definition": "Machine (et programme) qui attend les requêtes et y répond en envoyant des ressources." },
+        { "term": "URL", "definition": "Adresse d'une ressource : protocole, nom du serveur, chemin, et éventuellement des paramètres. Exemple : https://www.exemple.fr/recherche?q=nsi." },
+        { "term": "HTTP", "definition": "*HyperText Transfer Protocol* : protocole (règles de dialogue) entre clients et serveurs Web." },
+        { "term": "Cookie", "definition": "Petite donnée (nom et valeur) envoyée par le serveur, stockée par le navigateur et renvoyée au même site à chaque requête." },
+        { "term": "Page dynamique", "definition": "Page fabriquée par un programme du serveur (en PHP, en Python…) au moment de la requête, par exemple selon les paramètres reçus. Une page statique est un fichier envoyé tel quel." }
+      ] },
+      { "type": "partie", "title": "Le dialogue client-serveur", "subtitle": "Qui fait quoi, et dans quel ordre" },
+      { "type": "etapes", "title": "Ce qui se passe quand on ouvre une page", "steps": [
+        "L'utilisateur tape une URL ou clique sur un lien (client).",
+        "Le navigateur envoie une requête HTTP GET au serveur, avec les cookies de ce site (client).",
+        "Le serveur exécute éventuellement un programme : lire les paramètres, consulter une base de données, fabriquer la page HTML (serveur).",
+        "Le serveur renvoie la réponse : code de statut, en-têtes (dont d'éventuels cookies), puis le contenu (serveur).",
+        "Le navigateur affiche la page et demande les autres ressources dont elle a besoin : CSS, images, scripts (client).",
+        "Le navigateur exécute le JavaScript de la page, qui réagit ensuite aux actions de l'utilisateur sans contacter le serveur (client)."
+      ] },
+      { "type": "code", "title": "Une requête et sa réponse", "language": "http", "code": "GET /cours/nsi.html HTTP/1.1\nHost: www.exemple.fr\nAccept-Language: fr\nCookie: session=8f3a91\n\nHTTP/1.1 200 OK\nContent-Type: text/html; charset=utf-8\nContent-Length: 1532\n\n<!DOCTYPE html>\n<html lang=\"fr\"> … </html>", "explanation": "La requête commence par la méthode (GET), le chemin de la ressource et la version du protocole, puis des en-têtes : le nom du serveur, la langue préférée et le cookie mémorisé par le navigateur. La réponse commence par le code de statut 200 (OK), des en-têtes qui décrivent le contenu, une ligne vide, puis le code HTML de la page." },
+      { "type": "tableau", "title": "Codes de statut courants", "columns": ["Code", "Signification"], "rows": [
+        ["200 OK", "La requête a réussi, la ressource est dans la réponse"],
+        ["301 Moved Permanently", "La ressource a changé d'adresse (redirection)"],
+        ["403 Forbidden", "Accès refusé"],
+        ["404 Not Found", "La ressource n'existe pas sur le serveur"],
+        ["500 Internal Server Error", "Erreur du programme sur le serveur"]
+      ] },
+      { "type": "partie", "title": "Les formulaires", "subtitle": "GET ou POST ?" },
+      { "type": "code", "title": "Un formulaire simple", "language": "html", "code": "<form action=\"/inscription\" method=\"get\">\n  <label>Nom : <input type=\"text\" name=\"nom\"></label>\n  <label>Classe :\n    <select name=\"classe\">\n      <option>1G1</option>\n      <option>1G2</option>\n    </select>\n  </label>\n  <button type=\"submit\">Envoyer</button>\n</form>", "explanation": "action donne l'adresse du programme du serveur qui traitera les données ; method donne la méthode HTTP (get ou post). Chaque champ a un attribut name : c'est le nom du paramètre envoyé. Quand on clique sur Envoyer, le navigateur construit la requête avec les couples nom=valeur. Avec Léa et 1G2 et la méthode get, il demande l'URL /inscription?nom=L%C3%A9a&classe=1G2 (le é est codé %C3%A9 dans l'URL)." },
+      { "type": "code", "title": "La même chose avec POST", "language": "http", "code": "POST /inscription HTTP/1.1\nHost: www.exemple.fr\nContent-Type: application/x-www-form-urlencoded\nContent-Length: 23\n\nnom=L%C3%A9a&classe=1G2", "explanation": "Avec method=\"post\", l'URL reste /inscription : les paramètres sont placés dans le corps de la requête, après la ligne vide. Ils ne s'affichent pas dans la barre d'adresse et ne restent pas dans l'historique, mais ils sont lisibles par quiconque intercepte la requête si le site n'est pas en HTTPS." },
+      { "type": "tableau", "title": "Comparer GET et POST", "columns": ["", "GET", "POST"], "rows": [
+        ["Où sont les paramètres ?", "Dans l'URL, après « ? »", "Dans le corps de la requête"],
+        ["Visibles dans la barre d'adresse, l'historique ?", "Oui", "Non"],
+        ["Peut-on mettre la page en favori, partager le lien ?", "Oui, avec les paramètres", "Non"],
+        ["Quantité de données", "Limitée par la longueur des URL", "Grande (fichiers possibles)"],
+        ["Usage typique", "Recherche, filtre, consultation", "Mot de passe, inscription, message, achat : ce qui est long, confidentiel ou modifie des données"]
+      ] },
+      { "type": "code", "title": "Coder des paramètres d'URL en Python", "language": "python", "code": "from urllib.parse import urlencode, parse_qs\n\nparams = {\"ville\": \"Saint-Étienne\", \"jours\": 3}\nchaine = urlencode(params)\nprint(chaine)             # ville=Saint-%C3%89tienne&jours=3\nprint(\"https://meteo.exemple.org/prevision?\" + chaine)\n\nprint(parse_qs(\"nom=L%C3%A9a&classe=1G2\"))\n# {'nom': ['Léa'], 'classe': ['1G2']}", "explanation": "urlencode fabrique la partie après le « ? » d'une requête GET : couples nom=valeur séparés par &, avec les caractères spéciaux codés (É devient %C3%89, ses deux octets UTF-8). parse_qs fait l'inverse, comme le programme du serveur qui lit les paramètres reçus. Toutes les valeurs reçues sont des chaînes." },
+      { "type": "partie", "title": "Sécurité", "subtitle": "Quand et pourquoi chiffrer" },
+      { "type": "texte", "title": "HTTPS", "text": "Entre le navigateur et le serveur, les données traversent de nombreuses machines (box, routeurs, points d'accès Wi-Fi). Avec HTTP, chacune pourrait lire ou modifier les échanges. **HTTPS** ajoute une couche de **chiffrement** (TLS) : seuls le client et le serveur peuvent lire le contenu, et un **certificat** permet au navigateur de vérifier qu'il parle bien au site annoncé. Le navigateur le signale par « https:// » dans l'adresse et par une icône (souvent un cadenas).\n\nLe chiffrement protège le **transport**, pas tout : un site en HTTPS peut être malveillant, et les données sont lisibles par le serveur qui les reçoit. Le serveur doit aussi **vérifier toutes les données reçues**, même si la page les a déjà contrôlées en JavaScript, car un utilisateur peut envoyer une requête sans passer par la page." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Ne pas confondre **POST** et **chiffrement** : POST cache les paramètres de la barre d'adresse, HTTPS les protège pendant le transport.",
+        "Un mot de passe ne doit jamais être envoyé en GET : il resterait dans l'historique et les journaux du serveur.",
+        "Le JavaScript s'exécute sur le **client**, après la réception de la page ; un programme PHP ou Python du site s'exécute sur le **serveur**, avant l'envoi de la réponse.",
+        "Les cookies sont stockés **sur le client**, pas sur le serveur ; ils sont renvoyés automatiquement au site qui les a créés.",
+        "Le code 404 vient du serveur (ressource absente) ; si le serveur est injoignable, il n'y a pas de code de statut du tout."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Une recherche affiche l'URL https://www.exemple.fr/recherche?q=tri+insertion&page=2. Quelle méthode a été utilisée ? Quels paramètres ont été transmis ?", "answer": "La méthode GET, car les paramètres sont dans l'URL après « ? ». Deux paramètres : q vaut « tri insertion » (le + code une espace) et page vaut 2." },
+        { "question": "Pour un formulaire de connexion (identifiant et mot de passe), quelle méthode et quel protocole choisir ? Justifier.", "answer": "POST, pour que le mot de passe n'apparaisse ni dans l'URL ni dans l'historique, et HTTPS pour que la requête soit chiffrée pendant le transport. POST seul ne suffit pas : sans HTTPS, le corps de la requête circule en clair." },
+        { "question": "Classer ces actions selon qu'elles s'exécutent sur le client ou sur le serveur : afficher la page ; vérifier le mot de passe dans la base de données ; changer la couleur d'un bouton au survol ; fabriquer la liste des résultats d'une recherche.", "answer": "Client : afficher la page, changer la couleur au survol (CSS ou JavaScript). Serveur : vérifier le mot de passe dans la base de données, fabriquer la liste des résultats." },
+        { "question": "Expliquer comment un site marchand « se souvient » du panier alors que HTTP est sans état.", "answer": "Le serveur envoie un cookie (par exemple un identifiant de session) que le navigateur mémorise. À chaque nouvelle requête, le navigateur renvoie ce cookie : le serveur reconnaît la session et retrouve le panier associé." },
+        { "question": "Un formulaire a action=\"/meteo\", method=\"get\" et un champ name=\"ville\". Quelle URL est demandée si l'on saisit Lyon ?", "answer": "/meteo?ville=Lyon, sur le serveur du site (par exemple https://www.exemple.fr/meteo?ville=Lyon)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie le code de statut 404 ?", "choix": ["Tout s'est bien passé", "La ressource demandée n'existe pas", "Le serveur est en panne", "Le mot de passe est faux"], "reponse": 1, "explication": "404 Not Found : le serveur répond, mais ne trouve pas la ressource." },
+    { "question": "Avec la méthode GET, où sont transmis les paramètres d'un formulaire ?", "choix": ["Dans un cookie", "Dans le corps de la requête", "Dans l'URL", "Dans un courriel"], "reponse": 2, "explication": "Ils sont ajoutés à l'URL après un « ? »." },
+    { "question": "Qu'apporte HTTPS par rapport à HTTP ?", "choix": ["Le chiffrement des échanges", "Des pages plus jolies", "L'envoi en POST", "Un accès sans Internet"], "reponse": 0, "explication": "HTTPS chiffre la communication et authentifie le serveur par un certificat." },
+    { "question": "Où sont stockés les cookies ?", "choix": ["Dans le routeur", "Sur le serveur DNS", "Dans le code HTML", "Dans le navigateur, sur le client"], "reponse": 3, "explication": "Le navigateur les mémorise et les renvoie au site à chaque requête." },
+    { "question": "Un formulaire envoyé en POST sur un site en HTTP : le mot de passe est-il protégé ?", "choix": ["Oui, POST chiffre les données", "Non, il circule en clair dans le corps de la requête", "Oui, car il n'est pas dans l'URL", "Cela dépend du navigateur"], "reponse": 1, "explication": "Seul HTTPS chiffre ; POST ne fait que placer les données dans le corps." },
+    { "question": "Lequel s'exécute côté serveur ?", "choix": ["Le JavaScript d'un bouton", "Le CSS d'un titre", "Un programme PHP qui interroge une base de données", "L'affichage d'une image"], "reponse": 2, "explication": "Le programme du site s'exécute sur le serveur avant l'envoi de la page." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Généralités sur HTTP (MDN)", "url": "https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Overview" },
+    { "titre": "Envoyer et extraire les données des formulaires (MDN)", "url": "https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

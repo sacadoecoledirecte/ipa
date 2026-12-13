@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "id": "allemand/les-cas-et-la-declinaison-du-groupe-nominal",
+  "titre": "Les cas et la déclinaison du groupe nominal",
+  "theme": "Grammaire",
+  "resume": "Nominatif, accusatif, datif, génitif : à quoi sert chaque cas, déclinaison des articles, des possessifs et des pronoms personnels, masculins faibles (der Mensch, den Menschen), pluriels et genre des noms. Tableaux, pièges et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["cas", "déclinaison", "nominatif", "accusatif", "datif", "génitif", "article", "masculins faibles", "n-Deklination", "pluriel", "genre des noms", "pronoms personnels"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'allemand a **quatre cas** : le **nominatif** (sujet), l'**accusatif** (COD), le **datif** (COI, « à qui ? ») et le **génitif** (complément du nom, « de qui ? »). La terminaison de l'article indique la **fonction** du mot, même si l'ordre des mots change.",
+        "Les marques à connaître par cœur : masculin **der / den / dem / des** ; féminin **die / die / der / der** ; neutre **das / das / dem / des** ; pluriel **die / die / den (+ n) / der**.",
+        "Les **masculins faibles** (der Mensch, der Franzose, der Student…) prennent **-(e)n** à tous les cas sauf au nominatif singulier : den Menschen, dem Menschen, des Menschen.",
+        "Le **datif pluriel** prend toujours **-n** (mit den Kinder**n**), sauf les pluriels en -s (mit den Autos)."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "À quoi sert chaque cas", "text": "**Nominatif** : le sujet et l'attribut du sujet (après sein, werden, bleiben). **Der Lehrer** ist **ein guter Mensch**.\n**Accusatif** : le complément d'objet direct ; après durch, für, gegen, ohne, um ; après les prépositions mixtes pour un déplacement (wohin ?) ; dans es gibt. Ich sehe **den Film**. Es gibt **einen Park**.\n**Datif** : le complément d'attribution (« à qui ? ») ; après aus, bei, mit, nach, seit, von, zu… ; après les prépositions mixtes pour un lieu (wo ?) ; après certains verbes (helfen, danken, gefallen, gehören, folgen). Ich gebe **dem Kind** ein Buch. Ich helfe **meiner Mutter**.\n**Génitif** : le complément du nom ; après wegen, während, trotz, (an)statt. Das Auto **meines Vaters**. Wegen **des Regens**.", "example": "Der Vater (nom.) schenkt dem Sohn (dat.) den Roman (acc.) des Großvaters (gén.)." },
+      { "type": "tableau", "title": "L'article défini", "columns": ["Cas", "Masculin", "Féminin", "Neutre", "Pluriel"], "rows": [
+        ["Nominatif", "der Mann", "die Frau", "das Kind", "die Leute"],
+        ["Accusatif", "den Mann", "die Frau", "das Kind", "die Leute"],
+        ["Datif", "dem Mann", "der Frau", "dem Kind", "den Leuten"],
+        ["Génitif", "des Mann(e)s", "der Frau", "des Kind(e)s", "der Leute"]
+      ] },
+      { "type": "tableau", "title": "L'article indéfini, kein et les possessifs (même modèle)", "columns": ["Cas", "Masculin", "Féminin", "Neutre", "Pluriel (kein, mein…)"], "rows": [
+        ["Nominatif", "ein / mein Freund", "eine / meine Stadt", "ein / mein Land", "keine / meine Freunde"],
+        ["Accusatif", "einen / meinen Freund", "eine / meine Stadt", "ein / mein Land", "keine / meine Freunde"],
+        ["Datif", "einem / meinem Freund", "einer / meiner Stadt", "einem / meinem Land", "keinen / meinen Freunden"],
+        ["Génitif", "eines / meines Freundes", "einer / meiner Stadt", "eines / meines Landes", "keiner / meiner Freunde"]
+      ] },
+      { "type": "definitions", "title": "Les possessifs", "items": [
+        { "term": "mein, dein, sein, ihr, sein", "definition": "mon, ton, son (à lui), son (à elle), son (à « es »). **Sein** si le possesseur est masculin ou neutre, **ihr** s'il est féminin : Anna und **ihr** Bruder ; Paul und **seine** Schwester." },
+        { "term": "unser, euer, ihr, Ihr", "definition": "notre, votre (tutoiement pluriel), leur, votre (vouvoiement). **Euer** perd son e quand il prend une terminaison : eu**re** Stadt." }
+      ] },
+      { "type": "tableau", "title": "Les pronoms personnels", "columns": ["Nominatif", "Accusatif", "Datif"], "rows": [
+        ["ich", "mich", "mir"],
+        ["du", "dich", "dir"],
+        ["er / sie / es", "ihn / sie / es", "ihm / ihr / ihm"],
+        ["wir", "uns", "uns"],
+        ["ihr", "euch", "euch"],
+        ["sie / Sie", "sie / Sie", "ihnen / Ihnen"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les masculins faibles et mixtes", "text": "Les **masculins faibles** (n-Deklination) prennent **-(e)n** à l'accusatif, au datif et au génitif singuliers, et au pluriel. Ce sont surtout des noms de personnes ou d'animaux en -e (der Junge, der Franzose, der Kollege, der Löwe), en -ist, -ent, -ant (der Journalist, der Student, der Präsident, der Migrant) et quelques autres (der Mensch, der Held, der Nachbar, der Herr → den Herrn).\nLes **masculins mixtes** (der Name, der Glaube, der Gedanke, der Wille) prennent -n mais aussi **-s au génitif** : des Name**ns**, des Glaube**ns**. Le neutre **das Herz** est irrégulier : des Herz**ens**, dem Herz**en**.", "example": "Der Präsident begrüßt den Studenten. Ich spreche mit dem Franzosen. Die Würde des Menschen ist unantastbar." },
+      { "type": "tableau", "title": "Les types de pluriel", "columns": ["Type", "Exemples", "Remarque"], "rows": [
+        ["-e / ¨-e", "der Tag → die Tage ; die Stadt → die Städte", "beaucoup de masculins ; l'inflexion (¨) est fréquente"],
+        ["-er / ¨-er", "das Kind → die Kinder ; das Land → die Länder", "surtout des neutres ; inflexion dès que possible"],
+        ["-(e)n", "die Frau → die Frauen ; die Grenze → die Grenzen", "presque tous les féminins et les masculins faibles"],
+        ["- / ¨", "der Lehrer → die Lehrer ; der Vater → die Väter", "noms en -er, -el, -en, -chen, -lein"],
+        ["-s", "das Auto → die Autos ; das Hotel → die Hotels", "mots étrangers, abréviations ; pas de -n au datif"]
+      ] },
+      { "type": "tableau", "title": "Retrouver le genre grâce au suffixe", "columns": ["Genre", "Suffixes", "Exemples"], "rows": [
+        ["féminin", "-ung, -heit, -keit, -schaft, -ion, -tät, -ie, -ik, -ur", "die Zeitung, die Freiheit, die Gesellschaft, die Kooperation, die Universität, die Demokratie, die Musik, die Kultur"],
+        ["neutre", "-chen, -lein, -ment, -um, infinitif employé comme nom", "das Mädchen, das Argument, das Museum, das Leben, das Essen"],
+        ["masculin", "-ismus, -ling, -or, -ist, -ant, saisons, jours, mois", "der Optimismus, der Flüchtling, der Motor, der Journalist, der Sommer, der Montag"]
+      ] },
+      { "type": "methode", "title": "Choisir le bon cas", "steps": [
+        "Je repère le verbe conjugué et je cherche le **sujet** (qui fait l'action ?) : il est au nominatif.",
+        "Je regarde s'il y a une **préposition** : c'est elle qui impose le cas (mit + datif, für + accusatif, wegen + génitif…).",
+        "Sans préposition, je me demande : le verbe a-t-il un complément direct (accusatif) ou un complément « à quelqu'un » (datif) ?",
+        "Je vérifie si le verbe est un verbe à datif (helfen, danken, gefallen, gehören, folgen, antworten).",
+        "Je choisis la terminaison selon le genre et le nombre, et je n'oublie pas le -n du datif pluriel et des masculins faibles."
+      ], "example": "« J'aide mon voisin. » → helfen + datif ; der Nachbar est un masculin faible → Ich helfe meinem Nachbarn." },
+      { "type": "attention", "title": "", "items": [
+        "**Den** est à la fois accusatif masculin singulier (den Mann) et datif pluriel (den Männer**n**) : le -n final du nom aide à les distinguer.",
+        "**Es gibt** se construit avec l'**accusatif** : Es gibt ein**en** Park in der Stadt.",
+        "Ne confondez pas **ihr** (vous, sujet), **ihr** (à elle, datif) et **ihr** (son, sa, possessif féminin ; leur) : seul le contexte tranche.",
+        "Au génitif, les masculins et neutres prennent **-s** ou **-es** (des Vaters, des Landes), mais les **féminins jamais** (der Frau).",
+        "À l'oral, le génitif est souvent remplacé par **von + datif** (das Auto von meinem Vater) ; à l'écrit, préférez le génitif."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Retenez la suite « **r – n – m – s** » pour le masculin : de**r**, de**n**, de**m**, de**s** ; et « **e – e – r – r** » pour le féminin : di**e**, di**e**, de**r**, de**r**.",
+        "Les prépositions à accusatif : « **DOGFU** » = durch, ohne, gegen, für, um."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec l'article défini : « … Lehrer erklärt … Schülern … Regel. » (der Lehrer, die Schüler, die Regel)", "answer": "**Der** Lehrer (nominatif, sujet) erklärt **den** Schülern (datif pluriel, avec -n) **die** Regel (accusatif féminin)." },
+        { "question": "Mettez au bon cas : « Ich danke (mein Großvater). » / « Wir besuchen (unsere Großeltern). »", "answer": "**Ich danke meinem Großvater.** (danken + datif) / **Wir besuchen unsere Großeltern.** (besuchen + accusatif, pluriel)." },
+        { "question": "Corrigez : « Der Präsident spricht mit dem Student. »", "answer": "**Der Präsident spricht mit dem Studenten.** Der Student est un masculin faible : -en au datif." },
+        { "question": "Traduisez : « La voiture de mon frère est devant la maison de ses parents. »", "answer": "**Das Auto meines Bruders steht vor dem Haus seiner Eltern.** Génitif masculin (meines Bruders) et génitif pluriel (seiner Eltern) ; vor + datif pour le lieu." },
+        { "question": "Donnez le genre et le pluriel de : Zeitung, Motor, Argument, Kind, Stadt.", "answer": "**die Zeitung, die Zeitungen** ; **der Motor, die Motoren** ; **das Argument, die Argumente** ; **das Kind, die Kinder** ; **die Stadt, die Städte**." },
+        { "question": "Complétez avec sein ou ihr : « Angela Merkel und … Mann » ; « Robert Koch und … Kollegen ».", "answer": "**ihr Mann** (possesseur féminin : Angela Merkel) ; **seine Kollegen** (possesseur masculin : Robert Koch ; pluriel → seine)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le datif masculin de l'article défini ?", "choix": ["den", "dem", "des", "der"], "reponse": 1, "explication": "Masculin : der, den, dem, des." },
+    { "question": "Complétez : « Es gibt … großen Park in Berlin. »", "choix": ["ein", "einem", "einen", "eines"], "reponse": 2, "explication": "Es gibt + accusatif ; masculin → einen." },
+    { "question": "Quelle forme est correcte ?", "choix": ["mit dem Mensch", "mit den Mensch", "mit der Menschen", "mit dem Menschen"], "reponse": 3, "explication": "Mit + datif ; der Mensch est un masculin faible : dem Menschen." },
+    { "question": "Quel est le génitif de « die Frau » ?", "choix": ["der Frau", "des Fraus", "die Frau", "den Frauen"], "reponse": 0, "explication": "Les féminins ne prennent jamais de -s au génitif : der Frau." },
+    { "question": "Complétez : « Ich helfe … Kindern. »", "choix": ["die", "den", "der", "dem"], "reponse": 1, "explication": "Helfen + datif ; datif pluriel : den Kindern (avec -n)." },
+    { "question": "Quel est le genre de « Gesellschaft » ?", "choix": ["masculin", "neutre", "féminin", "il varie"], "reponse": 2, "explication": "Les noms en -schaft sont féminins : die Gesellschaft." },
+    { "question": "Quel pronom complète « Ich gebe … das Buch » (à lui) ?", "choix": ["ihm", "ihn", "ihr", "sein"], "reponse": 0, "explication": "Datif masculin du pronom er : ihm. Ihn est l'accusatif." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Propädeutische Grammatik ProGr@mm (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/progr@mm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "id": "nsi/k-plus-proches-voisins",
+  "titre": "L'algorithme des k plus proches voisins",
+  "theme": "Algorithmique",
+  "resume": "Un premier algorithme d'apprentissage : prédire la classe d'un nouvel élément d'après la classe majoritaire de ses k plus proches voisins. Distance, programme Python, choix de k, normalisation des données et coût.",
+  "dureeMin": 40,
+  "motsCles": ["k plus proches voisins", "kNN", "apprentissage automatique", "apprentissage supervisé", "classification", "distance euclidienne", "classe majoritaire", "jeu de données", "normalisation", "Iris"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "L'algorithme des **k plus proches voisins** (kNN, pour *k nearest neighbors*) est un algorithme d'**apprentissage supervisé** : il s'appuie sur des données dont on connaît déjà la **classe** (l'étiquette).",
+        "Pour **prédire la classe** d'un nouvel élément : on calcule sa **distance** à tous les éléments connus, on garde les **k plus proches**, et on prédit la **classe majoritaire** parmi eux.",
+        "La distance la plus utilisée est la **distance euclidienne** : entre (x₁, y₁) et (x₂, y₂), d = √((x₁ − x₂)² + (y₁ − y₂)²).",
+        "Le choix de **k** change la prédiction : k trop petit rend l'algorithme sensible aux erreurs isolées, k trop grand le fait voter pour la classe la plus nombreuse. Avec deux classes, on prend k **impair** pour éviter les égalités.",
+        "Si les caractéristiques n'ont pas la même échelle (grammes et centimètres), il faut les **normaliser** avant de calculer les distances.",
+        "Chaque prédiction demande de calculer **n distances** puis de trier : le coût grandit avec la taille du jeu de données."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Jeu de données d'apprentissage", "definition": "Ensemble d'éléments décrits par des caractéristiques (nombres) et dont la classe est connue." },
+        { "term": "Classe (étiquette)", "definition": "Catégorie à laquelle appartient un élément : une espèce de fleur, un genre de film, « spam » ou « pas spam »…" },
+        { "term": "Classification", "definition": "Attribuer une classe à un nouvel élément d'après les exemples connus." },
+        { "term": "Apprentissage supervisé", "definition": "Apprentissage à partir d'exemples dont on connaît la bonne réponse. Le kNN n'a pas de phase d'entraînement : il garde simplement tous les exemples en mémoire." }
+      ] },
+      { "type": "partie", "title": "L'algorithme", "subtitle": "Distance, tri, vote" },
+      { "type": "etapes", "title": "Prédire la classe d'un nouvel élément", "steps": [
+        "Calculer la distance entre le nouvel élément et chaque élément du jeu de données.",
+        "Trier les éléments par distance croissante.",
+        "Garder les k premiers : ce sont les k plus proches voisins.",
+        "Compter combien de voisins appartiennent à chaque classe.",
+        "Prédire la classe qui a le plus de voisins (la classe majoritaire)."
+      ] },
+      { "type": "tableau", "title": "Un petit jeu de données (valeurs simplifiées, inspirées du jeu Iris)", "columns": ["Longueur du pétale (cm)", "Largeur du pétale (cm)", "Espèce"], "rows": [
+        ["1,4", "0,2", "setosa"], ["1,3", "0,2", "setosa"], ["1,5", "0,3", "setosa"],
+        ["4,5", "1,5", "versicolor"], ["4,1", "1,3", "versicolor"], ["4,7", "1,4", "versicolor"],
+        ["5,6", "2,2", "virginica"], ["5,1", "1,9", "virginica"], ["6,0", "2,5", "virginica"]
+      ] },
+      { "type": "code", "title": "Les k plus proches voisins en Python", "language": "python", "code": "from math import sqrt\n\ndef distance(a, b):\n    \"\"\"Distance euclidienne entre les points a et b (deux premières coordonnées).\"\"\"\n    return sqrt((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2)\n\ndef predire(donnees, nouveau, k):\n    \"\"\"donnees : liste de triplets (x, y, classe) ; nouveau : couple (x, y).\n    Renvoie la classe majoritaire parmi les k plus proches voisins de nouveau.\"\"\"\n    # 1. distance de nouveau à chaque élément connu\n    liste = []\n    for d in donnees:\n        liste.append((distance(d, nouveau), d[2]))\n    # 2. tri par distance croissante\n    liste.sort()\n    # 3. vote des k plus proches voisins\n    votes = {}\n    for i in range(k):\n        classe = liste[i][1]\n        if classe in votes:\n            votes[classe] = votes[classe] + 1\n        else:\n            votes[classe] = 1\n    # 4. classe qui a le plus de voix\n    meilleure = None\n    for classe in votes:\n        if meilleure is None or votes[classe] > votes[meilleure]:\n            meilleure = classe\n    return meilleure\n\niris = [(1.4, 0.2, \"setosa\"), (1.3, 0.2, \"setosa\"), (1.5, 0.3, \"setosa\"),\n        (4.5, 1.5, \"versicolor\"), (4.1, 1.3, \"versicolor\"), (4.7, 1.4, \"versicolor\"),\n        (5.6, 2.2, \"virginica\"), (5.1, 1.9, \"virginica\"), (6.0, 2.5, \"virginica\")]\n\nprint(predire(iris, (4.9, 1.7), 1))   # virginica\nprint(predire(iris, (4.9, 1.7), 3))   # versicolor\nprint(predire(iris, (1.6, 0.4), 3))   # setosa", "explanation": "La liste contient des couples (distance, classe) ; sort les range par distance croissante, car les tuples se comparent d'abord sur leur premier élément. Le dictionnaire votes compte les classes des k premiers. La dernière boucle cherche la clé de plus grande valeur ; en cas d'égalité, elle garde la classe rencontrée en premier, c'est-à-dire celle du voisin le plus proche." },
+      { "type": "exemple", "title": "Le choix de k change la réponse", "statement": "Une fleur a un pétale de 4,9 cm sur 1,7 cm. Quelle espèce prédit l'algorithme pour k = 1, puis pour k = 3 ?", "solution": "Distances aux trois points les plus proches : à (5,1 ; 1,9), √(0,2² + 0,2²) = √0,08 ≈ 0,28 (virginica) ; à (4,7 ; 1,4), √(0,04 + 0,09) = √0,13 ≈ 0,36 (versicolor) ; à (4,5 ; 1,5), √(0,16 + 0,04) = √0,2 ≈ 0,45 (versicolor). Les autres sont plus loin (0,86 pour (5,6 ; 2,2)). Avec k = 1, le plus proche voisin est virginica : prédiction virginica. Avec k = 3, deux voisins sur trois sont versicolor : prédiction versicolor. Cette fleur est à la frontière entre deux espèces." },
+      { "type": "partie", "title": "Bien utiliser l'algorithme", "subtitle": "Choix de k, échelles, coût" },
+      { "type": "liste", "title": "Les choix à faire", "items": [
+        "**La valeur de k** : k = 1 suit un seul exemple, qui peut être une erreur de mesure ; un k raisonnable lisse ces erreurs ; si k vaut le nombre total d'exemples, la prédiction est toujours la classe la plus nombreuse. On choisit souvent k en testant plusieurs valeurs sur des exemples dont on connaît la réponse.",
+        "**La distance** : euclidienne le plus souvent ; on peut utiliser d'autres distances, comme celle de Manhattan, |x₁ − x₂| + |y₁ − y₂|.",
+        "**Les échelles** : pour des fruits décrits par leur masse (100 à 250 g) et leur diamètre (5 à 9 cm), un écart de masse de 10 g pèserait bien plus qu'un écart de diamètre de 2 cm. On **normalise** chaque caractéristique, par exemple en la ramenant entre 0 et 1 : (valeur − minimum) / (maximum − minimum).",
+        "**La qualité des données** : si les exemples sont peu nombreux, mal étiquetés ou déséquilibrés (une classe beaucoup plus représentée), les prédictions le seront aussi."
+      ] },
+      { "type": "texte", "title": "Le coût d'une prédiction", "text": "Pour un jeu de n exemples, chaque prédiction calcule n distances (coût linéaire), puis trie la liste (de l'ordre de n × log(n) avec le tri de Python). Il n'y a pas de phase d'entraînement, mais chaque nouvelle prédiction refait tout le travail : avec des millions d'exemples, cela devient lent. On pourrait aussi chercher les k plus petites distances sans tout trier." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "L'algorithme **prédit**, il ne garantit rien : la classe annoncée peut être fausse, surtout près de la frontière entre deux classes.",
+        "On ne mélange pas les rôles : le nouvel élément ne fait pas partie des données d'apprentissage.",
+        "La distance euclidienne se calcule avec les **carrés des différences** : ne pas oublier la racine carrée (ou comparer directement les carrés, ce qui donne le même classement).",
+        "Avec deux classes et k pair, il peut y avoir égalité des votes : préférer k impair.",
+        "`liste.sort()` modifie la liste et renvoie None : ne pas écrire `liste = liste.sort()`."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Calculer la distance euclidienne entre les points (1, 2) et (4, 6).", "answer": "d = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5." },
+        { "question": "Avec le jeu de données de la fiche, quelle espèce est prédite pour une fleur de 5,4 cm sur 2,0 cm, avec k = 3 ?", "answer": "Les trois plus proches sont (5,1 ; 1,9) à environ 0,32, (5,6 ; 2,2) à environ 0,28 et (6,0 ; 2,5) à environ 0,78 : tous virginica. Prédiction : virginica." },
+        { "question": "Même question pour une fleur de 3,0 cm sur 1,0 cm, avec k = 3.", "answer": "Les trois plus proches sont (4,1 ; 1,3) à environ 1,14 (versicolor), (4,5 ; 1,5) à environ 1,58 (versicolor) et (1,5 ; 0,3) à environ 1,66 (setosa). Deux voix contre une : versicolor." },
+        { "question": "Pourquoi choisir k impair quand il n'y a que deux classes ?", "answer": "Avec un nombre impair de voisins répartis entre deux classes, l'une a forcément plus de voix que l'autre : il ne peut pas y avoir d'égalité." },
+        { "question": "Des fruits sont décrits par leur masse en grammes (entre 100 et 250) et leur diamètre en centimètres (entre 5 et 9). Normaliser la masse 175 g et le diamètre 8 cm.", "answer": "Masse : (175 − 100) / (250 − 100) = 75 / 150 = 0,5. Diamètre : (8 − 5) / (9 − 5) = 3 / 4 = 0,75. Les deux caractéristiques sont maintenant entre 0 et 1 et pèsent de façon comparable dans la distance." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "L'algorithme des k plus proches voisins prédit :", "choix": ["la classe majoritaire parmi les k éléments connus les plus proches", "la moyenne de toutes les classes", "la classe du dernier élément ajouté", "la classe la plus éloignée"], "reponse": 0, "explication": "On fait voter les k voisins les plus proches." },
+    { "question": "Quelle est la distance euclidienne entre (0, 0) et (3, 4) ?", "choix": ["7", "12", "5", "25"], "reponse": 2, "explication": "√(3² + 4²) = √25 = 5." },
+    { "question": "Avec deux classes, pourquoi prend-on souvent k impair ?", "choix": ["Pour aller plus vite", "Pour éviter les égalités de votes", "Parce que k pair provoque une erreur", "Pour utiliser moins de mémoire"], "reponse": 1, "explication": "Un nombre impair de votes ne peut pas se partager à égalité entre deux classes." },
+    { "question": "Le kNN est un algorithme d'apprentissage :", "choix": ["non supervisé", "par renforcement", "sans données", "supervisé"], "reponse": 3, "explication": "Il utilise des exemples dont la classe est connue." },
+    { "question": "Pourquoi normaliser les caractéristiques ?", "choix": ["Pour qu'une caractéristique à grande échelle ne domine pas la distance", "Pour trier plus vite", "Pour supprimer les doublons", "Pour avoir des entiers"], "reponse": 0, "explication": "Des grammes et des centimètres n'ont pas la même échelle." },
+    { "question": "Pour une prédiction avec n exemples, combien de distances calcule-t-on ?", "choix": ["k", "n", "1", "n²"], "reponse": 1, "explication": "On calcule la distance du nouvel élément à chacun des n exemples." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Méthode des k plus proches voisins (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "id": "svt/replication-de-l-adn",
+  "titre": "La réplication de l'ADN",
+  "theme": "Transmission, variation et expression du patrimoine génétique",
+  "resume": "De la chromatide à la molécule d'ADN, réplication semi-conservative (expérience de Meselson et Stahl), ADN polymérase, vitesse de réplication, clone et amplification par PCR.",
+  "dureeMin": 45,
+  "motsCles": ["réplication", "ADN", "semi-conservative", "Meselson et Stahl", "ADN polymérase", "complémentarité des bases", "phase S", "clone", "PCR", "fourche de réplication"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Chaque **chromatide** est formée d'**une seule molécule d'ADN**, très longue, associée à des protéines.",
+          "Pendant la **phase S**, l'ADN est **répliqué** : les deux brins se séparent et chacun sert de modèle pour fabriquer un brin complémentaire (A en face de T, C en face de G).",
+          "La réplication est **semi-conservative** : chaque nouvelle molécule contient **un brin ancien** et **un brin nouveau**. Elle a été démontrée par **Meselson et Stahl** en 1958.",
+          "L'enzyme qui assemble les nucléotides du nouveau brin est l'**ADN polymérase**.",
+          "Les deux cellules issues d'une mitose ont donc **exactement la même information génétique**. Des mitoses successives produisent un **clone** de cellules identiques.",
+          "La **PCR** reproduit la réplication en laboratoire et double à chaque cycle le nombre de copies d'un fragment d'ADN."
+        ]
+      },
+      { "type": "partie", "title": "Du chromosome à la molécule d'ADN", "subtitle": "Relier l'échelle de la cellule à celle des molécules" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "ADN (acide désoxyribonucléique)", "definition": "Molécule formée de **deux brins** enroulés en **double hélice**. Chaque brin est une succession de **nucléotides**." },
+          { "term": "Nucléotide", "definition": "Unité de l'ADN : un sucre (le désoxyribose), un groupement phosphate et une **base azotée** parmi quatre : adénine (A), thymine (T), cytosine (C), guanine (G)." },
+          { "term": "Complémentarité des bases", "definition": "Dans la double hélice, A est toujours associée à T et C à G. La séquence d'un brin détermine donc celle de l'autre." },
+          { "term": "Réplication semi-conservative", "definition": "Copie de l'ADN dans laquelle chaque molécule fille conserve un brin de la molécule mère et possède un brin nouvellement fabriqué." },
+          { "term": "ADN polymérase", "definition": "Enzyme qui fabrique le nouveau brin en ajoutant un à un des nucléotides complémentaires de ceux du brin modèle." },
+          { "term": "Œil et fourche de réplication", "definition": "Zone où les deux brins sont écartés et en cours de copie (l'œil), dont les deux extrémités (les fourches) progressent en sens opposés." },
+          { "term": "Clone", "definition": "Ensemble de cellules **génétiquement identiques** issues d'une même cellule par mitoses successives." }
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Comment on a su que les chromosomes portent l'ADN",
+        "items": [
+          { "date": "1869", "event": "Friedrich **Miescher** isole dans les noyaux de globules blancs une substance riche en phosphore, la « nucléine » (l'ADN et ses protéines)." },
+          { "date": "1879-1882", "event": "Walther **Flemming** décrit la chromatine, très colorable, et les étapes de la mitose." },
+          { "date": "1924", "event": "Robert **Feulgen** met au point une coloration spécifique de l'ADN : elle colore les chromosomes, qui contiennent donc de l'ADN." },
+          { "date": "1944", "event": "Oswald **Avery** et ses collègues montrent que l'ADN est la molécule qui transmet un caractère héréditaire chez des bactéries." },
+          { "date": "1953", "event": "James **Watson** et Francis **Crick** proposent le modèle de la double hélice, en s'appuyant notamment sur les clichés de diffraction de Rosalind **Franklin**. Le modèle suggère un mécanisme de copie." },
+          { "date": "1958", "event": "Matthew **Meselson** et Franklin **Stahl** démontrent que la réplication est semi-conservative." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Calculer une longueur d'ADN",
+        "items": [
+          { "formula": "L = nombre de paires de bases × 0,34 nm", "legend": "Deux paires de bases successives sont distantes d'environ 0,34 nm le long de la double hélice. 1 nm = 10⁻⁹ m." },
+          { "formula": "1 m = 10⁶ µm = 10⁹ nm", "legend": "Utile pour comparer la longueur de l'ADN (en mètres) à la taille d'un noyau (quelques micromètres)." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "L'ADN d'une cellule humaine",
+        "statement": "Une cellule humaine diploïde contient environ 6,4 × 10⁹ paires de bases réparties dans 46 molécules d'ADN. Calculer la longueur totale de cet ADN et la comparer au diamètre du noyau (environ 6 µm).",
+        "solution": "L = 6,4 × 10⁹ × 0,34 × 10⁻⁹ m ≈ 2,2 m. Le noyau mesure 6 × 10⁻⁶ m : 2,2 / (6 × 10⁻⁶) ≈ 3,7 × 10⁵. L'ADN déplié est donc des centaines de milliers de fois plus long que le noyau qui le contient : il doit être très **compacté**, ce qui est possible grâce à son association avec des protéines."
+      },
+      { "type": "partie", "title": "Un mécanisme semi-conservatif", "subtitle": "Pendant la phase S" },
+      {
+        "type": "etapes",
+        "title": "Le déroulement de la réplication",
+        "steps": [
+          "En certains points de la molécule, les **origines de réplication**, les deux brins de l'ADN s'écartent : un **œil de réplication** s'ouvre.",
+          "Chaque brin ancien sert de **modèle** (de matrice).",
+          "L'**ADN polymérase** place en face de chaque base du brin modèle le nucléotide complémentaire (A face à T, C face à G) et les relie entre eux.",
+          "Les deux **fourches** de chaque œil avancent en sens opposés ; les yeux voisins grandissent et finissent par se rejoindre.",
+          "On obtient **deux molécules identiques** entre elles et à la molécule de départ, chacune formée d'un brin ancien et d'un brin nouveau : ce sont les deux **chromatides** du chromosome."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Trois hypothèses testées par Meselson et Stahl",
+        "columns": ["Hypothèse", "Principe", "Résultat attendu après 1 génération en ¹⁴N", "Résultat attendu après 2 générations"],
+        "rows": [
+          ["Conservative", "La molécule mère reste intacte, la copie est entièrement neuve", "2 bandes : lourde et légère", "2 bandes : lourde (1/4) et légère (3/4)"],
+          ["Semi-conservative", "Chaque molécule fille garde un brin ancien", "1 seule bande intermédiaire", "2 bandes : intermédiaire (1/2) et légère (1/2)"],
+          ["Dispersive", "Ancien et nouveau ADN mélangés par morceaux sur chaque brin", "1 seule bande intermédiaire", "1 seule bande, entre intermédiaire et légère"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter l'expérience de Meselson et Stahl",
+        "steps": [
+          "Je décris le principe : des bactéries (E. coli) cultivées longtemps avec de l'azote lourd (¹⁵N) ont un ADN lourd. On les transfère dans un milieu à azote léger (¹⁴N), puis on extrait l'ADN à chaque génération.",
+          "Je précise la technique : une centrifugation dans un gradient de densité sépare les molécules d'ADN selon leur densité (lourde, intermédiaire, légère), qui forment des bandes.",
+          "Je relève les résultats génération par génération.",
+          "Je compare chaque résultat à ce que prévoit chaque hypothèse et j'élimine celles qui ne conviennent pas.",
+          "Je conclus en nommant le mécanisme validé."
+        ],
+        "example": "Génération 0 : une bande lourde. Génération 1 : une seule bande intermédiaire, ce qui élimine l'hypothèse conservative (qui prévoyait une bande lourde et une légère). Génération 2 : une bande intermédiaire et une bande légère en quantités égales, ce qui élimine l'hypothèse dispersive (une seule bande attendue). Seule l'hypothèse semi-conservative explique tous les résultats."
+      },
+      {
+        "type": "texte",
+        "title": "Vitesse et durée de la réplication",
+        "text": "Au microscope électronique, un ADN en cours de réplication montre des **yeux de réplication** : des « bulles » où la molécule est déjà doublée, séparées par des segments encore simples. Chez une bactérie comme E. coli, le chromosome circulaire possède **une seule origine** : un œil s'ouvre et ses deux fourches font le tour du chromosome.\n\nChez les eucaryotes, l'ADN est beaucoup plus long et la progression d'une fourche est plus lente. Avec une seule origine, répliquer un chromosome humain prendrait des mois. Grâce à de très **nombreuses origines** fonctionnant en même temps (des dizaines de milliers dans une cellule humaine), la phase S ne dure que quelques heures."
+      },
+      {
+        "type": "exemple",
+        "title": "Durée de réplication chez E. coli",
+        "statement": "Le chromosome d'E. coli compte environ 4,6 × 10⁶ paires de bases. La réplication part d'une seule origine, avec deux fourches progressant chacune à environ 1 000 nucléotides par seconde. Calculer la durée de la réplication.",
+        "solution": "Les deux fourches se partagent le travail : chacune copie la moitié du chromosome, soit 2,3 × 10⁶ paires de bases. Durée = 2,3 × 10⁶ / 1 000 = 2 300 s, soit environ 38 minutes."
+      },
+      { "type": "partie", "title": "La PCR, une réplication en tube", "subtitle": "Amplification en chaîne par polymérase" },
+      {
+        "type": "etapes",
+        "title": "Un cycle de PCR",
+        "steps": [
+          "On mélange l'ADN à copier, des nucléotides, deux **amorces** (courts fragments d'ADN complémentaires des extrémités de la région à copier) et une ADN polymérase résistante à la chaleur.",
+          "**Dénaturation** (vers 95 °C) : les deux brins de l'ADN se séparent.",
+          "**Hybridation** (vers 50 à 65 °C selon les amorces) : les amorces se fixent sur les brins par complémentarité.",
+          "**Élongation** (vers 72 °C) : la polymérase allonge chaque amorce en copiant le brin modèle.",
+          "Le cycle est répété (souvent 25 à 35 fois) : à chaque cycle, le nombre de copies de la région ciblée **double**."
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Nombre de copies après n cycles",
+        "items": [
+          { "formula": "N = N₀ × 2ⁿ", "legend": "N₀ : nombre de molécules au départ ; n : nombre de cycles. Par exemple, une seule molécule donne 2³⁰ ≈ 10⁹ copies après 30 cycles." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Semi-conservative ne veut pas dire « à moitié copiée » : la molécule est copiée **en entier**, mais chaque molécule fille garde **un brin ancien**.",
+          "La réplication a lieu en **phase S** de l'interphase, pas pendant la mitose.",
+          "Les deux brins d'une molécule ne sont pas identiques mais **complémentaires** ; ce sont les deux **molécules filles** qui sont identiques.",
+          "Une bande intermédiaire après une génération ne suffit pas à conclure : elle élimine seulement l'hypothèse conservative. Il faut la deuxième génération pour éliminer l'hypothèse dispersive.",
+          "En PCR, la polymérase utilisée vient d'une bactérie des sources chaudes (Thermus aquaticus) : elle n'est pas détruite à 95 °C."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un brin d'ADN a pour séquence ATGCCTAG. Écrire la séquence du brin complémentaire.", "answer": "TACGGATC (A face à T, T face à A, G face à C, C face à G)." },
+          { "question": "Le chromosome 1 humain contient environ 2,5 × 10⁸ paires de bases. Quelle est la longueur de sa molécule d'ADN ?", "answer": "L = 2,5 × 10⁸ × 0,34 × 10⁻⁹ m = 0,085 m, soit environ 8,5 cm, pour un noyau de quelques micromètres." },
+          { "question": "Dans l'expérience de Meselson et Stahl, quelles bandes attend-on après 3 générations en ¹⁴N si la réplication est semi-conservative ?", "answer": "On part de 2 brins lourds. Après 3 générations, on a 8 molécules, soit 16 brins dont seulement 2 lourds. Ces 2 brins lourds sont chacun dans une molécule intermédiaire : 2 molécules intermédiaires et 6 légères. On attend donc une bande intermédiaire (1/4 de l'ADN) et une bande légère (3/4)." },
+          { "question": "Une fourche de réplication humaine progresse d'environ 50 nucléotides par seconde. Combien de temps faudrait-il pour répliquer un chromosome de 1,5 × 10⁸ paires de bases avec une seule origine (deux fourches) ? Conclure.", "answer": "Chaque fourche copie 7,5 × 10⁷ paires de bases : 7,5 × 10⁷ / 50 = 1,5 × 10⁶ s, soit environ 17 jours. Or la phase S dure quelques heures : la réplication doit partir de très nombreuses origines en même temps." },
+          { "question": "On réalise une PCR à partir de 10 molécules d'ADN. Combien de copies obtient-on après 20 cycles ? Pourquoi la PCR est-elle utile en médecine ou en police scientifique ?", "answer": "N = 10 × 2²⁰ = 10 × 1 048 576 ≈ 1 × 10⁷ copies. La PCR permet d'obtenir en quelques heures assez d'ADN pour l'analyser à partir d'une quantité infime : dépister un virus dans un prélèvement, identifier une personne à partir d'une trace (cheveu, salive)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie « réplication semi-conservative » ?", "choix": ["Seule la moitié de l'ADN est copiée", "Chaque molécule fille possède un brin ancien et un brin nouveau", "La molécule mère est conservée intacte", "L'ADN est copié pendant la moitié de la mitose"], "reponse": 1, "explication": "Les deux brins se séparent et chacun sert de modèle : chaque molécule fille garde un brin de la molécule mère." },
+    { "question": "Quelle enzyme fabrique le nouveau brin d'ADN ?", "choix": ["L'amylase", "L'ARN polymérase", "La lactase", "L'ADN polymérase"], "reponse": 3, "explication": "L'ADN polymérase assemble des nucléotides complémentaires de ceux du brin modèle." },
+    { "question": "Dans l'expérience de Meselson et Stahl, quel résultat élimine l'hypothèse dispersive ?", "choix": ["Une bande lourde à la génération 0", "Une bande intermédiaire à la génération 1", "Deux bandes, intermédiaire et légère, à la génération 2", "L'absence de bande lourde à la génération 1"], "reponse": 2, "explication": "L'hypothèse dispersive prévoyait une seule bande à la génération 2 ; on en observe deux." },
+    { "question": "Quelle base est complémentaire de la cytosine dans l'ADN ?", "choix": ["La guanine", "L'adénine", "La thymine", "L'uracile"], "reponse": 0, "explication": "Dans l'ADN, C s'associe à G et A à T. L'uracile n'existe que dans l'ARN." },
+    { "question": "Combien de copies obtient-on à partir d'une molécule d'ADN après 10 cycles de PCR ?", "choix": ["20", "100", "1 000 000", "1 024"], "reponse": 3, "explication": "Le nombre de copies double à chaque cycle : 2¹⁰ = 1 024." },
+    { "question": "Pourquoi la phase S d'une cellule humaine dure-t-elle seulement quelques heures ?", "choix": ["Parce que l'ADN humain est court", "Parce que la réplication démarre en de nombreuses origines à la fois", "Parce que seule une partie de l'ADN est répliquée", "Parce que les fourches humaines sont plus rapides que celles des bactéries"], "reponse": 1, "explication": "L'ADN est très long et les fourches sont lentes : seules de très nombreuses origines simultanées permettent une réplication rapide." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Expérience de Meselson et Stahl (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Meselson_et_Stahl" },
+    { "titre": "Réplication de l'ADN (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/R%C3%A9plication_de_l%27ADN" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

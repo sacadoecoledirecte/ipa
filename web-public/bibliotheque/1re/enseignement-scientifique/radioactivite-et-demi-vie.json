@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/radioactivite-et-demi-vie",
+  "titre": "La radioactivité et la demi-vie",
+  "theme": "Thème 1 : Une longue histoire de la matière",
+  "resume": "Noyaux instables, caractère aléatoire de la désintégration, demi-vie, nombre de noyaux restants après n demi-vies, datation au carbone 14, usages médicaux et précautions.",
+  "dureeMin": 45,
+  "motsCles": ["radioactivité", "demi-vie", "désintégration", "datation", "carbone 14", "décroissance radioactive", "Becquerel", "Marie Curie", "médecine nucléaire", "suite géométrique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Certains noyaux sont **instables** : ils se **désintègrent** spontanément en émettant un rayonnement. C'est la **radioactivité**.",
+          "L'instant où **un** noyau donné se désintègre est **aléatoire** : on ne peut pas le prévoir. Mais pour un très grand nombre de noyaux, l'évolution est prévisible.",
+          "La **demi-vie** t½ est la durée au bout de laquelle **la moitié** des noyaux radioactifs initialement présents dans un échantillon s'est désintégrée. Elle est **caractéristique** du noyau (environ 5 730 ans pour le carbone 14).",
+          "Après n demi-vies, il reste **N = N₀ / 2ⁿ** noyaux : N₀, N₀/2, N₀/4… forment une **suite géométrique** de raison 1/2.",
+          "La radioactivité sert à **dater** (fossiles, objets, roches) et en **médecine** (imagerie, traitement de cancers), avec des **précautions** strictes."
+        ]
+      },
+      { "type": "partie", "title": "Désintégration et demi-vie", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Radioactivité", "definition": "Transformation spontanée d'un noyau instable (noyau « père ») en un autre noyau (noyau « fils »), avec émission d'une particule et souvent d'un rayonnement gamma. Exemple : ¹⁴₆C → ¹⁴₇N + ⁰₋₁e (le carbone 14 devient de l'azote 14 en émettant un électron)." },
+          { "term": "Désintégration", "definition": "Transformation d'un noyau radioactif. Elle respecte la conservation du nombre de masse A et du numéro atomique Z." },
+          { "term": "Phénomène aléatoire", "definition": "On ne peut pas prévoir quand un noyau particulier va se désintégrer : on connaît seulement la probabilité qu'il le fasse pendant une durée donnée. Un noyau ne « vieillit » pas." },
+          { "term": "Demi-vie t½", "definition": "Durée nécessaire pour que la moitié des noyaux radioactifs initialement présents dans un échantillon macroscopique se soit désintégrée. Elle ne dépend que du type de noyau, pas de la quantité de noyaux ni de la température." },
+          { "term": "Activité", "definition": "Nombre de désintégrations par seconde dans un échantillon, en becquerels (Bq) : 1 Bq = 1 désintégration par seconde. Elle diminue au cours du temps, comme le nombre de noyaux radioactifs." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Décroissance radioactive",
+        "items": [
+          { "formula": "N = N₀ / 2ⁿ", "legend": "N₀ : nombre de noyaux radioactifs au départ ; n : nombre de demi-vies écoulées ; N : nombre de noyaux restants (ce sont des nombres, sans unité)." },
+          { "formula": "n = t / t½", "legend": "Nombre de demi-vies écoulées pendant la durée t. t et t½ doivent être dans la même unité (s, jours, années…)." },
+          { "formula": "N₀ → N₀/2 → N₀/4 → N₀/8 → …", "legend": "Suite géométrique de raison 1/2 : à chaque demi-vie, on divise par 2. Après 10 demi-vies, il reste 1/1 024 des noyaux, soit environ 0,1 %." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Ce qu'il reste au fil des demi-vies",
+        "columns": ["Durée écoulée", "Fraction restante", "Pourcentage restant"],
+        "rows": [
+          ["0", "1", "100 %"],
+          ["1 t½", "1/2", "50 %"],
+          ["2 t½", "1/4", "25 %"],
+          ["3 t½", "1/8", "12,5 %"],
+          ["4 t½", "1/16", "6,25 %"],
+          ["10 t½", "1/1 024", "environ 0,1 %"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer le nombre de noyaux restants au bout de n demi-vies",
+        "steps": [
+          "Je calcule le nombre de demi-vies écoulées : n = t / t½ (avec la même unité pour t et t½).",
+          "J'applique N = N₀ / 2ⁿ, c'est-à-dire que je divise n fois par 2.",
+          "Je vérifie la cohérence : N doit être plus petit que N₀ et rester positif."
+        ],
+        "example": "L'iode 131, utilisé pour soigner certaines maladies de la thyroïde, a une demi-vie de 8 jours. Un échantillon contient N₀ = 8,0 × 10¹² noyaux. Au bout de 24 jours : n = 24 / 8 = 3 demi-vies, donc N = 8,0 × 10¹² / 2³ = 8,0 × 10¹² / 8 = 1,0 × 10¹² noyaux."
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer une demi-vie sur un graphique",
+        "steps": [
+          "Je lis N₀ sur la courbe, à la date t = 0.",
+          "Je calcule N₀ / 2 et je le repère sur l'axe vertical.",
+          "Je trace un trait horizontal jusqu'à la courbe, puis un trait vertical jusqu'à l'axe du temps : je lis t½.",
+          "Pour vérifier, je lis la date où N = N₀ / 4 : je dois trouver 2 t½."
+        ],
+        "example": "Une courbe part de N₀ = 2 000 noyaux. La valeur N₀/2 = 1 000 est atteinte à t = 6 h et N₀/4 = 500 à t = 12 h. La demi-vie est t½ = 6 h (c'est l'ordre de grandeur de celle du technétium 99m utilisé en imagerie médicale)."
+      },
+      { "type": "partie", "title": "Dater grâce à la radioactivité", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Le principe de la datation au carbone 14",
+        "text": "Le carbone 14 se forme en permanence dans la haute atmosphère. Tant qu'un être vivant est en vie, il échange du carbone avec son milieu (respiration, photosynthèse, alimentation) : la proportion de carbone 14 dans son corps reste la même que dans l'atmosphère.\n\nÀ sa mort, ces échanges s'arrêtent. Le carbone 14 n'est plus renouvelé et diminue avec une demi-vie d'environ 5 730 ans. En mesurant la proportion qui reste et en la comparant à celle d'un être vivant actuel, on calcule le nombre de demi-vies écoulées, donc l'âge.\n\nCette méthode fonctionne jusqu'à environ 50 000 ans : au-delà, il reste trop peu de carbone 14 pour le mesurer. Pour dater des roches, on utilise des noyaux à demi-vie beaucoup plus longue, comme l'uranium 238 (environ 4,5 milliards d'années) ou le potassium 40 (environ 1,25 milliard d'années)."
+      },
+      {
+        "type": "methode",
+        "title": "Dater un échantillon",
+        "steps": [
+          "Je choisis un noyau dont la demi-vie est adaptée à l'âge cherché (carbone 14 pour des restes d'êtres vivants de moins de 50 000 ans environ).",
+          "Je compare la quantité restante à la quantité initiale : je calcule N / N₀.",
+          "Je cherche le nombre n de demi-vies tel que 1/2ⁿ = N / N₀ (avec le tableau ou la courbe).",
+          "Je calcule l'âge : t = n × t½."
+        ],
+        "example": "Un os ne contient plus que 1/8 du carbone 14 présent dans un être vivant actuel. Or 1/8 = 1/2³, donc n = 3 demi-vies. Âge : t = 3 × 5 730 = 17 190 ans, soit environ 17 000 ans."
+      },
+      { "type": "partie", "title": "Radioactivité et santé", "subtitle": "" },
+      {
+        "type": "liste",
+        "title": "Usages médicaux",
+        "items": [
+          "**Scintigraphie** : on injecte une petite quantité d'une substance radioactive qui se fixe sur un organe ; une caméra détecte le rayonnement émis et montre le fonctionnement de l'organe. Le technétium 99m (demi-vie d'environ 6 h) est le plus utilisé.",
+          "**TEP (tomographie par émission de positons)** : on utilise souvent un sucre marqué au fluor 18 (demi-vie d'environ 110 min). Il s'accumule dans les cellules qui consomment beaucoup de glucose, comme de nombreuses cellules cancéreuses.",
+          "**Radiothérapie** : des rayonnements détruisent les cellules cancéreuses. L'iode 131 (demi-vie d'environ 8 jours) traite certaines maladies de la thyroïde.",
+          "Pour l'imagerie, on choisit des noyaux à **courte demi-vie** : l'examen est possible, puis l'activité dans le corps devient vite très faible."
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Précautions à connaître",
+        "items": [
+          "Les rayonnements ionisants peuvent endommager l'ADN des cellules (brûlures, cancers). On se protège en limitant la **durée** d'exposition, en augmentant la **distance** à la source et en plaçant des **écrans** (plomb, béton).",
+          "Les zones à risque sont signalées par le **trèfle radioactif** ; les personnels portent des **dosimètres** qui mesurent la dose reçue.",
+          "On évite toute contamination : gants, blouse, ni nourriture ni boisson dans une zone contrôlée.",
+          "Les **déchets radioactifs** sont triés selon leur activité et leur demi-vie, puis entreposés ou stockés dans des sites adaptés."
+        ]
+      },
+      { "type": "partie", "title": "Histoire des sciences", "subtitle": "Henri Becquerel, Marie Curie, la découverte du radium" },
+      {
+        "type": "chronologie",
+        "title": "",
+        "items": [
+          { "date": "1896", "event": "Henri **Becquerel** découvre que des sels d'uranium émettent spontanément un rayonnement invisible qui impressionne une plaque photographique, même dans le noir." },
+          { "date": "1898", "event": "Marie et Pierre **Curie** découvrent deux nouveaux éléments radioactifs, le **polonium** puis le **radium**. Marie Curie invente le mot « radioactivité »." },
+          { "date": "1903", "event": "Prix Nobel de physique partagé entre Henri Becquerel, Pierre Curie et Marie Curie." },
+          { "date": "1911", "event": "Marie Curie reçoit seule le prix Nobel de chimie pour le radium et le polonium : elle est la première personne à obtenir deux prix Nobel." },
+          { "date": "1934", "event": "Irène Joliot-Curie et Frédéric Joliot découvrent la radioactivité artificielle (prix Nobel de chimie 1935)." },
+          { "date": "1949", "event": "Willard Libby publie les premières datations par le carbone 14 (prix Nobel de chimie 1960)." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Après 2 demi-vies, il ne reste pas 0 noyau mais **un quart** des noyaux : la décroissance n'est pas linéaire.",
+          "La demi-vie n'est pas « la moitié de la durée de vie » de l'échantillon : en théorie, il reste toujours des noyaux, de moins en moins.",
+          "La demi-vie est une notion **statistique**, valable pour un grand nombre de noyaux : elle ne dit pas quand un noyau précis va se désintégrer.",
+          "Avant de calculer n = t / t½, convertis t et t½ dans la **même unité**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un échantillon contient 6,4 × 10⁹ noyaux de radon 222 (demi-vie ≈ 3,8 jours). Combien en reste-t-il au bout de 15,2 jours ?", "answer": "n = 15,2 / 3,8 = 4 demi-vies. N = 6,4 × 10⁹ / 2⁴ = 6,4 × 10⁹ / 16 = 4,0 × 10⁸ noyaux." },
+          { "question": "Au bout de combien de demi-vies reste-t-il moins de 1 % des noyaux de départ ?", "answer": "Après 6 demi-vies : 1/2⁶ = 1/64 ≈ 1,6 % (plus de 1 %). Après 7 demi-vies : 1/2⁷ = 1/128 ≈ 0,78 % (moins de 1 %). Il faut donc 7 demi-vies." },
+          { "question": "Un morceau de charbon de bois préhistorique contient 25 % du carbone 14 d'un bois actuel. Estimer son âge (t½ = 5 730 ans).", "answer": "25 % = 1/4 = 1/2², donc 2 demi-vies se sont écoulées. Âge : 2 × 5 730 = 11 460 ans, soit environ 11 500 ans." },
+          { "question": "Pourquoi ne peut-on pas dater une roche de 2 millions d'années avec le carbone 14 ?", "answer": "2 000 000 / 5 730 ≈ 349 demi-vies. Il resterait 1/2³⁴⁹ du carbone 14 de départ : une quantité nulle en pratique, impossible à mesurer. Le carbone 14 ne sert que jusqu'à environ 50 000 ans ; pour les roches, on utilise par exemple l'uranium 238 ou le potassium 40, de demi-vies bien plus longues." },
+          { "question": "Pour une scintigraphie, pourquoi utilise-t-on le technétium 99m (demi-vie ≈ 6 h) plutôt qu'un noyau de demi-vie égale à plusieurs années ?", "answer": "Avec une demi-vie de 6 h, l'activité est suffisante pendant l'examen, puis elle diminue vite : après 4 jours (16 demi-vies), il reste moins de 0,002 % des noyaux (1/2¹⁶ = 1/65 536). Avec une demi-vie de plusieurs années, le patient resterait exposé aux rayonnements pendant très longtemps." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "La demi-vie d'un noyau radioactif est la durée au bout de laquelle :", "choix": ["tous les noyaux se sont désintégrés", "la moitié des noyaux initialement présents s'est désintégrée", "un noyau donné se désintègre à coup sûr", "l'échantillon a perdu la moitié de sa masse totale"], "reponse": 1, "explication": "Définition du programme : moitié des noyaux initialement présents dans un échantillon macroscopique désintégrés." },
+    { "question": "Un échantillon contient 1 000 000 de noyaux radioactifs. Combien en reste-t-il après 3 demi-vies ?", "choix": ["500 000", "333 333", "125 000", "0"], "reponse": 2, "explication": "N = N₀ / 2³ = 1 000 000 / 8 = 125 000." },
+    { "question": "Peut-on prévoir l'instant où un noyau radioactif précis va se désintégrer ?", "choix": ["Oui, il se désintègre au bout d'une demi-vie", "Oui, si on connaît sa température", "Oui, il se désintègre au bout de deux demi-vies", "Non, c'est un phénomène aléatoire"], "reponse": 3, "explication": "La désintégration d'un noyau individuel est aléatoire ; seule l'évolution d'un grand nombre de noyaux est prévisible." },
+    { "question": "Un fossile contient 1/16 du carbone 14 initial (t½ ≈ 5 730 ans). Son âge est environ :", "choix": ["22 920 ans", "11 460 ans", "91 680 ans", "5 730 ans"], "reponse": 0, "explication": "1/16 = 1/2⁴ : 4 demi-vies, soit 4 × 5 730 = 22 920 ans." },
+    { "question": "Qui a découvert la radioactivité en 1896 ?", "choix": ["Marie Curie", "Henri Becquerel", "Ernest Rutherford", "Albert Einstein"], "reponse": 1, "explication": "Henri Becquerel l'a découverte avec des sels d'uranium ; Marie et Pierre Curie ont ensuite découvert le polonium et le radium (1898)." },
+    { "question": "Quelle mesure ne protège PAS des rayonnements d'une source radioactive ?", "choix": ["S'éloigner de la source", "Réduire la durée d'exposition", "Placer un écran de plomb", "Chauffer la source pour accélérer sa désintégration"], "reponse": 3, "explication": "La demi-vie ne dépend pas de la température. On se protège par la distance, la durée et les écrans." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Radioactivité (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Radioactivit%C3%A9" },
+    { "titre": "Carbone 14 (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Carbone_14" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

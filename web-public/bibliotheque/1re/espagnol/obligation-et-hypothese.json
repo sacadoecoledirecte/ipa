@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "id": "espagnol/obligation-et-hypothese",
+  "titre": "Exprimer l'obligation et l'hypothèse",
+  "theme": "Grammaire",
+  "resume": "Dire ce qu'il faut faire (tener que, hay que, deber, es necesario que, hace falta), exprimer la probabilité (quizás, a lo mejor, puede que) et la condition avec si : les trois cas (réel, irréel du présent, irréel du passé), avec tableaux et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["obligation", "tener que", "hay que", "deber", "hypothèse", "si + subjonctif imparfait", "conditionnel passé", "quizás", "a lo mejor", "puede que"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Obligation **personnelle** : **tener que + infinitif** (Tengo que estudiar) ; obligation **impersonnelle** : **hay que + infinitif** (Hay que estudiar).",
+        "**Deber + infinitif** exprime un devoir moral ou un conseil ; **es necesario que / hace falta que + subjonctif** une nécessité qui vise quelqu'un.",
+        "Probabilité : **quizás / tal vez** (+ indicatif ou subjonctif), **a lo mejor** (+ indicatif), **puede que / es posible que** (+ subjonctif).",
+        "Condition avec **si** : réel → **si + présent**, futur ; irréel du présent → **si + subjonctif imparfait**, conditionnel ; irréel du passé → **si + subjonctif plus-que-parfait**, conditionnel passé.",
+        "Après **si** : jamais de futur, de conditionnel ni de subjonctif présent."
+      ] },
+      { "type": "partie", "title": "L'obligation", "subtitle": "Tener que, hay que, deber…" },
+      { "type": "tableau", "title": "Les tournures de l'obligation", "columns": ["Tournure", "Sens", "Exemple"], "rows": [
+        ["tener que + infinitif", "obligation pour une personne précise", "**Tienes que** llegar a las ocho."],
+        ["hay que + infinitif", "obligation générale, impersonnelle (il faut)", "**Hay que** proteger el medio ambiente."],
+        ["deber + infinitif", "devoir moral, conseil", "**Debemos** respetar a los demás. **Deberías** descansar."],
+        ["es necesario / es preciso que + subjonctif", "nécessité qui vise quelqu'un", "**Es necesario que** todos **participen**."],
+        ["hace falta + infinitif / que + subjonctif", "il faut (besoin)", "**Hace falta** tener paciencia. **Hace falta que** me **ayudes**."],
+        ["necesitar + infinitif ou nom", "avoir besoin de", "**Necesito** dormir. **Necesitamos** agua."]
+      ] },
+      { "type": "propriete", "label": "Nuance", "title": "À la forme négative", "text": "**No tener que** = ne pas être obligé de : No **tienes que** venir (tu n'es pas obligé de venir).\n**No deber** = ne pas devoir, interdiction morale : No **debes** mentir (tu ne dois pas mentir).\n**No hay que** = il ne faut pas : No **hay que** tener miedo.\nEn langue soignée, **deber de + infinitif** exprime la **probabilité** : **Debe de** tener veinte años (il doit avoir vingt ans).", "example": "No tienes que pagar la entrada, es gratis; pero no debes hacer ruido en el museo." },
+      { "type": "partie", "title": "L'hypothèse", "subtitle": "Probabilité et condition" },
+      { "type": "tableau", "title": "Exprimer la probabilité", "columns": ["Tournure", "Mode", "Exemple"], "rows": [
+        ["quizás, quizá, tal vez", "indicatif (plus sûr) ou subjonctif (moins sûr)", "**Quizás** viene / **Quizás** venga mañana."],
+        ["a lo mejor", "toujours indicatif", "**A lo mejor** llueve esta tarde."],
+        ["puede (ser) que, es posible que, es probable que", "toujours subjonctif", "**Puede que** no lo **sepa**."],
+        ["futur de probabilité", "futur (présent supposé)", "**Estará** cansado (il doit être fatigué)."],
+        ["deber de + infinitif", "probabilité", "**Debe de** estar en casa."]
+      ] },
+      { "type": "tableau", "title": "La condition avec si : les trois cas", "columns": ["Cas", "Subordonnée (si…)", "Principale", "Exemple"], "rows": [
+        ["Réel ou possible", "si + présent de l'indicatif", "présent, futur ou impératif", "**Si tengo** tiempo, **iré** a verte."],
+        ["Irréel du présent, peu probable", "si + subjonctif imparfait", "conditionnel", "**Si tuviera** tiempo, **iría** a verte."],
+        ["Irréel du passé", "si + subjonctif plus-que-parfait", "conditionnel passé (ou hubiera + participe)", "**Si hubiera tenido** tiempo, **habría ido** a verte."]
+      ] },
+      { "type": "tableau", "title": "Les formes de haber pour l'irréel du passé", "columns": ["Personne", "Subjonctif plus-que-parfait", "Conditionnel passé"], "rows": [
+        ["yo", "hubiera + participe", "habría + participe"],
+        ["tú", "hubieras", "habrías"],
+        ["él, ella, usted", "hubiera", "habría"],
+        ["nosotros, as", "hubiéramos", "habríamos"],
+        ["vosotros, as", "hubierais", "habríais"],
+        ["ellos, ellas, ustedes", "hubieran", "habrían"]
+      ] },
+      { "type": "liste", "title": "Autres façons d'exprimer la condition", "items": [
+        "**En caso de que + subjonctif** (au cas où) : En caso de que **llueva**, iremos al museo.",
+        "**Con tal de que / siempre que / a condición de que + subjonctif** (pourvu que, à condition que) : Te lo presto **siempre que** me lo **devuelvas**.",
+        "**De + infinitif** (si) : **De haberlo sabido**, habría venido (si je l'avais su).",
+        "**Como + subjonctif** (menace, avertissement) : **Como no estudies**, suspenderás."
+      ] },
+      { "type": "methode", "title": "Construire une phrase hypothétique", "steps": [
+        "Je décide si la condition est réalisable (cas 1), imaginaire dans le présent (cas 2) ou déjà impossible car passée (cas 3).",
+        "Je conjugue le verbe après si : présent de l'indicatif, subjonctif imparfait ou subjonctif plus-que-parfait.",
+        "Je conjugue la principale : futur (ou présent, impératif), conditionnel ou conditionnel passé.",
+        "Je vérifie qu'il n'y a ni futur ni conditionnel après si."
+      ], "example": "Situation : vous n'êtes pas parti au Pérou l'été dernier. Cas 3 → Si hubiera ido a Perú, habría visitado Machu Picchu. Situation imaginaire actuelle → Si viviera en Cuzco, hablaría quechua." },
+      { "type": "attention", "title": "", "items": [
+        "**Si tendría**, **si tendré**, **si tenga** : fautes. On dit **si tengo** (réel) ou **si tuviera** (irréel).",
+        "« Il faut que je parte » : **Tengo que irme** (ou Es necesario que me vaya), jamais « hay que que ».",
+        "**Hay que** ne se conjugue pas avec un sujet : on ne dit pas « yo hay que ».",
+        "**A lo mejor** + indicatif : A lo mejor **viene** (et non venga).",
+        "Au cas 3, ne mélangez pas les temps : **Si hubiera estudiado**, **habría aprobado**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec tener que, hay que ou deber (présent) : « Para viajar a Bolivia, … tener el pasaporte en regla. » / « Mañana yo … levantarme a las seis. »", "answer": "**hay que** (obligation générale) ; **tengo que** (obligation personnelle)." },
+        { "question": "Mettez le verbe au bon mode : « Puede que (llover) mañana. » / « A lo mejor (ir, nosotros) al cine. »", "answer": "**llueva** (puede que + subjonctif) ; **vamos** (a lo mejor + indicatif)." },
+        { "question": "Complétez (cas 2) : « Si (yo, poder) votar, (votar) por un candidato ecologista. »", "answer": "**Si pudiera votar, votaría por un candidato ecologista.**" },
+        { "question": "Complétez (cas 3) : « Si los conquistadores no (llegar), el Imperio inca (durar) más tiempo. »", "answer": "**Si los conquistadores no hubieran llegado, el Imperio inca habría durado más tiempo.**" },
+        { "question": "Traduisez : « Si tu as le temps, appelle-moi. Si j'étais toi, je ne partirais pas. »", "answer": "**Si tienes tiempo, llámame. Si yo fuera tú, no me iría.** (cas 1 avec impératif ; cas 2 avec subjonctif imparfait et conditionnel.)" },
+        { "question": "Expression : imaginez en 5 lignes ce que vous feriez si vous passiez un an en Amérique latine (cas 2).", "answer": "Exemple : **Si pasara un año en América Latina, viviría en Bogotá con una familia colombiana. Aprendería a bailar salsa y viajaría por los Andes. Si tuviera dinero suficiente, visitaría el lago Titicaca. Así podría mejorar mi español y conocería otra manera de vivir.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment dit-on « il faut respecter la nature » (de façon générale) ?", "choix": ["Tengo que respetar la naturaleza.", "Hay que respetar la naturaleza.", "Hay que que respetemos la naturaleza.", "Es necesario respetamos la naturaleza."], "reponse": 1, "explication": "Obligation impersonnelle : hay que + infinitif." },
+    { "question": "Que signifie « No tienes que venir » ?", "choix": ["Tu ne dois surtout pas venir", "Tu n'es pas obligé de venir", "Tu ne peux pas venir", "Tu ne viendras pas"], "reponse": 1, "explication": "No tener que = absence d'obligation." },
+    { "question": "Complétez : « Si … dinero, compraría una casa en la costa. »", "choix": ["tengo", "tendría", "tuviera", "tenga"], "reponse": 2, "explication": "Irréel du présent : si + subjonctif imparfait, puis conditionnel." },
+    { "question": "Complétez : « A lo mejor … tarde. »", "choix": ["llega", "llegue", "llegara", "llegará que"], "reponse": 0, "explication": "A lo mejor est toujours suivi de l'indicatif." },
+    { "question": "Complétez : « Si hubiéramos salido antes, no … el tren. »", "choix": ["perderíamos", "habríamos perdido", "perdimos", "hubimos perdido"], "reponse": 1, "explication": "Irréel du passé : conditionnel passé (habríamos perdido) ou hubiéramos perdido." },
+    { "question": "Quel mode après « puede que » ?", "choix": ["L'indicatif", "Le conditionnel", "L'infinitif", "Le subjonctif"], "reponse": 3, "explication": "Puede que, es posible que, es probable que : toujours le subjonctif." },
+    { "question": "Complétez : « Si mañana … sol, iremos a la playa. »", "choix": ["hará", "haría", "hace", "haga"], "reponse": 2, "explication": "Condition réalisable : si + présent de l'indicatif, puis futur." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

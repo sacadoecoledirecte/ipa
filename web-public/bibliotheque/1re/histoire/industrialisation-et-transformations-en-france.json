@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "id": "histoire/industrialisation-et-transformations-en-france",
+  "titre": "L'industrialisation et l'accélération des transformations économiques et sociales en France",
+  "theme": "Thème 2 : La France dans l'Europe des nationalités (1848-1871)",
+  "resume": "Au milieu du XIXe siècle, la France s'industrialise et s'urbanise : mécanisation, salariat, chemins de fer et banques, Paris haussmannien, monde rural encore dominant, question sociale et droit de grève (1864).",
+  "dureeMin": 40,
+  "motsCles": ["industrialisation", "révolution industrielle", "Second Empire", "chemin de fer", "frères Pereire", "Haussmann", "Paris haussmannien", "exode rural", "question sociale", "mouvement ouvrier", "droit de grève", "1864"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Au milieu du XIXe siècle, la France connaît des **mutations profondes** liées à l'**industrialisation** et à l'**urbanisation**.",
+          "Les **modes de production** se transforment : **mécanisation**, machine à vapeur, grandes usines et **essor du salariat**, même si les petits ateliers et le travail à domicile restent nombreux.",
+          "Le **Second Empire encourage la modernisation** : chemins de fer, banques d'affaires (Crédit mobilier des **frères Pereire**), libre-échange, grands travaux (**Paris haussmannien**).",
+          "Le **monde rural** reste majoritaire, mais l'**exode rural** commence : les campagnes atteignent leur maximum de population vers 1850.",
+          "La misère ouvrière pose la **question sociale**, qui devient un enjeu politique majeur ; la loi du **25 mai 1864** reconnaît le **droit de grève**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'industrialisation et l'urbanisation transforment-elles l'économie et la société françaises au milieu du XIXe siècle, et quels problèmes nouveaux font-elles naître ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "1837", "event": "Ouverture de la ligne de chemin de fer **Paris - Saint-Germain**, lancée par les frères Pereire." },
+          { "date": "1840-1841", "event": "Rapport du docteur **Villermé** sur la misère des ouvriers du textile ; première loi limitant le **travail des enfants** (1841)." },
+          { "date": "11 juin 1842", "event": "Loi organisant le **réseau ferré** national en étoile autour de Paris." },
+          { "date": "1852", "event": "Les Pereire fondent le **Crédit mobilier**, banque d'affaires qui finance l'industrie et les chemins de fer." },
+          { "date": "1853", "event": "**Haussmann** devient préfet de la Seine (jusqu'en 1870)." },
+          { "date": "1855 et 1867", "event": "**Expositions universelles** de Paris, vitrines de la modernité." },
+          { "date": "1860", "event": "Traité de **libre-échange** franco-britannique ; **annexion** à Paris des communes voisines (20 arrondissements)." },
+          { "date": "1863-1864", "event": "Fondation du Crédit lyonnais (1863) et de la Société générale (1864)." },
+          { "date": "25 mai 1864", "event": "Loi reconnaissant le **droit de grève** (fin du délit de coalition)." },
+          { "date": "Septembre 1864", "event": "Fondation à Londres de l'**Association internationale des travailleurs** (Première Internationale)." },
+          { "date": "1867", "event": "Faillite du **Crédit mobilier**." },
+          { "date": "1869-1870", "event": "Vague de **grèves** (mineurs, métallurgistes), parfois réprimées dans le sang." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Industrialisation", "definition": "Développement de l'industrie : production en grande quantité, grâce aux machines et à une nouvelle organisation du travail, dans des usines." },
+          { "term": "Révolution industrielle", "definition": "Ensemble de transformations économiques et sociales provoquées par l'industrialisation. La première, en France, repose surtout sur le **charbon**, la **machine à vapeur**, le **textile** et la **métallurgie**." },
+          { "term": "Mécanisation", "definition": "Remplacement du travail à la main par des machines (métiers à tisser mécaniques, marteaux-pilons…)." },
+          { "term": "Salariat", "definition": "Situation des travailleurs qui vendent leur force de travail contre un salaire, sans posséder leurs outils ni l'entreprise." },
+          { "term": "Capitalisme", "definition": "Système économique fondé sur la propriété privée des moyens de production, la recherche du profit et l'investissement de capitaux (banques, sociétés par actions)." },
+          { "term": "Urbanisation", "definition": "Croissance de la part de la population qui vit en ville." },
+          { "term": "Exode rural", "definition": "Départ des habitants des campagnes vers les villes pour y trouver du travail." },
+          { "term": "Question sociale", "definition": "Débat sur la misère et les conditions de vie des ouvriers (salaires, durée du travail, logement, travail des enfants) et sur les moyens d'y remédier." },
+          { "term": "Mouvement ouvrier", "definition": "Ensemble des organisations et des actions des ouvriers pour défendre leurs intérêts : sociétés de secours mutuels, coopératives, grèves, puis syndicats et partis." },
+          { "term": "Grève", "definition": "Arrêt collectif du travail pour obtenir satisfaction (salaires, horaires). Avant 1864, se « coaliser » pour faire grève est un délit." },
+          { "term": "Paternalisme", "definition": "Politique de certains patrons qui encadrent la vie de leurs ouvriers (logement, école, santé, religion) pour les rendre fidèles et dociles." },
+          { "term": "Haussmannisation", "definition": "Transformation d'une ville sur le modèle de Paris sous Haussmann : percées, boulevards, immeubles alignés, réseaux d'eau et d'égouts, parcs." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Napoléon III", "definition": "Empereur influencé par le **saint-simonisme** (croyance dans le progrès par l'industrie et le crédit) ; il veut moderniser l'économie et améliorer le sort des ouvriers pour s'attacher leur soutien." },
+          { "term": "Georges Eugène Haussmann (1809-1891)", "definition": "Préfet de la Seine de 1853 à 1870, il dirige la transformation de Paris voulue par Napoléon III." },
+          { "term": "Émile (1800-1875) et Isaac (1806-1880) Pereire", "definition": "Banquiers et entrepreneurs d'origine bordelaise, saint-simoniens, fondateurs du Crédit mobilier et de nombreuses sociétés (chemins de fer, navigation, immobilier)." },
+          { "term": "Émile Ollivier (1825-1913)", "definition": "Député républicain rallié à l'Empire, rapporteur de la loi de 1864 sur le droit de grève, chef du gouvernement en 1870." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "De nouveaux modes de production",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "Une industrialisation qui s'accélère sous le Second Empire",
+        "text": "L'industrialisation commence en France dès la première moitié du XIXe siècle, plus lentement qu'au Royaume-Uni. Elle repose sur le **charbon** (bassins du Nord et de la Loire), la **machine à vapeur**, le **textile** (Nord, Alsace, Normandie, soie de Lyon) et la **métallurgie** (Le Creusot, Lorraine). La **mécanisation** permet de produire davantage ; de grandes usines apparaissent et le **salariat** progresse. Mais l'industrie française reste marquée par la petite entreprise, l'atelier artisanal et le travail à domicile, notamment dans les campagnes.\n\nSous le **Second Empire** (1852-1870), la croissance s'accélère et l'État encourage la **modernisation**. Le réseau ferré passe d'environ **3 200 km en 1851 à plus de 16 000 km en 1869** : le train relie les régions, abaisse le coût des transports et stimule la métallurgie. De nouvelles **banques** collectent l'épargne et financent l'industrie : **Crédit mobilier** des Pereire (1852), Crédit lyonnais (1863), Société générale (1864). Le traité de **libre-échange** avec le Royaume-Uni (1860) oblige les industriels à se moderniser face à la concurrence. Les **expositions universelles** de 1855 et 1867 montrent la puissance industrielle française, et les **grands magasins** (Le Bon Marché, le Printemps) annoncent la consommation de masse."
+      },
+      {
+        "type": "partie",
+        "title": "Une société qui change : villes et campagnes",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Un monde rural encore dominant",
+        "text": "Au milieu du XIXe siècle, la France reste un pays **rural et agricole** : environ trois Français sur quatre vivent à la campagne. La population rurale atteint son **maximum vers 1840-1850**, puis commence à diminuer avec l'**exode rural** : les plus pauvres (journaliers, petits paysans, artisans ruraux) partent vers les villes industrielles et vers Paris. Le chemin de fer facilite ces départs et ouvre de nouveaux marchés aux produits agricoles, ce qui encourage la spécialisation (vigne, élevage). La modernisation agricole reste toutefois lente et inégale selon les régions.\n\nLes **villes** grandissent : Paris passe d'environ 1 million d'habitants vers 1850 à près de 2 millions vers 1870, en partie grâce à l'annexion des communes voisines (1860). Les quartiers ouvriers, surpeuplés et insalubres, sont frappés par les épidémies (choléra de 1832 et de 1849). Une **bourgeoisie** d'affaires (banquiers, industriels, négociants) s'enrichit et affirme son mode de vie, tandis que la **classe ouvrière** grossit."
+      },
+      {
+        "type": "texte",
+        "title": "Paris haussmannien : la transformation d'une ville",
+        "text": "Napoléon III confie au préfet **Haussmann** (1853-1870) la transformation de Paris. Les objectifs sont multiples : **assainir** une ville insalubre (air, lumière, eau potable, égouts), faciliter la **circulation** entre les gares et les quartiers, **embellir** la capitale pour le prestige du régime, et mieux **maintenir l'ordre** (de larges avenues sont plus difficiles à barricader).\n\nDe grandes **percées** traversent la ville (boulevards de Sébastopol et Saint-Michel, avenue de l'Opéra, avenues autour de l'Étoile), bordées d'**immeubles haussmanniens** aux façades alignées. L'ingénieur Belgrand construit des centaines de kilomètres d'**égouts** et un nouveau réseau d'eau ; Alphand aménage des **parcs** (bois de Boulogne et de Vincennes, Buttes-Chaumont) et des squares. Paris se dote de **gares**, des Halles de Baltard, d'un nouvel Opéra. En 1860, les communes voisines sont annexées : Paris passe de **12 à 20 arrondissements**.\n\nCes travaux ont un **coût social** : la hausse des loyers et les démolitions repoussent les ouvriers vers l'est et la périphérie, ce qui renforce l'opposition entre un ouest bourgeois et un est populaire. Financés par l'emprunt, ils sont critiqués par les républicains (Jules Ferry dénonce « Les Comptes fantastiques d'Haussmann »). Haussmann est renvoyé en janvier 1870, mais son modèle inspire de nombreuses villes en France et à l'étranger."
+      },
+      {
+        "type": "partie",
+        "title": "L'importance politique de la question sociale",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Misère ouvrière, réponses et luttes",
+        "text": "Les ouvriers travaillent souvent **12 à 15 heures par jour**, pour des salaires faibles, sans protection contre la maladie, les accidents ou le chômage. Les femmes et les enfants sont employés pour des salaires encore plus bas. Le rapport du docteur **Villermé** (1840) révèle la misère des ouvriers du textile ; une loi de 1841 interdit le travail des enfants de moins de 8 ans dans les grandes manufactures, mais elle est mal appliquée. Le **livret ouvrier** permet aux patrons et à la police de contrôler les ouvriers.\n\nLa **question sociale** suscite des réponses variées. Les **socialistes** (Louis Blanc, Proudhon) veulent transformer la société ; Marx et Engels publient le Manifeste du parti communiste en 1848. Des **catholiques sociaux** prônent la charité et la solidarité ; des patrons pratiquent le **paternalisme**. **Napoléon III**, auteur en 1844 d'un livre sur l'Extinction du paupérisme, cherche le soutien ouvrier : il encourage les sociétés de secours mutuels et fait construire des logements ouvriers.\n\nLe **mouvement ouvrier** s'organise : en 1864, des ouvriers parisiens réclament dans le Manifeste des Soixante une représentation ouvrière, et l'Association internationale des travailleurs est fondée à Londres. La loi du **25 mai 1864**, préparée par Émile Ollivier, supprime le délit de coalition : la **grève** devient légale si elle se fait sans violence ni atteinte à la liberté du travail. Les **syndicats** restent cependant interdits (ils ne seront autorisés qu'en 1884). À la fin de l'Empire, une vague de grèves (1869-1870) montre la force nouvelle du monde ouvrier."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Causes : charbon et machine à vapeur, capitaux des banques, chemins de fer, politique de modernisation du Second Empire.",
+          "Mécanisation et grandes usines : la production augmente, le salariat se développe.",
+          "Les campagnes se vident lentement (exode rural) et les villes grandissent.",
+          "Urbanisation rapide et quartiers insalubres : grands travaux d'Haussmann à Paris.",
+          "Conditions de travail très dures : la question sociale devient un enjeu politique.",
+          "Le mouvement ouvrier s'organise ; l'Empire reconnaît le droit de grève (1864), mais les grèves de 1869-1870 montrent que les tensions demeurent."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["Paris haussmannien : la transformation d'une ville", "Haussmann, préfet de la Seine de 1853 à 1870 : percées, immeubles alignés, égouts et eau (Belgrand), parcs (Alphand), gares, annexion de 1860 (20 arrondissements).", "Hygiène, circulation, prestige et ordre public : une ville moderne, mais une ségrégation sociale accrue (ouvriers repoussés vers l'est et la périphérie)."],
+          ["Les frères Pereire, acteurs de la modernisation économique", "Émile et Isaac Pereire, saint-simoniens : ligne Paris - Saint-Germain (1837), Crédit mobilier (1852, faillite en 1867), Compagnie du Midi, Compagnie générale transatlantique, opérations immobilières à Paris et à Arcachon.", "Le rôle des banques et du crédit dans l'industrialisation, le soutien de l'État impérial et les risques de la spéculation."],
+          ["25 mai 1864 : le droit de grève", "La loi préparée par Émile Ollivier supprime le délit de coalition : la grève devient légale si elle est pacifique ; les syndicats restent interdits jusqu'en 1884.", "La prise en compte d'une revendication ouvrière par un régime qui cherche l'appui des ouvriers ; l'affirmation du mouvement ouvrier."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « Les transformations économiques et sociales de la France sous le Second Empire »",
+        "parts": [
+          { "title": "I. Une économie qui se modernise", "points": ["A. Mécanisation, usines et salariat", "B. Chemins de fer, banques (frères Pereire) et libre-échange", "C. Un État impérial qui encourage la modernisation"] },
+          { "title": "II. Une société en mutation", "points": ["A. Un monde rural encore dominant, mais le début de l'exode rural", "B. L'essor des villes : l'exemple du Paris haussmannien", "C. Bourgeoisie et classe ouvrière"] },
+          { "title": "III. La question sociale, un enjeu politique", "points": ["A. La misère ouvrière et les réponses (socialistes, catholiques sociaux, paternalisme)", "B. Le mouvement ouvrier et le droit de grève (1864)", "C. Les grèves de la fin de l'Empire"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La France ne devient pas un pays urbain sous le Second Empire : la population **rurale reste majoritaire** jusqu'en 1931.",
+          "L'industrialisation française n'est pas une rupture brutale : elle est **progressive** et coexiste avec l'artisanat et le travail à domicile.",
+          "Droit de grève (1864) ≠ droit syndical (1884) : en 1864, les syndicats restent interdits.",
+          "Les travaux d'Haussmann n'ont pas qu'un but militaire : l'**hygiène**, la **circulation** et le **prestige** comptent autant.",
+          "Ne confonds pas les frères **Pereire** (Crédit mobilier) et la famille **Rothschild**, leurs grands rivaux."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les quatre objectifs d'Haussmann : **aérer, circuler, embellir, contrôler**.",
+          "Les trois piliers de la modernisation impériale : **rails, banques, travaux**.",
+          "1864 est l'année ouvrière : droit de grève (mai), Manifeste des Soixante, Première Internationale."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Explique le rôle du chemin de fer dans l'industrialisation de la France.", "answer": "Le chemin de fer (environ 3 200 km en 1851, plus de 16 000 km en 1869) transporte plus vite et moins cher le charbon, les matières premières et les produits finis ; il crée un marché national. Sa construction stimule la métallurgie et les mines (rails, locomotives) et exige des capitaux, collectés par les nouvelles banques comme le Crédit mobilier. Il facilite aussi l'exode rural et la spécialisation agricole." },
+          { "question": "Quels sont les objectifs et les conséquences des travaux d'Haussmann ?", "answer": "Objectifs : assainir la ville (air, lumière, eau, égouts), faciliter la circulation, embellir la capitale pour le prestige de l'Empire, maintenir l'ordre. Conséquences : une ville moderne (boulevards, immeubles alignés, égouts, parcs, gares), mais une hausse des loyers qui repousse les ouvriers vers l'est et la périphérie, une forte dette et les critiques des républicains." },
+          { "question": "En quoi les frères Pereire sont-ils des acteurs de la modernisation économique ?", "answer": "Saint-simoniens convaincus que le crédit et l'industrie apportent le progrès, ils lancent la ligne Paris - Saint-Germain (1837), fondent le Crédit mobilier (1852), banque d'affaires qui finance chemins de fer et industries, créent des compagnies de chemin de fer (Midi) et de navigation (Compagnie générale transatlantique) et participent à l'aménagement urbain (Paris, Arcachon). La faillite du Crédit mobilier en 1867 montre aussi les risques de la spéculation." },
+          { "question": "Pourquoi la loi du 25 mai 1864 est-elle importante ?", "answer": "Avant 1864, se coaliser pour faire grève était un délit. La loi supprime ce délit : la grève devient légale si elle est pacifique et ne porte pas atteinte à la liberté du travail. Elle répond à une revendication ouvrière et montre que Napoléon III cherche l'appui des ouvriers dans la phase libérale de l'Empire. Ses limites : les syndicats restent interdits jusqu'en 1884." },
+          { "question": "Question problématisée : comment la société française se transforme-t-elle avec l'industrialisation sous le Second Empire ?", "answer": "Introduction : définir industrialisation et urbanisation, situer le Second Empire (1852-1870). Partie 1 : la modernisation économique (mécanisation, salariat, chemins de fer, banques, libre-échange). Partie 2 : les mutations sociales (monde rural majoritaire mais exode rural, croissance des villes et Paris haussmannien, essor de la bourgeoisie et de la classe ouvrière). Partie 3 : la question sociale devient politique (misère ouvrière, réponses, droit de grève de 1864, grèves de 1869-1870). Conclusion : une France qui change vite, mais qui reste rurale et où les tensions sociales annoncent les débats de la Troisième République." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui dirige les grands travaux de Paris sous le Second Empire ?", "choix": ["Jules Ferry", "Le baron Haussmann", "Gustave Eiffel", "Émile Ollivier"], "reponse": 1, "explication": "Haussmann est préfet de la Seine de 1853 à 1870." },
+    { "question": "Quelle banque les frères Pereire fondent-ils en 1852 ?", "choix": ["La Banque de France", "Le Crédit lyonnais", "La Société générale", "Le Crédit mobilier"], "reponse": 3, "explication": "Le Crédit mobilier finance chemins de fer et industries ; il fait faillite en 1867." },
+    { "question": "Que permet la loi du 25 mai 1864 ?", "choix": ["La grève, si elle est pacifique", "La création de syndicats", "La journée de 8 heures", "Le travail des enfants"], "reponse": 0, "explication": "Elle supprime le délit de coalition ; les syndicats ne seront autorisés qu'en 1884." },
+    { "question": "Au milieu du XIXe siècle, la majorité des Français vivent…", "choix": ["à Paris", "dans les villes industrielles", "à la campagne", "dans les colonies"], "reponse": 2, "explication": "La France reste rurale ; la population urbaine ne dépasse la population rurale qu'en 1931." },
+    { "question": "Combien d'arrondissements compte Paris après l'annexion de 1860 ?", "choix": ["12", "16", "18", "20"], "reponse": 3, "explication": "L'annexion des communes voisines fait passer Paris de 12 à 20 arrondissements." },
+    { "question": "Qu'est-ce que l'exode rural ?", "choix": ["Le départ des habitants des campagnes vers les villes", "L'émigration vers l'Amérique", "Le retour des citadins à la campagne", "La colonisation de l'Algérie"], "reponse": 0, "explication": "Les ruraux les plus pauvres partent chercher du travail dans les villes industrielles." },
+    { "question": "Quel traité de 1860 oblige l'industrie française à se moderniser ?", "choix": ["Le traité de Turin", "Le traité de libre-échange avec le Royaume-Uni", "Le traité de Francfort", "Le Concordat"], "reponse": 1, "explication": "Le libre-échange avec le Royaume-Uni expose les industriels français à la concurrence britannique." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La France dans l'Europe des nationalités (1848-1871)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lyceeg1histoiretheme2franceeuropenationalitespolitiquessociete-1848-1871pdf-96450.pdf" },
+    { "titre": "Transformations de Paris sous le Second Empire (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

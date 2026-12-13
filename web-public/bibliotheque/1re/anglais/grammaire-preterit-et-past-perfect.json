@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-preterit-et-past-perfect",
+  "titre": "Grammaire : prétérit, prétérit be+ing, past perfect et habitudes passées",
+  "theme": "Grammaire",
+  "resume": "Raconter au passé : prétérit simple et verbes irréguliers, prétérit be+ing, past perfect (simple et be+ing), used to et would pour l'habitude passée, futur dans le passé. Règles, exemples, pièges et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["prétérit", "past simple", "prétérit be+ing", "past continuous", "past perfect", "verbes irréguliers", "used to", "would", "be used to", "futur dans le passé", "récit", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Prétérit simple** : action **terminée** et **coupée du présent**, souvent datée (yesterday, in 1948, two years ago, last week). C'est le temps du **récit**.",
+          "**Prétérit be+ing** (was / were + V-ing) : action **en cours** à un moment du passé, souvent interrompue par une action au prétérit simple.",
+          "**Past perfect** (had + participe passé) : action **antérieure** à un autre moment du passé, le « passé du passé ».",
+          "**Used to** + base verbale : habitude ou état **révolu** (I used to live in Lyon). **Would** + base verbale : habitude répétée dans un récit, jamais pour un état.",
+          "**Futur dans le passé** : was / were going to, would, was about to (He promised he would come)."
+        ]
+      },
+      { "type": "partie", "title": "Le prétérit simple et le prétérit be+ing", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Formes",
+        "columns": ["", "Prétérit simple", "Prétérit be+ing"],
+        "rows": [
+          ["Affirmation", "They arrived. / They left. (irrégulier)", "They were arriving. / He was leaving."],
+          ["Négation", "They did not (didn't) arrive.", "They weren't arriving."],
+          ["Question", "Did they arrive? When did they leave?", "Were they arriving?"],
+          ["Repère", "-ed pour les verbes réguliers ; liste à apprendre pour les irréguliers ; did + base verbale à la négation et à la question", "was (I, he, she, it) / were (you, we, they) + V-ing"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Simple ou be+ing au passé ?",
+        "text": "Le **prétérit simple** présente une action comme un **fait terminé** : il fait avancer le récit (puis…, puis…). Le **prétérit be+ing** présente une action **en déroulement** : il plante le décor ou montre ce qui était en train de se passer quand un événement survient. **While** introduit souvent l'action en cours, **when** l'action qui interrompt.",
+        "example": "The Windrush arrived at Tilbury in 1948. (fait daté)\nShe was reading when the phone rang. (action en cours interrompue)\nWhile the police were watching the front door, the thieves escaped through the back. (deux actions simultanées)"
+      },
+      {
+        "type": "tableau",
+        "title": "Verbes irréguliers indispensables",
+        "columns": ["Base verbale", "Prétérit", "Participe passé"],
+        "rows": [
+          ["be / have / do", "was, were / had / did", "been / had / done"],
+          ["begin / bring / build", "began / brought / built", "begun / brought / built"],
+          ["buy / catch / choose", "bought / caught / chose", "bought / caught / chosen"],
+          ["come / feel / fight", "came / felt / fought", "come / felt / fought"],
+          ["find / give / go", "found / gave / went", "found / given / gone"],
+          ["keep / know / lead", "kept / knew / led", "kept / known / led"],
+          ["leave / lose / make", "left / lost / made", "left / lost / made"],
+          ["rise / say / see", "rose / said / saw", "risen / said / seen"],
+          ["take / teach / tell", "took / taught / told", "taken / taught / told"],
+          ["think / win / write", "thought / won / wrote", "thought / won / written"]
+        ]
+      },
+      { "type": "partie", "title": "Le past perfect", "subtitle": "Le passé du passé" },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Past perfect simple et be+ing",
+        "text": "Le **past perfect** (had + participe passé) situe une action **avant** un autre moment ou une autre action du passé. On l'emploie dans un récit au prétérit pour un retour en arrière, avec already, just, never, by the time, before, after. Le **past perfect be+ing** (had been + V-ing) insiste sur la **durée** ou l'activité qui précédait ce moment passé, souvent avec for ou since.",
+        "example": "When we got to the cinema, the film had already started.\nShe had never seen the sea before she moved to Cornwall.\nBy the time the police arrived, the thieves had disappeared.\nThey had been waiting for three hours when the bus finally came."
+      },
+      { "type": "partie", "title": "Habitudes passées et futur dans le passé", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Used to, would, be used to",
+        "columns": ["Structure", "Sens", "Exemple"],
+        "rows": [
+          ["used to + base verbale", "Habitude ou état passé, révolu aujourd'hui", "Coal mining used to be a major industry in Scotland. / I didn't use to like reading."],
+          ["would + base verbale", "Habitude répétée dans un récit (actions, pas états)", "Every Sunday, my grandfather would take us to the beach."],
+          ["be used to + V-ing ou nom", "Être habitué à (aujourd'hui)", "I'm used to getting up early."],
+          ["get used to + V-ing ou nom", "S'habituer à", "Newcomers had to get used to the cold weather."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Le futur dans le passé",
+        "text": "Pour parler d'un événement qui était **à venir** du point de vue d'un moment passé, on met au passé les formes du futur : **would** (au lieu de will), **was / were going to** (intention ou projet), **was / were about to** (sur le point de). On les retrouve souvent au discours indirect.",
+        "example": "In 1969, nobody knew that men would walk on the Moon a few months later.\nShe was going to call you, but she forgot.\nThe ship was about to leave when the last passengers arrived."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Après **did** ou **didn't**, la **base verbale** : Did you see? He didn't go (pas *didn't went*).",
+          "Le passé composé français ne se traduit pas toujours par le present perfect : « Il est arrivé hier » = He arrived yesterday (date passée → prétérit).",
+          "**Used to** n'existe qu'au passé : pour une habitude présente, utilise le présent simple + usually. À la négation et à la question : didn't use to, did you use to ?",
+          "Ne confonds pas **I used to work** (je travaillais autrefois) et **I'm used to working** (j'ai l'habitude de travailler).",
+          "**Would** ne marche pas pour un état : *I would have long hair* est faux ; dis I used to have long hair."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Prononcer -ed",
+        "items": [
+          "**/ɪd/** seulement après les sons /t/ et /d/ : wanted, decided, needed.",
+          "**/t/** après une consonne sourde (p, k, s, f, sh, ch) : worked, stopped, watched, laughed.",
+          "**/d/** dans les autres cas : played, lived, opened, called.",
+          "Ne prononce jamais *work-ed* en deux syllabes : c'est une faute très repérée à l'oral."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Conjugue au prétérit simple ou be+ing : « It (rain) and people (wait) for the bus when suddenly a car (crash) into a lamp post. Nobody (be) hurt. »", "answer": "It was raining and people were waiting for the bus when suddenly a car crashed into a lamp post. Nobody was hurt. (Décor en be+ing ; événement soudain au prétérit simple.)" },
+          { "question": "Mets au past perfect le verbe qui le demande : « When I (arrive) at the station, the train (leave). »", "answer": "When I arrived at the station, the train had left. (Le train est parti avant mon arrivée.) Compare : When I arrived, the train left = il est parti au moment où je suis arrivé." },
+          { "question": "Complète avec used to, would ou be used to : a) There … be a cinema here, but it closed. b) When I was a child, my mother … read me a story every night. c) After three years in London, she … driving on the left.", "answer": "a) used to (état révolu ; would impossible avec be) ; b) would (ou used to : habitude répétée) ; c) is used to (être habituée à + V-ing)." },
+          { "question": "Traduis : « Ils voulaient partir au Canada, mais ils ont changé d'avis. Ils n'avaient jamais quitté leur village. »", "answer": "They were going to move (ou wanted to move) to Canada, but they changed their minds. They had never left their village. (Projet non réalisé : was / were going to ; antériorité : past perfect.)" },
+          { "question": "Corrige : « Yesterday I have seen a documentary. I didn't knew that the Windrush has arrived in 1948. »", "answer": "Yesterday I saw a documentary. I didn't know that the Windrush had arrived (ou arrived) in 1948. (Yesterday → prétérit ; didn't + base verbale ; antériorité ou date → past perfect ou prétérit, jamais present perfect avec une date.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « He … the house in 2015. »", "choix": ["has bought", "bought", "had been buying", "was buy"], "reponse": 1, "explication": "Action terminée et datée : prétérit simple. Buy est irrégulier : bought." },
+    { "question": "Complète : « I … a shower when you called. »", "choix": ["was having", "had", "have had", "am having"], "reponse": 0, "explication": "Action en cours interrompue par une autre : prétérit be+ing." },
+    { "question": "Quelle phrase exprime une action antérieure à une autre action passée ?", "choix": ["She left when he arrived.", "She was leaving when he arrived.", "She had left when he arrived.", "She leaves when he arrives."], "reponse": 2, "explication": "Had left (past perfect) : elle était déjà partie avant son arrivée." },
+    { "question": "« J'ai l'habitude de travailler la nuit » se dit :", "choix": ["I used to work at night.", "I would work at night.", "I use to working at night.", "I'm used to working at night."], "reponse": 3, "explication": "Be used to + V-ing = être habitué à. I used to work = je travaillais autrefois." },
+    { "question": "Quel est le participe passé de « choose » ?", "choix": ["chose", "chosen", "choosed", "choosen"], "reponse": 1, "explication": "choose / chose / chosen." },
+    { "question": "Comment se prononce la terminaison de « wanted » ?", "choix": ["/t/", "/d/", "/ɪd/", "Elle ne se prononce pas"], "reponse": 2, "explication": "Après /t/ ou /d/, -ed se prononce /ɪd/ : wanted, needed." },
+    { "question": "Complète : « He promised he … help us. »", "choix": ["will", "would", "is going", "helps"], "reponse": 1, "explication": "Futur dans le passé : will devient would." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : past continuous and past simple", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple" },
+    { "titre": "British Council LearnEnglish : past perfect", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

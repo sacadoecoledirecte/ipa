@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "id": "espagnol/imparfait-passe-compose-et-plus-que-parfait",
+  "titre": "Imparfait, passé composé et plus-que-parfait : formation",
+  "theme": "Grammaire",
+  "resume": "Former l'imparfait (et ses trois irréguliers era, iba, veía), le passé composé et le plus-que-parfait avec l'auxiliaire haber, les participes passés irréguliers, avec les pièges des francophones et des exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["imparfait", "pretérito imperfecto", "passé composé", "pretérito perfecto", "plus-que-parfait", "haber", "participe passé", "participes irréguliers"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Imparfait** : -ar → **aba** (hablaba) ; -er / -ir → **ía** (comía, vivía). Trois irréguliers seulement : **ser (era), ir (iba), ver (veía)**.",
+        "**Passé composé** : **haber** au présent (he, has, ha, hemos, habéis, han) + **participe passé invariable** (hablado, comido, vivido).",
+        "**Plus-que-parfait** : **haber** à l'imparfait (había, habías…) + participe passé.",
+        "En espagnol, l'auxiliaire est **toujours haber** (jamais ser) : **he ido** = je suis allé ; et on ne sépare jamais haber du participe."
+      ] },
+      { "type": "tableau", "title": "L'imparfait des verbes réguliers", "columns": ["Personne", "hablar", "comer", "vivir"], "rows": [
+        ["yo", "hablaba", "comía", "vivía"],
+        ["tú", "hablabas", "comías", "vivías"],
+        ["él, ella, usted", "hablaba", "comía", "vivía"],
+        ["nosotros, as", "hablábamos", "comíamos", "vivíamos"],
+        ["vosotros, as", "hablabais", "comíais", "vivíais"],
+        ["ellos, ellas, ustedes", "hablaban", "comían", "vivían"]
+      ] },
+      { "type": "tableau", "title": "Les trois imparfaits irréguliers", "columns": ["Personne", "ser", "ir", "ver"], "rows": [
+        ["yo", "era", "iba", "veía"],
+        ["tú", "eras", "ibas", "veías"],
+        ["él, ella, usted", "era", "iba", "veía"],
+        ["nosotros, as", "éramos", "íbamos", "veíamos"],
+        ["vosotros, as", "erais", "ibais", "veíais"],
+        ["ellos, ellas, ustedes", "eran", "iban", "veían"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Le participe passé", "text": "Verbes en **-ar** → **-ado** (hablar → hablado) ; verbes en **-er / -ir** → **-ido** (comer → comido, vivir → vivido).\nAvec haber, le participe est **invariable** : Las cartas que **he escrito**.\nQuand le radical finit par une voyelle, on met un accent sur le i : leer → **leído**, oír → **oído**, caer → **caído**, creer → **creído**.", "example": "Hemos comido paella y hemos leído el periódico." },
+      { "type": "tableau", "title": "Participes passés irréguliers", "columns": ["Infinitif", "Participe", "Sens"], "rows": [
+        ["abrir", "abierto", "ouvert"],
+        ["cubrir / descubrir", "cubierto / descubierto", "couvert / découvert"],
+        ["decir", "dicho", "dit"],
+        ["escribir", "escrito", "écrit"],
+        ["hacer", "hecho", "fait"],
+        ["morir", "muerto", "mort"],
+        ["poner", "puesto", "mis"],
+        ["resolver", "resuelto", "résolu"],
+        ["romper", "roto", "cassé"],
+        ["ver", "visto", "vu"],
+        ["volver / devolver", "vuelto / devuelto", "revenu / rendu"]
+      ] },
+      { "type": "tableau", "title": "L'auxiliaire haber", "columns": ["Personne", "Présent (passé composé)", "Imparfait (plus-que-parfait)"], "rows": [
+        ["yo", "he", "había"],
+        ["tú", "has", "habías"],
+        ["él, ella, usted", "ha", "había"],
+        ["nosotros, as", "hemos", "habíamos"],
+        ["vosotros, as", "habéis", "habíais"],
+        ["ellos, ellas, ustedes", "han", "habían"]
+      ] },
+      { "type": "liste", "title": "À quoi servent ces temps ? (aperçu)", "items": [
+        "**Imparfait** : décrire dans le passé, dire une habitude, une action en cours ou le cadre d'un récit (Cuando era niño, vivía en Quito).",
+        "**Passé composé** : action passée dans une période **pas encore terminée** (hoy, esta semana, este año) ou liée au présent (He perdido mis llaves y no puedo entrar).",
+        "**Plus-que-parfait** : action **antérieure** à une autre action passée (Cuando llegué, el tren ya había salido).",
+        "La fiche « Choisir le bon temps du passé » détaille la différence avec le passé simple."
+      ] },
+      { "type": "attention", "title": "", "items": [
+        "**Toujours haber** : Ella **ha venido** (elle est venue), Nos **hemos levantado** (nous nous sommes levés).",
+        "**Jamais d'accord** du participe avec haber : Las he visto (je les ai vues).",
+        "**Rien entre haber et le participe** : Siempre **he vivido** aquí ; Todavía no **he terminado** (et non he siempre vivido).",
+        "Les pronoms se placent **avant haber** : **Lo** he hecho. **Me** he equivocado.",
+        "« Je viens de manger » se dit **Acabo de comer** (acabar de + infinitif), pas avec le passé composé.",
+        "L'accent écrit de l'imparfait : **-ía** à toutes les personnes des verbes en -er / -ir, et **-ábamos** pour nosotros en -ar."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez à l'imparfait : « Cuando (ser) pequeña, (ir) al colegio a pie y (ver) el mar desde mi ventana. »", "answer": "**era**, **iba**, **veía** : les trois imparfaits irréguliers." },
+        { "question": "Mettez au passé composé : « Este año (yo, escribir) un poema y (nosotros, hacer) un viaje. »", "answer": "**he escrito** et **hemos hecho** (participes irréguliers escrito et hecho)." },
+        { "question": "Traduisez : « Elle est partie ce matin et elle n'est pas encore revenue. »", "answer": "**Se ha ido esta mañana y todavía no ha vuelto.** (haber pour tous les verbes ; volver → vuelto ; esta mañana = période pas terminée.)" },
+        { "question": "Mettez au plus-que-parfait : « Cuando llegamos, la película ya (empezar). »", "answer": "**había empezado** : action antérieure à llegamos." },
+        { "question": "Corrigez : « Mis amigas son llegadas y las he vistas en la plaza; he siempre querido conocerlas. »", "answer": "**Mis amigas han llegado y las he visto en la plaza; siempre he querido conocerlas.** (auxiliaire haber ; participe invariable ; ne pas séparer haber du participe.)" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est l'imparfait de « ir » à la 1re personne du pluriel ?", "choix": ["íbamos", "ibamos", "íamos", "fuimos"], "reponse": 0, "explication": "Ir fait iba, ibas, iba, íbamos (avec accent), ibais, iban." },
+    { "question": "Traduisez « je suis allé » (période non terminée : aujourd'hui).", "choix": ["soy ido", "he ido", "estoy ido", "he ida"], "reponse": 1, "explication": "L'auxiliaire est toujours haber et le participe est invariable : he ido." },
+    { "question": "Quel est le participe passé de « volver » ?", "choix": ["volvido", "volvado", "vuelto", "volto"], "reponse": 2, "explication": "Volver → vuelto, devolver → devuelto." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["He siempre vivido en Madrid.", "Siempre he vivido en Madrid.", "Siempre he vivida en Madrid.", "Siempre soy vivido en Madrid."], "reponse": 1, "explication": "Rien ne s'intercale entre haber et le participe, qui reste invariable." },
+    { "question": "Quel est l'imparfait de « comer » avec tú ?", "choix": ["comabas", "comiste", "comías", "comes"], "reponse": 2, "explication": "Verbes en -er : -ía, -ías, -ía…" },
+    { "question": "Complétez : « Cuando llegué, todos ya … » (salir, plus-que-parfait)", "choix": ["habían salido", "han salido", "salían", "habían salidos"], "reponse": 0, "explication": "Plus-que-parfait = haber à l'imparfait + participe invariable." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,193 @@
+{
+  "format": 1,
+  "id": "emc/solidarite-et-fraternite",
+  "titre": "Solidarité et fraternité : un projet social face aux inégalités",
+  "theme": "Valeurs et principes de la République à l'épreuve de la cohésion sociale",
+  "resume": "La devise et l'article 1er de la Constitution font de la Nation un projet social : solidarité (impôt, assurance, assistance, dons), fraternité reconnue par le Conseil constitutionnel en 2018, lutte contre la pauvreté et les inégalités territoriales.",
+  "dureeMin": 35,
+  "motsCles": ["solidarité", "fraternité", "République sociale", "impôt", "redistribution", "Sécurité sociale", "pauvreté", "inégalités", "cohésion sociale", "Conseil constitutionnel 2018", "ANCT", "mixité sociale"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La devise **« Liberté, Égalité, Fraternité »** (article 2 de la Constitution) et l'article 1er, qui définit la France comme une République **« sociale »**, font de la Nation un **projet social** : lutter contre les inégalités et créer des liens de **solidarité** entre les citoyens.",
+          "La **solidarité** est organisée par l'État : l'**impôt** et les **cotisations** financent les services publics (école gratuite, hôpital) et la **redistribution** (aides sociales, retraites, allocations).",
+          "Elle repose sur deux logiques : l'**assurance** (on cotise pour être couvert contre un risque : maladie, chômage, vieillesse) et l'**assistance** (aide aux plus démunis, sans cotisation préalable : RSA, minimum vieillesse). Elle passe aussi par des **dons volontaires** (don du sang, bénévolat).",
+          "Le **6 juillet 2018**, le Conseil constitutionnel a reconnu la **valeur constitutionnelle du principe de fraternité**, dont découle « la liberté d'aider autrui, dans un but humanitaire ».",
+          "Les **inégalités** économiques, sociales et territoriales menacent la **cohésion sociale** et la démocratie : en 2024, **9,8 millions** de personnes vivent sous le seuil de pauvreté en France métropolitaine (Insee)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment les valeurs de solidarité et de fraternité peuvent-elles être source de cohésion sociale dans une société marquée par les inégalités ?"
+      },
+      {
+        "type": "extrait",
+        "title": "Les textes de référence",
+        "author": "Constitution de 1958, DDHC de 1789, Préambule de 1946",
+        "lines": [
+          "Constitution, article 1er : « La France est une République indivisible, laïque, démocratique et sociale. »",
+          "Constitution, article 2 : « La devise de la République est « Liberté, Égalité, Fraternité ». »",
+          "",
+          "DDHC, article 13 : « Pour l'entretien de la force publique, et pour les dépenses d'administration, une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés. »",
+          "",
+          "Préambule de 1946, alinéa 11 : « Tout être humain qui, en raison de son âge, de son état physique ou mental, de la situation économique, se trouve dans l'incapacité de travailler a le droit d'obtenir de la collectivité des moyens convenables d'existence. »",
+          "Préambule de 1946, alinéa 13 : « La Nation garantit l'égal accès de l'enfant et de l'adulte à l'instruction, à la formation professionnelle et à la culture. L'organisation de l'enseignement public gratuit et laïque à tous les degrés est un devoir de l'Etat. »"
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Fraternité", "definition": "Lien qui unit les membres d'une même communauté et les pousse à s'entraider, au-delà des différences. Troisième terme de la devise républicaine, c'est un principe à valeur constitutionnelle depuis 2018." },
+          { "term": "Solidarité", "definition": "Dépendance mutuelle entre les membres d'une société, qui crée des devoirs d'entraide. Elle peut être organisée par l'État (impôts, cotisations, aides) ou volontaire (dons, bénévolat)." },
+          { "term": "Cohésion sociale", "definition": "Capacité d'une société à assurer le bien-être de tous ses membres, à réduire les écarts et à éviter les fractures entre groupes." },
+          { "term": "Redistribution", "definition": "Prélèvements (impôts, cotisations) suivis de versements (prestations sociales, services publics gratuits) qui réduisent les inégalités de revenus." },
+          { "term": "Assurance", "definition": "Logique de protection où l'on cotise pour avoir droit à une prestation si un risque survient (maladie, chômage, retraite)." },
+          { "term": "Assistance", "definition": "Logique de protection où la collectivité aide les personnes dans le besoin, même si elles n'ont pas cotisé (revenu de solidarité active, allocation aux adultes handicapés)." },
+          { "term": "Seuil de pauvreté", "definition": "En France, 60 % du niveau de vie médian : 1 337 euros par mois pour une personne seule en 2024 (Insee)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Organiser la solidarité à différentes échelles",
+        "subtitle": "Conditions formelles et modalités concrètes"
+      },
+      {
+        "type": "tableau",
+        "title": "Les formes de la solidarité",
+        "columns": ["Forme", "Exemples", "Principe"],
+        "rows": [
+          ["L'impôt", "Impôt sur le revenu (progressif), TVA, impôts locaux ; il finance l'école publique, la police, la justice", "Chacun contribue « en raison de ses facultés » (DDHC, art. 13)"],
+          ["L'assurance sociale", "Sécurité sociale créée en 1945 : maladie, famille, retraite, accidents du travail ; assurance chômage", "Des cotisations obligatoires ouvrent des droits"],
+          ["L'assistance", "Revenu de solidarité active (RSA), minimum vieillesse, complémentaire santé solidaire, aides au logement", "La collectivité aide ceux qui n'ont pas de ressources suffisantes"],
+          ["Les dons volontaires", "Don du sang (bénévole, anonyme et non rémunéré), bénévolat associatif (Restos du cœur, Secours populaire), dons aux associations", "Engagement libre des citoyens"],
+          ["Les secours d'urgence", "Aide aux sinistrés lors des catastrophes, solidarité de la Nation proclamée par le Préambule de 1946 (alinéa 12)", "Partager les charges des calamités nationales"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : le financement de l'école publique",
+        "statement": "Comment la solidarité permet-elle à tous les élèves d'aller à l'école publique gratuitement ?",
+        "solution": "L'école publique est gratuite et laïque à tous les degrés (Préambule de 1946, alinéa 13). Son coût est financé par l'impôt : l'État paie les enseignants ; les communes financent les écoles, les départements les collèges, les régions les lycées. Tous les contribuables paient, même ceux qui n'ont pas d'enfants scolarisés : c'est une solidarité entre générations et entre ménages. Pour les familles en difficulté, des bourses et des **fonds sociaux** (fonds social lycéen ou collégien) aident à payer la cantine, les fournitures ou les sorties. La solidarité joue donc à plusieurs échelles : nationale (État), locale (collectivités) et dans l'établissement (fonds social)."
+      },
+      {
+        "type": "partie",
+        "title": "La fraternité, principe à valeur constitutionnelle",
+        "subtitle": "Décision du Conseil constitutionnel du 6 juillet 2018"
+      },
+      {
+        "type": "citation",
+        "text": "Il découle du principe de fraternité la liberté d'aider autrui, dans un but humanitaire, sans considération de la régularité de son séjour sur le territoire national.",
+        "author": "Conseil constitutionnel, décision n° 2018-717/718 QPC du 6 juillet 2018, paragraphe 8",
+        "comment": "Saisi par un agriculteur poursuivi pour avoir aidé des migrants à la frontière franco-italienne, le Conseil juge que la fraternité est un principe à valeur constitutionnelle. Il ajoute que le législateur doit concilier ce principe avec la sauvegarde de l'ordre public, qui permet de lutter contre l'immigration irrégulière : l'aide humanitaire désintéressée ne peut pas être punie, mais l'État garde le droit de contrôler l'entrée et le séjour des étrangers."
+      },
+      {
+        "type": "partie",
+        "title": "Les inégalités, un danger pour la cohésion sociale",
+        "subtitle": "Pauvreté et inégalités territoriales"
+      },
+      {
+        "type": "texte",
+        "title": "État des lieux et actions de l'État",
+        "text": "Selon l'Insee, en **2024**, **9,8 millions de personnes** vivent sous le seuil de pauvreté en France métropolitaine, soit un **taux de pauvreté de 15,4 %**. Les plus touchés sont les chômeurs, les familles monoparentales, les jeunes adultes et les habitants de certains quartiers urbains ou territoires ruraux isolés. Sans les prestations sociales, ce taux serait beaucoup plus élevé : la redistribution réduit fortement la pauvreté.\n\nLes inégalités sont aussi **territoriales** : quartiers populaires des grandes villes, petites villes et campagnes qui perdent services publics et commerces, outre-mer où la pauvreté est plus forte. Elles nourrissent le sentiment d'abandon, la défiance envers les institutions et l'abstention : elles fragilisent la démocratie.\n\nL'État agit, notamment par l'**Agence nationale de la cohésion des territoires (ANCT)**, créée en 2020 : programmes **Action cœur de ville** et **Petites villes de demain** pour redynamiser les centres des villes moyennes et petites, espaces **France services** pour rapprocher les services publics des habitants, politique de la ville dans les **quartiers prioritaires**. Pour favoriser la **mixité sociale**, la loi SRU (2000) impose aux communes urbaines d'une certaine taille un pourcentage minimal de logements sociaux."
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**Aider sans condition ou avec contreparties ?** Faut-il demander des heures d'activité aux bénéficiaires du RSA (logique de devoir) ou garantir un minimum d'existence sans condition (Préambule de 1946) ?",
+          "**Fraternité et ordre public** : jusqu'où peut-on aider des étrangers en situation irrégulière ? La décision de 2018 cherche un équilibre entre ces deux exigences constitutionnelles.",
+          "**Solidarité obligatoire ou volontaire ?** L'impôt et les cotisations garantissent une solidarité stable ; les dons et le bénévolat reposent sur l'engagement libre. Faut-il davantage compter sur l'une ou l'autre ?",
+          "**Le don doit-il rester gratuit ?** En France, le don du sang est bénévole et non rémunéré ; dans d'autres pays, le plasma est rémunéré. Quelles conséquences éthiques ?"
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour l'oral ou le contrôle d'EMC",
+        "items": [
+          "Pars d'une **situation concrète** (une collecte de sang au lycée, un fonds social, l'aide aux sinistrés d'une inondation) puis identifie les **valeurs** en jeu (solidarité, fraternité, égalité).",
+          "Cite au moins **un texte exact** : article 1er ou 2 de la Constitution, article 13 de la DDHC, Préambule de 1946.",
+          "Montre les **tensions** entre principes (fraternité et ordre public, solidarité et liberté individuelle) avant de donner ton avis argumenté."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Solidarité** et **charité** ne sont pas synonymes : la solidarité organisée par l'État crée des **droits**, elle ne dépend pas du bon vouloir de chacun.",
+          "La fraternité n'est pas seulement un sentiment : depuis 2018, c'est un **principe juridique** que le législateur doit respecter.",
+          "Le seuil de pauvreté est **relatif** (60 % du niveau de vie médian) : il mesure la pauvreté par rapport au reste de la société, pas la misère absolue."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Expliquez la différence entre assurance et assistance en donnant un exemple de chaque.",
+            "answer": "L'assurance repose sur des cotisations préalables qui ouvrent des droits : par exemple, un salarié cotise à l'assurance chômage et touche une allocation s'il perd son emploi. L'assistance aide des personnes sans ressources suffisantes même si elles n'ont pas cotisé : par exemple le revenu de solidarité active (RSA)."
+          },
+          {
+            "question": "Pourquoi la décision du Conseil constitutionnel du 6 juillet 2018 est-elle importante ?",
+            "answer": "Elle reconnaît pour la première fois que la fraternité est un principe à valeur constitutionnelle, en s'appuyant sur la devise (art. 2) et sur l'« idéal commun de liberté, d'égalité et de fraternité ». Elle en déduit la liberté d'aider autrui dans un but humanitaire, même une personne en situation irrégulière, tout en demandant au législateur de concilier ce principe avec la sauvegarde de l'ordre public."
+          },
+          {
+            "question": "Montrez que les inégalités peuvent menacer la cohésion sociale et la démocratie.",
+            "answer": "Quand une partie importante de la population vit dans la pauvreté (15,4 % en 2024) ou dans des territoires délaissés, elle peut se sentir exclue de la communauté nationale : défiance envers les institutions, abstention, tensions sociales. C'est pourquoi la République sociale organise la redistribution et des politiques territoriales (ANCT, logement social) pour garantir l'égalité réelle."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel article de la Constitution définit la France comme une République « indivisible, laïque, démocratique et sociale » ?",
+      "choix": ["L'article 1er", "L'article 2", "L'article 3", "L'article 89"],
+      "reponse": 0,
+      "explication": "L'article 1er pose ces quatre caractères de la République ; l'article 2 fixe la langue, l'emblème, l'hymne et la devise."
+    },
+    {
+      "question": "Quelle institution a reconnu la valeur constitutionnelle du principe de fraternité en 2018 ?",
+      "choix": ["Le Conseil d'État", "La Cour de cassation", "Le Conseil constitutionnel", "Le Défenseur des droits"],
+      "reponse": 2,
+      "explication": "Décision n° 2018-717/718 QPC du 6 juillet 2018."
+    },
+    {
+      "question": "Le revenu de solidarité active (RSA) relève de quelle logique ?",
+      "choix": ["L'assurance", "L'assistance", "Le don volontaire", "La charité privée"],
+      "reponse": 1,
+      "explication": "Il est versé aux personnes sans ressources suffisantes, sans cotisation préalable."
+    },
+    {
+      "question": "Combien de personnes vivent sous le seuil de pauvreté en France métropolitaine en 2024 selon l'Insee ?",
+      "choix": ["980 000", "3,2 millions", "21 millions", "9,8 millions"],
+      "reponse": 3,
+      "explication": "9,8 millions de personnes, soit un taux de pauvreté de 15,4 %."
+    },
+    {
+      "question": "Selon l'article 13 de la DDHC, comment la contribution commune doit-elle être répartie ?",
+      "choix": ["Également entre tous les citoyens, en raison de leurs facultés", "Uniquement entre les plus riches", "Selon l'âge des citoyens", "Selon le lieu d'habitation"],
+      "reponse": 0,
+      "explication": "Chacun contribue selon ses capacités : c'est le fondement de l'impôt."
+    },
+    {
+      "question": "Quelle agence publique, créée en 2020, lutte contre les inégalités territoriales ?",
+      "choix": ["L'Arcom", "L'Agence nationale de la cohésion des territoires (ANCT)", "La Cnil", "L'Insee"],
+      "reponse": 1,
+      "explication": "L'ANCT pilote notamment Action cœur de ville, Petites villes de demain et les espaces France services."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Conseil constitutionnel, décision n° 2018-717/718 QPC du 6 juillet 2018", "url": "https://www.conseil-constitutionnel.fr/decision/2018/2018717_718QPC.htm" },
+    { "titre": "Insee, L'essentiel sur... la pauvreté (juillet 2026)", "url": "https://www.insee.fr/fr/statistiques/5759045" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

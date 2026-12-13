@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno/espaces-et-acteurs-de-la-production",
+  "titre": "Une diversification des espaces et des acteurs de la production",
+  "theme": "Géographie · Thème 2 : espaces et acteurs de la production",
+  "resume": "Métropolisation et littoralisation des espaces productifs, chaînes mondiales de valeur ajoutée et explosion des flux. Sujets d'étude : les espaces des industries aéronautique et aérospatiale européennes, et Rotterdam, espace industrialo-portuaire.",
+  "dureeMin": 40,
+  "motsCles": ["espaces productifs", "littoralisation", "chaîne de valeur ajoutée", "réseau international de production", "flux", "firmes transnationales", "Airbus", "Toulouse", "Hambourg", "Rotterdam", "zone industrialo-portuaire", "conteneur"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **espace productif** est un espace où l'on crée des richesses : agriculture, industrie, mais aussi **services** (finance, recherche, tourisme, logistique).",
+          "Les espaces productifs se **multiplient** et se **recomposent** avec la mondialisation : ils sont de plus en plus nombreux, interconnectés et se concentrent dans les **métropoles** et sur les **littoraux**.",
+          "La production est découpée en étapes réparties dans plusieurs pays : c'est une **chaîne mondiale de valeur ajoutée**, organisée par des **réseaux internationaux de production** (firmes transnationales, sous-traitants).",
+          "Ce découpage provoque des **flux** toujours plus importants : **matériels** (marchandises, transportées surtout par mer, en conteneurs) et **immatériels** (capitaux, informations, données).",
+          "Les **acteurs** sont variés : firmes transnationales, PME sous-traitantes, États, collectivités, ports, universités et laboratoires, salariés, consommateurs."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la mondialisation transforme-t-elle les espaces productifs et multiplie-t-elle les acteurs et les flux de la production ?"
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces productifs métropolisés et littoralisés",
+        "subtitle": "À l'échelle mondiale"
+      },
+      {
+        "type": "texte",
+        "title": "La recomposition des espaces de production",
+        "text": "Depuis les années 1980, la production de richesses se redistribue à l'échelle mondiale. Les vieilles régions industrielles d'Europe et d'Amérique du Nord ont perdu des usines (**désindustrialisation**), tandis que l'**Asie de l'Est**, la Chine en tête, est devenue le premier espace industriel du monde. Les pays riches gardent surtout les activités de conception, de recherche, de finance et les industries de haute technologie.\n\nLes espaces productifs les plus dynamiques se concentrent dans les **métropoles**, qui offrent main-d'œuvre qualifiée, universités, sièges sociaux, aéroports et services aux entreprises (Silicon Valley près de San Francisco, quartiers d'affaires de Londres ou de Shanghai).\n\nIls se concentrent aussi sur les **littoraux** : c'est la **littoralisation**. Le transport maritime assure la grande majorité du commerce mondial de marchandises en volume. Les ports deviennent des **zones industrialo-portuaires** (ZIP) où se regroupent raffineries, chimie, sidérurgie et entrepôts logistiques. Les plus grands ports à conteneurs du monde sont asiatiques (Shanghai, Singapour, Ningbo-Zhoushan) ; en Europe, ils forment la **« Northern Range »**, de la Seine à l'Elbe."
+      },
+      {
+        "type": "etapes",
+        "title": "Une chaîne mondiale de valeur ajoutée : l'exemple d'un smartphone",
+        "steps": [
+          "**Conception** : recherche, design et logiciels sont réalisés par une firme transnationale dans une métropole d'un pays riche (forte valeur ajoutée).",
+          "**Composants** : puces, écrans et batteries sont fabriqués par des sous-traitants spécialisés, souvent en Asie de l'Est (Taïwan, Corée du Sud, Japon, Chine).",
+          "**Assemblage** : l'appareil est monté dans de grandes usines d'Asie (Chine, Inde, Viêt Nam), où la main-d'œuvre est moins chère (faible valeur ajoutée).",
+          "**Transport** : les produits partent en conteneurs par bateau ou par avion vers les marchés du monde entier.",
+          "**Vente et services** : marketing, distribution et services numériques captent une grande partie de la valeur, de nouveau dans les pays riches."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : les espaces des industries aéronautique et aérospatiale européennes",
+        "subtitle": "Un processus de production en réseau"
+      },
+      {
+        "type": "liste",
+        "title": "Airbus et Ariane : des territoires mis en réseau",
+        "items": [
+          "**Une coopération européenne** : Airbus naît en **1970** d'une alliance entre la France et l'Allemagne, rejointes par l'Espagne et le Royaume-Uni. Le groupe est aujourd'hui l'un des deux grands constructeurs d'avions de ligne du monde, avec l'américain Boeing.",
+          "**Un réseau de sites spécialisés** : chaque morceau d'avion est fabriqué dans une usine différente, par exemple des éléments de fuselage à **Saint-Nazaire** et à **Hambourg**, des ailes à **Broughton** (Royaume-Uni), des empennages en **Espagne**. Les sections voyagent en avion-cargo (Beluga), par bateau ou par convoi routier.",
+          "**L'assemblage final** a lieu à **Toulouse** (siège d'Airbus) et à **Hambourg**, mais aussi en Chine (**Tianjin**) et aux États-Unis (**Mobile**), près des clients.",
+          "**Des sous-traitants nombreux** : motoristes, équipementiers, PME ; autour de Toulouse et de Bordeaux, le pôle de compétitivité **Aerospace Valley** rassemble entreprises, laboratoires et écoles d'ingénieurs.",
+          "**Des dynamiques locales** : le dynamisme de Toulouse et de Hambourg dépend en partie d'Airbus (emplois directs, sous-traitants, logements, transports), ce qui les rend aussi dépendants de la conjoncture du transport aérien.",
+          "**L'aérospatial** : les lanceurs européens **Ariane** sont construits dans plusieurs pays (France, Allemagne...) et lancés depuis le **Centre spatial guyanais** de Kourou, en Guyane française ; Ariane 6 a effectué son premier vol en juillet 2024.",
+          "**Des enjeux internationaux** : concurrence avec Boeing et les nouveaux constructeurs chinois, dépendance à des chaînes d'approvisionnement mondiales, enjeux de décarbonation de l'aviation."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : Rotterdam",
+        "subtitle": "Un espace industrialo-portuaire européen de dimension internationale"
+      },
+      {
+        "type": "liste",
+        "title": "Rotterdam, porte d'entrée de l'Europe",
+        "items": [
+          "**Premier port d'Europe** : en 2025, Rotterdam a traité **428,4 millions de tonnes** de marchandises et **14,2 millions d'EVP** (conteneurs équivalent vingt pieds).",
+          "**Un site favorable** : à l'embouchure du Rhin et de la Meuse, sur la mer du Nord, au contact de la route maritime la plus fréquentée du monde (Manche) et de l'Europe industrielle.",
+          "**Un vaste arrière-pays (hinterland)** : les marchandises sont redistribuées vers les Pays-Bas, l'Allemagne (Ruhr) et la Suisse par barges sur le **Rhin**, par oléoducs, par voie ferrée (ligne de fret Betuweroute) et par la route.",
+          "**Une zone industrialo-portuaire** : raffineries de pétrole, pétrochimie, terminaux de gaz naturel liquéfié, entrepôts logistiques.",
+          "**Un port qui se déplace vers l'aval** : le port a quitté le centre-ville pour s'étendre vers la mer jusqu'à **Maasvlakte 2**, un terrain gagné sur la mer et inauguré en 2013, accessible aux plus grands porte-conteneurs.",
+          "**Des recompositions** : d'anciennes zones industrielles déclinent au profit d'espaces logistiques ; d'anciens bassins proches du centre sont transformés en quartiers d'habitation et de bureaux.",
+          "**Des enjeux d'aménagement** : concurrence d'Anvers-Bruges et de Hambourg, transition énergétique (hydrogène, réduction des émissions), difficultés de l'industrie chimique européenne face à la concurrence internationale."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions du programme",
+        "items": [
+          { "term": "Production", "definition": "Création de biens ou de services destinés à être échangés ou consommés." },
+          { "term": "Espace productif", "definition": "Espace aménagé et organisé pour produire des richesses : espace agricole, industriel ou de services." },
+          { "term": "Flux", "definition": "Déplacements de personnes, de marchandises (flux matériels), de capitaux ou d'informations (flux immatériels) entre des lieux." },
+          { "term": "Réseau international de production", "definition": "Ensemble de sites de production situés dans plusieurs pays et reliés par une firme pour fabriquer un produit." },
+          { "term": "Chaîne mondiale de valeur ajoutée", "definition": "Découpage de la production d'un bien en étapes (conception, fabrication, assemblage, vente) réalisées dans différents pays ; chaque étape ajoute de la valeur au produit." },
+          { "term": "Littoralisation", "definition": "Concentration des hommes et des activités sur les littoraux." },
+          { "term": "Zone industrialo-portuaire (ZIP)", "definition": "Espace portuaire où se regroupent des industries qui transforment des matières premières importées par la mer." },
+          { "term": "Hinterland", "definition": "Arrière-pays d'un port, c'est-à-dire l'espace qu'il approvisionne et dont il expédie les productions." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une carte de flux",
+        "steps": [
+          "Je lis le **titre**, la **source** et la **légende** pour savoir quels flux sont représentés (marchandises, capitaux, personnes) et à quelle date.",
+          "Je repère les **principaux pôles** d'émission et de réception (épaisseur des flèches, taille des cercles).",
+          "Je décris l'**organisation** : quels espaces sont au centre, lesquels sont en marge ?",
+          "J'**explique** avec mes connaissances (métropolisation, littoralisation, chaînes de valeur).",
+          "Je conclus en montrant ce que la carte révèle de la mondialisation, et je signale ses limites (date, données manquantes)."
+        ],
+        "example": "Carte des grands ports à conteneurs : les plus gros cercles sont en Asie de l'Est (Shanghai, Singapour, Ningbo-Zhoushan), puis sur la façade nord-européenne (Rotterdam, Anvers-Bruges, Hambourg). Les flèches les plus épaisses relient l'Asie à l'Europe et à l'Amérique du Nord. On en déduit que la production industrielle mondiale est concentrée en Asie et que les littoraux sont les interfaces de la mondialisation."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Les espaces productifs ne sont pas seulement des usines : les **services** (bureaux, ports, laboratoires, lieux touristiques) produisent aussi des richesses.",
+          "La **désindustrialisation** des pays riches ne signifie pas la disparition de l'industrie : elle se spécialise dans la haute technologie (aéronautique, spatial).",
+          "Ne confonds pas le **site** d'un port (son emplacement physique) et sa **situation** (sa position par rapport aux routes et aux régions qu'il dessert).",
+          "Donne toujours la **date** des chiffres sur les ports : les classements changent chaque année."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Expliquez ce qu'est une chaîne mondiale de valeur ajoutée à partir d'un exemple.",
+            "answer": "C'est la division de la production d'un bien en étapes réalisées dans différents pays. Pour un avion Airbus, la conception se fait en Europe, les sections (fuselage, ailes, empennages) sont fabriquées en France, en Allemagne, au Royaume-Uni et en Espagne, puis l'avion est assemblé à Toulouse, Hambourg, Tianjin ou Mobile. Chaque étape ajoute de la valeur ; les étapes de conception et d'assemblage final sont parmi les plus stratégiques."
+          },
+          {
+            "question": "Pourquoi les espaces productifs se concentrent-ils sur les littoraux ?",
+            "answer": "Parce que la plus grande partie du commerce mondial de marchandises se fait par mer. Les ports permettent d'importer matières premières et composants et d'exporter les produits ; les industries s'installent donc dans des zones industrialo-portuaires comme Rotterdam, au contact des routes maritimes et d'un vaste arrière-pays."
+          },
+          {
+            "question": "Montrez que Rotterdam est un espace industrialo-portuaire de dimension internationale.",
+            "answer": "Premier port d'Europe (428,4 millions de tonnes en 2025), Rotterdam reçoit des navires du monde entier et redistribue les marchandises vers les Pays-Bas, l'Allemagne et la Suisse par le Rhin, le rail et les oléoducs. Il concentre raffineries, pétrochimie et logistique. Il s'est étendu vers la mer jusqu'à Maasvlakte 2 pour accueillir les plus grands porte-conteneurs, et doit relever la concurrence des autres ports et le défi de la transition énergétique."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Qu'est-ce que la littoralisation ?",
+      "choix": ["La concentration des hommes et des activités sur les littoraux", "L'érosion des côtes", "Le recul des ports", "La protection des littoraux"],
+      "reponse": 0,
+      "explication": "Les activités productives se concentrent près des ports, interfaces de la mondialisation."
+    },
+    {
+      "question": "Quel est le premier port d'Europe ?",
+      "choix": ["Marseille", "Hambourg", "Anvers-Bruges", "Rotterdam"],
+      "reponse": 3,
+      "explication": "En 2025, Rotterdam a traité 428,4 millions de tonnes, loin devant Anvers-Bruges (266,5 millions)."
+    },
+    {
+      "question": "Dans quelles villes européennes se trouvent les grandes chaînes d'assemblage final d'Airbus ?",
+      "choix": ["Paris et Berlin", "Toulouse et Hambourg", "Lyon et Munich", "Bordeaux et Madrid"],
+      "reponse": 1,
+      "explication": "Airbus assemble ses avions à Toulouse et à Hambourg, mais aussi à Tianjin (Chine) et Mobile (États-Unis)."
+    },
+    {
+      "question": "D'où sont lancées les fusées Ariane ?",
+      "choix": ["De Toulouse", "De Brême", "De Kourou, en Guyane", "Des Açores"],
+      "reponse": 2,
+      "explication": "Le Centre spatial guyanais de Kourou, proche de l'équateur, est la base de lancement européenne."
+    },
+    {
+      "question": "Lequel de ces flux est un flux immatériel ?",
+      "choix": ["Un transfert de capitaux", "Un conteneur de vêtements", "Une cargaison de pétrole", "Un convoi de pièces d'avion"],
+      "reponse": 0,
+      "explication": "Les capitaux, les informations et les données circulent sans support matériel transporté."
+    },
+    {
+      "question": "Comment appelle-t-on l'arrière-pays desservi par un port ?",
+      "choix": ["L'avant-pays", "L'hinterland", "La façade", "Le front de mer"],
+      "reponse": 1,
+      "explication": "L'hinterland de Rotterdam s'étend jusqu'à la Ruhr et la Suisse grâce au Rhin."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Port of Rotterdam, trafic 2025 (communiqué du 26 février 2026)", "url": "https://www.portofrotterdam.com/en/news-and-press-releases/throughput-port-rotterdam-shows-slight-decline" },
+    { "titre": "Chaîne de valeur ajoutée, glossaire (Géoconfluences, ENS de Lyon)", "url": "https://geoconfluences.ens-lyon.fr/glossaire/chaine-de-valeur-ajoutee" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

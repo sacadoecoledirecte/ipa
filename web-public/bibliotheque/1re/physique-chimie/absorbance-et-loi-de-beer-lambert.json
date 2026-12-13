@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "id": "physique-chimie/absorbance-et-loi-de-beer-lambert",
+  "titre": "Absorbance, couleur et loi de Beer-Lambert",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Spectre d'absorption UV-visible, lien entre couleur absorbée et couleur perçue, absorbance, loi de Beer-Lambert et dosage par étalonnage d'une espèce colorée.",
+  "dureeMin": 40,
+  "motsCles": ["absorbance", "loi de Beer-Lambert", "spectre d'absorption", "spectrophotométrie", "couleur complémentaire", "dosage par étalonnage", "gamme étalon", "courbe d'étalonnage", "longueur d'onde"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une espèce colorée en solution **absorbe** une partie de la lumière visible. Le **spectre d'absorption** représente l'absorbance A en fonction de la longueur d'onde λ.",
+          "Si une espèce absorbe dans un seul domaine de couleur, la solution a la **couleur complémentaire** de la couleur absorbée (diamétralement opposée sur le cercle chromatique).",
+          "L'**absorbance** A (sans unité) se mesure avec un **spectrophotomètre**, à une longueur d'onde choisie, en général **λmax**, là où l'absorption est maximale.",
+          "**Loi de Beer-Lambert** : pour une solution diluée, A = k × C : l'absorbance est **proportionnelle** à la concentration de l'espèce qui absorbe.",
+          "**Dosage par étalonnage** : on mesure A pour des solutions de concentrations connues (gamme étalon), on trace la droite A = f(C), puis on en déduit la concentration d'une solution inconnue."
+        ]
+      },
+      { "type": "partie", "title": "Spectre d'absorption et couleur", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Spectrophotomètre", "definition": "Appareil qui envoie une lumière d'une longueur d'onde choisie à travers une cuve contenant la solution et mesure la part de lumière absorbée." },
+          { "term": "Absorbance A", "definition": "Grandeur sans unité qui indique à quel point une solution absorbe la lumière à une longueur d'onde donnée. A = 0 : aucune absorption ; plus A est grand, plus la solution absorbe." },
+          { "term": "Spectre d'absorption UV-visible", "definition": "Courbe A = f(λ), en général tracée entre 200 et 800 nm environ. Le domaine visible s'étend d'environ 400 nm (violet) à 800 nm (rouge)." },
+          { "term": "λmax", "definition": "Longueur d'onde à laquelle l'absorbance est maximale. C'est là que les mesures sont les plus sensibles." },
+          { "term": "Blanc", "definition": "Réglage du zéro du spectrophotomètre avec une cuve remplie du solvant seul, pour ne mesurer que l'absorption due à l'espèce étudiée." },
+          { "term": "Gamme étalon", "definition": "Série de solutions de la même espèce, de concentrations connues, préparées en général par dilution d'une solution mère." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Couleur absorbée et couleur perçue (valeurs approchées)",
+        "columns": ["Domaine absorbé", "Couleur absorbée", "Couleur perçue de la solution"],
+        "rows": [
+          ["400 à 430 nm environ", "violet", "jaune-vert"],
+          ["430 à 490 nm environ", "bleu", "jaune-orangé"],
+          ["490 à 560 nm environ", "vert", "magenta (pourpre)"],
+          ["560 à 590 nm environ", "jaune", "bleu-violet"],
+          ["590 à 620 nm environ", "orange", "bleu"],
+          ["620 à 800 nm environ", "rouge", "bleu-vert (cyan)"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Prévoir ou expliquer la couleur d'une solution",
+        "steps": [
+          "Je repère sur le spectre la ou les bandes d'absorption dans le visible (λmax).",
+          "J'identifie la couleur correspondant à λmax.",
+          "S'il n'y a qu'une bande, la couleur perçue est la complémentaire, lue sur le cercle chromatique (en face).",
+          "S'il y a plusieurs bandes, la couleur perçue résulte de la superposition des lumières qui ne sont pas absorbées."
+        ],
+        "example": "Une solution de permanganate de potassium a λmax ≈ 525 nm : elle absorbe surtout le vert. Elle apparaît donc magenta, rose violacé. Une solution d'ions cuivre(II) absorbe surtout dans le rouge (au-delà de 600 nm) : elle apparaît bleue."
+      },
+      { "type": "partie", "title": "La loi de Beer-Lambert", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Loi de Beer-Lambert",
+        "text": "Pour une solution suffisamment diluée et une longueur d'onde fixée, l'absorbance est proportionnelle à la concentration de l'espèce qui absorbe : A = ε × ℓ × C, que l'on écrit souvent A = k × C.",
+        "example": "Si l'on double la concentration d'une solution de permanganate, son absorbance à 525 nm double aussi (tant que la solution reste diluée)."
+      },
+      {
+        "type": "formules",
+        "title": "Formules et unités",
+        "items": [
+          { "formula": "A = k × C", "legend": "A : absorbance (sans unité) ; C : concentration en mol·L⁻¹ ; k : coefficient en L·mol⁻¹, qui dépend de l'espèce, de λ, du solvant, de la température et de la cuve." },
+          { "formula": "A = ε × ℓ × C", "legend": "ε : coefficient d'absorption molaire (L·mol⁻¹·cm⁻¹) ; ℓ : épaisseur de solution traversée, en cm (souvent 1,0 cm). Donc k = ε × ℓ." },
+          { "formula": "C = A / k", "legend": "Pour retrouver une concentration à partir d'une absorbance mesurée, k étant connu (pente de la droite d'étalonnage)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Doser une espèce colorée par étalonnage",
+        "steps": [
+          "Je trace le spectre de l'espèce et je règle le spectrophotomètre à λmax ; je fais le blanc avec le solvant.",
+          "Je prépare une gamme étalon par dilutions successives d'une solution mère.",
+          "Je mesure l'absorbance de chaque solution étalon et je trace A en fonction de C.",
+          "Je vérifie que les points sont alignés sur une droite passant par l'origine (Beer-Lambert est valable) et je détermine le coefficient directeur k.",
+          "Je mesure l'absorbance de la solution inconnue, dans les mêmes conditions, puis je lis C sur la droite ou je calcule C = A / k.",
+          "Je vérifie que l'absorbance de l'inconnue est dans le domaine de la gamme ; sinon, je la dilue et je tiens compte du facteur de dilution."
+        ],
+        "example": "Gamme de permanganate à 525 nm : C = 1,0 ; 2,0 ; 3,0 ; 4,0 ; 5,0 (× 10⁻⁴ mol·L⁻¹) donne A = 0,24 ; 0,47 ; 0,71 ; 0,95 ; 1,18. Les points sont alignés avec l'origine ; le coefficient directeur vaut k ≈ 2,37 × 10³ L·mol⁻¹. Une solution inconnue a A = 0,62, donc C = 0,62 / (2,37 × 10³) ≈ 2,6 × 10⁻⁴ mol·L⁻¹."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "La loi de Beer-Lambert n'est valable que pour des solutions **diluées** : si la droite d'étalonnage s'incurve aux fortes concentrations, on ne l'utilise que dans la partie rectiligne.",
+          "Toutes les mesures (gamme et inconnue) se font à la **même longueur d'onde**, avec la **même cuve** et le même appareil.",
+          "Une solution qui paraît bleue n'absorbe **pas** le bleu : elle absorbe surtout sa couleur complémentaire (orange-rouge).",
+          "Si l'inconnue a été **diluée** avant la mesure, il faut multiplier la concentration trouvée par le facteur de dilution.",
+          "Absorbance et concentration ne sont proportionnelles que si **une seule espèce** absorbe à la longueur d'onde choisie."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Le spectre d'une espèce montre une seule bande d'absorption centrée sur 450 nm. Quelle est la couleur de la solution ?", "answer": "450 nm correspond au bleu. La solution a la couleur complémentaire du bleu : elle apparaît jaune-orangé." },
+          { "question": "Pour une espèce, k = 1,5 × 10³ L·mol⁻¹ à λmax. Une solution a une absorbance A = 0,45. Calculer sa concentration.", "answer": "C = A / k = 0,45 / (1,5 × 10³) = 3,0 × 10⁻⁴ mol·L⁻¹." },
+          { "question": "Une solution antiseptique contient, d'après son étiquette, 0,0010 g de permanganate de potassium KMnO₄ pour 100 mL. Avec la gamme précédente (k = 2,37 × 10³ L·mol⁻¹), on mesure A = 0,15. L'étiquette est-elle respectée ? M(KMnO₄) = 158,0 g·mol⁻¹.", "answer": "C = 0,15 / (2,37 × 10³) ≈ 6,3 × 10⁻⁵ mol·L⁻¹. Cₘ = C × M = 6,3 × 10⁻⁵ × 158,0 ≈ 1,0 × 10⁻² g·L⁻¹, soit 0,0010 g pour 100 mL : l'étiquette est respectée." },
+          { "question": "Une solution trop concentrée donne A = 2,9, hors de la gamme étalon (A ≤ 1,2). On la dilue 10 fois et on mesure A = 0,36 (k = 2,37 × 10³ L·mol⁻¹). Quelle est la concentration de la solution de départ ?", "answer": "Solution diluée : C' = 0,36 / (2,37 × 10³) ≈ 1,5 × 10⁻⁴ mol·L⁻¹. Solution de départ, 10 fois plus concentrée : C = 10 × C' ≈ 1,5 × 10⁻³ mol·L⁻¹." },
+          { "question": "Pourquoi règle-t-on le spectrophotomètre à λmax pour un dosage ?", "answer": "À λmax, l'absorbance est la plus grande pour une concentration donnée : la droite d'étalonnage a la plus forte pente, ce qui rend la mesure plus sensible et moins affectée par une petite erreur de réglage de λ (la courbe A = f(λ) est plate près du maximum)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Une solution absorbe uniquement dans le vert. Elle apparaît :", "choix": ["verte", "magenta", "jaune", "bleue"], "reponse": 1, "explication": "Elle a la couleur complémentaire du vert : magenta (pourpre)." },
+    { "question": "Selon la loi de Beer-Lambert, si la concentration est divisée par 2, l'absorbance :", "choix": ["est divisée par 2", "est multipliée par 2", "ne change pas", "est divisée par 4"], "reponse": 0, "explication": "A = k × C : A est proportionnelle à C." },
+    { "question": "Quelle est l'unité de l'absorbance ?", "choix": ["mol·L⁻¹", "nm", "L·mol⁻¹", "Elle n'a pas d'unité"], "reponse": 3, "explication": "L'absorbance est une grandeur sans unité." },
+    { "question": "Pour un dosage par étalonnage, la courbe A = f(C) attendue est :", "choix": ["une parabole", "une droite passant par l'origine", "une courbe décroissante", "une droite horizontale"], "reponse": 1, "explication": "A = k × C : c'est une fonction linéaire, donc une droite passant par l'origine." },
+    { "question": "À quoi sert le « blanc » au spectrophotomètre ?", "choix": ["À régler le zéro avec le solvant seul", "À mesurer la concentration de l'inconnue", "À choisir la longueur d'onde", "À nettoyer la cuve"], "reponse": 0, "explication": "On fait le zéro avec le solvant pour ne mesurer que l'absorption de l'espèce étudiée." },
+    { "question": "La loi de Beer-Lambert est valable :", "choix": ["pour toutes les concentrations", "uniquement pour les solutions incolores", "pour des solutions suffisamment diluées", "uniquement dans l'ultraviolet"], "reponse": 2, "explication": "Aux fortes concentrations, la proportionnalité n'est plus vérifiée." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Loi de Beer-Lambert (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_de_Beer-Lambert" },
+    { "titre": "Spectroscopie UV-visible (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Spectroscopie_UV-visible" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

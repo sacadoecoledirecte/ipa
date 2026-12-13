@@ -823,3 +823,107 @@ html[data-nav-dir='back']::view-transition-new(page) {
     padding: 14px 16px;
   }
 }
+/* Paramètres : les rubriques rangées en sections (Mon école, Révisions, L'appli, Sacado). */
+.settings-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 22px;
+}
+.settings-group-title {
+  margin: 0 0 0 4px;
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+}
+a.settings-cat {
+  text-decoration: none;
+}
+
+/* ------------------------------------------------------- Site : passer des fiches à l'école (AppSwitch.tsx)
+   Le même sélecteur en haut des deux côtés ; entre les deux pages, la pastille glisse (View Transitions entre
+   documents, navigateurs récents ; les autres changent de page normalement). */
+@view-transition {
+  navigation: auto;
+}
+.app-switch {
+  --sw-bg: var(--bg-sunken);
+  --sw-ink: var(--text-2);
+  --sw-on: var(--accent);
+  --sw-on-ink: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--sw-bg);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.app-switch a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-family: var(--font-display, inherit);
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: -0.01em;
+  color: var(--sw-ink);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.app-switch a:hover {
+  color: var(--text);
+}
+.app-switch a.on {
+  background: var(--sw-on);
+  color: var(--sw-on-ink);
+  box-shadow: 0 2px 0 var(--accent-shadow);
+  view-transition-name: app-switch-pill;
+}
+.app-switch a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+::view-transition-group(app-switch-pill) {
+  animation-duration: 0.34s;
+  animation-timing-function: cubic-bezier(0.3, 1.25, 0.5, 1);
+}
+/* Barre latérale de l'appli : sous le logo, sur toute la largeur. */
+.sidebar .app-switch {
+  display: flex;
+  margin: 4px 0 10px;
+}
+.sidebar .app-switch a {
+  flex: 1;
+  justify-content: center;
+  padding: 0 8px;
+}
+/* Téléphone : le côté affiché garde son nom, l'autre n'est qu'une icône (comme les onglets du bas). */
+@media (max-width: 760px) {
+  .m-topbar .app-switch a {
+    height: 34px;
+    padding: 0 10px;
+  }
+  .m-topbar .app-switch a:not(.on) span {
+    display: none;
+  }
+  .m-switch-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .m-switch-brand img {
+    border-radius: 7px;
+    flex-shrink: 0;
+  }
+}

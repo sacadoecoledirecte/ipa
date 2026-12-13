@@ -1,0 +1,179 @@
+{
+  "format": 1,
+  "id": "svt/expression-du-patrimoine-genetique",
+  "titre": "L'expression du patrimoine génétique",
+  "theme": "Transmission, variation et expression du patrimoine génétique",
+  "resume": "Transcription de l'ADN en ARN, ARN messager, traduction en protéine grâce au code génétique, échelles du phénotype et régulation de l'expression des gènes.",
+  "dureeMin": 50,
+  "motsCles": ["transcription", "traduction", "ARN messager", "pré-ARNm", "code génétique", "codon", "protéine", "génotype", "phénotype", "expression des gènes", "drépanocytose"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **séquence** des nucléotides de l'ADN est une **information**. Pour être utilisée, elle est d'abord copiée en **ARN** : c'est la **transcription**, qui a lieu dans le **noyau** chez les eucaryotes.",
+          "Certains ARN, après une **maturation** éventuelle (le pré-ARNm devient ARNm), sortent dans le cytoplasme. Les **ARN messagers** y dirigent la fabrication des protéines : c'est la **traduction**.",
+          "La traduction utilise le **code génétique** : chaque **codon** (3 nucléotides de l'ARNm) correspond à un acide aminé ou à un signal stop. Ce code est **universel** (à de rares exceptions près) : il est le même pour presque tous les êtres vivants.",
+          "Le **phénotype** dépend de l'ensemble des produits de l'ADN (protéines et ARN) présents dans les cellules. On l'observe à trois échelles : **moléculaire, cellulaire, organisme**.",
+          "Toutes les cellules d'un individu ont le même ADN, mais elles n'expriment pas les mêmes gènes : l'activité des gènes est **régulée** par des facteurs **internes** (développement) et **externes** (environnement)."
+        ]
+      },
+      { "type": "partie", "title": "De l'ADN à l'ARN : la transcription", "subtitle": "Dans le noyau" },
+      {
+        "type": "tableau",
+        "title": "ADN et ARN, deux acides nucléiques",
+        "columns": ["", "ADN", "ARN"],
+        "rows": [
+          ["Sucre des nucléotides", "Désoxyribose", "**Ribose**"],
+          ["Bases", "A, T, C, G", "A, **U** (uracile), C, G : pas de thymine"],
+          ["Structure", "Deux brins (double hélice), très longue molécule", "Un seul brin, molécule courte"],
+          ["Localisation (eucaryotes)", "Dans le noyau", "Fabriqué dans le noyau ; l'ARNm agit dans le cytoplasme"],
+          ["Durée de vie", "Conservé toute la vie de la cellule", "Courte : il est dégradé après usage"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "La transcription",
+        "steps": [
+          "Au niveau d'un **gène**, les deux brins d'ADN s'écartent localement.",
+          "Un seul des deux brins, le **brin transcrit**, sert de modèle.",
+          "L'**ARN polymérase** assemble des nucléotides d'ARN **complémentaires** du brin transcrit : A en face de T, U en face de A, C en face de G, G en face de C.",
+          "L'ARN obtenu a la même séquence que l'autre brin de l'ADN (le brin non transcrit), avec **U à la place de T**.",
+          "Chez les eucaryotes, l'ARN formé (le **pré-ARNm**) subit souvent une **maturation** : certaines portions sont retirées et l'on obtient l'**ARNm**, qui sort du noyau par les pores de l'enveloppe nucléaire."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Gène", "definition": "Portion d'ADN dont la séquence est transcrite en ARN ; beaucoup de gènes conduisent à une protéine." },
+          { "term": "Pré-ARNm", "definition": "ARN obtenu directement par transcription, avant maturation." },
+          { "term": "ARNm (ARN messager)", "definition": "ARN mature qui porte, sous forme de codons, l'information nécessaire à la fabrication d'une protéine." },
+          { "term": "Codon", "definition": "Groupe de **trois nucléotides** successifs de l'ARNm qui correspond à un acide aminé ou à un signal d'arrêt." },
+          { "term": "Code génétique", "definition": "Système de **correspondance** entre les 64 codons possibles et les 20 acides aminés (plus les signaux stop)." },
+          { "term": "Génotype", "definition": "Ensemble des allèles d'un individu (pour un ou plusieurs gènes)." },
+          { "term": "Phénotype", "definition": "Ensemble des caractères observables d'un individu, à l'échelle moléculaire, cellulaire ou de l'organisme." }
+        ]
+      },
+      { "type": "partie", "title": "De l'ARNm à la protéine : la traduction", "subtitle": "Dans le cytoplasme" },
+      {
+        "type": "propriete",
+        "label": "À connaître",
+        "title": "Les propriétés du code génétique",
+        "text": "Le code génétique compte **64 codons** : 61 codent des acides aminés et **3 sont des codons stop** (UAA, UAG, UGA), qui arrêtent la traduction. Le codon **AUG** (méthionine) est le **codon initiateur** : la traduction commence à ce codon.\n\nIl est **redondant** : un même acide aminé peut être codé par plusieurs codons (la leucine par 6 codons, par exemple). Il est **non ambigu** : un codon ne code qu'un seul acide aminé. Il est **universel** : à quelques rares exceptions près, il est le même chez les bactéries, les plantes, les animaux.",
+        "example": "UUU et UUC codent tous les deux la phénylalanine (redondance) ; mais UUU code toujours la phénylalanine, chez une bactérie comme chez l'humain (non ambigu et universel)."
+      },
+      {
+        "type": "etapes",
+        "title": "La traduction",
+        "steps": [
+          "Dans le cytoplasme, des **ribosomes** se fixent sur l'ARNm.",
+          "La lecture commence au **codon initiateur AUG**.",
+          "Le ribosome avance **codon par codon** ; à chaque codon, l'acide aminé correspondant est accroché à la chaîne en cours de fabrication.",
+          "La lecture s'arrête à un **codon stop** : la protéine (chaîne d'acides aminés) est libérée, puis se replie dans l'espace.",
+          "Plusieurs ribosomes peuvent lire le même ARNm à la suite : une seule molécule d'ARNm donne **de nombreuses copies** de la protéine."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Passer d'une séquence d'ADN à une protéine",
+        "steps": [
+          "J'identifie le **brin transcrit** (indiqué dans l'énoncé).",
+          "J'écris l'ARNm complémentaire de ce brin : A → U, T → A, C → G, G → C. Vérification : l'ARNm doit ressembler au brin non transcrit, avec U à la place de T.",
+          "Je repère le premier **AUG** et je découpe l'ARNm en codons de 3 à partir de lui.",
+          "Je traduis chaque codon avec le tableau du code génétique, jusqu'au premier codon stop (non traduit)."
+        ],
+        "example": "Brin transcrit : TAC AAA CCG ATT. ARNm : AUG UUU GGC UAA. Traduction : méthionine, phénylalanine, glycine, puis stop. La protéine (ici un très court peptide) compte 3 acides aminés."
+      },
+      {
+        "type": "formules",
+        "title": "Combien de séquences possibles ?",
+        "items": [
+          { "formula": "4ⁿ", "legend": "Nombre de séquences différentes de n nucléotides (4 bases possibles à chaque position). Pour n = 3 : 4³ = 64 codons." },
+          { "formula": "20ⁿ", "legend": "Nombre de chaînes différentes de n acides aminés. Pour n = 10 : 20¹⁰ ≈ 10¹³." },
+          { "formula": "2ⁿ", "legend": "Nombre de messages de n chiffres en code binaire (0 ou 1) en informatique. Un nucléotide, qui a 4 valeurs possibles, équivaut à 2 bits." }
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Comment on a compris l'expression des gènes",
+        "items": [
+          { "date": "1955", "event": "Frederick **Sanger** établit la séquence des acides aminés de l'**insuline** : première protéine séquencée." },
+          { "date": "1961", "event": "Sydney **Brenner**, François **Jacob** et Matthew Meselson, ainsi qu'une autre équipe, montrent l'existence d'un ARN « messager », intermédiaire entre l'ADN et les protéines." },
+          { "date": "1961", "event": "Marshall **Nirenberg** et Heinrich Matthaei fournissent à un extrait de cellules un ARN artificiel formé uniquement d'uraciles (UUU…) : il produit une chaîne de **phénylalanine**. Premier codon déchiffré : UUU." },
+          { "date": "1966", "event": "Les 64 codons sont déchiffrés (travaux de Nirenberg, Khorana et d'autres)." },
+          { "date": "1977", "event": "Mise au point des premières méthodes de séquençage de l'ADN." }
+        ]
+      },
+      {
+        "type": "code",
+        "title": "Un algorithme de traduction en Python",
+        "language": "python",
+        "code": "BASES = 'UCAG'\nACIDES = 'FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'\nCODE = {}\ni = 0\nfor b1 in BASES:\n    for b2 in BASES:\n        for b3 in BASES:\n            CODE[b1 + b2 + b3] = ACIDES[i]\n            i = i + 1\n\ndef traduire(arnm):\n    debut = arnm.find('AUG')  # codon initiateur\n    if debut == -1:\n        return ''\n    proteine = ''\n    for k in range(debut, len(arnm) - 2, 3):\n        acide = CODE[arnm[k:k + 3]]\n        if acide == '*':  # codon stop\n            break\n        proteine = proteine + acide\n    return proteine\n\nprint(traduire('GCAUGUUUGGCUAAGC'))  # affiche MFG",
+        "explanation": "Le dictionnaire CODE associe chacun des 64 codons à un acide aminé, noté par une lettre (M = méthionine, F = phénylalanine, G = glycine…) ; l'étoile représente un codon stop. La fonction cherche le premier AUG, lit les codons trois par trois et s'arrête au premier stop. Sur l'exemple, elle lit AUG, UUU, GGC puis UAA (stop) et affiche MFG."
+      },
+      { "type": "partie", "title": "Du génotype au phénotype", "subtitle": "Trois échelles, et des gènes régulés" },
+      {
+        "type": "tableau",
+        "title": "Exemple : la drépanocytose",
+        "columns": ["Échelle", "Phénotype normal", "Phénotype drépanocytaire"],
+        "rows": [
+          ["Moléculaire", "Hémoglobine A : la 6e position de la chaîne bêta est occupée par l'acide glutamique (codon GAG)", "Hémoglobine S : une mutation (GAG → GTG) place une valine à cette position. Pauvre en dioxygène, l'hémoglobine S forme de longues fibres"],
+          ["Cellulaire", "Globules rouges ronds et souples", "Globules rouges déformés en faucille, rigides, qui se détruisent vite"],
+          ["Organisme", "Pas de symptôme", "Anémie, fatigue, crises douloureuses dues au blocage de petits vaisseaux, infections"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des gènes allumés ou éteints",
+        "text": "Toutes les cellules d'un individu proviennent de la même cellule-œuf par mitoses : elles possèdent **le même ADN**. Pourtant, une cellule du pancréas fabrique de l'insuline, alors qu'un précurseur de globule rouge fabrique de l'hémoglobine. Chaque type de cellule n'exprime qu'**une partie de ses gènes** : c'est ce qui la spécialise.\n\nL'activité des gènes est **régulée**. Des facteurs **internes** jouent pendant le développement et la différenciation des cellules. Des facteurs **externes** interviennent aussi : par exemple, l'exposition aux UV stimule la production de mélanine dans la peau (le bronzage), et une bactérie n'exprime les gènes permettant d'utiliser le lactose qu'en présence de lactose.\n\nLe passage par l'ARN, étape intermédiaire, multiplie les possibilités de régulation : on peut contrôler quand et combien un gène est transcrit, la maturation de l'ARN, sa durée de vie."
+      },
+      {
+        "type": "encadre",
+        "label": "Information ou code ?",
+        "text": "L'**information** génétique, c'est la **séquence** des nucléotides : elle diffère d'un gène à l'autre et d'un individu à l'autre. Le **code** génétique, c'est la **règle de correspondance** codon → acide aminé, la même pour (presque) tous les êtres vivants. Comme un alphabet commun permet d'écrire des textes différents, le même code permet de lire des gènes différents."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "L'ARN contient de l'**uracile (U)** et non de la thymine : face à un A de l'ADN, on écrit **U** dans l'ARN.",
+          "L'ARNm est complémentaire du **brin transcrit**, mais identique (avec U à la place de T) au **brin non transcrit**.",
+          "On commence la lecture au premier **AUG**, pas forcément au premier nucléotide de l'ARNm.",
+          "Un codon stop ne code **aucun acide aminé** : il ne faut pas le traduire.",
+          "Redondant ne veut pas dire ambigu : plusieurs codons pour un acide aminé, mais jamais plusieurs acides aminés pour un codon."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Pourquoi un codon doit-il compter au moins trois nucléotides ?", "answer": "Il faut coder 20 acides aminés. Avec 1 nucléotide, il n'y aurait que 4¹ = 4 possibilités ; avec 2, 4² = 16, ce qui ne suffit pas. Avec 3, il y a 4³ = 64 combinaisons, plus que nécessaire : c'est pourquoi le code est redondant." },
+          { "question": "Le brin non transcrit d'un fragment de gène est ATG GAA TGC TAG. Écrire l'ARNm et la protéine (on donne : AUG méthionine, GAA acide glutamique, UGC cystéine, UAG stop).", "answer": "L'ARNm a la même séquence que le brin non transcrit, avec U à la place de T : AUG GAA UGC UAG. Protéine : méthionine, acide glutamique, cystéine ; UAG est un codon stop, non traduit." },
+          { "question": "On introduit le gène de l'insuline humaine dans des bactéries, qui se mettent à produire de l'insuline humaine. Qu'est-ce que cela montre ?", "answer": "La bactérie transcrit le gène humain et traduit l'ARNm avec son propre système de traduction. Elle obtient la même protéine que la cellule humaine : les codons ont donc la même signification chez la bactérie et chez l'humain. Le code génétique est universel. Cette technique est utilisée pour produire de l'insuline pour les personnes diabétiques." },
+          { "question": "Expliquer, aux trois échelles du phénotype, les effets de la mutation responsable de la drépanocytose.", "answer": "Échelle moléculaire : la mutation remplace le codon GAG par GTG ; dans la chaîne bêta de l'hémoglobine, une valine remplace l'acide glutamique, ce qui donne l'hémoglobine S, qui forme des fibres quand elle manque de dioxygène. Échelle cellulaire : ces fibres déforment les globules rouges en faucille, rigides et fragiles. Échelle de l'organisme : les globules rouges détruits causent une anémie, et ceux qui bloquent les petits vaisseaux causent des crises douloureuses." },
+          { "question": "Une cellule de foie et une cellule de muscle d'une même personne ont-elles le même génotype ? Le même phénotype ? Expliquer.", "answer": "Elles ont le même génotype, car elles proviennent toutes deux de la cellule-œuf par mitoses, qui conservent l'information génétique. Mais leur phénotype est différent : chacune n'exprime qu'une partie de ses gènes (protéines contractiles dans le muscle, enzymes de stockage du glycogène dans le foie…). L'expression des gènes est régulée selon le type cellulaire." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Où a lieu la transcription chez les eucaryotes ?", "choix": ["Dans le cytoplasme", "Dans les ribosomes", "Dans le noyau", "Dans la membrane plasmique"], "reponse": 2, "explication": "L'ADN ne sort pas du noyau : il y est transcrit en ARN." },
+    { "question": "Quelle base remplace la thymine dans l'ARN ?", "choix": ["L'uracile", "L'adénine", "La guanine", "La cytosine"], "reponse": 0, "explication": "L'ARN contient A, U, C, G." },
+    { "question": "Combien de codons différents existe-t-il ?", "choix": ["20", "61", "4", "64"], "reponse": 3, "explication": "4³ = 64 codons : 61 codent des acides aminés et 3 sont des codons stop." },
+    { "question": "Le code génétique est dit universel car :", "choix": ["chaque codon code plusieurs acides aminés", "il est le même chez presque tous les êtres vivants", "tous les êtres vivants ont le même ADN", "il ne comporte aucun codon stop"], "reponse": 1, "explication": "Un même codon a la même signification chez une bactérie, une plante ou un humain (à de rares exceptions près)." },
+    { "question": "Par quel codon commence la traduction ?", "choix": ["UAA", "UGA", "AUG", "GAG"], "reponse": 2, "explication": "AUG, qui code la méthionine, est le codon initiateur." },
+    { "question": "Pourquoi les cellules d'un même individu n'ont-elles pas toutes le même phénotype ?", "choix": ["Elles n'ont pas le même ADN", "Elles n'expriment pas les mêmes gènes", "Elles n'utilisent pas le même code génétique", "Certaines n'ont pas de chromosomes"], "reponse": 1, "explication": "Toutes ont le même génome, mais l'expression des gènes est régulée selon le type cellulaire et l'environnement." },
+    { "question": "Le brin transcrit d'un gène porte TAC. Quel est le codon de l'ARNm ?", "choix": ["ATG", "UAC", "AUC", "AUG"], "reponse": 3, "explication": "Complémentarité : T → A, A → U, C → G, d'où AUG." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Code génétique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Code_g%C3%A9n%C3%A9tique" },
+    { "titre": "Transcription (biologie) (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Transcription_(biologie)" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-present-perfect",
+  "titre": "Grammaire : le present perfect (simple et be+ing) face au prétérit",
+  "theme": "Grammaire",
+  "resume": "Former et employer le present perfect simple et be+ing, choisir entre present perfect et prétérit, traduire « depuis » et « il y a » (for, since, ago), been ou gone : règles, exemples, pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["present perfect", "present perfect be+ing", "present perfect continuous", "prétérit", "for", "since", "ago", "depuis", "already", "yet", "just", "ever", "never", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le **present perfect** (have / has + participe passé) relie le **passé au présent** : il fait un **bilan** aujourd'hui d'événements passés.",
+          "Le **prétérit** parle d'un passé **coupé du présent**, daté ou terminé (in 2010, yesterday, ago, when I was a child).",
+          "« **Depuis** » + présent en français → **present perfect** en anglais, avec **for** (durée) ou **since** (point de départ) : I have lived here for ten years / since 2016.",
+          "« **Il y a** » (dans le passé) → **ago** + **prétérit** : I moved here ten years ago.",
+          "Le **present perfect be+ing** (have been + V-ing) insiste sur l'**activité** qui dure jusqu'à maintenant ou dont on voit les traces."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Formes",
+        "columns": ["", "Present perfect simple", "Present perfect be+ing"],
+        "rows": [
+          ["Affirmation", "I have (I've) visited ; she has (she's) visited", "I have been working ; she has been working"],
+          ["Négation", "I haven't visited ; she hasn't visited", "I haven't been working"],
+          ["Question", "Have you visited? Has she visited?", "Have you been working?"],
+          ["Mots fréquents", "ever, never, already, yet, just, so far, recently, for, since", "for, since, all day, how long"]
+        ]
+      },
+      { "type": "partie", "title": "Les emplois du present perfect", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Quatre grandes valeurs",
+        "text": "Le present perfect simple s'emploie pour : un **résultat** présent d'une action passée ; une **expérience** de vie, sans date (ever, never, before) ; une action récente ou attendue (**just**, **already**, **yet**) ; une situation qui **dure jusqu'à maintenant**, avec **for** ou **since**, surtout avec les verbes d'état.",
+        "example": "I've lost my keys. (résultat : je ne les ai pas)\nHave you ever been to Scotland? (expérience)\nThe results have just been published. / Have you finished yet? (récent, attendu)\nShe has known him since 2019. (dure jusqu'à maintenant)"
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Present perfect ou prétérit ?",
+        "text": "Pose-toi la question : l'action est-elle **rattachée au présent** (bilan, conséquence, période pas finie) ou **située dans un passé terminé** (date, moment révolu, récit) ? Dès qu'il y a un repère passé précis (yesterday, last year, in 1998, ago, when…), on emploie le **prétérit**. Une période non terminée (today, this week, this year) appelle le present perfect si elle est encore en cours.",
+        "example": "Scotland has built many wind farms. (bilan aujourd'hui) / Scotland built its first floating wind farm in 2017. (date)\nI haven't seen him this week. (la semaine n'est pas finie) / I didn't see him last week.\nShakespeare wrote many plays. (il est mort : passé terminé) / Margaret Atwood has written many novels. (bilan d'une œuvre)"
+      },
+      {
+        "type": "tableau",
+        "title": "Traduire « depuis » et « il y a »",
+        "columns": ["Français", "Anglais", "Exemple"],
+        "rows": [
+          ["depuis + durée", "present perfect + for", "Ils sont mariés depuis 20 ans. → They have been married for 20 years."],
+          ["depuis + point de départ", "present perfect + since", "Je l'attends depuis 8 heures. → I've been waiting for him since 8 o'clock."],
+          ["il y a + durée (passé)", "prétérit + ago", "Il est parti il y a deux jours. → He left two days ago."],
+          ["depuis combien de temps ?", "How long + present perfect ?", "How long have you been learning English?"],
+          ["c'est la première fois que", "It's the first time + present perfect", "C'est la première fois que je viens ici. → It's the first time I've come here."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Present perfect be+ing",
+        "text": "On l'emploie pour une **activité** commencée dans le passé qui **dure encore** ou vient de s'arrêter, en insistant sur sa durée ou sur ses **traces visibles**. Avec les **verbes d'état** (know, be, have au sens de posséder, like…), on garde le present perfect simple. Le simple insiste sur le **résultat** ou la quantité accomplie, le be+ing sur l'**activité** elle-même.",
+        "example": "It has been raining all day. (activité, durée)\nYour eyes are red: have you been crying? (traces)\nI've been reading this book for a week. (activité) / I've read three chapters. (résultat chiffré)\nI've known her for years. (verbe d'état : pas de be+ing)"
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*I live here since 2016* est faux : **I have lived (have been living) here since 2016**. Le présent anglais ne s'emploie pas avec since.",
+          "**For** + durée (for three years), **since** + point de départ (since 2020, since I was a child). Jamais *since three years*.",
+          "Jamais de present perfect avec un repère passé précis : *I have seen him yesterday* est faux → I saw him yesterday.",
+          "**Been / gone** : She has gone to Canada (elle y est encore) ≠ She has been to Canada (elle y est allée et revenue).",
+          "**Yet** se place en fin de phrase négative ou interrogative ; **already** avant le participe : I haven't finished yet. / I have already finished."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour ne plus hésiter",
+        "items": [
+          "Repère les **marqueurs** : ago, yesterday, last, in + année, when → prétérit ; for, since, ever, never, yet, already, just, so far → present perfect.",
+          "Si tu peux ajouter « jusqu'à maintenant » ou « à ce jour » à la phrase française, c'est souvent un present perfect.",
+          "En anglais américain, on emploie plus volontiers le prétérit avec just, already ou yet (Did you eat yet?) ; à l'écrit en classe, préfère l'usage britannique."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Present perfect ou prétérit ? a) I (never / be) to Ireland. b) The Good Friday Agreement (be) signed in 1998. c) Prices (rise) a lot since last year. d) Where (you / go) last summer?", "answer": "a) I have never been to Ireland. b) The Good Friday Agreement was signed in 1998. c) Prices have risen a lot since last year. d) Where did you go last summer?" },
+          { "question": "Complète avec for, since ou ago : a) She has worked here … 2021. b) I met him three years … . c) They have been talking … two hours. d) I haven't eaten anything … this morning.", "answer": "a) since ; b) ago ; c) for ; d) since." },
+          { "question": "Traduis : « J'apprends l'anglais depuis sept ans, mais c'est la première fois que je vais en Angleterre. »", "answer": "I have been learning English for seven years, but it's the first time I have been to England (ou I've gone to England). Depuis + durée → present perfect (be+ing pour l'activité) + for ; It's the first time + present perfect." },
+          { "question": "Simple ou be+ing ? a) I (write) emails all morning. b) I (write) twelve emails so far. c) She (know) him since primary school.", "answer": "a) have been writing (activité, durée) ; b) have written (résultat chiffré) ; c) has known (verbe d'état)." },
+          { "question": "Corrige : « Canada welcomes refugees since many years and it has received 25,000 Syrians in 2016. »", "answer": "Canada has welcomed (ou has been welcoming) refugees for many years and it received 25,000 Syrians in 2016. (Durée jusqu'à maintenant : present perfect + for ; date passée : prétérit.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « I … in this town since 2018. »", "choix": ["live", "lived", "have lived", "am living"], "reponse": 2, "explication": "Situation qui dure jusqu'à maintenant avec since : present perfect." },
+    { "question": "Complète : « She left the country ten years … »", "choix": ["ago", "since", "for", "before ago"], "reponse": 0, "explication": "Il y a + durée → ago, avec le prétérit." },
+    { "question": "Quelle phrase est fausse ?", "choix": ["I saw that film yesterday.", "I have seen that film yesterday.", "I have seen that film twice.", "Have you ever seen that film?"], "reponse": 1, "explication": "Yesterday est un repère passé précis : le present perfect est impossible." },
+    { "question": "« She has gone to Japan » signifie :", "choix": ["Elle est allée au Japon et elle est revenue", "Elle ira au Japon", "Elle est partie au Japon et y est encore", "Elle n'est jamais allée au Japon"], "reponse": 2, "explication": "Gone : elle y est toujours. Been : elle y est allée et revenue." },
+    { "question": "Complète : « Your clothes are wet! … in the rain? »", "choix": ["Did you walk", "Have you been walking", "Do you walk", "Are you walked"], "reponse": 1, "explication": "Activité récente dont on voit les traces : present perfect be+ing." },
+    { "question": "Où se place « yet » ?", "choix": ["Avant le participe passé", "En début de phrase affirmative", "Après have", "En fin de phrase négative ou interrogative"], "reponse": 3, "explication": "I haven't finished yet. / Have you finished yet?" }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : present perfect", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect" },
+    { "titre": "British Council LearnEnglish : present perfect simple and continuous", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

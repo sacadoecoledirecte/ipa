@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno",
+  "nom": "Histoire-géographie (voie techno)",
+  "court": "HG",
+  "niveau": "1re",
+  "voies": ["technologique"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": { "titre": "Programme d'histoire-géographie de première technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+  "chapitres": ["revolution-francaise-europe-1789-1815", "france-1848-1870-politique-et-societe", "troisieme-republique-regime-empire-colonial", "premiere-guerre-mondiale-fin-des-empires", "metropolisation-processus-mondial-differencie", "espaces-et-acteurs-de-la-production", "espaces-ruraux-multifonctionnalite", "chine-recompositions-spatiales"]
+}

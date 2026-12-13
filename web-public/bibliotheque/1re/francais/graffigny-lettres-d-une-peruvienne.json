@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "id": "francais/graffigny-lettres-d-une-peruvienne",
+  "titre": "Graffigny, Lettres d'une Péruvienne — parcours « un nouvel univers s'est offert à mes yeux »",
+  "theme": "La littérature d'idées du XVIe au XVIIIe siècle",
+  "resume": "Françoise de Graffigny et son roman épistolaire (1747, édition augmentée 1752) : résumé, personnages, regard étranger et critique de la société française, condition des femmes, parcours et pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["Graffigny", "Lettres d'une Péruvienne", "nouvel univers", "Zilia", "Aza", "Déterville", "roman épistolaire", "regard étranger", "Lumières", "condition des femmes"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Françoise de Graffigny** (1695-1758) publie en **1747**, sans nom d'auteur, les **Lettres d'une Péruvienne**, un des plus grands succès du siècle ; elle en donne en **1752** une **édition augmentée** et signée.",
+        "**Zilia**, jeune princesse inca, est enlevée par les conquistadors espagnols, puis emmenée en **France** par un officier français, **Déterville**. Elle écrit à son fiancé **Aza** ce qu'elle découvre.",
+        "C'est un **roman épistolaire** et un texte d'idées : comme dans les Lettres persanes de Montesquieu, le **regard étranger** de Zilia fait apparaître les défauts de la société française (vanité, apparences, inégalités, éducation des femmes).",
+        "Fin originale : trahie par Aza, Zilia **refuse d'épouser** Déterville et choisit une vie **indépendante**, l'amitié et « le plaisir d'être ».",
+        "Parcours **« un nouvel univers s'est offert à mes yeux »** : la découverte d'un monde nouveau, qui ouvre l'esprit mais révèle aussi de nouveaux malheurs."
+      ] },
+      { "type": "encadre", "label": "Au programme", "text": "Voies générale et technologique : **Lettres d'une Péruvienne**, en incluant les éléments suivants de la **seconde édition de 1752** : l'**introduction historique** et les **lettres XXVIII, XXIX, XXX et XXXIV**. Parcours : « un nouvel univers s'est offert à mes yeux », phrase de Zilia qui évoque ce qu'elle comprend en apprenant le français." },
+      { "type": "partie", "title": "L'autrice et le contexte", "subtitle": "Une femme de lettres des Lumières" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1695", "event": "Naissance de Françoise d'Issembourg d'Happoncourt à **Nancy** (Lorraine)." },
+        { "date": "Années 1710-1720", "event": "Mariage malheureux avec un mari violent, François Huguet de Graffigny, dont elle obtient la séparation." },
+        { "date": "1721", "event": "Montesquieu publie les **Lettres persanes**, modèle du regard étranger." },
+        { "date": "1738-1739", "event": "Séjour à **Cirey**, chez Voltaire et Émilie du Châtelet ; ses lettres à son ami Devaux racontent cette vie." },
+        { "date": "1747", "event": "**Lettres d'une Péruvienne**, publiées anonymement : immense succès, nombreuses éditions et traductions." },
+        { "date": "1750", "event": "Succès de sa comédie **Cénie** à la Comédie-Française." },
+        { "date": "1752", "event": "Édition augmentée et signée : une **introduction historique** sur les Incas et de nouvelles lettres." },
+        { "date": "1758", "event": "Mort de Françoise de Graffigny à Paris." }
+      ] },
+      { "type": "texte", "title": "Pourquoi le Pérou ?", "text": "Au XVIIIe siècle, l'Amérique et ses peuples fascinent les Européens. Graffigny s'appuie sur des récits historiques de la conquête du Pérou par les Espagnols (XVIe siècle), notamment ceux de l'historien Garcilaso de la Vega, d'origine inca. L'**introduction historique** de 1752 présente les Incas comme un peuple sage et vertueux, et la conquête comme une violence menée par la cupidité.\n\nLe choix d'une héroïne **étrangère** et **femme** est doublement efficace : Zilia ne comprend pas les codes français, ce qui les rend visibles et souvent absurdes ; et sa condition de femme lui fait percevoir avec acuité la place réservée aux femmes dans la société." },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Résumé et personnages" },
+      { "type": "etapes", "title": "Le fil de l'histoire", "steps": [
+        "Le jour de son mariage avec Aza, héritier de l'empire inca, Zilia, vierge consacrée au Soleil, est **enlevée** par les Espagnols lors du pillage du temple.",
+        "Elle écrit d'abord ses lettres avec des **quipus**, cordelettes nouées qui servaient d'écriture aux Incas.",
+        "Le navire espagnol est pris par un vaisseau français commandé par **Déterville**, qui tombe amoureux d'elle ; Zilia, qui ne comprend pas la langue, croit d'abord être prisonnière.",
+        "Arrivée en **France**, elle apprend le français ; plus elle comprend, plus elle découvre l'hypocrisie et les injustices de la société.",
+        "Elle se lie d'amitié avec **Céline**, sœur de Déterville, mais subit l'hostilité de la mère de celui-ci ; elle est un temps placée au **couvent**.",
+        "Déterville retrouve la trace d'Aza en Espagne ; mais Aza, qui a adopté les mœurs et la religion espagnoles, s'apprête à épouser une Espagnole : il **trahit** Zilia.",
+        "Déterville lui offre une maison à la campagne, avec les trésors du temple qui lui sont rendus. Zilia **refuse le mariage** mais lui propose son **amitié** : elle choisit la liberté."
+      ] },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "Zilia", "definition": "Narratrice et épistolière, princesse inca, fidèle, sensible et lucide ; elle passe de l'incompréhension à un regard critique et libre." },
+        { "term": "Aza", "definition": "Fiancé de Zilia, destinataire de la plupart des lettres ; il ne répond presque pas et finit par la trahir." },
+        { "term": "Déterville", "definition": "Officier français, généreux et amoureux ; destinataire des dernières lettres. Il doit se contenter de l'amitié de Zilia." },
+        { "term": "Céline", "definition": "Sœur de Déterville, amie de Zilia ; elle souffre elle aussi d'une mère qui décide de son mariage." },
+        { "term": "Madame Déterville", "definition": "Mère de Déterville et de Céline, dure et intéressée, qui favorise son fils aîné." }
+      ] },
+      { "type": "partie", "title": "Un texte d'idées", "subtitle": "Le regard étranger" },
+      { "type": "liste", "title": "Ce que Zilia critique", "items": [
+        "La **vanité** et les **apparences** : les Français paraissent polis et brillants, mais leur politesse cache souvent l'indifférence.",
+        "Le **luxe** et l'argent, qui comptent plus que la vertu.",
+        "L'**éducation des femmes**, réduites à plaire et à être des objets d'ornement, sans instruction solide.",
+        "Le **mariage** imposé et l'injustice des familles envers les cadets et les filles.",
+        "La **conquête** et la cupidité européennes, face à des Incas présentés comme vertueux."
+      ] },
+      { "type": "analyse", "title": "Formules et procédés à connaître", "items": [
+        { "quote": "un nouvel univers s'est offert à mes yeux", "device": "Métaphore de la découverte, passé composé", "meaning": "En apprenant la langue, Zilia accède à un monde nouveau : la compréhension est une **ouverture**, mais elle lui révèle aussi de nouveaux malheurs." },
+        { "quote": "le plaisir d'être", "device": "Infinitif substantivé, dernière lettre", "meaning": "Zilia trouve le bonheur dans le simple fait d'exister, de penser et de sentir, sans dépendre d'un homme : une conclusion **philosophique** et audacieuse." },
+        { "quote": "quipus", "device": "Mot inca, motif de l'écriture", "meaning": "Le passage des cordelettes nouées à la langue française symbolise l'**apprentissage** et la transformation de l'héroïne." }
+      ] },
+      { "type": "partie", "title": "Le parcours : « un nouvel univers s'est offert à mes yeux »", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "texte", "title": "Découvrir l'autre, se découvrir soi-même", "text": "Le parcours invite à lire d'autres textes où un regard neuf découvre un monde inconnu : **Montaigne**, « Des cannibales » et « Des coches » (Essais, 1580-1588), sur les peuples du Nouveau Monde ; **Montesquieu**, Lettres persanes (1721), où deux Persans décrivent Paris ; **Voltaire**, L'Ingénu (1767), où un jeune Huron découvre la France ; **Diderot**, Supplément au Voyage de Bougainville, sur Tahiti.\n\nOn peut aussi rapprocher Zilia d'autres femmes qui conquièrent leur liberté par le savoir et l'écriture, et du combat d'**Olympe de Gouges** (1791). Le « nouvel univers » est à la fois un monde géographique (la France pour une Inca), un monde intellectuel (la culture, la réflexion) et un monde intérieur (la liberté de penser par soi-même)." },
+      { "type": "plan", "title": "Piste de dissertation : « Les Lettres d'une Péruvienne sont-elles surtout un roman d'amour ? »", "parts": [
+        { "title": "I. Un roman d'amour et de sentiment", "points": ["La passion fidèle de Zilia pour Aza.", "L'amour malheureux de Déterville.", "Le pathétique de la séparation et de la trahison."] },
+        { "title": "II. Une œuvre de critique sociale", "points": ["Le regard étranger qui dévoile la société française.", "La critique du luxe, des apparences, des mariages forcés.", "La dénonciation de la conquête espagnole."] },
+        { "title": "III. Un récit d'émancipation", "points": ["L'apprentissage de la langue et du savoir.", "Le refus final du mariage : une femme libre.", "« Le plaisir d'être » : une sagesse des Lumières."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "N'oublie pas l'**introduction historique** et les lettres XXVIII, XXIX, XXX et XXXIV de l'édition de 1752 : elles font partie du programme.",
+        "Zilia n'épouse **ni Aza ni Déterville** : cette fin a déçu les lecteurs de l'époque, et plusieurs suites non autorisées l'ont même « corrigée ».",
+        "Ne confonds pas avec les **Lettres persanes** : chez Montesquieu, plusieurs épistoliers masculins ; chez Graffigny, une seule voix, féminine.",
+        "Le roman est aussi un texte d'idées : dans une dissertation, analyse les **arguments** et le regard critique, pas seulement l'intrigue."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Qu'est-ce qu'un roman épistolaire et quel est son intérêt ici ?", "answer": "C'est un roman composé de **lettres**. Ici, presque toutes sont écrites par Zilia : le lecteur suit de l'intérieur ses émotions et l'évolution de sa pensée, découvre la France avec ses yeux et entend une **voix féminine** à la première personne." },
+        { "question": "En quoi le regard de Zilia est-il critique ?", "answer": "Étrangère, Zilia ne partage pas les habitudes françaises : elle décrit naïvement ce qu'elle voit, ce qui fait apparaître l'**absurdité** ou l'**injustice** de certains usages (politesse hypocrite, goût du luxe, mépris de l'instruction des femmes). C'est le procédé du **regard étranger**, hérité de Montesquieu." },
+        { "question": "Pourquoi la fin du roman est-elle audacieuse ?", "answer": "Zilia refuse le dénouement attendu, le mariage. Trahie par Aza, elle ne se tourne pas vers Déterville : elle lui offre son amitié et choisit de vivre seule, libre, dans sa maison, en trouvant son bonheur dans « le plaisir d'être ». Pour une femme du XVIIIe siècle, c'est une affirmation d'**indépendance**." },
+        { "question": "Sujet : « Dans quelle mesure la découverte d'un “nouvel univers” est-elle pour Zilia une libération ? » Donne une problématique et deux axes.", "answer": "Problématique : la découverte de la France libère-t-elle Zilia ou l'expose-t-elle à de nouvelles souffrances ? Axe 1 : une découverte douloureuse (exil, solitude, désillusion devant les Français, trahison d'Aza). Axe 2 : une libération réelle (accès à la langue et au savoir, regard critique, choix final d'une vie indépendante)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui est Zilia ?", "choix": ["Une princesse inca", "Une marquise française", "Une religieuse espagnole", "Une servante parisienne"], "reponse": 0, "explication": "Jeune Inca, vierge du Soleil, fiancée à Aza." },
+    { "question": "Avec quoi Zilia écrit-elle ses premières lettres ?", "choix": ["Une plume", "Des quipus", "Une craie", "Du sable"], "reponse": 1, "explication": "Les quipus, cordelettes nouées utilisées par les Incas." },
+    { "question": "Qui l'emmène en France ?", "choix": ["Aza", "Un conquistador", "Déterville", "Céline"], "reponse": 2, "explication": "Déterville, officier français, qui tombe amoureux d'elle." },
+    { "question": "Comment finit le roman ?", "choix": ["Zilia épouse Aza", "Zilia épouse Déterville", "Zilia meurt", "Zilia choisit l'amitié et une vie libre"], "reponse": 3, "explication": "Elle refuse le mariage et propose son amitié à Déterville." },
+    { "question": "Quelle œuvre de 1721 a inspiré ce procédé du regard étranger ?", "choix": ["Les Lettres persanes", "Candide", "Les Essais", "L'Ingénu"], "reponse": 0, "explication": "Les Lettres persanes de Montesquieu." },
+    { "question": "Qu'ajoute l'édition de 1752 étudiée en partie au programme ?", "choix": ["Une préface de Voltaire", "Une introduction historique et des lettres", "Une suite où Zilia se marie", "Un épilogue en vers"], "reponse": 1, "explication": "Une introduction historique sur les Incas et de nouvelles lettres." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Lettres d'une Péruvienne (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Lettres_d%27une_P%C3%A9ruvienne" },
+    { "titre": "Lettres d'une Péruvienne de Françoise de Graffigny (académie de Toulouse)", "url": "https://pedagogie.ac-toulouse.fr/lettres/node/694" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

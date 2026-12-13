@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "id": "nsi/specification-tests-et-mise-au-point",
+  "titre": "Spécifier, tester et mettre au point un programme",
+  "theme": "Langages et programmation",
+  "resume": "Prototyper et spécifier une fonction (docstring, préconditions, postconditions), utiliser des assertions et des jeux de tests, comprendre les messages d'erreur pour mettre au point un programme, et utiliser une bibliothèque et sa documentation.",
+  "dureeMin": 40,
+  "motsCles": ["spécification", "prototype", "docstring", "précondition", "postcondition", "assert", "jeu de tests", "mise au point", "débogage", "bibliothèque", "import", "documentation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **spécification** d'une fonction dit **ce qu'elle fait**, pas comment : son nom, ses **paramètres**, ses **préconditions** (ce qui doit être vrai sur les arguments) et ses **postconditions** (ce qui est garanti sur le résultat).",
+        "**Prototyper** une fonction, c'est écrire son en-tête et sa spécification (dans une **docstring**) avant de coder son corps.",
+        "L'instruction `assert condition, \"message\"` arrête le programme avec une erreur **AssertionError** si la condition est fausse : on s'en sert pour vérifier des préconditions et des postconditions.",
+        "Un **jeu de tests** compare le résultat de la fonction au résultat attendu sur des cas bien choisis : cas courants **et cas limites** (tableau à un élément, valeurs négatives, égalités…).",
+        "Réussir tous les tests **ne prouve pas** qu'un programme est correct : un test peut révéler une erreur, jamais garantir qu'il n'y en a pas.",
+        "Une **bibliothèque** (module) regroupe des fonctions prêtes à l'emploi : `import math`, `from random import randint`. On apprend à s'en servir avec sa **documentation** (`help(math.sqrt)`)."
+      ] },
+      { "type": "partie", "title": "Spécifier une fonction", "subtitle": "Prototype, préconditions, postconditions" },
+      { "type": "code", "title": "Une fonction spécifiée et testée", "language": "python", "code": "def maximum(t: list) -> float:\n    \"\"\"Renvoie la plus grande valeur du tableau t.\n\n    Précondition : t est un tableau non vide de nombres.\n    Postcondition : le résultat est un élément de t,\n    supérieur ou égal à tous les éléments de t.\n    \"\"\"\n    assert len(t) > 0, \"le tableau ne doit pas être vide\"\n    m = t[0]\n    for x in t:\n        if x > m:\n            m = x\n    return m\n\n# Jeu de tests\nassert maximum([3, 8, 1]) == 8\nassert maximum([5]) == 5             # un seul élément\nassert maximum([-4, -2, -7]) == -2   # uniquement des négatifs\nassert maximum([2, 9, 9]) == 9       # maximum en double, à la fin\nprint(\"Tous les tests sont passés\")", "explanation": "L'en-tête indique le nom, le paramètre et, de façon facultative, les types attendus (annotations t: list et -> float). La docstring, entre triples guillemets, donne la spécification ; help(maximum) l'affiche. L'assertion du début vérifie la précondition : maximum([]) s'arrête avec le message « le tableau ne doit pas être vide » au lieu de provoquer une erreur obscure. Les quatre assertions suivantes forment le jeu de tests : si l'une échoue, le programme s'arrête sur la ligne fautive." },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Précondition", "definition": "Condition que doivent remplir les arguments pour que la fonction fonctionne : « t est non vide », « n est un entier positif »." },
+        { "term": "Postcondition", "definition": "Propriété garantie sur le résultat quand les préconditions sont respectées : « le résultat est un élément de t, supérieur ou égal à tous les autres »." },
+        { "term": "Docstring", "definition": "Chaîne de documentation placée juste sous l'en-tête d'une fonction, entre triples guillemets." },
+        { "term": "Cas limite", "definition": "Cas particulier où les erreurs se cachent souvent : liste vide ou d'un seul élément, première ou dernière position, valeur nulle ou négative, égalité." }
+      ] },
+      { "type": "partie", "title": "Tester", "subtitle": "Des tests nombreux et bien choisis" },
+      { "type": "exemple", "title": "Un test qui révèle une erreur", "statement": "Un élève écrit maximum en initialisant m = 0 au lieu de m = t[0]. Quels tests du jeu ci-dessus réussit-il ?", "solution": "Avec [3, 8, 1], la fonction renvoie 8 : test réussi. Avec [5], elle renvoie 5 : réussi. Avec [2, 9, 9] : réussi. Avec [-4, -2, -7], aucune valeur ne dépasse 0, la fonction renvoie 0 au lieu de −2 : le test échoue et révèle l'erreur. Sans ce cas limite (que des négatifs), l'erreur serait passée inaperçue : la **qualité** des tests compte autant que leur nombre." },
+      { "type": "exemple", "title": "Des tests réussis, une fonction fausse", "statement": "def est_pair(n): return n % 4 == 0. Cette fonction passe les tests est_pair(4), est_pair(8) et not est_pair(3). Est-elle correcte ?", "solution": "Non : est_pair(6) renvoie False alors que 6 est pair, car la fonction teste la divisibilité par 4. Les tests choisis ne couvraient pas ce cas. Réussir un jeu de tests ne prouve pas qu'un programme est correct ; pour en être sûr, il faut un raisonnement (une preuve)." },
+      { "type": "methode", "title": "Construire un jeu de tests", "steps": [
+        "Je relis la spécification : préconditions et résultat attendu.",
+        "J'écris quelques cas courants dont je connais le résultat (calculé à la main).",
+        "J'ajoute les cas limites : plus petite taille permise, valeurs extrêmes, égalités, première et dernière position.",
+        "J'écris chaque test sous la forme `assert f(entrée) == attendu` et je relance tous les tests après chaque modification."
+      ], "example": "Pour une fonction compte(t, x) qui compte les x dans t : assert compte([1, 2, 1], 1) == 2 ; assert compte([], 5) == 0 ; assert compte([7], 7) == 1 ; assert compte([4, 4, 4], 4) == 3 ; assert compte([1, 2, 3], 9) == 0." },
+      { "type": "partie", "title": "Mettre au point", "subtitle": "Comprendre et corriger les erreurs" },
+      { "type": "tableau", "title": "Erreurs fréquentes en Python", "columns": ["Erreur", "Cause typique", "Exemple"], "rows": [
+        ["SyntaxError, IndentationError", "Le programme est mal écrit : deux-points oubliés, parenthèse non fermée, mauvais décalage", "if x > 3 (sans :)"],
+        ["NameError", "Variable ou fonction inconnue (faute de frappe, pas encore définie)", "print(totl)"],
+        ["TypeError", "Opération impossible entre ces types", "\"3\" + 4"],
+        ["IndexError", "Indice hors du tableau", "[1, 2][5]"],
+        ["KeyError", "Clé absente du dictionnaire", "{\"a\": 1}[\"b\"]"],
+        ["ZeroDivisionError", "Division par zéro", "1 / 0"],
+        ["ValueError", "Valeur du bon type mais impossible à traiter", "int(\"abc\")"],
+        ["Erreur de logique", "Aucun message, mais le résultat est faux", "m = 0 au lieu de m = t[0]"]
+      ] },
+      { "type": "etapes", "title": "Démarche de mise au point", "steps": [
+        "Lire le message d'erreur en entier : la dernière ligne donne le type d'erreur, les lignes au-dessus indiquent où elle s'est produite.",
+        "Reproduire l'erreur sur un exemple le plus petit possible.",
+        "Afficher les valeurs intermédiaires avec print, ou faire une trace à la main (tableau des valeurs des variables à chaque tour).",
+        "Corriger, puis relancer tout le jeu de tests pour vérifier qu'on n'a rien cassé ailleurs."
+      ] },
+      { "type": "partie", "title": "Utiliser une bibliothèque", "subtitle": "Ne pas tout réécrire" },
+      { "type": "code", "title": "Importer et se documenter", "language": "python", "code": "import math\nprint(math.sqrt(16))     # 4.0\nprint(math.pi)           # 3.141592653589793\nprint(math.gcd(12, 18))  # 6 (PGCD)\n\nfrom random import randint\nde = randint(1, 6)       # entier au hasard entre 1 et 6, inclus\nassert 1 <= de <= 6\n\nhelp(math.sqrt)          # affiche la documentation de sqrt", "explanation": "import math donne accès à tout le module, en préfixant par math. ; from random import randint importe une seule fonction, qu'on appelle directement. help affiche la documentation d'une fonction ou d'un module ; la documentation complète est en ligne sur docs.python.org. Inutile de tout connaître : on cherche la fonction dont on a besoin, on lit sa spécification (paramètres, résultat), puis on la teste. Découper son propre programme en modules (un fichier outils.py qu'on importe avec import outils) permet aussi de réutiliser ses fonctions." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Une assertion qui échoue n'est pas un bug de Python : c'est **le signal** qu'une condition qu'on croyait vraie ne l'est pas.",
+        "Les assertions servent à vérifier et à mettre au point, pas à gérer les erreurs de saisie d'un utilisateur.",
+        "Tester seulement des cas « faciles » ne suffit pas : penser aux **cas limites**.",
+        "`randint(1, 6)` inclut **les deux bornes**, alors que `range(1, 6)` s'arrête à 5.",
+        "Une fonction sans `return` renvoie **None** : un test `assert f(3) == 9` échouera si l'on a écrit `print` au lieu de `return`."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Écrire la spécification (docstring) d'une fonction `pourcentage(part, total)` qui renvoie le pourcentage que représente part dans total, avec des assertions pour les préconditions.", "answer": "def pourcentage(part, total): \"\"\"Renvoie le pourcentage que représente part dans total. Préconditions : total > 0 et 0 <= part <= total. Postcondition : le résultat est entre 0 et 100.\"\"\" ; assert total > 0, \"total doit être strictement positif\" ; assert 0 <= part <= total ; return 100 * part / total. Par exemple, pourcentage(3, 12) renvoie 25.0." },
+        { "question": "Proposer un jeu de tests pour une fonction `racine_entiere(n)` qui renvoie le plus grand entier r tel que r × r ≤ n.", "answer": "assert racine_entiere(0) == 0 ; assert racine_entiere(1) == 1 ; assert racine_entiere(15) == 3 ; assert racine_entiere(16) == 4 ; assert racine_entiere(17) == 4 ; assert racine_entiere(100) == 10. On teste 0 et 1 (cas limites), des carrés parfaits et les nombres juste avant et juste après." },
+        { "question": "Quel type d'erreur provoque chacune de ces instructions : print(totl) si totl n'existe pas ; \"Note : \" + 15 ; t = [4, 5] puis t[2] ?", "answer": "NameError (nom inconnu) ; TypeError (on ne peut pas additionner une chaîne et un entier, il faut str(15)) ; IndexError (les indices valides sont 0 et 1)." },
+        { "question": "Une fonction réussit 50 tests. Peut-on affirmer qu'elle est correcte ?", "answer": "Non. Les tests ne couvrent que les cas essayés ; une erreur peut se cacher dans un cas non testé (comme est_pair(6) avec la fonction qui teste n % 4). Seule une preuve permet d'affirmer la correction ; les tests augmentent la confiance." },
+        { "question": "Écrire une ligne qui importe la fonction sqrt du module math, puis calcule la longueur de l'hypoténuse d'un triangle rectangle de côtés 3 et 4.", "answer": "from math import sqrt puis print(sqrt(3 * 3 + 4 * 4)), qui affiche 5.0." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que fait `assert x > 0` si x vaut −2 ?", "choix": ["Rien", "Remplace x par 0", "Arrête le programme avec une AssertionError", "Affiche True"], "reponse": 2, "explication": "La condition est fausse : l'assertion échoue." },
+    { "question": "Une précondition porte sur :", "choix": ["les arguments de la fonction", "le résultat de la fonction", "le nom de la fonction", "la bibliothèque utilisée"], "reponse": 0, "explication": "Elle dit ce qui doit être vrai avant l'appel." },
+    { "question": "Une fonction réussit tous ses tests. Que peut-on dire ?", "choix": ["Elle est forcément correcte", "Elle est fausse", "Elle n'a pas d'erreur de syntaxe mais peut encore être fausse dans un cas non testé", "Elle est rapide"], "reponse": 2, "explication": "Un test peut révéler une erreur, pas prouver qu'il n'y en a pas." },
+    { "question": "Que renvoie `randint(1, 6)` ?", "choix": ["Un entier de 1 à 5", "Un entier de 1 à 6", "Un flottant entre 1 et 6", "Toujours 6"], "reponse": 1, "explication": "randint inclut les deux bornes." },
+    { "question": "Quelle erreur provoque `\"3\" + 4` ?", "choix": ["NameError", "IndexError", "SyntaxError", "TypeError"], "reponse": 3, "explication": "On ne peut pas additionner une chaîne et un entier." },
+    { "question": "Pour tester `maximum(t)`, quel cas limite est le plus utile ?", "choix": ["[1, 2, 3]", "Un tableau de nombres tous négatifs", "[10, 20, 30]", "[3, 2, 1]"], "reponse": 1, "explication": "Il révèle l'erreur classique d'une initialisation à 0." },
+    { "question": "Comment afficher la documentation de `math.sqrt` ?", "choix": ["help(math.sqrt)", "print(math)", "doc(sqrt)", "math.sqrt()"], "reponse": 0, "explication": "help affiche la docstring d'une fonction ou d'un module." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Les instructions simples : assert (documentation Python)", "url": "https://docs.python.org/fr/3/reference/simple_stmts.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

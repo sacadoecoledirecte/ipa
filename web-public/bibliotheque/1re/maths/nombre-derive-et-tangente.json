@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "id": "maths/nombre-derive-et-tangente",
+  "titre": "Dérivation : taux de variation, nombre dérivé et tangente",
+  "theme": "Analyse",
+  "resume": "Le point de vue local de la dérivation : taux de variation et sécantes, nombre dérivé comme limite, tangente et son équation, approximation linéaire, interprétations (vitesse, coût marginal) et fonctions non dérivables en 0.",
+  "dureeMin": 45,
+  "motsCles": ["dérivation", "taux de variation", "sécante", "nombre dérivé", "tangente", "équation de la tangente", "approximation linéaire", "vitesse instantanée", "coût marginal", "pente", "racine carrée", "valeur absolue"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le **taux de variation** de f entre a et a + h (h ≠ 0) est (f(a + h) − f(a))/h : c'est la **pente de la sécante** passant par les points de la courbe d'abscisses a et a + h.",
+        "Si ce taux se rapproche d'un nombre réel quand h se rapproche de 0, f est **dérivable en a** et ce nombre est le **nombre dérivé** f'(a).",
+        "f'(a) est la **pente de la tangente** à la courbe au point d'abscisse a. Cette tangente a pour équation **y = f(a) + f'(a)(x − a)**.",
+        "**Approximation linéaire** : pour h proche de 0, f(a + h) ≈ f(a) + f'(a)h.",
+        "En contexte, f'(a) est une **vitesse instantanée**, un **coût marginal**, plus généralement un taux de variation instantané.",
+        "La fonction racine carrée et la fonction valeur absolue ne sont **pas dérivables en 0**."
+      ] },
+      { "type": "partie", "title": "Du taux de variation au nombre dérivé", "subtitle": "Sécantes et tangente" },
+      { "type": "definitions", "title": "Définitions", "items": [
+        { "term": "Taux de variation", "definition": "Pour h ≠ 0, τ(h) = (f(a + h) − f(a))/h. C'est le coefficient directeur de la sécante (AM) avec A(a ; f(a)) et M(a + h ; f(a + h))." },
+        { "term": "Nombre dérivé f'(a)", "definition": "Limite (nombre réel) du taux de variation quand h tend vers 0, si elle existe. On dit alors que f est dérivable en a. En physique, on note aussi Δy/Δx pour un taux de variation et dy/dx pour une dérivée." },
+        { "term": "Tangente en a", "definition": "Droite passant par A(a ; f(a)) et de coefficient directeur f'(a) : c'est la position « limite » des sécantes (AM) quand M se rapproche de A sur la courbe." },
+        { "term": "Fonction affine tangente", "definition": "La fonction x ↦ f(a) + f'(a)(x − a), dont la courbe est la tangente : près de a, elle approche f mieux que toute autre fonction affine." }
+      ] },
+      { "type": "methode", "title": "Calculer un nombre dérivé avec le taux de variation", "steps": [
+        "Écrire f(a + h) et f(a).",
+        "Calculer f(a + h) − f(a), développer et réduire : on doit pouvoir mettre h en facteur.",
+        "Diviser par h (h ≠ 0) et simplifier.",
+        "Regarder vers quoi tend l'expression quand h tend vers 0 : c'est f'(a)."
+      ], "example": "f(x) = x² et a = 3 : f(3 + h) − f(3) = 9 + 6h + h² − 9 = 6h + h². Donc τ(h) = 6 + h, qui tend vers 6 : f'(3) = 6. Numériquement, les pentes des sécantes pour h = 1 ; 0,1 ; 0,01 ; 0,001 valent 7 ; 6,1 ; 6,01 ; 6,001." },
+      { "type": "exemple", "title": "Nombre dérivé de la fonction inverse en 2", "statement": "f(x) = 1/x. Calculer f'(2) à partir du taux de variation.", "solution": "Pour h ≠ 0 (et h ≠ −2) : f(2 + h) − f(2) = 1/(2 + h) − 1/2 = [2 − (2 + h)]/[2(2 + h)] = −h/[2(2 + h)]. Donc τ(h) = −1/[2(2 + h)]. Quand h tend vers 0, 2(2 + h) tend vers 4 : f'(2) = −1/4." },
+      { "type": "propriete", "label": "Propriété", "title": "Équation de la tangente", "text": "Si f est dérivable en a, la tangente à sa courbe au point d'abscisse a a pour équation y = f(a) + f'(a)(x − a). Démonstration : c'est une droite non verticale de coefficient directeur f'(a), donc d'équation y = f'(a)x + p ; elle passe par A(a ; f(a)), donc f(a) = f'(a)a + p, soit p = f(a) − f'(a)a, et y = f'(a)x + f(a) − f'(a)a = f(a) + f'(a)(x − a).", "example": "f(x) = x² en a = 3 : f(3) = 9 et f'(3) = 6, donc y = 9 + 6(x − 3), soit y = 6x − 9." },
+      { "type": "methode", "title": "Lire ou tracer une tangente sur un graphique", "steps": [
+        "Lire f'(a) : repérer deux points de la tangente (bien placés sur le quadrillage) et calculer « différence des y sur différence des x ».",
+        "Une tangente horizontale signifie f'(a) = 0.",
+        "Tracer la tangente connaissant f'(a) : partir du point A(a ; f(a)), avancer de 1 et monter de f'(a) (descendre s'il est négatif), puis tracer la droite."
+      ], "example": "La tangente au point A(2 ; 3) passe aussi par B(4 ; 0) : f'(2) = (0 − 3)/(4 − 2) = −1,5. Son équation est y = 3 − 1,5(x − 2), soit y = −1,5x + 6." },
+      { "type": "partie", "title": "Approximation et interprétations", "subtitle": "À quoi sert le nombre dérivé" },
+      { "type": "propriete", "label": "Propriété", "title": "Approximation linéaire", "text": "Pour h proche de 0, f(a + h) ≈ f(a) + f'(a)h : on remplace la courbe par sa tangente près de a. Plus h est petit, meilleure est l'approximation.", "example": "Pour f(x) = x² en a = 1 : f(1 + h) − f(1) = 2h + h², proche de 2h (h = 0,01 donne 0,0201). Ainsi 1,01² ≈ 1,02 (valeur exacte 1,0201). Pour la racine carrée, f'(1) = 1/2, donc √1,02 ≈ 1 + 0,02/2 = 1,01 (valeur exacte 1,00995…)." },
+      { "type": "tableau", "title": "Interpréter un nombre dérivé en contexte", "columns": ["Contexte", "Taux de variation", "Nombre dérivé"], "rows": [
+        ["Géométrie", "pente d'une sécante", "pente de la tangente"],
+        ["Cinématique (distance d(t))", "vitesse moyenne entre t et t + h", "vitesse instantanée à l'instant t"],
+        ["Économie (coût C(q))", "coût moyen d'une unité supplémentaire", "coût marginal, proche de C(q + 1) − C(q)"]
+      ] },
+      { "type": "exemple", "title": "Vitesse instantanée", "statement": "Un objet lâché sans vitesse initiale parcourt d(t) = 5t² mètres en t secondes (en négligeant les frottements, avec g ≈ 10 m/s²). Calculer sa vitesse moyenne entre 2 et 2 + h secondes, puis sa vitesse à l'instant t = 2.", "solution": "d(2 + h) − d(2) = 5(4 + 4h + h²) − 20 = 20h + 5h². Vitesse moyenne : (20h + 5h²)/h = 20 + 5h m/s. Quand h tend vers 0, elle tend vers 20 : la vitesse instantanée à t = 2 s est d'(2) = 20 m/s, soit 72 km/h." },
+      { "type": "partie", "title": "Fonctions non dérivables en 0", "subtitle": "Deux contre-exemples au programme" },
+      { "type": "propriete", "label": "Propriété", "title": "La racine carrée n'est pas dérivable en 0", "text": "Pour h > 0 : (√h − √0)/h = √h/h = 1/√h. Quand h se rapproche de 0, √h se rapproche de 0 et 1/√h devient aussi grand qu'on veut : le taux de variation n'a pas de limite réelle. La fonction racine carrée n'est donc pas dérivable en 0 ; sa courbe y a une tangente verticale.", "example": "h = 0,01 donne 1/0,1 = 10 ; h = 0,0001 donne 100 ; h = 0,000001 donne 1 000." },
+      { "type": "propriete", "label": "Propriété", "title": "La valeur absolue n'est pas dérivable en 0", "text": "Pour h ≠ 0 : (|h| − |0|)/h = |h|/h vaut 1 si h > 0 et −1 si h < 0. Le taux de variation ne se rapproche pas d'un nombre unique quand h tend vers 0 : la fonction valeur absolue n'est pas dérivable en 0. Sa courbe a un « point anguleux » à l'origine.", "example": "" },
+      { "type": "code", "title": "Liste des pentes des sécantes", "language": "python", "code": "def f(x):\n    return x ** 2\n\ndef pentes(a, n):\n    L = []\n    h = 1\n    for k in range(n):\n        L.append((f(a + h) - f(a)) / h)\n        h = h / 10          # pas suivant : 10 fois plus petit\n    return L\n\nprint(pentes(3, 4))   # environ [7.0, 6.1, 6.01, 6.001]", "explanation": "La fonction calcule les coefficients directeurs des sécantes entre a et a + h pour h = 1 ; 0,1 ; 0,01 ; 0,001. Les valeurs se rapprochent de f'(3) = 6. Python affiche parfois 6.100000000000012 : ce sont des erreurs d'arrondi de la machine, pas des erreurs de calcul." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne pas confondre f(a) (ordonnée du point) et f'(a) (pente de la tangente en ce point).",
+        "Dans l'équation de la tangente, c'est (x − a) et non x : y = f(a) + f'(a)(x − a).",
+        "On ne remplace jamais h par 0 dans le taux de variation avant d'avoir simplifié par h (division par 0 interdite).",
+        "Lire une pente sur un graphique : vérifier les unités des deux axes, souvent différentes.",
+        "Une approximation linéaire n'est valable que pour h petit : √2 ≈ 1 + 1/2 = 1,5 est une mauvaise approximation (√2 ≈ 1,414)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "f(x) = x² − 3x. Calculer f'(1) à l'aide du taux de variation, puis donner l'équation de la tangente au point d'abscisse 1.", "answer": "f(1 + h) − f(1) = (1 + 2h + h² − 3 − 3h) − (−2) = h² − h, donc τ(h) = h − 1, qui tend vers −1 : f'(1) = −1. f(1) = −2, tangente : y = −2 − (x − 1), soit y = −x − 1." },
+        { "question": "On sait que f(1) = 2 et f'(1) = 3. Donner l'équation de la tangente en 1 et une valeur approchée de f(1,02).", "answer": "y = 2 + 3(x − 1) = 3x − 1. Approximation linéaire avec h = 0,02 : f(1,02) ≈ 2 + 3 × 0,02 = 2,06." },
+        { "question": "Montrer que, pour h > 0, (√(4 + h) − 2)/h = 1/(√(4 + h) + 2). En déduire le nombre dérivé de la racine carrée en 4, puis une valeur approchée de √4,1.", "answer": "On multiplie en haut et en bas par √(4 + h) + 2 : (√(4 + h) − 2)(√(4 + h) + 2) = (4 + h) − 4 = h, d'où le résultat après simplification par h. Quand h tend vers 0, l'expression tend vers 1/(2 + 2) = 1/4 : la dérivée en 4 vaut 1/4. Donc √4,1 ≈ 2 + 0,1/4 = 2,025 (valeur exacte 2,0248…)." },
+        { "question": "Sur une courbe, la tangente au point A(−1 ; 4) est horizontale. Que vaut f'(−1) ? Quelle est l'équation de cette tangente ?", "answer": "Une tangente horizontale a une pente nulle : f'(−1) = 0. Son équation est y = 4." },
+        { "question": "Le coût de fabrication de q objets est C(q) = 0,5q² + 10q + 100 euros. Calculer le taux de variation de C entre q et q + h, puis le coût marginal pour q = 50 et le comparer à C(51) − C(50).", "answer": "C(q + h) − C(q) = 0,5(2qh + h²) + 10h = qh + 0,5h² + 10h, donc τ(h) = q + 10 + 0,5h, qui tend vers q + 10 : C'(q) = q + 10. Coût marginal : C'(50) = 60 €. Et C(51) − C(50) = (1 300,5 + 510 + 100) − (1 250 + 500 + 100) = 1 910,5 − 1 850 = 60,5 €, très proche." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Le taux de variation de f entre a et a + h est :", "choix": ["f(a + h) − f(a)", "(f(a + h) − f(a))/h", "(f(a) − h)/a", "f(a)/h"], "reponse": 1, "explication": "On divise la variation des images par la variation des abscisses, h." },
+    { "question": "f(2) = 5 et f'(2) = −1. La tangente au point d'abscisse 2 a pour équation :", "choix": ["y = −x + 7", "y = 5x − 1", "y = −x + 5", "y = −x + 3"], "reponse": 0, "explication": "y = 5 − 1 × (x − 2) = −x + 7." },
+    { "question": "Pour f(x) = x², le taux de variation entre 1 et 1 + h vaut :", "choix": ["2 + h", "1 + h", "2h", "h²"], "reponse": 0, "explication": "((1 + h)² − 1)/h = (2h + h²)/h = 2 + h, qui tend vers f'(1) = 2." },
+    { "question": "Si d(t) est une distance en fonction du temps, d'(t) représente :", "choix": ["la distance parcourue", "la vitesse moyenne sur une heure", "la vitesse instantanée", "l'accélération"], "reponse": 2, "explication": "Le nombre dérivé d'une distance par rapport au temps est la vitesse instantanée." },
+    { "question": "f(3) = 4 et f'(3) = 2. Une valeur approchée de f(3,1) est :", "choix": ["4,1", "4,02", "6", "4,2"], "reponse": 3, "explication": "f(3 + 0,1) ≈ 4 + 2 × 0,1 = 4,2." },
+    { "question": "Quelle fonction n'est pas dérivable en 0 ?", "choix": ["x ↦ x²", "x ↦ |x|", "x ↦ 3x + 1", "x ↦ x³"], "reponse": 1, "explication": "Pour la valeur absolue, |h|/h vaut 1 ou −1 selon le signe de h : pas de limite." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Nombre dérivé (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Nombre_d%C3%A9riv%C3%A9" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,211 @@
+{
+  "format": 1,
+  "id": "emc/egalite-femmes-hommes",
+  "titre": "L'égalité entre les femmes et les hommes : un principe qui transforme la société",
+  "theme": "Valeurs et principes de la République à l'épreuve de la cohésion sociale",
+  "resume": "Les textes qui ont construit l'égalité femmes-hommes (droit de vote, parité, IVG, égalité salariale), les inégalités qui persistent (salaires, orientation, politique), les stéréotypes et la lutte contre les violences sexistes et sexuelles.",
+  "dureeMin": 35,
+  "motsCles": ["égalité femmes-hommes", "parité", "droit de vote des femmes", "écart de salaire", "stéréotypes", "violences sexistes et sexuelles", "consentement", "IVG", "loi Veil", "orientation genrée", "féminisme"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "L'égalité entre les femmes et les hommes est un **principe constitutionnel** : « La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l'homme » (Préambule de 1946, alinéa 3).",
+          "Ce principe a **transformé la société** grâce à des **mobilisations** (féministes, associations) et à des **politiques volontaristes** : droit de vote (1944), contraception (1967), IVG (1975, inscrite dans la Constitution en 2024), parité (1999-2000), quotas dans les entreprises.",
+          "Il se heurte à des **résistances** : en 2024, dans le secteur privé, le salaire moyen des femmes reste inférieur de **14 %** à celui des hommes à temps de travail égal (Insee) ; les femmes sont moins présentes aux postes de pouvoir.",
+          "Les **stéréotypes** et les **préjugés**, hérités de l'histoire, expliquent en partie ces inégalités, notamment l'**orientation genrée** des études et des métiers.",
+          "Les **violences sexistes et sexuelles** portent atteinte à la cohésion d'une société démocratique ; depuis la loi du 6 novembre 2025, le **non-consentement** est au cœur de la définition pénale du viol."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment un principe d'égalité, proclamé par le droit, transforme-t-il progressivement la société, et pourquoi se heurte-t-il encore à des résistances ?"
+      },
+      {
+        "type": "extrait",
+        "title": "Les textes de référence",
+        "author": "Préambule de 1946 et Constitution de 1958 (textes en vigueur)",
+        "lines": [
+          "Préambule de la Constitution de 1946, alinéa 3 : « La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l'homme. »",
+          "",
+          "Constitution, article 1er, alinéa 2 : « La loi favorise l'égal accès des femmes et des hommes aux mandats électoraux et fonctions électives, ainsi qu'aux responsabilités professionnelles et sociales. »",
+          "",
+          "Constitution, article 34 (depuis 2024) : « La loi détermine les conditions dans lesquelles s'exerce la liberté garantie à la femme d'avoir recours à une interruption volontaire de grossesse. »"
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une égalité conquise par le droit",
+        "subtitle": "Mobilisations et politiques volontaristes"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les grandes étapes",
+        "items": [
+          { "date": "1791", "event": "Olympe de Gouges rédige la Déclaration des droits de la femme et de la citoyenne : la Révolution n'accorde pas les droits politiques aux femmes." },
+          { "date": "1907", "event": "Les femmes mariées peuvent disposer librement de leur salaire." },
+          { "date": "21 avril 1944", "event": "Ordonnance donnant aux femmes le droit de vote et d'éligibilité ; premier vote en 1945." },
+          { "date": "1946", "event": "Le Préambule de la Constitution garantit l'égalité des droits dans tous les domaines." },
+          { "date": "1965", "event": "Les femmes mariées peuvent travailler et ouvrir un compte bancaire sans l'autorisation de leur mari." },
+          { "date": "1967", "event": "Loi Neuwirth autorisant la contraception." },
+          { "date": "1972", "event": "Loi sur l'égalité de rémunération entre femmes et hommes." },
+          { "date": "1975", "event": "Loi Veil dépénalisant l'interruption volontaire de grossesse (IVG)." },
+          { "date": "1983", "event": "Loi Roudy sur l'égalité professionnelle." },
+          { "date": "1999-2000", "event": "Révision constitutionnelle puis loi sur la parité en politique (listes alternant femmes et hommes)." },
+          { "date": "2011", "event": "Loi Copé-Zimmermann : 40 % de femmes dans les conseils d'administration des grandes entreprises." },
+          { "date": "2018", "event": "Création de l'outrage sexiste et de l'index de l'égalité professionnelle dans les entreprises." },
+          { "date": "2021", "event": "Loi Rixain : quotas de femmes parmi les cadres dirigeants des grandes entreprises." },
+          { "date": "8 mars 2024", "event": "La liberté de recourir à l'IVG est inscrite dans la Constitution." },
+          { "date": "6 novembre 2025", "event": "Loi intégrant le non-consentement dans la définition pénale du viol et des agressions sexuelles." }
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Un cadre aussi international et européen",
+        "items": [
+          "**ONU** : la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes (1979), ratifiée par la France.",
+          "**Conseil de l'Europe** : la Convention d'Istanbul (2011) sur la prévention et la lutte contre la violence à l'égard des femmes et la violence domestique.",
+          "**Union européenne** : le principe d'égalité de rémunération figure dans les traités depuis 1957 ; une directive de 2023 impose davantage de **transparence salariale** aux entreprises."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des inégalités qui persistent",
+        "subtitle": "Vie quotidienne, travail, politique"
+      },
+      {
+        "type": "tableau",
+        "title": "Mettre en regard le droit et les chiffres",
+        "columns": ["Domaine", "Ce que dit le droit", "Ce que montrent les faits"],
+        "rows": [
+          ["Salaires", "Égalité de rémunération obligatoire depuis 1972", "En 2024, le revenu salarial moyen des femmes est inférieur de 21,8 % à celui des hommes dans le privé, et de 14,0 % à temps de travail égal ; l'écart tombe à 3,6 % pour un même poste dans la même entreprise (Insee)"],
+          ["Postes de direction", "Quotas dans les conseils d'administration (2011) et parmi les cadres dirigeants (2021)", "Les femmes occupent 42 % des postes salariés du privé, mais seulement 24 % du 1 % des postes les mieux payés (Insee, 2024)"],
+          ["Politique", "Parité imposée aux listes électorales depuis 2000", "Un peu plus d'un tiers des députés sont des femmes ; aucune femme n'a été élue présidente de la République"],
+          ["Vie quotidienne", "Égalité des droits dans le couple et la famille", "Les femmes assurent encore la majorité des tâches domestiques et parentales et occupent plus souvent des emplois à temps partiel"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les causes : stéréotypes, préjugés et orientation genrée",
+        "text": "Les inégalités ont des **causes historiques** : pendant longtemps, le droit lui-même plaçait la femme sous l'autorité de son mari (Code civil de 1804) et l'excluait de la vie politique. Il en reste des **stéréotypes**, c'est-à-dire des images simplifiées et figées (« les filles sont faites pour s'occuper des autres », « les garçons sont meilleurs en sciences »), et des **préjugés** qui orientent les comportements.\n\nCes représentations pèsent sur l'**orientation** : les filles sont minoritaires dans les filières d'ingénieurs, du numérique et de l'industrie, et majoritaires dans les métiers de la santé, du soin et de l'éducation, souvent moins bien payés. C'est la **représentation genrée des formations et des professions**.\n\nPour la dépasser, l'école et les pouvoirs publics multiplient les actions : sensibilisation à l'égalité dès l'école, présentation de modèles féminins dans les sciences, actions d'associations qui encouragent les filles vers les métiers scientifiques et techniques, attention portée aux manuels et à l'orientation."
+      },
+      {
+        "type": "partie",
+        "title": "Les violences sexistes et sexuelles",
+        "subtitle": "Une atteinte à la cohésion de la société démocratique"
+      },
+      {
+        "type": "liste",
+        "title": "Comprendre et agir",
+        "items": [
+          "**Ce sont** : le harcèlement de rue et l'outrage sexiste, le harcèlement sexuel (y compris en ligne), les agressions sexuelles, le viol, les violences conjugales, les féminicides.",
+          "**Pourquoi elles menacent la démocratie** : elles portent atteinte à la dignité, à la liberté d'aller et venir, à l'égalité ; elles limitent la participation des femmes à la vie sociale et publique.",
+          "**Une prise de conscience** : le mouvement #MeToo (2017) a libéré la parole des victimes dans le monde entier.",
+          "**La loi évolue** : depuis 2021, tout acte de pénétration sexuelle commis par un majeur sur un mineur de moins de 15 ans est un viol (sous condition d'écart d'âge) ; depuis le 6 novembre 2025, le consentement doit être « libre et éclairé, spécifique, préalable et révocable ».",
+          "**Des dispositifs** : le **3919**, numéro national gratuit et anonyme pour les femmes victimes de violences ; le 17 en cas d'urgence ; le bracelet anti-rapprochement ; le droit de porter plainte ; les associations d'aide aux victimes.",
+          "**À l'école** : l'éducation à la vie affective, relationnelle et sexuelle (EVARS) aborde le respect, le consentement et la lutte contre les violences."
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "Nul ne doit être inquiété pour ses opinions mêmes fondamentales, la femme a le droit de monter sur l'échafaud ; elle doit avoir également celui de monter à la Tribune",
+        "author": "Olympe de Gouges, Déclaration des droits de la femme et de la citoyenne, article 10 (1791), extrait",
+        "comment": "Olympe de Gouges dénonce une contradiction : les femmes peuvent être condamnées comme les hommes, mais n'ont pas le droit de participer à la vie politique. Elle sera guillotinée en 1793. Il faudra attendre 1944 pour que les Françaises obtiennent le droit de vote."
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**Les quotas** sont-ils un bon moyen d'atteindre l'égalité, ou contredisent-ils le principe de recrutement selon le mérite ?",
+          "**L'écriture inclusive** contribue-t-elle à l'égalité ou complique-t-elle inutilement la langue ?",
+          "**Congé parental** : faut-il rendre le congé du second parent plus long et obligatoire pour mieux partager les tâches ?",
+          "**Mixité dans le sport** : faut-il des compétitions mixtes ou séparées ?"
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "**Égalité** n'est pas **identité** : l'égalité des droits n'implique pas que femmes et hommes soient semblables, mais qu'ils aient les mêmes droits et les mêmes chances.",
+          "L'écart de 14 % est un écart **à temps de travail égal** ; l'écart de 21,8 % compare les revenus salariaux, qui intègrent le temps partiel.",
+          "Le droit de vote des femmes date de **1944** (ordonnance) ; elles votent pour la première fois en **1945**, pas en 1946.",
+          "La parité (1999-2000) concerne les **candidatures** : elle ne garantit pas que la moitié des élus soient des femmes."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Montrez que l'égalité femmes-hommes a progressé grâce à des politiques volontaristes. Donnez trois exemples.",
+            "answer": "Le législateur a imposé l'égalité par des lois : droit de vote (ordonnance de 1944), égalité de rémunération (1972), parité des candidatures (révision constitutionnelle de 1999 et loi de 2000), quotas de femmes dans les conseils d'administration (loi Copé-Zimmermann, 2011) et parmi les cadres dirigeants (loi Rixain, 2021)."
+          },
+          {
+            "question": "Pourquoi peut-on dire que ce principe se heurte encore à des résistances ?",
+            "answer": "Malgré les lois, les écarts persistent : en 2024, le salaire moyen des femmes est inférieur de 14 % à celui des hommes à temps de travail égal ; elles sont peu présentes parmi les postes les mieux payés (24 % du 1 % le mieux rémunéré) ; elles assurent la majorité des tâches domestiques ; les stéréotypes orientent les choix d'études ; les violences sexistes et sexuelles restent nombreuses."
+          },
+          {
+            "question": "Présentez une situation en lien avec l'égalité femmes-hommes et les valeurs en jeu (exercice de l'oral).",
+            "answer": "Situation : peu de filles choisissent la spécialité numérique et sciences informatiques dans un lycée. Valeurs et principes en jeu : égalité des chances, liberté de choix, lutte contre les stéréotypes (alinéa 3 du Préambule de 1946, article 1er de la Constitution). Analyse : les représentations sociales (« l'informatique, c'est pour les garçons ») limitent la liberté réelle de choix. Pistes : témoignages de femmes ingénieures, information sur les métiers, attention des professeurs à la participation de tous. Réflexion personnelle : l'égalité des droits ne suffit pas, il faut agir sur les représentations."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel texte garantit à la femme « dans tous les domaines, des droits égaux à ceux de l'homme » ?",
+      "choix": ["La DDHC de 1789", "Le Préambule de la Constitution de 1946", "Le Code civil de 1804", "La loi Veil"],
+      "reponse": 1,
+      "explication": "C'est l'alinéa 3 du Préambule de 1946, qui fait partie du bloc de constitutionnalité."
+    },
+    {
+      "question": "En quelle année les Françaises obtiennent-elles le droit de vote ?",
+      "choix": ["1848", "1918", "1944", "1968"],
+      "reponse": 2,
+      "explication": "Ordonnance du 21 avril 1944 ; premier vote aux élections municipales d'avril 1945."
+    },
+    {
+      "question": "Quel est l'écart de salaire moyen entre femmes et hommes à temps de travail égal dans le privé en 2024 ?",
+      "choix": ["14,0 %", "3,6 %", "21,8 %", "50 %"],
+      "reponse": 0,
+      "explication": "Selon l'Insee, 14,0 % en équivalent temps plein ; 21,8 % pour le revenu salarial, qui inclut le temps partiel."
+    },
+    {
+      "question": "Depuis quand la liberté de recourir à l'IVG est-elle inscrite dans la Constitution ?",
+      "choix": ["1975", "2001", "2016", "2024"],
+      "reponse": 3,
+      "explication": "La loi constitutionnelle du 8 mars 2024 l'a inscrite à l'article 34."
+    },
+    {
+      "question": "Qu'apporte la loi du 6 novembre 2025 ?",
+      "choix": ["Le droit de vote à 16 ans", "Le non-consentement dans la définition pénale du viol", "La parité dans les entreprises", "Le congé paternité"],
+      "reponse": 1,
+      "explication": "Le consentement doit désormais être libre et éclairé, spécifique, préalable et révocable."
+    },
+    {
+      "question": "Comment appelle-t-on une image simplifiée et figée d'un groupe, comme « les filles ne sont pas faites pour l'informatique » ?",
+      "choix": ["Une discrimination", "Une parité", "Un stéréotype", "Une loi mémorielle"],
+      "reponse": 2,
+      "explication": "Les stéréotypes influencent les comportements et l'orientation, même sans intention de discriminer."
+    },
+    {
+      "question": "Quel numéro national, gratuit et anonyme, accompagne les femmes victimes de violences ?",
+      "choix": ["Le 3919", "Le 15", "Le 112", "Le 3020"],
+      "reponse": 0,
+      "explication": "Le 3919 écoute et oriente les femmes victimes de violences ; en cas d'urgence, on appelle le 17."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Insee Focus n° 377, Écart de salaire entre femmes et hommes en 2024", "url": "https://www.insee.fr/fr/statistiques/8743657" },
+    { "titre": "Vie-publique, loi du 6 novembre 2025 sur la définition pénale du viol", "url": "https://www.vie-publique.fr/loi/297985-loi-consentement-definition-penale-du-viol-6-novembre-2025" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

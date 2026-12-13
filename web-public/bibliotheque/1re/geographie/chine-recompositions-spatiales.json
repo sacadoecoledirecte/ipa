@@ -1,0 +1,232 @@
+{
+  "format": 1,
+  "id": "geographie/chine-recompositions-spatiales",
+  "titre": "La Chine : recompositions spatiales (urbanisation, littoralisation, mutations des espaces ruraux)",
+  "theme": "Thème conclusif : La Chine : des recompositions spatiales multiples",
+  "resume": "Une urbanisation éclair (de 18 % à 68 % de citadins), un littoral qui concentre richesses et métropoles, un intérieur en rattrapage et des campagnes transformées par l'exode rural. Étude de cas de Shenzhen et croquis de synthèse sur la Chine.",
+  "dureeMin": 50,
+  "motsCles": ["Chine", "recompositions spatiales", "urbanisation", "littoralisation", "espaces ruraux", "Shenzhen", "ligne Hu", "Grande Baie", "exode rural", "métropolisation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "La Chine a connu une **urbanisation spectaculaire** : environ **18 %** de citadins en 1978, **67,89 %** fin 2025, soit près de **954 millions** d'urbains.",
+          "La population et les richesses se concentrent à l'**Est** : environ **94 %** des habitants vivent à l'est de la **ligne Hu** (de Heihe à Tengchong), sur environ 43 % du territoire.",
+          "La **littoralisation** est très forte : les trois grandes régions métropolitaines (Pékin-Tianjin, delta du Yangzi autour de Shanghai, delta de la rivière des Perles) sont sur la côte, avec les plus grands ports du monde (Shanghai : environ 51,5 millions d'EVP en 2024).",
+          "**Shenzhen** résume ces recompositions : créée en 1979, zone économique spéciale en 1980, elle compte près de **18 millions** d'habitants fin 2024.",
+          "L'**intérieur** rattrape une partie de son retard : Chongqing, Chengdu, Wuhan grandissent, reliées par le plus grand réseau de trains à grande vitesse du monde.",
+          "Les **espaces ruraux** se transforment : départ des jeunes (301 millions de travailleurs migrants en 2025), villages vieillissants, campagnes périurbaines absorbées par les villes, nouvelles activités et politique de **revitalisation rurale**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'urbanisation, la littoralisation et les mutations des campagnes recomposent-elles le territoire chinois, et pourquoi accentuent-elles les contrastes territoriaux ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Recomposition spatiale", "definition": "Réorganisation d'un territoire : de nouveaux lieux deviennent centraux, d'autres déclinent, les flux et les hiérarchies changent. C'est la notion transversale du programme de première." },
+          { "term": "Ligne Hu (ligne Heihe-Tengchong)", "definition": "Ligne tracée en 1935 par le géographe chinois Hu Huanyong, du nord-est (Heihe) au sud-ouest (Tengchong), qui sépare une Chine de l'Est très peuplée et une Chine de l'Ouest peu peuplée." },
+          { "term": "Littoralisation", "definition": "Concentration des hommes et des activités sur les littoraux." },
+          { "term": "Zone économique spéciale (ZES)", "definition": "Territoire ouvert aux capitaux étrangers avec des avantages fiscaux. Les premières ZES chinoises (Shenzhen, Zhuhai, Shantou, Xiamen) datent de 1980." },
+          { "term": "Village urbain", "definition": "Ancien village rattrapé par l'extension d'une ville chinoise, densément bâti et souvent habité par des migrants (en chinois chengzhongcun)." },
+          { "term": "Grande Baie", "definition": "Région métropolitaine du delta de la rivière des Perles qui associe neuf villes du Guangdong (dont Canton et Shenzhen), Hong Kong et Macao, objet d'un plan de développement publié en 2019." },
+          { "term": "Exode rural", "definition": "Départ massif des habitants des campagnes vers les villes." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Une urbanisation éclair qui recompose le territoire",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Des villes qui explosent",
+        "text": "En 1978, moins d'un Chinois sur cinq vivait en ville. Avec les réformes, des centaines de millions de ruraux sont partis travailler dans les usines et les chantiers des villes. Fin 2025, le **taux d'urbanisation atteint 67,89 %** et la population urbaine **953,80 millions** de personnes (Bureau national des statistiques de Chine).\n\nCette urbanisation a été **voulue et organisée par l'État** : plans d'urbanisme, création de villes nouvelles et de quartiers d'affaires (Pudong à Shanghai, à partir de 1990), destruction de quartiers anciens, construction massive de tours de logements, de métros et de lignes à grande vitesse. Certaines opérations ont été trop rapides : on parle de « villes fantômes » pour des quartiers construits mais longtemps peu habités, comme Kangbashi à Ordos (Mongolie-Intérieure).\n\nLa Chine compte de nombreuses **mégapoles** : Shanghai, Pékin, Chongqing, Canton, Shenzhen. Elles s'organisent en grandes **régions métropolitaines** : Pékin-Tianjin-Hebei (avec la ville nouvelle de Xiong'an, décidée en 2017), delta du Yangzi, Grande Baie de la rivière des Perles.\n\nCette urbanisation produit aussi des **inégalités** : les migrants vivent souvent dans des « villages urbains » ou des dortoirs d'usine, sans hukou urbain ; les prix du logement sont très élevés dans les grandes métropoles."
+      },
+      {
+        "type": "partie",
+        "title": "La littoralisation et le rattrapage de l'intérieur",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Un littoral moteur, un intérieur qui se rapproche",
+        "text": "Le territoire chinois est très **déséquilibré** : environ **94 %** de la population vit à l'est de la ligne Hu, sur environ 43 % du territoire. L'Ouest (Tibet, Xinjiang, Qinghai) est montagneux ou désertique et peu peuplé.\n\nDepuis 1980, l'ouverture a renforcé la **littoralisation** : les zones économiques spéciales, puis les villes côtières ouvertes en 1984, ont attiré les investissements étrangers et les usines d'exportation. La façade maritime chinoise aligne les plus grands ports du monde : en 2024, **Shanghai** (environ 51,5 millions d'EVP) et **Ningbo-Zhoushan** (39,3 millions), ainsi que Shenzhen, Qingdao, Canton et Tianjin. Les trois grandes régions métropolitaines sont littorales. Le pont Hong Kong-Zhuhai-Macao, long d'environ 55 km et ouvert en 2018, relie les deux rives de l'estuaire de la rivière des Perles.\n\nDepuis les années 2000, l'État cherche à **rééquilibrer** : politique de développement de l'Ouest (2000), essor des métropoles de l'intérieur (**Chongqing**, **Chengdu**, **Wuhan**, **Xi'an**), déplacement d'usines vers l'intérieur où les salaires sont plus bas, réseau de trains à grande vitesse le plus long du monde, nouvelles routes de la soie (2013) qui ouvrent l'Ouest vers l'Asie centrale et l'Europe par le rail. Le littoral reste cependant largement dominant."
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : Shenzhen, symbole des recompositions chinoises",
+        "statement": "Montrer que Shenzhen illustre l'urbanisation, la littoralisation et la mondialisation de la Chine.",
+        "solution": "**Une création politique** : Shenzhen est créée en **1979** à la frontière de Hong Kong, alors britannique, sur un territoire encore largement rural. En **1980**, elle devient l'une des quatre premières **zones économiques spéciales**, pour attirer capitaux et entreprises étrangères.\n\n**Une croissance explosive** : elle compte environ **17,98 millions** d'habitants permanents fin 2024 (gouvernement de Shenzhen), en grande partie des migrants venus de toute la Chine.\n\n**De l'atelier à l'innovation** : d'abord ville d'usines d'assemblage pour l'exportation, Shenzhen est devenue un grand centre d'innovation (siège de Huawei, Tencent, BYD), surnommée la « Silicon Valley chinoise ».\n\n**Une ville littorale et mondiale** : son port est l'un des premiers ports à conteneurs du monde ; elle appartient à la **Grande Baie** avec Hong Kong, Canton et Macao.\n\n**Des contrastes** : villages urbains habités par les migrants, prix du logement très élevés, pression sur l'environnement.\n\n**Bilan** : en quarante ans, un espace rural est devenu une métropole mondiale : c'est une recomposition spatiale spectaculaire."
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces ruraux en mutation",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "Comment les campagnes chinoises se transforment",
+        "items": [
+          "**L'exode rural** : les jeunes partent travailler en ville ; on compte **301,15 millions** de travailleurs migrants en 2025. Les villages se vident et vieillissent ; des enfants sont élevés par leurs grands-parents.",
+          "**Une agriculture qui se modernise** : depuis les réformes de 1978, les familles cultivent les terres (qui restent collectives) et vendent une partie de leurs récoltes ; aujourd'hui les exploitations se regroupent et se mécanisent. La production de céréales atteint un record de **714,88 millions de tonnes** en 2025, mais l'agriculture ne pèse plus que 6,7 % du PIB.",
+          "**Des campagnes absorbées par les villes** : autour des métropoles, les terres agricoles sont transformées en zones industrielles, logements et routes ; des paysans perdent leurs terres, parfois avec des indemnités jugées insuffisantes, ce qui provoque des conflits.",
+          "**De nouvelles activités** : industries rurales, tourisme rural, vente en ligne de produits locaux (villages spécialisés dans le commerce électronique).",
+          "**Des politiques publiques** : élimination de la pauvreté absolue annoncée en 2021 (avec des déplacements de villages), stratégie de **revitalisation rurale** annoncée en 2017, routes, électricité et internet dans les villages.",
+          "**Des contrastes** : campagnes riches et intégrées près des côtes, campagnes pauvres et isolées dans l'Ouest et les montagnes."
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : les recompositions spatiales de la Chine (légende organisée)",
+        "parts": [
+          {
+            "title": "Une Chine littorale qui concentre population et richesses",
+            "points": [
+              "Plage rouge : la Chine littorale, riche et très urbanisée.",
+              "Trois grands ovales rouges : les régions métropolitaines de Pékin-Tianjin, du delta du Yangzi (Shanghai) et de la Grande Baie (Canton, Shenzhen, Hong Kong).",
+              "Ronds bleus sur la côte : les grands ports (Shanghai, Ningbo, Shenzhen, Qingdao, Tianjin).",
+              "Points rouges sur la côte du Sud : les premières zones économiques spéciales (1980)."
+            ]
+          },
+          {
+            "title": "Un intérieur en rattrapage",
+            "points": [
+              "Plage orange : la Chine centrale, en développement.",
+              "Carrés orange : les métropoles de l'intérieur (Wuhan, Chongqing, Chengdu, Xi'an, Zhengzhou).",
+              "Traits noirs épais : les principales lignes à grande vitesse reliant la côte et l'intérieur.",
+              "Flèches rouges de la côte vers l'intérieur : déplacement d'activités."
+            ]
+          },
+          {
+            "title": "Un Ouest peu peuplé et des campagnes en mutation",
+            "points": [
+              "Plage jaune : l'Ouest peu peuplé (Tibet, Xinjiang, Qinghai, Mongolie-Intérieure).",
+              "Trait pointillé noir : la ligne Hu (environ 94 % de la population à l'est).",
+              "Flèches noires de l'intérieur vers la côte : migrations des ruraux vers les villes.",
+              "Flèche vers l'ouest : les nouvelles routes de la soie terrestres vers l'Asie centrale et l'Europe."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser le croquis de synthèse sur la Chine au bac",
+        "steps": [
+          "Lire le sujet et repérer les mots-clés (« recompositions », « inégalités », « littoral ») : ils donnent les parties de la légende.",
+          "Placer d'abord les grandes **plages de couleur** (littoral, centre, ouest), du plus foncé (le plus riche) au plus clair.",
+          "Ajouter ensuite les **figurés ponctuels** hiérarchisés (régions métropolitaines, métropoles de l'intérieur, ports, ZES).",
+          "Tracer les **figurés linéaires** et les **flux** : ligne Hu, lignes à grande vitesse, migrations, routes de la soie.",
+          "Écrire la **nomenclature** : Pékin, Shanghai, Canton, Shenzhen, Hong Kong, Wuhan, Chongqing, Chengdu, Yangzi, fleuve Jaune, Tibet, Xinjiang, mer de Chine.",
+          "Construire la légende en **trois parties** et donner un titre problématisé."
+        ],
+        "example": "Sujet : « La Chine : des recompositions spatiales multiples ». Titre : « Une Chine littorale motrice, un intérieur en rattrapage, un Ouest en marge ». Partie I de la légende : les trois régions métropolitaines littorales, les grands ports et les ZES. Partie II : les métropoles de l'intérieur et les lignes à grande vitesse. Partie III : l'Ouest peu peuplé, la ligne Hu et les migrations des campagnes vers la côte."
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Oublier que l'urbanisation chinoise a été **planifiée par l'État** : ce n'est pas seulement un mouvement spontané.",
+          "Présenter l'intérieur comme entièrement pauvre : Chongqing, Chengdu ou Wuhan sont de grandes métropoles dynamiques.",
+          "Oublier les **campagnes** : le programme demande aussi les mutations des espaces ruraux, pas seulement les villes.",
+          "Confondre **ligne Hu** (limite de peuplement Est-Ouest) et frontière politique.",
+          "Écrire des chiffres sans date : 67,89 % d'urbains, c'est fin 2025."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Retiens la progression **18 % → 68 %** de citadins entre 1978 et 2025 : elle résume l'urbanisation.",
+          "Pense aux trois mots du programme dans l'ordre : **urbanisation**, **littoralisation**, **mutations des espaces ruraux**. Ce peut être directement ton plan.",
+          "Shenzhen est l'exemple idéal : il illustre les trois processus à la fois."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les recompositions spatiales de la Chine",
+        "branches": [
+          { "title": "Urbanisation", "items": ["18 % (1978) à 67,89 % (2025)", "954 millions d'urbains", "Villes planifiées, villes fantômes"] },
+          { "title": "Littoralisation", "items": ["ZES en 1980", "Trois régions métropolitaines", "Shanghai : 1er port mondial"] },
+          { "title": "Rééquilibrage", "items": ["Développement de l'Ouest (2000)", "Chongqing, Chengdu, Wuhan", "Grande vitesse, routes de la soie"] },
+          { "title": "Campagnes", "items": ["301 millions de migrants (2025)", "Villages vieillissants", "Revitalisation rurale"] },
+          { "title": "Shenzhen", "items": ["Créée en 1979", "ZES en 1980", "Près de 18 millions d'habitants (2024)"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Qu'est-ce que la ligne Hu et que montre-t-elle ?",
+            "answer": "C'est une ligne tracée en 1935 par le géographe Hu Huanyong, de Heihe (nord-est) à Tengchong (sud-ouest). Elle montre le déséquilibre du peuplement chinois : environ 94 % de la population vit à l'est de cette ligne, sur environ 43 % du territoire, alors que l'Ouest, montagneux ou désertique, est très peu peuplé."
+          },
+          {
+            "question": "Pourquoi les activités se sont-elles concentrées sur le littoral chinois après 1980 ?",
+            "answer": "Parce que l'État a ouvert d'abord le littoral : zones économiques spéciales en 1980 (Shenzhen, Zhuhai, Shantou, Xiamen), villes côtières en 1984. Les entreprises étrangères y ont trouvé des avantages fiscaux, une main-d'œuvre nombreuse venue des campagnes et des ports pour exporter vers le monde. Les plus grands ports du monde et les trois grandes régions métropolitaines sont aujourd'hui sur la côte."
+          },
+          {
+            "question": "Montrer que les espaces ruraux chinois sont en mutation (trois arguments).",
+            "answer": "D'abord, l'exode rural vide les villages de leurs jeunes : 301 millions de travailleurs migrants en 2025, et des villages vieillissants. Ensuite, l'agriculture se modernise : exploitations regroupées et mécanisées, production record de 714,88 millions de tonnes de céréales en 2025. Enfin, les campagnes proches des villes sont absorbées par l'urbanisation, tandis que l'État mène une politique de revitalisation rurale (routes, internet, tourisme, commerce en ligne)."
+          },
+          {
+            "question": "Rédiger un paragraphe : en quoi Shenzhen est-elle un exemple de recomposition spatiale ?",
+            "answer": "Shenzhen, créée en 1979 sur un territoire encore rural à la frontière de Hong Kong, devient en 1980 l'une des premières zones économiques spéciales. Grâce aux investissements étrangers et à l'arrivée de millions de migrants, elle compte près de 18 millions d'habitants fin 2024. D'abord ville d'usines d'assemblage, elle est devenue un pôle d'innovation (Huawei, Tencent, BYD) et un grand port intégré à la Grande Baie. Un espace rural est ainsi devenu une métropole mondiale, ce qui illustre à la fois l'urbanisation, la littoralisation et la métropolisation de la Chine."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quel était le taux d'urbanisation de la Chine fin 2025 ?",
+      "choix": ["Environ 18 %", "Environ 45 %", "Environ 68 %", "Environ 90 %"],
+      "reponse": 2,
+      "explication": "Le Bureau national des statistiques indique 67,89 % fin 2025, contre environ 18 % en 1978."
+    },
+    {
+      "question": "Quelle part de la population chinoise vit à l'est de la ligne Hu ?",
+      "choix": ["Environ 94 %", "Environ 50 %", "Environ 75 %", "Environ 30 %"],
+      "reponse": 0,
+      "explication": "Environ 94 % des Chinois vivent à l'est de la ligne Hu, sur environ 43 % du territoire."
+    },
+    {
+      "question": "En quelle année Shenzhen devient-elle une zone économique spéciale ?",
+      "choix": ["1949", "1980", "2001", "2013"],
+      "reponse": 1,
+      "explication": "Shenzhen fait partie des quatre premières ZES créées en 1980."
+    },
+    {
+      "question": "Quelle région métropolitaine associe Canton, Shenzhen, Hong Kong et Macao ?",
+      "choix": ["Le delta du Yangzi", "Pékin-Tianjin-Hebei", "Le bassin du Sichuan", "La Grande Baie"],
+      "reponse": 3,
+      "explication": "La Grande Baie (delta de la rivière des Perles) réunit neuf villes du Guangdong, Hong Kong et Macao."
+    },
+    {
+      "question": "Combien la Chine comptait-elle de travailleurs migrants en 2025 ?",
+      "choix": ["Environ 30 millions", "Environ 100 millions", "Environ 301 millions", "Environ 900 millions"],
+      "reponse": 2,
+      "explication": "Le Bureau national des statistiques recense 301,15 millions de travailleurs migrants en 2025."
+    },
+    {
+      "question": "Laquelle de ces villes est une grande métropole de l'intérieur de la Chine ?",
+      "choix": ["Chongqing", "Shanghai", "Tianjin", "Xiamen"],
+      "reponse": 0,
+      "explication": "Chongqing, sur le Yangzi, est une métropole de l'intérieur ; Shanghai, Tianjin et Xiamen sont sur la côte."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Bureau national des statistiques de Chine : communiqué statistique 2025 (février 2026)", "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html" },
+    { "titre": "Wikipédia : Heihe–Tengchong Line (ligne Hu)", "url": "https://en.wikipedia.org/wiki/Heihe%E2%80%93Tengchong_Line" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

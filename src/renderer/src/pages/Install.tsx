@@ -47,20 +47,22 @@ export function InstallPage(): ReactNode {
         <h3>Chrome ou Edge</h3>
         <ol className="install-steps">
           <li>
-            <a className="btn btn-small btn-primary" href={DOWNLOADS.extension} download>
-              <Download size={14} /> Télécharger l’extension (.zip)
+            <a className="btn btn-small btn-primary" href={DOWNLOADS.extension} target="_blank" rel="noopener">
+              <Puzzle size={14} /> Ajouter Sacado depuis le Chrome Web Store
             </a>
           </li>
-          <li>Décompresse le fichier (clic droit → « Extraire tout »).</li>
           <li>
-            Ouvre <code>chrome://extensions</code> (ou <code>edge://extensions</code> dans Edge) et active le <b>Mode développeur</b>.
-          </li>
-          <li>
-            Clique sur <b>Charger l’extension non empaquetée</b> et choisis le dossier décompressé.
+            Clique sur <b>Ajouter à Chrome</b>. Dans Edge, accepte d’abord <b>Autoriser les extensions provenant d’autres stores</b>.
           </li>
           <li>Reviens sur ed-sacado.com et actualise la page.</li>
         </ol>
-        <p className="install-note">Bientôt sur le Chrome Web Store et Microsoft Edge Add-ons : l’installation se fera en un clic.</p>
+        <p className="install-note">
+          Pas d’accès au Chrome Web Store (ordinateur du lycée) ?{' '}
+          <a href={DOWNLOADS.extensionZip} download>
+            Télécharge le fichier .zip
+          </a>
+          , décompresse-le, puis dans <code>chrome://extensions</code> active le Mode développeur et clique sur « Charger l’extension non empaquetée ».
+        </p>
         <h3>Firefox</h3>
         <p className="install-note">Bientôt sur addons.mozilla.org.</p>
         <p className="install-alt">

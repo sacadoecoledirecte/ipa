@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "id": "nsi/recherche-dichotomique",
+  "titre": "La recherche dichotomique",
+  "theme": "Algorithmique",
+  "resume": "Rechercher une valeur dans un tableau trié en coupant la zone de recherche en deux à chaque étape : programme Python, déroulement, terminaison prouvée par un variant, correction par un invariant, et coût logarithmique comparé à la recherche séquentielle.",
+  "dureeMin": 40,
+  "motsCles": ["recherche dichotomique", "dichotomie", "tableau trié", "diviser pour régner", "variant de boucle", "terminaison", "invariant", "coût logarithmique", "log2", "milieu"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **recherche dichotomique** ne s'applique qu'à un **tableau trié** : c'est sa **précondition**.",
+        "On compare la valeur cherchée à l'élément du **milieu** de la zone de recherche : si c'est elle, on a fini ; si elle est plus grande, on cherche dans la **moitié droite** ; sinon dans la **moitié gauche**.",
+        "On recommence tant que la zone n'est pas vide (`debut <= fin`) ; si elle devient vide, la valeur est **absente**.",
+        "**Terminaison** : le nombre d'éléments de la zone, fin − debut + 1, est un **variant** : c'est un entier positif qui **diminue strictement** à chaque tour, donc la boucle s'arrête.",
+        "**Coût logarithmique** : la zone est divisée par 2 à chaque tour, d'où au plus environ **log₂(n) + 1** tours. Pour un million d'éléments : **20 tours** au plus, contre un million de comparaisons pour une recherche séquentielle."
+      ] },
+      { "type": "partie", "title": "L'algorithme", "subtitle": "Couper en deux à chaque étape" },
+      { "type": "code", "title": "Recherche dichotomique en Python", "language": "python", "code": "def recherche_dichotomique(t, x):\n    \"\"\"Précondition : t est trié dans l'ordre croissant.\n    Renvoie un indice de x dans t, ou None si x n'y est pas.\"\"\"\n    debut = 0\n    fin = len(t) - 1\n    while debut <= fin:\n        milieu = (debut + fin) // 2\n        if t[milieu] == x:\n            return milieu\n        elif t[milieu] < x:\n            debut = milieu + 1     # x ne peut être qu'à droite\n        else:\n            fin = milieu - 1       # x ne peut être qu'à gauche\n    return None\n\nt = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\nprint(recherche_dichotomique(t, 23))   # 5\nprint(recherche_dichotomique(t, 10))   # None", "explanation": "debut et fin délimitent la zone où x peut encore se trouver. milieu est calculé avec la division entière //. Si t[milieu] est plus petit que x, tous les éléments de debut à milieu le sont aussi (le tableau est trié) : on les élimine en posant debut = milieu + 1. Symétriquement pour la gauche. Quand debut dépasse fin, la zone est vide : x n'est pas dans le tableau." },
+      { "type": "tableau", "title": "Déroulement pour x = 23", "columns": ["debut", "fin", "milieu et t[milieu]", "Décision"], "rows": [
+        ["0", "9", "4 : 16", "16 < 23 : debut = 5"],
+        ["5", "9", "7 : 56", "56 > 23 : fin = 6"],
+        ["5", "6", "5 : 23", "Trouvé : renvoie 5"]
+      ] },
+      { "type": "tableau", "title": "Déroulement pour x = 10 (absent)", "columns": ["debut", "fin", "milieu et t[milieu]", "Décision"], "rows": [
+        ["0", "9", "4 : 16", "16 > 10 : fin = 3"],
+        ["0", "3", "1 : 5", "5 < 10 : debut = 2"],
+        ["2", "3", "2 : 8", "8 < 10 : debut = 3"],
+        ["3", "3", "3 : 12", "12 > 10 : fin = 2"],
+        ["3", "2", "", "debut > fin : zone vide, renvoie None"]
+      ] },
+      { "type": "methode", "title": "Dérouler une recherche dichotomique", "steps": [
+        "Je note debut = 0 et fin = n − 1.",
+        "Je calcule milieu = (debut + fin) // 2 et je compare t[milieu] à x.",
+        "Si égalité, je renvoie milieu ; si t[milieu] < x, debut devient milieu + 1 ; sinon fin devient milieu − 1.",
+        "Je recommence tant que debut ≤ fin ; sinon je conclus que x est absent."
+      ], "example": "Dans le tableau précédent, x = 56 : milieu = 4 (16 < 56, debut = 5), puis milieu = 7 : t[7] = 56, trouvé en 2 tours." },
+      { "type": "partie", "title": "Terminaison et correction", "subtitle": "Variant et invariant" },
+      { "type": "propriete", "label": "Terminaison", "title": "Un variant de boucle", "text": "La quantité fin − debut + 1 (le nombre d'éléments de la zone) est un entier positif tant qu'on reste dans la boucle. À chaque tour où l'on ne s'arrête pas, debut augmente ou fin diminue d'au moins 1, puisque milieu est exclu de la nouvelle zone : cette quantité diminue strictement. Un entier positif ne peut pas diminuer indéfiniment : la boucle se termine.", "example": "Si l'on écrivait debut = milieu au lieu de debut = milieu + 1, la zone pourrait ne plus rétrécir (par exemple avec debut = 3 et fin = 4, milieu vaut 3) : la boucle pourrait tourner sans fin." },
+      { "type": "propriete", "label": "Correction", "title": "Un invariant de boucle", "text": "Invariant : si x est dans le tableau, alors il est dans la zone t[debut..fin]. C'est vrai au départ (la zone est le tableau entier) et chaque tour ne retire que des éléments différents de x, grâce au tableau trié. Donc, si la zone devient vide, x n'était pas dans le tableau : renvoyer None est correct.", "example": "" },
+      { "type": "partie", "title": "Le coût", "subtitle": "Un coût logarithmique" },
+      { "type": "tableau", "title": "Nombre maximal de tours", "columns": ["Taille n du tableau", "Recherche séquentielle (pire cas)", "Recherche dichotomique (pire cas)"], "rows": [
+        ["10", "10 comparaisons", "4 tours"],
+        ["1 000", "1 000 comparaisons", "10 tours"],
+        ["1 000 000", "1 000 000 comparaisons", "20 tours"],
+        ["1 000 000 000", "1 000 000 000 comparaisons", "30 tours"]
+      ] },
+      { "type": "texte", "title": "Pourquoi log₂(n) ?", "text": "À chaque tour, la zone de recherche est au moins divisée par 2. Après k tours, il reste au plus n/2ᵏ éléments. Comme 2¹⁰ = 1 024, dix tours divisent la zone par plus de 1 000 ; vingt tours par plus d'un million. Le nombre de tours est donc de l'ordre du **logarithme en base 2** de n, noté log₂(n) : on dit que le coût est **logarithmique** (O(log n)).\n\nQuand la taille du tableau est multipliée par 2, il ne faut qu'**un tour de plus**. Mais attention : il faut que le tableau soit trié, et trier coûte cher. La dichotomie est intéressante quand on fait **beaucoup de recherches** dans le même tableau trié." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Sur un tableau **non trié**, l'algorithme donne des réponses fausses : `recherche_dichotomique([9, 3, 7, 1, 5], 3)` renvoie None alors que 3 est présent.",
+        "La condition de boucle est `debut <= fin` (avec égalité) : sinon on oublie de tester une zone d'un seul élément.",
+        "`milieu = (debut + fin) // 2` : division **entière**, sinon milieu serait un flottant et ne pourrait pas servir d'indice.",
+        "Écrire `debut = milieu` ou `fin = milieu` peut provoquer une **boucle infinie** : il faut exclure milieu (`milieu + 1`, `milieu - 1`).",
+        "Si la valeur apparaît plusieurs fois, la fonction renvoie **un** de ses indices, pas forcément le premier."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Dérouler la recherche de 91 dans t = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] (valeurs de debut, fin, milieu).", "answer": "debut = 0, fin = 9, milieu = 4 (16 < 91) → debut = 5. milieu = 7 (56 < 91) → debut = 8. milieu = 8 (72 < 91) → debut = 9. milieu = 9 : t[9] = 91, la fonction renvoie 9 après 4 tours." },
+        { "question": "Même tableau : dérouler la recherche de 100.", "answer": "Les mêmes étapes que pour 91 jusqu'à milieu = 9 : t[9] = 91 < 100, donc debut = 10. Comme debut = 10 > fin = 9, la boucle s'arrête : la fonction renvoie None après 4 tours." },
+        { "question": "Combien de tours au plus pour un tableau trié de 4 000 éléments ? Et de 8 000 ?", "answer": "2¹¹ = 2 048 ≤ 4 000 < 4 096 = 2¹² : au plus 12 tours (log₂(4 000) arrondi à l'unité inférieure, plus 1). Pour 8 000, la taille double : un tour de plus, soit 13." },
+        { "question": "Justifier que la boucle se termine.", "answer": "fin − debut + 1 est un entier positif ou nul tant que la boucle tourne (debut ≤ fin). À chaque tour sans succès, soit debut devient milieu + 1 > debut, soit fin devient milieu − 1 < fin : la quantité diminue strictement. Elle ne peut pas diminuer indéfiniment en restant positive, donc la boucle s'arrête (ou la fonction renvoie avant)." },
+        { "question": "On doit chercher 1 000 valeurs dans un tableau non trié d'un million d'éléments. Vaut-il mieux faire 1 000 recherches séquentielles, ou trier puis faire 1 000 recherches dichotomiques ?", "answer": "1 000 recherches séquentielles coûtent jusqu'à 1 000 × 1 000 000 = un milliard de comparaisons. Avec un tri efficace comme sorted (de l'ordre de n × log₂(n), environ 20 millions de comparaisons) puis 1 000 × 20 comparaisons, c'est bien moins : trier d'abord est avantageux. Avec un tri quadratique, en revanche, le tri seul coûterait de l'ordre de 5 × 10¹¹ comparaisons." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la précondition de la recherche dichotomique ?", "choix": ["Le tableau contient la valeur", "Le tableau est trié", "Le tableau est de taille paire", "Le tableau est petit"], "reponse": 1, "explication": "Sans tableau trié, on ne peut pas éliminer une moitié." },
+    { "question": "Combien de tours fait au plus une recherche dichotomique dans un tableau d'un million d'éléments ?", "choix": ["1 000 000", "1 000", "500 000", "20"], "reponse": 3, "explication": "2²⁰ ≈ 1 million : environ 20 tours." },
+    { "question": "Le coût de la recherche dichotomique est :", "choix": ["logarithmique", "linéaire", "quadratique", "constant"], "reponse": 0, "explication": "La zone est divisée par 2 à chaque tour." },
+    { "question": "Si t[milieu] < x, que fait-on ?", "choix": ["fin = milieu - 1", "debut = milieu + 1", "on renvoie milieu", "on renvoie None"], "reponse": 1, "explication": "x ne peut être que dans la partie droite." },
+    { "question": "Quelle quantité sert de variant pour prouver la terminaison ?", "choix": ["milieu", "x", "fin − debut + 1", "len(t)"], "reponse": 2, "explication": "Le nombre d'éléments de la zone diminue strictement à chaque tour." },
+    { "question": "Si on double la taille du tableau, le nombre maximal de tours :", "choix": ["double", "augmente de 1", "est multiplié par 4", "ne change pas"], "reponse": 1, "explication": "Un tour de plus suffit à couper la zone deux fois plus grande en deux." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Recherche dichotomique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Recherche_dichotomique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

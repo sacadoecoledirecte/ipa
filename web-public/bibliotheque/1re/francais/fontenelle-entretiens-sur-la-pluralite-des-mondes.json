@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "id": "francais/fontenelle-entretiens-sur-la-pluralite-des-mondes",
+  "titre": "Fontenelle, Entretiens sur la pluralité des mondes — parcours « le goût de la science »",
+  "theme": "La littérature d'idées du XVIe au XVIIIe siècle",
+  "resume": "Fontenelle et la science de son temps, le contenu des six soirs, l'art du dialogue galant et de la vulgarisation, citations clés, parcours « le goût de la science » et pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["Fontenelle", "Entretiens sur la pluralité des mondes", "le goût de la science", "marquise", "Copernic", "Descartes", "tourbillons", "vulgarisation", "dialogue", "héliocentrisme"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Bernard Le Bouyer de Fontenelle** (1657-1757), homme de lettres et savant, publie en **1686** les **Entretiens sur la pluralité des mondes**, sans nom d'auteur.",
+        "Un **philosophe** (le narrateur) et une **marquise** se promènent le soir dans un parc : en **six soirs** (le sixième ajouté en **1687**), il lui explique l'astronomie moderne.",
+        "Contenu : la Terre tourne autour du Soleil (**Copernic**), la Lune et les planètes pourraient être **habitées**, les étoiles sont d'autres soleils entourés de mondes ; le tout expliqué par les **tourbillons** de Descartes.",
+        "Le projet : **instruire en divertissant** et rendre la science accessible à un public mondain, notamment aux femmes, grâce au **dialogue**, à l'humour et aux images (l'opéra, la rose et le jardinier).",
+        "Parcours **« le goût de la science »** : le plaisir de comprendre, la curiosité, le doute et l'imagination au service du savoir."
+      ] },
+      { "type": "encadre", "label": "Au programme", "text": "Voie générale : l'œuvre entière. Voie technologique : les **trois premiers soirs** seulement. Parcours associé dans les deux voies : **le goût de la science**." },
+      { "type": "partie", "title": "L'auteur et la science de son temps", "subtitle": "Contexte" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1543", "event": "**Copernic** propose l'héliocentrisme : la Terre tourne autour du Soleil." },
+        { "date": "1633", "event": "**Galilée** est condamné par l'Église pour avoir défendu l'héliocentrisme." },
+        { "date": "1644", "event": "**Descartes**, Principes de la philosophie : l'univers est rempli de matière en mouvement, organisée en **tourbillons**." },
+        { "date": "1657", "event": "Naissance de Fontenelle à **Rouen** ; il est le neveu de Pierre et Thomas Corneille." },
+        { "date": "1686", "event": "**Entretiens sur la pluralité des mondes** (cinq soirs), immense succès." },
+        { "date": "1687", "event": "Ajout du **sixième soir** ; Newton publie ses Principia (la gravitation universelle)." },
+        { "date": "1687-1688", "event": "Fontenelle prend le parti des **Modernes** dans la Querelle des Anciens et des Modernes (Digression sur les Anciens et les Modernes, 1688)." },
+        { "date": "1697", "event": "Il devient **secrétaire perpétuel de l'Académie des sciences**, qu'il fait connaître pendant plus de quarante ans." },
+        { "date": "1757", "event": "Mort de Fontenelle à Paris, presque centenaire." }
+      ] },
+      { "type": "tableau", "title": "Les six soirs", "columns": ["Soir", "Sujet"], "rows": [
+        ["**Premier soir**", "La Terre est une planète qui tourne sur elle-même et autour du Soleil ; le système de Copernic remplace celui de Ptolémée (Terre au centre). Comparaison de la nature avec un opéra."],
+        ["**Deuxième soir**", "La Lune est une terre, sans doute habitée : on raisonne par **analogie** avec la Terre."],
+        ["**Troisième soir**", "Particularités du monde de la Lune, et idée que les autres planètes sont, elles aussi, habitées."],
+        ["**Quatrième soir**", "Les mondes de Vénus, Mercure, Mars, Jupiter et Saturne : un univers ordonné de planètes."],
+        ["**Cinquième soir**", "Les étoiles fixes sont autant de **soleils**, chacun éclairant ses mondes ; l'univers devient immense. Image de la rose et du jardinier."],
+        ["**Sixième soir** (1687)", "Nouvelles pensées et nouvelles observations qui confirment les entretiens précédents."]
+      ] },
+      { "type": "partie", "title": "L'art de Fontenelle", "subtitle": "Instruire et plaire" },
+      { "type": "texte", "title": "Une science galante", "text": "Dans sa préface, Fontenelle explique qu'il a voulu « traiter la philosophie d'une manière […] point philosophique » et « instruire et […] divertir tout ensemble ». La « philosophie » désigne ici la **philosophie naturelle**, c'est-à-dire les sciences.\n\nPour cela, il choisit le **dialogue** : la marquise pose des questions, s'étonne, objecte, plaisante ; le philosophe répond, compare, simplifie. Le lecteur apprend en même temps qu'elle. La conversation est **galante** : le cadre nocturne, le parc, les compliments donnent au savoir le charme d'une promenade amoureuse.\n\nFontenelle reste prudent : il présente souvent ses idées comme des **conjectures** (des hypothèses vraisemblables), ce qui lui permet de parler de mondes habités sans heurter de front l'Église. Le livre sera pourtant mis à l'Index en 1687." },
+      { "type": "analyse", "title": "Citations et procédés à connaître", "items": [
+        { "quote": "Toute la philosophie […] n'est fondée que sur deux choses, sur ce qu'on a l'esprit curieux et les yeux mauvais", "device": "Formule frappante, antithèse (curieux / mauvais), premier soir", "meaning": "La science naît d'un **désir de savoir** confronté aux **limites de nos sens** : on veut comprendre ce qu'on ne voit pas bien. C'est une définition souriante de la démarche scientifique." },
+        { "quote": "de mémoire de rose", "device": "Apologue de la rose et du jardinier, cinquième soir", "meaning": "Les roses, qui vivent un jour, croient leur jardinier éternel. De même, les hommes croient l'univers immuable parce que leur vie est courte : leçon de **relativité** et d'humilité." },
+        { "quote": "traiter la philosophie d'une manière […] point philosophique", "device": "Paradoxe, préface", "meaning": "Fontenelle annonce une **vulgarisation** : parler de science sans jargon, pour un public non spécialiste." }
+      ] },
+      { "type": "definitions", "title": "Notions clés", "items": [
+        { "term": "Pluralité des mondes", "definition": "Hypothèse selon laquelle il existe d'autres mondes habités que la Terre." },
+        { "term": "Héliocentrisme", "definition": "Le Soleil est au centre et la Terre tourne autour (Copernic) ; s'oppose au **géocentrisme** de Ptolémée." },
+        { "term": "Tourbillons", "definition": "Théorie de Descartes : la matière tourne autour de chaque astre et entraîne les planètes. Elle sera remplacée par la gravitation de Newton." },
+        { "term": "Vulgarisation", "definition": "Fait de rendre un savoir spécialisé compréhensible par tous." },
+        { "term": "Raisonnement par analogie", "definition": "Conclure d'une ressemblance : si la Lune ressemble à la Terre, elle peut être habitée comme elle." },
+        { "term": "Modernes", "definition": "Ceux qui pensent que les savoirs progressent et que les auteurs récents peuvent égaler ou dépasser les Anciens." }
+      ] },
+      { "type": "partie", "title": "Le parcours : le goût de la science", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "tableau", "title": "Des lectures pour le parcours", "columns": ["Œuvre", "Lien avec Fontenelle"], "rows": [
+        ["Platon, Timée (IVe siècle av. J.-C.)", "Un dialogue philosophique qui explique la formation du monde : la tradition du dialogue savant."],
+        ["Montaigne, « Apologie de Raymond Sebond » (Essais, II, 12)", "Une réflexion sur la Lune et sur les limites du savoir humain."],
+        ["Descartes, Discours de la méthode (1637)", "La raison et le doute méthodique ; la cosmologie des tourbillons inspire Fontenelle."],
+        ["Cyrano de Bergerac, L'Autre Monde (posthume, 1657)", "Un voyage imaginaire dans la Lune, mêlant fantaisie et idées scientifiques audacieuses."],
+        ["Voltaire, Micromégas (1752)", "Des géants venus de Sirius et de Saturne visitent la Terre : conte philosophique et relativité."],
+        ["Diderot, Le Rêve de d'Alembert (1769)", "Dialogues philosophiques et scientifiques ; Diderot y rend hommage à la rose de Fontenelle."]
+      ] },
+      { "type": "plan", "title": "Piste de dissertation : « Les Entretiens sont-ils davantage une œuvre de plaisir qu'une œuvre de savoir ? »", "parts": [
+        { "title": "I. Une œuvre de plaisir", "points": ["Le cadre galant : la nuit, le parc, la marquise.", "L'humour et l'esprit de la conversation.", "Des images frappantes : l'opéra, la rose et le jardinier."] },
+        { "title": "II. Une véritable œuvre de savoir", "points": ["L'exposé progressif du système de Copernic et des tourbillons.", "Une démarche rationnelle : observation, analogie, hypothèse.", "Une marquise qui apprend à raisonner par elle-même."] },
+        { "title": "III. Le plaisir au service du savoir", "points": ["« Instruire et divertir tout ensemble » : un idéal classique.", "Le goût de la science comme curiosité et émerveillement.", "Un modèle pour les Lumières (Voltaire, Diderot, l'Encyclopédie)."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Certaines idées scientifiques du livre sont **fausses** aujourd'hui (tourbillons, planètes habitées) : ce n'est pas le sujet de l'épreuve, qui porte sur la manière de transmettre le savoir et le goût de la science.",
+        "La marquise n'est pas une simple élève naïve : elle **objecte**, réfléchit et progresse.",
+        "« Philosophie » au XVIIe siècle désigne aussi les **sciences** de la nature.",
+        "Ne confonds pas Fontenelle (1657-1757) avec les grands philosophes des Lumières : il les **annonce**, mais appartient d'abord à la fin du XVIIe siècle."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Pourquoi Fontenelle choisit-il la forme du dialogue ?", "answer": "Le dialogue rend la science **vivante** et **progressive** : les questions et objections de la marquise permettent d'expliquer pas à pas, de reprendre ce qui est difficile et d'anticiper les réactions du lecteur, qui apprend en même temps qu'elle. Il ajoute aussi le charme d'une conversation mondaine." },
+        { "question": "Que montre l'image de la rose et du jardinier ?", "answer": "Les roses, qui ne vivent qu'un jour, croient que leur jardinier ne change pas et ne meurt pas, puisque « de mémoire de rose » on n'a jamais vu que lui. De même, les hommes, dont la vie est brève à l'échelle de l'univers, croient que le ciel est immuable. Fontenelle invite à relativiser notre point de vue." },
+        { "question": "Expliquez la phrase « Toute la philosophie […] n'est fondée que sur deux choses, sur ce qu'on a l'esprit curieux et les yeux mauvais ».", "answer": "La science (la « philosophie ») naît de deux choses : la **curiosité**, qui pousse à chercher, et l'**imperfection de nos sens**, qui nous empêche de voir directement la vérité. Si nous voyions tout parfaitement, nous n'aurions rien à chercher ; si nous n'étions pas curieux, nous ne chercherions pas." },
+        { "question": "Sujet : « Peut-on dire que la marquise incarne le goût de la science ? » Propose un plan en deux ou trois parties.", "answer": "I. Oui : elle est curieuse, pose des questions, s'émerveille et veut tout comprendre. II. Elle apprend à raisonner : elle objecte, propose des hypothèses et finit par devancer le philosophe. III. Mais elle est aussi un personnage de fiction construit par Fontenelle pour séduire le lecteur et lui donner envie d'apprendre : elle incarne le goût de la science qu'il veut transmettre à son public, notamment féminin." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année paraissent les Entretiens ?", "choix": ["1637", "1686", "1721", "1752"], "reponse": 1, "explication": "En 1686 ; le sixième soir est ajouté en 1687." },
+    { "question": "Qui sont les deux personnages du dialogue ?", "choix": ["Un philosophe et une marquise", "Deux savants", "Un roi et son ministre", "Un père et sa fille"], "reponse": 0, "explication": "Le narrateur philosophe explique l'astronomie à une marquise." },
+    { "question": "Quelle théorie de Descartes Fontenelle utilise-t-il ?", "choix": ["La gravitation", "Le géocentrisme", "Les tourbillons", "L'évolution"], "reponse": 2, "explication": "Les tourbillons de matière, plus tard remplacés par la gravitation de Newton." },
+    { "question": "Que soutient le cinquième soir ?", "choix": ["La Terre est au centre de l'univers", "La Lune est inhabitée", "Le Soleil tourne autour de la Terre", "Les étoiles sont d'autres soleils"], "reponse": 3, "explication": "Chaque étoile fixe serait un soleil entouré de mondes." },
+    { "question": "Quel est le projet de Fontenelle ?", "choix": ["Combattre l'Église", "Instruire et divertir", "Écrire une tragédie", "Critiquer le roi"], "reponse": 1, "explication": "« Instruire et […] divertir tout ensemble », selon sa préface." },
+    { "question": "Quelle partie étudie la voie technologique ?", "choix": ["Les trois premiers soirs", "Le sixième soir seul", "La préface seule", "Toute l'œuvre"], "reponse": 0, "explication": "En voie technologique, le programme se limite aux trois premiers soirs." },
+    { "question": "Quelle œuvre de Voltaire peut entrer dans le parcours ?", "choix": ["Candide", "Zadig", "Micromégas", "L'Ingénu"], "reponse": 2, "explication": "Micromégas (1752) : des géants venus d'autres planètes, un conte sur la relativité." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Entretiens sur la pluralité des mondes (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Entretiens_sur_la_pluralit%C3%A9_des_mondes" },
+    { "titre": "Fontenelle : lire pour s'approprier l'œuvre et le parcours (Éduscol)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra26lyceegt1francaisfontenelleoeuvreparcours-128667.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

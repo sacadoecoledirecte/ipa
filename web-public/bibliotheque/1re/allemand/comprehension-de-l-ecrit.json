@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "id": "allemand/comprehension-de-l-ecrit",
+  "titre": "Réussir la compréhension de l'écrit",
+  "theme": "Méthode",
+  "resume": "Lire un texte allemand au niveau B1-B1+ : exploiter le paratexte, comprendre les mots composés et dérivés, repérer la structure et le point de vue, éviter les faux amis, puis rendre compte en français ou en allemand. Méthode, exemple corrigé sur un texte inventé et exercices.",
+  "dureeMin": 30,
+  "motsCles": ["compréhension de l'écrit", "CE", "compte rendu", "lecture", "mots composés", "faux amis", "point de vue", "stratégies de lecture", "richtig oder falsch", "méthode"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En 1re, on attend que vous compreniez l'**essentiel et des détails** d'un texte authentique sur un thème étudié, mais aussi son **contexte**, l'**intention** et le **point de vue** de l'auteur (B1+ en LVA).",
+        "Les grilles évaluent trois choses : le **contexte** (qui, quoi, où, quand, quel type de document), les **réseaux de sens** (idées principales, liens logiques, chronologie) et les **stratégies de communication** (opinion, ironie, intention).",
+        "Vous ne devez pas tout comprendre : appuyez-vous sur le **paratexte**, les **mots transparents**, la **composition des mots** et les **connecteurs** pour reconstruire le sens.",
+        "Le compte rendu se fait **en français** ou **en allemand** selon la consigne : on **reformule**, on ne traduit pas mot à mot."
+      ] },
+      { "type": "methode", "title": "Lire un texte en quatre temps", "steps": [
+        "**Avant de lire** : j'observe le titre, le chapeau, la source, la date, l'image, l'auteur ; je formule des hypothèses sur le thème et je le relie à un axe.",
+        "**Lecture globale** : je lis tout sans m'arrêter et je réponds aux questions W : wer? was? wo? wann? warum? Je repère les noms propres, les chiffres et les dates.",
+        "**Lecture détaillée** : paragraphe par paragraphe, je résume chaque idée en quelques mots ; je souligne les connecteurs (aber, trotzdem, deshalb, zwar … aber) qui montrent la logique.",
+        "**Lecture critique** : je repère l'opinion de l'auteur (Wörter wie leider, zum Glück, angeblich, Ich finde…), le ton (ironie, enthousiasme, inquiétude) et ce qui reste implicite.",
+        "**Restitution** : je rédige ma réponse en suivant la consigne, avec mes propres mots, et je justifie par de courtes citations (avec le numéro de ligne)."
+      ], "example": "" },
+      { "type": "definitions", "title": "Déchiffrer un mot inconnu", "items": [
+        { "term": "Les noms composés", "definition": "Le **dernier** mot donne le sens principal et le **genre** ; les premiers le précisent : die Einwanderung**spolitik** (la politique d'immigration), das Naturschutz**gebiet** (la zone de protection de la nature). Coupez le mot en morceaux connus." },
+        { "term": "Les suffixes de noms", "definition": "**-ung, -heit, -keit, -schaft** forment des noms féminins abstraits : die Freiheit (liberté), die Gesellschaft (société). **-er / -erin** désigne une personne : der Forscher (le chercheur)." },
+        { "term": "Les suffixes d'adjectifs", "definition": "**-los** = sans (arbeitslos : sans travail) ; **-bar** = qu'on peut (machbar : faisable) ; **-reich** = riche en ; **-frei** = sans, libre de (barrierefrei, autofrei)." },
+        { "term": "Les préfixes", "definition": "**un-** = contraire (unmöglich : impossible) ; **miss-** = mal (missverstehen : mal comprendre) ; **aus-** = hors de, **ein-** = dans (auswandern / einwandern)." },
+        { "term": "Les déclinaisons", "definition": "La terminaison de l'article dit qui fait quoi : **Den** Politiker kritisiert **die** Journalistin = c'est la journaliste qui critique le politicien (den = accusatif)." }
+      ] },
+      { "type": "tableau", "title": "Faux amis fréquents", "columns": ["Mot allemand", "Sens réel", "À ne pas confondre avec"], "rows": [
+        ["also", "donc, alors", "aussi (= auch)"],
+        ["bekommen", "recevoir, obtenir", "devenir (= werden)"],
+        ["das Gift", "le poison", "le cadeau (= das Geschenk)"],
+        ["fast", "presque", "rapide (= schnell)"],
+        ["eventuell", "peut-être, le cas échéant", "éventuel (sens plus fort)"],
+        ["die Rente", "la retraite (pension)", "la rente au sens financier"],
+        ["das Gymnasium", "le lycée (filière générale)", "le gymnase (= die Turnhalle)"],
+        ["brav", "sage, obéissant", "brave, courageux (= mutig)"],
+        ["das Lokal", "le café, le restaurant", "le local (= der Raum)"]
+      ] },
+      { "type": "tableau", "title": "Comprendre la consigne", "columns": ["Consigne", "Ce qu'on attend"], "rows": [
+        ["Geben Sie den Inhalt (auf Französisch) wieder. / Fassen Sie zusammen.", "Résumer l'essentiel, avec vos mots, en suivant la logique du texte."],
+        ["Beschreiben Sie …", "Décrire précisément (personnes, lieux, situation)."],
+        ["Erklären Sie, warum …", "Expliquer les causes, avec des éléments du texte."],
+        ["Richtig oder falsch? Begründen Sie mit einem Zitat.", "Choisir vrai ou faux ET recopier la phrase courte qui le prouve, avec la ligne."],
+        ["Welche Meinung vertritt der Autor?", "Identifier le point de vue et les indices qui le montrent."],
+        ["Nehmen Sie Stellung.", "Donner votre avis argumenté (c'est déjà de l'expression écrite)."]
+      ] },
+      { "type": "exemple", "title": "Exemple guidé (texte d'entraînement inventé)", "statement": "Junge Leute entdecken den Schrebergarten\n\nLange galt der Schrebergarten als spießig: Gartenzwerge, strenge Regeln und Rentner, die den Rasen auf den Millimeter genau schneiden. Doch seit einigen Jahren stehen in vielen Großstädten junge Familien und Studenten auf den Wartelisten der Kleingartenvereine. In Berlin muss man oft mehrere Jahre auf eine Parzelle warten.\nWarum dieser Trend? „Ich sitze den ganzen Tag vor dem Bildschirm. Im Garten bin ich draußen und sehe, wie mein Gemüse wächst“, erklärt die 27-jährige Lena. Andere wollen Geld sparen oder wissen, woher ihr Essen kommt.\nZwar gibt es manchmal Konflikte zwischen den Generationen, aber viele Vereine haben ihre Regeln gelockert. Der Schrebergarten ist so zu einem Ort geworden, an dem Alt und Jung zusammenkommen.\n\nConsignes : 1. Rendez compte du texte en français (5 à 6 lignes). 2. Richtig oder falsch? « In Berlin bekommt man sofort einen Garten. » Justifiez. 3. Quel est le ton du texte envers les jeunes jardiniers ?", "solution": "**1. Compte rendu** : L'article explique que les jardins familiaux (Schrebergärten), longtemps vus comme ringards et réservés aux retraités, attirent aujourd'hui de jeunes familles et des étudiants dans les grandes villes ; à Berlin, l'attente dure souvent plusieurs années. Les jeunes y cherchent un contact avec la nature après une journée devant les écrans, veulent faire des économies ou savoir d'où vient leur nourriture. Malgré quelques conflits entre générations, de nombreuses associations ont assoupli leurs règles et les jardins deviennent un lieu de rencontre entre jeunes et anciens.\n\n**2.** **Falsch** : « In Berlin muss man oft mehrere Jahre auf eine Parzelle warten » (fin du 1er paragraphe).\n\n**3.** Le ton est **plutôt positif et bienveillant** : l'auteur oppose l'image ancienne (« spießig ») à un renouveau, cite une jeune femme enthousiaste et conclut sur l'idée de rencontre entre générations (zwar … aber : les conflits sont mentionnés mais relativisés)." },
+      { "type": "attention", "title": "", "items": [
+        "Ne **traduisez pas** le texte ligne à ligne : le compte rendu doit être plus court et reformulé.",
+        "Ne plaquez pas vos connaissances : répondez d'après **le texte**, puis seulement ajoutez un éclairage culturel si la consigne le permet.",
+        "Pour un « vrai / faux », la justification est **obligatoire** : une citation courte et précise, entre guillemets, avec la ligne.",
+        "Attention à la **négation** et aux nuances (kaum = à peine, nicht mehr = ne … plus, erst = seulement, pas avant) : elles changent tout le sens."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Repérez le **verbe à la fin** des subordonnées : c'est souvent lui qui porte le sens (…, weil die Mieten zu teuer **sind**).",
+        "Les **connecteurs** sont vos panneaux indicateurs : **aber, doch, jedoch, trotzdem** annoncent une opposition ; **deshalb, daher** une conséquence ; **zum Beispiel** un exemple.",
+        "Entraînez-vous avec des articles courts de la Deutsche Welle (rubrique d'apprentissage) ou de journaux en ligne pour lycéens."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Que signifient ces mots composés ? die Fahrradstraße, der Wohnungsmarkt, das Umweltbewusstsein.", "answer": "**die Fahrradstraße** : la rue réservée en priorité aux vélos ; **der Wohnungsmarkt** : le marché du logement ; **das Umweltbewusstsein** : la conscience écologique (Umwelt + Bewusstsein)." },
+        { "question": "Dans « Angeblich soll das neue Gesetz alles besser machen », quel mot montre que l'auteur prend ses distances ?", "answer": "**angeblich** (soi-disant, prétendument) : l'auteur rapporte une affirmation sans y croire vraiment (sollen va dans le même sens)." },
+        { "question": "Traduisez le sens de la phrase en faisant attention aux faux amis : « Er hat fast kein Geld bekommen, also ist er enttäuscht. »", "answer": "**Il n'a presque pas reçu d'argent, il est donc déçu.** fast = presque ; bekommen = recevoir ; also = donc." },
+        { "question": "Quelle est la fonction de « den Bürgermeister » dans « Den Bürgermeister haben die Bewohner kritisiert » ? Traduisez.", "answer": "**Complément d'objet (accusatif)** : ce sont les habitants qui ont critiqué le maire. → **Les habitants ont critiqué le maire.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans un mot composé, quel élément donne le genre ?", "choix": ["Le premier", "Le dernier", "Le plus long", "Celui du milieu"], "reponse": 1, "explication": "Die Einwanderungspolitik est féminin à cause de die Politik." },
+    { "question": "Que signifie « also » ?", "choix": ["aussi", "seulement", "donc, alors", "toujours"], "reponse": 2, "explication": "Faux ami classique : « aussi » se dit auch." },
+    { "question": "Que signifie le suffixe « -los » (arbeitslos, hoffnungslos) ?", "choix": ["sans", "beaucoup de", "qui peut être", "avant"], "reponse": 0, "explication": "arbeitslos = sans travail ; hoffnungslos = sans espoir." },
+    { "question": "Pour un exercice « richtig oder falsch », que faut-il faire ?", "choix": ["Cocher seulement", "Traduire tout le paragraphe", "Donner son avis", "Cocher et citer la phrase courte qui le prouve, avec la ligne"], "reponse": 3, "explication": "La justification par une citation précise est indispensable." },
+    { "question": "Quel mot annonce une opposition ?", "choix": ["deshalb", "jedoch", "außerdem", "zum Beispiel"], "reponse": 1, "explication": "Jedoch = cependant ; deshalb = conséquence ; außerdem = ajout." },
+    { "question": "Que signifie « das Gift » ?", "choix": ["le cadeau", "le don", "le poison", "le talent"], "reponse": 2, "explication": "Le cadeau se dit das Geschenk." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : compréhension de l'écrit en 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Grilles d'évaluation pour l'attestation de langues vivantes, LVA et LVB (Eduscol)", "url": "https://eduscol.education.fr/document/46426/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

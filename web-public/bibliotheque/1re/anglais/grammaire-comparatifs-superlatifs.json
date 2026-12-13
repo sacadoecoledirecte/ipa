@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-comparatifs-superlatifs",
+  "titre": "Grammaire : comparatifs et superlatifs",
+  "theme": "Grammaire",
+  "resume": "Comparatifs de supériorité, d'égalité et d'infériorité, superlatifs, formes irrégulières (better, worse, further), structures complexes (twice as much, the more… the more, more and more, far bigger) : règles, exemples, pièges et exercices corrigés.",
+  "dureeMin": 30,
+  "motsCles": ["comparatif", "superlatif", "more than", "as as", "less than", "the most", "better", "worse", "further", "twice as", "the more the more", "more and more", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Adjectifs courts** (une syllabe, ou deux syllabes en -y) : **-er than** / **the -est** (cheap → cheaper → the cheapest ; happy → happier → the happiest).",
+          "**Adjectifs longs** : **more … than** / **the most …** (more expensive, the most expensive).",
+          "**Égalité** : as … as ; **infériorité** : not as … as, less … than.",
+          "Irréguliers à connaître : **good / better / the best**, **bad / worse / the worst**, **far / farther ou further / the farthest ou the furthest**.",
+          "Structures riches : **twice as … as**, **the more …, the more …**, **more and more**, **far / much + comparatif**."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Former le comparatif et le superlatif",
+        "columns": ["Adjectif", "Comparatif", "Superlatif"],
+        "rows": [
+          ["court : cold, tall", "colder, taller (than)", "the coldest, the tallest"],
+          ["court en -e : large, safe", "larger, safer", "the largest, the safest"],
+          ["consonne-voyelle-consonne : big, hot", "bigger, hotter", "the biggest, the hottest"],
+          ["deux syllabes en -y : easy, busy", "easier, busier", "the easiest, the busiest"],
+          ["long : expensive, diverse", "more expensive, more diverse", "the most expensive, the most diverse"],
+          ["irrégulier : good, bad, far", "better, worse, farther / further", "the best, the worst, the farthest / the furthest"],
+          ["quantité : much / many, little", "more, less", "the most, the least"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Égalité, infériorité, superlatif",
+        "text": "L'**égalité** se construit avec **as + adjectif + as** ; la négation **not as (so) … as** exprime l'infériorité, plus naturelle que less … than avec les adjectifs courts. Le **superlatif** prend **the** et se complète par **in** + lieu ou groupe (in the world, in the class) ou **of** + ensemble ou période (of all, of the year). Avec le present perfect et **ever**, il exprime une expérience : the best… I have ever…",
+        "example": "Seattle is as rainy as Vancouver.\nThe Thames is not as long as the Mississippi.\nYellowstone is the oldest national park in the world.\nIt's the most moving film I have ever seen."
+      },
+      { "type": "partie", "title": "Structures complexes", "subtitle": "Niveau B1+" },
+      {
+        "type": "tableau",
+        "title": "Pour nuancer et enrichir",
+        "columns": ["Structure", "Sens", "Exemple"],
+        "rows": [
+          ["twice / three times as … as", "deux / trois fois plus… que", "Houses here cost twice as much as ten years ago."],
+          ["the + comparatif …, the + comparatif …", "plus… plus…", "The more you read, the better you write."],
+          ["comparatif + and + comparatif", "de plus en plus", "Storms are becoming more and more violent. / Cities are getting bigger and bigger."],
+          ["much / far / a lot + comparatif", "beaucoup plus", "Renewable energy is far cleaner than coal."],
+          ["slightly / a bit + comparatif", "un peu plus", "This text is slightly harder than the last one."],
+          ["by far + superlatif", "de loin le plus", "It is by far the largest wind farm in the country."],
+          ["the same as / similar to / different from", "le même que / semblable à / différent de", "Canadian English is similar to American English."],
+          ["more / fewer / less + nom", "plus de / moins de", "There are fewer jobs and less money."]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Remarques utiles",
+        "items": [
+          "**Further** s'emploie aussi au sens de « supplémentaire » : for further information.",
+          "**Elder / eldest** s'emploie pour les membres d'une famille, devant le nom : my elder sister, their eldest son. Sinon : older, the oldest.",
+          "Les **adverbes** se comparent de la même façon : faster, harder ; more carefully, more quickly ; well → better ; badly → worse.",
+          "Pour dire « que moi » : than me (courant) ou than I am (soutenu).",
+          "**Like** + nom (comme, semblable à) ≠ **as** + sujet + verbe ou fonction : Like his father, he is a doctor. / He works as a doctor."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*more big*, *more good*, *the most cheap* sont faux → bigger, better, the cheapest.",
+          "*more easier* est faux : on ne cumule pas more et -er.",
+          "**Than** (que, après un comparatif) ≠ **then** (puis, alors).",
+          "*the most beautiful of the world* est faux → the most beautiful **in** the world.",
+          "*Fewer* avec les dénombrables (fewer cars), *less* avec les indénombrables (less traffic)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Mets au comparatif de supériorité : a) Canada is (big) than the USA. b) This solution is (expensive) than the other. c) The weather is (bad) today than yesterday. d) My essay is (good) than last time.", "answer": "a) bigger ; b) more expensive ; c) worse ; d) better." },
+          { "question": "Mets au superlatif : a) Mount Everest is (high) mountain in the world. b) It was (exciting) day of my life. c) This is (bad) film I have ever seen.", "answer": "a) the highest ; b) the most exciting ; c) the worst." },
+          { "question": "Traduis : « Plus on attend, plus le problème devient grave. »", "answer": "The longer we wait, the more serious the problem becomes (ou gets)." },
+          { "question": "Traduis : « Les loyers sont deux fois plus chers qu'il y a dix ans et la vie devient de plus en plus difficile. »", "answer": "Rents are twice as expensive as ten years ago (ou cost twice as much as…), and life is becoming more and more difficult." },
+          { "question": "Compare deux villes en trois phrases en utilisant as… as, far + comparatif et un superlatif.", "answer": "Exemple : Vancouver is not as big as Los Angeles, but it is far more expensive than many American cities. Seattle is as rainy as Vancouver. In my opinion, Vancouver is the most beautiful city in Canada." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le comparatif de « good » ?", "choix": ["gooder", "more good", "better", "best"], "reponse": 2, "explication": "good / better / the best." },
+    { "question": "Complète : « This book is … than the film. »", "choix": ["more interesting", "interestinger", "most interesting", "more interestinger"], "reponse": 0, "explication": "Adjectif long : more … than." },
+    { "question": "« Plus on apprend, plus on comprend » se dit :", "choix": ["More we learn, more we understand.", "The more we learn, the more we understand.", "Most we learn, most we understand.", "The most we learn, the most we understand."], "reponse": 1, "explication": "Structure corrélative : the + comparatif…, the + comparatif…" },
+    { "question": "Complète : « It's the biggest city … the country. »", "choix": ["of", "than", "that", "in"], "reponse": 3, "explication": "Superlatif + in + lieu." },
+    { "question": "« Twice as expensive as » signifie :", "choix": ["deux fois plus cher que", "aussi cher que", "deux fois moins cher que", "un peu plus cher que"], "reponse": 0, "explication": "Twice as … as = deux fois plus… que." },
+    { "question": "Complète : « There are … cars in the city centre now. »", "choix": ["less", "least", "fewer", "littler"], "reponse": 2, "explication": "Cars est dénombrable pluriel : fewer." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : comparative adjectives", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/comparative-adjectives" },
+    { "titre": "British Council LearnEnglish : modifying comparatives", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modifying-comparatives" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

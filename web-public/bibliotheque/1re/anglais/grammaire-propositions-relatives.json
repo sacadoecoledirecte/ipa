@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-propositions-relatives",
+  "titre": "Grammaire : les propositions relatives (who, which, that, whose…)",
+  "theme": "Grammaire",
+  "resume": "Choisir le bon pronom relatif (who, whom, which, that, whose, Ø, what, where, when), distinguer relatives déterminatives et non déterminatives, placer la préposition, traduire « dont » et « ce qui, ce que » : règles, pièges et exercices.",
+  "dureeMin": 30,
+  "motsCles": ["propositions relatives", "pronoms relatifs", "who", "whom", "which", "that", "whose", "what", "dont", "ce qui", "ce que", "relative déterminative", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**Who** pour les personnes, **which** pour les choses et les animaux, **that** pour les deux (seulement dans les relatives sans virgules).",
+          "**Whose** exprime la possession : the writer whose novel won the prize (l'écrivain **dont** le roman…).",
+          "Le pronom **complément** peut disparaître dans une relative sans virgules : the book (that) I read.",
+          "Une relative **entre virgules** (non déterminative) ajoute une information accessoire : pas de **that**, et le pronom ne s'omet jamais.",
+          "« **Ce qui / ce que** » = **what** (en début de groupe) ou **which** (pour reprendre toute une phrase)."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les pronoms relatifs",
+        "columns": ["Pronom", "Emploi", "Exemple"],
+        "rows": [
+          ["who", "personne, sujet (ou complément à l'oral)", "The woman who founded the company is Canadian."],
+          ["whom", "personne, complément, registre soutenu, surtout après une préposition", "The man to whom I spoke was the mayor."],
+          ["which", "chose, animal", "The law which was passed in 1968 banned discrimination."],
+          ["that", "personne ou chose, relative déterminative seulement", "It's the best film that I have seen this year."],
+          ["Ø (rien)", "pronom complément dans une relative déterminative", "The people (who) we met were very kind."],
+          ["whose + nom", "possession (dont le, dont la)", "Derek Walcott, whose poems I love, was born in Saint Lucia."],
+          ["where / when / why", "lieu / temps / raison", "The town where I grew up. / The year when she was born. / The reason why he left."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Relative déterminative ou non déterminative ?",
+        "text": "La relative **déterminative** (defining) est **indispensable** : elle dit de qui ou de quoi on parle. Pas de virgules ; who, which ou that ; le pronom complément peut être omis. La relative **non déterminative** (non-defining) donne une **information en plus** : on pourrait la supprimer. Elle se met **entre virgules**, n'admet ni **that** ni l'omission du pronom.",
+        "example": "The students who passed the exam got a certificate. (seulement ceux qui ont réussi)\nThe students, who passed the exam, got a certificate. (tous les élèves ; ils ont tous réussi)\nMy brother, who lives in Toronto, is a nurse. (j'ai un seul frère : information en plus)"
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "La place de la préposition",
+        "text": "En anglais courant, la préposition se place **à la fin** de la relative, et le pronom est souvent omis. En anglais soutenu, elle se place **devant whom ou which** (jamais devant that ou who).",
+        "example": "The friend (who) I was talking to. (courant)\nThe friend to whom I was talking. (soutenu)\nThe city (that) she comes from. / The city from which she comes."
+      },
+      {
+        "type": "tableau",
+        "title": "Traduire « dont » et « ce qui / ce que »",
+        "columns": ["Français", "Anglais", "Exemple"],
+        "rows": [
+          ["dont (possession)", "whose + nom (sans article)", "L'artiste dont les œuvres sont exposées → The artist whose works are exhibited"],
+          ["dont (complément d'un verbe à préposition)", "relative + préposition finale", "Le livre dont je t'ai parlé → The book I told you about"],
+          ["dont (partie d'un ensemble)", "of whom / of which", "Dix élèves, dont trois filles → ten students, three of whom were girls"],
+          ["ce qui, ce que (en début)", "what", "Ce qui m'inquiète, c'est le climat. → What worries me is the climate."],
+          ["ce qui, ce que (reprend une phrase)", "which", "Il a démissionné, ce qui a surpris tout le monde. → He resigned, which surprised everyone."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "*The man which* est faux → **the man who**. *The car who* est faux → **the car which**.",
+          "Pas de **that** après une virgule : *Barack Obama, that was president…* → Barack Obama, **who** was president…",
+          "Ne répète pas le pronom : *the book that I read it* est faux → the book (that) I read.",
+          "Après **whose**, pas d'article : *whose the novel* est faux → **whose novel**.",
+          "**What** ne reprend jamais un nom : *the thing what* ou *everything what* sont faux → everything **that** (ou everything Ø) I know."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Complète avec who, which, whose, where ou what : a) Ruth Bader Ginsburg was a judge … fought for equal rights. b) Yellowstone is the park … wolves were reintroduced. c) The poet … collection won the prize is from Trinidad. d) … surprised me was the size of the city. e) The wind farm … was opened in 2017 floats on the sea.", "answer": "a) who ; b) where ; c) whose ; d) What ; e) which (ou that)." },
+          { "question": "Relie les deux phrases avec une relative non déterminative : « Andrea Levy wrote Small Island. She was born in London to Jamaican parents. »", "answer": "Andrea Levy, who was born in London to Jamaican parents, wrote Small Island. (Relative entre virgules : who obligatoire, pas de that.)" },
+          { "question": "Dans quelles phrases peut-on supprimer le pronom ? a) The documentary that we watched was moving. b) The man who lives next door is a pilot. c) The city which I visited last year is Edinburgh.", "answer": "a) oui : The documentary we watched… (pronom complément) ; b) non : who est sujet ; c) oui : The city I visited last year… (pronom complément, relative déterminative)." },
+          { "question": "Traduis : « Le roman dont je t'ai parlé raconte l'histoire d'une femme dont le fils a émigré au Canada, ce qui l'a rendue triste. »", "answer": "The novel I told you about tells the story of a woman whose son emigrated to Canada, which made her sad." },
+          { "question": "Explique la différence : « My sister who lives in Dublin is a doctor » / « My sister, who lives in Dublin, is a doctor ».", "answer": "Sans virgules, la relative identifie la sœur : j'ai plusieurs sœurs, je parle de celle qui vit à Dublin. Avec des virgules, j'ai une seule sœur et j'ajoute une information sur elle." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complète : « The scientist … discovered the vaccine was awarded a prize. »", "choix": ["which", "whose", "who", "what"], "reponse": 2, "explication": "Personne, sujet : who (ou that)." },
+    { "question": "Complète : « The author … book I'm reading lives in Canada. »", "choix": ["whose", "who's", "which", "that's"], "reponse": 0, "explication": "Possession : whose + nom sans article." },
+    { "question": "Quelle phrase est fausse ?", "choix": ["The film that I saw was great.", "The film I saw was great.", "The film which I saw was great.", "The film, that I saw, was great."], "reponse": 3, "explication": "That est impossible dans une relative entre virgules." },
+    { "question": "« Ce que je veux, c'est la paix » se traduit par :", "choix": ["Which I want is peace.", "What I want is peace.", "That I want is peace.", "The which I want is peace."], "reponse": 1, "explication": "Ce que en début de phrase = what." },
+    { "question": "Complète : « He failed his exam, … disappointed his parents. »", "choix": ["what", "that", "which", "who"], "reponse": 2, "explication": "Which reprend toute la proposition précédente (ce qui)." },
+    { "question": "Forme soutenue de « the person I spoke to » :", "choix": ["the person to whom I spoke", "the person to who I spoke", "the person to that I spoke", "the person whom I spoke"], "reponse": 0, "explication": "Préposition + whom, en registre soutenu." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : defining relative clauses", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses" },
+    { "titre": "British Council LearnEnglish : non-defining relative clauses", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

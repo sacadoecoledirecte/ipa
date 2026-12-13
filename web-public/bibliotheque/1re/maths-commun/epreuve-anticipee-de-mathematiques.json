@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "id": "maths-commun/epreuve-anticipee-de-mathematiques",
+  "titre": "Préparer l'épreuve anticipée de mathématiques (voie générale, sans spécialité)",
+  "theme": "Épreuve anticipée",
+  "resume": "Format exact de l'épreuve anticipée de maths de fin de 1re pour les élèves sans spécialité maths (2 h, sans calculatrice, automatismes et exercices), ce qui est au programme, conseils et entraînement corrigé.",
+  "dureeMin": 60,
+  "motsCles": ["épreuve anticipée de mathématiques", "bac", "automatismes", "questions flash", "sans calculatrice", "sujet zéro", "enseignement scientifique", "maîtrise de la langue", "révisions", "première générale"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Tous les élèves de 1re générale et technologique passent une **épreuve écrite anticipée de mathématiques** en fin d'année (juin), en plus des épreuves anticipées de français. La première a eu lieu en juin 2026.",
+        "Durée **2 heures**, **coefficient 2**, **calculatrice interdite** pendant toute l'épreuve.",
+        "**Première partie (6 points)** : des **automatismes**, sous forme de questions à réponses courtes.",
+        "**Deuxième partie (14 points)** : **deux ou trois exercices indépendants**.",
+        "La **maîtrise de la langue** compte pour **2 points sur 20** : orthographe, construction des phrases, vocabulaire juste, raisonnement bien organisé.",
+        "Si tu n'as pas la spécialité maths, ton sujet porte sur le **programme de mathématiques intégré à l'enseignement scientifique** (1 h 30 par semaine)."
+      ] },
+      { "type": "encadre", "label": "Textes officiels", "text": "L'épreuve est définie par la note de service du 11 septembre 2026 (Bulletin officiel spécial n° 4 du 17 septembre 2026). Elle s'applique à partir de l'année scolaire 2026-2027, pour les épreuves présentées au titre de la session 2028 du bac : c'est celle des élèves de 1re de 2026-2027. Elle remplace la note du 10 juin 2025, qui prévoyait un QCM pour la première partie : les sujets zéro publiés par le ministère gardent ce format QCM, mais restent un bon entraînement." },
+      { "type": "tableau", "title": "Le sujet en un coup d'œil", "columns": ["Partie", "Contenu", "Points"], "rows": [
+        ["Première partie", "Automatismes : liste de questions à réponses courtes (calcul, pourcentages, évolutions, fonctions et graphiques, statistiques, probabilités)", "6"],
+        ["Deuxième partie", "Deux ou trois exercices indépendants, à rédiger", "14"],
+        ["Dans la note", "Maîtrise de la langue : orthographe, syntaxe, lexique, organisation du raisonnement", "2 points sur les 20"],
+        ["Oral de contrôle (second groupe)", "20 min de préparation et 20 min d'entretien, au moins deux exercices sur des parties différentes du programme, sans calculatrice", "—"]
+      ] },
+      { "type": "carte", "center": "Le programme de ton sujet", "branches": [
+        { "title": "Automatismes", "items": ["Pourcentages et évolutions", "Fractions, puissances", "Calcul littéral, équations", "Lectures graphiques, droites", "Statistiques et probabilités"] },
+        { "title": "Information chiffrée", "items": ["Tableau croisé", "Fréquences conditionnelles", "Nuage de points", "Point moyen, ajustement affine"] },
+        { "title": "Phénomènes aléatoires", "items": ["Probabilité conditionnelle", "Arbre pondéré", "Indépendance", "Répétition d'épreuves de Bernoulli"] },
+        { "title": "Phénomènes d'évolution", "items": ["Suites arithmétiques, fonctions affines", "Polynômes de degré 2", "Suites géométriques", "Fonctions x ↦ aˣ, taux moyen"] }
+      ] },
+      { "type": "partie", "title": "Réussir les automatismes", "subtitle": "6 points, sans calculatrice" },
+      { "type": "astuce", "title": "Les réflexes à avoir", "items": [
+        "Connaître par cœur les équivalences 1/2 = 0,5 = 50 %, 1/4 = 25 %, 3/4 = 75 %, 1/5 = 20 %, 1/10 = 10 %.",
+        "Traduire tout pourcentage d'évolution en **coefficient multiplicateur** : +5 % donne × 1,05, −20 % donne × 0,8.",
+        "Pour multiplier ou diviser sans calculatrice, simplifier d'abord (fractions, puissances de 10) et estimer un **ordre de grandeur** pour contrôler.",
+        "Sur un graphique, lire d'abord les **unités** et l'**échelle**.",
+        "Avant de répondre « P_A(B) », se demander : quelle est la population de référence ?",
+        "Une réponse courte doit être **exacte et complète** : unité, signe, forme demandée (fraction, pourcentage)."
+      ] },
+      { "type": "exercices", "title": "Entraînement : 12 questions flash (sans calculatrice)", "items": [
+        { "question": "Calculer 15 % de 60.", "answer": "10 % font 6 et 5 % font 3 : 9." },
+        { "question": "Un prix passe de 80 € à 60 €. Quel est le taux d'évolution ?", "answer": "60/80 = 0,75 : baisse de 25 %." },
+        { "question": "Une hausse de 20 % suivie d'une baisse de 10 % équivaut à quelle évolution ?", "answer": "1,2 × 0,9 = 1,08 : hausse de 8 %." },
+        { "question": "Calculer 3/4 − 2/3.", "answer": "9/12 − 8/12 = 1/12." },
+        { "question": "Écrire 5 × 10⁻² × 4 × 10⁵ en écriture scientifique.", "answer": "20 × 10³ = 2 × 10⁴." },
+        { "question": "Développer (x + 3)(x − 3).", "answer": "x² − 9." },
+        { "question": "Résoudre 2x − 7 = 5.", "answer": "2x = 12, donc x = 6." },
+        { "question": "Coefficient directeur de la droite passant par (0 ; 1) et (2 ; 7) ?", "answer": "(7 − 1)/(2 − 0) = 3." },
+        { "question": "Moyenne de la série 8 ; 12 ; 13 ?", "answer": "33/3 = 11." },
+        { "question": "Dans une classe de 40 élèves, 24 sont des filles et 6 filles sont internes. On choisit une fille au hasard : probabilité qu'elle soit interne ?", "answer": "6/24 = 1/4 = 0,25." },
+        { "question": "(uₙ) est géométrique, u₀ = 5 et q = 2. Calculer u₃.", "answer": "5 × 2³ = 40." },
+        { "question": "Pour quelles valeurs de x l'expression (x − 2)(x + 1) est-elle négative ?", "answer": "Racines −1 et 2, coefficient de x² positif : négative entre les racines, sur [−1 ; 2] (nulle en −1 et 2)." }
+      ] },
+      { "type": "partie", "title": "Réussir les exercices", "subtitle": "14 points, rédaction comprise" },
+      { "type": "methode", "title": "Rédiger une réponse qui rapporte tous les points", "steps": [
+        "Lire tout l'exercice avant de commencer : les questions s'enchaînent et la suite donne souvent des indices.",
+        "Écrire le calcul **avant** le résultat, avec une phrase qui dit ce qu'on calcule (« Le coefficient multiplicateur global vaut… »).",
+        "Justifier avec le vocabulaire du cours : raison, coefficient multiplicateur, probabilité conditionnelle, indépendance, racine, axe de symétrie.",
+        "Terminer chaque question par une **phrase de conclusion** qui répond dans le contexte, avec l'unité.",
+        "Si tu bloques, écris quand même ta démarche : les sujets précisent parfois que toute trace de recherche sera prise en compte, et la question suivante est souvent faisable sans la précédente.",
+        "Relire l'orthographe et les accords : 2 points sur 20 portent sur la langue."
+      ], "example": "Mauvaise réponse : « 1,21 donc 21 ». Bonne réponse : « Le coefficient multiplicateur global est 1,1 × 1,1 = 1,21. Le prix a donc augmenté de 21 % en deux ans. »" },
+      { "type": "exemple", "title": "Exercice type : deux modèles d'abonnés", "statement": "Une chaîne vidéo compte 4 000 abonnés. Modèle A : elle gagne 300 abonnés par mois. Modèle B : le nombre d'abonnés augmente de 5 % par mois. On note aₙ et bₙ le nombre d'abonnés au bout de n mois. On donne : 1,05¹⁵ ≈ 2,079 ; 1,05¹⁶ ≈ 2,183 ; 1,05¹⁷ ≈ 2,292 ; 1,05¹⁸ ≈ 2,407. a) Calculer a₁ et b₁. b) Donner la nature de chaque suite et l'expression de aₙ et bₙ en fonction de n. c) À partir de quel mois le modèle B donne-t-il plus d'abonnés que le modèle A ?", "solution": "a) a₁ = 4 000 + 300 = 4 300 ; b₁ = 4 000 × 1,05 = 4 200. b) (aₙ) est arithmétique de raison 300 : aₙ = 4 000 + 300n. (bₙ) est géométrique de raison 1,05 : bₙ = 4 000 × 1,05ⁿ. c) n = 16 : a₁₆ = 8 800 et b₁₆ ≈ 4 000 × 2,183 = 8 732, donc b₁₆ < a₁₆. n = 17 : a₁₇ = 9 100 et b₁₇ ≈ 4 000 × 2,292 = 9 168, donc b₁₇ > a₁₇. Le modèle B dépasse le modèle A à partir du **17e mois** : une croissance exponentielle finit par dépasser une croissance linéaire." },
+      { "type": "attention", "title": "Erreurs qui coûtent cher le jour J", "items": [
+        "Additionner des pourcentages d'évolution au lieu de multiplier les coefficients.",
+        "Confondre P_A(B) et P_B(A), ou oublier qu'une branche de deuxième niveau d'un arbre porte une probabilité conditionnelle.",
+        "Oublier l'unité ou la phrase de conclusion.",
+        "Donner un rang de seuil sans vérifier le rang précédent.",
+        "Passer trop de temps sur une question bloquante : avancer et revenir ensuite."
+      ] },
+      { "type": "astuce", "title": "Plan de révision", "items": [
+        "Faire chaque jour 5 à 10 minutes de questions flash, sans calculatrice, sur tous les domaines d'automatismes.",
+        "Refaire les sujets zéro publiés par le ministère en temps limité (2 h), en ignorant les propositions du QCM pour s'entraîner aux réponses courtes.",
+        "Revoir une fiche de chapitre par séance, puis faire ses exercices corrigés sans regarder la correction.",
+        "Préparer une page « réflexes » : formules d'évolution, suites, probabilités, forme factorisée et signe."
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle est la durée de l'épreuve anticipée de mathématiques ?", "choix": ["1 heure", "2 heures", "3 heures", "4 heures"], "reponse": 1, "explication": "L'épreuve écrite dure 2 heures." },
+    { "question": "La calculatrice est-elle autorisée ?", "choix": ["Oui, pour toute l'épreuve", "Seulement en deuxième partie", "Non, pour toute l'épreuve", "Seulement en mode examen"], "reponse": 2, "explication": "L'usage de la calculatrice n'est pas autorisé pour l'ensemble de l'épreuve." },
+    { "question": "Combien de points rapporte la partie automatismes ?", "choix": ["6 points", "4 points", "10 points", "14 points"], "reponse": 0, "explication": "Première partie : 6 points ; deuxième partie : 14 points." },
+    { "question": "Pour un élève de 1re générale sans spécialité maths, le sujet porte sur :", "choix": ["le programme de spécialité", "le programme de la voie technologique", "le programme de seconde uniquement", "le programme de mathématiques intégré à l'enseignement scientifique"], "reponse": 3, "explication": "Il y a trois sujets ; celui des élèves sans spécialité porte sur l'enseignement de mathématiques spécifique intégré à l'enseignement scientifique." },
+    { "question": "Combien de points sur 20 portent sur la maîtrise de la langue ?", "choix": ["0", "1", "2", "4"], "reponse": 2, "explication": "Deux points sur vingt : orthographe, syntaxe, vocabulaire, organisation du raisonnement." },
+    { "question": "Quel est le coefficient de l'épreuve ?", "choix": ["1", "2", "5", "8"], "reponse": 1, "explication": "Coefficient 2." },
+    { "question": "Sous quelle forme sont posées les questions d'automatismes depuis la note de septembre 2026 ?", "choix": ["QCM à quatre choix", "Vrai ou faux", "Questions à réponses courtes", "Un seul problème long"], "reponse": 2, "explication": "La note du 11 septembre 2026 prévoit une liste de questions à réponses courtes." }
+  ],
+  "sources": [
+    { "titre": "Épreuve terminale anticipée de mathématiques, note de service du 11 septembre 2026 (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622640N" },
+    { "titre": "Épreuve anticipée de mathématiques en classe de première (ministère de l'Éducation nationale, sujets zéro)", "url": "https://www.education.gouv.fr/reussir-au-lycee/epreuve-anticipee-de-mathematiques-en-classe-de-premiere-450607" },
+    { "titre": "Programme de mathématiques intégré à l'enseignement scientifique, 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602916A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

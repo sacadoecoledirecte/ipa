@@ -1,7 +1,7 @@
 {
   "name": "sacado",
   "productName": "Sacado",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "EcoleDirecte en plus clair : devoirs, emploi du temps, notes, messagerie, alertes et révisions avec l'IA.",
   "main": "./out/main/index.js",
   "author": "Ewan",

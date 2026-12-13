@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "id": "histoire/france-et-construction-de-nouveaux-etats",
+  "titre": "La France et la construction de nouveaux États par la guerre et la diplomatie",
+  "theme": "Thème 2 : La France dans l'Europe des nationalités (1848-1871)",
+  "resume": "Le rôle de la France dans les unités italienne et allemande : le Second Empire aide le Piémont (1859) et obtient Nice et la Savoie (1860), puis la guerre de 1870 entraîne sa chute et permet l'unité allemande (1871).",
+  "dureeMin": 40,
+  "motsCles": ["unité italienne", "unité allemande", "Napoléon III", "Cavour", "Garibaldi", "Bismarck", "Nice et la Savoie", "traité de Turin", "guerre de 1870", "Sedan", "proclamation du Reich", "traité de Francfort", "Alsace-Moselle"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les unités **italienne** (1859-1870) et **allemande** (1864-1871) sont menées par des **monarchies** (Piémont-Sardaigne, Prusse) qui s'appuient sur le **mouvement des nationalités**, la **guerre** et la **diplomatie**.",
+          "**Napoléon III** défend le « principe des nationalités » : il aide le Piémont contre l'Autriche en 1859 (Magenta, Solferino) et obtient en échange **Nice et la Savoie** (traité de Turin, 1860, ratifié par plébiscites).",
+          "Mais il protège le pape à Rome et ne parvient pas à contrôler la montée en puissance de la **Prusse** de **Bismarck**.",
+          "La **guerre de 1870** contre la Prusse et ses alliés allemands tourne au désastre : capitulation de **Sedan** (2 septembre), chute de l'Empire et proclamation de la **République** (4 septembre).",
+          "Le **18 janvier 1871**, l'**Empire allemand** est proclamé dans la galerie des Glaces de Versailles. Par le **traité de Francfort** (10 mai 1871), la France perd l'**Alsace** et une partie de la **Lorraine** (Moselle)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Quel rôle la France joue-t-elle dans la formation des États italien et allemand, et pourquoi cette politique se retourne-t-elle contre elle en 1870-1871 ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "1854-1856", "event": "**Guerre de Crimée** : la France, le Royaume-Uni et le Piémont contre la Russie ; au congrès de Paris (1856), Cavour évoque la question italienne." },
+          { "date": "Juillet 1858", "event": "Entrevue secrète de **Plombières** entre Napoléon III et Cavour." },
+          { "date": "1859", "event": "Guerre contre l'Autriche : victoires franco-piémontaises de **Magenta** (4 juin) et **Solferino** (24 juin) ; le Piémont obtient la Lombardie." },
+          { "date": "24 mars 1860", "event": "**Traité de Turin** : le Piémont cède Nice et la Savoie à la France." },
+          { "date": "Avril 1860", "event": "**Plébiscites** à Nice (15-16 avril) et en Savoie (22-23 avril) : très large victoire du oui." },
+          { "date": "1860", "event": "**Expédition des Mille** de Garibaldi : conquête de la Sicile et de Naples." },
+          { "date": "17 mars 1861", "event": "Proclamation du **royaume d'Italie** ; Victor-Emmanuel II roi." },
+          { "date": "1862", "event": "**Bismarck** devient ministre-président de Prusse." },
+          { "date": "1864", "event": "Guerre des Duchés : la Prusse et l'Autriche contre le Danemark." },
+          { "date": "3 juillet 1866", "event": "Victoire prussienne de **Sadowa** sur l'Autriche ; l'Italie obtient la Vénétie." },
+          { "date": "1867", "event": "Création de la **Confédération de l'Allemagne du Nord**, dominée par la Prusse." },
+          { "date": "13-19 juillet 1870", "event": "**Dépêche d'Ems** (13 juillet) ; la France déclare la guerre à la Prusse (19 juillet)." },
+          { "date": "2 septembre 1870", "event": "Capitulation de **Sedan** : Napoléon III est prisonnier." },
+          { "date": "4 septembre 1870", "event": "Proclamation de la **République** à Paris ; gouvernement de la Défense nationale." },
+          { "date": "19 septembre 1870 - 28 janvier 1871", "event": "**Siège de Paris**, puis armistice." },
+          { "date": "20 septembre 1870", "event": "Les troupes italiennes entrent dans **Rome**, qui devient la capitale de l'Italie (1871)." },
+          { "date": "18 janvier 1871", "event": "**Proclamation de l'Empire allemand** dans la galerie des Glaces du château de Versailles." },
+          { "date": "10 mai 1871", "event": "**Traité de Francfort** : perte de l'Alsace-Moselle et indemnité de 5 milliards de francs." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Principe des nationalités", "definition": "Idée selon laquelle chaque nation (peuple ayant une langue, une culture, une histoire communes) a le droit de former un État. Napoléon III s'en réclame." },
+          { "term": "État-nation", "definition": "État dont le territoire correspond à celui d'une nation (l'Italie unifiée, l'Allemagne unifiée)." },
+          { "term": "Unification", "definition": "Réunion en un seul État de territoires jusque-là divisés en plusieurs États." },
+          { "term": "Risorgimento", "definition": "« Résurrection » en italien : mouvement politique et culturel pour l'unité et l'indépendance de l'Italie au XIXe siècle." },
+          { "term": "Plébiscite", "definition": "Vote par oui ou par non ; en 1860, il sert à ratifier les annexions (Nice, Savoie, États italiens rattachés au Piémont)." },
+          { "term": "Annexion", "definition": "Rattachement d'un territoire à un autre État." },
+          { "term": "Realpolitik", "definition": "Politique réaliste, fondée sur les rapports de force et les intérêts de l'État plus que sur les principes ; associée à Bismarck." },
+          { "term": "Reich", "definition": "« Empire » en allemand. Le IIe Reich (1871-1918) est un État fédéral dominé par la Prusse, avec un empereur (Kaiser) et un parlement élu au suffrage universel masculin (Reichstag)." },
+          { "term": "Alsace-Moselle", "definition": "Territoires annexés par l'Allemagne en 1871 (Alsace sauf Belfort, et nord-est de la Lorraine) ; ils deviennent le Reichsland d'Alsace-Lorraine jusqu'en 1918." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Napoléon III (1808-1873)", "definition": "Empereur des Français. Il soutient l'unité italienne, mais protège le pape ; sa diplomatie échoue face à Bismarck et sa défaite de 1870 entraîne la chute de l'Empire." },
+          { "term": "Camillo Cavour (1810-1861)", "definition": "Président du Conseil du royaume de Piémont-Sardaigne, artisan diplomatique de l'unité italienne, allié de Napoléon III." },
+          { "term": "Victor-Emmanuel II (1820-1878)", "definition": "Roi de Piémont-Sardaigne puis premier roi d'Italie (1861)." },
+          { "term": "Giuseppe Garibaldi (1807-1882)", "definition": "Révolutionnaire républicain né à Nice, chef de l'expédition des Mille (1860) qui conquiert le sud de l'Italie, qu'il remet au roi Victor-Emmanuel II." },
+          { "term": "Otto von Bismarck (1815-1898)", "definition": "Ministre-président de Prusse à partir de 1862, puis chancelier de l'Empire allemand (1871-1890). Il réalise l'unité allemande par trois guerres et une diplomatie habile." },
+          { "term": "Guillaume Ier (1797-1888)", "definition": "Roi de Prusse, proclamé empereur allemand (Kaiser) à Versailles le 18 janvier 1871." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Le Second Empire et l'unité italienne",
+        "subtitle": "1856-1870"
+      },
+      {
+        "type": "texte",
+        "title": "Une alliance avec le Piémont contre l'Autriche",
+        "text": "Vers 1850, l'Italie est divisée en plusieurs États : le royaume de Piémont-Sardaigne, seul État doté d'une constitution, la Lombardie-Vénétie dominée par l'Autriche, des duchés, les **États pontificaux** du pape et le royaume des Deux-Siciles. L'échec de 1848-1849 a montré que les Italiens ne pouvaient pas chasser l'Autriche seuls. Le ministre piémontais **Cavour** cherche donc un allié : le Piémont participe à la guerre de Crimée aux côtés de la France et du Royaume-Uni, ce qui lui permet de poser la question italienne au congrès de Paris (1856).\n\nNapoléon III, favorable au **principe des nationalités** et désireux de remettre en cause l'ordre de 1815, rencontre secrètement Cavour à **Plombières** (1858). En 1859, la France et le Piémont font la guerre à l'Autriche : victoires de **Magenta** et de **Solferino**. Mais Napoléon III, inquiet des pertes, de l'attitude de la Prusse et de l'hostilité des catholiques français, signe rapidement un armistice avec l'Autriche : le Piémont n'obtient que la **Lombardie**.\n\nEn échange de son aide, la France obtient **Nice et la Savoie** par le **traité de Turin** (24 mars 1860), ratifié par des **plébiscites** en avril. Pendant ce temps, les duchés et une partie des États du pape votent leur rattachement au Piémont, et **Garibaldi** conquiert le sud avec ses volontaires (**expédition des Mille**, 1860). Le **royaume d'Italie** est proclamé le 17 mars 1861. La **Vénétie** est rattachée en 1866. Mais Napoléon III, pour satisfaire les catholiques, maintient des troupes à **Rome** pour protéger le pape : il faut leur départ, provoqué par la guerre de 1870, pour que l'Italie prenne Rome (20 septembre 1870)."
+      },
+      {
+        "type": "partie",
+        "title": "La guerre de 1870, la chute de l'Empire et l'unité allemande",
+        "subtitle": "1862-1871"
+      },
+      {
+        "type": "texte",
+        "title": "Bismarck unifie l'Allemagne par le fer et le sang",
+        "text": "Après 1815, l'Allemagne est divisée en 39 États réunis dans une Confédération germanique dominée par l'Autriche. La **Prusse** s'impose comme puissance économique (union douanière du Zollverein, industrie de la Ruhr) et militaire. Devenu ministre-président en 1862, **Bismarck** affirme que les grandes questions ne seront pas tranchées par des discours mais « par le fer et par le sang ». Il mène trois guerres courtes : contre le **Danemark** (1864), contre l'**Autriche**, battue à **Sadowa** (1866), puis contre la **France** (1870-1871). En 1867, l'Allemagne du Nord est unie sous direction prussienne.\n\nNapoléon III reste neutre en 1866 en espérant des compensations territoriales, qu'il n'obtient pas. En 1870, la candidature d'un prince prussien au trône d'Espagne provoque une crise. Bismarck publie une version volontairement blessante d'un télégramme du roi de Prusse, la **dépêche d'Ems** (13 juillet). L'opinion française s'enflamme et la France déclare la guerre le **19 juillet 1870**, apparaissant comme l'agresseur. Les États allemands du Sud se rangent aux côtés de la Prusse.\n\nMal préparée, l'armée française est battue en Alsace et en Lorraine en août ; une armée est enfermée dans Metz. Le **2 septembre 1870**, l'empereur capitule à **Sedan** et est fait prisonnier. Le **4 septembre**, la **République** est proclamée à Paris et un **gouvernement de la Défense nationale** poursuit la guerre (Gambetta quitte Paris assiégé en ballon pour organiser des armées en province). Paris, assiégé à partir du 19 septembre, capitule fin janvier 1871.\n\nLe **18 janvier 1871**, dans la **galerie des Glaces** de Versailles, le roi de Prusse est proclamé **empereur allemand** : l'unité allemande est réalisée sur le sol du vaincu, ce qui est une humiliation pour la France. Le **traité de Francfort** (10 mai 1871) impose à la France la cession de l'**Alsace** (sauf Belfort) et du nord-est de la **Lorraine**, une indemnité de **5 milliards de francs-or** et l'occupation d'une partie du territoire jusqu'au paiement (1873). Des dizaines de milliers d'Alsaciens et de Mosellans choisissent de partir pour rester français. La perte de l'Alsace-Moselle nourrit en France l'**esprit de revanche**."
+      },
+      {
+        "type": "tableau",
+        "title": "Comparer les deux unités",
+        "columns": ["", "Unité italienne", "Unité allemande"],
+        "rows": [
+          ["État moteur", "Royaume de Piémont-Sardaigne", "Royaume de Prusse"],
+          ["Hommes clés", "Victor-Emmanuel II, Cavour, Garibaldi (Mazzini avant 1849)", "Guillaume Ier, Bismarck"],
+          ["Guerres", "1859 (avec la France contre l'Autriche), 1860 (Mille), 1866 (avec la Prusse contre l'Autriche)", "1864 (Danemark), 1866 (Autriche), 1870-1871 (France)"],
+          ["Diplomatie", "Alliance française (Plombières), cession de Nice et de la Savoie, plébiscites", "Isolement des adversaires, neutralité française en 1866, dépêche d'Ems"],
+          ["Rôle de la France", "Alliée décisive en 1859, mais protectrice du pape à Rome jusqu'en 1870", "Adversaire vaincue : sa défaite permet la proclamation du Reich"],
+          ["Aboutissement", "Royaume d'Italie (1861), Vénétie (1866), Rome capitale (1871)", "Empire allemand proclamé à Versailles le 18 janvier 1871"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Après 1849, les patriotes italiens et allemands comprennent qu'il faut l'appui d'un État fort et d'alliances.",
+          "Le Piémont s'allie à la France : la guerre de 1859 chasse l'Autriche de Lombardie.",
+          "La France reçoit Nice et la Savoie (1860) ; l'Italie s'unifie (1861-1870).",
+          "La Prusse de Bismarck écarte le Danemark puis l'Autriche (1864-1866) et unit l'Allemagne du Nord.",
+          "La dépêche d'Ems pousse la France à déclarer la guerre (1870) : défaite de Sedan, chute du Second Empire, République.",
+          "Proclamation de l'Empire allemand (1871) et traité de Francfort : perte de l'Alsace-Moselle, esprit de revanche et rivalité franco-allemande durable."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["Le rattachement de Nice et de la Savoie à la France", "Prévu à Plombières en échange de l'aide française, il est fixé par le traité de Turin (24 mars 1860) et ratifié par plébiscites en avril 1860 : à Nice, 25 743 oui contre 160 non ; en Savoie, 130 533 oui contre 235 non, dans des conditions qui laissaient peu de place au non. Trois départements sont créés (Savoie, Haute-Savoie, Alpes-Maritimes). Garibaldi, né à Nice, proteste.", "La diplomatie de Napoléon III : soutien au principe des nationalités, mais aussi recherche d'agrandissements pour la France ; l'usage du plébiscite pour légitimer une annexion."],
+          ["1871 : Bismarck et la proclamation du Reich", "Le 18 janvier 1871, pendant le siège de Paris, les princes allemands proclament Guillaume Ier empereur allemand dans la galerie des Glaces de Versailles, en présence de Bismarck.", "L'unité allemande se fait par la guerre, sous direction prussienne, et dans l'humiliation de la France : début d'un long antagonisme franco-allemand."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La France et la construction de nouveaux États en Europe (1856-1871) »",
+        "parts": [
+          { "title": "I. Le Second Empire, allié de l'unité italienne", "points": ["A. Napoléon III et le principe des nationalités ; l'alliance avec Cavour", "B. La guerre de 1859 et ses limites (Magenta, Solferino, armistice)", "C. Nice et la Savoie : une annexion ratifiée par plébiscite (1860)"] },
+          { "title": "II. Une diplomatie française dépassée par la Prusse", "points": ["A. Bismarck et l'unification par les guerres de 1864 et 1866", "B. Les hésitations de Napoléon III (neutralité de 1866, protection du pape à Rome)"] },
+          { "title": "III. 1870-1871 : la guerre qui fait l'Allemagne et défait l'Empire", "points": ["A. De la dépêche d'Ems à Sedan", "B. La chute de l'Empire et la proclamation de la République (4 septembre 1870)", "C. La proclamation du Reich à Versailles et le traité de Francfort"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "C'est la **France** qui déclare la guerre à la Prusse le 19 juillet 1870, après la dépêche d'Ems, et non l'inverse.",
+          "L'Empire allemand est proclamé à **Versailles**, en France, le 18 janvier 1871 : pas à Berlin.",
+          "Nice et la Savoie sont rattachées en **1860**, par le traité de Turin et des plébiscites : pas en 1859 ni en 1871.",
+          "L'unité italienne ne se fait pas d'un coup : 1859-1861 pour l'essentiel, 1866 pour la Vénétie, 1870 pour Rome.",
+          "Ces unités sont menées par des **monarchies** (Piémont, Prusse), pas par des républicains comme le rêvaient Mazzini ou les révolutionnaires de 1848."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Unité italienne : « **1859** on combat, **1860** on vote, **1861** on proclame ».",
+          "Les trois guerres de Bismarck : **Danemark 1864, Autriche 1866, France 1870** (une tous les deux à quatre ans).",
+          "Septembre 1870 : **2** Sedan, **4** République, **19** siège de Paris, **20** Rome italienne."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi Napoléon III aide-t-il le Piémont en 1859 ?", "answer": "Il se réclame du principe des nationalités et veut remettre en cause l'ordre de 1815, qui avait humilié la France. Il souhaite aussi affaiblir l'Autriche, accroître l'influence française en Italie et obtenir des compensations territoriales : Nice et la Savoie, promises à Plombières en 1858 et obtenues en 1860." },
+          { "question": "Explique comment Nice et la Savoie deviennent françaises.", "answer": "En échange de l'aide militaire française contre l'Autriche, le Piémont cède Nice et la Savoie par le traité de Turin (24 mars 1860). L'annexion est ratifiée par des plébiscites en avril 1860, avec une écrasante majorité de oui, dans des conditions qui laissaient peu de place au non. Trois départements sont créés : Savoie, Haute-Savoie, Alpes-Maritimes." },
+          { "question": "Montre que l'unité allemande se fait par la guerre et la diplomatie.", "answer": "Par la guerre : Bismarck mène trois guerres victorieuses contre le Danemark (1864), l'Autriche (1866, Sadowa) et la France (1870-1871, Sedan). Par la diplomatie : il isole ses adversaires, obtient la neutralité française en 1866, puis utilise la dépêche d'Ems pour que la France déclare la guerre et apparaisse comme l'agresseur, ce qui pousse les États du Sud à rejoindre la Prusse. L'Empire est proclamé à Versailles le 18 janvier 1871." },
+          { "question": "Quelles sont les conséquences de la guerre de 1870-1871 pour la France ?", "answer": "Politiques : chute du Second Empire après Sedan et proclamation de la République le 4 septembre 1870. Territoriales : par le traité de Francfort (10 mai 1871), perte de l'Alsace (sauf Belfort) et du nord-est de la Lorraine. Financières : indemnité de 5 milliards de francs-or et occupation jusqu'au paiement. Durables : humiliation de la proclamation du Reich à Versailles, esprit de revanche et rivalité franco-allemande." },
+          { "question": "Question problématisée : la France a-t-elle favorisé ou subi la construction de nouveaux États en Europe entre 1859 et 1871 ?", "answer": "Introduction : présenter le principe des nationalités et les unités italienne et allemande. Partie 1, la France favorise l'unité italienne : alliance avec le Piémont, guerre de 1859, gains de Nice et de la Savoie (1860), mais limites (armistice rapide, protection du pape). Partie 2, la France subit l'unité allemande : diplomatie hésitante face à Bismarck, guerre de 1870, Sedan, proclamation du Reich à Versailles, traité de Francfort. Conclusion : la politique des nationalités de Napoléon III s'est retournée contre la France, qui perd l'Alsace-Moselle et voit naître à ses frontières une grande puissance rivale." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Par quel traité Nice et la Savoie sont-elles cédées à la France ?", "choix": ["Le traité de Francfort", "Le traité de Vienne", "Le traité de Turin", "Le traité de Versailles"], "reponse": 2, "explication": "Le traité de Turin (24 mars 1860) est ratifié par des plébiscites en avril 1860." },
+    { "question": "Quelles batailles de 1859 opposent les Franco-Piémontais aux Autrichiens ?", "choix": ["Magenta et Solferino", "Sadowa et Sedan", "Austerlitz et Iéna", "Valmy et Jemmapes"], "reponse": 0, "explication": "Ces victoires permettent au Piémont d'obtenir la Lombardie." },
+    { "question": "Qui dirige la politique prussienne qui mène à l'unité allemande ?", "choix": ["Metternich", "Cavour", "Guillaume II", "Bismarck"], "reponse": 3, "explication": "Ministre-président de Prusse à partir de 1862, Bismarck mène trois guerres victorieuses." },
+    { "question": "Où l'Empire allemand est-il proclamé le 18 janvier 1871 ?", "choix": ["À Berlin", "Dans la galerie des Glaces du château de Versailles", "À Francfort", "À Sedan"], "reponse": 1, "explication": "La proclamation à Versailles, en plein siège de Paris, humilie la France." },
+    { "question": "Que se passe-t-il le 4 septembre 1870 ?", "choix": ["La capitulation de Sedan", "La signature du traité de Francfort", "La proclamation de la République à Paris", "La déclaration de guerre"], "reponse": 2, "explication": "Deux jours après Sedan, la République est proclamée et un gouvernement de la Défense nationale se forme." },
+    { "question": "Que perd la France par le traité de Francfort (1871) ?", "choix": ["Nice et la Savoie", "L'Alsace (sauf Belfort) et une partie de la Lorraine", "L'Algérie", "La Corse"], "reponse": 1, "explication": "Elle perd l'Alsace-Moselle et doit payer 5 milliards de francs-or." },
+    { "question": "Quel chef de volontaires conquiert le sud de l'Italie en 1860 ?", "choix": ["Garibaldi", "Mazzini", "Victor-Emmanuel II", "Cavour"], "reponse": 0, "explication": "L'expédition des Mille de Garibaldi conquiert la Sicile et Naples, remises ensuite au roi Victor-Emmanuel II." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La France dans l'Europe des nationalités (1848-1871)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lyceeg1histoiretheme2franceeuropenationalitespolitiquessociete-1848-1871pdf-96450.pdf" },
+    { "titre": "Traité de Turin de 1860 (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Traité_de_Turin_(1860)" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

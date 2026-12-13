@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "physique-chimie/fluide-au-repos-pression",
+  "titre": "Description d'un fluide au repos : pression et forces pressantes",
+  "theme": "Mouvement et interactions",
+  "resume": "Masse volumique, pression et température d'un fluide et leur interprétation microscopique, loi de Mariotte, force pressante F = P × S et loi fondamentale de la statique des fluides.",
+  "dureeMin": 40,
+  "motsCles": ["fluide", "pression", "masse volumique", "température", "loi de Mariotte", "force pressante", "statique des fluides", "pascal", "plongée", "pression atmosphérique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un fluide (liquide ou gaz) au repos se décrit à l'échelle macroscopique par sa **masse volumique** ρ, sa **pression** P et sa **température** T.",
+          "À l'échelle microscopique, la **pression** vient des **chocs** des entités sur les parois ; la **température** traduit l'**agitation** des entités (plus elles s'agitent, plus T est élevée).",
+          "**Loi de Mariotte** : pour une quantité de gaz donnée, à température constante, **P × V = constante**.",
+          "Un fluide exerce sur une surface plane une **force pressante** perpendiculaire à la surface, dirigée du fluide vers la surface, de valeur **F = P × S**.",
+          "**Loi fondamentale de la statique des fluides** (fluide incompressible au repos, axe z vers le haut) : **P₂ − P₁ = ρ × g × (z₁ − z₂)**. La pression augmente avec la profondeur."
+        ]
+      },
+      { "type": "partie", "title": "Grandeurs de description d'un fluide", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire et unités",
+        "items": [
+          { "term": "Fluide", "definition": "Milieu qui peut s'écouler et prendre la forme de son récipient : liquides et gaz." },
+          { "term": "Masse volumique ρ", "definition": "ρ = m / V, en kg·m⁻³. Eau liquide : 1,0 × 10³ kg·m⁻³ ; air au niveau de la mer : environ 1,2 kg·m⁻³." },
+          { "term": "Pression P", "definition": "Grandeur en pascals (Pa), 1 Pa = 1 N·m⁻². Autres unités : 1 hPa = 100 Pa ; 1 bar = 10⁵ Pa. Pression atmosphérique normale : 1,013 × 10⁵ Pa = 1 013 hPa." },
+          { "term": "Température T", "definition": "En kelvins (K) dans les lois physiques : T(K) = θ(°C) + 273,15. Le zéro absolu (0 K) correspond à l'absence d'agitation des entités." },
+          { "term": "Fluide incompressible", "definition": "Fluide dont la masse volumique ne change pratiquement pas avec la pression : c'est le cas des liquides, pas des gaz." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Du microscopique au macroscopique",
+        "columns": ["Grandeur macroscopique", "Interprétation microscopique"],
+        "rows": [
+          ["Masse volumique", "nombre et masse des entités contenues dans un volume donné ; les entités sont très proches dans un liquide, très éloignées dans un gaz"],
+          ["Pression", "chocs des entités sur la paroi : plus les chocs sont nombreux et violents, plus la pression est grande"],
+          ["Température", "agitation désordonnée des entités : plus la vitesse moyenne des entités est grande, plus la température est élevée"]
+        ]
+      },
+      { "type": "partie", "title": "Le comportement d'un gaz : la loi de Mariotte", "subtitle": "" },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Loi de Mariotte",
+        "text": "Pour une quantité de matière de gaz fixée et à température constante, le produit de la pression par le volume reste constant : P × V = constante, donc P₁ × V₁ = P₂ × V₂. Si on divise le volume par 2, la pression double. La loi est bien vérifiée aux pressions modérées.",
+        "example": "Une seringue bouchée contient 60 mL d'air à 1,0 × 10⁵ Pa. On enfonce le piston jusqu'à 40 mL sans changer la température : P₂ = 1,0 × 10⁵ × 60 / 40 = 1,5 × 10⁵ Pa."
+      },
+      {
+        "type": "texte",
+        "title": "Interprétation microscopique",
+        "text": "Quand on réduit le volume d'un gaz à température constante, les entités gardent la même agitation, mais elles sont plus serrées : elles frappent les parois plus souvent. La pression augmente.\n\nPour tester la loi, on peut relier une seringue à un capteur de pression (par exemple piloté par un microcontrôleur) et tracer P en fonction de 1/V : on obtient une droite passant par l'origine."
+      },
+      { "type": "partie", "title": "Forces pressantes et statique des fluides", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Les relations du chapitre",
+        "items": [
+          { "formula": "F = P × S", "legend": "Force pressante (N) exercée par un fluide à la pression P (Pa) sur une surface plane d'aire S (m²). Elle est perpendiculaire à la surface et dirigée du fluide vers la surface." },
+          { "formula": "P × V = constante", "legend": "Loi de Mariotte (gaz, n et T constants). P et V peuvent être dans n'importe quelle unité, pourvu qu'on garde la même des deux côtés." },
+          { "formula": "P₂ − P₁ = ρ × g × (z₁ − z₂)", "legend": "Loi fondamentale de la statique des fluides (liquide au repos). ρ en kg·m⁻³ ; g = 9,81 N·kg⁻¹ ; altitudes z en m sur un axe orienté vers le haut ; pressions en Pa." },
+          { "formula": "P = P_atm + ρ × g × h", "legend": "Cas particulier : pression à la profondeur h sous la surface libre d'un liquide en contact avec l'atmosphère." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Utiliser la loi fondamentale de la statique des fluides",
+        "steps": [
+          "Je fais un schéma avec un axe z vertical orienté vers le haut et je place les deux points 1 et 2.",
+          "Je vérifie que le fluide est un liquide au repos (incompressible) et que les deux points sont dans le même liquide.",
+          "J'écris P₂ − P₁ = ρ × g × (z₁ − z₂) : le point le plus bas a la pression la plus grande.",
+          "Je remplace par les valeurs en unités SI et je conclus."
+        ],
+        "example": "Un plongeur est à 10 m sous la surface d'un lac (ρ = 1,0 × 10³ kg·m⁻³, P_atm = 1,013 × 10⁵ Pa). P = 1,013 × 10⁵ + 1,0 × 10³ × 9,81 × 10 ≈ 1,99 × 10⁵ Pa, soit environ 2 bar : la pression a presque doublé. Dans l'eau, la pression augmente d'environ 1 bar tous les 10 m."
+      },
+      {
+        "type": "exemple",
+        "title": "Force pressante sur un hublot",
+        "statement": "Un hublot circulaire de 20 cm de diamètre équipe un sous-marin à 100 m de profondeur dans l'eau de mer (ρ = 1 025 kg·m⁻³). L'intérieur est à la pression atmosphérique. Calculer la force pressante résultante sur le hublot.",
+        "solution": "La pression atmosphérique s'exerce des deux côtés : seule compte la différence ΔP = ρ × g × h = 1 025 × 9,81 × 100 ≈ 1,01 × 10⁶ Pa. Aire : S = π × (0,10)² ≈ 3,14 × 10⁻² m². Force résultante : F = ΔP × S ≈ 1,01 × 10⁶ × 3,14 × 10⁻² ≈ 3,2 × 10⁴ N, dirigée vers l'intérieur du sous-marin. C'est le poids d'une masse d'environ 3 tonnes."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Dans F = P × S, la surface est en **m²** : 1 cm² = 10⁻⁴ m².",
+          "La loi de la statique des fluides s'applique à un **liquide au repos** ; pour un gaz, on ne peut l'utiliser que sur de faibles dénivellations.",
+          "La pression ne dépend que de la **profondeur**, pas de la forme du récipient ni de la quantité totale de liquide.",
+          "Dans la loi de Mariotte, la **température** et la **quantité de gaz** doivent rester constantes (pas de fuite).",
+          "Avec un axe z orienté vers le **bas**, le signe change : vérifie toujours que la pression augmente quand on descend."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Un plongeur en apnée a 6,0 L d'air dans les poumons en surface (P = 1,0 bar). Quel serait ce volume à 20 m de profondeur en mer, où la pression vaut environ 3,0 bar (température constante) ?", "answer": "Loi de Mariotte : V₂ = P₁ × V₁ / P₂ = 1,0 × 6,0 / 3,0 = 2,0 L. Le volume d'air est divisé par 3. Inversement, en remontant, l'air se dilate : un plongeur en bouteille doit expirer pendant la remontée." },
+          { "question": "Un capteur placé au fond d'une piscine indique 1,50 × 10⁵ Pa ; la pression atmosphérique vaut 1,013 × 10⁵ Pa. Quelle est la profondeur de la piscine ? (ρ = 1,0 × 10³ kg·m⁻³)", "answer": "ρ × g × h = P − P_atm, donc h = (1,50 × 10⁵ − 1,013 × 10⁵) / (1,0 × 10³ × 9,81) ≈ 4,96 m, soit environ 5,0 m." },
+          { "question": "Quelle force la pression atmosphérique exerce-t-elle sur une vitre de 1,0 m² ? Pourquoi la vitre ne se brise-t-elle pas ?", "answer": "F = P × S = 1,013 × 10⁵ × 1,0 ≈ 1,0 × 10⁵ N, l'équivalent du poids d'une masse de 10 tonnes. La vitre ne casse pas car l'air de l'autre côté exerce une force pressante de même valeur et de sens opposé : les deux forces se compensent." },
+          { "question": "Deux points d'un même lac sont situés à 2,0 m l'un au-dessus de l'autre. Calculer leur différence de pression.", "answer": "ΔP = ρ × g × Δz = 1,0 × 10³ × 9,81 × 2,0 ≈ 2,0 × 10⁴ Pa, le point le plus bas ayant la pression la plus élevée." },
+          { "question": "Expliquer à l'échelle microscopique pourquoi la pression d'un pneu augmente quand il s'échauffe après un long trajet (volume presque constant).", "answer": "En s'échauffant, les entités du gaz s'agitent plus vite. Elles frappent la paroi du pneu plus souvent et plus violemment, donc la force pressante par unité de surface, c'est-à-dire la pression, augmente. La loi de Mariotte ne s'applique pas ici, car la température varie." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "1 bar vaut :", "choix": ["100 Pa", "10⁵ Pa", "1 013 Pa", "10³ Pa"], "reponse": 1, "explication": "1 bar = 10⁵ Pa ; la pression atmosphérique normale vaut 1,013 bar." },
+    { "question": "À température constante, si on divise par 2 le volume d'un gaz enfermé, sa pression :", "choix": ["est divisée par 2", "ne change pas", "double", "est multipliée par 4"], "reponse": 2, "explication": "Loi de Mariotte : P × V = constante." },
+    { "question": "Une pression de 2,0 × 10⁵ Pa s'exerce sur une surface de 0,50 m². La force pressante vaut :", "choix": ["1,0 × 10⁵ N", "4,0 × 10⁵ N", "2,5 × 10⁻⁶ N", "2,0 × 10⁵ N"], "reponse": 0, "explication": "F = P × S = 2,0 × 10⁵ × 0,50 = 1,0 × 10⁵ N." },
+    { "question": "Dans l'eau, la pression augmente d'environ 1 bar tous les :", "choix": ["1 m", "100 m", "1 km", "10 m"], "reponse": 3, "explication": "ρ × g × h = 10⁵ Pa pour h = 10⁵ / (1 000 × 9,81) ≈ 10 m." },
+    { "question": "La pression d'un gaz s'interprète au niveau microscopique par :", "choix": ["les chocs des entités sur les parois", "la masse des entités", "la couleur du gaz", "la taille du récipient seulement"], "reponse": 0, "explication": "Les entités en mouvement frappent les parois et exercent sur elles une force." },
+    { "question": "Pour un liquide au repos, la pression en un point dépend :", "choix": ["de la forme du récipient", "de la profondeur du point", "du volume total de liquide", "de la surface libre"], "reponse": 1, "explication": "P = P_atm + ρ g h : seule la profondeur compte (pour un liquide donné)." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Loi de Boyle-Mariotte (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_de_Boyle-Mariotte" },
+    { "titre": "Hydrostatique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Hydrostatique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

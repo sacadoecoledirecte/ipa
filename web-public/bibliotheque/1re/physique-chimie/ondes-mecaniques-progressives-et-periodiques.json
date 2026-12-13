@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "id": "physique-chimie/ondes-mecaniques-progressives-et-periodiques",
+  "titre": "Ondes mécaniques progressives et périodiques",
+  "theme": "Ondes et signaux",
+  "resume": "Propagation d'une perturbation dans un milieu matériel, célérité et retard, localisation d'une source, ondes périodiques et sinusoïdales, double périodicité, relation λ = v × T, avec une simulation en Python.",
+  "dureeMin": 50,
+  "motsCles": ["onde mécanique", "onde progressive", "célérité", "retard", "onde périodique", "période", "fréquence", "longueur d'onde", "onde sinusoïdale", "ondes sismiques"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **onde mécanique progressive** est la propagation d'une **perturbation** dans un **milieu matériel**, avec transport d'**énergie** mais **sans transport de matière**.",
+          "La **célérité** v est la vitesse de propagation de la perturbation : **v = d / Δt**. Elle dépend du **milieu** (nature, température, tension d'une corde…).",
+          "Un point situé à la distance d de la source reproduit le mouvement de la source avec un **retard τ = d / v**.",
+          "Une onde **périodique** possède une **double périodicité** : temporelle (**période T**, en s) et spatiale (**longueur d'onde λ**, en m).",
+          "**λ = v × T = v / f** : la longueur d'onde est la distance parcourue par l'onde pendant une période. Elle dépend de la source (f) et du milieu (v)."
+        ]
+      },
+      { "type": "partie", "title": "Ondes mécaniques progressives", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Onde mécanique", "definition": "Propagation d'une perturbation (déformation, variation de pression) de proche en proche dans un milieu matériel : elle ne peut pas se propager dans le vide. Exemples : son, houle, ondes sismiques, onde le long d'une corde." },
+          { "term": "Onde transversale", "definition": "Les points du milieu se déplacent perpendiculairement à la direction de propagation (corde, surface de l'eau, ondes sismiques S)." },
+          { "term": "Onde longitudinale", "definition": "Les points du milieu se déplacent parallèlement à la direction de propagation (son, ressort comprimé, ondes sismiques P)." },
+          { "term": "Célérité v", "definition": "Vitesse de propagation de l'onde, en m·s⁻¹. À ne pas confondre avec la vitesse des points du milieu, qui oscillent sur place." },
+          { "term": "Retard τ", "definition": "Durée mise par la perturbation pour aller de la source (ou d'un point A) à un point B : τ = AB / v." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un modèle pour comprendre la propagation",
+        "text": "Imaginons une rangée de petites masses reliées par des ressorts. Si l'on déplace la première masse, elle tire ou pousse sa voisine, qui agit à son tour sur la suivante, et ainsi de suite : la perturbation avance de proche en proche, mais chaque masse revient ensuite près de sa position de départ.\n\nC'est ainsi qu'un bouchon posé sur l'eau monte et descend au passage d'une vague sans être emporté, et que les molécules d'air oscillent autour de leur position quand un son passe. La célérité dépend de la facilité avec laquelle le milieu transmet la perturbation : le son va plus vite dans l'eau (environ 1 500 m·s⁻¹) et dans l'acier (environ 5 000 m·s⁻¹) que dans l'air (environ 340 m·s⁻¹ à 20 °C)."
+      },
+      {
+        "type": "formules",
+        "title": "Formules",
+        "items": [
+          { "formula": "v = d / Δt", "legend": "v : célérité (m·s⁻¹) ; d : distance parcourue par la perturbation (m) ; Δt : durée de propagation (s)." },
+          { "formula": "τ = d / v", "legend": "Retard d'un point situé à la distance d de la source." },
+          { "formula": "f = 1 / T", "legend": "Fréquence (Hz) et période (s) d'une onde périodique." },
+          { "formula": "λ = v × T = v / f", "legend": "Longueur d'onde (m), distance parcourue par l'onde pendant une période." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Localiser la source d'une onde (séisme, écho)",
+        "steps": [
+          "Je repère les deux signaux et je mesure le décalage temporel entre eux.",
+          "J'exprime les durées de propagation avec t = d / v.",
+          "J'écris la relation entre le décalage mesuré et la distance inconnue.",
+          "Je résous et je vérifie l'ordre de grandeur."
+        ],
+        "example": "Une station sismique enregistre les ondes P (v_P = 6,0 km·s⁻¹) puis, 20 s plus tard, les ondes S (v_S = 3,5 km·s⁻¹). Δt = d / v_S − d / v_P, donc d = Δt / (1/v_S − 1/v_P) = 20 / (1/3,5 − 1/6,0) ≈ 20 / 0,119 ≈ 1,7 × 10² km. Avec trois stations, on localise l'épicentre. Pour un écho (sonar, échographie), l'onde fait l'aller-retour : d = v × Δt / 2."
+      },
+      { "type": "partie", "title": "Ondes périodiques et sinusoïdales", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Deux représentations d'une onde périodique",
+        "columns": ["", "Représentation temporelle", "Représentation spatiale"],
+        "rows": [
+          ["Ce que l'on trace", "l'élongation d'un point donné en fonction du temps", "l'élongation de tous les points à un instant donné (une « photographie »)"],
+          ["Axe horizontal", "temps t (s)", "position x (m)"],
+          ["Motif qui se répète tous les…", "T, la période", "λ, la longueur d'onde"],
+          ["Obtenue avec", "un capteur et une interface, un oscilloscope, un smartphone", "une photo de la corde, de la surface de l'eau"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer T, λ et v à partir de représentations",
+        "steps": [
+          "Sur la représentation temporelle, je mesure la durée de plusieurs motifs (par exemple 5 T) et je divise, pour plus de précision.",
+          "Sur la représentation spatiale, je mesure la distance de plusieurs motifs (par exemple 3 λ) et je divise.",
+          "Je calcule v = λ / T (ou λ × f).",
+          "Je vérifie la cohérence avec la célérité attendue dans le milieu."
+        ],
+        "example": "Deux récepteurs d'ultrasons (f = 40,0 kHz) sont d'abord placés côte à côte : leurs signaux sont en phase. On éloigne l'un d'eux : les signaux se retrouvent en phase dix fois de suite, pour un déplacement total de 8,5 cm. Donc 10 λ = 8,5 cm, λ = 8,5 mm, et v = λ × f = 8,5 × 10⁻³ × 4,00 × 10⁴ = 3,4 × 10² m·s⁻¹ : c'est bien la célérité du son dans l'air."
+      },
+      {
+        "type": "code",
+        "title": "Capacité numérique : simuler la propagation d'une onde sinusoïdale",
+        "language": "python",
+        "code": "from math import sin, pi\n\nA = 2.0        # amplitude (cm)\nT = 0.50       # période (s)\nv = 2.4        # célérité (m/s)\nlam = v * T    # longueur d'onde (m)\nprint(\"longueur d'onde :\", lam, \"m\")\n\ndef source(t):\n    \"\"\"Élongation de la source S (en cm) à la date t (en s).\"\"\"\n    if t < 0:\n        return 0.0          # la perturbation n'est pas encore partie\n    return A * sin(2 * pi * t / T)\n\ndef point(x, t):\n    \"\"\"Élongation d'un point situé à x mètres de S : il reproduit le mouvement de S avec le retard x / v.\"\"\"\n    return source(t - x / v)\n\nfor x in [0.0, 0.3, 0.6, 0.9, 1.2, 3.0]:\n    print(\"x =\", x, \"m : y =\", round(point(x, 1.0), 2) + 0.0, \"cm à t = 1,0 s\")",
+        "explanation": "La fonction point traduit l'idée essentielle : chaque point refait le mouvement de la source avec le retard x / v. Le programme affiche λ = 1.2 m, puis à t = 1,0 s : y = 0.0 ; −2.0 ; 0.0 ; 2.0 ; 0.0 cm pour x = 0 ; 0,3 ; 0,6 ; 0,9 ; 1,2 m. Les points distants de λ = 1,2 m (x = 0 et x = 1,2 m) vibrent de la même façon : c'est la périodicité spatiale. Le point à 3,0 m reste immobile : la perturbation, qui a besoin de 3,0 / 2,4 = 1,25 s, ne l'a pas encore atteint."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Une onde transporte de l'**énergie**, pas de **matière** : le bouchon ne suit pas la vague.",
+          "La **fréquence** est imposée par la source et ne change pas quand l'onde change de milieu ; c'est la célérité, donc λ, qui change.",
+          "Ne confonds pas les deux graphiques : sur l'un on lit une **période** (en s), sur l'autre une **longueur d'onde** (en m).",
+          "Pour un écho, la distance parcourue est un **aller-retour** : d = v × Δt / 2.",
+          "Convertis les fréquences : 40 kHz = 4,0 × 10⁴ Hz ; 5 MHz = 5 × 10⁶ Hz."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "On voit un éclair, puis on entend le tonnerre 3,0 s plus tard. À quelle distance est l'orage ? (v_son = 340 m·s⁻¹ ; la lumière arrive quasi instantanément)", "answer": "d = v × Δt = 340 × 3,0 ≈ 1,0 × 10³ m, soit environ 1 km." },
+          { "question": "Un sonar émet des ultrasons dans l'eau (v = 1 500 m·s⁻¹) et reçoit l'écho du fond 80 ms plus tard. Quelle est la profondeur ?", "answer": "Aller-retour : d = v × Δt / 2 = 1 500 × 0,080 / 2 = 60 m." },
+          { "question": "Calculer la longueur d'onde d'un la₃ (440 Hz) dans l'air (340 m·s⁻¹), puis dans l'eau (1 500 m·s⁻¹).", "answer": "Air : λ = v / f = 340 / 440 ≈ 0,77 m. Eau : λ = 1 500 / 440 ≈ 3,4 m. La fréquence est la même, la longueur d'onde change avec le milieu." },
+          { "question": "En mer, des crêtes de houle distantes de 60 m passent devant une bouée toutes les 8,0 s. Calculer la célérité de la houle.", "answer": "λ = 60 m (distance entre deux crêtes) et T = 8,0 s. v = λ / T = 60 / 8,0 = 7,5 m·s⁻¹." },
+          { "question": "Une sonde d'échographie émet des ultrasons à 5,0 MHz dans les tissus mous (v ≈ 1 540 m·s⁻¹). Calculer la longueur d'onde.", "answer": "λ = v / f = 1 540 / (5,0 × 10⁶) ≈ 3,1 × 10⁻⁴ m = 0,31 mm. Une longueur d'onde aussi petite permet de distinguer des détails fins." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Une onde mécanique progressive transporte :", "choix": ["de la matière", "de l'énergie sans transport de matière", "de la matière et de l'énergie", "uniquement de la lumière"], "reponse": 1, "explication": "Les points du milieu oscillent sur place ; seule l'énergie se propage." },
+    { "question": "Une onde mécanique peut-elle se propager dans le vide ?", "choix": ["Oui, toujours", "Oui, si elle est sinusoïdale", "Seulement le son", "Non, elle a besoin d'un milieu matériel"], "reponse": 3, "explication": "La perturbation se transmet de proche en proche entre les entités du milieu." },
+    { "question": "La relation entre longueur d'onde, célérité et période est :", "choix": ["λ = v / T", "λ = T / v", "λ = v × T", "λ = v + T"], "reponse": 2, "explication": "λ est la distance parcourue pendant une période : λ = v × T." },
+    { "question": "Sur la représentation spatiale d'une onde périodique, la distance entre deux crêtes successives est :", "choix": ["la longueur d'onde", "la période", "l'amplitude", "la célérité"], "reponse": 0, "explication": "La périodicité spatiale est la longueur d'onde λ." },
+    { "question": "Quand un son passe de l'air dans l'eau, ce qui ne change pas est :", "choix": ["la célérité", "la longueur d'onde", "la fréquence", "le retard"], "reponse": 2, "explication": "La fréquence est imposée par la source." },
+    { "question": "Un point est situé à 680 m d'une source sonore (v = 340 m·s⁻¹). Son retard est :", "choix": ["0,50 s", "2,0 s", "340 s", "1,0 s"], "reponse": 1, "explication": "τ = d / v = 680 / 340 = 2,0 s." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Onde mécanique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Onde_m%C3%A9canique" },
+    { "titre": "Longueur d'onde (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Longueur_d%27onde" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

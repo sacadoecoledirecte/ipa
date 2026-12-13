@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "allemand/axe-2-diversite-et-inclusion",
+  "titre": "Axe 2 : Diversité et inclusion",
+  "theme": "Axes culturels",
+  "resume": "Le vivre-ensemble à l'allemande : modes de vie alternatifs, place des personnes handicapées, État social et associations, droits des minorités sexuelles et de genre. Vocabulaire traduit, repères culturels vérifiés, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["diversité et inclusion", "Zusammenleben", "Inklusion", "barrierefrei", "Contergan", "Grundgesetz", "Sozialstaat", "Verein", "Kreuzberg", "Ehe für alle", "Paragraf 175", "Wohngemeinschaft"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Das Zusammenleben** (le vivre-ensemble) repose, dans l'esprit des Lumières, sur la **tolérance**, l'accueil de la **diversité** et l'**inclusion** de chacun.",
+        "Quatre objets d'étude possibles : **Alternativ leben** (modes de vie alternatifs) ; la place des **personnes handicapées** ; **Grundgesetz et Vereinswesen**, garants d'une solidarité à l'allemande ; les **droits des minorités sexuelles et de genre**.",
+        "Repères à connaître : la **Loi fondamentale** de 1949 (art. 1 : la dignité humaine ; art. 3 : l'égalité), les assurances sociales de **Bismarck** (années 1880), le scandale du **Contergan** (1961), **Aktion Mensch**, **Kreuzberg**, le **paragraphe 175** (aboli en 1994) et le **mariage pour tous** (2017).",
+        "Pour en parler : **ich finde es wichtig, dass …**, **es ist eine Schande, dass …**, le **passif** (die Ehe für alle wurde 2017 eingeführt) et les **relatives** (Menschen, die im Rollstuhl sitzen)."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**Wie inklusiv ist die deutsche Gesellschaft?** L'Allemagne s'est construite après 1945 contre les crimes du nazisme, qui avait persécuté les personnes handicapées, homosexuelles, juives, roms… La Loi fondamentale place la **dignité humaine** au premier article. Mais l'inclusion reste un combat : accessibilité, discriminations, gentrification des quartiers alternatifs." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Wortschatz" },
+      { "type": "definitions", "title": "Vivre autrement", "items": [
+        { "term": "alternativ / bürgerlich / spießig", "definition": "alternatif / bourgeois, conventionnel / petit-bourgeois, étriqué (familier)." },
+        { "term": "die Wohngemeinschaft (WG)", "definition": "la colocation : très répandue chez les étudiants. **Das Wohnprojekt** : le projet d'habitat collectif." },
+        { "term": "die Hausbesetzung / ein Haus besetzen", "definition": "le squat / occuper un immeuble vide. **Der Hausbesetzer** : le squatteur." },
+        { "term": "das Szeneviertel (-)", "definition": "le quartier branché, alternatif. **Die Szene** : le milieu (alternatif, artistique, de la nuit)." },
+        { "term": "die Gentrifizierung", "definition": "la gentrification : un quartier populaire devient cher, les habitants modestes doivent partir." },
+        { "term": "aus dem bürgerlichen Leben aus/steigen", "definition": "quitter la vie conventionnelle. **Der Aussteiger** : celui qui « décroche » pour vivre autrement." }
+      ] },
+      { "type": "definitions", "title": "Handicap et solidarité", "items": [
+        { "term": "Menschen mit Behinderung", "definition": "les personnes handicapées (expression respectueuse aujourd'hui). **Eine Behinderung haben** : avoir un handicap." },
+        { "term": "der Rollstuhl (¨-e) / gehörlos / blind", "definition": "le fauteuil roulant / sourd / aveugle. **Im Rollstuhl sitzen** : être en fauteuil." },
+        { "term": "barrierefrei", "definition": "accessible, sans obstacle (bâtiments, transports, sites internet)." },
+        { "term": "die Inklusion", "definition": "l'inclusion : la société s'adapte pour que chacun participe pleinement (à l'école, au travail…)." },
+        { "term": "selbstbestimmt leben", "definition": "vivre de façon autonome, décider soi-même de sa vie." },
+        { "term": "der Sozialstaat / die Sozialversicherung", "definition": "l'État social / la sécurité sociale. **Das Kindergeld** : les allocations familiales." },
+        { "term": "der Verein (-e) / das Ehrenamt", "definition": "l'association / le bénévolat. **Ehrenamtlich arbeiten** : travailler bénévolement." },
+        { "term": "die Würde / die Gleichberechtigung", "definition": "la dignité / l'égalité des droits." }
+      ] },
+      { "type": "definitions", "title": "Droits et discriminations", "items": [
+        { "term": "diskriminieren / ausgrenzen", "definition": "discriminer / exclure. **Diskriminierungen erleben** : subir des discriminations." },
+        { "term": "rechtlich anerkannt werden", "definition": "être reconnu par la loi. **Um seine Rechte kämpfen** : se battre pour ses droits." },
+        { "term": "gleichgeschlechtlich", "definition": "de même sexe. **Die Ehe für alle** : le mariage pour tous." },
+        { "term": "schwul / lesbisch / queer", "definition": "gay / lesbienne / queer. **Die LGBTQIA+ Gemeinschaft** : la communauté LGBTQIA+." },
+        { "term": "der CSD (Christopher Street Day)", "definition": "nom allemand des marches des fiertés, en souvenir des émeutes de Stonewall (New York, 1969)." },
+        { "term": "fortschrittlich / rückständig", "definition": "progressiste / arriéré." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Das muss man wissen" },
+      { "type": "definitions", "title": "Modes de vie alternatifs", "items": [
+        { "term": "Les « nouveaux mouvements sociaux »", "definition": "Dans les années 1970, écologistes, féministes, pacifistes et squatteurs inventent une culture alternative : colocations, crèches autogérées, fermes collectives, écovillages." },
+        { "term": "Kreuzberg (Berlin)", "definition": "Quartier de Berlin-Ouest longé par le Mur, habité par des ouvriers immigrés (notamment turcs) et des artistes. Au début des années 1980, de nombreux immeubles vides y sont squattés. Devenu **Szeneviertel**, il est aujourd'hui touché par la **gentrification**, comme Plagwitz à Leipzig ou la Neustadt de Dresde." }
+      ] },
+      { "type": "definitions", "title": "Le handicap", "items": [
+        { "term": "Sous le nazisme", "definition": "Stérilisations forcées dès 1933, puis meurtre de personnes handicapées (« Aktion T4 » : plus de 70 000 victimes en 1940-1941). Cette mémoire pèse sur la politique d'inclusion d'aujourd'hui." },
+        { "term": "Le scandale du Contergan", "definition": "Ce somnifère, vendu à partir de 1957, était donné aussi aux femmes enceintes : plusieurs milliers d'enfants naissent avec de graves malformations. Il est retiré du marché en **novembre 1961**." },
+        { "term": "Aktion Mensch", "definition": "Créée en 1964 par la chaîne ZDF sous le nom d'**Aktion Sorgenkind**, rebaptisée en 2000. Grâce à une loterie, elle finance des milliers de projets pour l'inclusion." },
+        { "term": "Art. 3 du Grundgesetz", "definition": "Depuis 1994 : « Niemand darf wegen seiner Behinderung benachteiligt werden. » L'Allemagne applique aussi depuis 2009 la convention de l'ONU relative aux droits des personnes handicapées." },
+        { "term": "Ludwig Guttmann", "definition": "Neurologue juif allemand réfugié en Angleterre en 1939, il organise en 1948 les jeux de Stoke Mandeville pour des blessés médullaires : l'origine des **Jeux paralympiques**." },
+        { "term": "Vorstadtkrokodile", "definition": "Roman jeunesse de Max von der Grün (1976), adapté au cinéma en 2009 : une bande d'enfants accepte Kai, un garçon en fauteuil roulant, qui les aide à résoudre une enquête." }
+      ] },
+      { "type": "definitions", "title": "La solidarité à l'allemande", "items": [
+        { "term": "Das Grundgesetz (23 mai 1949)", "definition": "La Loi fondamentale commence par : « Die Würde des Menschen ist unantastbar. » (art. 1). L'article 20 définit la RFA comme un « État fédéral démocratique et **social** »." },
+        { "term": "Les lois sociales de Bismarck", "definition": "L'Allemagne invente l'une des premières sécurités sociales : assurance maladie (1883), accidents du travail (1884), invalidité et vieillesse (1889). L'assurance dépendance (Pflegeversicherung) s'y ajoute en 1995." },
+        { "term": "Das Vereinswesen", "definition": "L'Allemagne compte plus de 600 000 associations déclarées (**e. V.**, eingetragener Verein) : sport, culture, aide sociale. Les grandes fédérations caritatives (**Wohlfahrtsverbände** : Caritas, Diakonie, Croix-Rouge, AWO…) gèrent hôpitaux, crèches et maisons de retraite." },
+        { "term": "Die Tafeln", "definition": "Banques alimentaires bénévoles, la première à Berlin en 1993 ; il en existe aujourd'hui près d'un millier." }
+      ] },
+      { "type": "chronologie", "title": "Droits des minorités sexuelles et de genre", "items": [
+        { "date": "1871", "event": "Le **paragraphe 175** du code pénal punit l'homosexualité masculine." },
+        { "date": "1919", "event": "Magnus Hirschfeld fonde à Berlin l'Institut de sexologie ; Berlin des années 1920 est un lieu de liberté (cabarets, chanteuse Claire Waldoff, peintre Jeanne Mammen)." },
+        { "date": "1933-1945", "event": "Les nazis pillent l'institut (1933), durcissent le § 175 (1935) et déportent des milliers d'homosexuels, marqués du **triangle rose** dans les camps." },
+        { "date": "1969", "event": "La RFA dépénalise l'homosexualité entre adultes ; la RDA supprime ses dernières dispositions en 1988." },
+        { "date": "1994", "event": "Abolition définitive du § 175 dans l'Allemagne réunifiée." },
+        { "date": "2001", "event": "Le maire de Berlin Klaus Wowereit déclare publiquement son homosexualité : « Ich bin schwul – und das ist auch gut so »." },
+        { "date": "2017", "event": "Le Bundestag vote la **Ehe für alle** (30 juin, en vigueur le 1er octobre) ; une loi réhabilite les hommes condamnés au titre du § 175." },
+        { "date": "2018", "event": "Troisième mention de sexe « **divers** » à l'état civil, après une décision de la Cour constitutionnelle (2017)." },
+        { "date": "2024", "event": "Entrée en vigueur de la loi sur l'autodétermination (Selbstbestimmungsgesetz, 1er novembre)." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Nützliche Strukturen" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["donner mon avis", "ich finde es wichtig / richtig, dass … (verbe à la fin)", "Ich finde es wichtig, dass alle Schulen barrierefrei **werden**."],
+        ["prendre position", "ich bin dafür / dagegen, dass …", "Ich bin dafür, dass Menschen mit Behinderung selbstbestimmt leben **können**."],
+        ["exprimer l'indignation", "es ist eine Schande, dass …", "Es ist eine Schande, dass Homosexuelle noch heute beleidigt **werden**."],
+        ["exprimer un regret", "es tut mir leid, wenn / dass …", "Es tut mir leid, dass viele Familien ihr Viertel verlassen **müssen**."],
+        ["présenter un fait", "passif : werden + participe II", "Die Ehe für alle **wurde** 2017 **eingeführt**. Der Paragraf 175 **wurde** 1994 **abgeschafft**."],
+        ["préciser qui", "relative (verbe à la fin)", "Menschen, **die** im Rollstuhl **sitzen**, brauchen breite Türen."],
+        ["revendiquer", "jeder sollte das Recht haben, … zu …", "Jeder sollte das Recht haben, seine Identität frei aus**zu**leben."]
+      ] },
+      { "type": "methode", "title": "Exprimer et nuancer une opinion dans un débat", "steps": [
+        "Je reformule la question pour montrer que je l'ai comprise (Es geht um die Frage, ob …).",
+        "Je donne mon point de vue clairement (Meiner Meinung nach … / Ich bin der Meinung, dass …).",
+        "Je le justifie par un argument et un exemple culturel précis (weil … / zum Beispiel …).",
+        "Je nuance en reconnaissant l'autre point de vue (Zwar …, aber … / Einerseits …, andererseits …).",
+        "Je conclus en reprenant mon avis (Deshalb bin ich überzeugt, dass …)."
+      ], "example": "Question : Soll man Kreuzberg vor der Gentrifizierung schützen? → Es geht um die Frage, ob man Szeneviertel schützen soll. Meiner Meinung nach ist das wichtig, weil diese Viertel die Vielfalt der Stadt zeigen. Zum Beispiel haben Künstler und Migranten Kreuzberg geprägt. Zwar bringen neue Bewohner Geld in den Bezirk, aber viele Familien können die Mieten nicht mehr bezahlen. Deshalb bin ich überzeugt, dass die Stadt bezahlbare Wohnungen bauen sollte." },
+      { "type": "attention", "title": "", "items": [
+        "Après **dass**, **weil**, **wenn**, **obwohl**, le verbe conjugué va **à la fin** : …, dass alle Schulen barrierefrei werden.",
+        "**Die Würde des Menschen** : der Mensch est un **masculin faible** (des Mensch**en**, dem Mensch**en**, den Mensch**en**).",
+        "**Behindert sein** existe, mais on préfère **Menschen mit Behinderung**. Évitez les mots dépréciatifs.",
+        "**Der Verein** (l'association) ≠ **die Vereinigung** (l'union, la réunion) ; **e. V.** = eingetragener Verein."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Traduisez l'article 1 de la Loi fondamentale : « La dignité de l'être humain est intangible. »", "answer": "**Die Würde des Menschen ist unantastbar.** Des Menschen : génitif d'un masculin faible." },
+        { "question": "Mettez au passif prétérit : « Der Bundestag beschloss 2017 die Ehe für alle. »", "answer": "**Die Ehe für alle wurde 2017 vom Bundestag beschlossen.** Wurde + participe II ; l'agent est introduit par von + datif." },
+        { "question": "Complétez avec dass ou weil : « Viele Studenten wohnen in einer WG, … die Mieten so teuer sind. » / « Ich finde es gut, … die Stadt barrierefrei wird. »", "answer": "**weil** (cause) puis **dass** (complétive après ich finde es gut). Dans les deux cas, le verbe conjugué va à la fin." },
+        { "question": "Expliquez en allemand le mot « barrierefrei » à un camarade.", "answer": "Exemple : **Ein Ort ist barrierefrei, wenn alle Menschen ihn ohne Hilfe benutzen können, zum Beispiel Menschen im Rollstuhl. Es gibt dann Aufzüge, breite Türen und keine Treppen.**" },
+        { "question": "Citez deux dates clés de l'histoire des droits des homosexuels en Allemagne et expliquez-les en une phrase allemande chacune.", "answer": "Par exemple : **1994 wurde der Paragraf 175 abgeschafft.** (L'homosexualité n'est plus punie.) **2017 wurde die Ehe für alle eingeführt.** (Les couples de même sexe peuvent se marier.)" },
+        { "question": "Expression écrite (10 à 12 lignes) : Ist Deutschland eine inklusive Gesellschaft? Appuyez-vous sur deux exemples.", "answer": "Plan possible : introduction (Grundgesetz, Würde des Menschen) ; oui, des progrès (Aktion Mensch, barrierefreie Städte, Ehe für alle) ; mais des limites (Diskriminierungen, teure Mieten, nicht alle Schulen sind barrierefrei) ; conclusion nuancée (Zwar …, aber …). Pensez au passif pour les faits et à dass pour l'opinion." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie « barrierefrei » ?", "choix": ["Sans frontière", "Accessible, sans obstacle", "Gratuit", "Sans douane"], "reponse": 1, "explication": "Un lieu barrierefrei peut être utilisé par tous, y compris en fauteuil roulant." },
+    { "question": "Que dit l'article 1 de la Loi fondamentale ?", "choix": ["Die Würde des Menschen ist unantastbar.", "Alle Deutschen sind gleich.", "Deutschland ist ein Bundesstaat.", "Die Fahne ist schwarz-rot-gold."], "reponse": 0, "explication": "La dignité humaine est le premier principe du Grundgesetz de 1949." },
+    { "question": "Pourquoi le Contergan a-t-il provoqué un scandale ?", "choix": ["C'était une drogue illégale", "Il était trop cher", "Pris pendant la grossesse, il a causé de graves malformations chez des milliers d'enfants", "Il était vendu sans ordonnance aux enfants"], "reponse": 2, "explication": "Ce somnifère, retiré en novembre 1961, a fait naître des milliers d'enfants avec des malformations." },
+    { "question": "En quelle année le paragraphe 175 a-t-il été définitivement aboli ?", "choix": ["1949", "1969", "2017", "1994"], "reponse": 3, "explication": "La RFA l'avait réformé en 1969, mais il n'est supprimé définitivement qu'en 1994." },
+    { "question": "Que désigne « e. V. » après le nom d'une association ?", "choix": ["eingetragener Verein, association déclarée", "europäischer Verband", "ehrenamtliche Verwaltung", "evangelischer Verein"], "reponse": 0, "explication": "Le Vereinswesen (vie associative) est un pilier de la solidarité allemande." },
+    { "question": "Quel quartier de Berlin est un symbole de la culture alternative ?", "choix": ["Dahlem", "Kreuzberg", "Grunewald", "Charlottenburg"], "reponse": 1, "explication": "Kreuzberg, avec ses squats des années 1980, ses artistes et ses habitants d'origine turque, aujourd'hui gentrifié." },
+    { "question": "Complétez : « Ich finde es wichtig, dass alle Menschen gleich … »", "choix": ["werden behandelt", "behandelt werden", "wurden behandeln", "behandeln werden"], "reponse": 1, "explication": "Passif (participe II + werden) et verbe conjugué à la fin après dass." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Allemand, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65234/download" },
+    { "titre": "Grundgesetz, Art. 3 (gesetze-im-internet.de, ministère fédéral de la Justice)", "url": "https://www.gesetze-im-internet.de/gg/art_3.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

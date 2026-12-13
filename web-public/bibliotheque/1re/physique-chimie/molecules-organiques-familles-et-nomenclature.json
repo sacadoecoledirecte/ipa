@@ -1,0 +1,133 @@
+{
+  "format": 1,
+  "id": "physique-chimie/molecules-organiques-familles-et-nomenclature",
+  "titre": "Molécules organiques : familles, nomenclature et spectroscopie IR",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Formules brutes et semi-développées, squelettes carbonés saturés, groupes caractéristiques des alcools, aldéhydes, cétones et acides carboxyliques, règles de nomenclature et lecture d'un spectre infrarouge.",
+  "dureeMin": 50,
+  "motsCles": ["chimie organique", "formule semi-développée", "alcane", "alcool", "aldéhyde", "cétone", "acide carboxylique", "groupe caractéristique", "nomenclature", "spectroscopie infrarouge"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une molécule organique a un **squelette carboné** (chaîne d'atomes de carbone liés entre eux, ici avec des liaisons simples : chaîne **saturée**) et souvent un **groupe caractéristique** qui fixe sa **famille**.",
+          "Quatre familles au programme : **alcool** (groupe hydroxyle –OH), **aldéhyde** (–CHO en bout de chaîne), **cétone** (C=O à l'intérieur de la chaîne), **acide carboxylique** (–COOH).",
+          "Le **nom** se construit à partir de la **chaîne principale** (préfixe selon le nombre de C : méth, éth, prop, but, pent, hex), d'un **suffixe** qui indique la famille (-ane, -ol, -al, -one, acide …-oïque) et des **numéros de position**.",
+          "Un **spectre infrarouge** (transmittance en fonction du nombre d'onde σ, en cm⁻¹) présente des bandes d'absorption caractéristiques des liaisons : il permet d'identifier les groupes caractéristiques.",
+          "Bandes à connaître : **O–H** (large, vers 3200–3400 cm⁻¹ pour un alcool ; très large entre 2500 et 3200 cm⁻¹ pour un acide), **C=O** (fine et intense, vers 1650–1750 cm⁻¹), **C–H** (vers 2800–3000 cm⁻¹)."
+        ]
+      },
+      { "type": "partie", "title": "Écrire les molécules organiques", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Formule brute", "definition": "Indique la nature et le nombre des atomes : C₃H₈O. Elle ne dit pas comment ils sont liés." },
+          { "term": "Formule semi-développée", "definition": "Montre toutes les liaisons sauf celles avec les atomes d'hydrogène : CH₃–CH₂–CH₂–OH." },
+          { "term": "Squelette carboné saturé", "definition": "Chaîne d'atomes de carbone reliés uniquement par des liaisons simples. Elle peut être linéaire ou ramifiée." },
+          { "term": "Alcane", "definition": "Molécule formée uniquement de C et de H, à chaîne saturée, de formule brute CₙH₂ₙ₊₂ (méthane CH₄, propane C₃H₈)." },
+          { "term": "Groupe caractéristique", "definition": "Groupe d'atomes qui donne à la molécule ses propriétés chimiques et détermine sa famille fonctionnelle." },
+          { "term": "Isomères", "definition": "Molécules de même formule brute mais de formules semi-développées différentes (propan-1-ol et propan-2-ol, C₃H₈O)." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les familles du programme",
+        "columns": ["Famille", "Groupe caractéristique", "Nom", "Exemple"],
+        "rows": [
+          ["Alcane", "aucun (C et H seulement)", "préfixe + « ane »", "CH₃–CH₂–CH₃ : propane"],
+          ["Alcool", "hydroxyle –OH porté par un C lié seulement à des C ou des H", "alcane sans le « e » + « ol », avec la position", "CH₃–CH(OH)–CH₃ : propan-2-ol"],
+          ["Aldéhyde", "carbonyle en bout de chaîne : –CHO", "alcane sans le « e » + « al » (le C du groupe est le n° 1)", "CH₃–CH₂–CHO : propanal"],
+          ["Cétone", "carbonyle C=O à l'intérieur de la chaîne", "alcane sans le « e » + « one », avec la position", "CH₃–CO–CH₃ : propanone"],
+          ["Acide carboxylique", "carboxyle –COOH en bout de chaîne", "« acide » + alcane sans le « e » + « oïque »", "CH₃–COOH : acide éthanoïque"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Nommer une molécule à un seul groupe caractéristique",
+        "steps": [
+          "Je repère la famille grâce au groupe caractéristique.",
+          "Je cherche la chaîne carbonée la plus longue qui contient le carbone du groupe caractéristique : elle donne le préfixe (1 C : méth ; 2 : éth ; 3 : prop ; 4 : but ; 5 : pent ; 6 : hex).",
+          "Je numérote la chaîne pour que le carbone du groupe caractéristique ait le plus petit numéro possible (pour un aldéhyde ou un acide, c'est toujours le n° 1, que l'on n'écrit pas).",
+          "Je nomme les ramifications (méthyl, éthyl) précédées de leur numéro, avant le nom de la chaîne.",
+          "J'assemble : ramifications + chaîne + suffixe avec la position du groupe, par exemple 2-méthylbutan-2-ol."
+        ],
+        "example": "CH₃–C(CH₃)(OH)–CH₂–CH₃ : groupe –OH, c'est un alcool. Chaîne la plus longue contenant le C du –OH : 4 C (but). On numérote depuis la gauche : –OH sur le C2, méthyl sur le C2. Nom : 2-méthylbutan-2-ol."
+      },
+      {
+        "type": "exemple",
+        "title": "Du nom à la formule semi-développée",
+        "statement": "Écrire la formule semi-développée de : a) butan-1-ol ; b) pentan-3-one ; c) acide 2-méthylpropanoïque ; d) 2-méthylpropanal.",
+        "solution": "a) CH₃–CH₂–CH₂–CH₂–OH (4 C, –OH sur le C1).\nb) CH₃–CH₂–CO–CH₂–CH₃ (5 C, C=O sur le C3).\nc) CH₃–CH(CH₃)–COOH (chaîne de 3 C numérotée depuis le C de –COOH, méthyl sur le C2).\nd) CH₃–CH(CH₃)–CHO (chaîne de 3 C, le C du –CHO est le n° 1, méthyl sur le C2)."
+      },
+      { "type": "partie", "title": "Identifier un groupe par spectroscopie infrarouge", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Principe",
+        "text": "Une molécule absorbe certains rayonnements infrarouges qui font vibrer ses liaisons. Chaque type de liaison (O–H, C=O, C–H…) absorbe dans un domaine de nombres d'onde assez précis.\n\nUn spectre IR représente la **transmittance** T (en %, la part de rayonnement qui traverse l'échantillon) en fonction du **nombre d'onde** σ = 1/λ, en cm⁻¹, avec un axe des abscisses orienté de droite à gauche. Une bande d'absorption apparaît donc comme un « creux » vers le bas.\n\nOn exploite surtout la zone au-dessus de 1500 cm⁻¹. La zone en dessous, très chargée, est une « empreinte digitale » propre à chaque molécule."
+      },
+      {
+        "type": "tableau",
+        "title": "Bandes caractéristiques (valeurs approchées, une table est fournie au contrôle)",
+        "columns": ["Liaison", "Nombre d'onde σ (cm⁻¹)", "Allure de la bande", "Présente dans"],
+        "rows": [
+          ["O–H d'un alcool", "3200 à 3400 environ", "large et intense (ponts hydrogène)", "alcools"],
+          ["O–H d'un acide carboxylique", "2500 à 3200 environ", "très large, souvent superposée aux bandes C–H", "acides carboxyliques"],
+          ["C–H", "2800 à 3000 environ", "plusieurs bandes moyennes", "presque toutes les molécules organiques"],
+          ["C=O", "1650 à 1750 environ", "fine et très intense", "aldéhydes, cétones, acides carboxyliques"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter un spectre infrarouge",
+        "steps": [
+          "Je repère les bandes les plus marquées au-dessus de 1500 cm⁻¹ et je lis leur nombre d'onde.",
+          "Je les associe à des liaisons grâce à la table de données.",
+          "Je conclus sur les groupes caractéristiques présents ou absents, et je les confronte aux formules proposées."
+        ],
+        "example": "Un spectre présente une bande fine et intense vers 1715 cm⁻¹ et aucune bande large au-dessus de 3000 cm⁻¹. La molécule possède une liaison C=O mais pas de O–H : c'est un aldéhyde ou une cétone, pas un alcool ni un acide carboxylique."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas **aldéhyde** (C=O en bout de chaîne, –CHO) et **cétone** (C=O entre deux carbones) : une cétone a au moins 3 atomes de carbone.",
+          "Dans un acide carboxylique, le groupe –COOH contient un C=O **et** un O–H : on voit les deux bandes en IR.",
+          "La chaîne principale doit contenir le carbone du groupe caractéristique, même si une autre chaîne est plus longue.",
+          "La nomenclature actuelle place le numéro juste avant le suffixe, entre tirets : « propan-2-ol ». L'ancienne écriture « 2-propanol » se rencontre encore, mais on utilise la nouvelle au lycée.",
+          "Sur un spectre IR, l'axe des nombres d'onde va en général **décroissant vers la droite** : lis bien les graduations."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Nommer : a) CH₃–CH₂–CH₂–CH₃ ; b) CH₃–CH₂–CH(OH)–CH₃ ; c) CH₃–CH₂–CH₂–CHO ; d) CH₃–CH₂–COOH.", "answer": "a) butane (alcane, 4 C). b) butan-2-ol (alcool, –OH sur le C2 en numérotant depuis la droite). c) butanal (aldéhyde, 4 C). d) acide propanoïque (acide carboxylique, 3 C)." },
+          { "question": "Donner la famille et le nom de CH₃–CO–CH₂–CH₂–CH₃.", "answer": "Le groupe C=O est entre deux carbones : c'est une cétone. Chaîne de 5 C, numérotée pour que C=O ait le plus petit numéro : C2. Nom : pentan-2-one." },
+          { "question": "Écrire les formules semi-développées de deux isomères de formule brute C₃H₈O qui sont des alcools, et les nommer.", "answer": "CH₃–CH₂–CH₂–OH : propan-1-ol. CH₃–CH(OH)–CH₃ : propan-2-ol. (Il existe aussi CH₃–O–CH₂–CH₃, mais ce n'est pas un alcool.)" },
+          { "question": "On hésite entre le propan-1-ol, le propanal et l'acide propanoïque. Le spectre IR montre une bande très large entre 2500 et 3200 cm⁻¹ et une bande fine et intense vers 1710 cm⁻¹. Conclure.", "answer": "La bande vers 1710 cm⁻¹ indique une liaison C=O : ce n'est pas le propan-1-ol. La bande très large entre 2500 et 3200 cm⁻¹ est celle du O–H d'un acide carboxylique : ce n'est pas le propanal (qui n'a pas de O–H). Il s'agit de l'acide propanoïque CH₃–CH₂–COOH." },
+          { "question": "Justifier le nom 2-méthylpropan-2-ol pour la molécule (CH₃)₃C–OH.", "answer": "Le carbone qui porte –OH est lié à trois groupes CH₃. La chaîne la plus longue qui le contient compte 3 C (prop), et le –OH est sur le C2 quelle que soit l'extrémité choisie. Le troisième CH₃ est une ramification méthyl, elle aussi sur le C2. D'où 2-méthylpropan-2-ol (alcool)." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "À quelle famille appartient CH₃–CH₂–CHO ?", "choix": ["Alcool", "Aldéhyde", "Cétone", "Acide carboxylique"], "reponse": 1, "explication": "Le groupe –CHO (C=O en bout de chaîne) caractérise les aldéhydes : c'est le propanal." },
+    { "question": "Quel est le nom de CH₃–CH(OH)–CH₃ ?", "choix": ["Propan-2-ol", "Propanal", "Propan-1-ol", "Propanone"], "reponse": 0, "explication": "Alcool à 3 C, groupe –OH sur le carbone n° 2." },
+    { "question": "Le suffixe « -one » désigne :", "choix": ["un alcool", "un alcane", "une cétone", "un aldéhyde"], "reponse": 2, "explication": "Exemple : propanone CH₃–CO–CH₃." },
+    { "question": "Une bande fine et intense vers 1700 cm⁻¹ sur un spectre IR signale une liaison :", "choix": ["O–H", "C–H", "C–C", "C=O"], "reponse": 3, "explication": "La liaison C=O absorbe entre 1650 et 1750 cm⁻¹ environ." },
+    { "question": "La formule brute d'un alcane à 5 atomes de carbone est :", "choix": ["C₅H₁₀", "C₅H₁₂", "C₅H₁₂O", "C₅H₈"], "reponse": 1, "explication": "CₙH₂ₙ₊₂ avec n = 5 : C₅H₁₂ (pentane)." },
+    { "question": "Quelle formule semi-développée correspond à l'acide éthanoïque ?", "choix": ["CH₃–CH₂–OH", "CH₃–CHO", "CH₃–COOH", "CH₃–CO–CH₃"], "reponse": 2, "explication": "2 C (éth) et le groupe carboxyle –COOH." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Nomenclature des composés organiques (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Nomenclature_des_compos%C3%A9s_organiques" },
+    { "titre": "Spectroscopie infrarouge (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Spectroscopie_infrarouge" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

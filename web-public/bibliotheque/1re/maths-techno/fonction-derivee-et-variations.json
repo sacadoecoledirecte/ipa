@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "id": "maths-techno/fonction-derivee-et-variations",
+  "titre": "Fonction dérivée, variations et extrémums",
+  "theme": "Analyse",
+  "resume": "Calculer la dérivée d'une fonction polynôme de degré au plus 3, étudier le signe de la dérivée, en déduire le tableau de variations et les extrémums, et résoudre un problème d'optimisation.",
+  "dureeMin": 50,
+  "motsCles": ["dérivation", "fonction dérivée", "dérivée de x²", "dérivée de x³", "polynôme de degré 3", "signe de la dérivée", "tableau de variations", "extremum", "maximum", "minimum", "optimisation", "bénéfice"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "La **fonction dérivée** f′ associe à chaque x le nombre dérivé f′(x).",
+        "Dérivées de base : (k)′ = 0 ; (x)′ = 1 ; (x²)′ = 2x ; (x³)′ = 3x².",
+        "Dérivée d'une somme : (u + v)′ = u′ + v′ ; d'un produit par un réel k : (ku)′ = k × u′.",
+        "Donc (ax³ + bx² + cx + d)′ = **3ax² + 2bx + c**.",
+        "Sur un intervalle : si **f′(x) ≥ 0**, f est **croissante** ; si **f′(x) ≤ 0**, f est **décroissante** (f′ nulle seulement en des points isolés).",
+        "Si f′ s'annule **en changeant de signe** en a, f admet un **extremum local** en a : maximum si f′ passe de + à −, minimum si f′ passe de − à +."
+      ] },
+      { "type": "formules", "title": "Tableau des dérivées", "items": [
+        { "formula": "f(x) = k (constante)  →  f′(x) = 0", "legend": "Une fonction constante ne varie pas." },
+        { "formula": "f(x) = x  →  f′(x) = 1", "legend": "Fonction identité." },
+        { "formula": "f(x) = x²  →  f′(x) = 2x", "legend": "Fonction carré." },
+        { "formula": "f(x) = x³  →  f′(x) = 3x²", "legend": "Fonction cube." },
+        { "formula": "(u + v)′ = u′ + v′ ; (ku)′ = ku′", "legend": "Somme et produit par un réel k." },
+        { "formula": "f(x) = ax³ + bx² + cx + d  →  f′(x) = 3ax² + 2bx + c", "legend": "Polynôme de degré au plus 3." }
+      ] },
+      { "type": "propriete", "label": "Démonstration", "title": "Pourquoi (x²)′ = 2x", "text": "Pour un réel a et h non nul : ((a + h)² − a²)/h = (2ah + h²)/h = 2a + h. Quand h tend vers 0, ce taux tend vers 2a. Donc le nombre dérivé de la fonction carré en a est 2a, pour tout a : la fonction dérivée est x ↦ 2x.", "example": "En a = 5, le nombre dérivé de x² vaut 10 : la tangente au point (5 ; 25) a pour coefficient directeur 10." },
+      { "type": "exemple", "title": "Calculer des dérivées", "statement": "Dériver f(x) = 4x³ − 5x² + 2x − 7, g(x) = −x³ + 6x et h(x) = 0,5x² − 3x + 1.", "solution": "f′(x) = 4 × 3x² − 5 × 2x + 2 = **12x² − 10x + 2**. g′(x) = **−3x² + 6**. h′(x) = 0,5 × 2x − 3 = **x − 3**." },
+      { "type": "methode", "title": "Étudier les variations d'une fonction polynôme", "steps": [
+        "Calculer f′(x).",
+        "Factoriser f′(x) si possible (facteur commun, forme donnée par l'énoncé) et trouver ses racines.",
+        "Dresser le tableau de signes de f′(x) (règle du signe de ax + b, ou signe de a à l'extérieur des racines pour un polynôme de degré 2 factorisé).",
+        "En déduire le tableau de variations de f : flèche montante où f′ > 0, descendante où f′ < 0.",
+        "Calculer les images aux bornes et aux valeurs où f′ s'annule pour compléter le tableau et repérer les extrémums."
+      ], "example": "f(x) = x³ − 3x + 1. f′(x) = 3x² − 3 = 3(x − 1)(x + 1). f′(x) > 0 sur ]−∞ ; −1[ et ]1 ; +∞[, f′(x) < 0 sur ]−1 ; 1[. f est croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[. f(−1) = 3 (maximum local) et f(1) = −1 (minimum local)." },
+      { "type": "tableau", "title": "Tableau de variations de f(x) = 2x³ − 9x² + 12x sur [0 ; 3]", "columns": ["x", "Signe de f′(x) = 6(x − 1)(x − 2)", "Variations de f"], "rows": [
+        ["De 0 à 1", "+", "croissante, de f(0) = 0 à f(1) = 5"],
+        ["En 1", "0", "maximum local 5"],
+        ["De 1 à 2", "−", "décroissante, de 5 à f(2) = 4"],
+        ["En 2", "0", "minimum local 4"],
+        ["De 2 à 3", "+", "croissante, de 4 à f(3) = 9"]
+      ] },
+      { "type": "texte", "title": "Lire ce tableau", "text": "Vérification de la dérivée : f′(x) = 6x² − 18x + 12 = 6(x² − 3x + 2) = 6(x − 1)(x − 2). Le coefficient 6 est positif : f′(x) est positif à l'extérieur des racines 1 et 2 et négatif entre elles.\n\nSur [0 ; 3], le **maximum** de f est 9, atteint en x = 3 (et non en x = 1, où il n'y a qu'un maximum local) ; le **minimum** est 0, atteint en x = 0. Il faut toujours comparer les extrémums locaux avec les valeurs aux bornes." },
+      { "type": "exemple", "title": "Optimisation : maximiser un bénéfice", "statement": "Une entreprise produit x centaines d'objets (0 ≤ x ≤ 8). Son bénéfice, en milliers d'euros, est B(x) = −x³ + 6x² + 15x − 20. Quelle production maximise le bénéfice ?", "solution": "B′(x) = −3x² + 12x + 15 = −3(x² − 4x − 5) = −3(x − 5)(x + 1). Sur [0 ; 8], x + 1 > 0, donc B′(x) a le signe de −3(x − 5) : positif pour x < 5, négatif pour x > 5. B est croissante sur [0 ; 5] puis décroissante sur [5 ; 8]. Le bénéfice est maximal pour **x = 5**, soit 500 objets : B(5) = −125 + 150 + 75 − 20 = **80 milliers d'euros**." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "La dérivée d'une constante est 0 : le « − 20 » disparaît en dérivant.",
+        "(x³)′ = 3x², pas 3x ni x².",
+        "Ne pas confondre le signe de f′ (qui donne les variations) et le signe de f.",
+        "Un extremum local n'est pas forcément le maximum ou le minimum sur tout l'intervalle : comparer avec les bornes.",
+        "f′(a) = 0 ne suffit pas pour un extremum : il faut que f′ change de signe en a (f(x) = x³ a f′(0) = 0 mais pas d'extremum)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Dériver f(x) = 3x² − 7x + 2 et étudier ses variations.", "answer": "f′(x) = 6x − 7, qui s'annule en 7/6. Coefficient 6 > 0 : f′(x) < 0 avant 7/6 et > 0 après. f est décroissante sur ]−∞ ; 7/6] et croissante sur [7/6 ; +∞[, avec un minimum en x = 7/6." },
+        { "question": "g(x) = x³ − 12x. Calculer g′(x), le factoriser et dresser les variations de g sur [−3 ; 3].", "answer": "g′(x) = 3x² − 12 = 3(x − 2)(x + 2). g′ > 0 sur [−3 ; −2[, < 0 sur ]−2 ; 2[, > 0 sur ]2 ; 3]. g(−3) = −27 + 36 = 9 ; g(−2) = −8 + 24 = 16 ; g(2) = 8 − 24 = −16 ; g(3) = 27 − 36 = −9. g croît de 9 à 16, décroît de 16 à −16, puis croît de −16 à −9." },
+        { "question": "On admet que f(x) = 0,5x³ − 6x + 4. Montrer que f′(x) = 1,5(x − 2)(x + 2).", "answer": "f′(x) = 0,5 × 3x² − 6 = 1,5x² − 6. Et 1,5(x − 2)(x + 2) = 1,5(x² − 4) = 1,5x² − 6 : c'est bien égal." },
+        { "question": "Le bénéfice d'un artisan est B(x) = −2x² + 40x − 150 (x objets, B en euros). Pour quelle production est-il maximal ?", "answer": "B′(x) = −4x + 40, positif pour x < 10 et négatif pour x > 10 : B est maximal en x = 10, B(10) = −200 + 400 − 150 = 50 €." },
+        { "question": "Déterminer l'équation de la tangente à la courbe de f(x) = x³ − 2x au point d'abscisse 1.", "answer": "f′(x) = 3x² − 2, donc f′(1) = 1 ; f(1) = −1. Tangente : y = 1 × (x − 1) − 1 = x − 2." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "La dérivée de f(x) = 5x³ est :", "choix": ["15x²", "15x³", "5x²", "3x²"], "reponse": 0, "explication": "5 × 3x² = 15x²." },
+    { "question": "La dérivée de f(x) = x² − 4x + 9 est :", "choix": ["2x − 4 + 9", "x − 4", "2x − 4", "2x + 5"], "reponse": 2, "explication": "(x²)′ = 2x, (−4x)′ = −4, (9)′ = 0." },
+    { "question": "Si f′(x) < 0 sur [1 ; 4], alors f est sur [1 ; 4] :", "choix": ["croissante", "négative", "constante", "décroissante"], "reponse": 3, "explication": "Le signe de la dérivée donne le sens de variation." },
+    { "question": "f′ s'annule en 2 en passant du signe + au signe −. En 2, f admet :", "choix": ["un maximum local", "un minimum local", "une racine", "rien de particulier"], "reponse": 0, "explication": "f croît puis décroît : maximum local." },
+    { "question": "f(x) = x³ − 3x². Alors f′(x) vaut :", "choix": ["3x² − 3x", "3x(x − 2)", "x²(x − 3)", "3x² − 6"], "reponse": 1, "explication": "f′(x) = 3x² − 6x = 3x(x − 2)." },
+    { "question": "La dérivée d'une fonction constante est :", "choix": ["la constante elle-même", "1", "0", "x"], "reponse": 2, "explication": "Une constante ne varie pas : sa dérivée est nulle." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

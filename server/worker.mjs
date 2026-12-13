@@ -1,9 +1,15 @@
 // Sacado en ligne sur Cloudflare (gratuit) : les fichiers du site (dist-web), le relais /proxy,
 // et l'API de partage des révisions /api (base D1, ménage automatique toutes les heures).
+// Les fiches de la bibliothèque ne sont servies qu'aux élèves connectés à leur compte Sacado.
 // Déploiement : npm run web:deploy (voir le README).
 
+import { sessionUser } from './accounts.mjs'
 import { handleApi, purge } from './api.mjs'
+import { json } from './common.mjs'
 import { handleProxy } from './proxy.mjs'
+
+/** Une fiche : /bibliotheque/<niveau>/<matiere>/<chapitre>.json (le catalogue index.json et les _matiere.json restent publics). */
+const FICHE_PATH = /^\/bibliotheque\/[^/]+\/[^/]+\/[^/_][^/]*\.json$/
 
 export default {
   /**
@@ -22,6 +28,14 @@ export default {
       return handleProxy(request, { extraOrigins })
     }
     if (url.pathname === '/api' || url.pathname.startsWith('/api/')) return handleApi(request, /** @type {any} */ (env))
+    if (FICHE_PATH.test(url.pathname)) {
+      const user = env.DB ? await sessionUser(/** @type {any} */ (env.DB), request, Date.now()) : null
+      if (!user) return json(401, { error: 'Connecte-toi à ton compte Sacado pour lire cette fiche.', reason: 'login' })
+      const res = await env.ASSETS.fetch(request)
+      const out = new Response(res.body, res)
+      out.headers.set('cache-control', 'private, no-cache')
+      return out
+    }
     return env.ASSETS.fetch(request)
   },
 

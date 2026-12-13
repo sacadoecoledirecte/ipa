@@ -1,0 +1,211 @@
+{
+  "format": 1,
+  "id": "francais-bac/argumentation",
+  "titre": "L'argumentation : thèse, arguments, raisonnements et connecteurs",
+  "theme": "Outils d'analyse",
+  "resume": "Les outils pour analyser et construire une argumentation : thèse, arguments et exemples, types d'arguments, raisonnements, convaincre et persuader, connecteurs logiques et genres de la littérature d'idées.",
+  "dureeMin": 40,
+  "motsCles": ["argumentation", "thèse", "argument", "exemple", "connecteurs logiques", "convaincre", "persuader", "raisonnement", "concession", "littérature d'idées", "apologue", "essai"],
+  "fiche": {
+    "label": "Fiche outil",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **thèse** est l'idée défendue ; l'**argument** est la raison qui la justifie ; l'**exemple** prouve ou illustre l'argument.",
+          "**Convaincre**, c'est s'adresser à la raison (arguments, logique) ; **persuader**, c'est toucher la sensibilité (images, émotions, implication du lecteur).",
+          "Les **connecteurs logiques** montrent les relations entre les idées : addition, cause, conséquence, opposition, concession, illustration, conclusion.",
+          "On argumente directement (essai, discours, lettre) ou indirectement (fable, conte philosophique, utopie) : c'est le domaine de la **littérature d'idées**.",
+          "Pour analyser un texte argumentatif : repère la thèse, la thèse combattue, les arguments et leur enchaînement, puis les procédés qui renforcent l'adhésion."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire de base",
+        "items": [
+          { "term": "Thèse", "definition": "La position que l'auteur défend sur une question." },
+          { "term": "Thèse adverse (ou réfutée)", "definition": "La position que l'auteur combat." },
+          { "term": "Argument", "definition": "Une raison, une preuve avancée pour soutenir une thèse." },
+          { "term": "Exemple", "definition": "Un fait précis, un cas concret. Il est argumentatif quand il fonde le raisonnement, illustratif quand il rend seulement l'idée plus concrète." },
+          { "term": "Réfutation", "definition": "Mise en évidence des faiblesses de la thèse adverse." },
+          { "term": "Concession", "definition": "Reconnaître une part de vérité à la thèse adverse pour mieux la dépasser : certes…, mais…" }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les principaux types d'arguments",
+        "columns": ["Type", "Principe", "Exemple"],
+        "rows": [
+          ["Logique (cause, conséquence)", "Montre qu'un fait en entraîne un autre", "Lire enrichit le vocabulaire, donc améliore l'expression."],
+          ["Par l'exemple", "Un cas précis prouve l'idée", "Les épreuves que traverse Candide ruinent l'optimisme de Pangloss."],
+          ["D'autorité", "S'appuie sur une personne ou une institution reconnue", "Comme l'écrit Montaigne…"],
+          ["Par analogie", "Compare la situation à une autre, plus parlante", "Un esprit qu'on ne nourrit pas s'affaiblit, comme un corps."],
+          ["Pragmatique", "Montre les conséquences pratiques : avantages ou dangers", "Cette mesure ferait gagner du temps à tous."],
+          ["Ad hominem", "Attaque la personne plutôt que ses idées ; souvent fallacieux", "Il parle d'écologie, lui qui prend l'avion tous les mois !"],
+          ["D'expérience", "S'appuie sur le vécu", "Je l'ai constaté moi-même…"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les raisonnements",
+        "columns": ["Raisonnement", "Démarche"],
+        "rows": [
+          ["Déductif", "Part d'une idée générale pour en tirer une conséquence particulière."],
+          ["Inductif", "Part de cas particuliers pour aboutir à une idée générale."],
+          ["Par analogie", "Rapproche deux situations pour éclairer l'une par l'autre."],
+          ["Concessif", "Admet une part de l'opinion adverse avant de la dépasser (certes… mais)."],
+          ["Par l'absurde", "Montre que la thèse adverse mène à une conséquence absurde ou inacceptable."],
+          ["Dialectique", "Confronte une thèse et une antithèse pour aboutir à une position nuancée."]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Convaincre, persuader, délibérer",
+        "columns": ["Démarche", "S'adresse à", "Moyens"],
+        "rows": [
+          ["Convaincre", "La raison du destinataire", "Arguments, exemples, connecteurs logiques, raisonnements"],
+          ["Persuader", "La sensibilité et les émotions", "Images, exemples frappants, registres pathétique ou polémique, interpellation du lecteur, questions rhétoriques"],
+          ["Délibérer", "Soi-même ou un interlocuteur, pour prendre une décision", "Examen des arguments pour et contre"]
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les connecteurs logiques",
+        "columns": ["Relation", "Connecteurs"],
+        "rows": [
+          ["Addition", "et, de plus, en outre, par ailleurs, d'une part… d'autre part"],
+          ["Cause", "car, en effet, parce que, puisque, étant donné que"],
+          ["Conséquence", "donc, ainsi, c'est pourquoi, par conséquent, si bien que"],
+          ["Opposition", "mais, au contraire, en revanche, alors que, tandis que"],
+          ["Concession", "certes… mais, pourtant, cependant, néanmoins, toutefois, bien que, même si"],
+          ["Illustration", "par exemple, notamment, ainsi, comme le montre…"],
+          ["But", "pour, afin de, pour que, afin que"],
+          ["Conclusion", "enfin, en somme, en définitive, pour conclure"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Les genres de la littérature d'idées",
+        "items": [
+          { "term": "Essai", "definition": "Réflexion personnelle et argumentée sur un sujet (Montaigne, Essais)." },
+          { "term": "Discours", "definition": "Texte prononcé devant un public pour le convaincre : plaidoyer, réquisitoire, discours politique." },
+          { "term": "Lettre ouverte, pamphlet", "definition": "Texte polémique rendu public, qui attaque une personne, une institution ou une idée." },
+          { "term": "Dialogue", "definition": "Confrontation de points de vue entre plusieurs interlocuteurs." },
+          { "term": "Apologue", "definition": "Récit bref à visée argumentative ou morale : fable, conte philosophique, utopie (La Fontaine, Fables ; Voltaire, Candide)." },
+          { "term": "Maximes et portraits", "definition": "Formules brèves et portraits qui peignent les mœurs des hommes (La Rochefoucauld, La Bruyère)." }
+        ]
+      },
+      {
+        "type": "citation",
+        "text": "La raison du plus fort est toujours la meilleure : / Nous l'allons montrer tout à l'heure.",
+        "author": "La Fontaine, « Le Loup et l'Agneau », Fables, livre I",
+        "comment": "La morale est placée avant le récit : la thèse est annoncée, puis la fable sert d'exemple. C'est une argumentation indirecte ; l'ironie de « la meilleure » dénonce la loi du plus fort au lieu de la justifier."
+      },
+      {
+        "type": "citation",
+        "text": "chacun appelle barbarie ce qui n'est pas de son usage",
+        "author": "Montaigne, Essais, livre I, « Des Cannibales »",
+        "comment": "La formule renverse le regard : le mot « barbarie » ne décrit pas l'autre, il révèle les habitudes de celui qui juge. C'est un raisonnement relativiste, au cœur de la réflexion humaniste sur le Nouveau Monde."
+      },
+      {
+        "type": "methode",
+        "title": "Analyser un texte argumentatif",
+        "steps": [
+          "Identifie le thème et la question posée.",
+          "Formule la thèse de l'auteur en une phrase, et la thèse adverse s'il y en a une.",
+          "Repère les arguments et les exemples, en suivant les connecteurs logiques.",
+          "Observe l'énonciation : l'auteur s'implique-t-il (je) ? implique-t-il le lecteur (nous, vous) ?",
+          "Repère les procédés de persuasion : images, ironie, questions rhétoriques, registre.",
+          "Conclus sur la stratégie : convaincre, persuader, ou les deux."
+        ],
+        "example": "Dans « Des Cannibales », Montaigne combat l'idée que les peuples du Nouveau Monde sont des « barbares ». Thèse : ce jugement vient de nos habitudes, non de la nature des choses, ce que résume la formule « chacun appelle barbarie ce qui n'est pas de son usage ». Stratégie : il convainc par un raisonnement relativiste et persuade en retournant l'accusation contre les Européens, dont il rappelle les cruautés."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Confondre argument et exemple : l'argument est une idée, l'exemple un cas concret.",
+          "Prendre la thèse que l'auteur réfute pour la sienne, surtout après une concession (« certes… »).",
+          "Employer « donc » ou « car » sans vrai lien logique.",
+          "Confondre convaincre (la raison) et persuader (les émotions).",
+          "Oublier qu'un récit (fable, conte) peut argumenter."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quel type d'argument ? « Les plus grands écrivains l'ont dit : la lecture développe l'imagination. »",
+            "answer": "Un argument d'autorité : il s'appuie sur le prestige de personnes reconnues plutôt que sur une démonstration."
+          },
+          {
+            "question": "Relie avec un connecteur de concession : « Le voyage ouvre l'esprit. Il ne suffit pas à comprendre les autres. »",
+            "answer": "« Certes, le voyage ouvre l'esprit, mais il ne suffit pas à comprendre les autres. » ou « Bien que le voyage ouvre l'esprit, il ne suffit pas à comprendre les autres. »"
+          },
+          {
+            "question": "Raisonnement inductif ou déductif ? « J'ai lu trois romans de cet auteur : tous dénoncent la misère. C'est un écrivain engagé. »",
+            "answer": "Inductif : on part de cas particuliers (trois romans) pour aboutir à une idée générale. La conclusion reste fragile, car trois exemples ne suffisent pas toujours à généraliser."
+          },
+          {
+            "question": "Pourquoi « Le Loup et l'Agneau » est-il une argumentation ?",
+            "answer": "C'est un apologue : la morale (la thèse) est annoncée dès le début, puis le récit sert d'exemple. Le lecteur comprend, par l'injustice du loup, que la force l'emporte souvent sur le droit ; la fable critique cette loi du plus fort."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Qu'est-ce que la thèse d'un texte ?",
+      "choix": ["L'idée défendue par l'auteur", "Un exemple concret", "Le résumé du texte", "La conclusion du lecteur"],
+      "reponse": 0,
+      "explication": "La thèse est la position défendue ; les arguments la justifient."
+    },
+    {
+      "question": "Persuader, c'est surtout…",
+      "choix": ["démontrer par la logique", "toucher la sensibilité et les émotions", "résumer un texte", "citer des autorités"],
+      "reponse": 1,
+      "explication": "On convainc la raison ; on persuade en touchant la sensibilité."
+    },
+    {
+      "question": "Quel connecteur exprime la concession ?",
+      "choix": ["donc", "car", "pourtant", "de plus"],
+      "reponse": 2,
+      "explication": "« Pourtant » admet un fait tout en maintenant une position contraire."
+    },
+    {
+      "question": "Une fable de La Fontaine est…",
+      "choix": ["un essai", "un pamphlet", "un discours", "un apologue"],
+      "reponse": 3,
+      "explication": "L'apologue est un récit bref à visée argumentative ou morale."
+    },
+    {
+      "question": "Partir de cas particuliers pour aboutir à une idée générale, c'est un raisonnement…",
+      "choix": ["déductif", "inductif", "par l'absurde", "concessif"],
+      "reponse": 1,
+      "explication": "L'induction généralise à partir d'exemples."
+    },
+    {
+      "question": "« Il parle d'écologie, lui qui prend l'avion tous les mois ! » est un argument…",
+      "choix": ["ad hominem", "d'autorité", "par analogie", "pragmatique"],
+      "reponse": 0,
+      "explication": "Il attaque la personne plutôt que ses idées."
+    },
+    {
+      "question": "Que montre la formule de Montaigne « chacun appelle barbarie ce qui n'est pas de son usage » ?",
+      "choix": ["Que les Européens sont supérieurs", "Que la barbarie n'existe pas du tout", "Que le jugement de « barbarie » dépend des habitudes de celui qui juge", "Qu'il faut voyager pour devenir sage"],
+      "reponse": 2,
+      "explication": "C'est un raisonnement relativiste : on juge barbare ce qui diffère de ses propres coutumes."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Montaigne, Essais, livre I, « Des Cannibales » (Wikisource)", "url": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_31" },
+    { "titre": "La Fontaine, « Le Loup et l'Agneau », Fables (Wikisource)", "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Loup_et_l%E2%80%99Agneau" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

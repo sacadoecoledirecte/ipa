@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "id": "svt/mobilite-des-plaques-et-zones-de-divergence",
+  "titre": "La mobilité des plaques et les zones de divergence",
+  "theme": "La dynamique interne de la Terre",
+  "resume": "Mesurer le mouvement des plaques (anomalies magnétiques, forages, GPS, points chauds), puis comprendre les dorsales : magmatisme par décompression, dorsales lentes et rapides, refroidissement et densification de la lithosphère, hydrothermalisme.",
+  "dureeMin": 45,
+  "motsCles": ["tectonique des plaques", "plaque lithosphérique", "dorsale", "divergence", "anomalies magnétiques", "GPS", "point chaud", "fusion partielle", "décompression", "lithosphère océanique", "hydrothermalisme", "serpentinite", "faille normale"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La lithosphère est découpée en **plaques** mobiles. Leurs mouvements, passés et actuels, se mesurent par les **anomalies magnétiques**, l'**âge des roches** par rapport à la dorsale, les **mesures géodésiques** (GPS) et les **alignements volcaniques des points chauds**.",
+          "Les frontières de plaques sont des **zones de divergence** (dorsales) ou de **convergence** (subduction, collision), reconnaissables à leurs caractéristiques sismiques, thermiques et pétrologiques.",
+          "Aux **dorsales**, les plaques s'écartent : le manteau remonte, fond partiellement par **décompression** et produit des magmas qui forment une **nouvelle croûte océanique** (basaltes et gabbros).",
+          "Aux **dorsales lentes**, le magmatisme est réduit et le **manteau peut affleurer** directement au fond de l'océan.",
+          "En s'éloignant de l'axe, la lithosphère **refroidit**, **s'épaissit** et devient **plus dense**. L'eau de mer qui circule dans la croûte et le haut du manteau **modifie les minéraux** (hydrothermalisme)."
+        ]
+      },
+      { "type": "partie", "title": "Des plaques en mouvement", "subtitle": "Mesurer et quantifier" },
+      {
+        "type": "texte",
+        "title": "Délimiter les plaques",
+        "text": "Sur une carte mondiale des séismes, les foyers ne sont pas répartis au hasard : ils forment des **bandes étroites** qui découpent la surface de la Terre en une douzaine de grandes **plaques lithosphériques** (et plusieurs plus petites). L'intérieur des plaques est peu actif ; leurs **frontières** concentrent les séismes et le volcanisme.\n\nLes plaques se déplacent les unes par rapport aux autres de quelques **centimètres par an**, soit à peu près la vitesse de pousse des ongles."
+      },
+      {
+        "type": "tableau",
+        "title": "Quatre méthodes pour mesurer le mouvement des plaques",
+        "columns": ["Méthode", "Principe", "Ce qu'elle mesure"],
+        "rows": [
+          ["Anomalies magnétiques", "En refroidissant, les basaltes enregistrent l'orientation du champ magnétique terrestre, qui s'inverse de temps en temps. On observe des **bandes symétriques** de part et d'autre de la dorsale, datées grâce à une échelle des inversions.", "Vitesse moyenne sur des millions d'années"],
+          ["Âge des roches et des sédiments (forages)", "L'âge des basaltes et des plus vieux sédiments posés dessus **augmente avec la distance à la dorsale**.", "Vitesse moyenne sur des millions d'années"],
+          ["Géodésie (GPS, mesures laser)", "Des stations mesurent leur position au millimètre près, année après année, grâce à des satellites.", "Vitesse **actuelle**"],
+          ["Points chauds", "Une remontée de manteau chaud, à peu près fixe, perce la plaque qui défile au-dessus : il se forme une **chaîne de volcans** de plus en plus vieux (archipel d'Hawaï).", "Vitesse et direction de la plaque par rapport au manteau"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une vitesse d'expansion avec les anomalies magnétiques",
+        "steps": [
+          "Je repère une anomalie dont l'âge est connu (donné par l'échelle des inversions) et je mesure sa distance à l'axe de la dorsale, avec l'échelle de la carte.",
+          "Je calcule la vitesse : v = distance / âge. Attention aux unités : 1 km/Ma = 10⁵ cm / 10⁶ ans = 0,1 cm/an.",
+          "Ce calcul donne la **demi-vitesse** (le déplacement d'une plaque par rapport à l'axe).",
+          "La **vitesse d'expansion** (écartement des deux plaques) vaut le double si l'expansion est symétrique."
+        ],
+        "example": "Une anomalie datée de 10 Ma est à 100 km de l'axe. v = 100 km / 10 Ma = 10 km/Ma = 1 cm/an. Les deux plaques s'écartent donc de 2 cm/an, une valeur typique de la dorsale atlantique."
+      },
+      {
+        "type": "tableau",
+        "title": "Reconnaître les frontières de plaques",
+        "columns": ["Marqueur", "Zone de divergence (dorsale)", "Zone de convergence (subduction)"],
+        "rows": [
+          ["Sismique", "Séismes superficiels, peu profonds", "Séismes superficiels à profonds (jusqu'à environ 700 km), alignés sur un plan incliné"],
+          ["Thermique", "**Flux géothermique fort** à l'axe", "Flux faible près de la fosse, fort sous l'arc volcanique"],
+          ["Pétrologique", "Basaltes, gabbros, péridotites ; volcanisme peu explosif", "Andésites, rhyolites, granitoïdes ; volcanisme explosif"],
+          ["Relief", "Chaîne sous-marine de 2 à 3 km de haut", "Fosse océanique profonde, puis arc volcanique ou cordillère"]
+        ]
+      },
+      { "type": "partie", "title": "Les dorsales, zones de divergence", "subtitle": "La naissance d'une lithosphère océanique" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Dorsale", "definition": "Longue chaîne de montagnes sous-marine, axe d'écartement de deux plaques où se forme la lithosphère océanique." },
+          { "term": "Faille normale", "definition": "Faille due à un **étirement** : un bloc s'abaisse par rapport à l'autre. Elles bordent la vallée axiale des dorsales lentes." },
+          { "term": "Fusion partielle", "definition": "Fusion d'une petite partie seulement d'une roche : les minéraux qui fondent le plus facilement donnent un magma, le reste demeure solide." },
+          { "term": "Décompression", "definition": "Baisse de pression subie par une roche qui remonte. Elle abaisse la température de fusion de la péridotite et peut la faire fondre partiellement sans la chauffer davantage." },
+          { "term": "Hydrothermalisme", "definition": "Circulation d'eau de mer chauffée dans les roches de la croûte et du haut du manteau, qui transforme leurs minéraux en minéraux hydratés." },
+          { "term": "Serpentinite", "definition": "Roche formée par l'hydratation d'une péridotite : l'olivine se transforme en serpentine." }
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "La formation de la lithosphère océanique",
+        "steps": [
+          "Les deux plaques s'écartent ; sous l'axe, le **manteau asthénosphérique remonte** pour combler l'espace.",
+          "En remontant, la péridotite subit une **décompression** sans beaucoup se refroidir : elle franchit sa température de fusion et **fond partiellement**.",
+          "Le magma, moins dense, monte et s'accumule dans une **chambre magmatique** sous l'axe.",
+          "Une partie du magma refroidit lentement en profondeur : elle forme des **gabbros** (structure grenue).",
+          "Une autre partie monte par des fissures (filons) et s'épanche sur le fond de l'océan : elle refroidit vite dans l'eau et forme des **basaltes**, souvent en coussins (pillow-lavas).",
+          "La nouvelle lithosphère s'éloigne de l'axe de part et d'autre, entraînée par le mouvement des plaques, et laisse la place à de nouveaux magmas."
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Une coupe de lithosphère océanique, de haut en bas",
+        "items": [
+          "**Sédiments**, de plus en plus épais en s'éloignant de la dorsale.",
+          "**Basaltes en coussins**, épanchés sur le fond.",
+          "**Filons de basalte**, anciens conduits du magma.",
+          "**Gabbros**, issus de la chambre magmatique.",
+          "**Péridotites** du manteau lithosphérique (résidu de la fusion partielle)."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Dorsales rapides et dorsales lentes",
+        "columns": ["", "Dorsale rapide (Pacifique)", "Dorsale lente (Atlantique)"],
+        "rows": [
+          ["Vitesse d'expansion", "Jusqu'à 10 à 15 cm/an", "Environ 2 à 4 cm/an"],
+          ["Relief de l'axe", "Bombement sans vallée profonde", "**Vallée axiale** (rift) bordée de **failles normales**"],
+          ["Magmatisme", "Abondant, chambre magmatique permanente", "**Réduit** et discontinu"],
+          ["Particularité", "Croûte régulière (basaltes, filons, gabbros)", "Le **manteau peut affleurer** : péridotites, souvent transformées en serpentinites, au fond de l'océan"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une lithosphère qui vieillit",
+        "text": "À l'axe de la dorsale, l'asthénosphère chaude est presque à la surface : la lithosphère y est très mince. En s'éloignant de l'axe, la lithosphère **se refroidit**. La limite lithosphère-asthénosphère, qui correspond à une température d'environ 1 300 °C, s'enfonce : le manteau sous-jacent, refroidi et devenu rigide, s'ajoute à la lithosphère, qui **s'épaissit** (jusqu'à environ 100 km).\n\nCet épaississement se fait par ajout de **manteau froid**, dense (environ 3,3), sous une croûte d'épaisseur constante (environ 7 km, densité 2,9). La **densité moyenne** de la lithosphère **augmente** donc avec son âge et finit par dépasser celle de l'asthénosphère (environ 3,25) : c'est un moteur essentiel de la subduction. La lithosphère vieille, plus dense, s'enfonce aussi davantage : la profondeur de l'océan augmente avec l'âge du fond."
+      },
+      {
+        "type": "exemple",
+        "title": "Quand la lithosphère devient-elle plus dense que l'asthénosphère ?",
+        "statement": "On prend : croûte 7 km de densité 2,9 ; manteau lithosphérique de densité 3,30 ; asthénosphère de densité 3,25. On admet pour l'exercice que l'épaisseur e de la lithosphère (en km) est reliée à son âge t (en Ma) par e = 10 × √t. Calculer l'épaisseur puis l'âge à partir desquels la lithosphère devient plus dense que l'asthénosphère.",
+        "solution": "Densité moyenne : d = (7 × 2,9 + (e − 7) × 3,30) / e. On cherche d = 3,25 : 20,3 + 3,30e − 23,1 = 3,25e, soit 0,05e = 2,8, donc e = 56 km. Âge : √t = 56 / 10 = 5,6, donc t ≈ 31 Ma. Avec ces valeurs, une lithosphère océanique de plus d'une trentaine de millions d'années est plus dense que l'asthénosphère : elle est en déséquilibre et peut plonger."
+      },
+      {
+        "type": "texte",
+        "title": "L'hydrothermalisme",
+        "text": "L'eau de mer s'infiltre dans les fissures de la croûte et du haut du manteau, près de l'axe. Chauffée en profondeur, elle réagit avec les roches et ressort, très chaude et chargée de minéraux, par des cheminées (les « fumeurs noirs »).\n\nCette circulation **hydrate** les roches : dans les gabbros, les pyroxènes se transforment en **amphibole** (hornblende), d'où des **gabbros à hornblende** ; les péridotites deviennent des **serpentinites**. Ces minéraux hydratés emportent de l'eau dans la lithosphère : elle jouera un rôle majeur lorsque cette lithosphère entrera en subduction."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Le magma des dorsales ne vient pas d'un « océan de magma » : l'asthénosphère est solide, elle **fond partiellement** en remontant, à cause de la **décompression**.",
+          "La vitesse calculée à partir d'une seule plaque est une **demi-vitesse** : l'écartement total est le double.",
+          "Le GPS mesure le mouvement **actuel** ; les anomalies magnétiques donnent une **moyenne** sur des millions d'années.",
+          "Le programme n'attend pas d'explication des inversions du champ magnétique : il suffit de savoir les utiliser pour dater.",
+          "La lithosphère s'épaissit en vieillissant par **refroidissement du manteau** sous elle, pas par épaississement de la croûte."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Une anomalie magnétique datée de 4 Ma est située à 300 km de l'axe d'une dorsale. Calculer la demi-vitesse et la vitesse d'expansion. Dorsale lente ou rapide ?", "answer": "Demi-vitesse : 300 km / 4 Ma = 75 km/Ma = 7,5 cm/an. Vitesse d'expansion : 2 × 7,5 = 15 cm/an. C'est une dorsale rapide, comme celle du Pacifique est." },
+          { "question": "Dans l'archipel d'Hawaï, le volcan actif (Kilauea) est au-dessus du point chaud. L'île de Kauai, à environ 500 km, a des roches d'environ 5 Ma. Estimer la vitesse de la plaque Pacifique.", "answer": "v = 500 km / 5 Ma = 100 km/Ma = 10 cm/an (ordre de grandeur). La plaque se déplace par rapport au point chaud, supposé fixe, qui crée régulièrement de nouveaux volcans : les plus anciens sont les plus éloignés." },
+          { "question": "Expliquer pourquoi le manteau fond sous les dorsales alors que sa température n'augmente pas.", "answer": "Sous la dorsale, la péridotite du manteau remonte rapidement. Sa pression diminue fortement alors que sa température baisse peu. Or la température de fusion de la péridotite diminue quand la pression diminue. La roche remontée se retrouve donc au-dessus de sa température de fusion : elle fond partiellement. C'est la fusion par décompression." },
+          { "question": "Pourquoi trouve-t-on des péridotites au fond de l'océan Atlantique, mais rarement dans le Pacifique ?", "answer": "La dorsale atlantique est une dorsale lente : le magmatisme y est réduit et ne suffit pas toujours à construire une croûte continue. L'écartement des plaques, par le jeu de grandes failles, met directement le manteau à l'affleurement. Dans le Pacifique, dorsale rapide, le magmatisme abondant recouvre le manteau d'une croûte complète de basaltes et de gabbros." },
+          { "question": "Un forage traverse des sédiments puis atteint un basalte. Les sédiments les plus anciens ont 20 Ma ; le forage est à 400 km de l'axe. Qu'en déduire ?", "answer": "Les premiers sédiments se déposent sur le basalte juste après sa formation à l'axe : le plancher océanique a environ 20 Ma à cet endroit. Il s'est éloigné de 400 km en 20 Ma, soit 20 km/Ma = 2 cm/an de demi-vitesse. Cela confirme l'expansion océanique à partir de la dorsale." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle méthode mesure la vitesse actuelle des plaques ?", "choix": ["Les anomalies magnétiques", "Le GPS", "L'âge des sédiments", "La tomographie"], "reponse": 1, "explication": "Le GPS mesure, au millimètre près, le déplacement actuel des stations." },
+    { "question": "Pourquoi le manteau fond-il partiellement sous une dorsale ?", "choix": ["Il est chauffé par le noyau", "Il est hydraté par l'eau de mer", "Il subit une décompression en remontant", "Il est comprimé par les plaques"], "reponse": 2, "explication": "En remontant, la pression baisse : la péridotite franchit sa température de fusion." },
+    { "question": "Une anomalie de 2 Ma est à 20 km de l'axe. Quelle est la demi-vitesse ?", "choix": ["1 cm/an", "10 cm/an", "0,1 cm/an", "4 cm/an"], "reponse": 0, "explication": "20 km / 2 Ma = 10 km/Ma = 1 cm/an." },
+    { "question": "Que devient la lithosphère océanique en s'éloignant de la dorsale ?", "choix": ["Elle s'amincit et se réchauffe", "Elle reste identique", "Elle devient moins dense", "Elle se refroidit, s'épaissit et devient plus dense"], "reponse": 3, "explication": "Le manteau refroidi s'ajoute sous la lithosphère, ce qui augmente son épaisseur et sa densité moyenne." },
+    { "question": "Quelle roche se forme par hydratation d'une péridotite ?", "choix": ["La serpentinite", "Le granite", "Le basalte", "L'éclogite"], "reponse": 0, "explication": "L'hydrothermalisme transforme l'olivine des péridotites en serpentine." },
+    { "question": "Quel relief caractérise l'axe d'une dorsale lente ?", "choix": ["Une fosse profonde", "Une vallée axiale bordée de failles normales", "Un arc volcanique", "Un bombement sans faille"], "reponse": 1, "explication": "L'étirement crée une vallée axiale (rift) entre des failles normales." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Dorsale océanique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Dorsale_oc%C3%A9anique" },
+    { "titre": "Tectonique des plaques (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "id": "allemand/les-verbes-de-modalite",
+  "titre": "Les verbes de modalité",
+  "theme": "Grammaire",
+  "resume": "können, dürfen, müssen, sollen, wollen, mögen et möchten : sens, conjugaison au présent, au prétérit et au subjonctif II, négation (nicht müssen ≠ nicht dürfen), modalisation (Das mag sein), équivalents (in der Lage sein, gezwungen sein). Tableaux, pièges et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["verbes de modalité", "Modalverben", "können", "dürfen", "müssen", "sollen", "wollen", "mögen", "möchten", "obligation", "interdiction", "permission", "modalisation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Les **verbes de modalité** expriment la capacité, la permission, l'obligation, la volonté… Ils sont suivis d'un **infinitif sans zu**, placé **à la fin** : Ich **muss** heute **arbeiten**.",
+        "Au présent, ils sont **irréguliers au singulier** et n'ont **pas de -t** à la 3e personne : ich kann, er kann ; ich muss, er muss.",
+        "Le piège principal : **nicht müssen** = ne pas être obligé ; **nicht dürfen** = ne pas avoir le droit (interdiction). Du musst nicht kommen ≠ Du darfst nicht kommen.",
+        "Au passé, on emploie surtout le **prétérit** (sans inflexion) : konnte, durfte, musste, sollte, wollte, mochte. Au **subjonctif II** : könnte, dürfte, müsste, sollte, wollte, möchte."
+      ] },
+      { "type": "tableau", "title": "Le sens des verbes de modalité", "columns": ["Verbe", "Sens", "Exemple"], "rows": [
+        ["können", "pouvoir (capacité, possibilité), savoir faire", "Sie **kann** gut Deutsch sprechen. Das **kann** passieren."],
+        ["dürfen", "avoir le droit, la permission ; nicht dürfen = interdiction", "In der DDR **durften** viele Künstler nicht frei schreiben."],
+        ["müssen", "devoir (obligation, nécessité) ; nicht müssen = ne pas être obligé", "Wir **müssen** die Umwelt schützen. Du **musst** nicht mitkommen."],
+        ["sollen", "devoir (on attend de moi, consigne, conseil, morale)", "Der Arzt sagt, ich **soll** mehr schlafen. Man **soll** nicht lügen."],
+        ["wollen", "vouloir (volonté ferme, projet)", "Viele Jugendliche **wollen** im Ausland studieren."],
+        ["mögen", "aimer (+ nom) ; Das mag sein = c'est possible", "Ich **mag** klassische Musik. Das **mag** wahr sein, aber …"],
+        ["möchten", "voudrais (souhait poli)", "Ich **möchte** ein Jahr in Wien verbringen."]
+      ] },
+      { "type": "tableau", "title": "Conjugaison au présent", "columns": ["Verbe", "ich / er, sie, es", "du", "wir / sie, Sie (ihr)"], "rows": [
+        ["können", "kann", "kannst", "können (könnt)"],
+        ["dürfen", "darf", "darfst", "dürfen (dürft)"],
+        ["müssen", "muss", "musst", "müssen (müsst)"],
+        ["sollen", "soll", "sollst", "sollen (sollt)"],
+        ["wollen", "will", "willst", "wollen (wollt)"],
+        ["mögen", "mag", "magst", "mögen (mögt)"],
+        ["möchten", "möchte", "möchtest", "möchten (möchtet)"]
+      ] },
+      { "type": "tableau", "title": "Prétérit et subjonctif II", "columns": ["Verbe", "Prétérit (ich / er)", "Subjonctif II (ich / er)", "Exemple au subjonctif II"], "rows": [
+        ["können", "konnte", "könnte", "Du **könntest** mir helfen."],
+        ["dürfen", "durfte", "dürfte", "**Dürfte** ich kurz stören?"],
+        ["müssen", "musste", "müsste", "Man **müsste** mehr Radwege bauen."],
+        ["sollen", "sollte", "sollte", "Du **solltest** dich ausruhen."],
+        ["wollen", "wollte", "wollte", "Wenn ich **wollte**, könnte ich es schaffen."],
+        ["mögen", "mochte", "möchte", "Ich **möchte** gern mitkommen."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Place du verbe et de l'infinitif", "text": "Phrase principale : modal conjugué en **2e position**, infinitif **à la fin** : Ich **kann** morgen nicht **kommen**.\nSubordonnée : infinitif puis modal conjugué **tout à la fin** : …, weil ich morgen nicht **kommen kann**.\nAvec un **passif** : modal + participe II + **werden** : Das Problem **muss** schnell **gelöst werden**.\nAu **parfait**, le modal prend la forme d'un **infinitif** (« double infinitif ») : Er **hat** nicht **kommen können**. C'est une structure de terminale ; en 1re, préférez le **prétérit** : Er **konnte** nicht kommen.", "example": "Brecht musste 1933 fliehen. Ich weiß, dass du das nicht allein machen musst." },
+      { "type": "definitions", "title": "Les équivalents à connaître (B1+)", "items": [
+        { "term": "in der Lage sein, … zu + infinitif", "definition": "être en mesure de (= können) : Deutschland war damals nicht **in der Lage**, alle Flüchtlinge aufzunehmen." },
+        { "term": "gezwungen sein, … zu + infinitif", "definition": "être contraint de (= müssen) : Wegen der Diktatur **waren** viele Künstler **gezwungen**, ins Exil zu gehen." },
+        { "term": "es ist erlaubt / verboten, … zu", "definition": "il est permis / interdit de (= dürfen / nicht dürfen) : **Es ist verboten**, im Museum zu fotografieren." },
+        { "term": "nicht brauchen … zu + infinitif", "definition": "ne pas avoir besoin de (= nicht müssen) : Du **brauchst** nicht **zu** warten." },
+        { "term": "vorhaben, … zu / die Absicht haben, … zu", "definition": "avoir l'intention de (= wollen) : Wir **haben vor**, eine Ausstellung **zu** organisieren." }
+      ] },
+      { "type": "propriete", "label": "À reconnaître", "title": "Modaliser un énoncé", "text": "Certains modaux servent à dire **à quel point on est sûr** de ce qu'on affirme :\n**Das mag sein** / **Das mag wahr sein** : c'est possible (concession avant un « mais »).\n**Das muss** ein Fehler **sein** : c'est sûrement une erreur (forte probabilité).\n**Er könnte** recht haben : il se peut qu'il ait raison.\nEn terminale, on apprend aussi **sollen** et **wollen** pour rapporter des propos : Er **soll** sehr reich sein (on dit qu'il est très riche).", "example": "Das Auto mag praktisch sein, aber es verschmutzt die Luft." },
+      { "type": "methode", "title": "Traduire « devoir », « pouvoir », « vouloir »", "steps": [
+        "« Devoir » = obligation qui vient de la situation ou de moi-même → **müssen** ; obligation imposée par quelqu'un, consigne, morale → **sollen** ; conseil au conditionnel (« tu devrais ») → **solltest**.",
+        "« Ne pas devoir » = interdiction → **nicht dürfen** ; « ne pas être obligé » → **nicht müssen** ou **nicht brauchen zu**.",
+        "« Pouvoir » = capacité ou possibilité → **können** ; permission → **dürfen** (à l'oral, können est aussi possible).",
+        "« Vouloir » = volonté ferme → **wollen** ; souhait poli → **möchten**.",
+        "Je place l'infinitif à la fin, sans zu."
+      ], "example": "« Tu ne dois pas fumer ici, mais tu n'es pas obligé de sortir : tu peux fumer sur le balcon. » → Du darfst hier nicht rauchen, aber du musst nicht hinausgehen: Du kannst auf dem Balkon rauchen." },
+      { "type": "attention", "title": "", "items": [
+        "**Ich will** = je veux (et non le futur anglais « I will »). Le futur se forme avec **werden**.",
+        "Pas de **zu** après un modal : Ich kann schwimmen (et non « kann zu schwimmen »).",
+        "Le prétérit des modaux **n'a pas d'inflexion** : konnte, durfte, musste, mochte ; le subjonctif II **en a** : könnte, dürfte, müsste, möchte.",
+        "**Mögen** s'emploie surtout avec un **nom** (Ich mag Schokolade) ; pour une activité, dites **gern** + verbe (Ich lese gern) ou **möchten** pour un souhait."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec müssen ou dürfen : « Im Krankenhaus … man nicht rauchen. » / « Morgen ist Sonntag, ich … nicht früh aufstehen. »", "answer": "**darf** (interdiction : nicht dürfen) ; **muss** (pas obligé : nicht müssen)." },
+        { "question": "Mettez au prétérit : « Viele Künstler müssen 1933 Deutschland verlassen. Sie können nicht mehr frei arbeiten. »", "answer": "**Viele Künstler mussten 1933 Deutschland verlassen. Sie konnten nicht mehr frei arbeiten.**" },
+        { "question": "Mettez dans une subordonnée : « Ich kann nicht kommen. » (Es tut mir leid, dass …)", "answer": "**Es tut mir leid, dass ich nicht kommen kann.** Infinitif puis modal conjugué à la fin." },
+        { "question": "Remplacez le modal par un équivalent : « Wegen des Krieges mussten viele Menschen fliehen. »", "answer": "**Wegen des Krieges waren viele Menschen gezwungen zu fliehen.**" },
+        { "question": "Traduisez : « Tu devrais parler plus souvent allemand. »", "answer": "**Du solltest öfter Deutsch sprechen.** Conseil : sollen au subjonctif II." },
+        { "question": "Mettez au passif : « Man muss das Museum renovieren. »", "answer": "**Das Museum muss renoviert werden.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que signifie « Du musst nicht kommen » ?", "choix": ["Tu n'as pas le droit de venir", "Tu n'es pas obligé de venir", "Tu ne veux pas venir", "Tu ne peux pas venir"], "reponse": 1, "explication": "Nicht müssen = absence d'obligation ; l'interdiction se dit nicht dürfen." },
+    { "question": "Complétez : « Er … gut schwimmen. »", "choix": ["kannt", "könnt", "kann", "kannst"], "reponse": 2, "explication": "Pas de -t à la 3e personne du singulier des modaux : er kann." },
+    { "question": "Quel est le prétérit de « dürfen » ?", "choix": ["durfte", "dürfte", "darfte", "gedurft"], "reponse": 0, "explication": "Le prétérit des modaux n'a pas d'inflexion : durfte ; dürfte est le subjonctif II." },
+    { "question": "Complétez poliment : « Ich … gern ein Glas Wasser. »", "choix": ["will", "mag", "muss", "möchte"], "reponse": 3, "explication": "Möchten exprime un souhait poli ; ich will est plus brutal." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Ich weiß, dass er nicht kann kommen.", "Ich weiß, dass er nicht kommen kann.", "Ich weiß, dass er kann nicht kommen.", "Ich weiß, dass er nicht zu kommen kann."], "reponse": 1, "explication": "Dans la subordonnée : infinitif puis modal conjugué à la fin, sans zu." },
+    { "question": "Que signifie « Das mag sein, aber … » ?", "choix": ["J'aime ça, mais…", "Ça doit être, mais…", "C'est possible, mais…", "Il faut que ce soit, mais…"], "reponse": 2, "explication": "Mögen sert ici à modaliser : on concède une possibilité avant d'objecter." },
+    { "question": "Traduisez « On ne doit pas mentir » (règle morale).", "choix": ["Man muss nicht lügen.", "Man soll nicht lügen.", "Man will nicht lügen.", "Man kann nicht lügen."], "reponse": 1, "explication": "Une règle morale, une consigne venue d'autrui : sollen." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Propädeutische Grammatik ProGr@mm (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/progr@mm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

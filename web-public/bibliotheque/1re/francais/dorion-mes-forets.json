@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "id": "francais/dorion-mes-forets",
+  "titre": "Hélène Dorion, Mes forêts — parcours « la poésie, la nature, l'intime »",
+  "theme": "La poésie du XIXe au XXIe siècle",
+  "resume": "Hélène Dorion et son recueil Mes forêts (2021) : structure en quatre sections, thèmes, procédés, le parcours « la poésie, la nature, l'intime » et des pistes de dissertation.",
+  "dureeMin": 45,
+  "motsCles": ["Dorion", "Mes forêts", "la poésie, la nature, l'intime", "forêt", "nature", "intime", "écopoésie", "Québec", "vers libre", "anaphore"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Hélène Dorion**, poétesse québécoise née en **1958** à Québec, publie **Mes forêts** en **2021** (éditions Bruno Doucey, collection « Soleil noir »).",
+        "La forêt y est à la fois un **paysage réel** (arbres, écorce, pierres, eau, saisons) et un **paysage intérieur** : le corps, la mémoire, le temps qui passe, la fragilité.",
+        "Le recueil compte **quatre sections** : « L'écorce incertaine », « Une chute de galets », « L'onde du chaos », « Le bruissement du temps », annoncées par des poèmes qui reprennent la formule « **mes forêts sont…** ».",
+        "Une poésie en **vers libres**, faite de vers courts, d'images concrètes et de répétitions, qui célèbre la nature tout en disant sa **menace** (crise écologique) et celle de l'humain.",
+        "Parcours **« la poésie, la nature, l'intime »** : comment, du romantisme à aujourd'hui, les poètes disent leur être intime à travers la nature."
+      ] },
+      { "type": "partie", "title": "L'autrice et l'œuvre", "subtitle": "Contexte" },
+      { "type": "liste", "title": "Hélène Dorion en quelques repères", "items": [
+        "Née le **21 avril 1958 à Québec** ; études de philosophie et de lettres à l'Université Laval.",
+        "Poétesse, romancière et essayiste ; elle a dirigé les éditions du Noroît (1991-2000), une maison de poésie québécoise.",
+        "Nombreux prix, dont le **prix Mallarmé** (2005) et le **Grand prix de poésie de l'Académie française** (2024).",
+        "Avec Mes forêts, elle est la **première autrice vivante** et la **première Québécoise** inscrite au programme du bac de français."
+      ] },
+      { "type": "texte", "title": "Un recueil construit comme une traversée", "text": "Mes forêts n'est pas un simple ensemble de poèmes : c'est une **traversée**. Les quatre sections ont des titres qui associent un élément naturel et une idée de fragilité ou de mouvement : l'écorce est « incertaine », les galets tombent, l'onde est celle du « chaos », le temps « bruit ». Entre les sections, des poèmes reprennent l'anaphore « mes forêts sont… », comme un refrain qui redéfinit sans cesse ce que sont ces forêts.\n\nLe possessif « **mes** » est essentiel : ce ne sont pas « les » forêts, mais celles de la poétesse. La forêt du Québec, les arbres, les rivières et les roches deviennent le miroir de son corps, de ses souvenirs, de ses blessures et de ses questions sur le temps. Inversement, l'intime permet de mieux voir la nature : la poésie relie les deux.\n\nLe recueil a aussi une dimension **écologique** : la forêt est menacée, abîmée, et l'humain lui-même apparaît fragile. Mais la poésie reste une **célébration** : elle invite à regarder, écouter, ralentir." },
+      { "type": "tableau", "title": "Les quatre sections : pistes de lecture", "columns": ["Section", "Ce que suggère le titre"], "rows": [
+        ["**L'écorce incertaine**", "L'écorce est la peau de l'arbre : la surface, la protection, mais aussi la fragilité. On entre dans la forêt et dans le corps."],
+        ["**Une chute de galets**", "La pierre, le poids, l'érosion : le temps long de la matière, les choses qui tombent et s'usent."],
+        ["**L'onde du chaos**", "L'eau, les vagues, le désordre : les tempêtes du monde et de l'intime, la menace qui pèse sur la nature."],
+        ["**Le bruissement du temps**", "Le son discret des feuilles et du temps qui passe : mémoire, finitude, mais aussi continuité de la vie."]
+      ] },
+      { "type": "definitions", "title": "Notions et procédés à repérer", "items": [
+        { "term": "Anaphore « mes forêts sont »", "definition": "Reprise en début de poème qui structure le recueil, crée un effet d'incantation et multiplie les définitions de la forêt." },
+        { "term": "Vers libre", "definition": "Vers sans mètre ni rime fixes ; Dorion privilégie souvent des vers brefs, avec des blancs qui laissent respirer le texte." },
+        { "term": "Métaphore filée", "definition": "La forêt est souvent filée en image du corps ou de la conscience (racines, écorce, sève)." },
+        { "term": "Lyrisme", "definition": "Expression d'un « je » sensible ; ici un lyrisme sobre, tourné vers le monde plutôt que vers les confidences." },
+        { "term": "Écopoésie", "definition": "Poésie attentive au vivant et aux menaces qui pèsent sur lui ; elle repense la place de l'humain dans la nature." },
+        { "term": "Intime", "definition": "Ce qu'il y a de plus personnel et intérieur : émotions, mémoire, corps. Le parcours étudie son lien avec la nature." }
+      ] },
+      { "type": "partie", "title": "Le parcours : la poésie, la nature, l'intime", "subtitle": "Du romantisme à aujourd'hui" },
+      { "type": "tableau", "title": "Des textes pour le parcours", "columns": ["Poète et œuvre", "Rapport entre nature et intime"], "rows": [
+        ["Lamartine, « Le Lac » (Méditations poétiques, 1820)", "La nature, témoin d'un amour perdu, doit garder la mémoire du bonheur face au temps qui fuit."],
+        ["Hugo, Les Contemplations (1856)", "La nature accompagne le deuil de sa fille Léopoldine (« Demain, dès l'aube… »)."],
+        ["Baudelaire, « Correspondances » (1857)", "La nature est un ensemble de signes qui répondent à l'âme du poète."],
+        ["Rimbaud, « Sensation » (1870)", "Fusion joyeuse et sensuelle avec la Nature."],
+        ["Apollinaire, « Les Colchiques » (Alcools, 1913)", "Le paysage d'automne devient l'image d'un amour qui empoisonne."],
+        ["Anne Hébert ; Gaston Miron (poésie québécoise)", "Le paysage québécois, le pays et l'identité intime."],
+        ["Philippe Jaccottet (XXe-XXIe siècles)", "Une attention humble aux paysages de la Drôme, à la lumière, à l'effacement du « je »."]
+      ] },
+      { "type": "extrait", "title": "Lamartine, « Le Lac » (1820), à comparer avec Dorion", "author": "Alphonse de Lamartine", "lines": [
+        "Ô temps ! suspends ton vol, et vous, heures propices !",
+        "Suspendez votre cours :"
+      ] },
+      { "type": "texte", "title": "Ce qui change entre Lamartine et Dorion", "text": "Chez **Lamartine**, la nature est surtout une **confidente** : elle écoute le poète et doit garder la trace de son amour. Le paysage sert l'expression du moi.\n\nChez **Dorion**, la relation est plus égale : la nature n'est pas seulement un décor ou un miroir, elle a sa propre vie, ses propres blessures. Le « je » se découvre **en elle et avec elle** ; la poésie devient aussi une conscience de la fragilité du vivant, propre à notre époque." },
+      { "type": "plan", "title": "Piste de dissertation : « Dans Mes forêts, la nature n'est-elle qu'un miroir de l'intime ? »", "parts": [
+        { "title": "I. Oui, la forêt reflète l'intériorité", "points": ["Le possessif « mes » : une forêt personnelle.", "Métaphores du corps et de la mémoire (écorce, racines).", "Les émotions et les blessures se disent à travers les éléments."] },
+        { "title": "II. Mais la nature existe pour elle-même", "points": ["Une attention précise aux éléments : bois, pierre, eau, saisons.", "Le temps long de la nature dépasse celui de l'humain.", "La forêt menacée : une conscience écologique."] },
+        { "title": "III. Une poésie du lien entre l'humain et le vivant", "points": ["Le « je » se transforme au contact du monde.", "La poésie comme célébration et comme vigilance.", "Une place dans la tradition du parcours, de Lamartine à Jaccottet."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "L'œuvre est récente et **protégée par le droit d'auteur** : ne cite que des passages très courts, exactement tirés de ton édition.",
+        "Ne réduis pas le recueil à un « poème écologique » : la forêt est aussi celle du corps, de la mémoire et du temps.",
+        "Ne confonds pas lyrisme romantique (épanchement, nature confidente) et lyrisme de Dorion, plus retenu et tourné vers le monde.",
+        "Retiens bien les quatre titres de sections : ils sont très utiles pour organiser une dissertation."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Quel est l'effet du possessif dans le titre Mes forêts ?", "answer": "Le possessif « mes » rend la forêt **personnelle** : il ne s'agit pas d'une description objective, mais d'un paysage vécu, intériorisé, lié à la mémoire et au corps de la poétesse. Il annonce le lien entre nature et intime au cœur du parcours." },
+        { "question": "Cite les quatre sections du recueil et montre ce qu'elles ont en commun.", "answer": "« L'écorce incertaine », « Une chute de galets », « L'onde du chaos », « Le bruissement du temps ». Chaque titre associe un **élément concret** de la nature (écorce, galets, onde, bruissement) à une idée de **fragilité, de mouvement ou de temps** (incertaine, chute, chaos, temps)." },
+        { "question": "Compare le rôle de la nature chez Lamartine et chez Dorion.", "answer": "Chez Lamartine (« Le Lac »), la nature est une **confidente** et une gardienne du souvenir amoureux. Chez Dorion, elle est un **être vivant et fragile** avec lequel le « je » entre en relation ; la poésie y ajoute une conscience des menaces qui pèsent sur le vivant." },
+        { "question": "Sujet : « La poésie de Mes forêts est-elle une poésie de la célébration ? » Propose une problématique.", "answer": "Problématique possible : la poésie de Dorion célèbre-t-elle seulement la beauté de la nature, ou dit-elle aussi sa fragilité et celle de l'humain ? On montrera d'abord la célébration (attention aux éléments, beauté des images, refrain « mes forêts sont »), puis la part d'inquiétude (chaos, chute, temps), avant de conclure que la célébration devient une forme de vigilance." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "D'où vient Hélène Dorion ?", "choix": ["De Belgique", "De Suisse", "Du Québec", "De Guadeloupe"], "reponse": 2, "explication": "Elle est née à Québec en 1958." },
+    { "question": "En quelle année paraît Mes forêts ?", "choix": ["2021", "1998", "2011", "2024"], "reponse": 0, "explication": "En 2021, aux éditions Bruno Doucey." },
+    { "question": "Combien de sections compte le recueil ?", "choix": ["Deux", "Six", "Trois", "Quatre"], "reponse": 3, "explication": "Quatre : L'écorce incertaine, Une chute de galets, L'onde du chaos, Le bruissement du temps." },
+    { "question": "Quelle section n'appartient PAS à Mes forêts ?", "choix": ["L'écorce incertaine", "Le chant des racines", "L'onde du chaos", "Le bruissement du temps"], "reponse": 1, "explication": "« Le chant des racines » est inventé ; la quatrième section est « Une chute de galets »." },
+    { "question": "Quel est le parcours associé ?", "choix": ["La poésie, la nature, l'intime", "Dans l'atelier du poète", "Émancipations créatrices", "Le goût de la science"], "reponse": 0, "explication": "« La poésie, la nature, l'intime »." },
+    { "question": "Quel poème romantique peut être lu dans le parcours ?", "choix": ["« Le Dormeur du val »", "« Le Lac » de Lamartine", "« Zone » d'Apollinaire", "« Liberté » d'Éluard"], "reponse": 1, "explication": "« Le Lac » (1820) : la nature y garde la mémoire de l'amour." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "Hélène Dorion (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Dorion" },
+    { "titre": "Mes forêts, fiche de lecture (Encyclopædia Universalis)", "url": "https://www.universalis.fr/encyclopedie/mes-forets/" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

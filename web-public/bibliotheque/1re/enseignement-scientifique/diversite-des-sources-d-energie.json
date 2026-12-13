@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/diversite-des-sources-d-energie",
+  "titre": "Une diversité de sources d'énergie",
+  "theme": "Thème 2 : Le Soleil, notre source d'énergie",
+  "resume": "Sources d'énergie issues du Soleil ou non, renouvelables ou non, formation des combustibles fossiles, biomasse (combustion, fermentation), pouvoir calorifique, atouts et limites de chaque source.",
+  "dureeMin": 40,
+  "motsCles": ["sources d'énergie", "énergie renouvelable", "énergie non renouvelable", "combustibles fossiles", "biomasse", "pouvoir calorifique", "charbon", "pétrole", "éolien", "photovoltaïque"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "De nombreuses sources ou flux d'énergie viennent **directement ou indirectement** de l'énergie rayonnée par le Soleil : solaire, éolien, hydraulique, biomasse, combustibles fossiles.",
+          "On distingue une source **renouvelable** d'une source **non renouvelable** en comparant sa **durée de formation** à la **durée prévisible de son épuisement** au rythme où on l'exploite.",
+          "Les **combustibles fossiles** (charbon, pétrole, gaz naturel) se sont formés à partir de matière organique produite par photosynthèse, il y a plusieurs dizaines à plusieurs centaines de millions d'années : ils sont non renouvelables.",
+          "La **biomasse** est de la matière organique utilisable comme source d'énergie ; on en tire l'énergie surtout par **combustion** ou par **fermentation**.",
+          "Le **pouvoir calorifique** (en MJ/kg) est l'énergie libérée par la combustion d'un kilogramme de combustible."
+        ]
+      },
+      { "type": "partie", "title": "D'où vient l'énergie que nous utilisons ?", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Source d'énergie", "definition": "Stock ou flux naturel dont on peut tirer de l'énergie utilisable : pétrole, vent, rayonnement solaire, uranium…" },
+          { "term": "Stock et flux", "definition": "Un **stock** est une quantité accumulée qui diminue quand on l'exploite (gisement de charbon, d'uranium). Un **flux** est un apport continu (rayonnement solaire, vent, cours d'eau)." },
+          { "term": "Source renouvelable", "definition": "Source qui se reconstitue au moins aussi vite qu'on la consomme, à l'échelle des temps humains." },
+          { "term": "Source non renouvelable", "definition": "Source dont la durée de formation est bien plus longue que sa durée prévisible d'épuisement." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Origine des principales sources d'énergie",
+        "columns": ["Source", "Origine de l'énergie", "Renouvelable ?"],
+        "rows": [
+          ["Solaire (photovoltaïque, thermique)", "Rayonnement solaire direct", "Oui"],
+          ["Éolien", "Vents, dus au chauffage inégal de l'atmosphère par le Soleil", "Oui"],
+          ["Hydraulique (barrages)", "Cycle de l'eau, entretenu par le Soleil (évaporation)", "Oui"],
+          ["Biomasse (bois, biogaz, biocarburants)", "Photosynthèse récente", "Oui, si on ne prélève pas plus que ce qui repousse"],
+          ["Charbon, pétrole, gaz naturel", "Photosynthèse ancienne (millions d'années)", "Non"],
+          ["Nucléaire (uranium)", "Noyaux d'uranium formés lors d'événements stellaires, avant la naissance du Système solaire", "Non"],
+          ["Géothermie", "Chaleur interne de la Terre, due en partie à la radioactivité des roches", "Oui, si elle est bien gérée"],
+          ["Marées", "Attraction de la Lune et du Soleil sur les océans", "Oui"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Distinguer une source renouvelable d'une source non renouvelable",
+        "steps": [
+          "Je cherche la durée de formation (ou de renouvellement) de la source.",
+          "Je cherche la durée prévisible d'épuisement au rythme actuel d'exploitation.",
+          "Je compare les deux durées.",
+          "Je conclus : formation beaucoup plus longue que l'épuisement, la source est non renouvelable ; renouvellement au moins aussi rapide que l'exploitation, elle est renouvelable."
+        ],
+        "example": "Le pétrole s'est formé en des millions d'années, alors que les réserves connues seraient épuisées en quelques dizaines d'années au rythme actuel : il est non renouvelable. Une forêt exploitée repousse en quelques dizaines d'années : le bois est renouvelable si l'on ne coupe pas plus d'arbres qu'il n'en pousse."
+      },
+      { "type": "partie", "title": "Les combustibles fossiles", "subtitle": "De la photosynthèse ancienne aux gisements" },
+      {
+        "type": "etapes",
+        "title": "La formation du pétrole et du gaz naturel",
+        "steps": [
+          "Du plancton se développe dans les mers ou les lacs ; ses restes se déposent au fond.",
+          "Dans un milieu pauvre en dioxygène, cette matière organique n'est pas entièrement décomposée et elle est enfouie sous des sédiments.",
+          "Avec l'enfouissement, elle se transforme en **kérogène**.",
+          "Vers 2 à 4 km de profondeur (environ 60 à 120 °C), le kérogène se transforme en **pétrole** ; plus profond et plus chaud, il donne surtout du **gaz naturel**.",
+          "Plus légers que l'eau, pétrole et gaz remontent à travers les roches jusqu'à être piégés sous une roche imperméable : c'est un **gisement**.",
+          "Le **charbon** se forme de façon comparable à partir de **végétaux** accumulés dans des forêts marécageuses, en grande partie au Carbonifère (il y a environ 360 à 300 millions d'années)."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Débattre de l'origine, biologique ou non, d'un combustible ou d'une roche",
+        "steps": [
+          "Je cherche des indices de vie : fossiles visibles (empreintes de feuilles, de troncs, coquilles).",
+          "Je cherche des molécules d'origine biologique (dérivés de la chlorophylle ou d'autres molécules du vivant).",
+          "Je relie la composition (riche en carbone et en hydrogène) à celle de la matière organique.",
+          "Je conclus en distinguant les arguments solides des simples hypothèses."
+        ],
+        "example": "Un morceau de houille montre des empreintes de fougères et de tiges, et il est très riche en carbone : il s'est formé à partir de végétaux, il est d'origine biologique. Dans le pétrole, on trouve des molécules proches de la chlorophylle : c'est un argument en faveur de son origine biologique. Un granite, sans fossiles et formé de minéraux cristallisés à partir d'un magma, n'a pas d'origine biologique."
+      },
+      { "type": "partie", "title": "La biomasse et le pouvoir calorifique", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "",
+        "items": [
+          { "term": "Biomasse", "definition": "Matière organique d'origine végétale ou animale utilisable comme source d'énergie : bois, paille, déchets agricoles, effluents d'élevage, déchets alimentaires." },
+          { "term": "Combustion", "definition": "Réaction de la matière organique avec le dioxygène qui libère de l'énergie thermique et du CO₂ (bois de chauffage, granulés)." },
+          { "term": "Fermentation", "definition": "Transformation de la matière organique par des micro-organismes : la **méthanisation** produit du biogaz (méthane CH₄) ; la fermentation alcoolique produit du bioéthanol." },
+          { "term": "Pouvoir calorifique", "definition": "Énergie libérée par la combustion complète d'un kilogramme de combustible, en MJ/kg." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "Q = m × PC", "legend": "Q : énergie libérée en mégajoules (MJ) ; m : masse de combustible en kg ; PC : pouvoir calorifique en MJ/kg." },
+          { "formula": "1 MJ = 10⁶ J ; 1 kWh = 3,6 MJ", "legend": "Le kilowattheure (kWh) est l'unité des factures d'électricité." },
+          { "formula": "CH₄ + 2 O₂ → CO₂ + 2 H₂O", "legend": "Combustion du méthane (gaz naturel, biogaz). Comme toute combustion de matière organique, elle libère du CO₂." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Pouvoirs calorifiques (ordres de grandeur)",
+        "columns": ["Combustible", "Pouvoir calorifique"],
+        "rows": [
+          ["Bois sec", "15 à 18 MJ/kg"],
+          ["Charbon", "25 à 30 MJ/kg"],
+          ["Éthanol (biocarburant)", "environ 27 MJ/kg"],
+          ["Pétrole, fioul, gazole", "environ 42 MJ/kg"],
+          ["Méthane (gaz naturel, biogaz)", "environ 50 MJ/kg"],
+          ["Dihydrogène", "environ 120 MJ/kg"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Comparer des pouvoirs calorifiques",
+        "steps": [
+          "Je calcule l'énergie nécessaire ou libérée : Q = m × PC.",
+          "Pour remplacer un combustible par un autre, je calcule la masse du second : m = Q / PC.",
+          "Je compare les masses et je commente (transport, stockage, émissions)."
+        ],
+        "example": "Quelle masse de bois sec (PC = 18 MJ/kg) libère autant d'énergie que 10 kg de fioul (PC = 42 MJ/kg) ? Q = 10 × 42 = 420 MJ. m(bois) = 420 / 18 ≈ 23 kg. Il faut plus de deux fois plus de bois en masse : la biomasse est moins énergétique par kilogramme. Un bois humide est encore moins efficace, car une partie de l'énergie sert à évaporer son eau."
+      },
+      { "type": "partie", "title": "Atouts et limites", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Comparer les sources d'énergie",
+        "columns": ["Source", "Atouts", "Limites"],
+        "rows": [
+          ["Fossiles", "Très énergétiques, faciles à stocker et à transporter", "Non renouvelables ; émettent du CO₂ (réchauffement climatique) et des polluants ; gisements inégalement répartis"],
+          ["Nucléaire", "Très peu de CO₂ émis en fonctionnement ; production stable", "Déchets radioactifs à gérer très longtemps ; risque d'accident ; uranium non renouvelable"],
+          ["Solaire et éolien", "Renouvelables ; pas de CO₂ émis en fonctionnement", "Production intermittente (nuit, vent faible) ; besoin de stockage ; métaux à extraire ; emprise au sol et paysages"],
+          ["Hydraulique", "Renouvelable ; production pilotable ; stockage possible dans les barrages", "Sites limités ; modification des cours d'eau et des écosystèmes"],
+          ["Biomasse", "Renouvelable si elle est bien gérée ; valorise des déchets", "Moins énergétique par kg ; concurrence avec l'alimentation et les forêts ; fumées et particules"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Analyser le vocabulaire courant",
+        "text": "On dit souvent « produire de l'énergie », mais l'énergie ne se crée pas : on la **convertit** d'une forme en une autre (énergie chimique du bois en énergie thermique, énergie du vent en électricité…).\n\nL'électricité n'est pas une source d'énergie : c'est une forme d'énergie que l'on obtient à partir d'une source (nucléaire, vent, gaz…) et que l'on transporte.\n\nUne énergie « propre » n'existe pas vraiment : même une source renouvelable a des impacts (fabrication des panneaux et des éoliennes, extraction des métaux, barrages). On parle plutôt de sources **bas carbone** ou à **faible impact**."
+      },
+      {
+        "type": "chronologie",
+        "title": "Histoire des sciences et techniques : l'évolution des sources d'énergie",
+        "items": [
+          { "date": "Préhistoire", "event": "Maîtrise du **feu** (combustion du bois) depuis plusieurs centaines de milliers d'années." },
+          { "date": "Antiquité et Moyen Âge", "event": "Moulins à eau, puis moulins à vent, qui se répandent en Europe à partir du XIIe siècle." },
+          { "date": "XVIIIe-XIXe siècles", "event": "Machine à vapeur (améliorée par James Watt à partir de 1769) et **charbon** : c'est la révolution industrielle." },
+          { "date": "1839", "event": "Edmond Becquerel découvre l'effet photovoltaïque." },
+          { "date": "1859", "event": "Edwin Drake fore le premier puits de pétrole moderne en Pennsylvanie : début de l'essor du **pétrole**." },
+          { "date": "1954", "event": "Premières cellules photovoltaïques au silicium (laboratoires Bell) et première centrale nucléaire raccordée à un réseau électrique (Obninsk, URSS)." },
+          { "date": "Aujourd'hui", "event": "Les combustibles fossiles fournissent encore environ 80 % de l'énergie primaire consommée dans le monde." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Renouvelable ne veut pas dire sans impact sur l'environnement.",
+          "Le pétrole vient de la photosynthèse, mais il n'est **pas** renouvelable : il se forme en millions d'années et on l'épuise en quelques siècles.",
+          "Toutes les sources ne viennent pas du Soleil : le nucléaire, la géothermie et les marées ont d'autres origines.",
+          "Vérifie les unités : pouvoir calorifique en MJ/kg, masse en kg, 1 kWh = 3,6 MJ."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Classer les sources suivantes en renouvelables et non renouvelables, et dire si elles viennent du Soleil : charbon, vent, uranium, bois, gaz naturel, rayonnement solaire.", "answer": "Renouvelables : vent (Soleil, indirectement), bois (Soleil, par la photosynthèse), rayonnement solaire (Soleil, directement). Non renouvelables : charbon et gaz naturel (Soleil, par une photosynthèse ancienne), uranium (pas du Soleil : noyaux formés lors d'événements stellaires avant la naissance du Système solaire)." },
+          { "question": "Calculer l'énergie libérée par la combustion de 5 kg de bois sec (PC = 18 MJ/kg), en MJ puis en kWh.", "answer": "Q = 5 × 18 = 90 MJ. En kWh : 90 / 3,6 = 25 kWh." },
+          { "question": "Une famille consomme 1 500 L de fioul par an (masse volumique 0,84 kg/L ; PC = 42 MJ/kg). Quelle masse de bois sec (PC = 18 MJ/kg) faudrait-il pour la même énergie ?", "answer": "Masse de fioul : 1 500 × 0,84 = 1 260 kg. Énergie : 1 260 × 42 = 52 920 MJ. Masse de bois : 52 920 / 18 = 2 940 kg, soit environ 2,9 tonnes de bois sec par an." },
+          { "question": "Les combustibles fossiles viennent de la photosynthèse. Pourquoi ne sont-ils pas renouvelables ?", "answer": "Leur formation demande des dizaines à des centaines de millions d'années (enfouissement, transformation lente de la matière organique), alors que l'humanité épuise les gisements en quelques siècles. La durée de formation est sans commune mesure avec la durée d'exploitation." },
+          { "question": "Une publicité vante une voiture électrique « 100 % propre ». Discuter cette affirmation.", "answer": "La voiture n'émet pas de gaz d'échappement en roulant, mais l'électricité doit être obtenue à partir d'une source d'énergie (nucléaire, gaz, charbon, vent, Soleil) qui a ses propres impacts. La fabrication de la voiture et surtout de sa batterie demande de l'énergie et des métaux à extraire. Elle peut être moins polluante qu'une voiture thermique, mais elle n'est pas « 100 % propre »." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle source d'énergie ne provient PAS du rayonnement solaire ?", "choix": ["L'éolien", "Le charbon", "Le nucléaire (uranium)", "L'hydraulique"], "reponse": 2, "explication": "L'uranium a été formé lors d'événements stellaires avant la naissance du Système solaire ; les autres sources dépendent du Soleil." },
+    { "question": "Comment distingue-t-on une source renouvelable d'une source non renouvelable ?", "choix": ["En comparant sa durée de formation à sa durée prévisible d'épuisement", "Selon qu'elle émet ou non du CO₂", "Selon son prix", "Selon qu'elle produit de l'électricité ou de la chaleur"], "reponse": 0, "explication": "C'est la comparaison entre la vitesse de renouvellement et la vitesse d'exploitation qui compte." },
+    { "question": "Les combustibles fossiles se sont formés :", "choix": ["il y a quelques siècles", "à partir de roches volcaniques", "lors du Big Bang", "à partir de matière organique, il y a des dizaines à des centaines de millions d'années"], "reponse": 3, "explication": "Ils proviennent de matière organique produite par photosynthèse et lentement transformée après enfouissement." },
+    { "question": "Le pouvoir calorifique s'exprime en :", "choix": ["MJ/kg", "W", "kg/m³", "°C"], "reponse": 0, "explication": "C'est une énergie par unité de masse : l'énergie libérée par la combustion d'un kilogramme." },
+    { "question": "La méthanisation de déchets agricoles produit :", "choix": ["du pétrole", "du biogaz riche en méthane", "de l'uranium", "du charbon"], "reponse": 1, "explication": "C'est une fermentation réalisée par des micro-organismes, qui produit du biogaz (CH₄)." },
+    { "question": "Quelle est une limite des énergies solaire et éolienne ?", "choix": ["Elles émettent beaucoup de CO₂ en fonctionnement", "Elles ne sont pas renouvelables", "Elles produisent des déchets radioactifs", "Leur production est intermittente"], "reponse": 3, "explication": "Pas de Soleil la nuit, pas toujours de vent : il faut stocker l'énergie ou disposer d'autres moyens de production." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Énergie renouvelable (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_renouvelable" },
+    { "titre": "Pouvoir calorifique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Pouvoir_calorifique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

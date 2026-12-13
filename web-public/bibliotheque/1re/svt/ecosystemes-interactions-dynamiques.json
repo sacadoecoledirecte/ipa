@@ -1,0 +1,166 @@
+{
+  "format": 1,
+  "id": "svt/ecosystemes-interactions-dynamiques",
+  "titre": "Les écosystèmes : des interactions dynamiques",
+  "theme": "Écosystèmes et services environnementaux",
+  "resume": "Biocénose et biotope, interactions biotiques (compétition, exploitation, coopération), réseau trophique, flux et recyclage de la matière, perturbations, résilience et équilibre dynamique, à partir de l'exemple de la forêt.",
+  "dureeMin": 45,
+  "motsCles": ["écosystème", "biocénose", "biotope", "interactions", "compétition", "prédation", "parasitisme", "mutualisme", "symbiose", "mycorhize", "réseau trophique", "cycle du carbone", "résilience", "perturbation"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **écosystème** est formé d'une communauté d'êtres vivants (la **biocénose**) en interaction avec son milieu de vie (le **biotope**). La répartition des espèces dépend des **conditions abiotiques** (lumière, eau, sol, température).",
+          "Les **interactions biotiques** se classent selon leur effet sur la **valeur sélective** des partenaires : **compétition**, **exploitation** (prédation, parasitisme) et **coopération** (mutualisme, dont la symbiose).",
+          "Les êtres vivants font **entrer** de la matière dans l'écosystème (photosynthèse, absorption racinaire), la font **circuler** (réseau trophique) et **sortir** (respiration, évapotranspiration, érosion). Une partie est **recyclée**, notamment grâce au sol.",
+          "Même sans l'action humaine, un écosystème subit des **perturbations** (tempête, incendie, maladie) : il est en **équilibre dynamique**, pas figé.",
+          "La complexité du réseau d'interactions et la **diversité fonctionnelle** favorisent la **résilience** : la capacité à retrouver un état proche de l'état initial après une perturbation, jusqu'à un certain seuil."
+        ]
+      },
+      { "type": "partie", "title": "Décrire un écosystème", "subtitle": "Exemple : une forêt tempérée" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Écosystème", "definition": "Système formé par une **biocénose**, un **biotope** et l'ensemble de leurs **interactions**. Il a des frontières, des éléments et des flux de matière et d'énergie." },
+          { "term": "Biocénose", "definition": "Ensemble des êtres vivants (populations de toutes les espèces) d'un écosystème." },
+          { "term": "Biotope", "definition": "Milieu de vie et ses caractéristiques physiques et chimiques : sol, climat, lumière, eau." },
+          { "term": "Facteurs abiotiques", "definition": "Caractéristiques non vivantes du milieu : lumière, température, humidité, nature et acidité du sol…" },
+          { "term": "Valeur sélective", "definition": "Capacité d'un individu à survivre et à se reproduire, mesurée par le nombre de descendants fertiles qu'il laisse." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une forêt, plusieurs étages",
+        "text": "Une forêt tempérée (chênaie, hêtraie) est organisée en **strates** : arborescente (les grands arbres), arbustive, herbacée et muscinale (les mousses), auxquelles s'ajoutent le sol et sa litière. D'une strate à l'autre, les conditions changent : la lumière diminue fortement vers le sol, l'humidité augmente.\n\nLes espèces ne sont donc pas réparties au hasard : dans une **clairière**, on trouve des plantes qui ont besoin de beaucoup de lumière ; sous le couvert des arbres, des espèces qui supportent l'ombre. La répartition des espèces reflète les **conditions abiotiques**."
+      },
+      {
+        "type": "methode",
+        "title": "Échantillonner pour étudier la répartition des espèces",
+        "steps": [
+          "Je délimite des **quadrats** (carrés de surface fixe, par exemple 1 m²) le long d'un **transect**, une ligne qui traverse un changement de milieu (de la clairière vers le sous-bois).",
+          "Dans chaque quadrat, je relève les espèces présentes et leur abondance, et je mesure les facteurs abiotiques (lumière avec un luxmètre, humidité, température, pH du sol).",
+          "Je respecte le **même protocole** partout (même surface, même moment, même méthode) : il doit être **reproductible** pour comparer des lieux ou suivre l'écosystème au fil des années.",
+          "Je mets en relation, dans un tableau ou un graphique, la présence des espèces et la valeur des facteurs mesurés."
+        ],
+        "example": "Le long d'un transect de 20 m, la lumière passe de 40 000 lux en clairière à 2 000 lux en sous-bois. La ronce et la digitale dominent dans les quadrats éclairés ; la fougère et les mousses dans les quadrats sombres. La lumière semble contrôler la répartition de ces espèces."
+      },
+      { "type": "partie", "title": "Les interactions entre êtres vivants", "subtitle": "Selon leur effet sur la valeur sélective" },
+      {
+        "type": "tableau",
+        "title": "Les grands types d'interactions biotiques",
+        "columns": ["Interaction", "Effet sur les partenaires", "Exemple en forêt"],
+        "rows": [
+          ["Compétition", "Négatif pour les deux (−/−) : ils utilisent la même ressource, limitée", "Arbres voisins en compétition pour la lumière, l'eau et les ions minéraux du sol"],
+          ["Prédation (exploitation)", "Positif pour le prédateur, négatif pour la proie (+/−)", "La chouette hulotte qui mange des mulots ; la mésange qui mange des chenilles"],
+          ["Parasitisme (exploitation)", "Positif pour le parasite, négatif pour l'hôte (+/−), souvent sans le tuer", "Le cynips, un insecte qui pond dans les feuilles de chêne et provoque une galle où se nourrit sa larve ; les tiques"],
+          ["Mutualisme (coopération)", "Positif pour les deux (+/+)", "Le geai qui disperse des glands qu'il enterre et oublie ; les insectes pollinisateurs"],
+          ["Symbiose (coopération)", "Mutualisme où les partenaires vivent étroitement associés, durablement", "Les **mycorhizes** (champignon et racines) ; les lichens (champignon et algue)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les mycorhizes, une symbiose essentielle",
+        "text": "Une **mycorhize** est l'association entre les racines d'une plante et les filaments d'un champignon du sol. La grande majorité des plantes terrestres forment des mycorhizes ; en forêt, chênes et hêtres s'associent par exemple à des cèpes ou à des amanites.\n\nLe champignon développe dans le sol un immense réseau de filaments très fins : il augmente fortement la **surface d'absorption** et fournit à la plante de l'**eau** et des **ions minéraux** (notamment du phosphate). En échange, la plante lui fournit des **molécules organiques** (sucres) produites par photosynthèse. Les deux partenaires y gagnent : c'est une symbiose."
+      },
+      {
+        "type": "methode",
+        "title": "Représenter un réseau d'interactions",
+        "steps": [
+          "Je liste les espèces de l'écosystème étudié, en commençant par les **producteurs** (végétaux).",
+          "Je relie les espèces par des flèches qui indiquent le **sens de la matière** : de l'être vivant mangé vers celui qui le mange (« est mangé par »).",
+          "J'ajoute, avec un code couleur, les autres interactions : compétition, parasitisme, mutualisme.",
+          "Je place les **décomposeurs**, qui reçoivent la matière de tous les niveaux (cadavres, feuilles mortes, excréments).",
+          "Je repère la structure du réseau : nombre de liens, espèces très connectées, chaînes alimentaires."
+        ],
+        "example": "Chêne → chenille → mésange → épervier ; gland → mulot → chouette hulotte ; feuilles mortes → lombric ; les champignons décomposeurs reçoivent des flèches de tous les êtres vivants. Une flèche d'une autre couleur relie le chêne à son champignon mycorhizien (symbiose)."
+      },
+      { "type": "partie", "title": "Le fonctionnement : des flux de matière", "subtitle": "Entrer, circuler, sortir, être recyclée" },
+      {
+        "type": "definitions",
+        "title": "Les acteurs du fonctionnement",
+        "items": [
+          { "term": "Producteurs", "definition": "Êtres vivants **autotrophes** (végétaux chlorophylliens) qui fabriquent leur matière organique à partir de matière minérale (CO₂, eau, ions) grâce à la photosynthèse." },
+          { "term": "Consommateurs", "definition": "Êtres vivants **hétérotrophes** qui se nourrissent d'autres êtres vivants : herbivores (consommateurs primaires), puis carnivores." },
+          { "term": "Décomposeurs", "definition": "Champignons et bactéries du sol qui transforment la matière organique morte en **matière minérale** réutilisable par les plantes. Ils sont aidés par les détritivores (lombrics, cloportes, collemboles), qui fragmentent la litière." },
+          { "term": "Biomasse", "definition": "Masse de matière vivante présente à un moment donné sur une surface (en tonnes par hectare, par exemple) : c'est un **stock**." },
+          { "term": "Production", "definition": "Quantité de matière vivante **nouvelle** fabriquée par unité de surface et de temps (en tonnes par hectare et par an) : c'est un **flux**." }
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Le carbone dans une forêt",
+        "steps": [
+          "**Entrée** : par la photosynthèse, les arbres et les autres plantes prélèvent le CO₂ de l'air et le transforment en matière organique.",
+          "**Stockage** : une partie de cette matière est stockée dans le bois, les racines, puis dans l'humus du sol.",
+          "**Circulation** : la matière organique passe des végétaux aux herbivores, puis aux carnivores, le long du **réseau trophique** ; à chaque niveau, une grande partie est perdue (respiration, déchets).",
+          "**Recyclage** : feuilles mortes, cadavres et excréments sont décomposés dans le sol ; les ions minéraux libérés sont de nouveau absorbés par les racines.",
+          "**Sortie** : la respiration de tous les êtres vivants rejette du CO₂ ; de la matière sort aussi par l'érosion, l'eau qui s'écoule ou le bois exploité."
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Calculer un bilan de matière",
+        "statement": "Dans une forêt, on mesure (en tonnes de carbone par hectare et par an) : photosynthèse 14 ; respiration des végétaux 7 ; respiration des animaux, champignons et bactéries 5. La forêt stocke-t-elle du carbone ?",
+        "solution": "L'écosystème est **ouvert** : on compare les entrées et les sorties. Entrée : 14. Sorties : 7 + 5 = 12. Bilan : 14 − 12 = +2 t de carbone par hectare et par an. Les entrées dépassent les sorties : cette forêt **stocke** du carbone (dans le bois et le sol). Elle agit comme un **puits de carbone**."
+      },
+      { "type": "partie", "title": "Une dynamique permanente", "subtitle": "Perturbations et résilience" },
+      {
+        "type": "etapes",
+        "title": "Après une tempête : la reconquête d'une forêt",
+        "steps": [
+          "Une tempête abat les grands arbres : la lumière atteint brusquement le sol.",
+          "Des plantes herbacées qui aiment la lumière colonisent rapidement la trouée.",
+          "Des arbustes (ronces, genêts) s'installent, puis des arbres pionniers à croissance rapide (bouleaux, par exemple).",
+          "À leur ombre poussent lentement des arbres dont les jeunes plants tolèrent l'ombre (le hêtre, par exemple).",
+          "Après plusieurs décennies, une forêt proche de la forêt initiale se reconstitue : l'écosystème s'est montré **résilient**."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Équilibre dynamique et résilience",
+        "text": "Un écosystème n'est jamais immobile : les populations varient (années à glands abondants, pullulations d'insectes), des perturbations surviennent (incendies, tempêtes, maladies, sécheresses). On parle d'**équilibre dynamique** : l'écosystème fluctue autour d'un état, sous l'effet de facteurs internes et externes.\n\nLa **résilience** est sa capacité à retrouver un état proche de l'état initial après une perturbation. Elle est favorisée par un réseau d'interactions **complexe** et par une grande **diversité fonctionnelle** : si plusieurs espèces assurent la même fonction (pollinisation, décomposition…), la disparition de l'une est compensée par les autres. Cette diversité fonctionnelle repose sur la diversité des espèces et la diversité génétique au sein de chacune.\n\nMais la résilience a des **limites** : au-delà d'un certain **seuil**, la perturbation devient **irréversible** et l'écosystème bascule vers un autre état (par exemple une forêt qui laisse place durablement à une lande après des incendies répétés)."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Le biotope n'est pas « le lieu » seulement : ce sont toutes les **caractéristiques physiques et chimiques** du milieu.",
+          "Dans un réseau trophique, la flèche va du mangé vers le mangeur : elle montre le **sens de la matière**.",
+          "Biomasse (un stock, en t/ha) et production (un flux, en t/ha/an) ne sont pas la même chose.",
+          "Symbiose ne veut pas dire « vivre ensemble » au sens large : au programme, c'est un **mutualisme** étroit et durable. Le parasitisme n'est pas une symbiose.",
+          "Équilibre dynamique ne veut pas dire stabilité : un écosystème change en permanence."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Classer ces interactions : le gui qui prélève l'eau et les sels minéraux d'un arbre ; deux hêtres voisins ; le pic qui mange des larves d'insectes ; le lichen.", "answer": "Le gui sur un arbre : parasitisme (+/−), le gui profite de l'arbre qui est affaibli. Deux hêtres voisins : compétition (−/−) pour la lumière, l'eau et les ions minéraux. Le pic et les larves : prédation (+/−). Le lichen : symbiose (+/+) entre un champignon et une algue." },
+          { "question": "Expliquer en quoi la mycorhize est une symbiose.", "answer": "C'est une association étroite et durable entre les racines d'une plante et un champignon. Chacun y gagne : le champignon apporte à la plante de l'eau et des ions minéraux grâce à son vaste réseau de filaments, qui augmente la surface d'absorption ; la plante fournit au champignon des sucres issus de la photosynthèse. La valeur sélective des deux partenaires augmente : c'est un mutualisme étroit, donc une symbiose." },
+          { "question": "Une prairie reçoit 10 t de matière organique par hectare et par an par photosynthèse ; 9 t en sortent (respiration, exportation par le fauchage). Calculer le bilan et conclure.", "answer": "Bilan : 10 − 9 = +1 t par hectare et par an. Les entrées dépassent les sorties : la prairie accumule de la matière organique, principalement dans le sol." },
+          { "question": "Pourquoi une forêt riche en espèces résiste-t-elle souvent mieux à une maladie qu'une plantation d'une seule espèce ?", "answer": "Dans une forêt diversifiée, une maladie qui touche une espèce d'arbre n'atteint pas les autres : les fonctions de l'écosystème (production, abri, stockage de carbone) continuent d'être assurées par les espèces épargnées. La diversité fonctionnelle et la complexité des interactions favorisent la résilience. Dans une plantation d'une seule espèce, tous les arbres sont sensibles : la maladie peut détruire tout le peuplement." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qu'est-ce que la biocénose ?", "choix": ["Les caractéristiques physiques du milieu", "L'ensemble des êtres vivants d'un écosystème", "La matière organique morte", "Le climat d'une région"], "reponse": 1, "explication": "La biocénose est la communauté d'êtres vivants ; le biotope est le milieu de vie." },
+    { "question": "Quel type d'interaction est la compétition ?", "choix": ["Négative pour les deux partenaires", "Positive pour les deux", "Positive pour l'un, négative pour l'autre", "Sans effet"], "reponse": 0, "explication": "Les deux utilisent une même ressource limitée : chacun en dispose moins." },
+    { "question": "Une mycorhize associe :", "choix": ["un insecte et une feuille", "deux arbres voisins", "un prédateur et sa proie", "un champignon et des racines"], "reponse": 3, "explication": "C'est une symbiose : le champignon fournit eau et ions, la plante fournit des sucres." },
+    { "question": "Dans un réseau trophique, que représente une flèche ?", "choix": ["Une compétition", "Le sens du transfert de matière, du mangé vers le mangeur", "Un déplacement d'animal", "Une relation de parenté"], "reponse": 1, "explication": "La flèche part de l'être vivant consommé et va vers celui qui le consomme." },
+    { "question": "Qu'est-ce que la résilience d'un écosystème ?", "choix": ["Son absence totale de changement", "Le nombre de ses espèces", "Sa capacité à retrouver un état proche de l'initial après une perturbation", "Sa production annuelle"], "reponse": 2, "explication": "Elle a des limites : au-delà d'un seuil, la perturbation devient irréversible." },
+    { "question": "Quel rôle jouent les décomposeurs ?", "choix": ["Ils fabriquent de la matière organique par photosynthèse", "Ils mangent les herbivores", "Ils produisent du dioxygène", "Ils transforment la matière organique morte en matière minérale"], "reponse": 3, "explication": "Champignons et bactéries du sol recyclent la matière, réutilisée ensuite par les plantes." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Écosystème (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me" },
+    { "titre": "Résilience écologique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/R%C3%A9silience_%C3%A9cologique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "id": "svt/mutations-de-l-adn-et-variabilite-genetique",
+  "titre": "Mutations de l'ADN et variabilité génétique",
+  "theme": "Transmission, variation et expression du patrimoine génétique",
+  "resume": "Erreurs de réplication, agents mutagènes, systèmes de réparation, types de mutations, mutations somatiques et germinales, et naissance de nouveaux allèles à l'origine de la diversité génétique.",
+  "dureeMin": 40,
+  "motsCles": ["mutation", "allèle", "agent mutagène", "UV", "réparation de l'ADN", "mutation spontanée", "mutation induite", "cellule somatique", "cellule germinale", "variabilité génétique", "substitution"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **mutation** est une modification de la **séquence** de l'ADN. Elle peut naître d'une **erreur de réplication** (rare et aléatoire) ou d'un **dommage** de l'ADN en dehors de la réplication.",
+          "Les **agents mutagènes** (UV, rayons X, certaines molécules comme celles de la fumée de tabac) **augmentent la fréquence** des mutations.",
+          "Des **systèmes de réparation**, faisant intervenir des enzymes, corrigent la plupart des erreurs. Une erreur non réparée est copiée à la réplication suivante : la mutation est alors **transmise** aux cellules filles.",
+          "Une mutation dans une **cellule somatique** se retrouve dans le **clone** issu de cette cellule ; dans une **cellule germinale**, elle peut être transmise à la **descendance**.",
+          "Les mutations créent de nouveaux **allèles** : elles sont à l'origine de la **diversité génétique**. Leurs effets sur le phénotype sont variés, de nuls à importants."
+        ]
+      },
+      { "type": "partie", "title": "D'où viennent les mutations ?", "subtitle": "Erreurs, dommages et réparations" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Mutation", "definition": "Modification de la séquence des nucléotides de l'ADN, transmise lors des divisions cellulaires." },
+          { "term": "Mutation spontanée", "definition": "Mutation due au hasard des erreurs de réplication ou à des altérations naturelles de l'ADN, sans agent extérieur particulier." },
+          { "term": "Mutation induite", "definition": "Mutation provoquée par un **agent mutagène** physique (rayonnements) ou chimique (molécules)." },
+          { "term": "Allèle", "definition": "Version d'un gène, et plus largement d'un segment d'ADN codant ou non, qui diffère des autres versions par sa séquence. Les allèles naissent par mutation." },
+          { "term": "Cellule somatique", "definition": "Toute cellule du corps qui ne participe pas à la formation des gamètes (peau, foie, muscle…)." },
+          { "term": "Cellule germinale", "definition": "Cellule de la lignée qui produit les gamètes (dans les testicules ou les ovaires)." }
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "De l'erreur à la mutation",
+        "steps": [
+          "Pendant la réplication, l'ADN polymérase place parfois un **mauvais nucléotide** (par exemple un C face à un A) : les deux brins ne sont plus complémentaires à cet endroit.",
+          "Le plus souvent, des **enzymes de réparation** repèrent l'anomalie et la corrigent : il ne se passe rien.",
+          "Si l'erreur n'est pas réparée avant la réplication suivante, chaque brin sert de modèle : l'une des deux molécules filles porte la modification **sur ses deux brins**.",
+          "La modification est désormais une **mutation** : elle est copiée à chaque réplication et transmise à toutes les cellules issues de cette cellule."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des mutations rares et aléatoires",
+        "text": "Grâce à la précision de l'ADN polymérase et aux systèmes de réparation, les erreurs sont **très rares** : de l'ordre d'une pour 10⁹ à 10¹⁰ nucléotides copiés. Mais l'ADN est si long, et les divisions cellulaires si nombreuses, que des mutations apparaissent en permanence dans un organisme.\n\nLes mutations se produisent **au hasard** : on ne peut pas prévoir quel nucléotide sera touché, et une mutation n'apparaît pas « pour » répondre à un besoin. L'ADN peut aussi être endommagé **en dehors de la réplication**, par exemple par les UV du soleil ; là encore, des enzymes réparent la plupart des dégâts."
+      },
+      {
+        "type": "tableau",
+        "title": "Les principaux types de mutations",
+        "columns": ["Type", "Ce qui change", "Exemple (séquence de départ : ATG CCA TGA)"],
+        "rows": [
+          ["Substitution", "Un nucléotide est remplacé par un autre", "ATG CCT TGA : le A en 6e position devient T"],
+          ["Délétion", "Un ou plusieurs nucléotides disparaissent", "ATG CAT GA : le C en 5e position a disparu, tout ce qui suit est décalé"],
+          ["Insertion (addition)", "Un ou plusieurs nucléotides sont ajoutés", "ATG CCC ATG A : un C a été ajouté, la suite est décalée"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Des effets variés sur le phénotype",
+        "items": [
+          "Beaucoup de mutations sont **sans effet** visible (mutation neutre ou silencieuse), par exemple lorsqu'elles touchent une région de l'ADN sans rôle connu.",
+          "D'autres modifient une protéine et changent un caractère : couleur, groupe sanguin, maladie génétique…",
+          "Une petite délétion ou insertion peut avoir de gros effets si elle **décale la lecture** de tout le reste du gène.",
+          "Rarement, une mutation est **avantageuse** dans un milieu donné (par exemple la résistance d'une bactérie à un antibiotique)."
+        ]
+      },
+      { "type": "partie", "title": "Les agents mutagènes", "subtitle": "Ils augmentent la fréquence des mutations" },
+      {
+        "type": "tableau",
+        "title": "Quelques agents mutagènes",
+        "columns": ["Type", "Exemples", "Où on les rencontre"],
+        "rows": [
+          ["Physiques (rayonnements)", "UV, rayons X, rayonnements gamma", "Soleil et cabines de bronzage, imagerie médicale, radioactivité"],
+          ["Chimiques (molécules)", "Benzo[a]pyrène et autres goudrons, aflatoxine", "Fumée de tabac et fumées de combustion, moisissures de certains aliments mal conservés"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Étudier l'effet des UV sur des levures",
+        "steps": [
+          "Je formule le problème et l'hypothèse : les UV augmentent la mortalité des cellules et la fréquence des mutations.",
+          "J'étale la même quantité de levures sur plusieurs boîtes de Petri. Je garde une boîte **témoin**, non exposée.",
+          "J'expose les autres boîtes aux UV pendant des durées croissantes (par exemple 15 s, 30 s, 60 s), en ne changeant qu'un seul paramètre : la durée.",
+          "J'incube les boîtes quelques jours : chaque cellule survivante forme une **colonie**, qui est un clone.",
+          "Je compte les colonies (taux de survie) et les colonies d'aspect différent, les mutants (fréquence des mutations), puis je calcule des pourcentages.",
+          "Je respecte la sécurité : lunettes anti-UV, pas d'exposition de la peau, destruction des cultures en fin de séance."
+        ],
+        "example": "Témoin : 200 colonies, aucune mutante. 30 s d'UV : 120 colonies dont 3 mutantes. 60 s : 50 colonies dont 4 mutantes. Survie : 120/200 = 60 % puis 50/200 = 25 %. Fréquence des mutants : 3/120 = 2,5 % puis 4/50 = 8 %. Plus l'exposition est longue, plus la survie diminue et plus la fréquence des mutations augmente : les UV sont mutagènes."
+      },
+      { "type": "partie", "title": "Quelles mutations se transmettent ?", "subtitle": "Somatiques ou germinales" },
+      {
+        "type": "tableau",
+        "title": "Mutation somatique ou germinale",
+        "columns": ["", "Mutation somatique", "Mutation germinale"],
+        "rows": [
+          ["Cellule touchée", "Une cellule du corps (peau, poumon…)", "Une cellule de la lignée germinale"],
+          ["Cellules qui la portent", "Seulement le **clone** issu de cette cellule, dans l'individu", "Le gamète, puis **toutes les cellules** de l'enfant qui en est issu"],
+          ["Transmission à la descendance", "Non", "Possible : elle devient **héréditaire**"],
+          ["Exemple", "Mutation due aux UV dans une cellule de peau, pouvant participer à un cancer", "Nouvel allèle présent chez un enfant mais chez aucun de ses parents"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Mutations et diversité des allèles",
+        "text": "Au fil des générations, les mutations germinales qui se maintiennent dans une population créent des **allèles** différents d'un même gène : c'est la source de la **diversité génétique**. Par exemple, le gène qui détermine les groupes sanguins A, B et O existe sous plusieurs allèles.\n\nEn comparant les génomes d'**enfants et de leurs deux parents** (les « trios »), les chercheurs ont mesuré que chaque enfant porte quelques dizaines de **mutations nouvelles** (de l'ordre de 50 à 100) absentes chez ses parents. La plupart sont sans effet. Leur nombre augmente avec l'**âge du père**, car les cellules à l'origine des spermatozoïdes se divisent tout au long de la vie."
+      },
+      {
+        "type": "encadre",
+        "label": "À distinguer",
+        "text": "Les **mutations** apparaissent spontanément ou sous l'effet d'agents mutagènes, au hasard. Les modifications introduites **volontairement** dans l'ADN par le génie génétique (organismes génétiquement modifiés, thérapie génique, outils comme CRISPR-Cas9) sont ciblées et choisies : ce ne sont pas des mutations au sens de ce chapitre."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Une mutation n'est pas forcément néfaste : la plupart sont **neutres**, et quelques-unes sont avantageuses.",
+          "Les agents mutagènes **augmentent la fréquence** des mutations, mais ne choisissent pas quel gène sera touché.",
+          "Un cancer de la peau dû aux UV vient de mutations **somatiques** : il ne se transmet pas aux enfants.",
+          "Pour calculer une fréquence de mutants, divise le nombre de mutants par le nombre de **survivants**, pas par le nombre de cellules de départ.",
+          "Une expérience sans **témoin** ne permet pas de conclure : il faut comparer avec des cellules non exposées."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Expliquer pourquoi une erreur de réplication non réparée devient une mutation transmise à toutes les cellules filles.", "answer": "Après l'erreur, un seul brin porte le mauvais nucléotide. À la réplication suivante, chaque brin sert de modèle : la molécule copiée à partir du brin erroné porte la modification sur ses deux brins. Elle est désormais copiée fidèlement à chaque réplication, donc transmise à toutes les cellules issues de cette cellule par mitose." },
+          { "question": "On expose des bactéries aux UV. Témoin : 10⁸ survivants, 20 mutants. Exposition : 10⁷ survivants, 500 mutants. Calculer les fréquences de mutants et conclure.", "answer": "Témoin : 20 / 10⁸ = 2 × 10⁻⁷. Exposées : 500 / 10⁷ = 5 × 10⁻⁵. La fréquence est multipliée par 5 × 10⁻⁵ / 2 × 10⁻⁷ = 250. Les UV augmentent fortement la fréquence des mutations : ils sont mutagènes. Les mutants du témoin montrent qu'il existe aussi des mutations spontanées." },
+          { "question": "Une femme a reçu de nombreux coups de soleil et présente une tache de peau formée de cellules mutées. Cette mutation peut-elle être transmise à ses enfants ?", "answer": "Non. Les UV ont touché des cellules de la peau, qui sont des cellules somatiques. La mutation n'est présente que dans le clone issu de la cellule mutée, pas dans les cellules germinales qui forment les ovocytes : elle ne peut pas être transmise." },
+          { "question": "Une séquence ATG GCA TTA devient ATG GCT TTA. De quel type de mutation s'agit-il ? Même question pour ATG CAT TA.", "answer": "ATG GCT TTA : un A a été remplacé par un T, c'est une substitution (même nombre de nucléotides). ATG CAT TA : un G a disparu et la suite est décalée, c'est une délétion." },
+          { "question": "Pourquoi un enfant peut-il porter un allèle qu'aucun de ses deux parents ne possède ?", "answer": "Une mutation a pu se produire dans une cellule germinale de l'un des parents, par exemple lors d'une réplication précédant la formation du spermatozoïde ou de l'ovocyte. Le gamète porte alors un nouvel allèle, transmis à toutes les cellules de l'enfant. Les études de trios montrent que chaque enfant porte quelques dizaines de mutations nouvelles." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qu'est-ce qu'une mutation ?", "choix": ["Une modification de la séquence de l'ADN", "Une division cellulaire anormale", "Un changement de forme du noyau", "Une maladie toujours grave"], "reponse": 0, "explication": "Une mutation modifie la succession des nucléotides ; ses effets vont de nuls à importants." },
+    { "question": "Quel est l'effet d'un agent mutagène ?", "choix": ["Il répare l'ADN", "Il choisit le gène qui va muter", "Il augmente la fréquence des mutations", "Il empêche la réplication"], "reponse": 2, "explication": "Les mutations restent aléatoires, mais elles deviennent plus fréquentes." },
+    { "question": "Une mutation dans une cellule de poumon :", "choix": ["sera transmise aux enfants", "se retrouve dans le clone issu de cette cellule", "touche toutes les cellules du corps", "disparaît toujours à la mitose suivante"], "reponse": 1, "explication": "C'est une mutation somatique : elle ne concerne que les cellules issues de la cellule mutée." },
+    { "question": "Lequel de ces agents est un mutagène physique ?", "choix": ["Le benzo[a]pyrène", "L'aflatoxine", "Le glucose", "Les rayons UV"], "reponse": 3, "explication": "Les rayonnements (UV, X, gamma) sont des agents physiques ; les deux premiers sont des molécules mutagènes." },
+    { "question": "Quel est le rôle des systèmes de réparation de l'ADN ?", "choix": ["Corriger la plupart des erreurs et des dommages de l'ADN", "Fabriquer de nouveaux allèles", "Copier l'ADN pendant la phase S", "Séparer les chromatides"], "reponse": 0, "explication": "Des enzymes repèrent et corrigent les anomalies ; seules les erreurs non réparées deviennent des mutations." },
+    { "question": "D'où vient la diversité des allèles d'un gène dans une population ?", "choix": ["De la méiose seule", "Des mutations accumulées au fil des générations", "De la réparation de l'ADN", "Du génie génétique"], "reponse": 1, "explication": "Les mutations germinales transmises et conservées dans la population créent de nouveaux allèles." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Mutation (génétique) (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Mutation_(g%C3%A9n%C3%A9tique)" },
+    { "titre": "Mutagène (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Mutag%C3%A8ne" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

@@ -1,0 +1,229 @@
+{
+  "format": 1,
+  "id": "ses/defaillances-du-marche",
+  "titre": "Quelles sont les principales défaillances du marché ?",
+  "theme": "Science économique",
+  "resume": "Externalités (pollution), biens collectifs et biens communs, information asymétrique (sélection adverse des voitures d'occasion, aléa moral de l'assurance) et réponses des pouvoirs publics, avec exemples chiffrés.",
+  "dureeMin": 50,
+  "motsCles": ["défaillances du marché", "externalité", "pollution", "bien collectif", "bien commun", "passager clandestin", "information asymétrique", "sélection adverse", "aléa moral", "taxe pigouvienne", "marché de quotas"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Il y a **défaillance du marché** quand le marché, laissé à lui-même, n'aboutit pas à une situation efficace : il produit trop, trop peu, ou ne fonctionne plus du tout.",
+          "**Externalités** : une activité a des effets sur d'autres agents sans passer par le marché (sans prix). Avec une externalité négative comme la **pollution**, le marché produit **trop** ; avec une externalité positive, **trop peu**.",
+          "**Biens collectifs** (non rivaux et non excluables, comme l'éclairage public) : chacun peut en profiter sans payer (**passager clandestin**), donc le marché ne les produit pas assez.",
+          "**Biens communs** (rivaux mais non excluables, comme les poissons de la mer) : chacun a intérêt à prélever le plus possible, d'où un risque de **surexploitation**.",
+          "**Information asymétrique** : la **sélection adverse** (avant le contrat, ex. voitures d'occasion) peut faire disparaître un marché ; l'**aléa moral** (après le contrat, ex. assurance) modifie les comportements.",
+          "Les pouvoirs publics corrigent ces défaillances par la **réglementation**, la **taxation** ou les **subventions**, les **marchés de quotas**, la **production publique** financée par l'impôt et des **obligations d'information** ou d'assurance."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Dans quelles situations le marché ne parvient-il pas à une allocation efficace des ressources, et comment les pouvoirs publics peuvent-ils y remédier ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Défaillance du marché", "definition": "Situation où le marché ne conduit pas à une allocation efficace des ressources." },
+          { "term": "Externalité", "definition": "Effet de l'activité d'un agent sur le bien-être d'un autre, sans compensation monétaire. Elle est négative (pollution, bruit) ou positive (vaccination, recherche, ruches qui pollinisent les vergers voisins)." },
+          { "term": "Bien rival", "definition": "Bien dont la consommation par une personne empêche ou réduit sa consommation par une autre (un poisson pêché ne l'est plus pour les autres)." },
+          { "term": "Bien excluable", "definition": "Bien dont on peut empêcher l'usage par ceux qui ne paient pas (une place de cinéma)." },
+          { "term": "Bien collectif", "definition": "Bien non rival et non excluable : défense nationale, éclairage public, phare." },
+          { "term": "Bien commun", "definition": "Bien rival mais non excluable : ressources halieutiques (poissons), nappes phréatiques, pâturages ouverts à tous." },
+          { "term": "Passager clandestin", "definition": "Personne qui profite d'un bien ou d'une action collective sans en payer le coût." },
+          { "term": "Information asymétrique", "definition": "Situation où l'une des parties à l'échange dispose d'informations que l'autre n'a pas." },
+          { "term": "Sélection adverse (antisélection)", "definition": "Effet de l'asymétrie d'information avant la signature du contrat : ne pouvant distinguer la qualité, l'acheteur ne propose qu'un prix moyen, ce qui fait fuir les offreurs de bonne qualité." },
+          { "term": "Aléa moral", "definition": "Effet de l'asymétrie d'information après la signature du contrat : une partie modifie son comportement, sans que l'autre puisse le contrôler (un assuré devient moins prudent)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les externalités",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Quand le prix ne dit pas tout",
+        "text": "Une usine qui rejette des fumées ne paie pas pour les dommages qu'elle cause aux riverains (maladies, nettoyage, baisse de la valeur des logements). Son **coût privé** est inférieur au **coût social** (coût privé + coût des dommages). Comme le prix de son produit ne reflète pas ce coût social, le produit est vendu trop bon marché et **produit en trop grande quantité** : c'est une externalité négative.\n\nÀ l'inverse, une personne qui se fait vacciner protège aussi les autres, sans être payée pour cela : la **vaccination** a une externalité positive. Le marché en produit **trop peu**, car chacun ne tient compte que de son propre bénéfice.\n\nDans les deux cas, le marché n'est pas efficace : il faut **internaliser l'externalité**, c'est-à-dire faire en sorte que l'agent tienne compte de l'effet de son action sur les autres."
+      },
+      {
+        "type": "exemple",
+        "title": "Exemple chiffré : la pollution et la taxe pigouvienne",
+        "statement": "Sur le marché d'un produit, la demande est Qd = 120 − 4P et l'offre Qo = 2P (P en euros, Q en milliers d'unités). Chaque unité produite cause 3 € de dommages liés à la pollution, que personne ne paie. Comparer l'équilibre du marché et la situation souhaitable pour la société.",
+        "solution": "**Sans intervention** : 120 − 4P = 2P, d'où P = 20 € et Q = **40** milliers d'unités.\n\n**Ce qui serait efficace** : il faut ajouter au coût de chaque unité les 3 € de dommages. On obtient l'offre « sociale » Qo = 2(P − 3) = 2P − 6. Alors 120 − 4P = 2P − 6, d'où P = 21 € et Q = **36** milliers.\n\n**Conclusion** : le marché produit **4 000 unités de trop**. Pour ces unités, le coût pour la société (coût de production + pollution) dépasse la valeur qu'elles ont pour les acheteurs.\n\n**La solution de Pigou** : une **taxe de 3 € par unité**, égale au dommage, fait payer la pollution au pollueur. La courbe d'offre monte de 3 € et le marché atteint de lui-même la quantité efficace de 36 000 unités. C'est l'application du principe « **pollueur-payeur** »."
+      },
+      {
+        "type": "tableau",
+        "title": "Trois instruments contre la pollution",
+        "columns": ["Instrument", "Principe", "Exemple", "Limite"],
+        "rows": [
+          ["Réglementation", "Normes, interdictions, plafonds d'émission imposés par la loi", "Interdiction de certains pesticides, normes d'émission des voitures neuves", "Pas d'incitation à faire mieux que la norme ; contrôles coûteux"],
+          ["Taxation (taxe pigouvienne)", "Faire payer le dommage au pollueur, ce qui renchérit le produit polluant", "En France, « composante carbone » des taxes sur l'énergie depuis 2014 ; fixée à 44,6 € par tonne de CO₂ en 2018, sa hausse a ensuite été gelée après le mouvement des « gilets jaunes »", "Difficile d'évaluer le bon montant ; pèse plus sur les ménages modestes ; acceptabilité sociale"],
+          ["Marché de quotas d'émission", "L'État fixe un plafond total d'émissions et distribue ou vend des droits à polluer échangeables", "Système européen d'échange de quotas d'émission (SEQE-UE), créé en 2005", "Le prix du quota peut être trop bas si trop de quotas sont distribués"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Biens collectifs et biens communs",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Classer les biens selon la rivalité et l'exclusion",
+        "columns": ["", "Excluable", "Non excluable"],
+        "rows": [
+          ["Rival", "Bien privé (un sandwich, un vêtement)", "Bien commun (poissons en haute mer, nappe phréatique)"],
+          ["Non rival", "Bien de club (chaîne de télévision payante, autoroute à péage peu encombrée)", "Bien collectif (éclairage public, défense nationale, phare)"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi le marché échoue",
+        "text": "**Biens collectifs.** Personne ne peut être exclu de l'éclairage public. Chacun a donc intérêt à attendre que les autres le financent pour en profiter gratuitement : c'est le comportement de **passager clandestin**. Aucune entreprise ne peut vendre ce bien avec profit, il serait **sous-produit**. La solution est en général la **production publique financée par l'impôt**, obligatoire pour tous.\n\n**Biens communs.** Chaque pêcheur a intérêt à pêcher le plus possible avant les autres, puisque ce qu'il laisse sera pris par un concurrent. Ensemble, ils épuisent la ressource : c'est la « **tragédie des biens communs** », décrite par Garrett Hardin en 1968. Les solutions : des **quotas** (quotas de pêche fixés par l'Union européenne), des droits de propriété, ou une **gestion collective** par les usagers eux-mêmes, dont Elinor Ostrom (prix Nobel d'économie 2009) a montré qu'elle pouvait fonctionner durablement."
+      },
+      {
+        "type": "partie",
+        "title": "L'information asymétrique",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "exemple",
+        "title": "La sélection adverse : le marché des voitures d'occasion",
+        "statement": "Sur un marché, la moitié des voitures d'occasion sont bonnes, l'autre moitié sont de mauvaise qualité. Les acheteurs paieraient 10 000 € pour une bonne voiture et 4 000 € pour une mauvaise, mais ne savent pas les distinguer. Les vendeurs, qui connaissent l'état de leur voiture, veulent au moins 9 000 € pour une bonne et 3 000 € pour une mauvaise. Que se passe-t-il ? (exemple fictif inspiré de George Akerlof, 1970)",
+        "solution": "**L'acheteur ne connaît pas la qualité** : il propose le prix moyen, 0,5 × 10 000 + 0,5 × 4 000 = **7 000 €**.\n\n**À ce prix, les propriétaires de bonnes voitures refusent de vendre** (ils veulent au moins 9 000 €). Seules les mauvaises voitures restent sur le marché.\n\n**Les acheteurs le comprennent** : ils ne proposent plus que 4 000 €.\n\n**Résultat** : les bonnes voitures ne sont plus échangées, alors qu'acheteurs (10 000 €) et vendeurs (9 000 €) auraient trouvé un accord avec une information complète. Le marché des bonnes voitures **disparaît** : la sélection adverse peut mener à l'**absence d'équilibre**.\n\n**Remèdes** : garanties, contrôle technique obligatoire, historique d'entretien, réputation du vendeur professionnel."
+      },
+      {
+        "type": "texte",
+        "title": "L'aléa moral : l'exemple de l'assurance",
+        "text": "Une fois assuré contre le vol, un automobiliste peut devenir moins prudent (il laisse sa voiture non verrouillée), car c'est l'assureur qui supportera la perte. L'assureur ne peut pas observer ce comportement : c'est l'**aléa moral**. Il augmente le nombre de sinistres et donc le prix de l'assurance pour tous.\n\nPour le limiter, les assureurs utilisent la **franchise** (une partie du dommage reste à la charge de l'assuré), le **bonus-malus** (la prime augmente après un accident responsable), des **exclusions** (pas d'indemnisation en cas de négligence grave) ou des contrôles.\n\nL'assurance connaît aussi la **sélection adverse** : les personnes les plus exposées au risque sont les plus intéressées par l'assurance. Si l'assureur fixe une prime moyenne, les personnes peu risquées partent, et la prime augmente encore. L'**obligation de s'assurer** (assurance automobile, assurance maladie) permet d'éviter ce cercle vicieux."
+      },
+      {
+        "type": "tableau",
+        "title": "Récapitulatif : défaillances et interventions publiques",
+        "columns": ["Défaillance", "Conséquence", "Intervention publique"],
+        "rows": [
+          ["Externalité négative (pollution)", "Surproduction", "Normes, taxe pigouvienne, marché de quotas"],
+          ["Externalité positive (vaccination, recherche)", "Sous-production", "Subventions, gratuité, obligation (vaccins obligatoires des enfants), crédit d'impôt recherche"],
+          ["Bien collectif", "Sous-production (passager clandestin)", "Production publique financée par l'impôt"],
+          ["Bien commun", "Surexploitation", "Quotas, réglementation, droits de propriété, gestion collective"],
+          ["Sélection adverse", "Marché réduit ou disparu", "Obligation d'informer, labels, garanties légales, assurance obligatoire"],
+          ["Aléa moral", "Comportements plus risqués", "Contrôles, sanctions ; franchises et bonus-malus des assureurs"]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Confondre **bien collectif** et bien produit par l'État : un bien collectif se définit par la non-rivalité et la non-exclusion, pas par son producteur (l'école publique est produite par l'État mais n'est pas un bien collectif au sens strict).",
+          "Confondre **bien commun** (rival) et **bien collectif** (non rival).",
+          "Mélanger les deux asymétries : **sélection adverse = avant** le contrat (on ne connaît pas la qualité), **aléa moral = après** (on ne contrôle pas le comportement).",
+          "Oublier les **externalités positives** : elles sont aussi des défaillances, car le marché produit trop peu.",
+          "Croire qu'une taxe pigouvienne interdit de polluer : elle fait payer la pollution pour la réduire jusqu'au niveau où son coût égale son avantage."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Pour classer un bien, pose deux questions : « Si je le consomme, en reste-t-il autant pour les autres ? » (rivalité) et « Peut-on m'empêcher d'en profiter si je ne paie pas ? » (exclusion).",
+          "Les deux exemples attendus par le programme : **voitures d'occasion → sélection adverse**, **assurance → aléa moral**.",
+          "Pour chaque défaillance, retiens le trio : **cause → conséquence → intervention publique**."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les défaillances du marché",
+        "branches": [
+          { "title": "Externalités", "items": ["Pollution : trop produit", "Vaccination : trop peu produit", "Normes, taxes, quotas, subventions"] },
+          { "title": "Biens collectifs", "items": ["Non rivaux, non excluables", "Passager clandestin", "Financement par l'impôt"] },
+          { "title": "Biens communs", "items": ["Rivaux, non excluables", "Surexploitation", "Quotas, gestion collective (Ostrom)"] },
+          { "title": "Information asymétrique", "items": ["Sélection adverse : voitures d'occasion", "Aléa moral : assurance", "Garanties, franchise, obligation d'assurance"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Montrez que la pollution est une défaillance du marché.",
+            "answer": "Le pollueur ne paie pas les dommages qu'il cause aux autres (santé, environnement) : c'est une externalité négative. Son coût privé est inférieur au coût social, donc le prix du produit polluant est trop bas et la quantité produite trop élevée par rapport à ce qui serait efficace pour la société. Le marché, laissé à lui-même, n'aboutit donc pas à une allocation efficace des ressources : c'est une défaillance du marché."
+          },
+          {
+            "question": "Classez les biens suivants : un phare, une baguette de pain, les stocks de thon en haute mer, un abonnement à une plateforme de films.",
+            "answer": "Le phare est un bien collectif (non rival : tous les bateaux voient sa lumière ; non excluable : on ne peut pas réserver sa lumière aux bateaux qui paient). La baguette est un bien privé (rivale et excluable). Les stocks de thon en haute mer sont un bien commun (rival : un thon pêché ne l'est plus pour les autres ; difficilement excluable). L'abonnement est un bien de club (excluable par le paiement, mais non rival : un abonné de plus ne prive pas les autres)."
+          },
+          {
+            "question": "Expliquez, à l'aide de l'exemple des voitures d'occasion, pourquoi la sélection adverse peut faire disparaître un marché.",
+            "answer": "Le vendeur connaît l'état de sa voiture, pas l'acheteur. Ne pouvant distinguer les bonnes des mauvaises, l'acheteur ne propose qu'un prix moyen. Ce prix est trop bas pour les propriétaires de bonnes voitures, qui retirent leur voiture du marché. La qualité moyenne baisse, les acheteurs proposent encore moins, et ainsi de suite : seules les mauvaises voitures restent. Le marché des bonnes voitures disparaît, alors que des échanges avantageux étaient possibles."
+          },
+          {
+            "question": "Qu'est-ce que l'aléa moral ? Donnez deux moyens utilisés par les assureurs pour le limiter.",
+            "answer": "L'aléa moral est le changement de comportement d'une partie après la signature d'un contrat, que l'autre partie ne peut pas observer : un assuré, protégé contre le risque, devient moins prudent. Les assureurs le limitent par la franchise (une partie du dommage reste à la charge de l'assuré, qui garde intérêt à être prudent) et par le bonus-malus (la prime d'assurance automobile augmente après un accident dont l'assuré est responsable)."
+          },
+          {
+            "question": "Sur un marché, Qd = 120 − 4P et Qo = 2P. Chaque unité cause 3 € de pollution. De combien faut-il taxer chaque unité pour atteindre la quantité efficace ? Quelle est cette quantité ?",
+            "answer": "Il faut une taxe égale au dommage par unité, soit 3 €. L'offre devient Qo = 2(P − 3) = 2P − 6. Équilibre : 120 − 4P = 2P − 6, donc P = 21 € et Q = 120 − 84 = 36 milliers d'unités, au lieu de 40 sans taxe."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Un apiculteur dont les abeilles pollinisent gratuitement les vergers voisins crée :",
+      "choix": ["une externalité négative", "une externalité positive", "un aléa moral", "une sélection adverse"],
+      "reponse": 1,
+      "explication": "Son activité profite à d'autres agents sans qu'ils le paient : c'est une externalité positive."
+    },
+    {
+      "question": "Face à une externalité négative, le marché laissé à lui-même :",
+      "choix": ["produit trop", "produit trop peu", "produit exactement la bonne quantité", "ne produit rien"],
+      "reponse": 0,
+      "explication": "Le coût des dommages n'étant pas payé, le prix est trop bas et la quantité trop élevée."
+    },
+    {
+      "question": "L'éclairage public est :",
+      "choix": ["un bien privé", "un bien commun", "un bien de club", "un bien collectif"],
+      "reponse": 3,
+      "explication": "Il est non rival (un passant de plus ne réduit pas la lumière des autres) et non excluable."
+    },
+    {
+      "question": "La surpêche illustre :",
+      "choix": ["la tragédie des biens communs", "le passager clandestin d'un bien collectif", "l'aléa moral", "le monopole naturel"],
+      "reponse": 0,
+      "explication": "Les poissons sont rivaux mais non excluables : chacun pêche le plus possible et la ressource s'épuise."
+    },
+    {
+      "question": "Un assuré qui devient moins prudent après avoir signé son contrat illustre :",
+      "choix": ["la sélection adverse", "une externalité positive", "l'aléa moral", "un bien collectif"],
+      "reponse": 2,
+      "explication": "L'aléa moral est un changement de comportement après le contrat, que l'assureur ne peut pas observer."
+    },
+    {
+      "question": "Pourquoi la sélection adverse peut-elle faire disparaître le marché des bonnes voitures d'occasion ?",
+      "choix": ["Parce que l'État interdit leur vente", "Parce que les acheteurs n'offrent qu'un prix moyen, trop bas pour les vendeurs de bonnes voitures", "Parce que les bonnes voitures sont trop nombreuses", "Parce que les vendeurs ne connaissent pas l'état de leur voiture"],
+      "reponse": 1,
+      "explication": "Les vendeurs de bonnes voitures se retirent ; il ne reste que les mauvaises."
+    },
+    {
+      "question": "Le système européen d'échange de quotas d'émission (SEQE-UE) est :",
+      "choix": ["une norme d'émission", "une subvention", "une taxe sur les carburants", "un marché de droits à polluer"],
+      "reponse": 3,
+      "explication": "Un plafond d'émissions est fixé et les entreprises échangent des quotas ; le système existe depuis 2005."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Campus de l'innovation pour les lycées (Collège de France) : les principales défaillances de marché", "url": "https://campus-innovation-lycees.fr/chapitre-3-quelles-sont-les-principales-defaillances-de-marche/" },
+    { "titre": "Connaissance des énergies : quel est le montant de la taxe carbone en France ?", "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/quel-est-le-montant-de-la-taxe-carbone-en-france" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

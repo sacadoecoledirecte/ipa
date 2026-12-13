@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "id": "physique-chimie/quantite-de-matiere-et-composition-d-un-systeme",
+  "titre": "Quantité de matière et composition d'un système",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Masse molaire, constante d'Avogadro, volume molaire d'un gaz, concentrations en masse et en quantité de matière : toutes les relations pour calculer la quantité de matière de chaque espèce d'un système chimique.",
+  "dureeMin": 45,
+  "motsCles": ["quantité de matière", "mole", "masse molaire", "constante d'Avogadro", "volume molaire", "concentration", "concentration en masse", "masse volumique", "dilution", "composition d'un système"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **quantité de matière** n, en **mol**, compte les entités (atomes, molécules, ions) par paquets : 1 mol contient **Nₐ = 6,022 × 10²³** entités.",
+          "La **masse molaire** M (g·mol⁻¹) est la masse d'une mole d'entités. Pour une molécule, on additionne les masses molaires atomiques de tous ses atomes.",
+          "Pour un solide ou un liquide pur : **n = m / M**. Pour un liquide dont on connaît le volume : m = ρ × V, puis n = m / M.",
+          "Pour un gaz : **n = V / Vₘ**, avec Vₘ ≈ 24 L·mol⁻¹ à 20 °C sous la pression atmosphérique normale.",
+          "Pour un soluté en solution : **n = C × V** (C en mol·L⁻¹) ; la concentration en masse vérifie **Cₘ = C × M**."
+        ]
+      },
+      { "type": "partie", "title": "Compter les entités : la mole", "subtitle": "Rappels de 2de et compléments" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Mole (mol)", "definition": "Unité de quantité de matière. Une mole contient exactement 6,022 140 76 × 10²³ entités élémentaires (définition en vigueur depuis 2019)." },
+          { "term": "Constante d'Avogadro Nₐ", "definition": "Nombre d'entités par mole : Nₐ = 6,022 140 76 × 10²³ mol⁻¹, souvent arrondie à 6,02 × 10²³ mol⁻¹." },
+          { "term": "Masse molaire atomique", "definition": "Masse d'une mole d'atomes d'un élément, lue dans le tableau périodique. Exemples : M(H) = 1,0 g·mol⁻¹ ; M(C) = 12,0 g·mol⁻¹ ; M(O) = 16,0 g·mol⁻¹ ; M(Na) = 23,0 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹." },
+          { "term": "Masse molaire d'une espèce", "definition": "Masse d'une mole de ses entités. Pour une molécule, somme des masses molaires atomiques de tous ses atomes ; pour un solide ionique, celle de son motif (NaCl, CuSO₄…)." },
+          { "term": "Volume molaire Vₘ", "definition": "Volume occupé par une mole de gaz. Il est le même pour tous les gaz à température et pression données : environ 24,0 L·mol⁻¹ à 20 °C et 22,4 L·mol⁻¹ à 0 °C, sous 1,013 × 10⁵ Pa." },
+          { "term": "Concentration en quantité de matière C", "definition": "Quantité de soluté dissous par litre de solution, en mol·L⁻¹." },
+          { "term": "Concentration en masse Cₘ", "definition": "Masse de soluté dissous par litre de solution, en g·L⁻¹ (notion de 2de)." },
+          { "term": "Masse volumique ρ", "definition": "Masse d'un volume donné d'une espèce : ρ = m / V, en g·mL⁻¹, g·L⁻¹ ou kg·m⁻³. Elle permet de passer du volume d'un liquide à sa masse." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Les relations à connaître",
+        "items": [
+          { "formula": "N = n × Nₐ", "legend": "N : nombre d'entités (sans unité) ; n : quantité de matière (mol) ; Nₐ = 6,02 × 10²³ mol⁻¹." },
+          { "formula": "M = m(entité) × Nₐ", "legend": "Lien entre la masse molaire (g·mol⁻¹), la masse d'une seule entité (g) et la constante d'Avogadro." },
+          { "formula": "n = m / M", "legend": "m : masse de l'échantillon (g) ; M : masse molaire (g·mol⁻¹) ; n en mol." },
+          { "formula": "m = ρ × V", "legend": "Pour un liquide : ρ en g·mL⁻¹ et V en mL donnent m en g." },
+          { "formula": "n = V / Vₘ", "legend": "Pour un gaz : V et Vₘ dans la même unité de volume (L et L·mol⁻¹)." },
+          { "formula": "n = C × V", "legend": "Soluté en solution : C en mol·L⁻¹, V (volume de solution) en L." },
+          { "formula": "Cₘ = C × M", "legend": "Passage de la concentration en quantité de matière (mol·L⁻¹) à la concentration en masse (g·L⁻¹)." },
+          { "formula": "C(mère) × V(mère) = C(fille) × V(fille)", "legend": "Dilution : la quantité de soluté prélevée dans la solution mère se retrouve dans la solution fille." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer une masse molaire",
+        "steps": [
+          "J'écris la formule brute de l'espèce et je compte les atomes de chaque élément.",
+          "Je multiplie chaque nombre d'atomes par la masse molaire atomique de l'élément (tableau périodique).",
+          "J'additionne et j'écris le résultat en g·mol⁻¹."
+        ],
+        "example": "Glucose C₆H₁₂O₆ : M = 6 × 12,0 + 12 × 1,0 + 6 × 16,0 = 72,0 + 12,0 + 96,0 = 180,0 g·mol⁻¹."
+      },
+      { "type": "partie", "title": "Déterminer la composition d'un système", "subtitle": "Solide, liquide, gaz, solution" },
+      {
+        "type": "tableau",
+        "title": "Quelle relation selon l'état de l'espèce ?",
+        "columns": ["Espèce", "Donnée mesurée", "Calcul de n"],
+        "rows": [
+          ["Solide pur", "masse m", "n = m / M"],
+          ["Liquide pur", "volume V et masse volumique ρ", "m = ρ × V puis n = m / M"],
+          ["Gaz", "volume V", "n = V / Vₘ"],
+          ["Soluté dissous", "concentration C (ou Cₘ) et volume V de solution", "n = C × V (ou n = Cₘ × V / M)"],
+          ["Mélange", "masse totale et pourcentages en masse", "masse de chaque espèce, puis n = m / M"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Quantité de matière d'un liquide prélevé à l'éprouvette",
+        "steps": [
+          "Je calcule la masse prélevée : m = ρ × V (attention aux unités de ρ).",
+          "Je calcule la masse molaire M de l'espèce.",
+          "J'en déduis n = m / M avec le bon nombre de chiffres significatifs."
+        ],
+        "example": "On prélève V = 10,0 mL d'éthanol C₂H₆O, de masse volumique ρ = 0,789 g·mL⁻¹. m = 0,789 × 10,0 = 7,89 g. M = 2 × 12,0 + 6 × 1,0 + 16,0 = 46,0 g·mol⁻¹. n = 7,89 / 46,0 ≈ 0,172 mol."
+      },
+      {
+        "type": "exemple",
+        "title": "Un gaz et une solution",
+        "statement": "a) Quelle quantité de dioxyde de carbone contient un ballon de 1,2 L de ce gaz à 20 °C (Vₘ = 24,0 L·mol⁻¹) ?\nb) Le sérum physiologique contient 9,0 g de chlorure de sodium NaCl par litre. Calculer sa concentration en quantité de matière.",
+        "solution": "a) n = V / Vₘ = 1,2 / 24,0 = 0,050 mol (2 chiffres significatifs, comme V).\nb) M(NaCl) = 23,0 + 35,5 = 58,5 g·mol⁻¹. C = Cₘ / M = 9,0 / 58,5 ≈ 0,15 mol·L⁻¹."
+      },
+      {
+        "type": "exemple",
+        "title": "Composition d'un mélange solide",
+        "statement": "Un bronze contient, en masse, 90 % de cuivre et 10 % d'étain. Déterminer la quantité de matière de chaque métal dans un échantillon de 50,0 g. Données : M(Cu) = 63,5 g·mol⁻¹ ; M(Sn) = 118,7 g·mol⁻¹.",
+        "solution": "m(Cu) = 0,90 × 50,0 = 45 g, donc n(Cu) = 45 / 63,5 ≈ 0,71 mol.\nm(Sn) = 0,10 × 50,0 = 5,0 g, donc n(Sn) = 5,0 / 118,7 ≈ 0,042 mol.\nIl y a environ 17 fois plus d'atomes de cuivre que d'atomes d'étain."
+      },
+      {
+        "type": "methode",
+        "title": "Préparer une solution par dissolution",
+        "steps": [
+          "Je calcule la quantité de soluté nécessaire : n = C × V (V = volume de la fiole jaugée).",
+          "J'en déduis la masse à peser : m = n × M.",
+          "Je pèse le solide dans une coupelle, je l'introduis dans la fiole jaugée avec un entonnoir, je rince coupelle et entonnoir à l'eau distillée.",
+          "Je remplis aux trois quarts, j'agite pour dissoudre, je complète jusqu'au trait de jauge puis j'homogénéise."
+        ],
+        "example": "Préparer 100,0 mL d'une solution de sulfate de cuivre à 0,10 mol·L⁻¹ à partir de cristaux CuSO₄,5H₂O (M = 249,6 g·mol⁻¹) : n = 0,10 × 0,1000 = 1,0 × 10⁻² mol ; m = 1,0 × 10⁻² × 249,6 ≈ 2,5 g."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Convertis les volumes : dans n = C × V, V est en **litres** (25,0 mL = 0,0250 L).",
+          "Le volume molaire ne s'utilise **que pour les gaz** et dépend de la température et de la pression : prends la valeur donnée par l'énoncé.",
+          "Ne confonds pas **C** (mol·L⁻¹) et **Cₘ** (g·L⁻¹) : on passe de l'une à l'autre avec M.",
+          "Ne confonds pas la masse volumique ρ d'une **solution** et la concentration en masse Cₘ d'un **soluté** : ce sont deux grandeurs en g·L⁻¹ qui n'ont pas le même sens.",
+          "Dans une formule comme CuSO₄,5H₂O, les 5 molécules d'eau comptent dans la masse molaire."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Calculer la masse molaire de l'aspirine C₉H₈O₄, puis la quantité de matière contenue dans un comprimé de 500 mg.", "answer": "M = 9 × 12,0 + 8 × 1,0 + 4 × 16,0 = 108,0 + 8,0 + 64,0 = 180,0 g·mol⁻¹. n = 0,500 / 180,0 ≈ 2,78 × 10⁻³ mol." },
+          { "question": "Combien de molécules d'eau (M = 18,0 g·mol⁻¹) y a-t-il dans 1,0 g d'eau ? Quelle est la masse d'une molécule d'eau ?", "answer": "n = 1,0 / 18,0 ≈ 5,6 × 10⁻² mol ; N = n × Nₐ = 5,6 × 10⁻² × 6,02 × 10²³ ≈ 3,3 × 10²² molécules. Masse d'une molécule : M / Nₐ = 18,0 / 6,02 × 10²³ ≈ 3,0 × 10⁻²³ g." },
+          { "question": "Un flacon contient 0,48 L de dioxygène à 20 °C (Vₘ = 24,0 L·mol⁻¹). Calculer la quantité de matière et le nombre de molécules.", "answer": "n = 0,48 / 24,0 = 0,020 mol. N = 0,020 × 6,02 × 10²³ ≈ 1,2 × 10²² molécules." },
+          { "question": "On dissout 5,0 g de saccharose C₁₂H₂₂O₁₁ dans de l'eau pour obtenir 250,0 mL de solution. Calculer C et Cₘ.", "answer": "M = 12 × 12,0 + 22 × 1,0 + 11 × 16,0 = 342,0 g·mol⁻¹. n = 5,0 / 342,0 ≈ 1,46 × 10⁻² mol. C = n / V = 1,46 × 10⁻² / 0,2500 ≈ 5,8 × 10⁻² mol·L⁻¹. Cₘ = m / V = 5,0 / 0,2500 = 20 g·L⁻¹ (on vérifie : C × M = 5,85 × 10⁻² × 342 ≈ 20 g·L⁻¹)." },
+          { "question": "On dilue 10,0 mL d'une solution à 0,10 mol·L⁻¹ pour obtenir 100,0 mL de solution fille. Quelle est sa concentration ? Quel matériel utiliser ?", "answer": "C(fille) = C(mère) × V(mère) / V(fille) = 0,10 × 10,0 / 100,0 = 1,0 × 10⁻² mol·L⁻¹ (solution diluée 10 fois). On prélève 10,0 mL avec une pipette jaugée et on les verse dans une fiole jaugée de 100,0 mL, que l'on complète à l'eau distillée jusqu'au trait de jauge." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle relation donne la quantité de matière d'un solide de masse m et de masse molaire M ?", "choix": ["n = m × M", "n = m / M", "n = Nₐ / m", "n = m / Nₐ"], "reponse": 1, "explication": "n = m / M, avec m en g et M en g·mol⁻¹." },
+    { "question": "Que vaut la masse molaire du dioxyde de carbone CO₂ ? (C : 12,0 ; O : 16,0 g·mol⁻¹)", "choix": ["28,0 g·mol⁻¹", "32,0 g·mol⁻¹", "44,0 g·mol⁻¹", "40,0 g·mol⁻¹"], "reponse": 2, "explication": "M = 12,0 + 2 × 16,0 = 44,0 g·mol⁻¹." },
+    { "question": "Le volume molaire d'un gaz :", "choix": ["dépend de la nature du gaz", "vaut toujours 22,4 L·mol⁻¹", "s'applique aussi aux liquides", "dépend de la température et de la pression"], "reponse": 3, "explication": "À température et pression fixées, tous les gaz ont le même volume molaire (environ 24 L·mol⁻¹ à 20 °C), mais il change avec T et P." },
+    { "question": "Quelle quantité de soluté contient 50,0 mL d'une solution à 0,20 mol·L⁻¹ ?", "choix": ["1,0 × 10⁻² mol", "10 mol", "4,0 mol", "1,0 × 10⁻³ mol"], "reponse": 0, "explication": "n = C × V = 0,20 × 0,0500 = 1,0 × 10⁻² mol (V converti en litres)." },
+    { "question": "Quelle relation relie concentration en masse et concentration en quantité de matière ?", "choix": ["C = Cₘ × M", "Cₘ = C / M", "Cₘ = C × M", "Cₘ = C × Vₘ"], "reponse": 2, "explication": "Cₘ (g·L⁻¹) = C (mol·L⁻¹) × M (g·mol⁻¹)." },
+    { "question": "Une mole de molécules contient environ :", "choix": ["6,02 × 10²³ molécules", "6,02 × 10⁻²³ molécules", "1 000 molécules", "24 molécules"], "reponse": 0, "explication": "C'est la constante d'Avogadro : Nₐ ≈ 6,02 × 10²³ mol⁻¹." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Quantité de matière (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Quantit%C3%A9_de_mati%C3%A8re" },
+    { "titre": "Volume molaire (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Volume_molaire" }
+  ],
+  "videos": [
+    { "youtube": "qFoMhDg6N-o", "titre": "Quantité de matière et mole : le cours", "chaine": "e-profs - Physique Chimie", "minutes": 10 },
+    { "youtube": "LFdk1S0yn0Y", "titre": "Comment calculer une quantité de matière en mole ?", "chaine": "Damien Dias", "minutes": 3 }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

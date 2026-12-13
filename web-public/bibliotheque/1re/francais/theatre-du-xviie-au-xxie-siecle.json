@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "id": "francais/theatre-du-xviie-au-xxie-siecle",
+  "titre": "Le théâtre du XVIIe au XXIe siècle : repères",
+  "theme": "Le théâtre du XVIIe au XXIe siècle",
+  "resume": "Du classicisme au théâtre contemporain : genres, règles, mouvements, auteurs et dates clés, vocabulaire du théâtre et formes du comique, avec les trois pièces au programme 2026-2027.",
+  "dureeMin": 45,
+  "motsCles": ["théâtre", "classicisme", "comédie", "tragédie", "drame romantique", "théâtre de l'absurde", "double énonciation", "didascalie", "règle des trois unités", "Molière", "Corneille", "Musset"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le théâtre est un texte écrit pour être **joué** : il faut toujours penser au **texte** et à la **représentation** (mise en scène, jeu, décor).",
+        "Au XVIIe siècle, le **classicisme** impose des règles : **trois unités** (action, temps, lieu), **vraisemblance**, **bienséance** ; deux grands genres, la **comédie** et la **tragédie**.",
+        "Au XVIIIe siècle, la comédie se renouvelle (Marivaux, Beaumarchais) ; au XIXe siècle, le **drame romantique** (Hugo, Musset) rejette les règles et mélange les genres.",
+        "Au XXe siècle, le théâtre remet en cause le langage et l'intrigue (**théâtre de l'absurde** : Ionesco, Beckett) ; le théâtre contemporain explore la parole, les relations, l'intime (Sarraute, Lagarce, Koltès).",
+        "Au programme 2026-2027 : **Corneille**, Le Menteur ; **Musset**, On ne badine pas avec l'amour ; **Nathalie Sarraute**, Pour un oui ou pour un non."
+      ] },
+      { "type": "encadre", "label": "Au programme en 2026-2027", "text": "Pierre Corneille, **Le Menteur** — parcours : **mensonge et comédie**.\n\nAlfred de Musset, **On ne badine pas avec l'amour** — parcours : **les jeux du cœur et de la parole**.\n\nNathalie Sarraute, **Pour un oui ou pour un non** — parcours : **théâtre et dispute**.\n\nMêmes œuvres et mêmes parcours en voies générale et technologique." },
+      { "type": "partie", "title": "Quatre siècles de théâtre", "subtitle": "Repères" },
+      { "type": "chronologie", "title": "Œuvres et dates clés", "items": [
+        { "date": "1637", "event": "**Corneille**, Le Cid : immense succès et « querelle du Cid » sur les règles." },
+        { "date": "1643-1644", "event": "**Corneille**, Le Menteur, comédie." },
+        { "date": "1664-1669", "event": "**Molière**, Tartuffe (interdit, puis autorisé en 1669) ; Dom Juan (1665) ; Le Misanthrope (1666)." },
+        { "date": "1667-1677", "event": "**Racine**, d'Andromaque (1667) à Phèdre (1677) : sommet de la tragédie classique." },
+        { "date": "1674", "event": "**Boileau**, Art poétique : formulation des règles classiques." },
+        { "date": "1680", "event": "Création de la **Comédie-Française**." },
+        { "date": "1730", "event": "**Marivaux**, Le Jeu de l'amour et du hasard." },
+        { "date": "1784", "event": "**Beaumarchais**, Le Mariage de Figaro : comédie et critique sociale." },
+        { "date": "1827-1830", "event": "**Hugo**, Préface de Cromwell (1827), puis « bataille » d'**Hernani** (1830) : naissance du drame romantique." },
+        { "date": "1834", "event": "**Musset**, Lorenzaccio et On ne badine pas avec l'amour, publiés pour être lus." },
+        { "date": "1896", "event": "**Jarry**, Ubu roi : provocation et farce." },
+        { "date": "1944", "event": "**Anouilh**, Antigone ; **Sartre**, Huis clos." },
+        { "date": "1950-1953", "event": "**Ionesco**, La Cantatrice chauve ; **Beckett**, En attendant Godot : théâtre de l'absurde." },
+        { "date": "1982", "event": "**Nathalie Sarraute**, Pour un oui ou pour un non." },
+        { "date": "1990", "event": "**Lagarce**, Juste la fin du monde." }
+      ] },
+      { "type": "tableau", "title": "Les grands genres", "columns": ["Genre", "Caractéristiques", "Exemples"], "rows": [
+        ["**Comédie**", "Personnages ordinaires, intrigue souvent amoureuse, dénouement heureux, but de faire rire et de corriger les mœurs.", "Molière ; Corneille, Le Menteur ; Marivaux ; Beaumarchais."],
+        ["**Tragédie**", "Personnages nobles, conflit insoluble, fatalité, dénouement malheureux ; susciter terreur et pitié.", "Corneille, Racine."],
+        ["**Drame romantique**", "Refus des règles, mélange du rire et des larmes, du grotesque et du sublime, sujets historiques.", "Hugo, Hernani ; Musset, Lorenzaccio."],
+        ["**Proverbe dramatique**", "Petite pièce qui illustre un proverbe ; Musset en fait un genre profond, entre rire et drame.", "Musset, On ne badine pas avec l'amour."],
+        ["**Vaudeville**", "Comédie légère, quiproquos, portes qui claquent, rythme rapide.", "Labiche, Feydeau."],
+        ["**Théâtre de l'absurde et contemporain**", "Langage vidé de sens ou mis en crise, personnages sans repères, intrigue réduite.", "Ionesco, Beckett, Sarraute, Lagarce."]
+      ] },
+      { "type": "citation", "text": "Qu'en un lieu, qu'en un jour, un seul fait accompli / Tienne jusqu'à la fin le théâtre rempli.", "author": "Boileau, Art poétique (1674)", "comment": "La règle des **trois unités** : unité de lieu, de temps (une journée) et d'action (une seule intrigue)." },
+      { "type": "partie", "title": "Le vocabulaire du théâtre", "subtitle": "Les outils d'analyse" },
+      { "type": "definitions", "title": "Notions à connaître", "items": [
+        { "term": "Double énonciation", "definition": "Un personnage parle à un autre personnage, mais à travers lui l'auteur s'adresse aussi au **public**, qui en sait souvent plus que les personnages." },
+        { "term": "Didascalies", "definition": "Indications de l'auteur hors dialogue : noms des personnages, gestes, décor, ton." },
+        { "term": "Réplique, tirade, monologue", "definition": "Réplique : ce qu'un personnage dit en une fois. Tirade : longue réplique. Monologue : un personnage seul en scène parle." },
+        { "term": "Aparté", "definition": "Paroles qu'un personnage dit pour lui-même ou pour le public, sans que les autres l'entendent." },
+        { "term": "Stichomythie", "definition": "Échange de répliques très courtes (souvent d'un vers), qui accélère le rythme d'une dispute." },
+        { "term": "Exposition, nœud, dénouement", "definition": "L'exposition présente la situation ; le nœud est le conflit ; le dénouement le résout." },
+        { "term": "Quiproquo", "definition": "Malentendu : un personnage prend une personne ou une chose pour une autre." },
+        { "term": "Coup de théâtre", "definition": "Événement inattendu qui renverse la situation." }
+      ] },
+      { "type": "tableau", "title": "Les formes du comique", "columns": ["Comique", "Définition", "Exemple"], "rows": [
+        ["**De gestes**", "Coups, chutes, mimiques.", "Les coups de bâton dans les farces de Molière."],
+        ["**De mots**", "Jeux de mots, répétitions, langage déformé.", "Les répétitions mécaniques chez Ionesco."],
+        ["**De situation**", "Quiproquos, rencontres imprévues, personnages cachés.", "Les confusions de noms dans Le Menteur."],
+        ["**De caractère**", "Un défaut poussé à l'excès.", "Le menteur Dorante, l'avare Harpagon."],
+        ["**De mœurs**", "Satire des habitudes d'un milieu social.", "Les mondains ridicules du Misanthrope."]
+      ] },
+      { "type": "carte", "center": "Le théâtre du XVIIe au XXIe siècle", "branches": [
+        { "title": "XVIIe", "items": ["classicisme", "règles", "Corneille, Molière, Racine"] },
+        { "title": "XVIIIe", "items": ["Marivaux", "Beaumarchais", "drame bourgeois"] },
+        { "title": "XIXe", "items": ["drame romantique", "Hugo", "Musset", "vaudeville"] },
+        { "title": "XXe-XXIe", "items": ["absurde", "Beckett, Ionesco", "Sarraute, Lagarce"] },
+        { "title": "Outils", "items": ["double énonciation", "didascalies", "tirade", "aparté", "quiproquo"] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne dis pas « le narrateur » au théâtre : il n'y en a pas ; on parle de **personnages**, de **répliques** et de **didascalies**.",
+        "La comédie n'est pas seulement drôle : elle peut être grave (le dénouement de On ne badine pas avec l'amour est tragique).",
+        "Le drame romantique n'est pas une « tragédie » : il mélange les tons et refuse les règles classiques.",
+        "Pense toujours à la **mise en scène** : un même texte peut être joué de façons très différentes."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Qu'est-ce que la double énonciation ? Donne un exemple.", "answer": "C'est le fait qu'une réplique s'adresse à la fois à un personnage et au public. Par exemple, quand un menteur comme Dorante invente une histoire devant un autre personnage, le public, qui sait qu'il ment, comprend le comique de la scène que le personnage trompé ne voit pas." },
+        { "question": "Quelles sont les règles du théâtre classique ?", "answer": "Les **trois unités** (une seule action, en un seul lieu, en une journée), la **vraisemblance** (ce qui est montré doit paraître crédible) et la **bienséance** (ne pas choquer le public : pas de violence ni de mort sur scène, langage convenable)." },
+        { "question": "Qu'apporte le drame romantique selon Hugo ?", "answer": "Dans la Préface de Cromwell (1827), Hugo réclame la liberté contre les règles classiques : abandon des unités de temps et de lieu, **mélange des genres** (le grotesque et le sublime, le rire et les larmes), sujets historiques, pour représenter la vie dans toute sa complexité." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que demande la règle des trois unités ?", "choix": ["Trois actes, trois personnages, trois lieux", "Une action, un lieu, une journée", "Trois genres mélangés", "Trois dénouements possibles"], "reponse": 1, "explication": "Unité d'action, de lieu et de temps (Boileau, Art poétique, 1674)." },
+    { "question": "Quelle pièce provoque une « bataille » en 1830 ?", "choix": ["Le Cid", "Ruy Blas", "Lorenzaccio", "Hernani"], "reponse": 3, "explication": "Hernani de Victor Hugo : affrontement entre classiques et romantiques." },
+    { "question": "Comment appelle-t-on les indications de l'auteur sur les gestes et le décor ?", "choix": ["Didascalies", "Apartés", "Tirades", "Répliques"], "reponse": 0, "explication": "Les didascalies, en italique le plus souvent." },
+    { "question": "Qui a écrit En attendant Godot ?", "choix": ["Ionesco", "Sartre", "Beckett", "Anouilh"], "reponse": 2, "explication": "Samuel Beckett (1953), théâtre de l'absurde." },
+    { "question": "Quel parcours accompagne On ne badine pas avec l'amour ?", "choix": ["Mensonge et comédie", "Théâtre et dispute", "Crise personnelle, crise familiale", "Les jeux du cœur et de la parole"], "reponse": 3, "explication": "« Les jeux du cœur et de la parole »." },
+    { "question": "Un échange de répliques très brèves s'appelle…", "choix": ["Une stichomythie", "Un monologue", "Un quiproquo", "Une exposition"], "reponse": 0, "explication": "La stichomythie accélère le rythme, souvent lors d'une dispute." }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,214 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/son-et-musique",
+  "titre": "Son et musique",
+  "theme": "Thème 4 : Son, musique et audition",
+  "resume": "Son pur et son composé, fréquence fondamentale et harmoniques, spectre, intensité et niveau sonore en décibels, cordes vibrantes, intervalles et octave, gammes de Pythagore et gamme tempérée.",
+  "dureeMin": 50,
+  "motsCles": ["son", "fréquence", "son pur", "son composé", "harmoniques", "spectre", "niveau d'intensité sonore", "décibel", "octave", "gamme"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **son pur** est associé à un signal qui dépend du temps de façon **sinusoïdale**.",
+          "Un signal **périodique** de fréquence f se décompose en une somme de signaux sinusoïdaux de fréquences **multiples entières** de f : f est la **fréquence fondamentale**, les autres fréquences (2f, 3f…) sont les **harmoniques**. Le son est alors un **son composé**.",
+          "L'**intensité sonore** I (en W/m²) est la puissance par unité de surface transportée par l'onde. Le **niveau d'intensité sonore** L = 10 × log(I / I₀) s'exprime en **décibels** (dB), sur une échelle logarithmique.",
+          "La fréquence fondamentale d'une corde vibrante ne dépend que de sa **longueur**, de sa **tension** et de sa **masse par unité de longueur**.",
+          "Un **intervalle** entre deux sons est défini par le **rapport** de leurs fréquences fondamentales. Rapport 2 : c'est une **octave** (la même note, plus aiguë). Une **gamme** est une suite finie de notes réparties sur une octave."
+        ]
+      },
+      { "type": "partie", "title": "Le son, un phénomène physique", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Son", "definition": "Vibration qui se propage dans un milieu matériel (air, eau, solide). Il ne se propage pas dans le vide. Dans l'air, sa vitesse est d'environ 340 m/s." },
+          { "term": "Période T et fréquence f", "definition": "La période est la durée du motif qui se répète (en s) ; la fréquence est le nombre de motifs par seconde (en hertz, Hz) : f = 1 / T." },
+          { "term": "Son pur", "definition": "Son dont le signal est sinusoïdal : une seule fréquence. Exemple : le son d'un diapason." },
+          { "term": "Son composé", "definition": "Son périodique dont le signal n'est pas sinusoïdal : c'est une somme de sinusoïdes (fondamentale et harmoniques). Exemple : une note de guitare, la voix." },
+          { "term": "Spectre", "definition": "Graphique qui donne l'amplitude de chaque composante sinusoïdale du son en fonction de sa fréquence. Un son pur donne un seul pic." },
+          { "term": "Hauteur", "definition": "Caractère grave ou aigu d'un son : elle est fixée par la fréquence fondamentale." },
+          { "term": "Timbre", "definition": "Ce qui distingue deux instruments jouant la même note : il dépend des harmoniques présents et de leurs amplitudes (et de la façon dont le son commence et s'éteint)." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "f = 1 / T", "legend": "f en hertz (Hz), T en secondes (s). Exemple : T = 2,5 ms = 2,5 × 10⁻³ s donne f = 400 Hz." },
+          { "formula": "Harmoniques : 2f, 3f, 4f…", "legend": "Fréquences multiples entières de la fondamentale f. On appelle parfois la fondamentale « harmonique de rang 1 »." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter un enregistrement et le spectre d'un son",
+        "steps": [
+          "Sur le signal en fonction du temps, je mesure la durée de plusieurs motifs (pour plus de précision), j'en déduis T puis f = 1 / T.",
+          "Sur le spectre (obtenu avec un logiciel), je repère les pics. Un seul pic : son pur. Plusieurs pics : son composé.",
+          "La fondamentale est en général le pic de plus basse fréquence ; je vérifie que les autres pics sont des multiples entiers de cette fréquence.",
+          "Je conclus sur la hauteur (fondamentale) et sur le timbre (harmoniques et leurs amplitudes)."
+        ],
+        "example": "Sur l'enregistrement d'une note de flûte, 5 motifs durent 11,4 ms : T = 2,28 ms et f = 1 / 0,002 28 ≈ 439 Hz, soit environ 440 Hz (un la). Le spectre présente des pics à 440, 880 et 1 320 Hz : c'est un son composé de fondamentale 440 Hz, avec les harmoniques 2 × 440 et 3 × 440 Hz."
+      },
+      { "type": "partie", "title": "Intensité et niveau sonore", "subtitle": "L'échelle des décibels" },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "L = 10 × log(I / I₀)", "legend": "L : niveau d'intensité sonore en décibels (dB) ; I : intensité sonore en W/m² ; I₀ = 1,0 × 10⁻¹² W/m², seuil d'audibilité à 1 000 Hz ; log : logarithme décimal (touche log de la calculatrice)." },
+          { "formula": "I = I₀ × 10^(L/10)", "legend": "Formule inverse : I est égale à I₀ multipliée par 10 puissance L/10." },
+          { "formula": "I(total) = I₁ + I₂", "legend": "Quand plusieurs sources fonctionnent ensemble, ce sont les **intensités** qui s'additionnent, pas les niveaux en dB." }
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "Ce que veut dire une échelle logarithmique",
+        "text": "Quand l'intensité sonore est multipliée par **10**, le niveau augmente de **10 dB**. Quand elle est multipliée par **2**, le niveau augmente d'environ **3 dB** (car 10 × log 2 ≈ 3).",
+        "example": "Deux enceintes identiques produisant chacune 80 dB donnent ensemble environ 83 dB, et non 160 dB. Dix enceintes identiques donnent 80 + 10 = 90 dB."
+      },
+      {
+        "type": "methode",
+        "title": "Relier intensité sonore et niveau d'intensité sonore",
+        "steps": [
+          "Pour trouver L : je calcule I / I₀, je prends le logarithme décimal, je multiplie par 10.",
+          "Pour trouver I : je calcule L / 10, je calcule 10 puissance ce nombre, je multiplie par I₀.",
+          "Pour plusieurs sources : je passe par les intensités, je les additionne, puis je reviens au niveau en dB."
+        ],
+        "example": "I = 1,0 × 10⁻⁶ W/m² : I / I₀ = 10⁶, donc L = 10 × log(10⁶) = 10 × 6 = 60 dB (une conversation). Inversement, pour L = 85 dB : L / 10 = 8,5, donc I = 1,0 × 10⁻¹² × 10 puissance 8,5 ≈ 1,0 × 10⁻¹² × 3,2 × 10⁸ ≈ 3,2 × 10⁻⁴ W/m²."
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques niveaux sonores (valeurs approximatives)",
+        "columns": ["Situation", "Niveau (dB)", "Intensité (W/m²)"],
+        "rows": [
+          ["Seuil d'audibilité (à 1 000 Hz)", "0", "10⁻¹²"],
+          ["Chuchotement", "30", "10⁻⁹"],
+          ["Conversation", "60", "10⁻⁶"],
+          ["Rue à fort trafic", "80", "10⁻⁴"],
+          ["Concert, discothèque", "100 à 110", "10⁻² à 10⁻¹"],
+          ["Seuil de douleur", "120", "1"]
+        ]
+      },
+      { "type": "partie", "title": "Les instruments de musique", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Cordes et tuyaux",
+        "text": "La **corde tendue** d'un instrument (guitare, violon, piano) émet en vibrant un son composé. Sa fréquence fondamentale ne dépend que de trois caractéristiques : plus la corde est **courte**, plus le son est aigu (le guitariste appuie sur une case pour raccourcir la corde) ; plus elle est **tendue**, plus le son est aigu (on accorde en tournant les mécaniques) ; plus elle est **lourde** par mètre de longueur, plus le son est grave (les grosses cordes donnent les graves). La caisse de résonance amplifie le son.\n\nDans les **instruments à vent** (flûte, trompette, orgue), c'est l'air contenu dans un tuyau qui vibre : plus la colonne d'air est longue, plus le son est grave (coulisse du trombone, trous de la flûte que l'on bouche)."
+      },
+      {
+        "type": "formules",
+        "title": "Pour comprendre (relation non exigible)",
+        "items": [
+          { "formula": "f = (1 / (2L)) × √(T / μ)", "legend": "Loi des cordes vibrantes (Mersenne). f : fréquence fondamentale (Hz) ; L : longueur (m) ; T : tension (N) ; μ : masse par unité de longueur (kg/m). Le programme demande seulement de relier qualitativement f à ces caractéristiques : si L est divisée par 2, f double (octave)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Le vocabulaire de la musique",
+        "items": [
+          { "term": "Intervalle", "definition": "Écart entre deux sons, défini par le rapport de leurs fréquences fondamentales (la plus grande divisée par la plus petite)." },
+          { "term": "Octave", "definition": "Intervalle de rapport 2/1 : les deux sons correspondent à la même note, à deux hauteurs différentes (la à 440 Hz et la à 880 Hz)." },
+          { "term": "Quinte et quarte", "definition": "Intervalles de rapport 3/2 (quinte, par exemple de do à sol) et 4/3 (quarte), considérés comme très consonants." },
+          { "term": "Gamme", "definition": "Suite finie de notes réparties sur une octave (7 notes pour do-ré-mi-fa-sol-la-si, 12 notes avec les altérations)." },
+          { "term": "Demi-ton", "definition": "Plus petit intervalle de la gamme occidentale à 12 notes." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Identifier deux notes à l'octave à l'aide de leur spectre",
+        "steps": [
+          "Je relève la fréquence fondamentale de chaque son sur son spectre.",
+          "Je calcule le rapport de la plus grande à la plus petite.",
+          "Rapport égal à 2 : les notes sont à l'octave. Rapport égal à 4 : deux octaves.",
+          "Je vérifie : tous les pics du son le plus aigu se retrouvent dans le spectre du son le plus grave."
+        ],
+        "example": "Spectre A : pics à 196, 392, 588 et 784 Hz. Spectre B : pics à 392, 784 et 1 176 Hz. Fondamentales : 196 Hz et 392 Hz, rapport 392 / 196 = 2 : les deux sons sont la même note (un sol) à l'octave. Les pics de B (392, 784…) figurent bien parmi ceux de A."
+      },
+      { "type": "partie", "title": "Les gammes, de Pythagore à Bach", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "La gamme de Pythagore",
+        "text": "Selon la tradition, Pythagore et ses disciples ont remarqué que des cordes dont les longueurs sont dans des rapports simples donnent des sons harmonieux. La gamme dite de Pythagore se construit par **quintes successives** : on multiplie la fréquence par 3/2, et quand on sort de l'octave de départ, on divise par 2 pour y revenir.\n\nProblème : douze quintes ne retombent pas exactement sur une octave. En effet (3/2)¹² ≈ 129,7 alors que 2⁷ = 128 : l'écart est d'environ 1,4 % (c'est le « comma pythagoricien »). Le cycle ne se referme pas, et certains intervalles sonnent faux quand on change de tonalité."
+      },
+      {
+        "type": "methode",
+        "title": "Construire une gamme par quintes successives",
+        "steps": [
+          "Je pars d'une fréquence f₀ ; l'octave de départ va de f₀ à 2f₀.",
+          "Je multiplie la dernière fréquence obtenue par 3/2.",
+          "Si le résultat dépasse 2f₀, je le divise par 2 pour le ramener dans l'octave.",
+          "Je recommence, puis je range les notes obtenues par ordre croissant."
+        ],
+        "example": "f₀ = 200 Hz (octave de 200 à 400 Hz). 200 × 1,5 = 300 Hz. 300 × 1,5 = 450 Hz, trop haut : 450 / 2 = 225 Hz. 225 × 1,5 = 337,5 Hz. 337,5 × 1,5 = 506,25 Hz, trop haut : 253,125 Hz. 253,125 × 1,5 ≈ 379,7 Hz. Notes rangées : 200 ; 225 ; 253,1 ; 300 ; 337,5 ; 379,7 Hz."
+      },
+      {
+        "type": "texte",
+        "title": "La gamme tempérée",
+        "text": "Dans la **gamme tempérée**, l'octave est divisée en **12 demi-tons égaux** : pour monter d'un demi-ton, on multiplie la fréquence par le même nombre, la racine douzième de 2, ¹²√2 ≈ 1,0595. Après 12 demi-tons, la fréquence est multipliée par (¹²√2)¹² = 2 : on retombe exactement sur l'octave.\n\nLa quinte tempérée (7 demi-tons) vaut 2 puissance 7/12 ≈ 1,498, très proche de 3/2 : la justesse est presque parfaite, et l'on peut jouer dans toutes les tonalités. Cette division a été calculée à la fin du XVIe siècle (Zhu Zaiyu en Chine, Simon Stevin en Europe). Jean-Sébastien Bach a montré avec Le Clavier bien tempéré (premier livre en 1722) qu'un instrument bien accordé permet de jouer dans les 24 tonalités ; le tempérament égal s'est ensuite imposé."
+      },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "f(un demi-ton plus haut) = f × ¹²√2 ≈ f × 1,0595", "legend": "Gamme tempérée." },
+          { "formula": "f(n demi-tons plus haut) = f × (¹²√2)ⁿ", "legend": "Exemple : du la à 440 Hz, le mi situé 7 demi-tons plus haut a pour fréquence 440 × (¹²√2)⁷ ≈ 440 × 1,498 ≈ 659 Hz." }
+        ]
+      },
+      {
+        "type": "chronologie",
+        "title": "Histoire des sciences",
+        "items": [
+          { "date": "VIe siècle av. J.-C.", "event": "Selon la tradition, **Pythagore** relie les intervalles harmonieux à des rapports simples de longueurs de cordes (1/2 pour l'octave, 2/3 pour la quinte)." },
+          { "date": "Fin du XVIe siècle", "event": "Zhu Zaiyu (Chine) et Simon Stevin (Flandre) calculent la division de l'octave en 12 demi-tons égaux." },
+          { "date": "1636", "event": "Marin **Mersenne** publie l'Harmonie universelle, avec les lois de la corde vibrante." },
+          { "date": "1722", "event": "Jean-Sébastien **Bach** compose le premier livre du Clavier bien tempéré." },
+          { "date": "1747-1753", "event": "Controverse sur les **cordes vibrantes** entre d'Alembert, Euler et Daniel Bernoulli : peut-on décrire toutes les vibrations d'une corde comme une somme de vibrations sinusoïdales ?" },
+          { "date": "1807-1822", "event": "Joseph **Fourier** montre qu'une fonction périodique peut s'écrire comme une somme de sinusoïdes : c'est la base de l'analyse en fréquences (le spectre)." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Les décibels ne s'additionnent pas : deux sources de 60 dB donnent 63 dB, pas 120 dB.",
+          "Dans L = 10 × log(I / I₀), « log » est le logarithme **décimal** (touche log, pas ln).",
+          "Ne confonds pas la **hauteur** (grave ou aigu, liée à la fréquence) et le **niveau sonore** (fort ou faible, lié à l'intensité).",
+          "L'octave correspond à un rapport de fréquences égal à **2**, même si la gamme do-ré-mi-fa-sol-la-si-do compte huit notes en comptant les deux do.",
+          "Les harmoniques sont des multiples **entiers** de la fondamentale : 2f, 3f… et non f/2."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Le motif d'un signal sonore se répète toutes les 2,5 ms. Quelle est sa fréquence ?", "answer": "T = 2,5 ms = 2,5 × 10⁻³ s. f = 1 / T = 1 / 2,5 × 10⁻³ = 400 Hz." },
+          { "question": "Le spectre d'un son présente des pics à 150, 300, 450 et 600 Hz. Est-ce un son pur ? Donner la fondamentale et les harmoniques.", "answer": "Il y a plusieurs pics : c'est un son composé. La fondamentale vaut 150 Hz ; 300, 450 et 600 Hz sont les harmoniques (2 × 150, 3 × 150 et 4 × 150 Hz)." },
+          { "question": "Calculer le niveau d'intensité sonore correspondant à I = 3,2 × 10⁻⁵ W/m².", "answer": "I / I₀ = 3,2 × 10⁻⁵ / 1,0 × 10⁻¹² = 3,2 × 10⁷. L = 10 × log(3,2 × 10⁷) ≈ 10 × 7,5 = 75 dB." },
+          { "question": "Une machine produit 70 dB. Quel niveau produisent dix machines identiques fonctionnant ensemble ?", "answer": "L'intensité est multipliée par 10, donc le niveau augmente de 10 dB : 70 + 10 = 80 dB." },
+          { "question": "Un son a une fondamentale de 330 Hz. Donner la fréquence de la note à l'octave supérieure, puis celle de la quinte (selon Pythagore) au-dessus de 330 Hz.", "answer": "Octave : 330 × 2 = 660 Hz. Quinte : 330 × 3/2 = 495 Hz." },
+          { "question": "Un guitariste appuie sur une corde exactement en son milieu, si bien que seule la moitié de la corde vibre. Comment change la note ?", "answer": "La longueur qui vibre est divisée par 2, donc la fréquence fondamentale est multipliée par 2 : on entend la même note, une octave plus haut." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Un son pur est associé à un signal :", "choix": ["carré", "sinusoïdal", "non périodique", "contenant de nombreux harmoniques"], "reponse": 1, "explication": "Un son pur n'a qu'une seule fréquence : son signal est une sinusoïde." },
+    { "question": "Un son composé a une fondamentale de 200 Hz. Laquelle de ces fréquences peut être un de ses harmoniques ?", "choix": ["300 Hz", "100 Hz", "600 Hz", "250 Hz"], "reponse": 2, "explication": "Les harmoniques sont des multiples entiers de la fondamentale : 400, 600, 800 Hz…" },
+    { "question": "Si l'intensité sonore est multipliée par 10, le niveau d'intensité sonore :", "choix": ["augmente de 10 dB", "est multiplié par 10", "augmente de 3 dB", "double"], "reponse": 0, "explication": "L = 10 × log(I / I₀) : multiplier I par 10 ajoute 10 × log 10 = 10 dB." },
+    { "question": "Deux sons dont les fréquences fondamentales sont dans le rapport 2/1 sont séparés par :", "choix": ["une quinte", "un demi-ton", "une quarte", "une octave"], "reponse": 3, "explication": "Rapport 2 : c'est l'octave, la même note à deux hauteurs différentes." },
+    { "question": "Pour obtenir un son plus aigu avec une corde de guitare, on peut :", "choix": ["l'allonger", "augmenter sa tension", "la remplacer par une corde plus lourde", "la pincer moins fort"], "reponse": 1, "explication": "Une corde plus tendue (ou plus courte, ou plus légère) vibre à une fréquence fondamentale plus élevée. Pincer moins fort diminue seulement le niveau sonore." },
+    { "question": "Dans la gamme tempérée, pour monter d'un demi-ton, on multiplie la fréquence par :", "choix": ["3/2", "2", "environ 1,0595 (racine douzième de 2)", "12"], "reponse": 2, "explication": "Douze demi-tons égaux font une octave : (¹²√2)¹² = 2." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Décibel (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/D%C3%A9cibel" },
+    { "titre": "Gamme tempérée (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Gamme_temp%C3%A9r%C3%A9e" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

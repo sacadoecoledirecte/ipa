@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "id": "emc/laicite-et-pluralisme",
+  "titre": "La laïcité, condition du pluralisme et de la coexistence pacifique",
+  "theme": "Valeurs et principes de la République à l'épreuve de la cohésion sociale",
+  "resume": "Le principe de laïcité (loi de 1905, Constitution) : liberté de conscience, séparation et neutralité de l'État, police des cultes (articles 27 et 28), limites à la liberté de manifester sa religion admises par la Cour européenne des droits de l'homme.",
+  "dureeMin": 35,
+  "motsCles": ["laïcité", "loi de 1905", "pluralisme", "liberté de conscience", "neutralité", "police des cultes", "CEDH", "signes religieux", "loi de 2004", "ordre public", "séparation des Églises et de l'État", "coexistence"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **laïcité** vise à rendre possible la **coexistence pacifique** d'individus et de groupes dont les convictions philosophiques ou religieuses sont différentes : c'est la condition du **pluralisme**.",
+          "Elle repose sur la **liberté de conscience** (croire, ne pas croire, changer de religion), la **séparation** des Églises et de l'État et la **neutralité** de l'État, qui traite également tous les citoyens quelles que soient leurs convictions.",
+          "La **loi du 9 décembre 1905** : « La République assure la liberté de conscience » (art. 1er) et « ne reconnaît, ne salarie ni ne subventionne aucun culte » (art. 2). La Constitution de 1958 proclame une République **« laïque »** qui **« respecte toutes les croyances »** (art. 1er).",
+          "L'État joue un rôle d'**arbitre** : par la **police des cultes** (articles 25 à 36 de la loi de 1905, notamment 27 et 28), il encadre les manifestations publiques des cultes et protège chacun contre les pressions.",
+          "La **Cour européenne des droits de l'homme** reconnaît que la liberté de manifester sa religion peut être **restreinte** par la loi, si c'est nécessaire dans une société démocratique (ordre public, droits d'autrui)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment l'État laïque, par son autorité d'arbitre, permet-il à des citoyens aux convictions différentes de vivre ensemble librement ?"
+      },
+      {
+        "type": "extrait",
+        "title": "Les textes fondateurs",
+        "author": "DDHC (1789), loi du 9 décembre 1905, Constitution de 1958",
+        "lines": [
+          "DDHC, article 10 : « Nul ne doit être inquiété pour ses opinions, même religieuses, pourvu que leur manifestation ne trouble pas l'ordre public établi par la loi. »",
+          "",
+          "Loi de 1905, article 1er : « La République assure la liberté de conscience. Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public. »",
+          "Loi de 1905, article 2 (début) : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte. »",
+          "",
+          "Constitution, article 1er (début) : « La France est une République indivisible, laïque, démocratique et sociale. Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion. Elle respecte toutes les croyances. »"
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Laïcité", "definition": "Principe d'organisation de la République qui garantit la liberté de conscience, sépare les institutions publiques et les religions, et impose la neutralité de l'État envers toutes les convictions." },
+          { "term": "Pluralisme", "definition": "Coexistence, dans une même société, d'opinions, de croyances et de modes de vie différents, reconnus comme légitimes." },
+          { "term": "Liberté de conscience", "definition": "Liberté de croire ou de ne pas croire, de pratiquer une religion, d'en changer ou d'en sortir." },
+          { "term": "Neutralité", "definition": "Obligation pour l'État, les services publics et leurs agents de ne favoriser ni défavoriser aucune conviction : un fonctionnaire ne peut pas manifester sa religion dans l'exercice de ses fonctions." },
+          { "term": "Police des cultes", "definition": "Ensemble des règles de la loi de 1905 (titre V) par lesquelles l'État encadre l'exercice public des cultes dans l'intérêt de l'ordre public." },
+          { "term": "Ordre public", "definition": "Sécurité, tranquillité et salubrité publiques, et respect des règles essentielles de la vie en société ; il justifie certaines limites aux libertés." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'autorité arbitrale de l'État",
+        "subtitle": "La police des cultes"
+      },
+      {
+        "type": "extrait",
+        "title": "Loi du 9 décembre 1905, articles 27 et 28 (version en vigueur)",
+        "author": "Titre V : Police des cultes",
+        "lines": [
+          "Article 27 : « Les cérémonies, processions et autres manifestations extérieures d'un culte, sont réglées en conformité de l'article L2212-2 du code général des collectivités territoriales. »",
+          "« Les sonneries des cloches seront réglées par arrêté municipal, et, en cas de désaccord entre le maire et le président ou directeur de l'association cultuelle, par arrêté préfectoral. »",
+          "",
+          "Article 28 : « Il est interdit, à l'avenir, d'élever ou d'apposer aucun signe ou emblème religieux sur les monuments publics ou en quelque emplacement public que ce soit,",
+          "à l'exception des édifices servant au culte, des terrains de sépulture dans les cimetières, des monuments funéraires, ainsi que des musées ou expositions. »"
+        ]
+      },
+      {
+        "type": "analyse",
+        "title": "Ce que montrent ces articles",
+        "items": [
+          {
+            "quote": "Les cérémonies, processions et autres manifestations extérieures d'un culte, sont réglées en conformité de l'article L2212-2",
+            "device": "Pouvoir de police du maire",
+            "meaning": "Les cultes peuvent s'exprimer dans l'espace public (processions, fêtes), mais le maire, chargé de l'ordre public dans sa commune, peut les encadrer (horaires, itinéraires) : l'État arbitre entre la liberté de culte et la tranquillité de tous."
+          },
+          {
+            "quote": "Il est interdit, à l'avenir, d'élever ou d'apposer aucun signe ou emblème religieux sur les monuments publics",
+            "device": "Neutralité de l'espace public institutionnel",
+            "meaning": "Les bâtiments et monuments publics appartiennent à tous : ils ne doivent pas afficher de préférence religieuse. Les signes déjà existants en 1905 et les lieux de culte, cimetières et musées sont épargnés."
+          }
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Comment l'État arbitre et protège le pluralisme",
+        "items": [
+          "**Il protège la liberté de chacun** : la loi de 1905 punit ceux qui, par menaces, forcent quelqu'un à pratiquer ou à cesser de pratiquer un culte (article 31).",
+          "**Il protège les lieux de culte** et les fidèles contre les violences et les dégradations.",
+          "**Il impose la neutralité** de ses agents et des services publics, pour que chaque usager soit traité de la même façon.",
+          "**Il garantit l'égalité** : aucune religion n'est officielle ou privilégiée ; on peut être citoyen sans aucune religion.",
+          "**Il encadre** les associations cultuelles et contrôle le respect des lois (loi du 24 août 2021 confortant le respect des principes de la République).",
+          "**Des exceptions territoriales** : en Alsace-Moselle, allemande en 1905, le régime concordataire subsiste (cultes reconnus, ministres du culte rémunérés)."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des restrictions possibles à la liberté de manifester sa religion",
+        "subtitle": "La loi française et la Cour européenne des droits de l'homme"
+      },
+      {
+        "type": "texte",
+        "title": "La liberté religieuse n'est pas absolue",
+        "text": "La **Convention européenne des droits de l'homme** (article 9) garantit la liberté de pensée, de conscience et de religion, y compris celle de manifester sa religion en public ou en privé. Mais son second paragraphe admet des **restrictions**, à condition qu'elles soient **prévues par la loi** et **nécessaires dans une société démocratique** (sécurité publique, ordre, santé ou morale publiques, droits et libertés d'autrui).\n\nEn France, la loi a fixé plusieurs limites. Depuis la **loi du 15 mars 2004**, le port de signes ou tenues manifestant **ostensiblement** une appartenance religieuse est interdit aux **élèves** des écoles, collèges et lycées publics. Depuis la **loi du 11 octobre 2010**, nul ne peut porter dans l'espace public une tenue destinée à **dissimuler son visage**.\n\nLa Cour européenne des droits de l'homme, qui siège à Strasbourg, a jugé ces règles compatibles avec la Convention : dans l'arrêt **Dogru c. France** (2008), à propos d'une élève exclue pour avoir refusé d'ôter son foulard en cours d'éducation physique ; dans l'arrêt **S.A.S. c. France** (2014), à propos de l'interdiction de la dissimulation du visage, justifiée par les exigences du « vivre ensemble ». Elle laisse aux États une marge d'appréciation, car les rapports entre l'État et les religions varient en Europe."
+      },
+      {
+        "type": "tableau",
+        "title": "Qui doit être neutre ?",
+        "columns": ["Personnes", "Règle", "Fondement"],
+        "rows": [
+          ["Agents publics (enseignants, policiers, agents de mairie)", "Stricte neutralité : aucun signe religieux pendant le service", "Principe de neutralité du service public"],
+          ["Élèves des écoles, collèges et lycées publics", "Interdiction des signes et tenues religieux ostensibles", "Loi du 15 mars 2004"],
+          ["Usagers des services publics (patients, parents, étudiants)", "Libres de porter des signes religieux, dans le respect de l'ordre public et du bon fonctionnement du service", "Liberté de conscience"],
+          ["Toute personne dans l'espace public (rue)", "Liberté de manifester sa religion, mais interdiction de dissimuler son visage", "Loi du 11 octobre 2010"]
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Débats possibles",
+        "items": [
+          "**Les crèches de Noël** dans les mairies : tradition culturelle ou signe religieux contraire à l'article 28 ? Le Conseil d'État les admet seulement si elles présentent un caractère culturel ou festif et non un acte de reconnaissance d'un culte.",
+          "**Les tenues à l'école** : faut-il interdire les vêtements longs (abayas) quand ils sont portés comme signe religieux ? Le ministère l'a fait en 2023 et le Conseil d'État a validé cette interdiction.",
+          "**Les arrêtés anti-burkini** sur les plages : en 2016, le Conseil d'État a suspendu un tel arrêté faute de risque avéré pour l'ordre public.",
+          "**Laïcité « ouverte » ou « stricte »** : la laïcité doit-elle seulement garantir la neutralité de l'État, ou aussi limiter l'expression religieuse dans la société ?"
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour l'oral ou le contrôle d'EMC",
+        "items": [
+          "La laïcité n'est pas l'hostilité aux religions : elle **protège** aussi bien les croyants que les non-croyants.",
+          "Retiens la règle : **l'État est neutre, les citoyens sont libres** (avec des exceptions fixées par la loi : élèves du public, dissimulation du visage).",
+          "Le 9 décembre, anniversaire de la loi de 1905, est la **journée de la laïcité** dans les établissements scolaires, où la **Charte de la laïcité à l'École** (2013) est affichée."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Le mot « laïcité » n'apparaît pas dans la loi de 1905 : il figure dans la **Constitution** (1946 puis 1958).",
+          "Les signes religieux ne sont pas interdits partout : ils le sont pour les **agents publics** en service et pour les **élèves** du public, pas pour les usagers dans la rue.",
+          "Ne dis pas que l'État ne finance jamais rien en lien avec les cultes : la loi de 1905 permet de financer des aumôneries (lycées, hôpitaux, prisons, armée), et l'entretien des églises construites avant 1905 appartenant aux communes peut être pris en charge."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Expliquez pourquoi la laïcité permet le pluralisme.",
+            "answer": "Parce qu'elle garantit à chacun la liberté de conscience et le libre exercice de son culte (loi de 1905, art. 1er) et que l'État, neutre, ne favorise aucune conviction (art. 2). Toutes les croyances et l'absence de croyance ont la même place : des personnes aux convictions différentes peuvent coexister pacifiquement et sont égales devant la loi."
+          },
+          {
+            "question": "En quoi l'État joue-t-il un rôle d'arbitre dans l'exercice des cultes ? Appuyez-vous sur les articles 27 et 28 de la loi de 1905.",
+            "answer": "L'article 27 confie au maire l'encadrement des manifestations extérieures des cultes (processions, cloches) au nom de l'ordre public : l'État concilie la liberté de culte et la tranquillité de tous. L'article 28 interdit d'apposer de nouveaux signes religieux sur les monuments et emplacements publics, qui appartiennent à tous. L'État protège aussi les individus contre les pressions religieuses (art. 31)."
+          },
+          {
+            "question": "La Cour européenne des droits de l'homme admet-elle des restrictions à la liberté de manifester sa religion ? Donnez un exemple.",
+            "answer": "Oui : l'article 9 de la Convention permet des restrictions prévues par la loi et nécessaires dans une société démocratique (ordre public, droits d'autrui). Dans l'arrêt S.A.S. c. France (2014), la Cour a jugé compatible avec la Convention la loi de 2010 interdisant la dissimulation du visage dans l'espace public, au nom du « vivre ensemble »."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Que dit l'article 2 de la loi du 9 décembre 1905 ?",
+      "choix": ["La République assure la liberté de conscience", "La République ne reconnaît, ne salarie ni ne subventionne aucun culte", "La France est une République laïque", "Les signes religieux sont interdits à l'école"],
+      "reponse": 1,
+      "explication": "L'article 1er garantit la liberté de conscience ; l'article 2 pose la séparation."
+    },
+    {
+      "question": "Quel texte interdit les signes religieux ostensibles aux élèves des écoles, collèges et lycées publics ?",
+      "choix": ["La loi de 1905", "La loi du 11 octobre 2010", "La loi du 15 mars 2004", "La Constitution de 1958"],
+      "reponse": 2,
+      "explication": "La loi du 15 mars 2004 vise les élèves des établissements publics."
+    },
+    {
+      "question": "Qui doit respecter une stricte neutralité religieuse dans l'exercice de ses fonctions ?",
+      "choix": ["Les agents publics", "Les usagers des services publics", "Les passants dans la rue", "Les parents d'élèves"],
+      "reponse": 0,
+      "explication": "La neutralité s'impose à l'État et à ses agents, pas aux citoyens en général."
+    },
+    {
+      "question": "Que règle l'article 27 de la loi de 1905 ?",
+      "choix": ["Le financement des écoles privées", "Le statut des ministres du culte", "La nationalité des fidèles", "Les manifestations extérieures des cultes, comme les processions et les cloches"],
+      "reponse": 3,
+      "explication": "Elles sont encadrées par le pouvoir de police du maire, dans l'intérêt de l'ordre public."
+    },
+    {
+      "question": "Dans quel arrêt la Cour européenne des droits de l'homme a-t-elle validé l'interdiction de dissimuler son visage dans l'espace public ?",
+      "choix": ["Dogru c. France (2008)", "S.A.S. c. France (2014)", "Baby Loup (2014)", "Villeneuve-Loubet (2016)"],
+      "reponse": 1,
+      "explication": "La Cour a admis cette restriction au nom des exigences du « vivre ensemble »."
+    },
+    {
+      "question": "Dans quelle région la loi de 1905 ne s'applique-t-elle pas, le régime concordataire y étant maintenu ?",
+      "choix": ["La Bretagne", "La Corse", "L'Alsace-Moselle", "L'Île-de-France"],
+      "reponse": 2,
+      "explication": "L'Alsace et la Moselle étaient allemandes en 1905 ; le Concordat y subsiste."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État (Légifrance)", "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070169" },
+    { "titre": "Texte intégral de la Constitution du 4 octobre 1958 (Conseil constitutionnel)", "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

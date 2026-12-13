@@ -1,0 +1,200 @@
+{
+  "format": 1,
+  "id": "histoire/mise-en-oeuvre-du-projet-republicain",
+  "titre": "La mise en œuvre du projet républicain",
+  "theme": "Thème 3 : La Troisième République avant 1914",
+  "resume": "De 1870 à 1914 : l'installation de la République et de la démocratie parlementaire, les libertés fondamentales, l'unification de la nation par les symboles et l'école, les oppositions (Commune, Église, Dreyfus, nationalisme) et le refus du vote des femmes.",
+  "dureeMin": 50,
+  "motsCles": ["Troisième République", "Commune de Paris", "Louise Michel", "lois constitutionnelles de 1875", "lois Ferry", "laïcité", "loi de 1905", "affaire Dreyfus", "Victor Hugo", "libertés fondamentales", "antisémitisme", "vote des femmes"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Proclamée le **4 septembre 1870**, la République ne s'enracine qu'après une période d'incertitude : écrasement de la **Commune** (1871), Assemblée à majorité monarchiste, lois constitutionnelles de **1875**, victoire des républicains en **1877-1879**.",
+          "Elle établit une **démocratie parlementaire** fondée sur le **suffrage universel masculin** et affirme les **libertés fondamentales** : réunion et presse (1881), syndicats (1884), associations (1901).",
+          "Elle veut **unir la nation autour des valeurs de 1789** : symboles (Marseillaise, 14 Juillet, Marianne), **école gratuite, obligatoire et laïque** (lois Ferry, 1881-1882), service militaire, cérémonies comme les **funérailles de Victor Hugo** (1885).",
+          "Elle rencontre de fortes **oppositions** : courants révolutionnaires, **Église catholique** hostile à la laïcité, **nationalisme** et **antisémitisme** qui se structurent autour de l'**affaire Dreyfus** (1894-1906).",
+          "La **loi de séparation des Églises et de l'État** (9 décembre 1905) garantit la liberté de conscience et met fin au Concordat.",
+          "La République **refuse le droit de vote aux femmes**, malgré les revendications des suffragistes."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la Troisième République s'installe-t-elle et s'enracine-t-elle en France avant 1914, malgré les oppositions qu'elle rencontre ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "4 septembre 1870", "event": "Proclamation de la **République** à Paris après Sedan." },
+          { "date": "8 février 1871", "event": "Élection d'une Assemblée nationale à **majorité monarchiste**." },
+          { "date": "18 mars - 28 mai 1871", "event": "**Commune de Paris**, écrasée pendant la **Semaine sanglante** (21-28 mai)." },
+          { "date": "1875", "event": "**Lois constitutionnelles** : l'amendement Wallon (janvier), adopté à une voix près, installe la République." },
+          { "date": "16 mai 1877", "event": "Crise du **16 mai** : le président Mac Mahon s'oppose à la Chambre républicaine ; les républicains gagnent les élections d'octobre." },
+          { "date": "1879-1880", "event": "Les républicains contrôlent tous les pouvoirs ; **La Marseillaise** devient l'hymne national (1879), le **14 juillet** la fête nationale (1880) ; amnistie des communards (1880)." },
+          { "date": "1881-1882", "event": "**Lois Ferry** : école primaire gratuite (1881), obligatoire et laïque (1882) ; lois sur la liberté de réunion et de la presse (1881)." },
+          { "date": "1884", "event": "Liberté syndicale (loi Waldeck-Rousseau) ; rétablissement du divorce ; élection des maires par les conseils municipaux." },
+          { "date": "1er juin 1885", "event": "**Funérailles nationales de Victor Hugo** et inhumation au Panthéon." },
+          { "date": "1886-1889", "event": "Crise **boulangiste**." },
+          { "date": "1894", "event": "Condamnation du capitaine **Alfred Dreyfus** ; assassinat du président Sadi Carnot par un anarchiste." },
+          { "date": "13 janvier 1898", "event": "Émile Zola publie « **J'accuse…!** » dans L'Aurore." },
+          { "date": "1er juillet 1901", "event": "Loi sur la **liberté d'association**." },
+          { "date": "9 décembre 1905", "event": "**Loi de séparation des Églises et de l'État**." },
+          { "date": "12 juillet 1906", "event": "**Réhabilitation** de Dreyfus par la Cour de cassation." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "République", "definition": "Régime politique sans roi où le pouvoir vient du peuple. La Troisième République (1870-1940) est la plus longue de l'histoire de France." },
+          { "term": "Démocratie parlementaire", "definition": "Régime où le pouvoir principal appartient au **Parlement** (Chambre des députés élue au suffrage universel masculin et Sénat), devant lequel le gouvernement est responsable." },
+          { "term": "Libertés fondamentales", "definition": "Libertés garanties à tous les citoyens : opinion, presse, réunion, association, syndicale, de conscience." },
+          { "term": "Laïcité", "definition": "Principe de séparation entre l'État et les religions : l'État est neutre, garantit la liberté de conscience et le libre exercice des cultes, et ne favorise aucune religion." },
+          { "term": "Anticléricalisme", "definition": "Hostilité à l'influence du clergé dans la vie politique et sociale (« Le cléricalisme ? Voilà l'ennemi ! », Gambetta, 1877)." },
+          { "term": "Commune de Paris", "definition": "Gouvernement révolutionnaire de Paris (mars-mai 1871), qui refuse la défaite et l'Assemblée monarchiste et veut une république démocratique et sociale." },
+          { "term": "Nationalisme", "definition": "À la fin du XIXe siècle en France, doctrine qui place la nation au-dessus de tout, souvent hostile à la République parlementaire, aux étrangers et aux Juifs." },
+          { "term": "Antisémitisme", "definition": "Hostilité envers les Juifs. Elle se structure en France dans les années 1880-1890 (Drumont, La France juive, 1886) et éclate pendant l'affaire Dreyfus." },
+          { "term": "Dreyfusards / antidreyfusards", "definition": "Partisans de la révision du procès de Dreyfus au nom de la justice et des droits de l'homme / adversaires de la révision au nom de l'honneur de l'armée et de la nation." },
+          { "term": "Suffragistes", "definition": "Militantes et militants du droit de vote des femmes (Hubertine Auclert en France)." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Louise Michel (1830-1905)", "definition": "Institutrice républicaine et révolutionnaire, figure de la Commune, déportée en Nouvelle-Calédonie, puis militante anarchiste." },
+          { "term": "Adolphe Thiers (1797-1877)", "definition": "Chef du pouvoir exécutif puis président de la République (1871-1873), il fait écraser la Commune." },
+          { "term": "Léon Gambetta (1838-1882)", "definition": "Chef des républicains, organisateur de la défense nationale en 1870, grand orateur de la conquête républicaine des années 1870." },
+          { "term": "Jules Ferry (1832-1893)", "definition": "Ministre de l'Instruction publique et président du Conseil, auteur des lois scolaires de 1881-1882 et partisan de l'expansion coloniale." },
+          { "term": "Alfred Dreyfus (1859-1935)", "definition": "Capitaine juif d'origine alsacienne, condamné à tort pour espionnage en 1894, déporté en Guyane, réhabilité en 1906." },
+          { "term": "Aristide Briand (1862-1932)", "definition": "Député socialiste, rapporteur de la loi de séparation des Églises et de l'État (1905)." },
+          { "term": "Hubertine Auclert (1848-1914)", "definition": "Militante féministe, fondatrice du journal La Citoyenne (1881), pionnière du combat pour le droit de vote des femmes." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "1870-1879 : l'instauration difficile de la République",
+        "subtitle": "Partie 1"
+      },
+      {
+        "type": "texte",
+        "title": "De la Commune à la victoire des républicains",
+        "text": "Le **4 septembre 1870**, après Sedan, la République est proclamée à Paris. Mais en février 1871, les Français élisent une Assemblée à **majorité monarchiste**, favorable à la paix. Les Parisiens, qui ont subi le siège, refusent la défaite et craignent un retour de la monarchie. Le **18 mars 1871**, le gouvernement d'**Adolphe Thiers** tente de reprendre les canons de la garde nationale à Montmartre : c'est le début de la **Commune de Paris**. Les communards veulent une république démocratique et sociale (séparation de l'Église et de l'État, mesures pour les ouvriers, élus révocables). L'armée versaillaise reprend Paris pendant la **Semaine sanglante** (21-28 mai 1871) : des milliers de morts (de quelques milliers à plus de 20 000 selon les estimations des historiens), des dizaines de milliers d'arrestations, des déportations en **Nouvelle-Calédonie**.\n\nLa République paraît alors provisoire. Les monarchistes se divisent et le prétendant, le comte de Chambord, refuse le drapeau tricolore. En **1875**, l'Assemblée vote des **lois constitutionnelles** : l'amendement Wallon, adopté à une voix près, mentionne l'élection du « président de la République ». Le régime est une **démocratie parlementaire** : une Chambre des députés élue au suffrage universel masculin, un Sénat élu au suffrage indirect, un président élu pour sept ans par les deux chambres, des ministres responsables devant le Parlement.\n\nLe **16 mai 1877**, le président monarchiste **Mac Mahon** renvoie le gouvernement républicain et dissout la Chambre. Gambetta lui lance qu'il devra « se soumettre ou se démettre ». Les républicains gagnent les élections, puis le Sénat (1879) ; Mac Mahon démissionne en janvier 1879. Désormais, le président n'utilise plus son droit de dissolution : le pouvoir appartient au Parlement. Les républicains contrôlent toutes les institutions."
+      },
+      {
+        "type": "partie",
+        "title": "1879-1914 : enraciner la République, unir la nation",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Libertés, symboles et école",
+        "text": "Les républicains affirment les **libertés fondamentales** : liberté de réunion et **liberté de la presse** (1881), **liberté syndicale** (1884), élection des maires par les conseils municipaux (1884), rétablissement du divorce (1884), **liberté d'association** (1901). Ils amnistient les communards (1880).\n\nIls veulent **unir la nation autour des valeurs de 1789**. Les **symboles** républicains s'imposent : **La Marseillaise** hymne national (1879), le **14 juillet** fête nationale (1880), le buste de **Marianne** dans les mairies, la devise « Liberté, Égalité, Fraternité » sur les bâtiments publics. Les grandes cérémonies, comme les **funérailles nationales de Victor Hugo** (1885), célèbrent la République et ses grands hommes.\n\nL'**école** est au cœur du projet. Les **lois Ferry** rendent l'école primaire **gratuite** (1881), **obligatoire** de 6 à 13 ans et **laïque** (1882) : l'instruction religieuse est remplacée par l'**instruction morale et civique**. À partir de 1886, seuls des laïcs enseignent dans les écoles publiques. Les instituteurs, formés dans les écoles normales, diffusent la langue française, l'amour de la patrie, l'histoire nationale et les valeurs républicaines. Le **service militaire**, rendu universel (deux ans en 1905), fait aussi de l'armée une école de la nation."
+      },
+      {
+        "type": "extrait",
+        "title": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État, articles 1 et 2",
+        "author": "Journal officiel de la République française",
+        "lines": [
+          "Article 1er. La République assure la liberté de conscience. Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public.",
+          "Article 2. La République ne reconnaît, ne salarie ni ne subventionne aucun culte."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les oppositions à la République",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Révolutionnaires, Église, nationalistes et antisémites",
+        "text": "À gauche, des **courants révolutionnaires** contestent une République jugée bourgeoise : héritiers de la Commune, socialistes révolutionnaires, **anarchistes** qui multiplient les attentats dans les années 1890 (assassinat du président Sadi Carnot en 1894). La République répond par des lois répressives, mais une partie des socialistes, avec Jean Jaurès, se rallie à la défense de la République.\n\nL'**Église catholique** refuse la politique laïque, qu'elle vit comme une persécution. Le pape Léon XIII appelle les catholiques à se rallier à la République en 1892, mais les tensions reprennent avec la lutte contre les congrégations (1901-1904). La **loi du 9 décembre 1905** sépare les Églises et l'État : l'État garantit la liberté de conscience et le libre exercice des cultes, mais ne paie plus les prêtres et ne reconnaît plus aucun culte. Le pape condamne la loi et les **inventaires** des biens d'Église provoquent des incidents en 1906, mais la loi s'applique peu à peu et apaise les relations. L'Alsace-Moselle, allemande en 1905, garde le Concordat.\n\nÀ droite, le **nationalisme** se développe contre une République jugée faible face à l'Allemagne : le général **Boulanger** menace le régime (1886-1889). L'**antisémitisme** se structure (Drumont, La France juive, 1886). Il éclate avec l'**affaire Dreyfus** : en 1894, le capitaine juif Alfred Dreyfus est condamné à tort pour espionnage au profit de l'Allemagne. Quand le vrai coupable, Esterhazy, est acquitté (1898), **Émile Zola** publie « J'accuse…! ». La France se déchire entre **dreyfusards** (Ligue des droits de l'homme, 1898), qui défendent la justice et les droits de l'individu, et **antidreyfusards**, qui défendent l'armée et la nation. Dreyfus est gracié en 1899 puis **réhabilité en 1906**. L'affaire renforce les républicains et la défense des droits de l'homme, mais elle a aussi structuré un nationalisme antisémite durable (Action française, 1899).\n\nEnfin, la République **refuse le droit de vote aux femmes**. Des militantes comme **Hubertine Auclert** le réclament dès les années 1870-1880, mais beaucoup de républicains, surtout au Sénat, craignent que les femmes votent sous l'influence de l'Église. Les Françaises ne voteront qu'en 1945."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Défaite de 1870 et chute de l'Empire : la République est proclamée, mais l'Assemblée élue en 1871 est monarchiste.",
+          "La Commune est écrasée : la République apparaît comme un régime d'ordre, ce qui rassure les campagnes.",
+          "Les divisions monarchistes et les lois de 1875 installent la République ; la crise du 16 mai 1877 donne le pouvoir au Parlement.",
+          "Les républicains au pouvoir affirment les libertés et unifient la nation par les symboles et l'école laïque.",
+          "La laïcité heurte l'Église ; nationalisme et antisémitisme se développent : affaire Dreyfus.",
+          "La victoire des dreyfusards renforce les républicains, qui votent la séparation des Églises et de l'État (1905).",
+          "En 1914, la République est enracinée, mais exclut toujours les femmes du vote."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["1871 : Louise Michel pendant la Commune de Paris", "Institutrice à Montmartre, membre du comité de vigilance, ambulancière et combattante de la garde nationale. Elle se rend pour faire libérer sa mère, revendique ses actes devant le conseil de guerre et est condamnée à la déportation (décembre 1871). En Nouvelle-Calédonie, elle soutient les Kanaks révoltés (1878) ; amnistiée, elle rentre en 1880 et devient anarchiste.", "Les aspirations de la Commune (république sociale), l'engagement des femmes et la violence de la répression ; une figure de la mémoire révolutionnaire."],
+          ["1885 : les funérailles nationales de Victor Hugo", "Mort le 22 mai 1885, Hugo reçoit des funérailles nationales le 1er juin : son cercueil est exposé sous l'Arc de Triomphe, puis conduit dans le corbillard des pauvres qu'il avait demandé au Panthéon, rendu par décret à sa fonction de temple laïque des grands hommes. Une foule immense, estimée à plus de deux millions de personnes, suit le cortège.", "La République honore un adversaire du Second Empire et l'associe à ses valeurs : une cérémonie laïque qui célèbre la nation républicaine et crée une culture commune."],
+          ["1905 : la loi de séparation des Églises et de l'État", "Préparée par Aristide Briand, votée le 9 décembre 1905 : liberté de conscience, libre exercice des cultes, fin du Concordat de 1801. Condamnée par le pape, elle provoque des incidents lors des inventaires (1906), puis s'applique et apaise peu à peu les tensions.", "L'aboutissement de la laïcité républicaine, et une loi de compromis qui garantit la liberté religieuse."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La République s'enracine en France (1870-1914) »",
+        "parts": [
+          { "title": "I. 1870-1879 : la difficile instauration de la République", "points": ["A. Une République née de la défaite, menacée par la Commune et les monarchistes", "B. Les lois de 1875 et la démocratie parlementaire", "C. La crise du 16 mai 1877 et la victoire des républicains"] },
+          { "title": "II. Un projet pour unir la nation autour des valeurs de 1789", "points": ["A. L'affirmation des libertés fondamentales", "B. Symboles et cérémonies (funérailles de Victor Hugo)", "C. L'école gratuite, obligatoire et laïque"] },
+          { "title": "III. Une République contestée qui résiste", "points": ["A. Les courants révolutionnaires", "B. L'Église et la laïcité jusqu'à la loi de 1905", "C. Nationalisme, antisémitisme et affaire Dreyfus", "D. Une limite : le refus du vote des femmes"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La Commune (1871) n'est pas un mouvement contre la République : elle s'oppose à une Assemblée **monarchiste** et réclame une République démocratique et sociale.",
+          "Les lois Ferry concernent l'école **primaire** : gratuité en 1881, obligation et laïcité en 1882.",
+          "La loi de 1905 n'interdit pas les religions : elle garantit la **liberté de conscience** et le **libre exercice des cultes**.",
+          "Dreyfus n'est pas innocenté en 1899 : il est **gracié** en 1899 et **réhabilité** en 1906.",
+          "Le suffrage universel de la IIIe République reste **masculin** : les femmes votent pour la première fois en 1945."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les années-clés de la conquête républicaine : **1875** (lois), **1877** (16 mai), **1879** (Sénat, Grévy, Marseillaise), **1880** (14 juillet, amnistie).",
+          "Les libertés en chiffres : **1881** réunion et presse, **1884** syndicats, **1901** associations, **1905** séparation.",
+          "L'école de Ferry tient en trois mots : **gratuite, obligatoire, laïque**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi la République n'est-elle pas assurée de durer en 1871 ?", "answer": "Elle est proclamée le 4 septembre 1870 dans la défaite, mais l'Assemblée élue en février 1871 est majoritairement monarchiste et souhaite une restauration. La Commune de Paris (mars-mai 1871) montre les divisions entre Paris révolutionnaire et une province conservatrice. La République n'est installée qu'en 1875, et les républicains ne contrôlent toutes les institutions qu'en 1879." },
+          { "question": "Montre que l'école est un outil d'unification de la nation.", "answer": "Les lois Ferry (1881-1882) rendent l'école primaire gratuite, obligatoire de 6 à 13 ans et laïque : tous les enfants, garçons et filles, reçoivent la même instruction. Les instituteurs enseignent le français (face aux langues régionales), l'histoire et la géographie de la France, l'instruction morale et civique. Ils diffusent les valeurs républicaines et l'attachement à la patrie : l'école forme des citoyens et des soldats." },
+          { "question": "Explique pourquoi l'affaire Dreyfus divise profondément la France.", "answer": "En 1894, le capitaine juif Alfred Dreyfus est condamné à tort pour espionnage. Quand le vrai coupable, Esterhazy, est acquitté en 1898, Zola publie « J'accuse…! ». Deux camps s'affrontent : les dreyfusards (intellectuels, républicains, socialistes, Ligue des droits de l'homme) placent la justice et les droits de l'individu au-dessus de tout ; les antidreyfusards (nationalistes, antisémites, une grande partie de la droite catholique) défendent l'honneur de l'armée et de la nation. L'affaire révèle l'antisémitisme et oppose deux conceptions de la nation." },
+          { "question": "Que dit la loi de 1905 et pourquoi est-elle un aboutissement ?", "answer": "Votée le 9 décembre 1905, elle affirme que « la République assure la liberté de conscience » et garantit le libre exercice des cultes (article 1er), mais qu'elle « ne reconnaît, ne salarie ni ne subventionne aucun culte » (article 2). Elle met fin au Concordat de 1801. C'est l'aboutissement de la laïcisation commencée avec l'école dans les années 1880 et du conflit entre la République et l'Église." },
+          { "question": "Question problématisée : quelles oppositions la République rencontre-t-elle avant 1914 et comment les surmonte-t-elle ?", "answer": "Introduction : la République, proclamée en 1870, s'installe dans les années 1870. Partie 1 : les oppositions de gauche (Commune écrasée en 1871, anarchistes des années 1890) ; réponse par la répression puis l'amnistie et l'intégration d'une partie des socialistes. Partie 2 : l'opposition de l'Église à la laïcité ; ralliement de 1892, puis loi de séparation de 1905, qui garantit la liberté religieuse. Partie 3 : les nationalistes et antisémites (Boulanger, affaire Dreyfus) ; victoire des dreyfusards et réhabilitation de Dreyfus en 1906. Conclusion : en 1914, la République est solidement enracinée, mais elle exclut encore les femmes du vote." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quand la Troisième République est-elle proclamée ?", "choix": ["Le 24 février 1848", "Le 4 septembre 1870", "Le 18 mars 1871", "Le 30 janvier 1875"], "reponse": 1, "explication": "Elle est proclamée à Paris deux jours après la capitulation de Sedan." },
+    { "question": "Que caractérise la Semaine sanglante (21-28 mai 1871) ?", "choix": ["La répression de la Commune de Paris par l'armée versaillaise", "Le siège de Paris par les Prussiens", "Les attentats anarchistes", "La crise du 16 mai"], "reponse": 0, "explication": "L'armée reprend Paris aux communards : des milliers de morts et des déportations en Nouvelle-Calédonie." },
+    { "question": "Que rendent les lois Ferry de 1881-1882 ?", "choix": ["Le lycée obligatoire", "Le service militaire universel", "L'école primaire gratuite, obligatoire et laïque", "L'université gratuite"], "reponse": 2, "explication": "Gratuité en 1881 ; obligation (6-13 ans) et laïcité en 1882." },
+    { "question": "Où Victor Hugo est-il inhumé en 1885 ?", "choix": ["Au cimetière du Père-Lachaise", "À Guernesey", "Sous l'Arc de Triomphe", "Au Panthéon"], "reponse": 3, "explication": "Son cercueil est exposé sous l'Arc de Triomphe, puis conduit au Panthéon, devenu temple laïque des grands hommes." },
+    { "question": "Qui publie « J'accuse…! » en 1898 ?", "choix": ["Jean Jaurès", "Émile Zola", "Édouard Drumont", "Georges Clemenceau"], "reponse": 1, "explication": "Zola publie sa lettre ouverte dans L'Aurore, dont Clemenceau est éditorialiste, le 13 janvier 1898." },
+    { "question": "Que garantit l'article 1er de la loi du 9 décembre 1905 ?", "choix": ["La liberté de conscience et le libre exercice des cultes", "L'interdiction des religions", "Le salaire des prêtres par l'État", "Le catholicisme religion d'État"], "reponse": 0, "explication": "La République assure la liberté de conscience ; l'article 2 précise qu'elle ne salarie ni ne subventionne aucun culte." },
+    { "question": "Quelle militante réclame le droit de vote des femmes dès les années 1880 ?", "choix": ["Louise Michel", "Marie Curie", "Hubertine Auclert", "George Sand"], "reponse": 2, "explication": "Hubertine Auclert fonde La Citoyenne en 1881 ; les femmes n'obtiennent le vote qu'en 1944." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La Troisième République avant 1914", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lycee-g1histoiretheme-3troisiemer-avant1914-94095.pdf" },
+    { "titre": "Louise Michel (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Louise_Michel" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "id": "allemand/les-prepositions",
+  "titre": "Les prépositions",
+  "theme": "Grammaire",
+  "resume": "Prépositions suivies de l'accusatif, du datif, du génitif, et prépositions mixtes (wo ? datif / wohin ? accusatif), contractions (im, zum, ans), dire où l'on va (nach, in, zu, an, auf), situer dans le temps (am, um, im, seit, vor) et distinguer vor / vorher / bevor. Tableaux et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["prépositions", "accusatif", "datif", "génitif", "prépositions mixtes", "Wechselpräpositionen", "wo wohin", "nach ou in", "wegen", "trotz", "seit", "vor"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Chaque préposition impose un **cas** : **accusatif** (durch, für, gegen, ohne, um), **datif** (aus, bei, mit, nach, seit, von, zu, gegenüber), **génitif** (wegen, während, trotz, statt).",
+        "Les **prépositions mixtes** (an, auf, hinter, in, neben, über, unter, vor, zwischen) prennent le **datif** pour un **lieu** (wo ?) et l'**accusatif** pour une **direction** (wohin ?) : Ich bin **in der** Stadt / Ich gehe **in die** Stadt.",
+        "Pour dire où l'on va : **nach** (villes, pays sans article, nach Hause), **in + accusatif** (pays avec article, lieux fermés), **zu** (personnes, bâtiments), **an** (bord de l'eau), **auf** (îles, fêtes).",
+        "Antériorité / postériorité : préposition **vor / nach** + datif, adverbe **vorher / nachher**, conjonction **bevor / nachdem** + verbe à la fin."
+      ] },
+      { "type": "tableau", "title": "Le cas après chaque préposition", "columns": ["Cas", "Prépositions", "Exemples"], "rows": [
+        ["accusatif", "durch, für, gegen, ohne, um, bis, entlang (placé après)", "**für den** Frieden, **gegen die** Zensur, **ohne einen** Pass, **um den** See, den Fluss **entlang**"],
+        ["datif", "aus, bei, mit, nach, seit, von, zu, gegenüber, außer, ab", "**aus der** Türkei, **bei meiner** Tante, **mit dem** Zug, **seit einem** Jahr, **zur** Schule"],
+        ["génitif", "wegen, während, trotz, (an)statt, innerhalb, außerhalb", "**wegen des** Krieges, **während der** Ferien, **trotz des** Regens, **statt eines** Autos"],
+        ["datif (lieu) ou accusatif (direction)", "an, auf, hinter, in, neben, über, unter, vor, zwischen", "**auf dem** Tisch / **auf den** Tisch ; **an der** Wand / **an die** Wand"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les prépositions mixtes : wo ? ou wohin ?", "text": "Avec un verbe de **position** ou une action **sans changement de lieu** (sein, wohnen, stehen, liegen, sitzen, hängen, arbeiten) : question **wo ?** → **datif**.\nAvec un verbe de **mouvement vers** un lieu (gehen, fahren, stellen, legen, setzen, hängen, bringen) : question **wohin ?** → **accusatif**.\nAttention aux paires de verbes : **stehen / stellen**, **liegen / legen**, **sitzen / setzen**, **hängen (hing) / hängen (hängte)**.", "example": "Das Buch liegt auf dem Tisch. → Ich lege das Buch auf den Tisch. Das Bild hängt an der Wand. → Ich hänge das Bild an die Wand." },
+      { "type": "tableau", "title": "Contractions courantes", "columns": ["Préposition + article", "Contraction", "Exemple"], "rows": [
+        ["an dem / an das", "am / ans", "**am** Meer, **ans** Meer"],
+        ["in dem / in das", "im / ins", "**im** Kino, **ins** Kino"],
+        ["bei dem", "beim", "**beim** Arzt, **beim** Lesen"],
+        ["von dem", "vom", "**vom** Bahnhof"],
+        ["zu dem / zu der", "zum / zur", "**zum** Bahnhof, **zur** Schule"]
+      ] },
+      { "type": "tableau", "title": "Où va-t-on ? Où est-on ?", "columns": ["Destination", "Direction (wohin ?)", "Lieu (wo ?)"], "rows": [
+        ["ville, pays sans article", "**nach** Berlin, **nach** Österreich", "**in** Berlin, **in** Österreich"],
+        ["pays avec article", "**in die** Schweiz, **in die** Türkei, **in die** USA", "**in der** Schweiz, **in der** Türkei, **in den** USA"],
+        ["maison", "**nach** Hause", "**zu** Hause"],
+        ["personne", "**zu** meiner Tante, **zum** Arzt", "**bei** meiner Tante, **beim** Arzt"],
+        ["bâtiment, lieu public", "**zum** Bahnhof, **ins** Museum", "**am** Bahnhof, **im** Museum"],
+        ["bord de l'eau", "**ans** Meer, **an den** Rhein", "**am** Meer, **am** Rhein"],
+        ["île, événement", "**auf** eine Insel, **auf** eine Party", "**auf** Rügen, **auf** einer Party"]
+      ] },
+      { "type": "tableau", "title": "Se situer dans le temps", "columns": ["Préposition", "Emploi", "Exemple"], "rows": [
+        ["am (an + dat.)", "jours, dates, moments de la journée", "**am** Montag, **am** 9. November 1989, **am** Abend"],
+        ["um", "heure précise", "**um** acht Uhr"],
+        ["im (in + dat.)", "mois, saisons, siècles", "**im** Mai, **im** Winter, **im** 19. Jahrhundert"],
+        ["(im Jahr) ou rien", "années", "**1990** ou **im Jahr** 1990 (jamais « in 1990 »)"],
+        ["seit + datif", "depuis (dure encore)", "**seit** drei Jahren"],
+        ["vor + datif", "il y a ; avant", "**vor** zehn Jahren ; **vor** dem Krieg"],
+        ["nach + datif", "après", "**nach** dem Krieg"],
+        ["in + datif", "dans (futur)", "**in** zwei Wochen"],
+        ["während + génitif", "pendant", "**während des** Krieges"],
+        ["von … bis …", "de … à …", "**von** 1933 **bis** 1945"]
+      ] },
+      { "type": "tableau", "title": "Avant / après : préposition, adverbe ou conjonction ?", "columns": ["Sens", "Préposition (+ datif)", "Adverbe (inversion)", "Conjonction (verbe à la fin)"], "rows": [
+        ["avant", "**vor** dem Krieg", "**vorher** lebte er in Wien", "**bevor** er auswanderte, …"],
+        ["après", "**nach** dem Krieg", "**nachher / danach** zog er nach Berlin", "**nachdem** er ausgewandert war, …"],
+        ["pendant", "**während** des Krieges", "**währenddessen** arbeitete sie", "**während** er arbeitete, …"]
+      ] },
+      { "type": "methode", "title": "Choisir la bonne préposition et le bon cas", "steps": [
+        "Je repère le sens : lieu, direction, temps, cause, moyen ?",
+        "Je choisis la préposition (attention aux expressions figées : nach Hause, zu Hause, am Meer).",
+        "Je regarde son cas : accusatif, datif, génitif ou mixte.",
+        "Pour une préposition mixte, je pose la question wo ? (datif) ou wohin ? (accusatif).",
+        "Je décline l'article et l'adjectif (et j'ajoute -n au datif pluriel)."
+      ], "example": "« Pendant les vacances, nous allons en Suisse chez mes grands-parents. » → während + génitif ; Suisse avec article → in die ; personnes → zu. → Während der Ferien fahren wir in die Schweiz zu meinen Großeltern." },
+      { "type": "attention", "title": "", "items": [
+        "**Nach** + ville / pays **sans** article, mais **in** + pays **avec** article : nach Deutschland, **in die** Schweiz, **in den** Iran, **in die** USA.",
+        "**Seit** (depuis, le verbe est au présent) ≠ **vor** (il y a, le verbe est au passé) : Ich wohne **seit** zwei Jahren hier / Ich bin **vor** zwei Jahren umgezogen.",
+        "**Zu Hause** = à la maison (lieu) ; **nach Hause** = à la maison (direction).",
+        "Dans la langue parlée, **wegen** et **trotz** sont souvent suivis du datif ; à l'écrit, employez le **génitif** : wegen **des** Wetters.",
+        "Pour les années, **pas de « in »** : 1989 fiel die Mauer, ou im Jahr 1989."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Complétez avec l'article au bon cas : « Ich stelle die Vase auf … Tisch. Jetzt steht sie auf … Tisch. » (der Tisch)", "answer": "**auf den** Tisch (direction, accusatif) ; **auf dem** Tisch (lieu, datif)." },
+        { "question": "Complétez : « Im Sommer fahren wir … Österreich, dann … die Schweiz und zum Schluss … meiner Tante … Hamburg. »", "answer": "**nach** Österreich ; **in** die Schweiz ; **zu** meiner Tante **nach** Hamburg." },
+        { "question": "Complétez avec le cas qui convient : « Wegen (der Krieg) mussten sie fliehen. » / « Trotz (die Gefahr) blieb er. » / « Mit (die Kinder) spielt sie Fußball. »", "answer": "**Wegen des Krieges** (génitif) ; **Trotz der Gefahr** (génitif féminin) ; **Mit den Kindern** (datif pluriel avec -n)." },
+        { "question": "Traduisez : « Il y a plus de trente ans, le Mur est tombé ; depuis, Berlin a beaucoup changé. »", "answer": "**Vor über dreißig Jahren ist die Mauer gefallen; seitdem hat sich Berlin sehr verändert.** Vor + datif (il y a) ; seitdem = adverbe (depuis lors)." },
+        { "question": "Reformulez avec bevor puis avec vor : « Er lernte Deutsch. Danach wanderte er aus. »", "answer": "**Bevor er auswanderte, lernte er Deutsch.** / **Vor seiner Auswanderung lernte er Deutsch.**" },
+        { "question": "Complétez avec am, um, im ou rien : « … 3. Oktober 1990 … Mitternacht feierten viele Menschen. … Winter … 1990 war es kalt. »", "answer": "**Am** 3. Oktober 1990 **um** Mitternacht ; **Im** Winter ; **rien** devant 1990 (ou im Jahr 1990)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel cas suit « mit » ?", "choix": ["l'accusatif", "le génitif", "le datif", "le nominatif"], "reponse": 2, "explication": "Mit fait partie des prépositions toujours suivies du datif (aus, bei, mit, nach, seit, von, zu)." },
+    { "question": "Complétez : « Wir fahren im Sommer … Schweiz. »", "choix": ["nach der", "in die", "zur", "nach"], "reponse": 1, "explication": "Die Schweiz a un article : direction → in + accusatif." },
+    { "question": "Complétez : « Das Bild hängt an … Wand. »", "choix": ["der", "die", "den", "das"], "reponse": 0, "explication": "Lieu (wo ?) avec une préposition mixte : datif féminin → der." },
+    { "question": "Que signifie « vor zwei Jahren » ?", "choix": ["depuis deux ans", "dans deux ans", "pendant deux ans", "il y a deux ans"], "reponse": 3, "explication": "Vor + datif + durée = il y a ; « depuis » se dit seit." },
+    { "question": "Complétez : « … des schlechten Wetters gingen wir spazieren. »", "choix": ["Trotz", "Mit", "Für", "Seit"], "reponse": 0, "explication": "Trotz + génitif = malgré." },
+    { "question": "Complétez : « Ich gehe heute Abend … Kino. »", "choix": ["im", "ins", "zum", "am"], "reponse": 1, "explication": "Direction vers l'intérieur d'un lieu : in + accusatif neutre → ins." },
+    { "question": "Quelle forme est correcte ?", "choix": ["in 1989", "am 1989", "um 1989", "im Jahr 1989"], "reponse": 3, "explication": "On dit 1989 tout seul ou im Jahr 1989, jamais in 1989." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025) : outils linguistiques de 1re", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Wörterbuch der Präpositionen (Leibniz-Institut für Deutsche Sprache, grammis)", "url": "https://grammis.ids-mannheim.de/praepositionen" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

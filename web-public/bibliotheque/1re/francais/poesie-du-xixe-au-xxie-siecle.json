@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "id": "francais/poesie-du-xixe-au-xxie-siecle",
+  "titre": "La poésie du XIXe au XXIe siècle : repères",
+  "theme": "La poésie du XIXe au XXIe siècle",
+  "resume": "Les grands mouvements poétiques du romantisme à aujourd'hui, les auteurs et dates clés, la versification et les figures à connaître, et les trois œuvres au programme 2026-2027.",
+  "dureeMin": 45,
+  "motsCles": ["poésie", "romantisme", "Parnasse", "symbolisme", "surréalisme", "versification", "sonnet", "poème en prose", "vers libre", "lyrisme", "Baudelaire", "Rimbaud"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "De 1800 à aujourd'hui, la poésie se **libère peu à peu des règles** : on passe du vers régulier (alexandrin rimé) au **poème en prose** puis au **vers libre**.",
+        "Quatre grands moments : le **romantisme** (expression du moi, lyrisme), le **Parnasse** (« l'art pour l'art », perfection de la forme), le **symbolisme** (suggérer, musique du vers, correspondances), le **surréalisme** (inconscient, rêve, images surprenantes).",
+        "**Baudelaire** (Les Fleurs du mal, 1857) est la charnière : il hérite du romantisme et ouvre la modernité ; Rimbaud, Verlaine et Mallarmé le prolongent.",
+        "Au XXe et au XXIe siècle, la poésie s'ouvre au quotidien, aux **objets** (Ponge), à l'**engagement** (Résistance, négritude) et au lien entre **nature et intime** (Jaccottet, Dorion).",
+        "Au programme 2026-2027 (voies générale et technologique) : **Rimbaud**, Cahier de Douai ; **Ponge**, La rage de l'expression ; **Hélène Dorion**, Mes forêts. Ton professeur en choisit une."
+      ] },
+      { "type": "encadre", "label": "Au programme en 2026-2027", "text": "Rimbaud, **Cahier de Douai** (22 poèmes, de « Première soirée » à « Ma Bohème (Fantaisie) ») — parcours : **émancipations créatrices**.\n\nPonge, **La rage de l'expression** — parcours : **dans l'atelier du poète**.\n\nHélène Dorion, **Mes forêts** — parcours : **la poésie, la nature, l'intime**.\n\nCes œuvres sont « maintenues » cette année : elles étaient déjà au programme l'an dernier. Chacune a sa fiche dans Sacado." },
+      { "type": "partie", "title": "Les grands mouvements poétiques", "subtitle": "XIXe siècle" },
+      { "type": "chronologie", "title": "Repères chronologiques", "items": [
+        { "date": "1820", "event": "**Lamartine**, Méditations poétiques (« Le Lac ») : début du romantisme poétique." },
+        { "date": "1835", "event": "**Gautier**, préface de Mademoiselle de Maupin : la beauté n'a pas à être utile, idée de « l'art pour l'art »." },
+        { "date": "1842", "event": "**Aloysius Bertrand**, Gaspard de la Nuit (posthume) : premiers poèmes en prose." },
+        { "date": "1852", "event": "**Gautier**, Émaux et Camées ; **Leconte de Lisle**, Poèmes antiques : naissance du Parnasse." },
+        { "date": "1856", "event": "**Hugo**, Les Contemplations : sommet du lyrisme romantique (deuil de sa fille Léopoldine)." },
+        { "date": "1857", "event": "**Baudelaire**, Les Fleurs du mal : procès, six poèmes condamnés." },
+        { "date": "1866", "event": "**Verlaine**, Poèmes saturniens ; premier recueil collectif du Parnasse contemporain." },
+        { "date": "1869", "event": "**Baudelaire**, Petits poèmes en prose (Le Spleen de Paris), publiés après sa mort." },
+        { "date": "1870", "event": "**Rimbaud** recopie à Douai les 22 poèmes du Cahier de Douai." },
+        { "date": "1873", "event": "**Rimbaud**, Une saison en enfer." },
+        { "date": "1886", "event": "**Moréas** publie dans Le Figaro le manifeste du symbolisme ; Rimbaud, Illuminations (avec les premiers vers libres)." },
+        { "date": "1897", "event": "**Mallarmé**, « Un coup de dés jamais n'abolira le hasard » : la page devient un espace poétique." },
+        { "date": "1913", "event": "**Apollinaire**, Alcools : suppression de la ponctuation ; Calligrammes suit en 1918." },
+        { "date": "1924", "event": "**Breton**, Manifeste du surréalisme." },
+        { "date": "1939", "event": "**Aimé Césaire**, Cahier d'un retour au pays natal : la négritude." },
+        { "date": "1942", "event": "**Ponge**, Le Parti pris des choses ; **Éluard**, « Liberté » (poésie de la Résistance)." },
+        { "date": "1946", "event": "**Prévert**, Paroles : poésie du quotidien, langue parlée." },
+        { "date": "2021", "event": "**Hélène Dorion**, Mes forêts (poésie québécoise contemporaine)." }
+      ] },
+      { "type": "tableau", "title": "Les mouvements en un coup d'œil", "columns": ["Mouvement", "Idées principales", "Auteurs et œuvres"], "rows": [
+        ["**Romantisme** (vers 1820-1850)", "Expression des sentiments du « moi » (lyrisme), nature confidente, fuite du temps, mélancolie, rôle du poète-guide.", "Lamartine, Méditations poétiques ; Hugo, Les Contemplations ; Musset, Les Nuits ; Vigny ; Nerval."],
+        ["**Parnasse** (vers 1850-1870)", "Refus de l'épanchement, culte de la forme parfaite, beauté impersonnelle, sujets antiques ; « l'art pour l'art ».", "Gautier, Émaux et Camées ; Leconte de Lisle ; Heredia, Les Trophées."],
+        ["**Baudelaire et la modernité**", "Beauté tirée du mal et de la ville, spleen et idéal, correspondances entre les sens, poème en prose.", "Les Fleurs du mal (1857) ; Le Spleen de Paris (1869)."],
+        ["**Symbolisme** (vers 1870-1900)", "Suggérer plutôt que dire, musique du vers, monde caché derrière les apparences, liberté de la forme.", "Verlaine ; Rimbaud ; Mallarmé ; Moréas (manifeste, 1886)."],
+        ["**Surréalisme** (années 1920-1940)", "Libérer l'inconscient (rêve, écriture automatique), images inattendues, révolte contre la logique et la société.", "Breton ; Éluard, Capitale de la douleur ; Aragon ; Desnos."],
+        ["**XXe-XXIe siècles**", "Engagement (Résistance, négritude), poésie des objets et du quotidien, retour à la nature et à l'intime.", "Césaire ; Senghor ; Ponge ; Prévert ; Jaccottet ; Bonnefoy ; Dorion."]
+      ] },
+      { "type": "partie", "title": "Lire un poème : la boîte à outils", "subtitle": "Versification et figures" },
+      { "type": "definitions", "title": "Versification", "items": [
+        { "term": "Vers et syllabes", "definition": "On compte les syllabes prononcées. Le **e muet** se prononce devant une consonne, pas devant une voyelle ni en fin de vers. Alexandrin = 12 syllabes, décasyllabe = 10, octosyllabe = 8." },
+        { "term": "Césure et hémistiches", "definition": "Dans l'alexandrin classique, la **césure** coupe le vers en deux **hémistiches** de 6 syllabes. Rimbaud et Verlaine la bousculent souvent." },
+        { "term": "Rimes", "definition": "Plates (AABB), croisées (ABAB), embrassées (ABBA). Rime pauvre (1 son commun), suffisante (2), riche (3 ou plus)." },
+        { "term": "Enjambement, rejet, contre-rejet", "definition": "La phrase déborde sur le vers suivant (**enjambement**) ; un mot court rejeté au début du vers suivant est un **rejet** : il est mis en valeur." },
+        { "term": "Sonnet", "definition": "Poème de 14 vers : deux **quatrains** puis deux **tercets** ; le dernier vers (la **chute**) frappe souvent le lecteur." },
+        { "term": "Poème en prose", "definition": "Texte court, sans vers ni rimes, mais travaillé comme un poème (rythme, images, unité). Bertrand, Baudelaire, Rimbaud, Ponge." },
+        { "term": "Vers libre", "definition": "Vers sans nombre fixe de syllabes ni rimes obligatoires ; le rythme vient de la syntaxe, des retours à la ligne et des répétitions." }
+      ] },
+      { "type": "definitions", "title": "Figures de style fréquentes en poésie", "items": [
+        { "term": "Comparaison", "definition": "Rapproche deux réalités avec un outil (comme, tel, pareil à)." },
+        { "term": "Métaphore", "definition": "Rapproche deux réalités sans outil de comparaison ; **filée** si elle se prolonge sur plusieurs vers." },
+        { "term": "Personnification", "definition": "Prête des traits humains à une chose, un animal ou une idée." },
+        { "term": "Synesthésie", "definition": "Mélange de plusieurs sens (parfums, couleurs, sons) : chère à Baudelaire et aux symbolistes." },
+        { "term": "Anaphore", "definition": "Reprise d'un mot ou d'un groupe en début de vers ou de phrase : effet d'insistance, de rythme, d'incantation." },
+        { "term": "Allitération et assonance", "definition": "Répétition d'un son consonne (allitération) ou voyelle (assonance) : musique du vers." },
+        { "term": "Oxymore", "definition": "Deux mots de sens opposé réunis dans un même groupe (« soleil noir »)." }
+      ] },
+      { "type": "extrait", "title": "Baudelaire, « Correspondances » (Les Fleurs du mal, 1857), premier quatrain", "author": "Charles Baudelaire", "lines": [
+        "La Nature est un temple où de vivants piliers",
+        "Laissent parfois sortir de confuses paroles ;",
+        "L'homme y passe à travers des forêts de symboles",
+        "Qui l'observent avec des regards familiers."
+      ] },
+      { "type": "analyse", "title": "Pourquoi ce poème annonce le symbolisme", "items": [
+        { "quote": "La Nature est un temple", "device": "Métaphore", "meaning": "La nature est un lieu **sacré** qui contient un sens caché ; le poète est celui qui sait le déchiffrer." },
+        { "quote": "des forêts de symboles", "device": "Métaphore, renversement du regard", "meaning": "Le monde est un ensemble de **signes** ; ce sont les choses qui « observent » l'homme : la nature parle, il faut l'écouter." },
+        { "quote": "de confuses paroles", "device": "Personnification", "meaning": "Le sens n'est jamais dit clairement : il est **suggéré**, ce qui sera l'idéal des symbolistes." }
+      ] },
+      { "type": "citation", "text": "De la musique avant toute chose", "author": "Paul Verlaine, « Art poétique » (Jadis et naguère, 1884)", "comment": "Premier vers d'un poème-programme : la poésie doit d'abord être **musique** (sons, rythme, vers impair), suggestion plutôt qu'éloquence." },
+      { "type": "carte", "center": "La poésie du XIXe au XXIe siècle", "branches": [
+        { "title": "Mouvements", "items": ["romantisme", "Parnasse", "symbolisme", "surréalisme", "négritude"] },
+        { "title": "Formes", "items": ["alexandrin", "sonnet", "poème en prose", "vers libre", "calligramme"] },
+        { "title": "Fonctions", "items": ["dire le moi", "célébrer le monde", "s'engager", "inventer le langage"] },
+        { "title": "Œuvres au programme", "items": ["Rimbaud, Cahier de Douai", "Ponge, La rage de l'expression", "Dorion, Mes forêts"] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne confonds pas **lyrisme** (expression des sentiments personnels) et poésie en général : un poème de Ponge sur une guêpe n'est pas lyrique au sens romantique.",
+        "Le **poème en prose** n'est pas une erreur de forme : c'est un choix assumé depuis Bertrand et Baudelaire.",
+        "Compte bien les syllabes : « vie » en fin de vers ne compte qu'une syllabe, mais le e de « vivante » compte devant une consonne.",
+        "Une figure de style ne suffit pas : dis toujours **ce qu'elle produit** (effet, sens) dans le poème."
+      ] },
+      { "type": "astuce", "title": "Pour retenir l'ordre des mouvements", "items": [
+        "**R-P-S-S** : Romantisme (1820), Parnasse (1852), Symbolisme (1886), Surréalisme (1924). Baudelaire (1857) fait le pont entre les trois premiers.",
+        "Pour une dissertation, prépare 3 exemples précis par œuvre (un vers, un procédé, un effet) : c'est ce qui fait la différence."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Combien de syllabes compte le vers « La Nature est un temple où de vivants piliers » ? Où est la césure ?", "answer": "Le e final de « Nature » et celui de « temple » ne se prononcent pas, car ils sont suivis d'une voyelle (« est », « où ») : ils s'élident. On compte donc : La (1) Na (2) tu (3) re est (4) un (5) tem (6) / ple où (7) de (8) vi (9) vants (10) pi (11) liers (12). C'est un **alexandrin** de 12 syllabes ; la césure tombe après la 6e syllabe, au milieu de « temple » prononcé, soit deux hémistiches de 6 syllabes." },
+        { "question": "Qu'est-ce qui distingue le Parnasse du romantisme ?", "answer": "Le romantisme met en avant l'**expression du moi** et des émotions (lyrisme) ; le Parnasse refuse cet épanchement et recherche une **beauté impersonnelle**, une forme parfaite et travaillée, selon l'idée de « l'art pour l'art » (Gautier)." },
+        { "question": "Cite trois poètes qui ont pratiqué le poème en prose.", "answer": "Aloysius Bertrand (Gaspard de la Nuit, 1842), Baudelaire (Le Spleen de Paris, 1869), Rimbaud (Illuminations), et au XXe siècle Ponge (Le Parti pris des choses, 1942)." },
+        { "question": "Pourquoi peut-on dire que la poésie se « libère » entre 1820 et 1924 ?", "answer": "Les règles reculent peu à peu : le vers classique est assoupli (césure déplacée, enjambements, chez Hugo puis Verlaine et Rimbaud), la prose entre en poésie (poème en prose), le vers libre apparaît (Rimbaud, puis Apollinaire), la ponctuation disparaît (Alcools, 1913) et le surréalisme libère même les images de la logique." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel recueil de Baudelaire a été condamné lors d'un procès en 1857 ?", "choix": ["Les Contemplations", "Les Fleurs du mal", "Alcools", "Émaux et Camées"], "reponse": 1, "explication": "Les Fleurs du mal (1857) : six poèmes ont été condamnés pour atteinte à la morale." },
+    { "question": "Quel mouvement défend « l'art pour l'art » ?", "choix": ["Le romantisme", "Le surréalisme", "Le Parnasse", "La négritude"], "reponse": 2, "explication": "Le Parnasse (Gautier, Leconte de Lisle) recherche une beauté parfaite et inutile, sans épanchement personnel." },
+    { "question": "Combien de vers compte un sonnet ?", "choix": ["12", "16", "10", "14"], "reponse": 3, "explication": "Deux quatrains et deux tercets : 4 + 4 + 3 + 3 = 14 vers." },
+    { "question": "Qui publie le Manifeste du surréalisme en 1924 ?", "choix": ["André Breton", "Paul Éluard", "Guillaume Apollinaire", "Jean Moréas"], "reponse": 0, "explication": "André Breton ; Moréas avait publié le manifeste du symbolisme en 1886." },
+    { "question": "Qu'est-ce qu'une synesthésie ?", "choix": ["Une répétition en début de vers", "Un mélange des sensations (sons, couleurs, parfums)", "Un vers de douze syllabes", "Une rime entre trois mots"], "reponse": 1, "explication": "Baudelaire, dans « Correspondances », fait se répondre « les parfums, les couleurs et les sons »." },
+    { "question": "Quelle œuvre n'est PAS au programme de poésie 2026-2027 ?", "choix": ["Cahier de Douai", "Mes forêts", "Les Fleurs du mal", "La rage de l'expression"], "reponse": 2, "explication": "Les trois œuvres au programme sont celles de Rimbaud, Dorion et Ponge." }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

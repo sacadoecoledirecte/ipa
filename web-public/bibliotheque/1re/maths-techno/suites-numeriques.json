@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "id": "maths-techno/suites-numeriques",
+  "titre": "Suites numériques : arithmétiques et géométriques",
+  "theme": "Analyse",
+  "resume": "Générer une suite (formule explicite ou récurrence), la représenter, étudier son sens de variation ; suites arithmétiques (variation linéaire) et géométriques (variation exponentielle) : terme général, démonstration, raison, seuil, tableur.",
+  "dureeMin": 55,
+  "motsCles": ["suites", "suite arithmétique", "suite géométrique", "raison", "relation de récurrence", "terme général", "sens de variation", "nuage de points", "tableur", "seuil", "croissance linéaire", "croissance exponentielle"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une suite se définit **explicitement** (uₙ = f(n)) ou **par récurrence** (le premier terme et une formule qui donne uₙ₊₁ à partir de uₙ).",
+        "**Arithmétique** de raison r : uₙ₊₁ = uₙ + r ; uₙ = u₀ + nr. On **ajoute** toujours la même quantité : variation linéaire.",
+        "**Géométrique** de raison q (q > 0, termes positifs) : uₙ₊₁ = q × uₙ ; uₙ = u₀ × qⁿ. On **multiplie** toujours par le même nombre : variation exponentielle.",
+        "Pour **démontrer** qu'une suite est arithmétique, on montre que uₙ₊₁ − uₙ est constant ; géométrique, que uₙ₊₁ / uₙ est constant.",
+        "Sens de variation : r > 0 croissante, r < 0 décroissante ; q > 1 croissante, 0 < q < 1 décroissante (avec u₀ > 0).",
+        "Une hausse de t % par période correspond à une suite géométrique de raison 1 + t/100."
+      ] },
+      { "type": "partie", "title": "Généralités", "subtitle": "Générer et représenter une suite" },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Suite numérique", "definition": "Fonction définie sur les entiers naturels : à chaque n, elle associe un nombre u(n), aussi noté uₙ (terme de rang n)." },
+        { "term": "Formule explicite", "definition": "uₙ s'exprime directement en fonction de n, par exemple uₙ = n² + 1 : u₁₀ = 101 se calcule directement." },
+        { "term": "Relation de récurrence", "definition": "Par exemple u₀ = 2 et uₙ₊₁ = 3uₙ − 1 : pour calculer u₁₀, il faut calculer tous les termes précédents." },
+        { "term": "Suite croissante", "definition": "Pour tout n, uₙ₊₁ ≥ uₙ, c'est-à-dire uₙ₊₁ − uₙ ≥ 0. Décroissante si uₙ₊₁ − uₙ ≤ 0 pour tout n." },
+        { "term": "Représentation graphique", "definition": "Nuage des points isolés (n ; uₙ). On ne relie pas les points." }
+      ] },
+      { "type": "methode", "title": "Calculer des termes au tableur", "steps": [
+        "Colonne A : les rangs n (0, 1, 2…) ; colonne B : les termes.",
+        "Écrire le premier terme dans B2.",
+        "Dans B3, écrire la formule de récurrence en fonction de la cellule du dessus, puis étirer vers le bas.",
+        "Pour une formule explicite, écrire en B2 une formule qui utilise A2, puis étirer."
+      ], "example": "Suite u₀ = 1 000 et uₙ₊₁ = 0,9uₙ + 150 : on écrit 1000 en B2 et =0,9*B2+150 en B3, puis on étire. On obtient 1 000 ; 1 050 ; 1 095 ; 1 135,5…" },
+      { "type": "propriete", "label": "À savoir", "title": "Des suites ni arithmétiques ni géométriques", "text": "Beaucoup de suites ne sont ni arithmétiques ni géométriques. Il suffit de trouver deux différences consécutives différentes (pour exclure arithmétique) et deux quotients consécutifs différents (pour exclure géométrique).", "example": "uₙ = n² + 1 : 1 ; 2 ; 5 ; 10. Différences 1 et 3 : pas arithmétique. Quotients 2 et 2,5 : pas géométrique." },
+      { "type": "partie", "title": "Suites arithmétiques", "subtitle": "Variation linéaire : évolution absolue constante" },
+      { "type": "methode", "title": "Démontrer qu'une suite est arithmétique", "steps": [
+        "Calculer uₙ₊₁ − uₙ pour un n quelconque.",
+        "Simplifier : si le résultat ne dépend pas de n, c'est la raison r.",
+        "Conclure : (uₙ) est arithmétique de raison r et de premier terme u₀."
+      ], "example": "uₙ = 5n − 3. uₙ₊₁ − uₙ = 5(n + 1) − 3 − (5n − 3) = 5. La suite est arithmétique de raison 5 et de premier terme u₀ = −3 ; elle est croissante car 5 > 0." },
+      { "type": "exemple", "title": "Modéliser par une suite arithmétique", "statement": "Un abonnement coûte 30 € le premier mois, puis le prix augmente de 2 € chaque mois. On note uₙ le prix du n-ième mois (u₁ = 30). Exprimer uₙ et trouver le premier mois où le prix dépasse 50 €.", "solution": "On ajoute 2 chaque mois : (uₙ) est arithmétique de raison 2, de premier terme u₁ = 30, donc uₙ = 30 + 2(n − 1) = 2n + 28. On veut 2n + 28 > 50, soit n > 11. Le prix dépasse 50 € le **12e mois** (u₁₁ = 50, u₁₂ = 52)." },
+      { "type": "partie", "title": "Suites géométriques", "subtitle": "Variation exponentielle : évolution relative constante" },
+      { "type": "methode", "title": "Démontrer qu'une suite est géométrique", "steps": [
+        "Vérifier que les termes sont strictement positifs.",
+        "Exprimer uₙ₊₁ en fonction de uₙ, ou calculer le quotient uₙ₊₁ / uₙ.",
+        "Si uₙ₊₁ = q × uₙ avec q constant, la suite est géométrique de raison q."
+      ], "example": "Une population de 1 000 singes baisse de 10 % par an : uₙ₊₁ = uₙ − 0,1uₙ = 0,9uₙ. Suite géométrique de raison 0,9 et de premier terme 1 000 : uₙ = 1 000 × 0,9ⁿ. Elle est décroissante car 0 < 0,9 < 1." },
+      { "type": "tableau", "title": "Comparer les deux modèles", "columns": ["", "Arithmétique", "Géométrique"], "rows": [
+        ["Passage au terme suivant", "On ajoute r", "On multiplie par q"],
+        ["Terme général", "uₙ = u₀ + nr", "uₙ = u₀ × qⁿ"],
+        ["Pour la reconnaître", "Différences constantes", "Quotients constants"],
+        ["Nuage de points", "Points alignés", "Points sur une courbe qui s'accélère (q > 1) ou s'aplatit vers 0 (q < 1)"],
+        ["Situation type", "Intérêts simples, + 50 € par mois", "Intérêts composés, + 3 % par an"]
+      ] },
+      { "type": "methode", "title": "Résoudre un problème de seuil", "steps": [
+        "Écrire la condition à atteindre (uₙ > S ou uₙ < S).",
+        "Pour une suite arithmétique, résoudre l'inéquation en n et prendre le plus petit entier qui convient.",
+        "Pour une suite géométrique ou une autre suite, calculer les termes successifs (calculatrice, tableur, programme avec while) jusqu'à franchir le seuil.",
+        "Vérifier le rang trouvé et le rang précédent, puis répondre dans le contexte."
+      ], "example": "uₙ = 1 000 × 0,9ⁿ passe sous 500 : u₆ ≈ 531,4 et u₇ ≈ 478,3. C'est au rang 7 que la population passe sous 500 singes." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Si la suite commence à u₁, les formules deviennent uₙ = u₁ + (n − 1)r et uₙ = u₁ × qⁿ⁻¹.",
+        "Une baisse de 10 % donne la raison 0,9, pas −0,1 ni 0,1.",
+        "Pour démontrer, un calcul sur les premiers termes ne suffit pas : il faut un calcul avec n quelconque (ou la description de la situation).",
+        "Dans le tableur, la formule de récurrence doit utiliser la cellule du terme **précédent**."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "u₀ = 2 et uₙ₊₁ = 3uₙ − 1. Calculer u₁, u₂, u₃. La suite est-elle arithmétique ? géométrique ?", "answer": "u₁ = 5, u₂ = 14, u₃ = 41. Différences : 3 et 9, pas arithmétique. Quotients : 2,5 et 2,8, pas géométrique." },
+        { "question": "Démontrer que la suite définie par vₙ = 7 − 4n est arithmétique et donner son sens de variation.", "answer": "vₙ₊₁ − vₙ = 7 − 4(n + 1) − (7 − 4n) = −4 : arithmétique de raison −4, donc décroissante." },
+        { "question": "Un capital de 5 000 € est placé à 2 % par an à intérêts composés. Exprimer Cₙ, calculer C₂, et donner la formule à saisir en B3 dans un tableur si B2 contient 5000.", "answer": "Cₙ = 5 000 × 1,02ⁿ. C₂ = 5 000 × 1,0404 = 5 202 €. Formule : =1,02*B2 (ou =B2*1,02), à étirer vers le bas." },
+        { "question": "Une suite arithmétique vérifie u₂ = 13 et u₅ = 22. Trouver r et u₀, puis u₂₀.", "answer": "3r = 22 − 13 = 9 donc r = 3. u₀ = u₂ − 2r = 7. u₂₀ = 7 + 60 = 67." },
+        { "question": "Le nuage de points d'une suite montre des points alignés sur une droite qui descend. Que peut-on conjecturer ?", "answer": "La suite semble arithmétique (points alignés) de raison négative (la droite descend), donc décroissante." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "u₀ = 3 et uₙ₊₁ = uₙ + 4. Alors u₅ vaut :", "choix": ["23", "20", "19", "27"], "reponse": 0, "explication": "Arithmétique : u₅ = 3 + 5 × 4 = 23." },
+    { "question": "u₀ = 2 et uₙ₊₁ = 3uₙ. Alors u₄ vaut :", "choix": ["14", "162", "54", "24"], "reponse": 1, "explication": "Géométrique : u₄ = 2 × 3⁴ = 2 × 81 = 162." },
+    { "question": "Une quantité augmente de 4 % par an. La suite qui la modélise est :", "choix": ["arithmétique de raison 4", "géométrique de raison 0,04", "géométrique de raison 1,04", "arithmétique de raison 1,04"], "reponse": 2, "explication": "On multiplie par 1 + 4/100 = 1,04 chaque année." },
+    { "question": "Les termes 10 ; 7 ; 4 ; 1 forment une suite :", "choix": ["géométrique de raison 0,7", "arithmétique de raison 3", "ni l'un ni l'autre", "arithmétique de raison −3"], "reponse": 3, "explication": "On enlève 3 à chaque fois." },
+    { "question": "Pour démontrer qu'une suite est géométrique, on montre que :", "choix": ["uₙ₊₁ − uₙ est constant", "uₙ₊₁ / uₙ est constant", "u₀ = 1", "les points sont alignés"], "reponse": 1, "explication": "Quotient constant : c'est la raison q." },
+    { "question": "Le nuage de points d'une suite arithmétique est formé de points :", "choix": ["alignés", "sur une parabole", "tous égaux", "de plus en plus espacés verticalement"], "reponse": 0, "explication": "Ils sont sur une droite de coefficient directeur r." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

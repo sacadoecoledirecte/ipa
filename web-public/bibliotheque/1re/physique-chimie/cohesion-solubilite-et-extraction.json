@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "physique-chimie/cohesion-solubilite-et-extraction",
+  "titre": "Cohésion de la matière, dissolution, solubilité et extraction",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Interactions entre entités (ioniques, de van der Waals, ponts hydrogène), dissolution d'un solide ionique dans l'eau, solubilité et miscibilité, extraction liquide-liquide et propriétés des savons.",
+  "dureeMin": 50,
+  "motsCles": ["cohésion", "interaction de van der Waals", "pont hydrogène", "solide ionique", "dissolution", "solvatation", "solubilité", "miscibilité", "extraction liquide-liquide", "savon amphiphile"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un solide est cohérent grâce à des **interactions entre ses entités** : interactions **électrostatiques entre ions** (solides ioniques), interactions de **van der Waals** et **ponts hydrogène** (solides moléculaires).",
+          "L'eau, solvant **polaire**, dissout les solides ioniques : elle **dissocie** le cristal et **solvate** (hydrate) les ions. Équation : NaCl(s) → Na⁺(aq) + Cl⁻(aq).",
+          "Une espèce est d'autant plus soluble dans un solvant que leurs entités interagissent de la même façon : espèces polaires ou capables de ponts hydrogène dans l'eau, espèces apolaires dans les solvants apolaires.",
+          "**Extraction liquide-liquide** : on choisit un solvant **non miscible** avec la solution de départ, dans lequel l'espèce à extraire est **beaucoup plus soluble**. On sépare les phases à l'ampoule à décanter.",
+          "Un **savon** est **amphiphile** : une longue chaîne carbonée **lipophile** et une tête ionique **hydrophile**. Il entoure les graisses (micelles) et permet de les entraîner dans l'eau."
+        ]
+      },
+      { "type": "partie", "title": "La cohésion des solides", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Les interactions entre entités",
+        "items": [
+          { "term": "Interaction électrostatique entre ions", "definition": "Attraction entre ions de charges opposées, répulsion entre ions de même charge. Dans un cristal ionique (NaCl), chaque ion est entouré d'ions de signe opposé : c'est une interaction forte." },
+          { "term": "Interaction de van der Waals", "definition": "Attraction électrostatique faible entre molécules, polaires ou non. Elle existe entre toutes les molécules et elle est plus intense quand les molécules sont grosses ou polaires." },
+          { "term": "Pont hydrogène (liaison hydrogène)", "definition": "Interaction entre un atome H lié à un atome très électronégatif (O, N ou F) et un autre atome très électronégatif portant un doublet non liant. Elle est plus forte que les interactions de van der Waals." },
+          { "term": "Solide moléculaire", "definition": "Solide formé de molécules liées entre elles par des interactions de van der Waals et éventuellement des ponts hydrogène (glace, sucre, diiode)." },
+          { "term": "Solide ionique", "definition": "Empilement régulier d'anions et de cations, électriquement neutre. Sa formule indique la proportion des ions : NaCl, CaCl₂, Na₂SO₄." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les ponts hydrogène changent tout",
+        "text": "Toutes ces interactions sont beaucoup plus faibles que les liaisons covalentes à l'intérieur des molécules. Mais ce sont elles qu'il faut rompre pour faire fondre ou bouillir une espèce moléculaire : plus elles sont intenses, plus les températures de changement d'état sont élevées.\n\nExemple : l'éthanol CH₃–CH₂–OH et le méthoxyméthane CH₃–O–CH₃ ont la même formule brute C₂H₆O. L'éthanol, qui possède un groupe O–H, forme des ponts hydrogène : il bout à 78 °C. Le méthoxyméthane n'a pas de H lié à O : il bout vers −24 °C. De même, l'eau (100 °C) bout bien plus haut que le sulfure d'hydrogène H₂S (environ −60 °C), dont les molécules ne forment pratiquement pas de ponts hydrogène."
+      },
+      { "type": "partie", "title": "Dissoudre un solide ionique dans l'eau", "subtitle": "" },
+      {
+        "type": "etapes",
+        "title": "Les trois étapes de la dissolution",
+        "steps": [
+          "**Dissociation** : les molécules d'eau, polaires, attirent les ions et les arrachent du cristal (le pôle δ− de l'eau, sur O, vers les cations ; les pôles δ+, sur les H, vers les anions).",
+          "**Solvatation** (ici hydratation) : chaque ion s'entoure d'une couche de molécules d'eau orientées, ce qui le stabilise en solution ; on le note (aq).",
+          "**Dispersion** : les ions hydratés se répartissent dans toute la solution, qui devient homogène."
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Équation de dissolution et concentrations des ions",
+        "items": [
+          { "formula": "Na₂SO₄(s) → 2 Na⁺(aq) + SO₄²⁻(aq)", "legend": "Exemple d'équation de dissolution : on conserve les éléments et les charges (2 × (+1) − 2 = 0). Les états (s) et (aq) sont obligatoires." },
+          { "formula": "[ion] = (nombre de cet ion dans la formule du solide) × c", "legend": "c : concentration en soluté apporté (mol·L⁻¹) ; [ion] : concentration effective de l'ion dans la solution. Pour Na₂SO₄ : [Na⁺] = 2c et [SO₄²⁻] = c." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Dissolution du chlorure de calcium",
+        "statement": "On dissout 0,050 mol de chlorure de calcium CaCl₂ dans de l'eau pour obtenir 500,0 mL de solution. Écrire l'équation de dissolution et calculer la concentration de chaque ion.",
+        "solution": "CaCl₂(s) → Ca²⁺(aq) + 2 Cl⁻(aq). Concentration en soluté apporté : c = 0,050 / 0,5000 = 0,10 mol·L⁻¹. Donc [Ca²⁺] = 0,10 mol·L⁻¹ et [Cl⁻] = 2 × 0,10 = 0,20 mol·L⁻¹. Vérification de la neutralité : 2 × 0,10 = 1 × 0,20."
+      },
+      { "type": "partie", "title": "Solubilité, miscibilité et extraction", "subtitle": "" },
+      {
+        "type": "liste",
+        "title": "Prévoir la solubilité",
+        "items": [
+          "La **solubilité** est la masse maximale (ou la quantité maximale) d'une espèce que l'on peut dissoudre dans un litre de solvant, à une température donnée.",
+          "Une espèce **polaire** ou capable de former des **ponts hydrogène** avec l'eau est soluble dans l'eau (sucre, éthanol, acide éthanoïque).",
+          "Une espèce **apolaire** est peu soluble dans l'eau mais soluble dans un solvant apolaire (le diiode dans le cyclohexane, les graisses dans l'heptane).",
+          "Deux liquides sont **miscibles** s'ils forment un mélange homogène (eau et éthanol). Sinon, ils forment deux **phases** : le liquide le moins dense est au-dessus (le cyclohexane, de densité 0,78, flotte sur l'eau)."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Choisir un solvant et réaliser une extraction liquide-liquide",
+        "steps": [
+          "Je choisis un solvant extracteur non miscible avec l'eau, dans lequel l'espèce est beaucoup plus soluble que dans l'eau, et le moins dangereux possible.",
+          "J'introduis la solution aqueuse et le solvant dans une ampoule à décanter (robinet fermé).",
+          "Je bouche, j'agite en dégazant régulièrement (ampoule retournée, robinet ouvert vers le haut, loin des visages).",
+          "Je replace l'ampoule sur son support, j'enlève le bouchon et je laisse décanter : deux phases se séparent.",
+          "J'identifie chaque phase grâce aux densités (la plus dense en bas) et je recueille la phase qui contient l'espèce extraite."
+        ],
+        "example": "Extraire le diiode d'une eau iodée. Le diiode est peu soluble dans l'eau, très soluble dans l'éthanol et dans le cyclohexane. L'éthanol est miscible à l'eau : il ne convient pas. On choisit le cyclohexane (non miscible, densité 0,78) : après agitation, la phase supérieure (organique) se colore en violet et la phase aqueuse, en bas, se décolore."
+      },
+      { "type": "partie", "title": "Savons et espèces amphiphiles", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Hydrophile, lipophile, amphiphile",
+        "items": [
+          { "term": "Hydrophile", "definition": "Qui a de l'affinité pour l'eau (groupe ionique ou polaire, capable d'interagir avec l'eau)." },
+          { "term": "Lipophile (hydrophobe)", "definition": "Qui a de l'affinité pour les graisses et peu pour l'eau : typiquement une longue chaîne carbonée apolaire." },
+          { "term": "Amphiphile", "definition": "Espèce qui possède une partie hydrophile et une partie lipophile. Exemple : l'ion stéarate C₁₇H₃₅–COO⁻, présent dans le savon (stéarate de sodium)." },
+          { "term": "Micelle", "definition": "Assemblage d'ions de savon dans l'eau : les queues lipophiles se regroupent au centre (autour d'une gouttelette de graisse), les têtes hydrophiles sont tournées vers l'eau." }
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Propriétés lavantes et tensioactifs",
+        "items": [
+          "Les queues lipophiles pénètrent dans la tache de graisse, les têtes hydrophiles restent dans l'eau : la graisse est découpée en gouttelettes entourées d'ions de savon, entraînées par le rinçage.",
+          "Les ions de savon se placent aussi à la surface de l'eau (têtes dans l'eau, queues vers l'air) : ils modifient la tension superficielle, ce sont des **tensioactifs**.",
+          "Applications des tensioactifs : savons, lessives, liquides vaisselle, shampoings, émulsifiants alimentaires (mayonnaise) ou cosmétiques (crèmes)."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Dissolution ≠ fusion : dissoudre, c'est disperser une espèce dans un solvant ; fondre, c'est passer de l'état solide à l'état liquide.",
+          "Dans une équation de dissolution, l'eau n'apparaît pas comme réactif : on écrit seulement (aq) pour les ions.",
+          "La phase organique n'est pas toujours au-dessus : le dichlorométhane (densité 1,33) est plus dense que l'eau et se retrouve en bas.",
+          "Un pont hydrogène est une interaction **entre** molécules, pas une liaison covalente à l'intérieur d'une molécule.",
+          "Pour [ion] = a × c, n'oublie pas le coefficient : une solution de Na₂SO₄ à 0,10 mol·L⁻¹ contient 0,20 mol·L⁻¹ d'ions Na⁺."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Écrire l'équation de dissolution du sulfate de sodium Na₂SO₄ et du chlorure de fer(III) FeCl₃ dans l'eau.", "answer": "Na₂SO₄(s) → 2 Na⁺(aq) + SO₄²⁻(aq). FeCl₃(s) → Fe³⁺(aq) + 3 Cl⁻(aq). On vérifie la conservation des éléments et des charges (2 × (+1) − 2 = 0 ; +3 − 3 = 0)." },
+          { "question": "On dissout 7,1 g de Na₂SO₄ (M = 142,1 g·mol⁻¹) pour obtenir 250,0 mL de solution. Calculer les concentrations des ions.", "answer": "n = 7,1 / 142,1 ≈ 5,0 × 10⁻² mol ; c = 5,0 × 10⁻² / 0,2500 = 0,20 mol·L⁻¹. [Na⁺] = 2c = 0,40 mol·L⁻¹ ; [SO₄²⁻] = c = 0,20 mol·L⁻¹." },
+          { "question": "Expliquer pourquoi l'eau dissout bien le chlorure de sodium alors que le cyclohexane (apolaire) ne le dissout pas.", "answer": "La molécule d'eau est polaire : son pôle δ− (O) attire les ions Na⁺ et ses pôles δ+ (H) attirent les ions Cl⁻. Elle peut donc dissocier le cristal et solvater les ions. Le cyclohexane, apolaire, n'a pas de charges partielles : il ne peut ni arracher ni stabiliser les ions." },
+          { "question": "On veut extraire une espèce E d'une solution aqueuse. Solvants disponibles : éthanol (miscible à l'eau, E très soluble) ; dichlorométhane (non miscible, densité 1,33, E très soluble) ; heptane (non miscible, densité 0,68, E peu soluble). Lequel choisir et où sera la phase organique ?", "answer": "L'éthanol est miscible à l'eau : impossible de séparer deux phases. Dans l'heptane, E est peu soluble : extraction inefficace. On choisit le dichlorométhane (non miscible, E très soluble). Sa densité 1,33 est supérieure à celle de l'eau : la phase organique contenant E sera en bas de l'ampoule à décanter. Il faut le manipuler sous hotte, car il est nocif." },
+          { "question": "L'éthanol (CH₃–CH₂–OH) est miscible à l'eau en toutes proportions, alors que l'hexane C₆H₁₄ ne l'est pas. Expliquer.", "answer": "L'éthanol possède un groupe O–H : il est polaire et forme des ponts hydrogène avec les molécules d'eau, ce qui permet le mélange. L'hexane est apolaire (liaisons C–H et C–C non polarisées) et ne peut pas former de ponts hydrogène : les molécules d'eau restent entre elles et deux phases apparaissent." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Un pont hydrogène s'établit entre :", "choix": ["deux atomes de carbone", "un H lié à O, N ou F et un atome très électronégatif portant un doublet non liant", "deux ions de même charge", "deux molécules apolaires"], "reponse": 1, "explication": "C'est la définition du pont hydrogène, interaction plus forte que celles de van der Waals." },
+    { "question": "L'équation de dissolution du chlorure de calcium dans l'eau est :", "choix": ["CaCl₂(s) → Ca²⁺(aq) + Cl⁻(aq)", "CaCl₂(s) → Ca⁺(aq) + 2 Cl⁻(aq)", "CaCl₂(s) + H₂O → CaO + 2 HCl", "CaCl₂(s) → Ca²⁺(aq) + 2 Cl⁻(aq)"], "reponse": 3, "explication": "Conservation des éléments (2 Cl) et des charges (+2 − 2 = 0)." },
+    { "question": "Une solution de Na₂SO₄ à 0,10 mol·L⁻¹ contient des ions Na⁺ à la concentration :", "choix": ["0,20 mol·L⁻¹", "0,10 mol·L⁻¹", "0,05 mol·L⁻¹", "0,30 mol·L⁻¹"], "reponse": 0, "explication": "Na₂SO₄ → 2 Na⁺ + SO₄²⁻ : [Na⁺] = 2 × 0,10 = 0,20 mol·L⁻¹." },
+    { "question": "Pour une extraction liquide-liquide d'une espèce contenue dans l'eau, le solvant extracteur doit être :", "choix": ["miscible à l'eau", "plus dense que l'eau", "non miscible à l'eau et dissoudre très bien l'espèce", "de l'eau salée"], "reponse": 2, "explication": "Il faut deux phases séparables et un meilleur solvant pour l'espèce que l'eau." },
+    { "question": "La partie lipophile d'un ion de savon est :", "choix": ["la longue chaîne carbonée", "le groupe carboxylate –COO⁻", "l'ion sodium", "l'eau qui l'entoure"], "reponse": 0, "explication": "La chaîne carbonée apolaire a de l'affinité pour les graisses ; la tête –COO⁻ est hydrophile." },
+    { "question": "Pourquoi l'éthanol bout-il à une température bien plus élevée que le méthoxyméthane, de même formule brute ?", "choix": ["Il est plus lourd", "Il forme des ponts hydrogène grâce à son groupe O–H", "Il est ionique", "Il est apolaire"], "reponse": 1, "explication": "Les ponts hydrogène renforcent la cohésion du liquide : il faut plus d'énergie pour le vaporiser." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Liaison hydrogène (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Liaison_hydrog%C3%A8ne" },
+    { "titre": "Extraction liquide-liquide (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Extraction_liquide-liquide" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

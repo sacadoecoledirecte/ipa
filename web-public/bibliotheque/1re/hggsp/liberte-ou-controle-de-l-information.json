@@ -1,0 +1,179 @@
+{
+  "format": 1,
+  "id": "hggsp/liberte-ou-controle-de-l-information",
+  "titre": "Liberté ou contrôle de l'information : un débat politique fondamental",
+  "theme": "Thème 4 : S'informer : un regard critique sur les sources",
+  "resume": "Trois études : la presse dans l'affaire Dreyfus (une information dépendante de l'opinion ?), l'agence Havas puis l'AFP (l'information entre le marché et l'État), les médias et la guerre du Vietnam (information et propagande en temps de guerre).",
+  "dureeMin": 50,
+  "motsCles": ["liberté de la presse", "affaire Dreyfus", "J'accuse", "Zola", "opinion publique", "Havas", "AFP", "agence de presse", "propagande", "censure", "guerre du Vietnam", "Pentagon Papers"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **information libre** est indispensable à la démocratie : elle permet aux citoyens de se faire une opinion et de contrôler les gouvernants. Mais elle est soumise à des **pressions** : opinion publique, argent, pouvoir politique, guerre.",
+          "Pendant l'**affaire Dreyfus** (1894-1906), la presse, très puissante et très partisane, divise la France. La presse antisémite accable Dreyfus, mais l'article **« J'accuse…! »** de **Zola** dans L'Aurore (**13 janvier 1898**) relance le combat pour la vérité. La presse peut **suivre** l'opinion comme la **former**.",
+          "L'agence **Havas** (1835), première agence de presse, mêle information et publicité et dépend des subventions de l'État. Sous Vichy, sa branche information devient un organe de propagande. À la Libération naît l'**AFP** (août 1944), dont le statut de **1957** garantit l'**indépendance** malgré le financement public.",
+          "Pendant la **guerre du Vietnam** (1964-1975 pour l'engagement massif américain), les journalistes travaillent sans censure militaire : la télévision montre la violence de la guerre, surtout après l'**offensive du Têt** (1968), et la presse révèle les mensonges du gouvernement (**Pentagon Papers**, 1971).",
+          "Les États tirent des leçons de ces expériences : dans les guerres suivantes, ils encadrent davantage les journalistes. Le débat entre **liberté** et **contrôle** de l'information reste ouvert."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "L'information peut-elle être libre ? Comment l'opinion, l'argent et l'État ont-ils pesé sur elle, de l'affaire Dreyfus à la guerre du Vietnam ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Liberté de la presse", "definition": "Droit de publier sans autorisation préalable ni censure, dans les limites fixées par la loi (en France, loi du 29 juillet 1881)." },
+          { "term": "Opinion publique", "definition": "Ensemble des idées et des jugements partagés par une partie importante de la population sur une question ; la presse la reflète et contribue à la former." },
+          { "term": "Censure", "definition": "Contrôle exercé par une autorité sur ce qui est publié, en interdisant ou en modifiant des contenus." },
+          { "term": "Propagande", "definition": "Diffusion organisée d'informations orientées, parfois fausses, pour influencer l'opinion au service d'un pouvoir ou d'une cause." },
+          { "term": "Agence de presse", "definition": "Entreprise qui collecte l'information dans le monde par ses correspondants et la vend sous forme de dépêches aux médias." },
+          { "term": "Indépendance éditoriale", "definition": "Capacité d'un média à choisir et traiter l'information sans subir les pressions de ses financeurs (État, actionnaires, annonceurs)." },
+          { "term": "Antisémitisme", "definition": "Hostilité envers les Juifs. À la fin du XIXe siècle, il est diffusé par une presse spécialisée (La Libre Parole de Drumont)." },
+          { "term": "Crédibilité (credibility gap)", "definition": "Écart entre le discours officiel et la réalité constatée par les journalistes : pendant la guerre du Vietnam, il ruine la confiance des Américains envers leur gouvernement." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'information dépendante de l'opinion ? L'affaire Dreyfus et la presse",
+        "subtitle": "Partie 1 · 1894-1906"
+      },
+      {
+        "type": "chronologie",
+        "title": "L'affaire Dreyfus",
+        "items": [
+          { "date": "Octobre-décembre 1894", "event": "Le capitaine **Alfred Dreyfus**, officier juif, est arrêté pour espionnage au profit de l'Allemagne ; un conseil de guerre le condamne à la déportation à vie ; La Libre Parole mène campagne contre lui." },
+          { "date": "5 janvier 1895", "event": "**Dégradation** de Dreyfus dans la cour de l'École militaire ; il est envoyé à l'île du Diable (Guyane)." },
+          { "date": "1896", "event": "Le lieutenant-colonel **Picquart** découvre que le vrai coupable est le commandant **Esterhazy** ; il est écarté." },
+          { "date": "11 janvier 1898", "event": "Esterhazy est acquitté par un conseil de guerre." },
+          { "date": "13 janvier 1898", "event": "**« J'accuse…! »** d'Émile Zola paraît dans **L'Aurore** de Clemenceau, sous forme de lettre au président de la République Félix Faure." },
+          { "date": "1898", "event": "Zola est condamné pour diffamation (février) et s'exile en Angleterre ; fondation de la **Ligue des droits de l'homme** (juin)." },
+          { "date": "Août 1898", "event": "Découverte du faux fabriqué par le colonel **Henry** pour accabler Dreyfus ; Henry se suicide." },
+          { "date": "1899", "event": "Second procès à **Rennes** : Dreyfus est de nouveau condamné, « avec circonstances atténuantes », puis gracié." },
+          { "date": "12 juillet 1906", "event": "La Cour de cassation **réhabilite** Dreyfus, réintégré dans l'armée." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Une presse puissante, partisane et divisée",
+        "text": "À la fin du XIXe siècle, grâce à la loi de 1881, la presse est libre, puissante et très diverse : grands quotidiens populaires, journaux d'opinion, presse catholique, presse antisémite. Elle est souvent **partisane** et vit aussi du **sensationnel**.\n\nEn 1894, c'est **La Libre Parole**, le quotidien antisémite d'Édouard Drumont, qui révèle l'arrestation d'un officier juif. Une grande partie de la presse, dont des journaux à grand tirage et La Croix, quotidien catholique, se déchaîne contre Dreyfus : elle **reflète** et **amplifie** l'antisémitisme, le nationalisme et le respect de l'armée qui dominent alors l'opinion. L'information est ici **dépendante de l'opinion** : les journaux disent à leurs lecteurs ce qu'ils veulent entendre.\n\nMais la presse permet aussi de **retourner l'opinion**. Le **13 janvier 1898**, Émile Zola publie dans L'Aurore une lettre ouverte au président de la République, à laquelle Georges Clemenceau donne le titre **« J'accuse…! »**. Il y accuse nommément les officiers et les juges d'avoir couvert une erreur judiciaire. Le journal est vendu à des centaines de milliers d'exemplaires. Zola est condamné, mais l'affaire devient un débat national. La France se divise entre **dreyfusards** (défenseurs de la vérité et des droits de l'homme : Ligue des droits de l'homme, intellectuels) et **antidreyfusards** (défenseurs de l'honneur de l'armée et de la nation). Les caricatures, les pétitions, les journaux de chaque camp s'affrontent. Le combat aboutit à la réhabilitation de Dreyfus en 1906. L'affaire montre que la presse peut être à la fois **instrument de haine** et **contre-pouvoir**."
+      },
+      {
+        "type": "extrait",
+        "title": "« J'accuse…! », L'Aurore, 13 janvier 1898 (extraits)",
+        "author": "Émile Zola, lettre au président de la République Félix Faure",
+        "lines": [
+          "Mon devoir est de parler, je ne veux pas être complice. Mes nuits seraient hantées par le spectre de l'innocent qui expie là-bas, dans la plus affreuse des tortures, un crime qu'il n'a pas commis.",
+          "",
+          "Je le répète avec une certitude plus véhémente : la vérité est en marche, et rien ne l'arrêtera.",
+          "",
+          "Quand on enferme la vérité sous terre, elle s'y amasse, elle y prend une force telle d'explosion, que, le jour où elle éclate, elle fait tout sauter avec elle.",
+          "",
+          "J'accuse le lieutenant-colonel du Paty de Clam d'avoir été l'ouvrier diabolique de l'erreur judiciaire, en inconscient, je veux le croire, et d'avoir ensuite défendu son œuvre néfaste, depuis trois ans, par les machinations les plus saugrenues et les plus coupables."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'information entre le marché et l'État : histoire de l'agence Havas et de l'AFP",
+        "subtitle": "Partie 2 · 1835-aujourd'hui"
+      },
+      {
+        "type": "texte",
+        "title": "De Havas à l'AFP",
+        "text": "En **1835**, **Charles-Louis Havas** fonde à Paris la première **agence de presse** au monde : il traduit les journaux étrangers, puis utilise le télégraphe pour vendre des nouvelles aux journaux. D'anciens employés fondent des agences concurrentes, **Reuters** à Londres et **Wolff** à Berlin ; les trois agences s'entendent pour se **partager le monde** en zones d'exclusivité (Havas obtient notamment la France, son empire, l'Europe du Sud et l'Amérique latine). C'est un **marché** très rentable.\n\nHavas est aussi une grande **régie publicitaire** : elle fournit des nouvelles aux journaux en échange d'espaces publicitaires. Ce mélange d'**information** et de **publicité** pose la question de son indépendance. Elle entretient en outre des liens étroits avec l'**État**, qui la subventionne et s'en sert pour diffuser son point de vue à l'étranger.\n\nEn 1940, la branche information de Havas est rachetée par l'État : le régime de **Vichy** en fait l'**Office français d'information** (OFI), un instrument de **propagande**. À Londres, la France libre lance sa propre agence. À la Libération, des journalistes résistants prennent les locaux de l'OFI et diffusent, le **20 août 1944**, la première dépêche de l'**Agence France-Presse** (AFP). La branche publicitaire, séparée, deviendra le groupe Havas.\n\nPour garantir l'indépendance de l'AFP, la **loi du 10 janvier 1957** lui donne un statut original : c'est un organisme autonome, fonctionnant selon les règles commerciales, qui ne doit pas tenir compte d'influences compromettant l'exactitude ou l'objectivité de l'information ni passer sous le contrôle d'un groupe idéologique, politique ou économique. L'État reste un client et un financeur important, ce qui oblige à un équilibre permanent. Aujourd'hui, l'AFP est l'une des **trois grandes agences mondiales** avec Associated Press et Reuters : environ 1 700 journalistes dans 150 pays, des dépêches en six langues."
+      },
+      {
+        "type": "tableau",
+        "title": "Havas et l'AFP : l'information entre marché et État",
+        "columns": ["Période", "Acteur", "Logique dominante", "Enjeu"],
+        "rows": [
+          ["1835-1940", "Agence Havas", "Marché (vente de nouvelles et de publicité) et liens avec l'État", "Indépendance limitée par la publicité et les subventions"],
+          ["1940-1944", "Office français d'information (Vichy)", "Contrôle de l'État", "Propagande au service de Vichy et de l'occupant"],
+          ["Depuis 1944", "Agence France-Presse", "Service public de l'information, financé en partie par l'État", "Statut de 1957 pour garantir l'indépendance"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Information et propagande en temps de guerre : les médias et la guerre du Vietnam",
+        "subtitle": "Partie 3 · 1964-1975"
+      },
+      {
+        "type": "texte",
+        "title": "La « première guerre télévisée »",
+        "text": "Après l'incident du golfe du Tonkin (août 1964), les États-Unis s'engagent massivement au Vietnam pour empêcher la victoire des communistes du Nord : plus de 500 000 soldats américains y sont déployés en 1968. Contrairement aux guerres mondiales, il n'y a **pas de censure militaire** : les journalistes accrédités circulent librement, et la **télévision**, présente dans presque tous les foyers américains, diffuse chaque soir des images du conflit. On parle de « **guerre du salon** ».\n\nLe gouvernement communique sur une victoire proche. Mais en **janvier-février 1968**, l'**offensive du Têt** lancée par le Viêt-cong et le Nord-Vietnam, jusque dans Saigon, contredit ce discours, même si elle est un échec militaire pour les communistes. Les images marquent : l'exécution d'un prisonnier viêt-cong par un général sud-vietnamien en pleine rue (photographie d'Eddie Adams, 1er février 1968). Le 27 février 1968, **Walter Cronkite**, présentateur vedette de CBS, conclut que la guerre est enlisée. Le président Johnson renonce à se représenter.\n\nLa presse révèle aussi ce que le pouvoir cache : le massacre de **My Lai** (mars 1968), révélé en novembre 1969 par le journaliste Seymour Hersh ; les **Pentagon Papers**, documents secrets transmis par **Daniel Ellsberg** et publiés par le New York Times à partir du 13 juin 1971, qui montrent que les gouvernements successifs ont menti sur la guerre. Le gouvernement Nixon tente d'en interdire la publication, mais la **Cour suprême** donne raison aux journaux le 30 juin 1971 au nom de la liberté de la presse. En 1972, la photographie d'une fillette brûlée au napalm, Kim Phúc, fait le tour du monde.\n\nLe rôle des médias est **débattu**. Les militaires accusent la presse d'avoir « perdu la guerre » en démoralisant l'arrière. Les historiens, comme Daniel Hallin, nuancent : avant 1968, la couverture était plutôt favorable à la guerre, et les médias ont surtout suivi l'évolution des élites et de l'opinion. Le Nord-Vietnam pratiquait lui aussi la propagande. Après le Vietnam, les armées occidentales **encadrent** davantage les journalistes (pools de journalistes pendant la guerre du Golfe en 1991, journalistes « embarqués » en Irak en 2003)."
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « L'information est-elle libre ? »",
+        "parts": [
+          { "title": "I. Une information soumise à l'opinion", "points": ["A. Une presse libre depuis 1881, mais partisane", "B. L'affaire Dreyfus : la presse antisémite reflète et attise l'opinion", "C. « J'accuse…! » : la presse peut aussi retourner l'opinion"] },
+          { "title": "II. Une information entre le marché et l'État", "points": ["A. Havas, une entreprise d'information et de publicité", "B. Vichy : l'information mise au service de la propagande", "C. L'AFP et son statut de 1957 : garantir l'indépendance"] },
+          { "title": "III. Une information sous pression en temps de guerre", "points": ["A. Le Vietnam, une guerre sans censure militaire", "B. Les médias révèlent les mensonges du pouvoir (Têt, My Lai, Pentagon Papers)", "C. Après le Vietnam, un contrôle renforcé des journalistes"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Étude critique : analyser une caricature de presse",
+        "steps": [
+          "Je présente le document : auteur (caricaturiste), journal, date, contexte, camp politique du journal.",
+          "Je décris l'image : personnages, décor, symboles, texte (légende, bulles).",
+          "J'interprète : quel message, quelle cible, quels procédés (exagération, animalisation, ironie) ?",
+          "Je relie au contexte avec mes connaissances.",
+          "J'exerce mon regard critique : la caricature est un **point de vue**, pas un reportage ; quelle opinion veut-elle former ?"
+        ],
+        "example": "Caricature de Caran d'Ache, « Un dîner en famille », Le Figaro, 14 février 1898 : en haut, une famille réunie se promet de ne pas parler de l'affaire Dreyfus ; en bas, la table est renversée et tout le monde se bat, avec la légende « Ils en ont parlé… ». Message : l'affaire divise jusqu'à l'intérieur des familles. Le document montre la place de l'affaire dans la société au moment du procès Zola, mais c'est une vision humoristique, qui ne dit pas qui a raison."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "« J'accuse…! » n'ouvre pas l'affaire Dreyfus (qui commence en 1894) : il la **relance** en 1898. Zola est d'ailleurs condamné pour cet article.",
+          "Dreyfus n'est pas réhabilité en 1899 mais **gracié** ; la réhabilitation date de **1906**.",
+          "L'AFP n'est pas un média d'État : c'est un organisme **autonome**, même si l'État la finance en partie.",
+          "Ne dis pas que « les médias ont fait perdre la guerre du Vietnam » : c'est une thèse discutée ; les causes de la défaite sont d'abord militaires et politiques."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Trois jalons, trois pressions sur l'information : l'**opinion** (Dreyfus), le **marché et l'État** (Havas, AFP), la **guerre** (Vietnam).",
+          "Dates-clés : 1894 (arrestation de Dreyfus), 1898 (J'accuse), 1906 (réhabilitation) ; 1835 (Havas), 1944 (AFP), 1957 (statut) ; 1968 (Têt), 1971 (Pentagon Papers)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Montre que, dans l'affaire Dreyfus, la presse est à la fois dépendante de l'opinion et capable de la transformer.", "answer": "Dépendante : en 1894, une grande partie de la presse, à commencer par La Libre Parole de Drumont, accable Dreyfus en reprenant et en amplifiant l'antisémitisme, le nationalisme et le respect de l'armée qui dominent l'opinion. Capable de la transformer : le 13 janvier 1898, « J'accuse…! » de Zola dans L'Aurore dénonce l'erreur judiciaire, relance l'affaire et mobilise les dreyfusards (Ligue des droits de l'homme). La presse devient le lieu du débat national, qui aboutit à la réhabilitation de Dreyfus en 1906." },
+          { "question": "Pourquoi l'agence Havas pose-t-elle la question de l'indépendance de l'information ?", "answer": "Parce qu'elle mêle deux activités : vendre des nouvelles et vendre de la publicité, en échangeant des dépêches contre des espaces publicitaires dans les journaux, ce qui peut influencer le traitement de l'information. De plus, elle entretient des liens étroits avec l'État, qui la subventionne. En 1940, sa branche information devient même un organe de propagande de Vichy (OFI)." },
+          { "question": "Comment le statut de l'AFP garantit-il son indépendance ?", "answer": "La loi du 10 janvier 1957 fait de l'AFP un organisme autonome, qui fonctionne selon les règles commerciales. Elle lui interdit de tenir compte d'influences qui compromettraient l'exactitude ou l'objectivité de l'information et de passer sous le contrôle d'un groupe idéologique, politique ou économique. Ses instances associent journalistes, patrons de presse et représentants de l'État. Mais l'État reste un financeur important, ce qui suppose une vigilance constante." },
+          { "question": "Pourquoi la guerre du Vietnam est-elle qualifiée de « première guerre télévisée » ?", "answer": "Parce que, sans censure militaire, les journalistes ont pu filmer et photographier librement le conflit, et que la télévision, présente dans presque tous les foyers américains, en a diffusé chaque soir les images. Après l'offensive du Têt (1968), ces images (exécution d'un prisonnier à Saigon, combats, morts américains) contredisent le discours officiel de victoire proche. Le présentateur Walter Cronkite déclare la guerre enlisée, et l'opinion américaine se retourne progressivement." },
+          { "question": "Question problématisée : en temps de guerre, l'information peut-elle rester libre ?", "answer": "En temps de guerre, les États cherchent à contrôler l'information : censure et propagande pendant les guerres mondiales, OFI sous Vichy. La guerre du Vietnam fait exception : sans censure militaire, les médias montrent la violence de la guerre et révèlent les mensonges du gouvernement (My Lai, Pentagon Papers) ; la Cour suprême protège la liberté de la presse en 1971. Mais cette liberté a suscité une réaction : les armées ont ensuite encadré les journalistes (pools en 1991, journalistes embarqués en 2003). L'information peut rester libre en guerre dans une démocratie, mais elle est toujours sous pression." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Dans quel journal paraît « J'accuse…! » le 13 janvier 1898 ?", "choix": ["La Libre Parole", "Le Petit Journal", "L'Aurore", "Le Figaro"], "reponse": 2, "explication": "L'Aurore, journal de Clemenceau, qui trouve le titre ; La Libre Parole est le journal antisémite de Drumont." },
+    { "question": "En quelle année Dreyfus est-il réhabilité ?", "choix": ["1894", "1898", "1899", "1906"], "reponse": 3, "explication": "Condamné en 1894, de nouveau condamné puis gracié en 1899, il est réhabilité par la Cour de cassation le 12 juillet 1906." },
+    { "question": "Qui fonde en 1835 la première agence de presse ?", "choix": ["Charles-Louis Havas", "Paul Julius Reuter", "Théophraste Renaudot", "Émile de Girardin"], "reponse": 0, "explication": "Reuter, ancien employé de Havas, fonde son agence à Londres ; Renaudot fonde La Gazette en 1631." },
+    { "question": "Quelle loi garantit l'indépendance de l'AFP ?", "choix": ["La loi du 29 juillet 1881", "La loi du 10 janvier 1957", "La loi du 9 décembre 1905", "La loi du 17 avril 2015"], "reponse": 1, "explication": "Le statut de 1957 fait de l'AFP un organisme autonome ; la loi de 2015 l'a modifié pour le mettre en conformité avec le droit européen." },
+    { "question": "Quel événement de 1968 retourne une partie de l'opinion américaine contre la guerre du Vietnam ?", "choix": ["L'incident du golfe du Tonkin", "L'offensive du Têt", "La chute de Saigon", "Les accords de Paris"], "reponse": 1, "explication": "Le Tonkin date de 1964, les accords de Paris de 1973 et la chute de Saigon de 1975." },
+    { "question": "Que révèlent les Pentagon Papers publiés en 1971 ?", "choix": ["Un plan d'invasion de la Chine", "Le massacre de My Lai", "Les mensonges des gouvernements américains successifs sur la guerre", "Des écoutes téléphoniques du Parti démocrate"], "reponse": 2, "explication": "Transmis par Daniel Ellsberg au New York Times ; My Lai a été révélé en 1969, les écoutes du Watergate datent de 1972." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Émile Zola, J'accuse…!, L'Aurore, 13 janvier 1898 (Wikisource)", "url": "https://fr.wikisource.org/wiki/J%E2%80%99accuse%E2%80%A6!" },
+    { "titre": "Agence France-Presse (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Agence_France-Presse" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

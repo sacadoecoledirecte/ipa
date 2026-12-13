@@ -1,0 +1,181 @@
+{
+  "format": 1,
+  "id": "hggsp/formes-indirectes-de-la-puissance",
+  "titre": "Formes indirectes de la puissance : une approche géopolitique",
+  "theme": "Thème 2 : Analyser les dynamiques des puissances internationales",
+  "resume": "Trois formes indirectes de la puissance : la langue (anglais, français, francophonie, instituts Confucius), les géants du numérique face aux États (GAFAM, BATX) et la maîtrise des voies de communication avec les « nouvelles routes de la Soie ».",
+  "dureeMin": 50,
+  "motsCles": ["soft power", "francophonie", "OIF", "langue anglaise", "instituts Confucius", "GAFAM", "BATX", "géants du numérique", "nouvelles routes de la Soie", "Chine", "voies de communication", "puissance indirecte"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La puissance ne passe pas seulement par la force : elle s'exerce aussi de façon **indirecte**, par la **langue**, la **technologie** et le contrôle des **voies de communication**.",
+          "L'**anglais** est devenu la langue des relations internationales, des affaires et de la science : c'est un atout majeur pour les États-Unis et le Royaume-Uni. Le **français** garde une place importante (langue de travail de l'ONU, Jeux olympiques) et la **Francophonie** (OIF) réunit près de 90 États et gouvernements.",
+          "Les États utilisent leur langue et leur culture comme outils d'influence : Alliance française, British Council, Goethe-Institut et, depuis 2004, **instituts Confucius** chinois, critiqués pour leurs liens avec le pouvoir de Pékin.",
+          "Les **géants du numérique** américains (**GAFAM** : Google, Apple, Facebook devenu Meta, Amazon, Microsoft) et chinois (**BATX** : Baidu, Alibaba, Tencent, Xiaomi) sont aussi riches que des États. Ils renforcent la puissance de leur pays, mais ils échappent en partie au contrôle des États et des organisations internationales (impôts, données, désinformation).",
+          "L'**Union européenne** tente de les réguler (RGPD en 2018, DMA et DSA en 2022) ; la **Chine** les contrôle étroitement.",
+          "Avec les **« nouvelles routes de la Soie »** (lancées en 2013 par **Xi Jinping**), la Chine finance ports, voies ferrées et routes dans le monde pour sécuriser son commerce et étendre son influence (port du Pirée, Djibouti, Pakistan), au risque d'endetter les pays partenaires."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment la langue, les technologies numériques et les voies de communication deviennent-elles des instruments de puissance ? Les États maîtrisent-ils encore ces formes indirectes de la puissance ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1883", "event": "Création de l'**Alliance française**, pour diffuser la langue française dans le monde." },
+          { "date": "1919", "event": "Le **traité de Versailles** est rédigé en français et en anglais : fin du monopole du français dans la diplomatie." },
+          { "date": "1946", "event": "Le français et l'anglais deviennent les deux langues de travail du Secrétariat de l'**ONU**." },
+          { "date": "20 mars 1970", "event": "Création à Niamey de l'Agence de coopération culturelle et technique, ancêtre de l'**Organisation internationale de la Francophonie** (OIF)." },
+          { "date": "1998", "event": "Création de Google." },
+          { "date": "2004", "event": "Ouverture du premier **institut Confucius** officiel, à Séoul." },
+          { "date": "2013", "event": "**Xi Jinping** annonce les « nouvelles routes de la Soie » : une route terrestre (discours au Kazakhstan, septembre) et une route maritime (octobre)." },
+          { "date": "2016", "event": "L'entreprise publique chinoise **COSCO** achète 51 % du port du **Pirée** (Grèce), puis 67 % (transfert achevé en 2021)." },
+          { "date": "2017", "event": "Ouverture de la première base militaire chinoise à l'étranger, à **Djibouti** ; bail de 99 ans accordé à une entreprise chinoise sur le port d'Hambantota (Sri Lanka)." },
+          { "date": "25 mai 2018", "event": "Entrée en application du **RGPD** (règlement européen sur la protection des données)." },
+          { "date": "2018", "event": "Scandale **Cambridge Analytica** : des données de dizaines de millions d'utilisateurs de Facebook utilisées à des fins électorales." },
+          { "date": "2022", "event": "L'UE adopte le **DMA** (marchés numériques) et le **DSA** (services numériques) pour encadrer les grandes plateformes." },
+          { "date": "Décembre 2023", "event": "L'**Italie**, seul pays du G7 à avoir rejoint les nouvelles routes de la Soie (2019), en sort." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Puissance indirecte", "definition": "Capacité d'influencer les autres sans contrainte directe : par la langue, la culture, les normes, la technologie, les infrastructures. Elle se rapproche du **soft power**, mais peut aussi créer des **dépendances**." },
+          { "term": "Francophonie", "definition": "Avec un f minuscule : l'ensemble des personnes qui parlent français (environ 320 millions selon l'OIF en 2022). Avec un F majuscule : l'organisation des États et gouvernements ayant le français en partage (OIF)." },
+          { "term": "Lingua franca", "definition": "Langue de communication commune entre des personnes de langues maternelles différentes. L'anglais joue aujourd'hui ce rôle à l'échelle mondiale." },
+          { "term": "GAFAM et BATX", "definition": "Sigles des géants du numérique : américains (Google, Apple, Facebook/Meta, Amazon, Microsoft) et chinois (Baidu, Alibaba, Tencent, Xiaomi)." },
+          { "term": "Souveraineté numérique", "definition": "Capacité d'un État à maîtriser ses données, ses infrastructures et ses règles dans le cyberespace, sans dépendre d'acteurs étrangers." },
+          { "term": "Extraterritorialité", "definition": "Application d'une loi d'un État en dehors de son territoire : par exemple, les lois américaines qui s'imposent à des entreprises étrangères utilisant le dollar ou des technologies américaines." },
+          { "term": "Nouvelles routes de la Soie", "definition": "Projet chinois lancé en 2013 (Belt and Road Initiative) : financer et construire des infrastructures de transport et d'énergie reliant la Chine à l'Asie, à l'Europe et à l'Afrique." },
+          { "term": "Piège de la dette", "definition": "Critique adressée à la Chine : des pays emprunteraient plus qu'ils ne peuvent rembourser, et devraient céder le contrôle d'infrastructures (Hambantota). Des chercheurs nuancent cette idée." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'enjeu de la langue",
+        "subtitle": "Partie 1 · anglais, français, francophonie, instituts Confucius"
+      },
+      {
+        "type": "texte",
+        "title": "Langues et puissance",
+        "text": "Une langue diffusée dans le monde est un outil de puissance : elle facilite le commerce, transmet une culture et des valeurs, et donne un avantage à ceux qui la parlent naturellement. Jusqu'au début du XXe siècle, le **français** était la langue de la diplomatie européenne. Le traité de Versailles (1919), rédigé aussi en anglais, marque le début de la domination de l'**anglais**, portée par la puissance du Royaume-Uni puis surtout des **États-Unis**.\n\nAujourd'hui, l'anglais est la langue des affaires, de la science (la grande majorité des publications), d'Internet, de l'aviation et de la plupart des négociations internationales. C'est un **soft power** considérable pour les pays anglophones : leurs universités attirent les étudiants du monde entier, leurs films et leurs séries circulent sans traduction.\n\nLe **français** reste une langue internationale : langue officielle d'une trentaine d'États, l'une des six langues officielles de l'ONU et l'une des deux langues de travail de son Secrétariat, langue officielle des Jeux olympiques, langue de travail de l'Union africaine et des institutions européennes. Environ 320 millions de personnes le parlent (OIF, 2022), dont une majorité en **Afrique**, où se joue son avenir démographique. La **Francophonie** institutionnelle, née en 1970, est devenue l'**OIF**, qui réunit près de 90 États et gouvernements. Elle défend la langue française, la diversité culturelle, mais aussi la démocratie et les droits de l'homme. La France utilise aussi un réseau d'Alliances françaises, d'Instituts français et de lycées français à l'étranger."
+      },
+      {
+        "type": "texte",
+        "title": "Les instituts Confucius : une diplomatie de la langue chinoise",
+        "text": "La **Chine** veut traduire sa puissance économique en influence culturelle. À partir de 2004 (premier institut officiel à Séoul), elle crée des **instituts Confucius**, souvent installés dans des universités étrangères, qui enseignent le chinois et font connaître la culture chinoise. Fin 2019, on en comptait environ 550 dans le monde.\n\nMais ces instituts sont financés et encadrés par l'État chinois. Ils sont accusés de servir la **propagande** du Parti communiste, de limiter la liberté académique (sujets interdits comme le Tibet, Taïwan ou la place Tiananmen) et de surveiller les étudiants chinois. Plusieurs pays et universités les ont fermés (États-Unis, Suède, Canada…). En 2020, Pékin a confié leur gestion à une fondation pour paraître plus indépendant. L'exemple montre la difficulté de la Chine à acquérir un **soft power** : son modèle politique attire peu, ce qui limite l'efficacité de cette diplomatie culturelle."
+      },
+      {
+        "type": "partie",
+        "title": "Les nouvelles technologies : puissance des géants du numérique, impuissance des États ?",
+        "subtitle": "Partie 2"
+      },
+      {
+        "type": "texte",
+        "title": "Des entreprises plus puissantes que des États",
+        "text": "Les **GAFAM**, nés aux États-Unis, dominent Internet à l'échelle mondiale (sauf en Chine) : moteur de recherche, réseaux sociaux, téléphones, commerce en ligne, logiciels, informatique en nuage. Leur valeur boursière se compte en milliers de milliards de dollars, plus que le PIB de nombreux États. Ils renforcent la puissance des **États-Unis** : contrôle des données mondiales, innovation, normes techniques, et soft power par leurs services utilisés par des milliards de personnes. En Chine, les **BATX** se sont développés à l'abri de la « grande muraille numérique » qui bloque Google ou Facebook.\n\nCes entreprises ont des moyens d'**action quasi géopolitique** : en 2022, le réseau de satellites **Starlink** d'Elon Musk a permis à l'armée ukrainienne de communiquer ; les réseaux sociaux peuvent influencer des élections, comme l'a montré le scandale **Cambridge Analytica** (2018). Les plateformes décident elles-mêmes de ce qui peut être publié, ce qui touche à la liberté d'expression."
+      },
+      {
+        "type": "texte",
+        "title": "États et organisations internationales face aux géants du numérique",
+        "text": "Les États ont du mal à **contrôler** ces entreprises. Elles pratiquent l'**optimisation fiscale** en déclarant leurs bénéfices dans des pays à faible impôt (Irlande, Luxembourg). Elles collectent d'énormes quantités de **données personnelles**. Elles diffusent des contenus haineux ou des fausses informations difficiles à réguler. Internet lui-même échappe aux organisations internationales : il n'existe pas d'autorité mondiale de régulation.\n\nLes réponses existent pourtant. L'**Union européenne**, grâce à son grand marché, impose ses règles : **RGPD** (2018) sur les données, **DMA** et **DSA** (2022) contre les abus de position dominante et les contenus illicites, amendes de plusieurs milliards d'euros contre Google. Des pays dont la France ont créé des taxes sur le numérique, et l'**OCDE** a obtenu en 2021 un accord sur un impôt minimum de 15 % pour les multinationales. Les **États-Unis** défendent leurs champions, mais s'inquiètent de la puissance chinoise : une loi de 2024 a exigé la vente de TikTok, propriété de l'entreprise chinoise ByteDance. La **Chine**, elle, contrôle ses géants : en 2020, Pékin a bloqué l'entrée en Bourse d'Ant Group, la société financière liée à Alibaba. Les géants du numérique ne remplacent donc pas les États : ils sont à la fois des **instruments** et des **rivaux** de leur puissance."
+      },
+      {
+        "type": "partie",
+        "title": "La maîtrise des voies de communication : les « nouvelles routes de la Soie »",
+        "subtitle": "Partie 3"
+      },
+      {
+        "type": "texte",
+        "title": "Un projet géopolitique chinois",
+        "text": "Contrôler les **voies de communication** (routes maritimes, détroits, canaux, câbles sous-marins, voies ferrées) a toujours été une source de puissance : le Royaume-Uni au XIXe siècle tenait Gibraltar, Suez et Singapour ; les États-Unis contrôlent aujourd'hui les mers grâce à leur flotte. La Chine, premier exportateur mondial, dépend des routes maritimes, notamment du **détroit de Malacca**, par où passe une grande partie de son pétrole importé.\n\nEn **2013**, **Xi Jinping** lance les **nouvelles routes de la Soie** (en anglais Belt and Road Initiative) : une « ceinture » terrestre (voies ferrées, routes, oléoducs vers l'Asie centrale et l'Europe) et une « route » maritime (ports de l'océan Indien, de l'Afrique de l'Est et de la Méditerranée). Des banques chinoises et une nouvelle banque internationale, la **Banque asiatique d'investissement pour les infrastructures**, financent des projets dans plus d'une centaine de pays.\n\nLes exemples sont nombreux : le port du **Pirée** en Grèce, contrôlé par l'entreprise publique COSCO ; le **corridor économique Chine-Pakistan** jusqu'au port de **Gwadar** ; la voie ferrée Mombasa-Nairobi au Kenya ; des trains de marchandises entre la Chine et l'Europe ; la base militaire de **Djibouti** (2017), à l'entrée de la mer Rouge.\n\nCe projet sert les intérêts chinois : trouver des débouchés pour ses entreprises de BTP et son acier, sécuriser ses approvisionnements, développer ses régions de l'Ouest, gagner des alliés diplomatiques. Il suscite des **critiques** : endettement de certains pays (Sri Lanka, qui a dû céder le port d'Hambantota pour 99 ans en 2017), projets surdimensionnés, corruption. Les États-Unis, l'Inde, le Japon et l'UE y voient une stratégie d'influence et proposent des projets concurrents (programme européen Global Gateway, 2021)."
+      },
+      {
+        "type": "tableau",
+        "title": "Trois formes indirectes de la puissance",
+        "columns": ["Forme", "Acteurs", "Objectifs", "Limites"],
+        "rows": [
+          ["Langue", "États-Unis et Royaume-Uni (anglais), France et OIF, Chine (instituts Confucius)", "Diffuser une culture, des valeurs, faciliter les échanges", "Concurrence de l'anglais ; méfiance envers la propagande"],
+          ["Numérique", "GAFAM, BATX, États qui les soutiennent ou les régulent", "Innovation, contrôle des données, influence mondiale", "Entreprises qui échappent en partie aux États"],
+          ["Voies de communication", "Chine (nouvelles routes de la Soie), États-Unis (marine)", "Sécuriser le commerce, créer des dépendances, gagner des alliés", "Endettement des partenaires, méfiance, projets concurrents"]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible : « La puissance peut-elle s'exercer de façon indirecte ? »",
+        "parts": [
+          { "title": "I. La langue et la culture, des instruments d'influence", "points": ["A. L'anglais, langue mondiale et atout des États-Unis", "B. Le français et la Francophonie : une influence qui se maintient", "C. Les instituts Confucius : une diplomatie culturelle aux résultats limités"] },
+          { "title": "II. Le numérique, une puissance partagée entre États et entreprises", "points": ["A. GAFAM et BATX, relais de la puissance américaine et chinoise", "B. Des entreprises qui échappent en partie aux États (impôts, données, contenus)", "C. Des États qui tentent de reprendre le contrôle (UE, Chine, États-Unis)"] },
+          { "title": "III. Les voies de communication, un enjeu de puissance", "points": ["A. Contrôler les routes : une stratégie ancienne", "B. Les nouvelles routes de la Soie, un projet géopolitique chinois", "C. Des résistances et des projets concurrents"] }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une carte des nouvelles routes de la Soie",
+        "steps": [
+          "Je lis le **titre**, la **source** et la **date** : la carte vient-elle d'un organisme chinois, d'un think tank occidental, d'un manuel ?",
+          "Je décris la **légende** : routes terrestres, routes maritimes, ports, investissements.",
+          "Je repère les **espaces clés** : Asie centrale, océan Indien, détroits (Malacca, Ormuz, Bab el-Mandeb), Méditerranée, Europe.",
+          "J'**explique** les objectifs chinois (commerce, énergie, influence) avec des exemples précis (Pirée, Gwadar, Djibouti).",
+          "J'exerce un **regard critique** : la carte présente-t-elle des projets réalisés ou seulement annoncés ? Montre-t-elle les limites (dette, projets abandonnés) ?"
+        ],
+        "example": "Une carte officielle chinoise montre de grandes flèches reliant la Chine à l'Europe : elle présente un projet harmonieux de « coopération gagnant-gagnant ». Un regard critique rappelle que beaucoup de projets sont seulement annoncés, que certains ont été suspendus ou renégociés (Malaisie) et que des pays se sont endettés (Sri Lanka) : la carte est aussi un outil de communication de la puissance chinoise."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Ne confonds pas **francophonie** (les personnes qui parlent français) et **Francophonie** (l'organisation OIF).",
+          "Les GAFAM ne sont pas des États : ils n'ont ni territoire, ni armée, ni citoyens ; mais ils exercent des fonctions qui touchent à la souveraineté (données, monnaie, communication).",
+          "Les nouvelles routes de la Soie ne sont pas une route unique : c'est un ensemble de projets variés, terrestres et maritimes, dans plus d'une centaine de pays.",
+          "Ne présente pas la Chine comme une puissance de soft power réussie : son influence repose surtout sur l'argent et les infrastructures."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "GAFAM = Google, Apple, Facebook (Meta), Amazon, Microsoft ; BATX = Baidu, Alibaba, Tencent, Xiaomi.",
+          "Trois dates : 1919 (Versailles en anglais), 1970 (naissance de la Francophonie), 2013 (nouvelles routes de la Soie).",
+          "Pour chaque forme indirecte, pose la question du programme : renforce-t-elle les États ou leur échappe-t-elle ?"
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Pourquoi la langue est-elle un instrument de puissance ? Appuie-toi sur l'exemple de l'anglais.", "answer": "Une langue diffusée facilite le commerce et la diplomatie, transmet une culture et des valeurs, et avantage ceux qui la parlent naturellement. L'anglais est devenu la langue des relations internationales depuis le traité de Versailles (1919) et surtout depuis la domination américaine après 1945 : langue des affaires, de la science, d'Internet. Il renforce le soft power des États-Unis (universités, cinéma, séries) et donne aux anglophones un avantage dans les négociations." },
+          { "question": "Quelle est la place du français dans les relations internationales aujourd'hui ?", "answer": "Le français a perdu son rôle de langue diplomatique dominante, mais il reste une langue internationale : langue officielle d'une trentaine d'États, langue de travail de l'ONU (avec l'anglais au Secrétariat), de l'Union africaine et des institutions européennes, langue officielle des Jeux olympiques. Environ 320 millions de personnes le parlent, surtout en Afrique. L'OIF, née en 1970, en fait un outil d'influence et de coopération." },
+          { "question": "En quoi les géants du numérique remettent-ils en cause la puissance des États ?", "answer": "Ils sont plus riches que de nombreux États, contrôlent les données de milliards d'utilisateurs, échappent en partie à l'impôt grâce à l'optimisation fiscale, et décident de ce qui circule sur leurs plateformes, ce qui peut influencer des élections (Cambridge Analytica, 2018). Ils peuvent même jouer un rôle militaire (Starlink en Ukraine). Mais les États réagissent : l'UE impose des règles (RGPD, DMA, DSA) et des amendes, l'OCDE a négocié un impôt minimum, la Chine contrôle étroitement ses géants." },
+          { "question": "Présente les objectifs et les limites des nouvelles routes de la Soie.", "answer": "Objectifs : lancées en 2013 par Xi Jinping, elles visent à sécuriser les routes commerciales et énergétiques de la Chine (éviter la dépendance au détroit de Malacca), à trouver des débouchés pour ses entreprises, à développer l'ouest du pays et à étendre son influence diplomatique, par des ports (Pirée, Gwadar), des voies ferrées et une base militaire à Djibouti. Limites : endettement de pays partenaires (Sri Lanka et le port d'Hambantota cédé pour 99 ans en 2017), projets suspendus, méfiance des États-Unis, de l'Inde et de l'UE, retrait de l'Italie en 2023." },
+          { "question": "Question problématisée : les formes indirectes de la puissance renforcent-elles toujours les États ?", "answer": "Elles renforcent souvent les États qui les maîtrisent : l'anglais sert les États-Unis, les GAFAM diffusent la technologie américaine, les routes de la Soie étendent l'influence chinoise. Mais elles ont des limites : le soft power chinois reste faible malgré les instituts Confucius, critiqués pour leur propagande ; les géants du numérique échappent en partie au contrôle des États et des organisations internationales ; les investissements chinois suscitent méfiance et résistances. La puissance indirecte suppose donc que l'État garde la maîtrise des acteurs et des outils qui la portent." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel traité marque la fin du monopole du français dans la diplomatie ?", "choix": ["Le traité de Westphalie (1648)", "Le traité de Vienne (1815)", "Le traité de Rome (1957)", "Le traité de Versailles (1919)"], "reponse": 3, "explication": "Le traité de Versailles est rédigé en français et en anglais, signe de la montée de la puissance anglo-saxonne." },
+    { "question": "Que signifie le sigle BATX ?", "choix": ["Baidu, Alibaba, Tencent, Xiaomi", "Bing, Apple, Twitter, X", "Booking, Amazon, TikTok, Xbox", "Baidu, Airbnb, Tesla, Xiaomi"], "reponse": 0, "explication": "Ce sont les géants chinois du numérique, équivalents des GAFAM américains." },
+    { "question": "Que sont les instituts Confucius ?", "choix": ["Des temples bouddhistes", "Des centres d'enseignement du chinois financés par l'État chinois", "Des universités privées américaines", "Des agences de presse"], "reponse": 1, "explication": "Créés à partir de 2004, ils sont critiqués pour leurs liens avec le Parti communiste chinois ; plusieurs ont été fermés." },
+    { "question": "Quand Xi Jinping lance-t-il les nouvelles routes de la Soie ?", "choix": ["En 2001", "En 2008", "En 2013", "En 2020"], "reponse": 2, "explication": "Il annonce la « ceinture » terrestre au Kazakhstan en septembre 2013, puis la « route » maritime en octobre." },
+    { "question": "Quel port grec est contrôlé par l'entreprise publique chinoise COSCO ?", "choix": ["Le Pirée", "Thessalonique", "Gwadar", "Hambantota"], "reponse": 0, "explication": "COSCO a acheté 51 % du port du Pirée en 2016, puis 67 % ; Gwadar est au Pakistan, Hambantota au Sri Lanka." },
+    { "question": "Quel texte européen de 2018 protège les données personnelles face aux géants du numérique ?", "choix": ["Le DMA", "Le traité de Lisbonne", "Le RGPD", "L'accord de Schengen"], "reponse": 2, "explication": "Le règlement général sur la protection des données s'applique depuis le 25 mai 2018 ; le DMA (2022) vise les abus de position dominante." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité HGGSP de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe576annexe1062925pdf-83244.pdf" },
+    { "titre": "Organisation internationale de la Francophonie (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Organisation_internationale_de_la_Francophonie" },
+    { "titre": "Nouvelle route de la soie (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Nouvelle_route_de_la_soie" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

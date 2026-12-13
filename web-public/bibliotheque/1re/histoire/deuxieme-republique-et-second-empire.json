@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "id": "histoire/deuxieme-republique-et-second-empire",
+  "titre": "La difficile entrée dans l'âge démocratique : la Deuxième République et le Second Empire",
+  "theme": "Thème 2 : La France dans l'Europe des nationalités (1848-1871)",
+  "resume": "De 1848 à 1870 : les conquêtes démocratiques de 1848, l'échec de la Deuxième République, puis le Second Empire, régime autoritaire fondé sur le suffrage universel masculin, et ses oppositions.",
+  "dureeMin": 45,
+  "motsCles": ["Deuxième République", "Second Empire", "1848", "suffrage universel masculin", "abolition de l'esclavage", "Lamartine", "George Sand", "Louis-Napoléon Bonaparte", "Napoléon III", "coup d'État du 2 décembre 1851", "plébiscite", "Victor Hugo"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "En février 1848, la **Deuxième République** réalise des conquêtes fondatrices héritées de la Révolution : **suffrage universel masculin**, **abolition de l'esclavage** (27 avril 1848), libertés de presse et de réunion.",
+          "Le projet républicain échoue à cause de **fortes tensions** : conservateurs contre républicains, villes contre campagnes, bourgeois contre ouvriers (**journées de Juin 1848**).",
+          "**Louis-Napoléon Bonaparte**, premier président de la République élu au suffrage universel masculin (décembre 1848), prend le pouvoir par le **coup d'État du 2 décembre 1851**, puis rétablit l'Empire (1852).",
+          "Le **Second Empire** est un **régime autoritaire** qui s'appuie sur le suffrage universel (plébiscites), un État renforcé, la prospérité économique et une politique de grandeur nationale.",
+          "Il réprime ses opposants (**Victor Hugo** et Edgar Quinet en exil), puis se libéralise après 1860. Il s'effondre après la défaite de **Sedan** : la République est proclamée le **4 septembre 1870**.",
+          "Ainsi, le suffrage universel ne suffit pas à trancher la **question du régime** ouverte en 1789."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Pourquoi l'instauration du suffrage universel masculin en 1848 ne suffit-elle pas à établir durablement la démocratie et la République en France ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "22-24 février 1848", "event": "Révolution à Paris ; abdication de Louis-Philippe ; proclamation de la **Deuxième République**." },
+          { "date": "Mars 1848", "event": "Instauration du **suffrage universel masculin** (hommes de 21 ans et plus)." },
+          { "date": "23 avril 1848", "event": "Élection de l'Assemblée constituante (84 % de participation) : victoire des républicains modérés et des conservateurs." },
+          { "date": "27 avril 1848", "event": "Décret d'**abolition de l'esclavage** dans les colonies, préparé par Victor Schœlcher." },
+          { "date": "23-26 juin 1848", "event": "**Journées de Juin** : insurrection ouvrière après la fermeture des ateliers nationaux, écrasée par le général Cavaignac." },
+          { "date": "4 novembre 1848", "event": "Constitution : un président et une Assemblée élus au suffrage universel masculin." },
+          { "date": "10 décembre 1848", "event": "**Louis-Napoléon Bonaparte** élu président avec environ 74 % des voix." },
+          { "date": "Mai 1849", "event": "Élections législatives : victoire du **parti de l'Ordre** (conservateurs)." },
+          { "date": "31 mai 1850", "event": "Loi électorale qui écarte environ un tiers des électeurs (de 9 à 6 millions)." },
+          { "date": "2 décembre 1851", "event": "**Coup d'État** de Louis-Napoléon Bonaparte ; résistances à Paris et en province, forte répression." },
+          { "date": "20-21 décembre 1851", "event": "Plébiscite approuvant le coup d'État (environ 7,5 millions de oui contre 650 000 non)." },
+          { "date": "2 décembre 1852", "event": "Rétablissement de l'Empire : Louis-Napoléon devient **Napoléon III**." },
+          { "date": "1860", "event": "Début de la **libéralisation** du régime." },
+          { "date": "1864", "event": "Loi reconnaissant le **droit de grève**." },
+          { "date": "8 mai 1870", "event": "Plébiscite approuvant les réformes libérales : large victoire du oui." },
+          { "date": "2-4 septembre 1870", "event": "Défaite de **Sedan** et capture de l'empereur ; proclamation de la **République** à Paris le 4 septembre." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Suffrage universel masculin", "definition": "Droit de vote accordé à tous les hommes majeurs, sans condition de fortune. En 1848, le corps électoral passe d'environ 240 000 à plus de 9 millions d'électeurs. Les femmes restent exclues." },
+          { "term": "Démocratie", "definition": "Régime où le pouvoir appartient au peuple, qui l'exerce par le vote et dispose de libertés (presse, réunion, opinion). Le vote seul ne suffit pas : il faut aussi les libertés." },
+          { "term": "Ateliers nationaux", "definition": "Chantiers créés en février 1848 pour donner du travail aux chômeurs parisiens ; leur fermeture en juin 1848 provoque l'insurrection ouvrière." },
+          { "term": "Question sociale", "definition": "Ensemble des problèmes posés par la misère ouvrière (salaires, chômage, logement) et des débats sur les réponses à y apporter." },
+          { "term": "Parti de l'Ordre", "definition": "Regroupement des conservateurs (monarchistes, catholiques) majoritaire à l'Assemblée en 1849, hostile aux républicains avancés et aux socialistes." },
+          { "term": "Coup d'État", "definition": "Prise ou maintien du pouvoir par la force, en violation de la constitution (2 décembre 1851)." },
+          { "term": "Plébiscite", "definition": "Vote par lequel le peuple répond oui ou non à une question posée par le chef de l'État. Napoléon III l'utilise pour faire approuver son pouvoir." },
+          { "term": "Régime autoritaire", "definition": "Régime où le pouvoir exécutif domine, où les libertés sont limitées (presse surveillée, opposants réprimés) et où les élections sont encadrées." },
+          { "term": "Candidature officielle", "definition": "Sous le Second Empire, candidat soutenu par le gouvernement et les préfets lors des élections législatives." },
+          { "term": "Proscrit", "definition": "Personne condamnée à l'exil ou à la déportation pour des raisons politiques, comme les républicains après le coup d'État de 1851." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Alphonse de Lamartine (1790-1869)", "definition": "Poète romantique et député, il proclame la République en février 1848 et devient ministre des Affaires étrangères du gouvernement provisoire. Très populaire au printemps 1848, il obtient moins de 1 % des voix à l'élection présidentielle." },
+          { "term": "George Sand (1804-1876)", "definition": "Romancière célèbre, républicaine et socialiste, engagée en 1848 : elle écrit pour les Bulletins de la République du ministère de l'Intérieur et fonde un journal. Elle refuse d'être candidate alors que les femmes ne peuvent pas voter." },
+          { "term": "Louis-Napoléon Bonaparte (1808-1873)", "definition": "Neveu de Napoléon Ier, élu président de la République en décembre 1848, auteur du coup d'État de 1851, puis empereur sous le nom de **Napoléon III** (1852-1870)." },
+          { "term": "Victor Schœlcher (1804-1893)", "definition": "Républicain, sous-secrétaire d'État à la Marine en 1848, inspirateur du décret d'abolition de l'esclavage du 27 avril 1848." },
+          { "term": "Victor Hugo (1802-1885)", "definition": "Écrivain, élu en 1848, il devient un adversaire acharné de Louis-Napoléon ; exilé après le coup d'État (Bruxelles, Jersey, Guernesey), il ne revient qu'en 1870." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "1848 : des affirmations démocratiques fondatrices",
+        "subtitle": "Février - avril 1848"
+      },
+      {
+        "type": "texte",
+        "title": "Le printemps de la République",
+        "text": "La monarchie de Juillet refusait d'élargir le droit de vote. En février 1848, l'interdiction d'un banquet réformiste déclenche une insurrection à Paris. Le 24 février, Louis-Philippe abdique et la **République** est proclamée à l'Hôtel de Ville. Un **gouvernement provisoire** se forme : il réunit des républicains modérés (Lamartine), des républicains avancés (Ledru-Rollin), un socialiste (Louis Blanc) et même un ouvrier, Albert. Le 25 février, Lamartine obtient que le **drapeau tricolore** soit conservé face aux insurgés qui réclament le drapeau rouge.\n\nEn quelques semaines, le gouvernement prend des mesures **fondamentales et fondatrices**, héritées des idéaux de la Révolution française. Il instaure le **suffrage universel masculin** : tous les hommes de 21 ans peuvent voter, soit plus de 9 millions d'électeurs. Il proclame la **liberté de la presse et de réunion**, abolit la **peine de mort en matière politique** et reconnaît le **droit au travail** en créant les **ateliers nationaux**. Le 27 avril 1848, il **abolit l'esclavage** dans les colonies, à l'initiative de **Victor Schœlcher** : environ 250 000 personnes sont libérées.\n\nC'est un moment d'enthousiasme et de fraternité : on plante des « arbres de la liberté », les journaux et les clubs se multiplient, des femmes réclament l'égalité, mais le droit de vote leur est refusé."
+      },
+      {
+        "type": "partie",
+        "title": "L'échec du projet républicain",
+        "subtitle": "1848-1851"
+      },
+      {
+        "type": "texte",
+        "title": "Des tensions qui font échouer la République",
+        "text": "Le suffrage universel ne donne pas la victoire aux républicains avancés. Aux élections du **23 avril 1848**, les électeurs, surtout ruraux et souvent influencés par les notables et le clergé, élisent une Assemblée dominée par les **républicains modérés et les conservateurs**. Les **campagnes** se méfient de Paris et de ses ouvriers, d'autant que le gouvernement a augmenté l'impôt foncier.\n\nLa fracture entre **bourgeois et ouvriers** éclate en juin. L'Assemblée ferme les **ateliers nationaux**, jugés coûteux et dangereux. Les ouvriers parisiens se soulèvent : ce sont les **journées de Juin** (23-26 juin 1848). Le général **Cavaignac** écrase l'insurrection : plusieurs milliers de morts, des milliers de prisonniers, de nombreux déportés en Algérie. La République perd le soutien du monde ouvrier.\n\nLa Constitution du 4 novembre 1848 prévoit un **président élu au suffrage universel masculin** pour quatre ans, non rééligible immédiatement. Le **10 décembre 1848**, **Louis-Napoléon Bonaparte** l'emporte largement (environ 74 % des voix) grâce au prestige de son nom et au vote paysan. En mai 1849, les conservateurs du **parti de l'Ordre** gagnent les législatives. La République devient de plus en plus conservatrice : loi Falloux favorable à l'Église dans l'enseignement (1850), loi du 31 mai 1850 qui retire le droit de vote à environ un tiers des électeurs, surtout des ouvriers.\n\nNe pouvant pas se représenter, le président réalise le **coup d'État du 2 décembre 1851** (anniversaire d'Austerlitz) : il dissout l'Assemblée et rétablit le suffrage universel. À Paris, le député Baudin est tué sur une barricade (3 décembre) ; dans plusieurs régions, surtout le Sud-Est, des milliers de paysans et d'artisans prennent les armes pour défendre la République. La répression est sévère : plus de 27 000 arrestations, des déportations en Algérie et en Guyane, des exils. Un plébiscite approuve pourtant massivement le coup d'État, et l'Empire est rétabli le **2 décembre 1852**."
+      },
+      {
+        "type": "partie",
+        "title": "Le Second Empire, un régime autoritaire fondé sur le suffrage universel",
+        "subtitle": "1852-1870"
+      },
+      {
+        "type": "texte",
+        "title": "Les traits caractéristiques du Second Empire",
+        "text": "Le Second Empire repose sur plusieurs piliers. Le **suffrage universel masculin** est maintenu, mais encadré : l'empereur consulte directement le peuple par **plébiscite**, et les préfets soutiennent les **candidats officiels** aux élections du Corps législatif. L'**État est renforcé** : l'empereur concentre le pouvoir, les préfets et la police surveillent le pays, la presse est contrôlée.\n\nLe régime mise sur la **prospérité économique** : chemins de fer, banques, grands travaux, expositions universelles (voir le chapitre suivant). Il mène aussi une **politique de grandeur nationale** : victoire en Crimée contre la Russie (1854-1856), intervention en Italie (1859), rattachement de Nice et de la Savoie (1860), expansion coloniale (Cochinchine, Sénégal, Nouvelle-Calédonie), mais échec de l'expédition du Mexique (1861-1867). Napoléon III avait pourtant promis en 1852 : « L'Empire, c'est la paix ».\n\nLe régime rencontre des **oppositions**. Les républicains sont proscrits : **Victor Hugo** dénonce « Napoléon le Petit » depuis son exil, l'historien **Edgar Quinet** s'exile aussi. Après 1859, une partie des catholiques reproche à l'empereur sa politique italienne, qui menace les États du pape. Les ouvriers restent méfiants.\n\nÀ partir de 1860, Napoléon III **libéralise** le régime : plus de pouvoir pour le Corps législatif, **droit de grève** (1864), lois plus libérales sur la presse et les réunions (1868). Les républicains progressent aux élections de 1869. En 1870, un gouvernement libéral est confié à Émile Ollivier et un plébiscite approuve largement ces réformes (8 mai). Mais la guerre contre la Prusse, déclarée en juillet 1870, tourne au désastre : après la capitulation de **Sedan** (2 septembre), la République est proclamée à Paris le **4 septembre 1870**."
+      },
+      {
+        "type": "citation",
+        "text": "Et s'il n'en reste qu'un, je serai celui-là !",
+        "author": "Victor Hugo, « Ultima verba », Les Châtiments (1853)",
+        "comment": "Exilé à Jersey, Hugo jure de ne jamais accepter l'Empire. Il refuse l'amnistie de 1859 et ne rentre en France qu'après la chute de Napoléon III, en septembre 1870."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Héritage de 1789 et refus d'élargir le vote sous Louis-Philippe : révolution de février 1848.",
+          "Conquêtes démocratiques : suffrage universel masculin, libertés, abolition de l'esclavage.",
+          "Le vote rural porte au pouvoir des modérés et des conservateurs ; la fermeture des ateliers nationaux provoque les journées de Juin.",
+          "Les ouvriers se détournent de la République ; les conservateurs l'emportent et restreignent le suffrage (1850).",
+          "Louis-Napoléon, élu grâce à son nom, renverse la République (1851) et rétablit l'Empire (1852).",
+          "Le Second Empire combine suffrage universel, autoritarisme, prospérité et grandeur, puis se libéralise après 1860.",
+          "La défaite de 1870 fait tomber l'Empire : la question du régime reste ouverte, la République revient le 4 septembre 1870."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["Alphonse de Lamartine en 1848", "Poète et député, il proclame la République, entre au gouvernement provisoire comme ministre des Affaires étrangères, défend le drapeau tricolore et une politique de paix. Il s'effondre à la présidentielle de décembre 1848 (moins de 1 %).", "L'enthousiasme républicain et romantique de février 1848, puis le rejet des républicains modérés après les journées de Juin."],
+          ["George Sand, femme de lettres engagée en politique", "Romancière républicaine, elle écrit des Bulletins de la République, fonde un journal en 1848, mais refuse la candidature que lui proposent des militantes : les femmes n'ont ni droits civils égaux ni droit de vote. Déçue par Juin 1848, elle se retire à Nohant ; après le coup d'État, elle intervient auprès de Louis-Napoléon pour des proscrits.", "L'engagement des femmes dans la vie politique malgré leur exclusion du suffrage, et les limites de la démocratie de 1848."],
+          ["Louis-Napoléon Bonaparte, premier président de la République", "Élu le 10 décembre 1848 avec environ 74 % des voix, il s'appuie sur le prestige de Napoléon Ier et sur le vote paysan. Ne pouvant être réélu, il fait le coup d'État du 2 décembre 1851, puis devient Napoléon III.", "Le suffrage universel peut porter au pouvoir un homme qui détruit la République : la démocratie ne se limite pas au vote."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « La difficile entrée dans l'âge démocratique (1848-1870) »",
+        "parts": [
+          { "title": "I. 1848 : la République réalise des conquêtes démocratiques fondatrices", "points": ["A. La révolution de février et le gouvernement provisoire (Lamartine)", "B. Suffrage universel masculin, libertés, abolition de l'esclavage", "C. Les limites : les femmes exclues (George Sand)"] },
+          { "title": "II. 1848-1851 : l'échec du projet républicain", "points": ["A. Villes contre campagnes : l'Assemblée modérée d'avril 1848", "B. Bourgeois contre ouvriers : les journées de Juin", "C. Conservateurs contre républicains : de l'élection de Louis-Napoléon au coup d'État"] },
+          { "title": "III. 1852-1870 : le Second Empire, un régime autoritaire appuyé sur le suffrage universel", "points": ["A. Plébiscites, État fort, prospérité et grandeur nationale", "B. Opposants réprimés et proscrits (Hugo, Quinet)", "C. La libéralisation après 1860 et la chute de 1870"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Le suffrage de 1848 est universel **masculin** : écris toujours « masculin », les femmes ne votent qu'à partir de 1944-1945.",
+          "Louis-Napoléon Bonaparte (Napoléon III) est le **neveu** de Napoléon Ier, pas son fils.",
+          "Le Second Empire ne supprime pas le suffrage universel : il l'**utilise** (plébiscites, candidatures officielles). C'est ce qui le distingue d'une monarchie censitaire.",
+          "Ne confonds pas l'**abolition de l'esclavage de 1794** (annulée par Bonaparte en 1802) et l'**abolition définitive du 27 avril 1848**.",
+          "Le Second Empire n'est pas autoritaire de bout en bout : il se **libéralise** après 1860."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Le 2 décembre revient encore : coup d'État (1851) et rétablissement de l'Empire (1852), comme le sacre (1804) et Austerlitz (1805).",
+          "Pour expliquer l'échec de 1848, retiens les trois oppositions du programme : **conservateurs / républicains**, **villes / campagnes**, **bourgeois / ouvriers**.",
+          "Les quatre piliers du Second Empire : **suffrage universel**, **État fort**, **prospérité**, **grandeur nationale**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Cite trois mesures du gouvernement provisoire de 1848 et explique pourquoi elles sont « fondatrices ».", "answer": "Le suffrage universel masculin (mars 1848), la liberté de la presse et de réunion, l'abolition de l'esclavage (27 avril 1848). Elles sont fondatrices car elles appliquent les principes de 1789 (souveraineté du peuple, liberté, égalité) et resteront des bases de la démocratie française : le suffrage universel masculin ne sera plus jamais supprimé durablement et l'abolition de l'esclavage est définitive." },
+          { "question": "Pourquoi les journées de Juin 1848 sont-elles un tournant ?", "answer": "La fermeture des ateliers nationaux provoque l'insurrection des ouvriers parisiens (23-26 juin 1848), écrasée par Cavaignac (milliers de morts, prisonniers, déportés). La République perd le soutien des ouvriers, qui se sentent trahis, et la bourgeoisie a peur du socialisme : la République devient conservatrice. Cela prépare la victoire de Louis-Napoléon Bonaparte en décembre 1848." },
+          { "question": "Comment Louis-Napoléon Bonaparte passe-t-il de la présidence à l'Empire ?", "answer": "Élu président le 10 décembre 1848 avec environ 74 % des voix, il ne peut pas se représenter en 1852. Le 2 décembre 1851, il fait un coup d'État : il dissout l'Assemblée et rétablit le suffrage universel restreint en 1850. Il réprime les résistances (plus de 27 000 arrestations) et fait approuver son coup d'État par un plébiscite (décembre 1851). Une nouvelle constitution renforce ses pouvoirs (janvier 1852), puis un second plébiscite permet de rétablir l'Empire le 2 décembre 1852." },
+          { "question": "Montre que le Second Empire est un régime autoritaire qui s'appuie sur le suffrage universel.", "answer": "Autoritaire : l'empereur concentre le pouvoir, la presse est contrôlée, les opposants sont surveillés, emprisonnés ou exilés (Victor Hugo, Edgar Quinet), les préfets encadrent les élections. Appuyé sur le suffrage universel : les hommes votent toujours ; l'empereur fait approuver ses décisions par plébiscite (1851, 1852, 1870) et les candidats officiels sont élus au suffrage universel. Il cherche aussi l'adhésion par la prospérité et la grandeur nationale." },
+          { "question": "Question problématisée : pourquoi l'entrée de la France dans l'âge démocratique est-elle difficile entre 1848 et 1870 ?", "answer": "Introduction : en 1848, le suffrage universel masculin semble réaliser la démocratie, mais la question du régime ouverte en 1789 n'est pas réglée. Partie 1 : les conquêtes de 1848 (suffrage universel, libertés, abolition de l'esclavage). Partie 2 : l'échec de la République, à cause des tensions sociales et politiques (vote rural modéré, journées de Juin, parti de l'Ordre, loi de 1850, coup d'État). Partie 3 : un Empire autoritaire fondé sur le suffrage universel, qui ne se libéralise qu'à partir de 1860 et tombe avec la défaite de 1870. Conclusion : le vote seul ne fait pas la démocratie ; il faut aussi des libertés et l'adhésion des citoyens à la République, ce que la Troisième République construira." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle mesure est adoptée en mars 1848 ?", "choix": ["Le droit de vote des femmes", "Le suffrage universel masculin", "Le droit de grève", "La séparation des Églises et de l'État"], "reponse": 1, "explication": "Tous les hommes de 21 ans peuvent voter : on passe d'environ 240 000 à plus de 9 millions d'électeurs." },
+    { "question": "Qui inspire le décret d'abolition de l'esclavage du 27 avril 1848 ?", "choix": ["Lamartine", "Ledru-Rollin", "Louis Blanc", "Victor Schœlcher"], "reponse": 3, "explication": "Victor Schœlcher, sous-secrétaire d'État à la Marine, prépare le décret qui libère environ 250 000 esclaves." },
+    { "question": "Qu'est-ce qui déclenche les journées de Juin 1848 ?", "choix": ["La fermeture des ateliers nationaux", "Le coup d'État de Louis-Napoléon", "L'abdication de Louis-Philippe", "La défaite de Sedan"], "reponse": 0, "explication": "La fermeture des ateliers nationaux provoque l'insurrection des ouvriers parisiens, écrasée par Cavaignac." },
+    { "question": "Avec quel score approximatif Louis-Napoléon Bonaparte est-il élu président en décembre 1848 ?", "choix": ["51 %", "62 %", "74 %", "95 %"], "reponse": 2, "explication": "Il obtient environ 74 % des voix ; Cavaignac environ 20 %, Lamartine moins de 1 %." },
+    { "question": "Pourquoi George Sand refuse-t-elle d'être candidate en 1848 ?", "choix": ["Parce qu'elle soutient Louis-Napoléon", "Parce qu'elle est en exil", "Parce qu'elle est monarchiste", "Parce que les femmes n'ont ni le droit de vote ni l'égalité des droits civils"], "reponse": 3, "explication": "Elle juge absurde une candidature féminine alors que les femmes sont exclues du suffrage et inférieures en droit." },
+    { "question": "Comment Napoléon III fait-il approuver son pouvoir ?", "choix": ["Par le suffrage censitaire", "Par des plébiscites au suffrage universel masculin", "Par un vote du pape", "Par des élections libres et pluralistes"], "reponse": 1, "explication": "Le Second Empire est autoritaire mais s'appuie sur le suffrage universel masculin, notamment par plébiscite." },
+    { "question": "Quel écrivain s'exile pour protester contre le coup d'État de 1851 ?", "choix": ["Victor Hugo", "Émile Zola", "Alexandre Dumas", "Honoré de Balzac"], "reponse": 0, "explication": "Victor Hugo, exilé à Bruxelles puis à Jersey et Guernesey, dénonce « Napoléon le Petit » et ne rentre qu'en 1870." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : La France dans l'Europe des nationalités (1848-1871)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lyceeg1histoiretheme2franceeuropenationalitespolitiquessociete-1848-1871pdf-96450.pdf" },
+    { "titre": "Élection présidentielle française de 1848 (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Élection_présidentielle_française_de_1848" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

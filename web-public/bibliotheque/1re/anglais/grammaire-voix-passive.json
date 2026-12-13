@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "id": "anglais/grammaire-voix-passive",
+  "titre": "Grammaire : la voix passive et les structures causatives",
+  "theme": "Grammaire",
+  "resume": "Former le passif à tous les temps, savoir quand l'employer, traduire « on », passif des verbes à deux compléments et passif impersonnel (he is said to…), structures causatives (have something done, make, let) et résultatives : règles, pièges, exercices.",
+  "dureeMin": 35,
+  "motsCles": ["voix passive", "passif", "be + participe passé", "by", "on", "it is said that", "have something done", "get something done", "make somebody do", "let", "causatif", "résultatif", "grammaire"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le passif se forme avec **be** conjugué au temps voulu + **participe passé** : The bridge was built in 1932.",
+          "Le **complément d'objet** de la phrase active devient **sujet** ; l'auteur de l'action (agent) n'apparaît, avec **by**, que s'il est utile.",
+          "On l'emploie quand l'agent est **inconnu**, **évident** ou **sans importance**, ou pour mettre en valeur celui qui **subit** l'action. Il traduit souvent le **« on »** français.",
+          "Causatif : **have / get something done** (faire faire quelque chose par quelqu'un), **make somebody do** (obliger), **let somebody do** (laisser)."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Le passif à tous les temps",
+        "columns": ["Temps", "Actif", "Passif"],
+        "rows": [
+          ["Présent simple", "They build houses.", "Houses are built."],
+          ["Présent be+ing", "They are building a school.", "A school is being built."],
+          ["Prétérit", "They built a bridge.", "A bridge was built."],
+          ["Prétérit be+ing", "They were repairing the road.", "The road was being repaired."],
+          ["Present perfect", "They have closed the mine.", "The mine has been closed."],
+          ["Past perfect", "They had sold the house.", "The house had been sold."],
+          ["Futur", "They will open a park.", "A park will be opened."],
+          ["Modal", "They should ban plastic bags. / They should have warned us.", "Plastic bags should be banned. / We should have been warned."],
+          ["Infinitif, gérondif", "I don't want them to forget me. / I hate people watching me.", "I don't want to be forgotten. / I hate being watched."]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Passer de l'actif au passif",
+        "steps": [
+          "Je repère le **complément d'objet** de la phrase active : il devient le **sujet**.",
+          "Je repère le **temps** du verbe actif et je conjugue **be** à ce même temps.",
+          "J'ajoute le **participe passé** du verbe.",
+          "Je garde l'agent avec **by** seulement s'il apporte une information (un nom propre, une personne précise). Je supprime people, someone, they."
+        ],
+        "example": "Actif : The Home Office has deported some Windrush migrants. Complément : some Windrush migrants. Temps : present perfect → has been → have been (pluriel). Passif : Some Windrush migrants have been deported (by the Home Office)."
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Verbes à deux compléments et passif impersonnel",
+        "text": "Avec **give, offer, send, show, tell, teach, pay**, la **personne** devient souvent le sujet du passif, contrairement au français. Pour rapporter une opinion ou une rumeur, on emploie le **passif impersonnel** : It is said / believed / thought / reported that… ou sujet + is said / believed + **to** + base verbale (ou **to have** + participe passé pour le passé).",
+        "example": "They gave her a prize. → She was given a prize. (« On lui a donné un prix. »)\nWe were told to wait. (« On nous a dit d'attendre. »)\nIt is said that the house is haunted. = The house is said to be haunted.\nThe painter is believed to have destroyed his early works."
+      },
+      {
+        "type": "tableau",
+        "title": "Traduire « on »",
+        "columns": ["Français", "Anglais", "Remarque"],
+        "rows": [
+          ["On a volé mon vélo.", "My bike has been stolen.", "Passif : l'auteur est inconnu"],
+          ["On parle anglais au Canada.", "English is spoken in Canada. / People speak English in Canada.", "Passif ou sujet général"],
+          ["On dit qu'il est riche.", "He is said to be rich. / It is said that he is rich.", "Passif impersonnel"],
+          ["On devrait recycler davantage.", "We should recycle more.", "We : on = nous, incluant celui qui parle"],
+          ["On ne sait jamais.", "You never know.", "You : vérité générale"]
+        ]
+      },
+      { "type": "partie", "title": "Structures causatives et résultatives", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Faire faire, obliger, laisser",
+        "columns": ["Structure", "Sens", "Exemple"],
+        "rows": [
+          ["have / get + objet + participe passé", "Faire faire quelque chose (par un professionnel)", "I had my hair cut. / We're getting the roof repaired."],
+          ["have + personne + base verbale", "Demander à quelqu'un de faire", "I'll have the receptionist call you."],
+          ["get + personne + to + base verbale", "Persuader quelqu'un de faire", "She got her parents to sign the form."],
+          ["make + personne + base verbale", "Obliger, ou provoquer", "The teacher made us rewrite the essay. / His death made me cry."],
+          ["be made + to + base verbale", "Passif de make : être obligé", "He was made to hand over the money."],
+          ["let + personne + base verbale", "Laisser, permettre", "My parents let me go to the concert."],
+          ["verbe + objet + adjectif ou particule (résultatif)", "Le résultat de l'action", "She painted the door red. / He pushed the door open."]
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "N'oublie pas **be** : *The bridge built in 1932* est faux (ou n'a pas le même sens) → The bridge **was** built in 1932.",
+          "Au passif, **make** reprend **to** : They made him leave → He **was made to** leave.",
+          "**Let** n'a pas de passif : on dit **be allowed to** (We were allowed to leave early).",
+          "*I cut my hair* signifie que je les ai coupés moi-même ; chez le coiffeur : **I had (got) my hair cut**.",
+          "Ne mets pas **by** + pronom ou agent inutile : *The thief was arrested by someone* → The thief was arrested."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices",
+        "items": [
+          { "question": "Mets au passif : a) They are building a new hospital. b) Someone has stolen the painting. c) The police will question the witnesses. d) They should have banned this pesticide.", "answer": "a) A new hospital is being built. b) The painting has been stolen. c) The witnesses will be questioned (by the police). d) This pesticide should have been banned." },
+          { "question": "Traduis avec un passif : a) On m'a offert un livre. b) On dit que le roi était malade. c) On a construit ce pont en 1890.", "answer": "a) I was given (ou offered) a book. b) The king is said to have been ill. (ou It is said that the king was ill.) c) This bridge was built in 1890." },
+          { "question": "Complète avec la structure causative : a) My phone screen is broken: I must … (repair) it. b) Her parents … (not let / she / go) out last night. c) They … (make / we / wait) for hours.", "answer": "a) have (ou get) it repaired ; b) didn't let her go ; c) made us wait." },
+          { "question": "Mets au passif : « They made the workers sign a new contract. »", "answer": "The workers were made to sign a new contract. (Au passif, make est suivi de to.)" },
+          { "question": "Réécris ce titre de presse avec une phrase complète au passif : « Ancient statue found in Thames ».", "answer": "An ancient statue has been found in the Thames. (Les titres de presse omettent be ; à l'écrit en classe, on le rétablit.)" }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Mets au passif : « They are repairing the road. »", "choix": ["The road is repaired.", "The road was repaired.", "The road has repaired.", "The road is being repaired."], "reponse": 3, "explication": "Présent be+ing → is being + participe passé." },
+    { "question": "« On m'a dit de partir » se traduit par :", "choix": ["I was told to leave.", "It was told me to leave.", "Someone told to me leave.", "I told to leave."], "reponse": 0, "explication": "Avec tell, la personne devient sujet du passif." },
+    { "question": "« I had my car washed » signifie :", "choix": ["J'ai lavé ma voiture moi-même", "J'avais une voiture lavée", "J'ai fait laver ma voiture", "Ma voiture a été volée"], "reponse": 2, "explication": "Have + objet + participe passé : faire faire par quelqu'un d'autre." },
+    { "question": "Mets au passif : « They let us leave early. »", "choix": ["We were let leave early.", "We were allowed to leave early.", "We were let to leave early.", "We let leave early."], "reponse": 1, "explication": "Let n'a pas de passif : on emploie be allowed to." },
+    { "question": "« He is said to be rich » signifie :", "choix": ["Il dit qu'il est riche", "On dit qu'il est riche", "Il a dit qu'il était riche", "Il est devenu riche"], "reponse": 1, "explication": "Passif impersonnel : on dit que…" },
+    { "question": "Complète : « The new law … next year. »", "choix": ["will be voted", "will vote", "is voting", "votes"], "reponse": 0, "explication": "Futur passif : will be + participe passé." }
+  ],
+  "sources": [
+    { "titre": "Programme d'anglais du lycée général et technologique, annexe 4 (BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf" },
+    { "titre": "British Council LearnEnglish : passives", "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

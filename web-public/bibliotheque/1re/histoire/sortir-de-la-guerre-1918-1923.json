@@ -1,0 +1,209 @@
+{
+  "format": 1,
+  "id": "histoire/sortir-de-la-guerre-1918-1923",
+  "titre": "Sortir de la guerre : la tentative de construction d'un ordre des nations démocratiques",
+  "theme": "Thème 4 : La Première Guerre mondiale et la fin des empires européens",
+  "resume": "Le bilan de la Grande Guerre, les principes de Wilson et la SDN, les traités de paix (1919-1923) et la fin des empires multinationaux, la guerre civile russe, les réfugiés et le passeport Nansen, les enjeux de mémoire (soldat inconnu).",
+  "dureeMin": 50,
+  "motsCles": ["sortie de guerre", "bilan de la guerre", "Wilson", "quatorze points", "SDN", "traité de Versailles", "traités de paix", "fin des empires", "guerre civile russe", "passeport Nansen", "apatrides", "soldat inconnu", "mémoire"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La guerre laisse un **bilan humain et matériel** terrible : environ **10 millions de soldats morts** (dont 1,4 million de Français), des millions de blessés, de veuves et d'orphelins, des régions dévastées, des États endettés.",
+          "Le président américain **Wilson** propose un nouvel ordre international fondé sur le **droit des peuples à disposer d'eux-mêmes**, la démocratie et la **Société des Nations** (SDN, 1920).",
+          "Les **traités de paix** (1919-1923), dont le **traité de Versailles** (28 juin 1919), consacrent la **fin des empires multinationaux** (allemand, austro-hongrois, ottoman, russe) et la naissance de nouveaux États.",
+          "Mais la paix reste fragile : l'Allemagne rejette un « **Diktat** », les minorités sont nombreuses, les États-Unis refusent d'entrer à la SDN, et la Russie s'enfonce dans la **guerre civile** jusqu'en 1922, avec des interventions étrangères.",
+          "Des millions de **réfugiés** et d'**apatrides** sont protégés par le **passeport Nansen** (1922).",
+          "Les sociétés doivent faire le **deuil** : monuments aux morts, **soldat inconnu** (1920), commémorations du 11 novembre : la mémoire de la guerre est un enjeu pour les États, les anciens combattants et les familles."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les belligérants sortent-ils de la guerre, et pourquoi la tentative de construire une paix durable fondée sur un ordre de nations démocratiques reste-t-elle fragile ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "8 janvier 1918", "event": "Le président Wilson présente ses **quatorze points**." },
+          { "date": "11 novembre 1918", "event": "**Armistice** entre les Alliés et l'Allemagne." },
+          { "date": "Fin 1918", "event": "Naissance ou renaissance de nouveaux États : Tchécoslovaquie, Pologne, royaume des Serbes, Croates et Slovènes ; l'Allemagne devient une république." },
+          { "date": "18 janvier 1919", "event": "Ouverture de la **conférence de la paix** à Paris." },
+          { "date": "28 juin 1919", "event": "**Traité de Versailles** avec l'Allemagne, signé dans la galerie des Glaces." },
+          { "date": "1919-1920", "event": "Traités de Saint-Germain-en-Laye (Autriche, 1919), de Neuilly (Bulgarie, 1919), de **Trianon** (Hongrie, 1920) et de **Sèvres** (Empire ottoman, 1920)." },
+          { "date": "10 janvier 1920", "event": "Entrée en vigueur du traité de Versailles et naissance de la **Société des Nations**, installée à Genève." },
+          { "date": "11 novembre 1920", "event": "Le **soldat inconnu** est conduit sous l'Arc de Triomphe ; il y est inhumé le 28 janvier 1921." },
+          { "date": "1918-1922", "event": "**Guerre civile russe** et interventions étrangères ; victoire des bolcheviks." },
+          { "date": "5 juillet 1922", "event": "Création du **passeport Nansen** pour les réfugiés russes." },
+          { "date": "30 décembre 1922", "event": "Création de l'**URSS**." },
+          { "date": "24 juillet 1923", "event": "**Traité de Lausanne** avec la Turquie, qui remplace le traité de Sèvres ; la République turque est proclamée en octobre." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Sortie de guerre", "definition": "Période de transition entre la guerre et la paix : démobilisation, retour des soldats, deuil, reconstruction, règlement de la paix. Elle varie selon les pays (vainqueurs, vaincus, pays en révolution)." },
+          { "term": "Droit des peuples à disposer d'eux-mêmes", "definition": "Principe selon lequel chaque peuple doit pouvoir choisir librement son gouvernement et son appartenance à un État." },
+          { "term": "Société des Nations (SDN)", "definition": "Organisation internationale créée par les traités de paix (Pacte de 1919) et installée à Genève, chargée de maintenir la paix par la sécurité collective, l'arbitrage et le désarmement. Elle n'a pas d'armée." },
+          { "term": "Sécurité collective", "definition": "Principe selon lequel les États s'engagent ensemble à défendre la paix et à sanctionner un agresseur." },
+          { "term": "Réparations", "definition": "Sommes que l'Allemagne doit payer aux vainqueurs pour les dommages de guerre (fixées en 1921 à 132 milliards de marks-or)." },
+          { "term": "Diktat", "definition": "« Paix imposée » : nom donné par les Allemands au traité de Versailles, négocié sans eux." },
+          { "term": "Empire multinational", "definition": "Empire qui rassemble plusieurs peuples sous une même autorité (Autriche-Hongrie, Empire ottoman, empire russe)." },
+          { "term": "Minorité nationale", "definition": "Groupe de population qui ne partage pas la nationalité dominante de l'État où il vit (Allemands des Sudètes en Tchécoslovaquie, Hongrois en Roumanie…)." },
+          { "term": "Mandat", "definition": "Territoire (anciennes colonies allemandes, provinces arabes de l'Empire ottoman) confié par la SDN à une puissance chargée de l'administrer : Syrie et Liban à la France, Irak et Palestine au Royaume-Uni." },
+          { "term": "Réfugié", "definition": "Personne qui a fui son pays à cause de la guerre ou des persécutions et ne peut pas y retourner." },
+          { "term": "Apatride", "definition": "Personne qu'aucun État ne reconnaît comme son ressortissant : elle n'a plus de nationalité ni de papiers valables." },
+          { "term": "Mémoire", "definition": "Façon dont une société, un groupe ou une personne se souvient du passé et le commémore ; elle peut différer de l'histoire et faire l'objet d'enjeux." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Woodrow Wilson (1856-1924)", "definition": "Président des États-Unis (1913-1921), auteur des quatorze points et promoteur de la SDN ; le Sénat américain refuse pourtant de ratifier le traité de Versailles." },
+          { "term": "Georges Clemenceau (1841-1929)", "definition": "Président du Conseil français, il veut garantir la sécurité de la France et faire payer l'Allemagne." },
+          { "term": "David Lloyd George (1863-1945)", "definition": "Premier ministre britannique ; il souhaite éviter un trop grand affaiblissement de l'Allemagne." },
+          { "term": "Fridtjof Nansen (1861-1930)", "definition": "Explorateur norvégien, premier haut-commissaire de la SDN pour les réfugiés (1921), créateur du passeport qui porte son nom, prix Nobel de la paix en 1922." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Un bilan humain et matériel considérable",
+        "subtitle": "1918"
+      },
+      {
+        "type": "texte",
+        "title": "Des sociétés meurtries",
+        "text": "La guerre a tué environ **10 millions de soldats** : environ 2 millions d'Allemands, 1,7 million de Russes, **1,4 million de Français**, plus d'un million de soldats austro-hongrois, environ 900 000 soldats de l'Empire britannique… Elle a fait des millions de **blessés** et de mutilés, comme les « **gueules cassées** » au visage défiguré. Des centaines de milliers de **veuves** et d'**orphelins** (en France, les « pupilles de la Nation ») vivent dans le deuil. Les naissances ont chuté : on parlera de « classes creuses ». Les civils ont aussi beaucoup souffert (génocide des Arméniens, occupation, famines), et la **grippe espagnole** de 1918-1919 tue des millions de personnes dans le monde.\n\nLe bilan **matériel** est lourd. Le nord-est de la France et la Belgique sont dévastés : villes et villages détruits, champs ravagés, mines inondées. Les États européens sont **endettés**, surtout auprès des États-Unis, qui deviennent la première puissance économique et financière du monde. L'**inflation** ruine une partie des épargnants."
+      },
+      {
+        "type": "partie",
+        "title": "Construire la paix : les principes de Wilson et les traités",
+        "subtitle": "1918-1923"
+      },
+      {
+        "type": "texte",
+        "title": "Les principes de Wilson et la SDN",
+        "text": "Le 8 janvier 1918, le président américain **Woodrow Wilson** présente ses **quatorze points** pour une paix juste et durable : diplomatie publique (fin des accords secrets), liberté des mers et du commerce, réduction des armements, retour de l'Alsace-Moselle à la France, autonomie des peuples d'Autriche-Hongrie, Pologne indépendante avec un accès à la mer, et création d'une **association générale des nations**. Son idée centrale est le **droit des peuples à disposer d'eux-mêmes** : l'Europe doit devenir un ensemble de **nations démocratiques**.\n\nLa **Société des Nations** (SDN) est créée par le Pacte inscrit au début de chaque traité de paix ; elle s'installe à **Genève** en 1920. Elle doit garantir la paix par la **sécurité collective**, l'arbitrage des conflits et le désarmement. Mais elle est affaiblie dès sa naissance : le Sénat américain refuse de ratifier le traité de Versailles, et les **États-Unis n'y entrent pas** ; l'Allemagne vaincue et la Russie soviétique en sont d'abord exclues ; elle n'a pas d'armée."
+      },
+      {
+        "type": "texte",
+        "title": "Les traités de paix et la fin des empires",
+        "text": "La **conférence de la paix** s'ouvre à Paris en janvier 1919. Elle est dominée par les vainqueurs (Wilson, Clemenceau, Lloyd George, Orlando) ; les vaincus ne sont pas invités à négocier.\n\nLe **traité de Versailles** (28 juin 1919) impose de lourdes conditions à l'**Allemagne** : elle rend l'**Alsace-Moselle** à la France, cède la Posnanie et un « corridor » vers la mer à la Pologne, perd toutes ses **colonies** ; la Sarre est confiée à la SDN pour quinze ans ; la rive gauche du Rhin est **démilitarisée** et occupée ; son armée est limitée à **100 000 hommes**, sans aviation ni chars ; elle est déclarée **responsable** de la guerre (article 231) et doit payer des **réparations**. Les Allemands dénoncent un « Diktat ».\n\nLes autres traités démantèlent les **empires multinationaux**. L'**Autriche-Hongrie** disparaît : l'Autriche et la Hongrie deviennent de petits États (la Hongrie perd environ les deux tiers de son territoire au traité de Trianon) ; la **Tchécoslovaquie** et le royaume des Serbes, Croates et Slovènes (future Yougoslavie) naissent ; la Roumanie et l'Italie s'agrandissent ; la **Pologne** renaît avec des territoires allemands, autrichiens et russes. L'**Empire ottoman** est démembré : ses provinces arabes deviennent des **mandats** de la SDN confiés à la France et au Royaume-Uni. Le traité de Sèvres (1920), refusé par les nationalistes turcs de Mustafa Kemal, est remplacé par le **traité de Lausanne** (1923), qui reconnaît la **Turquie** et organise un échange de populations entre la Grèce et la Turquie.\n\nCet ordre nouveau est **fragile** : les frontières ne correspondent jamais parfaitement aux peuples et de nombreuses **minorités** se retrouvent dans des États qui ne sont pas les leurs ; l'Allemagne veut réviser le traité, l'Italie parle de « victoire mutilée », et le droit des peuples n'est pas appliqué aux colonies."
+      },
+      {
+        "type": "citation",
+        "text": "Les Gouvernements alliés et associés déclarent et l'Allemagne reconnaît que l'Allemagne et ses alliés sont responsables, pour les avoir causés, de toutes les pertes et de tous les dommages subis par les Gouvernements alliés et associés et leurs nationaux en conséquence de la guerre, qui leur a été imposée par l'agression de l'Allemagne et de ses alliés.",
+        "author": "Traité de Versailles, article 231 (28 juin 1919)",
+        "comment": "Cet article fonde le droit des vainqueurs à exiger des réparations. Il est vécu par les Allemands comme une humiliation et nourrit leur rejet du traité."
+      },
+      {
+        "type": "partie",
+        "title": "Des sorties de guerre difficiles",
+        "subtitle": "Révolutions, guerre civile et réfugiés"
+      },
+      {
+        "type": "texte",
+        "title": "La Russie en guerre civile et les réfugiés",
+        "text": "Tous les belligérants ne sortent pas de la guerre au même moment ni de la même façon. En Allemagne, l'empire s'effondre dans la révolution (novembre 1918) et la jeune **république de Weimar** doit écraser une insurrection révolutionnaire (janvier 1919). En Europe centrale et orientale, les violences continuent après 1918.\n\nEn **Russie**, après la prise du pouvoir par les bolcheviks et la paix de Brest-Litovsk, une **guerre civile** oppose de 1918 à 1922 les « **rouges** » bolcheviks, dont l'Armée rouge est organisée par Trotski, aux « **blancs** », partisans de l'ancien régime ou adversaires des bolcheviks. Des puissances étrangères **interviennent** contre les bolcheviks : Royaume-Uni, France, États-Unis, Japon (jusqu'en 1922 en Sibérie). La guerre civile, la terreur et la famine de 1921-1922 font des millions de morts. Les bolcheviks l'emportent et créent l'**URSS** le 30 décembre 1922.\n\nPlus d'un million de Russes fuient à l'étranger. Par un décret du **15 décembre 1921**, le pouvoir soviétique les prive de leur nationalité : ils deviennent **apatrides**, sans papiers pour circuler ou travailler. La SDN confie à **Fridtjof Nansen** la question des réfugiés : le **passeport Nansen**, créé le 5 juillet 1922, leur donne un document d'identité reconnu par de nombreux États. Il est étendu aux **Arméniens** rescapés du génocide en 1924, puis à d'autres réfugiés. Près de 450 000 passeports Nansen sont délivrés dans l'entre-deux-guerres."
+      },
+      {
+        "type": "partie",
+        "title": "Les enjeux de mémoire de la Grande Guerre",
+        "subtitle": "Deuil et commémorations"
+      },
+      {
+        "type": "texte",
+        "title": "Se souvenir des morts",
+        "text": "Le deuil est massif : presque chaque famille a perdu un proche. Les **individus et les familles** se rendent sur les champs de bataille, dans les cimetières militaires et les **ossuaires** (Douaumont près de Verdun) ; beaucoup de corps n'ont jamais été retrouvés ou identifiés.\n\nLes **États** organisent la mémoire. En France, presque toutes les communes érigent un **monument aux morts** dans les années 1920. Le **11 novembre** devient un jour férié (1922). En **1920**, la République honore un **soldat inconnu**, symbole de tous les morts sans sépulture ; le Royaume-Uni fait de même le même jour à l'abbaye de Westminster.\n\nLes **anciens combattants** se regroupent en puissantes associations qui défendent leurs droits et entretiennent le souvenir ; beaucoup deviennent **pacifistes** (« Plus jamais ça ! », la « der des ders »). Certaines mémoires restent longtemps oubliées ou disputées : soldats fusillés « pour l'exemple », soldats coloniaux, victimes civiles. En Allemagne, une partie de la population refuse la défaite et croit à la légende du « coup de poignard dans le dos »."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "Un bilan humain et matériel terrible : la paix doit empêcher une nouvelle guerre.",
+          "Wilson propose un ordre fondé sur le droit des peuples, la démocratie et la SDN.",
+          "Les traités de 1919-1923 sanctionnent les vaincus et démantèlent les empires multinationaux.",
+          "Naissance de nouveaux États-nations, mais nombreuses minorités et frontières contestées.",
+          "Frustrations : Allemagne (Diktat), Italie (« victoire mutilée »), peuples colonisés ; SDN affaiblie par l'absence des États-Unis.",
+          "En Russie, guerre civile et interventions étrangères jusqu'en 1922 : réfugiés et apatrides, passeport Nansen.",
+          "Les sociétés font le deuil : monuments aux morts, soldat inconnu, commémorations, pacifisme."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["1919-1923 : les traités de paix", "Versailles (Allemagne, 28 juin 1919), Saint-Germain-en-Laye (Autriche, 1919), Neuilly (Bulgarie, 1919), Trianon (Hongrie, 1920), Sèvres (Empire ottoman, 1920), remplacé par Lausanne (Turquie, 1923). Ils créent la SDN, redessinent la carte de l'Europe et du Moyen-Orient, imposent désarmement et réparations à l'Allemagne.", "La fin des empires multinationaux et la tentative de construire un ordre de nations démocratiques, mais une paix imposée qui laisse de nombreuses frustrations."],
+          ["1920 : le soldat inconnu et les enjeux mémoriels", "Le 10 novembre 1920, à la citadelle de Verdun, le soldat Auguste Thin choisit l'un des huit cercueils de soldats non identifiés. Le 11 novembre 1920, le cercueil est conduit sous l'Arc de Triomphe ; il y est inhumé le 28 janvier 1921. La flamme du souvenir y est allumée pour la première fois le 11 novembre 1923.", "Un lieu de mémoire national qui permet à toutes les familles de pleurer leurs morts disparus ; la mémoire de la guerre comme enjeu pour l'État, les anciens combattants et les familles."],
+          ["1922 : le passeport Nansen et le statut des apatrides", "Créé le 5 juillet 1922 à Genève, à l'initiative de Fridtjof Nansen, haut-commissaire de la SDN, pour les réfugiés russes privés de leur nationalité par le décret soviétique du 15 décembre 1921. Étendu aux Arméniens en 1924. Près de 450 000 passeports délivrés. Nansen reçoit le prix Nobel de la paix en 1922.", "Les déplacements massifs de population nés de la guerre et des révolutions, et la naissance d'une protection internationale des réfugiés et des apatrides."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « Sortir de la Grande Guerre (1918-1923) »",
+        "parts": [
+          { "title": "I. Un bilan qui oblige à repenser la paix", "points": ["A. Un bilan humain et matériel considérable", "B. Les principes de Wilson et la SDN"] },
+          { "title": "II. Les traités de paix et la fin des empires", "points": ["A. Le traité de Versailles et l'Allemagne", "B. Le démantèlement de l'Autriche-Hongrie et de l'Empire ottoman, les nouveaux États", "C. Un ordre fragile : minorités, frustrations, absence des États-Unis"] },
+          { "title": "III. Des sorties de guerre difficiles et une mémoire omniprésente", "points": ["A. La guerre civile russe, les interventions étrangères et les réfugiés (passeport Nansen)", "B. Le deuil et les enjeux de mémoire (monuments aux morts, soldat inconnu)"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Armistice (**11 novembre 1918**) ≠ traité de paix (**Versailles, 28 juin 1919**).",
+          "Le traité de Versailles ne concerne que l'**Allemagne** : chaque vaincu a son propre traité.",
+          "Wilson inspire la SDN, mais les **États-Unis n'en font jamais partie**.",
+          "Le droit des peuples à disposer d'eux-mêmes n'est **pas appliqué aux colonies** ni toujours aux vaincus.",
+          "Un apatride n'est pas seulement un réfugié : c'est une personne qui **n'a plus aucune nationalité**."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les traités suivent un ordre « V-S-N-T-S-L » : **V**ersailles, **S**aint-Germain, **N**euilly, **T**rianon, **S**èvres, **L**ausanne.",
+          "Le choix du soldat inconnu : 132e régiment, 1 + 3 + 2 = **6**, d'où le **6e cercueil**.",
+          "Trois repères, trois échelles : la **diplomatie** (traités), la **nation** (soldat inconnu), l'**individu** (passeport Nansen)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Présente le bilan humain de la Première Guerre mondiale.", "answer": "Environ 10 millions de soldats sont morts, dont environ 2 millions d'Allemands, 1,7 million de Russes et 1,4 million de Français. Des millions de blessés et de mutilés (les « gueules cassées ») restent marqués à vie. Des centaines de milliers de veuves et d'orphelins vivent dans le deuil, la natalité s'effondre. Les civils ont aussi été victimes (génocide des Arméniens, occupation, famines), et la grippe espagnole de 1918-1919 ajoute des millions de morts." },
+          { "question": "Quels sont les principes de Wilson et comment sont-ils appliqués ?", "answer": "Dans ses quatorze points (8 janvier 1918), Wilson défend la diplomatie publique, la liberté des mers et du commerce, le désarmement, le droit des peuples à disposer d'eux-mêmes et une association générale des nations. Ils inspirent la création de nouveaux États-nations (Pologne, Tchécoslovaquie…) et de la SDN. Mais leur application est limitée : frontières imparfaites et minorités, traités imposés aux vaincus, droit des peuples refusé aux colonies, et refus des États-Unis d'entrer à la SDN." },
+          { "question": "Pourquoi le traité de Versailles est-il mal accepté par l'Allemagne ?", "answer": "Il est négocié sans elle et lui est imposé (« Diktat »). Elle perd l'Alsace-Moselle, des territoires à l'est au profit de la Pologne et toutes ses colonies ; son armée est limitée à 100 000 hommes ; la rive gauche du Rhin est démilitarisée et occupée ; l'article 231 la déclare responsable de la guerre, ce qui justifie des réparations très lourdes (132 milliards de marks-or fixés en 1921). Beaucoup d'Allemands, qui ne se croient pas vaincus militairement, vivent ce traité comme une humiliation." },
+          { "question": "Explique ce qu'est le passeport Nansen et pourquoi il est créé.", "answer": "Après la révolution et la guerre civile, plus d'un million de Russes fuient leur pays. Le décret soviétique du 15 décembre 1921 les prive de leur nationalité : ils deviennent apatrides et n'ont plus de papiers. Le 5 juillet 1922, la SDN crée, à l'initiative de Fridtjof Nansen, un document d'identité reconnu par de nombreux États : le passeport Nansen. Étendu aux Arméniens en 1924, il est l'un des premiers instruments de protection internationale des réfugiés." },
+          { "question": "Question problématisée : pourquoi la paix construite entre 1919 et 1923 est-elle fragile ?", "answer": "Introduction : après un bilan terrible, les vainqueurs veulent une paix durable fondée sur un ordre de nations démocratiques. Partie 1, les fondements de la paix : principes de Wilson, SDN, traités qui créent de nouveaux États et démantèlent les empires. Partie 2, les faiblesses : paix imposée aux vaincus (Diktat), minorités nationales, frustrations italiennes et coloniales, absence des États-Unis à la SDN, Russie en guerre civile et exclue. Partie 3, des sociétés traumatisées : deuil, mémoire, pacifisme, mais aussi désir de revanche en Allemagne. Conclusion : un ordre international fragile, contesté dès les années 1930." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien de soldats environ sont morts pendant la Première Guerre mondiale ?", "choix": ["1 million", "10 millions", "30 millions", "60 millions"], "reponse": 1, "explication": "Environ 10 millions de soldats, dont 1,4 million de Français." },
+    { "question": "Quand le traité de Versailles est-il signé ?", "choix": ["11 novembre 1918", "18 janvier 1919", "28 juin 1919", "10 janvier 1920"], "reponse": 2, "explication": "Il est signé le 28 juin 1919 dans la galerie des Glaces, cinq ans jour pour jour après l'attentat de Sarajevo." },
+    { "question": "Quel pays, dont le président a inspiré la SDN, n'en fait pas partie ?", "choix": ["La France", "Le Royaume-Uni", "L'Italie", "Les États-Unis"], "reponse": 3, "explication": "Le Sénat américain refuse de ratifier le traité de Versailles." },
+    { "question": "Quel traité concerne la Hongrie ?", "choix": ["Le traité de Trianon", "Le traité de Sèvres", "Le traité de Neuilly", "Le traité de Lausanne"], "reponse": 0, "explication": "Signé en 1920, il fait perdre à la Hongrie environ les deux tiers de son territoire." },
+    { "question": "À qui est d'abord destiné le passeport Nansen (1922) ?", "choix": ["Aux soldats démobilisés", "Aux réfugiés russes devenus apatrides", "Aux diplomates de la SDN", "Aux Alsaciens-Mosellans"], "reponse": 1, "explication": "Le décret soviétique du 15 décembre 1921 a privé les émigrés russes de leur nationalité ; le passeport est étendu aux Arméniens en 1924." },
+    { "question": "Où repose le soldat inconnu français ?", "choix": ["Au Panthéon", "À l'ossuaire de Douaumont", "À la citadelle de Verdun", "Sous l'Arc de Triomphe"], "reponse": 3, "explication": "Choisi à Verdun le 10 novembre 1920, il est inhumé sous l'Arc de Triomphe le 28 janvier 1921." },
+    { "question": "Qu'est-ce qu'un mandat de la SDN ?", "choix": ["Un territoire confié par la SDN à une puissance chargée de l'administrer", "Un traité de paix", "Une armée internationale", "Un vote des peuples"], "reponse": 0, "explication": "La Syrie et le Liban sont confiés à la France, l'Irak et la Palestine au Royaume-Uni." },
+    { "question": "Quelle est l'issue de la guerre civile russe ?", "choix": ["La victoire des blancs et le retour du tsar", "Le partage de la Russie entre les Alliés", "La victoire des bolcheviks et la création de l'URSS en 1922", "L'annexion de la Russie par l'Allemagne"], "reponse": 2, "explication": "Malgré les interventions étrangères, les rouges l'emportent ; l'URSS est créée le 30 décembre 1922." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Passeport Nansen (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Passeport_Nansen" },
+    { "titre": "Tombe du Soldat inconnu en France (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Tombe_du_Soldat_inconnu_(France)" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

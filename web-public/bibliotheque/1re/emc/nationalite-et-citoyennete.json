@@ -1,0 +1,191 @@
+{
+  "format": 1,
+  "id": "emc/nationalite-et-citoyennete",
+  "titre": "Nationalité et citoyenneté : une communauté nationale ouverte",
+  "theme": "La République et la Nation",
+  "resume": "Comment devient-on français (droit du sang, droit du sol, mariage, naturalisation) ? Quels droits et devoirs donne la citoyenneté, française et européenne ? Des personnalités d'origine étrangère qui ont marqué l'histoire nationale.",
+  "dureeMin": 35,
+  "motsCles": ["nationalité", "citoyenneté", "droit du sang", "droit du sol", "naturalisation", "Code civil", "citoyenneté européenne", "Maastricht", "droits et devoirs", "Portraits de France", "communauté nationale", "intégration"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **nationalité** est le lien juridique qui rattache une personne à un État ; la **citoyenneté** est l'ensemble des **droits et devoirs** civils et politiques (voter, être élu, respecter la loi, payer l'impôt, participer à la défense).",
+          "La communauté nationale française est **ouverte** : on peut naître français (**droit du sang** : un parent français ; **double droit du sol** : né en France d'un parent lui-même né en France) ou le **devenir** (droit du sol à la majorité, mariage, **naturalisation**).",
+          "Le **Code civil** fixe ces règles : tout enfant né en France de parents étrangers devient français à sa majorité s'il réside en France et y a résidé au moins **cinq ans depuis l'âge de onze ans** (art. 21-7).",
+          "Depuis le **traité de Maastricht** (1992), tout Français est aussi **citoyen européen** : liberté de circuler et de séjourner dans l'Union, droit de vote aux élections municipales et européennes dans le pays de résidence.",
+          "De nombreuses **personnalités d'origine étrangère** ont joué un rôle important dans l'histoire nationale : Marie Curie, Joséphine Baker, Missak Manouchian, toutes trois au Panthéon."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Questionnement",
+        "text": "Comment se forme la communauté nationale française, et en quoi est-elle une communauté ouverte, prolongée par une citoyenneté européenne ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Notions",
+        "items": [
+          { "term": "Nationalité", "definition": "Lien juridique entre une personne et un État, qui donne des droits (protection, séjour) et des devoirs. Elle est inscrite dans les papiers d'identité." },
+          { "term": "Citoyenneté", "definition": "Statut qui permet de participer à la vie politique et donne des droits (vote, éligibilité, accès aux emplois publics) et des devoirs (respecter les lois, contribuer aux charges publiques, participer à la défense)." },
+          { "term": "Droit du sang", "definition": "Attribution de la nationalité par la filiation : est français l'enfant dont au moins un parent est français, quel que soit le lieu de naissance (Code civil, art. 18)." },
+          { "term": "Droit du sol", "definition": "Attribution ou acquisition de la nationalité par la naissance sur le territoire. En France : double droit du sol à la naissance (art. 19-3), droit du sol différé à la majorité (art. 21-7)." },
+          { "term": "Naturalisation", "definition": "Acquisition de la nationalité française par décision de l'État (décret), à la demande d'un étranger qui remplit certaines conditions." },
+          { "term": "Citoyenneté européenne", "definition": "Citoyenneté créée par le traité de Maastricht : elle s'ajoute à la citoyenneté nationale de tout ressortissant d'un État membre de l'Union européenne." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Comment devient-on français ?",
+        "subtitle": "Les procédures du Code civil"
+      },
+      {
+        "type": "tableau",
+        "title": "Les voies d'accès à la nationalité française",
+        "columns": ["Voie", "Conditions principales", "Fondement"],
+        "rows": [
+          ["Filiation (droit du sang)", "Au moins un parent français", "Code civil, art. 18"],
+          ["Double droit du sol", "Être né en France d'un parent lui-même né en France", "Code civil, art. 19-3"],
+          ["Naissance et résidence en France", "Né en France de parents étrangers : français automatiquement à 18 ans si l'on réside en France et qu'on y a résidé au moins 5 ans depuis l'âge de 11 ans ; possible par déclaration dès 13 ans (avec les parents) ou 16 ans", "Code civil, art. 21-7 et 21-11"],
+          ["Mariage", "Déclaration après 4 ans de mariage avec un Français, communauté de vie, connaissance suffisante du français", "Code civil, art. 21-2"],
+          ["Naturalisation par décret", "En principe 5 ans de résidence en France (réduits dans certains cas), assimilation vérifiée par un examen civique et un entretien en préfecture, niveau de français B2 pour les demandes déposées depuis le 1er janvier 2026, insertion professionnelle, absence de condamnation grave", "Code civil, art. 21-15 et suivants ; décision de l'État"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Loi",
+        "title": "Code civil, article 21-7 (version en vigueur)",
+        "text": "« Tout enfant né en France de parents étrangers acquiert la nationalité française à sa majorité si, à cette date, il a en France sa résidence et s'il a eu sa résidence habituelle en France pendant une période continue ou discontinue d'au moins cinq ans, depuis l'âge de onze ans. »",
+        "example": "Exemple : Inès est née à Lille en 2008 de parents marocains et a toujours vécu en France. À 18 ans, en 2026, elle devient automatiquement française, sans démarche. Elle aurait pu le devenir plus tôt par déclaration, dès 13 ans avec l'accord de ses parents, ou seule à partir de 16 ans."
+      },
+      {
+        "type": "texte",
+        "title": "Une tradition ouverte, mais débattue",
+        "text": "Le **droit du sol** est ancien en France. La **loi du 26 juin 1889** l'a renforcé pour intégrer les enfants des nombreux immigrés et fournir des soldats à l'armée : les enfants nés en France d'un parent étranger lui-même né en France sont français dès la naissance, et ceux nés de parents étrangers le deviennent à leur majorité.\n\nLes règles ont souvent changé. En **1993**, une loi a exigé que les jeunes nés en France de parents étrangers manifestent leur volonté de devenir français entre 16 et 21 ans ; en **1998**, l'acquisition automatique à la majorité a été rétablie. À **Mayotte**, le droit du sol est soumis depuis 2018 à des conditions plus strictes, liées au séjour régulier des parents.\n\nLa naturalisation est une **décision de l'État**, qui vérifie l'**assimilation** du demandeur à la communauté française : depuis le 1er janvier 2026, il doit réussir un **examen civique** et justifier d'un niveau de français plus élevé. Il signe la **Charte des droits et devoirs du citoyen français** et peut être accueilli lors d'une **cérémonie** en préfecture.\n\nCes règles font l'objet de débats politiques récurrents : certains veulent restreindre le droit du sol, d'autres rappellent qu'il est au cœur de la conception française d'une nation fondée sur l'adhésion à des valeurs communes."
+      },
+      {
+        "type": "partie",
+        "title": "Être citoyen : en France et en Europe",
+        "subtitle": "Droits et devoirs"
+      },
+      {
+        "type": "liste",
+        "title": "Les droits et les devoirs du citoyen français",
+        "items": [
+          "**Droits politiques** : voter dès **18 ans** (depuis 1974), être candidat aux élections, signer une pétition, adhérer à un parti ou à un syndicat.",
+          "**Droits civils** : libertés fondamentales (expression, réunion, culte), égalité devant la loi, accès aux emplois publics.",
+          "**Devoirs** : respecter les lois, contribuer aux charges publiques par l'impôt, participer à la défense (recensement à 16 ans, journée défense et citoyenneté), être juré d'assises si l'on est tiré au sort.",
+          "**Engagement** : la citoyenneté se vit aussi par l'engagement volontaire (associations, service civique, délégué de classe, conseil de la vie lycéenne, sapeur-pompier volontaire)."
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Les droits attachés à la citoyenneté européenne",
+        "items": [
+          "**Définition** : selon le traité sur le fonctionnement de l'Union européenne (art. 20), est citoyen de l'Union toute personne ayant la nationalité d'un État membre ; la citoyenneté de l'Union s'ajoute à la citoyenneté nationale et ne la remplace pas.",
+          "**Circuler et séjourner librement** dans les États membres (études, travail, retraite).",
+          "**Voter et être candidat** aux élections **municipales** et **européennes** dans l'État où l'on réside (en France, un citoyen européen élu conseiller municipal ne peut toutefois pas devenir maire ou adjoint).",
+          "**Être protégé** par les ambassades et consulats de tout autre État membre dans un pays où son propre pays n'est pas représenté.",
+          "**Participer** : pétition au Parlement européen, plainte auprès du Médiateur européen, **initiative citoyenne européenne** (un million de signatures dans au moins sept États membres pour demander une loi à la Commission)."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Ils ont fait la France",
+        "subtitle": "Des personnalités d'origine étrangère"
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques portraits",
+        "columns": ["Personnalité", "Origine", "Rôle dans l'histoire nationale"],
+        "rows": [
+          ["Marie Curie (1867-1934)", "Née à Varsovie (Pologne), française par son mariage en 1895", "Physicienne et chimiste, deux fois prix Nobel (1903 et 1911) ; entrée au Panthéon en 1995"],
+          ["Joséphine Baker (1906-1975)", "Née aux États-Unis, française par mariage en 1937", "Artiste, résistante pendant la Seconde Guerre mondiale, militante contre le racisme ; entrée au Panthéon en 2021"],
+          ["Missak Manouchian (1906-1944)", "Né dans l'Empire ottoman, rescapé du génocide arménien, réfugié en France", "Chef d'un groupe de résistants étrangers (FTP-MOI), fusillé par les nazis en 1944 ; entré au Panthéon en 2024 avec son épouse Mélinée"],
+          ["Félix Éboué (1884-1944)", "Né à Cayenne (Guyane)", "Gouverneur du Tchad, il rallie ce territoire à la France libre dès 1940 ; entré au Panthéon en 1949"]
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "À savoir",
+        "text": "En 2021, le ministère chargé de la Ville a publié le recueil « Portraits de France », qui présente **318 personnalités** issues de l'immigration et des outre-mer, de la Révolution à nos jours. Il a été conçu pour inspirer les communes qui donnent des noms aux rues, aux écoles et aux bâtiments publics, et pour montrer la diversité de ceux qui ont fait l'histoire nationale."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "En France, naître sur le sol français ne rend pas **automatiquement** français à la naissance : le droit du sol joue surtout **à la majorité** (sauf double droit du sol).",
+          "Ne confonds pas **nationalité** (lien avec un État) et **citoyenneté** (participation politique) : un mineur français a la nationalité mais ne vote pas encore.",
+          "Un citoyen européen résidant en France peut voter aux **municipales** et aux **européennes**, pas à la présidentielle ni aux législatives."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Pourquoi peut-on dire que la communauté nationale française est une communauté ouverte ?",
+            "answer": "Parce qu'on peut devenir français sans être né de parents français : par le droit du sol (double droit du sol à la naissance, acquisition à la majorité pour les enfants nés et élevés en France), par le mariage ou par la naturalisation. La nation repose sur l'adhésion à des valeurs et à des règles communes plus que sur l'origine, comme le montrent les nombreuses personnalités d'origine étrangère qui ont marqué l'histoire de France."
+          },
+          {
+            "question": "Distinguez droit du sang et droit du sol en donnant un exemple de chaque.",
+            "answer": "Droit du sang : la nationalité se transmet par la filiation ; un enfant né à Montréal d'une mère française est français (art. 18). Droit du sol : la nationalité dépend du lieu de naissance ; un enfant né à Marseille d'un père algérien lui-même né à Marseille est français dès la naissance (double droit du sol, art. 19-3) ; un enfant né à Lyon de parents étrangers devient français à 18 ans s'il a résidé en France au moins cinq ans depuis ses 11 ans (art. 21-7)."
+          },
+          {
+            "question": "Présentez trois droits liés à la citoyenneté européenne.",
+            "answer": "Circuler et séjourner librement dans les pays de l'Union ; voter et être candidat aux élections municipales et européennes dans l'État de résidence ; bénéficier de la protection consulaire de n'importe quel État membre dans un pays tiers où son pays n'est pas représenté. On peut aussi citer le droit de pétition et l'initiative citoyenne européenne."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Un enfant né à l'étranger d'un père français est-il français ?",
+      "choix": ["Non, il doit être né en France", "Oui, par le droit du sang", "Seulement à 18 ans", "Seulement après une naturalisation"],
+      "reponse": 1,
+      "explication": "Article 18 du Code civil : est français l'enfant dont l'un des parents au moins est français."
+    },
+    {
+      "question": "À quel âge un enfant né en France de parents étrangers devient-il automatiquement français, s'il remplit les conditions de résidence ?",
+      "choix": ["À la naissance", "À 13 ans", "À 18 ans", "À 21 ans"],
+      "reponse": 2,
+      "explication": "Article 21-7 : à la majorité, avec au moins cinq ans de résidence en France depuis l'âge de 11 ans."
+    },
+    {
+      "question": "Quel traité a créé la citoyenneté européenne ?",
+      "choix": ["Le traité de Rome (1957)", "Le traité de Lisbonne (2007)", "Le traité de Versailles (1919)", "Le traité de Maastricht (1992)"],
+      "reponse": 3,
+      "explication": "Signé en 1992, il est entré en vigueur le 1er novembre 1993."
+    },
+    {
+      "question": "Un Italien qui vit à Bordeaux peut voter en France à quelle élection ?",
+      "choix": ["Aux élections municipales", "À l'élection présidentielle", "Aux élections législatives", "Aux référendums nationaux"],
+      "reponse": 0,
+      "explication": "Les citoyens européens votent aux municipales et aux européennes dans leur pays de résidence."
+    },
+    {
+      "question": "Quelle durée minimale de résidence en France est en principe exigée pour demander la naturalisation ?",
+      "choix": ["1 an", "5 ans", "10 ans", "20 ans"],
+      "reponse": 1,
+      "explication": "Cinq ans en principe, avec des exceptions (deux ans après un diplôme du supérieur français, aucune durée pour un réfugié...)."
+    },
+    {
+      "question": "Quelle résistante d'origine américaine est entrée au Panthéon en 2021 ?",
+      "choix": ["Marie Curie", "Simone Veil", "Joséphine Baker", "Mélinée Manouchian"],
+      "reponse": 2,
+      "explication": "Artiste et résistante, Joséphine Baker est devenue française en 1937."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement moral et civique du CP à la terminale (BO n° 24 du 13 juin 2024)", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+    { "titre": "Code civil, article 21-7 (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039366780" },
+    { "titre": "Service-public.fr, Naturalisation française par décret", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

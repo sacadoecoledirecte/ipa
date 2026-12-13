@@ -7,16 +7,18 @@ import { Download, Monitor, PlusSquare, Share, Smartphone, X } from 'lucide-reac
 /** Liens de téléchargement (Dropbox). À mettre à jour quand une nouvelle version est publiée. */
 export const DOWNLOADS = {
   windows:
-    'https://www.dropbox.com/scl/fi/y9ho9y1tgwr13hauw5h75/Sacado-Setup-0.9.0.exe?rlkey=9i5sf67nxifq8a9629rgzpzxh&st=jdtonztw&dl=1',
+    'https://www.dropbox.com/scl/fi/wko4460fqbjympkzxhq7m/Sacado-Setup-0.10.0.exe?rlkey=vdjvgle9g631iyw3o0ae2a2dq&st=4xs3kn3u&dl=1',
   android:
-    'https://www.dropbox.com/scl/fi/spkrj6slr74opbwy4c3s6/Sacado-0.9.0.apk?rlkey=yma8sy1ccjf91gqn8oot1ygke&st=et06a58y&dl=1',
+    'https://www.dropbox.com/scl/fi/nvzfludqnnkse9axp0mlh/Sacado-0.10.0.apk?rlkey=tmp3jxpbtswqwnsflx559hsou&st=cam351r0&dl=1',
   /**
    * Appli iPhone (.ipa non signé, à installer avec AltStore ou SideStore) : dernière Release du dépôt GitHub,
    * publiée par .github/workflows/ios.yml. Lien fixe, toujours la dernière version.
    */
   ios: 'https://github.com/sacadoecoledirecte/ipa/releases/latest/download/Sacado.ipa',
-  /** Extension pour navigateur (copiée dans le site par « npm run extension »). */
-  extension: '/telechargements/Sacado-extension.zip'
+  /** Extension pour Chrome et Edge, sur le Chrome Web Store (installation en un clic). */
+  extension: 'https://chromewebstore.google.com/detail/sacado-%E2%80%93-connexion-ecoled/eccjgphjbomnpemimkfbccmicmngigae',
+  /** La même extension en fichier (Firefox, ou installation à la main), copiée dans le site par « npm run extension ». */
+  extensionZip: '/telechargements/Sacado-extension.zip'
 }
 
 /** Page d'aide : installer l'extension (ordinateur) ou l'appli (Android, iPhone). */

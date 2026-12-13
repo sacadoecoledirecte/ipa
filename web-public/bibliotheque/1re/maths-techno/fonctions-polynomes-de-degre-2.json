@@ -1,0 +1,243 @@
+{
+  "format": 1,
+  "id": "maths-techno/fonctions-polynomes-de-degre-2",
+  "titre": "Fonctions polynômes de degré 2",
+  "theme": "Analyse",
+  "resume": "Associer une parabole à ax², ax² + c ou a(x − x₁)(x − x₂), trouver l'axe de symétrie, le sommet et le tableau de variation, utiliser la forme factorisée pour les racines et le signe, sans discriminant.",
+  "dureeMin": 50,
+  "motsCles": [
+    "second degré",
+    "fonction polynôme de degré 2",
+    "parabole",
+    "axe de symétrie",
+    "sommet",
+    "maximum",
+    "minimum",
+    "racines",
+    "forme factorisée",
+    "tableau de signes",
+    "tableau de variation"
+  ],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **fonction polynôme de degré 2** s'écrit f(x) = ax² + bx + c avec a ≠ 0 ; sa courbe est une **parabole**.",
+          "Si **a > 0**, la parabole est « tournée vers le haut » : f a un **minimum** ; si **a < 0**, elle est « tournée vers le bas » : f a un **maximum**.",
+          "La parabole a un **axe de symétrie** vertical ; il passe par le **sommet**, qui donne l'extremum.",
+          "Pour trouver l'axe, on peut résoudre **f(x) = c** : ses deux solutions sont symétriques par rapport à l'axe, qui passe par leur milieu.",
+          "Sous forme factorisée **a(x − x₁)(x − x₂)**, les racines sont x₁ et x₂, l'axe est x = (x₁ + x₂)/2, et f(x) a le **signe de a à l'extérieur** des racines, le signe contraire entre elles.",
+          "Le calcul des racines par le discriminant n'est **pas** au programme : on utilise une forme factorisée ou une racine évidente."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Trois formes à reconnaître",
+        "columns": [
+          "Expression",
+          "Sommet et axe",
+          "Ce qu'on lit"
+        ],
+        "rows": [
+          [
+            "f(x) = ax²",
+            "Sommet O(0 ; 0), axe x = 0",
+            "Une seule racine, 0"
+          ],
+          [
+            "f(x) = ax² + c",
+            "Sommet (0 ; c), axe x = 0",
+            "Le sommet est sur l'axe des ordonnées"
+          ],
+          [
+            "f(x) = a(x − x₁)(x − x₂)",
+            "Axe x = (x₁ + x₂)/2",
+            "Racines x₁ et x₂ ; la parabole coupe l'axe des abscisses en ces points"
+          ]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          {
+            "term": "Racine",
+            "definition": "Nombre x tel que f(x) = 0 : abscisse d'un point où la parabole coupe l'axe des abscisses."
+          },
+          {
+            "term": "Sommet",
+            "definition": "Point de la parabole situé sur l'axe de symétrie ; son ordonnée est le maximum ou le minimum de f."
+          },
+          {
+            "term": "Forme développée",
+            "definition": "ax² + bx + c ; c est l'image de 0 (ordonnée du point d'intersection avec l'axe des ordonnées)."
+          },
+          {
+            "term": "Forme factorisée",
+            "definition": "a(x − x₁)(x − x₂) : produit de facteurs du premier degré, qui montre les racines."
+          }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Trouver l'axe de symétrie, le sommet et les variations",
+        "steps": [
+          "Résoudre f(x) = c : ax² + bx = 0, soit x(ax + b) = 0, donc x = 0 ou x = −b/a.",
+          "L'axe de symétrie passe par le milieu de ces deux nombres : x = −b/(2a). Avec une forme factorisée, on prend le milieu des racines.",
+          "Calculer l'ordonnée du sommet en remplaçant x par cette valeur dans f.",
+          "Écrire les variations selon le signe de a : pour a < 0, f croît puis décroît (maximum) ; pour a > 0, f décroît puis croît (minimum)."
+        ],
+        "example": "f(x) = −2x² + 8x + 1. f(x) = 1 donne −2x² + 8x = 0, soit −2x(x − 4) = 0 : x = 0 ou x = 4. Axe : x = 2. Sommet : f(2) = −8 + 16 + 1 = 9, donc S(2 ; 9). a = −2 < 0 : f est croissante sur ]−∞ ; 2], décroissante sur [2 ; +∞[, de maximum 9 atteint en x = 2."
+      },
+      {
+        "type": "methode",
+        "title": "Racines et signe avec la forme factorisée",
+        "steps": [
+          "Lire les racines : a(x − x₁)(x − x₂) = 0 quand x = x₁ ou x = x₂ (produit nul).",
+          "Ranger les racines dans l'ordre croissant.",
+          "Appliquer la règle : signe de a à l'extérieur des racines, signe contraire entre les racines (ou faire un tableau de signes).",
+          "Conclure avec des intervalles."
+        ],
+        "example": "g(x) = 3(x − 1)(x + 5). Racines : 1 et −5. a = 3 > 0 : g(x) > 0 sur ]−∞ ; −5[ et sur ]1 ; +∞[ ; g(x) < 0 sur ]−5 ; 1[. Axe : x = (−5 + 1)/2 = −2, sommet (−2 ; g(−2)) avec g(−2) = 3 × (−3) × 3 = −27 : minimum −27."
+      },
+      {
+        "type": "methode",
+        "title": "Vérifier une racine et factoriser",
+        "steps": [
+          "Pour vérifier qu'un nombre r est racine, calculer f(r) et constater que f(r) = 0.",
+          "Si r est racine, f(x) se factorise par (x − r) : f(x) = a(x − r)(x − s).",
+          "Trouver s par identification (par exemple avec le terme constant : a × r × s = c), puis développer pour contrôler."
+        ],
+        "example": "f(x) = x² − 5x + 6. f(2) = 4 − 10 + 6 = 0 : 2 est racine. f(x) = (x − 2)(x − s) avec 2s = 6, donc s = 3. Contrôle : (x − 2)(x − 3) = x² − 5x + 6."
+      },
+      {
+        "type": "exemple",
+        "title": "Problème : maximiser un chiffre d'affaires",
+        "statement": "Un commerçant vend un article au prix p euros (0 ≤ p ≤ 20). Il en vend 200 − 10p par semaine. Son chiffre d'affaires est R(p) = p(200 − 10p). Pour quel prix est-il maximal ?",
+        "solution": "R(p) = p(200 − 10p) = −10p(p − 20) = −10p² + 200p. Racines : 0 et 20. a = −10 < 0 : parabole tournée vers le bas, le maximum est atteint sur l'axe p = (0 + 20)/2 = 10. R(10) = 10 × (200 − 100) = 1 000. Le chiffre d'affaires est maximal, **1 000 €**, pour un prix de **10 €**."
+      },
+      {
+        "type": "exemple",
+        "title": "Problème : une trajectoire",
+        "statement": "Une balle lancée depuis un balcon a pour hauteur h(t) = −5(t + 1)(t − 3) mètres, t étant le temps en secondes (t ≥ 0). Hauteur de départ ? Hauteur maximale ? Quand touche-t-elle le sol ?",
+        "solution": "Départ : h(0) = −5 × 1 × (−3) = **15 m**. Racines : −1 et 3 ; seule t = 3 convient (t ≥ 0) : la balle touche le sol au bout de **3 s**. Axe : t = (−1 + 3)/2 = 1, et h(1) = −5 × 2 × (−2) = **20 m** : c'est la hauteur maximale (a = −5 < 0)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges classiques",
+        "items": [
+          "Dans a(x − x₁)(x − x₂), attention aux signes : (x + 5) = (x − (−5)), la racine est **−5**.",
+          "Le sommet est un maximum si a < 0 et un minimum si a > 0, pas l'inverse.",
+          "Ne pas oublier le coefficient a devant la forme factorisée : il donne le sens de la parabole et le signe.",
+          "En contexte, garder seulement les valeurs qui ont un sens (un temps ou un prix négatif est exclu)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Associer chaque fonction à sa parabole : f(x) = 2x², g(x) = −x² + 4, h(x) = (x − 1)(x − 3). Pour chacune, donner le sommet.",
+            "answer": "f : tournée vers le haut, sommet (0 ; 0). g : tournée vers le bas, sommet (0 ; 4), elle coupe l'axe des abscisses en −2 et 2. h : tournée vers le haut (a = 1), racines 1 et 3, axe x = 2, sommet (2 ; h(2)) = (2 ; −1)."
+          },
+          {
+            "question": "Étudier le signe de f(x) = −(x − 2)(x + 4).",
+            "answer": "Racines : 2 et −4. a = −1 < 0 : f(x) < 0 sur ]−∞ ; −4[ et sur ]2 ; +∞[, f(x) > 0 sur ]−4 ; 2[, f(x) = 0 en −4 et 2."
+          },
+          {
+            "question": "f(x) = x² − 6x + 5. Trouver l'axe de symétrie en résolvant f(x) = 5, puis le minimum de f.",
+            "answer": "x² − 6x = 0 donne x(x − 6) = 0 : x = 0 ou x = 6. Axe : x = 3. f(3) = 9 − 18 + 5 = −4 : minimum −4 en x = 3 (a = 1 > 0)."
+          },
+          {
+            "question": "Vérifier que 1 est racine de f(x) = 2x² + 4x − 6, puis factoriser f(x).",
+            "answer": "f(1) = 2 + 4 − 6 = 0. f(x) = 2(x − 1)(x − s) avec 2 × (−1) × (−s) = 2s = −6, donc s = −3. f(x) = 2(x − 1)(x + 3). Contrôle : 2(x² + 2x − 3) = 2x² + 4x − 6."
+          },
+          {
+            "question": "On veut un enclos rectangulaire le long d'un mur avec 40 m de grillage (trois côtés). Si x est la largeur (perpendiculaire au mur), l'aire est A(x) = x(40 − 2x). Quelle largeur donne l'aire maximale ?",
+            "answer": "A(x) = −2x(x − 20) : racines 0 et 20, a = −2 < 0. Maximum sur l'axe x = 10 : A(10) = 10 × 20 = 200 m². Largeur 10 m, longueur 20 m."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "La parabole de f(x) = −3x² + 2x + 1 est tournée :",
+      "choix": [
+        "vers le bas",
+        "vers le haut",
+        "vers la droite",
+        "ça dépend de x"
+      ],
+      "reponse": 0,
+      "explication": "a = −3 < 0 : tournée vers le bas, f a un maximum."
+    },
+    {
+      "question": "Les racines de f(x) = 2(x − 3)(x + 1) sont :",
+      "choix": [
+        "3 et 1",
+        "−3 et 1",
+        "3 et −1",
+        "2 et 3"
+      ],
+      "reponse": 2,
+      "explication": "x − 3 = 0 donne 3 ; x + 1 = 0 donne −1."
+    },
+    {
+      "question": "L'axe de symétrie de la parabole de f(x) = (x − 2)(x − 8) est :",
+      "choix": [
+        "x = 10",
+        "x = 5",
+        "x = 6",
+        "x = 16"
+      ],
+      "reponse": 1,
+      "explication": "Milieu des racines : (2 + 8)/2 = 5."
+    },
+    {
+      "question": "f(x) = x² − 4x + 7. Les solutions de f(x) = 7 sont 0 et 4. Le sommet a pour abscisse :",
+      "choix": [
+        "4",
+        "7",
+        "−2",
+        "2"
+      ],
+      "reponse": 3,
+      "explication": "Milieu de 0 et 4 : 2."
+    },
+    {
+      "question": "f(x) = (x − 1)(x − 5) est négatif :",
+      "choix": [
+        "entre 1 et 5",
+        "pour x < 1",
+        "pour x > 5",
+        "jamais"
+      ],
+      "reponse": 0,
+      "explication": "a = 1 > 0 : signe de a à l'extérieur des racines, signe contraire (négatif) entre 1 et 5."
+    },
+    {
+      "question": "Le sommet de f(x) = 3x² − 12 est :",
+      "choix": [
+        "(0 ; 3)",
+        "(2 ; 0)",
+        "(0 ; −12)",
+        "(−12 ; 0)"
+      ],
+      "reponse": 2,
+      "explication": "Forme ax² + c : sommet (0 ; c) = (0 ; −12)."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)",
+      "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A"
+    }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

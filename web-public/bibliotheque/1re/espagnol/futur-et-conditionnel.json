@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "id": "espagnol/futur-et-conditionnel",
+  "titre": "Le futur et le conditionnel",
+  "theme": "Grammaire",
+  "resume": "Former le futur simple et le conditionnel (terminaisons, douze radicaux irréguliers), les employer (projets, probabilité, politesse, conseil, futur dans le passé) et éviter le piège de cuando + futur. Tableaux et exercices corrigés.",
+  "dureeMin": 30,
+  "motsCles": ["futur", "futur simple", "conditionnel", "futur de probabilité", "cuando + subjonctif", "politesse", "radicaux irréguliers", "me gustaría"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Futur et conditionnel se forment sur l'**infinitif entier** + terminaisons : futur **é, ás, á, emos, éis, án** ; conditionnel **ía, ías, ía, íamos, íais, ían**.",
+        "Les deux temps ont les **mêmes radicaux irréguliers** : tendr-, pondr-, saldr-, vendr-, valdr-, podr-, sabr-, habr-, querr-, cabr-, dir-, har-.",
+        "Le futur sert aussi à exprimer une **probabilité** au présent : **Serán las diez** (il doit être dix heures).",
+        "Le conditionnel exprime la **politesse**, le **conseil**, le **souhait**, l'**hypothèse** et le **futur dans le passé**.",
+        "Après **cuando** (et les autres conjonctions de temps), une action future se met au **subjonctif présent**, jamais au futur : **Cuando sea mayor**, viajaré."
+      ] },
+      { "type": "tableau", "title": "Futur et conditionnel des verbes réguliers", "columns": ["Personne", "Futur (hablar)", "Conditionnel (vivir)"], "rows": [
+        ["yo", "hablaré", "viviría"],
+        ["tú", "hablarás", "vivirías"],
+        ["él, ella, usted", "hablará", "viviría"],
+        ["nosotros, as", "hablaremos", "viviríamos"],
+        ["vosotros, as", "hablaréis", "viviríais"],
+        ["ellos, ellas, ustedes", "hablarán", "vivirían"]
+      ] },
+      { "type": "tableau", "title": "Les radicaux irréguliers (futur et conditionnel)", "columns": ["Infinitif", "Radical", "Futur (yo)", "Conditionnel (yo)"], "rows": [
+        ["tener", "tendr-", "tendré", "tendría"],
+        ["poner", "pondr-", "pondré", "pondría"],
+        ["salir", "saldr-", "saldré", "saldría"],
+        ["venir", "vendr-", "vendré", "vendría"],
+        ["valer", "valdr-", "valdré", "valdría"],
+        ["poder", "podr-", "podré", "podría"],
+        ["saber", "sabr-", "sabré", "sabría"],
+        ["haber", "habr-", "habrá (il y aura)", "habría (il y aurait)"],
+        ["querer", "querr-", "querré", "querría"],
+        ["caber", "cabr-", "cabré", "cabría"],
+        ["decir", "dir-", "diré", "diría"],
+        ["hacer", "har-", "haré", "haría"]
+      ] },
+      { "type": "propriete", "label": "Emplois", "title": "Le futur", "text": "Une action à venir : El año que viene **estudiaré** en Valencia.\nUne prédiction : En 2050 **habrá** más robots que coches.\nUne **probabilité dans le présent** (supposition) : ¿Dónde está Ana? **Estará** en la biblioteca (elle doit être à la bibliothèque). **Tendrá** unos veinte años (il a sans doute une vingtaine d'années).\nPour un futur proche ou une intention, on emploie souvent **ir a + infinitif** : Voy a llamarte.", "example": "Mañana saldremos temprano: el viaje será largo y llegaremos por la noche." },
+      { "type": "propriete", "label": "Emplois", "title": "Le conditionnel", "text": "La **politesse** : ¿**Podría** usted ayudarme? ¿Te **importaría** cerrar la ventana?\nLe **conseil** : **Deberías** descansar. Yo que tú, **hablaría** con ella.\nLe **souhait** : Me **gustaría** visitar Bolivia.\nL'**hypothèse** (avec si + subjonctif imparfait) : Si tuviera tiempo, **leería** más.\nLe **futur dans le passé** : Dijo que **vendría** (il a dit qu'il viendrait).\nUne **probabilité dans le passé** : **Serían** las diez cuando llegó (il devait être dix heures).", "example": "Me dijo que me llamaría, pero no lo ha hecho. Yo que tú, le escribiría." },
+      { "type": "propriete", "label": "Règle", "title": "Cuando + subjonctif pour parler du futur", "text": "Après **cuando, en cuanto, hasta que, mientras, antes de que**, une action future se met au **subjonctif présent**, alors que le français met un futur. Le futur reste dans la proposition principale.", "example": "Cuando termine el bachillerato, iré a la universidad. (Quand je finirai le bac, j'irai à l'université.) En cuanto llegues, llámame." },
+      { "type": "attention", "title": "", "items": [
+        "**Cuando + futur** est une faute : on dit **Cuando tenga** dinero (et non cuando tendré).",
+        "**Si + futur** ou **si + conditionnel** sont des fautes : Si **tengo** tiempo, iré. Si **tuviera** tiempo, iría.",
+        "Le futur porte un **accent écrit** à toutes les personnes sauf **nosotros** (hablaremos) ; le conditionnel a **í** à toutes les personnes.",
+        "Ne confondez pas le conditionnel (**hablaría**, terminaison sur l'infinitif) avec l'imparfait des verbes en -er / -ir (**comía**, terminaison sur le radical)."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au futur : yo (tener), nosotros (hacer), ellos (decir), tú (poder), usted (salir).", "answer": "**tendré**, **haremos**, **dirán**, **podrás**, **saldrá**." },
+        { "question": "Exprimez la probabilité avec le futur : « Creo que son las once. » / « Probablemente está enfermo. »", "answer": "**Serán las once.** / **Estará enfermo.**" },
+        { "question": "Rendez la demande plus polie : « ¿Puedes repetir? » et « Quiero un café. »", "answer": "**¿Podrías repetir?** / **Querría un café** ou **Me gustaría un café.**" },
+        { "question": "Traduisez : « Quand j'aurai dix-huit ans, je passerai le permis. »", "answer": "**Cuando tenga dieciocho años, me sacaré el carné de conducir.** (cuando + subjonctif présent ; futur dans la principale.)" },
+        { "question": "Mettez au discours indirect passé : « Mi amigo dice: “Vendré mañana y te traeré el libro.” » → Mi amigo dijo que…", "answer": "**Mi amigo dijo que vendría al día siguiente y que me traería el libro.** (futur → conditionnel ; mañana → al día siguiente.)" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le futur de « hacer » à la 1re personne du singulier ?", "choix": ["haceré", "haré", "hiceré", "hacré"], "reponse": 1, "explication": "Hacer a le radical irrégulier har- : haré, harás…" },
+    { "question": "Complétez : « Cuando … mayor, seré arquitecta. »", "choix": ["seré", "soy", "sea", "sería"], "reponse": 2, "explication": "Cuando + action future = subjonctif présent : cuando sea mayor." },
+    { "question": "Que signifie « Estará en casa » dans « ¿Dónde está Luis? — Estará en casa » ?", "choix": ["Il sera à la maison demain", "Il doit être à la maison", "Il était à la maison", "Il voudrait être à la maison"], "reponse": 1, "explication": "Le futur exprime ici une supposition sur le présent." },
+    { "question": "Quelle forme est un conditionnel ?", "choix": ["tendría", "tenía", "tendrá", "tuviera"], "reponse": 0, "explication": "Tendría = radical tendr- + terminaison -ía du conditionnel." },
+    { "question": "Complétez : « Me dijo que … a las ocho. » (llegar)", "choix": ["llegará", "llegue", "llegaba", "llegaría"], "reponse": 3, "explication": "Futur dans le passé : conditionnel (llegaría)." },
+    { "question": "Quelle phrase est correcte ?", "choix": ["Si tendré tiempo, iré.", "Si tengo tiempo, iré.", "Si tendría tiempo, iría.", "Cuando tendré tiempo, iré."], "reponse": 1, "explication": "Après si (condition réelle) : présent de l'indicatif, puis futur." },
+    { "question": "Quel est le futur de « salir » avec nosotros ?", "choix": ["saliremos", "salremos", "saldremos", "salgaremos"], "reponse": 2, "explication": "Salir a le radical saldr- au futur et au conditionnel." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

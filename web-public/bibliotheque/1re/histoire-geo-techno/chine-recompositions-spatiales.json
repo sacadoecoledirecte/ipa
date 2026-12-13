@@ -1,0 +1,173 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno/chine-recompositions-spatiales",
+  "titre": "La Chine : des recompositions spatiales multiples",
+  "theme": "Géographie · Thème 4 conclusif : La Chine, des recompositions spatiales",
+  "resume": "Thème conclusif : urbanisation rapide, littoralisation et ouverture à la mondialisation, mutations des espaces ruraux, et des contrastes territoriaux de plus en plus marqués en Chine.",
+  "dureeMin": 30,
+  "motsCles": ["Chine", "urbanisation", "littoralisation", "espaces ruraux", "mingong", "hukou", "zones économiques spéciales", "Shenzhen", "Shanghai", "mondialisation", "contrastes territoriaux"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La Chine compte environ **1,4 milliard d'habitants** (1 404,9 millions fin 2025, en légère baisse depuis 2022). Elle est passée en quelques décennies d'un pays rural et fermé à une **puissance industrielle ouverte** sur le monde.",
+          "**Urbanisation** : près de **68 %** des Chinois vivent en ville fin 2025, contre moins de 20 % en 1978. Des mégapoles comme **Shanghai** ou **Shenzhen** ont surgi.",
+          "**Littoralisation** : depuis l'ouverture de **1978**, les hommes, les industries et les ports se concentrent sur la **façade littorale** de l'Est, interface avec la mondialisation.",
+          "**Mutations des espaces ruraux** : exode rural massif (les **mingong**, près de 300 millions de travailleurs migrants), mécanisation, campagnes vieillissantes, politique de revitalisation rurale.",
+          "Ces recompositions accentuent les **contrastes** : littoral riche et intérieur moins développé, villes et campagnes, malgré les politiques de rééquilibrage vers l'Ouest."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'ouverture et la croissance de la Chine depuis 1978 recomposent-elles ses territoires, des campagnes aux villes et de l'intérieur au littoral ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Repères",
+        "items": [
+          { "date": "1949", "event": "Mao Zedong proclame la République populaire de Chine." },
+          { "date": "1958", "event": "Généralisation du hukou, le permis de résidence qui attache chaque habitant à son lieu d'origine." },
+          { "date": "1978", "event": "Deng Xiaoping lance les réformes et l'ouverture du pays." },
+          { "date": "1980", "event": "Création des premières zones économiques spéciales (ZES), dont Shenzhen." },
+          { "date": "1984", "event": "Ouverture de 14 villes côtières aux investissements étrangers." },
+          { "date": "1990", "event": "Lancement de la zone de Pudong à Shanghai." },
+          { "date": "2000", "event": "Politique de développement de l'Ouest." },
+          { "date": "2001", "event": "La Chine entre à l'Organisation mondiale du commerce (OMC)." },
+          { "date": "2013", "event": "Lancement des « nouvelles routes de la soie »." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Urbanisation et littoralisation",
+        "subtitle": "Des campagnes aux villes, du repli à l'ouverture"
+      },
+      {
+        "type": "texte",
+        "title": "Une urbanisation spectaculaire tournée vers le littoral",
+        "text": "Sous Mao (1949-1976), l'économie était planifiée et le pays fermé ; le **hukou** limitait strictement les migrations des campagnes vers les villes. À partir de **1978**, **Deng Xiaoping** ouvre progressivement le pays aux capitaux étrangers. Les **zones économiques spéciales** (ZES), installées sur le littoral du Sud, attirent les entreprises étrangères grâce à une main-d'œuvre abondante et bon marché et à des avantages fiscaux.\n\n**Shenzhen**, voisine de Hong Kong, illustre cette mutation : petite ville en 1980, elle compte environ **17,6 millions d'habitants** au recensement de 2020 et est devenue un centre mondial de l'électronique et du numérique. **Shanghai** (près de 25 millions d'habitants en 2020) est la première place économique du pays et possède le premier port à conteneurs du monde.\n\nLe littoral concentre les grandes régions métropolitaines : le **delta de la rivière des Perles** (Canton, Shenzhen, Hong Kong, Macao), le **delta du Yangzi** autour de Shanghai, la région **Pékin-Tianjin**. C'est l'**interface** de la Chine avec la mondialisation : usines, ports, sièges d'entreprises, universités.\n\nL'urbanisation a été très rapide : le taux d'urbanisation atteint **67,9 %** fin 2025 selon le Bureau national des statistiques. Elle s'accompagne de constructions massives (villes nouvelles, tours, métros, lignes à grande vitesse), mais aussi de quartiers inachevés ou peu habités, d'une crise de l'immobilier depuis 2021 et de fortes pollutions."
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces ruraux en mutation",
+        "subtitle": "Exode rural et diversification"
+      },
+      {
+        "type": "liste",
+        "title": "Les campagnes chinoises se transforment",
+        "items": [
+          "**Fin des communes populaires** : au début des années 1980, les terres sont confiées aux familles paysannes, ce qui augmente la production agricole.",
+          "**Exode rural massif** : des centaines de millions de ruraux partent travailler dans les villes du littoral. Ces **mingong** (travailleurs migrants, près de 300 millions) n'ont souvent pas de hukou urbain et accèdent difficilement aux écoles, aux soins et aux logements en ville.",
+          "**Des campagnes vieillissantes** : dans de nombreux villages restent surtout les personnes âgées et des enfants élevés par leurs grands-parents.",
+          "**Modernisation agricole** : mécanisation, regroupement des terres, grandes exploitations et agro-industrie près des villes ; mais la Chine dépend des importations pour une partie de son alimentation (soja).",
+          "**Diversification** : industries rurales, tourisme rural, commerce en ligne dans certains « villages Taobao » ; périurbanisation autour des grandes villes.",
+          "**Politiques publiques** : le pouvoir a annoncé en 2021 la fin de l'extrême pauvreté et mène une politique de **revitalisation rurale** ; le hukou est progressivement assoupli dans les villes petites et moyennes."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Des contrastes territoriaux accentués",
+        "subtitle": "Littoral et intérieur"
+      },
+      {
+        "type": "tableau",
+        "title": "Une Chine à plusieurs vitesses",
+        "columns": ["Espace", "Caractéristiques", "Dynamiques"],
+        "rows": [
+          ["Façade littorale de l'Est", "Fortes densités, mégapoles, ports, industries, services, revenus élevés", "Cœur de l'économie, montée en gamme technologique, salaires en hausse"],
+          ["Chine intérieure (centre)", "Régions agricoles et industrielles, grandes villes en croissance (Wuhan, Chongqing, Chengdu)", "Accueille des usines qui quittent le littoral, mieux reliée par le train à grande vitesse"],
+          ["Ouest et marges", "Faibles densités, montagnes, déserts, minorités nationales (Tibet, Xinjiang)", "Développement de l'Ouest et nouvelles routes de la soie : infrastructures, énergie, contrôle politique fort"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Hukou", "definition": "Livret d'enregistrement de résidence qui rattache chaque Chinois à son lieu d'origine (urbain ou rural) et conditionne l'accès aux services publics." },
+          { "term": "Mingong", "definition": "Travailleurs migrants d'origine rurale employés dans les villes, souvent sans hukou urbain." },
+          { "term": "Zone économique spéciale (ZES)", "definition": "Territoire ouvert aux investissements étrangers avec des avantages fiscaux et douaniers, créé en Chine à partir de 1980." },
+          { "term": "Littoralisation", "definition": "Concentration des hommes et des activités sur les littoraux." },
+          { "term": "Interface", "definition": "Zone de contact entre deux espaces différents qui favorise les échanges (ici, entre la Chine et le reste du monde)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Réaliser un croquis de la Chine",
+        "steps": [
+          "Je trace le contour simplifié de la Chine et je place les grands repères (Pékin, Shanghai, Shenzhen-Hong Kong, Chongqing, fleuve Yangzi).",
+          "Je distingue par des **aplats de couleur** trois grands ensembles : littoral (couleur foncée), intérieur (couleur moyenne), Ouest (couleur claire).",
+          "Je place les **métropoles** (cercles proportionnels) et les **grands ports**.",
+          "Je représente les **flux** : migrations des mingong vers le littoral, flux commerciaux vers le monde, axes vers l'Ouest (routes de la soie).",
+          "J'organise la **légende** en parties qui répondent au sujet et je donne un titre."
+        ],
+        "example": "Titre : « La Chine, des recompositions spatiales multiples ». Légende : I. Un littoral ouvert sur le monde (façade littorale, mégapoles, ports, ZES). II. Des espaces intérieurs en rattrapage (métropoles de l'intérieur, axes de transport). III. Des recompositions et des contrastes (flux de migrants vers le littoral, espaces ruraux en déprise, Ouest peu peuplé relié par les routes de la soie)."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La Chine n'est plus le pays le plus peuplé du monde : l'Inde l'a dépassée en 2023 selon l'ONU.",
+          "Les mingong vivent en ville mais restent souvent considérés comme ruraux par le hukou : ne les compte pas comme des citadins « comme les autres ».",
+          "Ne réduis pas la Chine au littoral : l'intérieur se développe aussi, et de grandes métropoles comme Chongqing ou Chengdu sont loin des côtes."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Expliquez pourquoi les activités se sont concentrées sur le littoral chinois depuis 1978.",
+            "answer": "Avec l'ouverture lancée par Deng Xiaoping, l'État crée sur la côte des zones économiques spéciales (Shenzhen, 1980) puis ouvre des villes côtières (1984) aux capitaux étrangers. Le littoral est proche des routes maritimes et de Hong Kong : les firmes y installent leurs usines pour exporter. Les ports (Shanghai, premier port à conteneurs du monde) font de la façade littorale l'interface de la Chine avec la mondialisation."
+          },
+          {
+            "question": "Montrez que les espaces ruraux chinois connaissent de profondes mutations.",
+            "answer": "Les terres ont été confiées aux familles au début des années 1980 ; des centaines de millions de ruraux sont partis travailler en ville (mingong) ; les villages vieillissent ; l'agriculture se mécanise et se concentre ; de nouvelles activités apparaissent (industrie rurale, tourisme, commerce en ligne) ; l'État mène une politique de revitalisation rurale."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Qui lance l'ouverture économique de la Chine en 1978 ?",
+      "choix": ["Mao Zedong", "Xi Jinping", "Deng Xiaoping", "Sun Yat-sen"],
+      "reponse": 2,
+      "explication": "Deng Xiaoping engage les réformes et l'ouverture à partir de 1978."
+    },
+    {
+      "question": "Quelle ville, voisine de Hong Kong, est devenue une mégapole à partir d'une zone économique spéciale ?",
+      "choix": ["Shenzhen", "Pékin", "Chongqing", "Lhassa"],
+      "reponse": 0,
+      "explication": "ZES dès 1980, Shenzhen compte environ 17,6 millions d'habitants en 2020."
+    },
+    {
+      "question": "Quel est le taux d'urbanisation de la Chine fin 2025 ?",
+      "choix": ["Environ 20 %", "Environ 45 %", "Environ 90 %", "Environ 68 %"],
+      "reponse": 3,
+      "explication": "Selon le Bureau national des statistiques, il atteint 67,9 % fin 2025."
+    },
+    {
+      "question": "Comment appelle-t-on les travailleurs migrants d'origine rurale employés dans les villes chinoises ?",
+      "choix": ["Les hukou", "Les mingong", "Les danwei", "Les taikonautes"],
+      "reponse": 1,
+      "explication": "Les mingong sont près de 300 millions ; le hukou est le permis de résidence qui limite leurs droits en ville."
+    },
+    {
+      "question": "Quel espace concentre l'essentiel des activités et des richesses en Chine ?",
+      "choix": ["Les plateaux de l'Ouest", "La façade littorale de l'Est", "Les déserts du Nord", "Les montagnes du Tibet"],
+      "reponse": 1,
+      "explication": "Mégapoles, ports et industries se concentrent sur le littoral, interface avec le monde."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Bureau national des statistiques de Chine, communiqué statistique 2025", "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html" },
+    { "titre": "Hukou, glossaire (Géoconfluences, ENS de Lyon)", "url": "https://geoconfluences.ens-lyon.fr/glossaire/hukou" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

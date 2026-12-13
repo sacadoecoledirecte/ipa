@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "id": "maths-techno/fonctions-et-taux-de-variation",
+  "titre": "Fonctions de la variable réelle et taux de variation",
+  "theme": "Analyse",
+  "resume": "Modéliser une dépendance entre deux grandeurs par une fonction, lire et résoudre graphiquement f(x) = k ou f(x) < k, calculer un taux de variation, l'interpréter comme pente d'une sécante et le relier au sens de variation.",
+  "dureeMin": 40,
+  "motsCles": ["fonction", "variable réelle", "courbe représentative", "taux de variation", "sécante", "pente", "fonction monotone", "résolution graphique", "vitesse moyenne", "grandeurs inversement proportionnelles", "balayage"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Une **fonction** f associe à chaque nombre x d'un intervalle un unique nombre f(x) ; on note y = f(x) ou x ↦ f(x).",
+        "Le **taux de variation** de f entre a et b (a ≠ b) est **(f(b) − f(a)) / (b − a)** : variation de y divisée par variation de x.",
+        "C'est la **pente** (coefficient directeur) de la **sécante** à la courbe passant par les points d'abscisses a et b.",
+        "f est croissante sur un intervalle si et seulement si tous ses taux de variation y sont positifs ou nuls ; décroissante s'ils sont tous négatifs ou nuls.",
+        "Pour une fonction affine, le taux de variation est constant : c'est le coefficient directeur m."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Courbe représentative", "definition": "Ensemble des points de coordonnées (x ; f(x)) ; un point M(a ; b) est sur la courbe si et seulement si b = f(a)." },
+        { "term": "Fonction monotone", "definition": "Fonction qui est soit croissante, soit décroissante sur tout l'intervalle considéré." },
+        { "term": "Sécante", "definition": "Droite qui coupe la courbe en deux points distincts A(a ; f(a)) et B(b ; f(b))." },
+        { "term": "Grandeurs inversement proportionnelles", "definition": "Deux grandeurs x et y dont le produit est constant : y = k/x (par exemple la durée d'un trajet en fonction de la vitesse)." }
+      ] },
+      { "type": "formules", "title": "Taux de variation", "items": [
+        { "formula": "τ = (f(b) − f(a)) / (b − a)", "legend": "Taux de variation de f entre a et b : variation de f(x) par unité de x." },
+        { "formula": "Fonction carré entre x₁ et x₂", "legend": "(x₂² − x₁²)/(x₂ − x₁) = (x₂ − x₁)(x₂ + x₁)/(x₂ − x₁) = x₁ + x₂ : on utilise la factorisation de x₂² − x₁²." },
+        { "formula": "Vitesse moyenne = (d(t₂) − d(t₁)) / (t₂ − t₁)", "legend": "Si d(t) est la distance parcourue à l'instant t, le taux de variation est une vitesse moyenne." }
+      ] },
+      { "type": "methode", "title": "Calculer et interpréter un taux de variation", "steps": [
+        "Calculer f(a) et f(b).",
+        "Faire (f(b) − f(a)) / (b − a).",
+        "Interpréter : signe (la fonction monte ou descend entre a et b), valeur (pente de la sécante), unité (unité de y par unité de x)."
+      ], "example": "f(x) = x² entre 1 et 3 : (9 − 1)/(3 − 1) = 8/2 = 4. La sécante passant par (1 ; 1) et (3 ; 9) a pour coefficient directeur 4. On retrouve x₁ + x₂ = 1 + 3 = 4." },
+      { "type": "exemple", "title": "Vitesse moyenne d'un objet en chute", "statement": "Un objet lâché sans vitesse parcourt d(t) = 5t² mètres en t secondes (modèle simplifié). Calculer sa vitesse moyenne entre t = 1 et t = 3, puis entre t = 3 et t = 4.", "solution": "Entre 1 et 3 : (d(3) − d(1))/(3 − 1) = (45 − 5)/2 = **20 m/s**. Entre 3 et 4 : (80 − 45)/1 = **35 m/s**. Le taux de variation augmente : l'objet accélère." },
+      { "type": "methode", "title": "Résoudre graphiquement une équation ou une inéquation", "steps": [
+        "Pour f(x) = k : tracer la droite horizontale y = k et lire les abscisses des points d'intersection avec la courbe.",
+        "Pour f(x) < k : lire les abscisses des points de la courbe situés strictement sous la droite ; pour f(x) > k, au-dessus.",
+        "Écrire les solutions sous forme d'ensemble ou d'intervalles, en faisant attention aux crochets.",
+        "Rappeler que la lecture graphique donne des valeurs **approchées**."
+      ], "example": "La courbe de f sur [0 ; 8] monte de (0 ; 1) à (4 ; 9) puis redescend jusqu'à (8 ; 1) et coupe la droite y = 5 en x = 2 et x = 6. Solutions de f(x) = 5 : {2 ; 6}. Solutions de f(x) > 5 : ]2 ; 6[." },
+      { "type": "texte", "title": "Modéliser par une fonction", "text": "Dans de nombreuses situations, une grandeur dépend d'une autre : un coût dépend de la quantité produite, une hauteur de marée dépend de l'heure, un prix d'envoi dépend du poids. La variable n'est pas toujours appelée x : on rencontre t pour un temps, q pour une quantité, v pour une vitesse.\n\nPour un trajet de 120 km, la durée t (en h) en fonction de la vitesse moyenne v (en km/h) est t = 120/v : quand la vitesse double, la durée est divisée par deux. Durée et vitesse sont **inversement proportionnelles**, leur produit vaut toujours 120." },
+      { "type": "propriete", "label": "Propriété", "title": "Signe du taux de variation et monotonie", "text": "Sur un intervalle I : f est croissante si et seulement si, pour tous a et b distincts de I, le taux de variation entre a et b est positif ou nul ; f est décroissante si et seulement s'il est toujours négatif ou nul. La notion de nombre dérivé, introduite ensuite, prolonge cette idée quand b se rapproche de a.", "example": "La fonction affine f(x) = −2x + 7 a un taux de variation égal à −2 entre deux réels quelconques : elle est décroissante sur ℝ." },
+      { "type": "code", "title": "Approcher une solution par balayage", "language": "python", "code": "def balayage(pas):\n    x = 1\n    while x * x < 2:\n        x = x + pas\n    return x\n\nprint(balayage(0.1))   # environ 1.5 : la solution est entre 1.4 et 1.5\nprint(balayage(0.01))  # environ 1.42 : la solution est entre 1.41 et 1.42", "explanation": "On cherche la solution positive de x² = 2. En partant de 1, on avance d'un pas tant que x² < 2. Le résultat est la première valeur pour laquelle x² ≥ 2 : la solution (√2 ≈ 1,414) est entre cette valeur moins un pas et cette valeur. Plus le pas est petit, plus l'encadrement est précis." },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "Dans le taux de variation, garder le même ordre en haut et en bas : (f(b) − f(a)) / (b − a).",
+        "Le taux de variation entre a et b donne une **moyenne** : la fonction peut monter puis descendre entre a et b.",
+        "Les solutions d'une inéquation graphique sont des valeurs de **x**, pas de y.",
+        "Une lecture graphique est approchée : on l'écrit avec « environ » si les points ne tombent pas sur le quadrillage."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Calculer le taux de variation de g(x) = x³ entre 1 et 2.", "answer": "(g(2) − g(1))/(2 − 1) = (8 − 1)/1 = 7." },
+        { "question": "Un coût de production est C(q) = 0,5q² + 10q + 200 euros pour q objets. Calculer le taux de variation entre q = 10 et q = 20 et l'interpréter.", "answer": "C(10) = 50 + 100 + 200 = 350 ; C(20) = 200 + 200 + 200 = 600. Taux : (600 − 350)/10 = 25. Entre 10 et 20 objets, chaque objet supplémentaire coûte en moyenne 25 €." },
+        { "question": "Le point A(3 ; 10) est-il sur la courbe de f(x) = x² + 1 ? Et B(−2 ; 5) ?", "answer": "f(3) = 10 : A est sur la courbe. f(−2) = 5 : B aussi." },
+        { "question": "Pour 120 km, durée t = 120/v. Calculer t pour v = 60 km/h et v = 90 km/h. Le taux de variation de t entre 60 et 90 est-il positif ou négatif ?", "answer": "t(60) = 2 h ; t(90) = 4/3 h ≈ 1 h 20 min. Taux : (4/3 − 2)/(90 − 60) = (−2/3)/30 = −1/45 : négatif, la durée diminue quand la vitesse augmente." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Le taux de variation de f entre a et b est :", "choix": ["(b − a)/(f(b) − f(a))", "(f(b) − f(a))/(b − a)", "f(b) − f(a)", "f(b)/f(a)"], "reponse": 1, "explication": "Variation de f(x) divisée par variation de x." },
+    { "question": "Taux de variation de f(x) = x² entre 2 et 5 :", "choix": ["7", "3", "21", "10,5"], "reponse": 0, "explication": "(25 − 4)/3 = 7, et aussi 2 + 5 = 7." },
+    { "question": "Le taux de variation s'interprète graphiquement comme :", "choix": ["l'aire sous la courbe", "l'ordonnée à l'origine", "la pente de la sécante", "la longueur de la courbe"], "reponse": 2, "explication": "C'est le coefficient directeur de la droite passant par les deux points." },
+    { "question": "Si d(t) est une distance en mètres et t un temps en secondes, le taux de variation de d est :", "choix": ["une accélération", "une distance", "une durée", "une vitesse moyenne en m/s"], "reponse": 3, "explication": "Variation de distance divisée par variation de temps." },
+    { "question": "Une fonction dont tous les taux de variation sont négatifs sur I est :", "choix": ["décroissante sur I", "croissante sur I", "constante", "négative"], "reponse": 0, "explication": "Le signe du taux de variation donne le sens de variation." }
+  ],
+  "sources": [
+    { "titre": "Programme de mathématiques de 1re technologique (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602918A" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

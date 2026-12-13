@@ -789,6 +789,10 @@ export type PlatformKind = 'desktop' | 'web' | 'android' | 'ios'
 /** API exposée à l'interface (window.ed) : par le préchargement d'Electron, ou par src/web. */
 export interface EdApi {
   platform: PlatformKind
+  /** Appli Windows : la clé qui chiffre l'école reliée au compte Sacado (le reste se fait dans le processus principal). */
+  schoolLink?: {
+    setKey(v: { k: string; at: number } | null): Promise<AuthStatus>
+  }
   auth: {
     status(): Promise<AuthStatus>
     login(username: string, password: string, remember: boolean): Promise<AuthStatus>

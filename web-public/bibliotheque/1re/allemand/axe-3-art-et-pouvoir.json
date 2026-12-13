@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "id": "allemand/axe-3-art-et-pouvoir",
+  "titre": "Axe 3 : Art et pouvoir",
+  "theme": "Axes culturels",
+  "resume": "L'art au service des dictatures allemandes, la littérature engagée, la satire et le cabaret, les artistes en exil sous le IIIe Reich : vocabulaire traduit, repères culturels vérifiés (Riefenstahl, Brecht, Biermann, Pfeffermühle, Juli Zeh), structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["art et pouvoir", "Propaganda", "Zensur", "Exil", "Bücherverbrennung", "entartete Kunst", "Leni Riefenstahl", "Bertolt Brecht", "Wolf Biermann", "Kabarett", "Satire", "Thomas Mann", "Juli Zeh", "Exilliteratur"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En Allemagne, où se sont succédé des régimes autoritaires et deux dictatures (le **IIIe Reich** et la **RDA**), l'art a été **instrumentalisé** par le pouvoir, mais aussi **mobilisé contre** lui.",
+        "Quatre objets d'étude possibles : l'**artiste au service du pouvoir** ; **Literatur & Politik** (les auteurs prennent la parole) ; **Ermutigung!** (la contestation par le cabaret et la chanson, des années 1930 à nos jours) ; **Schaffende Emigration?** (les artistes en exil sous le IIIe Reich).",
+        "Repères à connaître : l'autodafé du **10 mai 1933**, l'exposition « **Entartete Kunst** » (1937), **Leni Riefenstahl**, **Thomas Mann** et **Bertolt Brecht** en exil, l'expulsion de **Wolf Biermann** hors de RDA (1976), le cabaret **Die Pfeffermühle**, **Juli Zeh** aujourd'hui.",
+        "Pour en parler : le **passif** (Die Bücher wurden verbrannt), le **prétérit** des verbes forts, **müssen / dürfen** au passé (Er musste fliehen, er durfte nicht mehr schreiben) et **zwar … aber** pour nuancer."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**Kann Kunst frei sein, wenn der Staat sie kontrolliert?** Les dictatures ont utilisé films, affiches, architecture et littérature pour leur propagande ; d'autres artistes ont résisté par la satire, la chanson ou l'exil. Aujourd'hui encore, écrivains et humoristes interviennent dans le débat démocratique." },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Wortschatz" },
+      { "type": "definitions", "title": "Art officiel et propagande", "items": [
+        { "term": "die Propaganda / der Propagandafilm", "definition": "la propagande / le film de propagande. **Der Propaganda dienen** : servir la propagande." },
+        { "term": "die Zensur / zensieren", "definition": "la censure / censurer. **Verbieten (verbot, verboten)** : interdire." },
+        { "term": "der Künstler (-) / die Künstlerin (-nen)", "definition": "l'artiste. **Der Regisseur** : le réalisateur ; **der Schriftsteller** : l'écrivain ; **der Maler** : le peintre ; **der Bildhauer** : le sculpteur." },
+        { "term": "die Bücherverbrennung", "definition": "l'autodafé (le fait de brûler des livres en public)." },
+        { "term": "die entartete Kunst", "definition": "« l'art dégénéré » : nom donné par les nazis à l'art moderne qu'ils persécutaient (expressionnisme, abstraction…)." },
+        { "term": "der sozialistische Realismus", "definition": "le réalisme socialiste : style officiel imposé en RDA (héros positifs, travailleurs, avenir radieux)." },
+        { "term": "staatlich gefördert", "definition": "soutenu, subventionné par l'État." },
+        { "term": "die Gleichschaltung", "definition": "la mise au pas : contrôle de toute la société (presse, culture, associations) par le régime nazi dès 1933." }
+      ] },
+      { "type": "definitions", "title": "Contestation et exil", "items": [
+        { "term": "das Kabarett", "definition": "le cabaret politique : chansons et sketchs satiriques. **Die Satire** : la satire ; **über etwas spotten** : se moquer de quelque chose." },
+        { "term": "die Karikatur (-en)", "definition": "la caricature. **Der Karikaturist** : le caricaturiste." },
+        { "term": "die Meinungsfreiheit", "definition": "la liberté d'opinion. **Die Kunstfreiheit** : la liberté de l'art (garantie par l'art. 5 du Grundgesetz)." },
+        { "term": "sich auf/lehnen gegen + acc.", "definition": "se révolter contre. **Kunst als Protest** : l'art comme protestation." },
+        { "term": "ins Exil gehen / im Exil leben", "definition": "partir en exil / vivre en exil. **Der Exilant** : l'exilé ; **die Exilliteratur** : la littérature de l'exil." },
+        { "term": "die Heimat verlassen / fliehen", "definition": "quitter son pays / fuir. **Verfolgt werden** : être persécuté." },
+        { "term": "aus/bürgern", "definition": "déchoir de sa nationalité, expulser (Biermann wurde 1976 ausgebürgert). **Die Staatsangehörigkeit verlieren** : perdre sa nationalité." },
+        { "term": "engagiert / sich ein/setzen für + acc.", "definition": "engagé / s'engager pour. **Der offene Brief** : la lettre ouverte." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Das muss man wissen" },
+      { "type": "definitions", "title": "L'art au service des dictatures", "items": [
+        { "term": "Joseph Goebbels", "definition": "Ministre de la Propagande (« ministère du Reich à l'Éducation du peuple et à la Propagande ») à partir de mars 1933. Les artistes doivent appartenir à la **Chambre de la culture du Reich** pour travailler : les Juifs et les opposants en sont exclus." },
+        { "term": "Le 10 mai 1933", "definition": "Des étudiants nazis brûlent des milliers de livres sur l'Opernplatz de Berlin (aujourd'hui Bebelplatz) et dans d'autres villes : Heine, Marx, Freud, Kästner, Tucholsky, Remarque… Un mémorial de Micha Ullman (une bibliothèque vide sous une plaque de verre) le rappelle." },
+        { "term": "« Entartete Kunst » (1937)", "definition": "À Munich, les nazis exposent pour les ridiculiser des œuvres modernes confisquées (Otto Dix, George Grosz, Ernst Ludwig Kirchner, Paul Klee, Max Beckmann…), au moment où s'ouvre la « Grande exposition d'art allemand », art officiel héroïque." },
+        { "term": "Leni Riefenstahl (1902-2003)", "definition": "Danseuse, actrice puis réalisatrice : **Triumph des Willens** (1935, sur le congrès du parti nazi à Nuremberg) et **Olympia** (1938, sur les Jeux de Berlin de 1936). Talent technique incontestable mis au service du régime ; elle nia toute responsabilité jusqu'à sa mort." },
+        { "term": "Gottfried Benn", "definition": "Poète expressionniste qui soutient le régime en 1933, prend ses distances dès le milieu des années 1930, puis se voit interdit de publication (1938)." },
+        { "term": "En RDA", "definition": "Le **réalisme socialiste** est imposé. **Bertolt Brecht** revient à Berlin-Est en 1949 et y fonde le **Berliner Ensemble** avec Helene Weigel ; **Anna Seghers** préside l'Union des écrivains. Tous deux sont partagés entre loyauté et critique. Le film **Das Leben der Anderen** (2006, Oscar 2007) montre la surveillance d'un dramaturge par la Stasi." }
+      ] },
+      { "type": "definitions", "title": "Contester par l'art", "items": [
+        { "term": "Die Pfeffermühle", "definition": "Cabaret antinazi fondé à Munich le 1er janvier 1933 par **Erika et Klaus Mann** avec l'actrice Therese Giehse. Il continue en exil à Zurich à partir de 1933 et joue dans plusieurs pays d'Europe." },
+        { "term": "Kurt Tucholsky", "definition": "Journaliste et satiriste de la république de Weimar. En 1919, il répond à la question « Was darf die Satire? » : « Alles. » Ses livres sont brûlés en 1933." },
+        { "term": "Wolf Biermann", "definition": "Chanteur et poète communiste critique, interdit de scène en RDA. En **novembre 1976**, après un concert à Cologne, il est **déchu de sa nationalité** et ne peut plus rentrer. De nombreux artistes protestent ; certains quittent ensuite la RDA. Une de ses chansons s'intitule **Ermutigung** (« Encouragement »)." },
+        { "term": "La satire aujourd'hui", "definition": "La **heute-show** (ZDF, depuis 2009, avec Oliver Welke) et **ZDF Magazin Royale** (Jan Böhmermann) se moquent des puissants. En 2016, un poème satirique de Böhmermann contre le président turc Erdoğan provoque une crise diplomatique ; le délit d'offense à un chef d'État étranger (§ 103) est supprimé en 2018." },
+        { "term": "Juli Zeh", "definition": "Romancière et juriste (née en 1974), juge à la Cour constitutionnelle du Land de Brandebourg. Ses romans interrogent la démocratie : **Corpus Delicti** (2009, une dictature de la santé), **Unterleuten** (2016), **Über Menschen** (2021)." },
+        { "term": "Daniel Kehlmann", "definition": "Son roman **Lichtspiel** (2023) raconte le réalisateur G. W. Pabst, revenu travailler dans l'Allemagne nazie : jusqu'où un artiste peut-il se compromettre ?" }
+      ] },
+      { "type": "definitions", "title": "L'exil sous le IIIe Reich", "items": [
+        { "term": "Thomas Mann", "definition": "Prix Nobel de littérature (1929), il ne rentre pas en Allemagne après 1933 : Suisse, puis États-Unis. Pendant la guerre, il s'adresse aux Allemands à la radio de la BBC (« Deutsche Hörer! »). Son frère **Heinrich Mann** s'exile aussi." },
+        { "term": "Bertolt Brecht", "definition": "Il fuit en 1933 : Danemark (Svendborg), Suède, Finlande, puis États-Unis (1941-1947). En exil, il écrit **Mutter Courage und ihre Kinder** et **Leben des Galilei**." },
+        { "term": "Stefan Zweig", "definition": "Écrivain autrichien juif, exilé à Londres puis au Brésil, où il se suicide en 1942. **Die Welt von Gestern** (posthume) est un adieu à l'Europe d'avant." },
+        { "term": "Anna Seghers", "definition": "Exilée en France puis au Mexique. **Transit** raconte l'attente des réfugiés à Marseille en 1940 ; Christian Petzold l'a adapté au cinéma en 2018. **Das siebte Kreuz** (1942) raconte l'évasion de prisonniers d'un camp." },
+        { "term": "Sanary-sur-Mer", "definition": "Ce village du Var accueille dans les années 1930 de nombreux écrivains allemands exilés (Lion Feuchtwanger, Thomas Mann l'été 1933…) : on l'a surnommé « capitale de la littérature allemande en exil »." }
+      ] },
+      { "type": "citation", "text": "Dort, wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.", "author": "Heinrich Heine, Almansor (1821)", "comment": "Écrite plus d'un siècle avant les autodafés nazis, cette phrase est gravée près du mémorial de la Bebelplatz à Berlin. Heine, poète juif d'origine, faisait partie des auteurs brûlés en 1933." },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Nützliche Strukturen" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["présenter un fait historique", "passif prétérit (wurde + participe II)", "Am 10. Mai 1933 **wurden** Tausende von Büchern **verbrannt**."],
+        ["dire une contrainte passée", "musste / durfte nicht + infinitif", "Brecht **musste** 1933 **fliehen**. Biermann **durfte** in der DDR nicht mehr **auftreten**."],
+        ["nuancer un jugement", "zwar … aber …", "Leni Riefenstahl war **zwar** eine begabte Regisseurin, **aber** sie hat ihre Kunst in den Dienst des Regimes gestellt."],
+        ["exprimer une intention", "um … zu + infinitif", "Goebbels nutzte das Kino, **um** die Menschen **zu** manipulieren."],
+        ["préciser qui", "relative", "Die Künstler, **die** ins Exil **gingen**, verloren ihr Publikum."],
+        ["imaginer le passé autrement", "wenn + subjonctif II passé", "**Wenn** Thomas Mann in Deutschland **geblieben wäre**, **hätte** er nicht frei schreiben **können**."]
+      ] },
+      { "type": "methode", "title": "Analyser une affiche de propagande ou une caricature", "steps": [
+        "Je présente le document : nature, auteur (s'il est connu), date, pays, contexte politique (Das Plakat stammt aus dem Jahr …).",
+        "Je décris l'image : personnages, symboles, couleurs, composition (Im Zentrum steht … / Oben links …).",
+        "Je lis le texte (slogan, légende) et je repère le public visé (Das Plakat richtet sich an …).",
+        "J'explique les procédés et l'effet recherché : idéaliser, faire peur, ridiculiser (Der Künstler will … zeigen / Die Farben wirken …).",
+        "Je conclus sur la fonction du document : propagande ou contestation ? Et je donne mon avis argumenté."
+      ], "example": "Document imaginé : une affiche de RDA montrant des ouvriers souriants devant une usine. → Das Plakat stammt aus der DDR der 50er Jahre. Im Zentrum stehen drei Arbeiter, die lächeln und in die Zukunft schauen. Die Farben sind hell und fröhlich. Das Plakat richtet sich an die Bevölkerung: Es soll zeigen, dass der Sozialismus allen Menschen ein besseres Leben bringt. Es ist ein typisches Beispiel für den sozialistischen Realismus. Meiner Meinung nach ist das Propaganda, weil die Realität idealisiert wird." },
+      { "type": "attention", "title": "", "items": [
+        "**Verbrennen**, **verbieten**, **verfolgen** : le préfixe **ver-** est inséparable, donc pas de ge- au participe : verbrannt, verboten, verfolgt.",
+        "Passif : **wurde** + participe II (un événement) ≠ **war** + participe II (un état) : Das Buch wurde 1933 verboten (on l'interdit) / Das Buch war verboten (il était interdit).",
+        "**Der Künstler** (l'artiste) ≠ **künstlich** (artificiel) ; **die Kunst** (l'art) ≠ **die Kunde** (la nouvelle, vieilli).",
+        "La RDA n'est pas le IIIe Reich : les deux régimes sont des dictatures, mais le programme rappelle qu'ils **ne peuvent être confondus**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au passif : « Die Nazis verbrannten 1933 Tausende von Büchern. »", "answer": "**1933 wurden Tausende von Büchern (von den Nazis) verbrannt.** Wurden (pluriel) + participe II ; l'agent avec von + datif." },
+        { "question": "Traduisez : « Beaucoup d'artistes ont dû quitter l'Allemagne après 1933. »", "answer": "**Viele Künstler mussten Deutschland nach 1933 verlassen.** Au passé, le verbe de modalité se met de préférence au prétérit (mussten)." },
+        { "question": "Complétez avec le pronom relatif : « Leni Riefenstahl war eine Regisseurin, … Propagandafilme für die Nazis drehte. »", "answer": "**die** : antécédent féminin (eine Regisseurin), sujet de la relative, donc nominatif féminin. Le verbe drehte va à la fin." },
+        { "question": "Expliquez en allemand ce que les nazis appelaient « entartete Kunst ».", "answer": "Exemple : **So nannten die Nazis moderne Kunst, die ihnen nicht gefiel, zum Beispiel die Bilder von Otto Dix oder Paul Klee. 1937 wurde in München eine Ausstellung organisiert, um diese Kunst lächerlich zu machen. Viele Künstler durften nicht mehr arbeiten.**" },
+        { "question": "Qui était Wolf Biermann et que lui est-il arrivé en 1976 ? Répondez en allemand en deux phrases.", "answer": "**Wolf Biermann war ein Liedermacher, der die DDR-Regierung kritisierte. 1976 wurde er nach einem Konzert in Köln ausgebürgert und durfte nicht mehr in die DDR zurück.**" },
+        { "question": "Expression écrite (10 à 12 lignes) : « Was darf die Satire? Alles. » (Tucholsky). Êtes-vous d'accord ?", "answer": "Plan possible : introduction (Tucholsky, 1919, la satire contre les puissants) ; oui, la satire est nécessaire en démocratie (Pfeffermühle contre les nazis, heute-show, Kunstfreiheit) ; mais des limites possibles (respect des personnes, conflit Böhmermann 2016) ; conclusion personnelle avec zwar … aber. Utilisez le passif et des connecteurs (einerseits, andererseits, deshalb)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que s'est-il passé le 10 mai 1933 à Berlin ?", "choix": ["L'ouverture de l'exposition « Entartete Kunst »", "Un autodafé de livres", "La fondation du Berliner Ensemble", "Le premier spectacle de la Pfeffermühle"], "reponse": 1, "explication": "Des étudiants nazis ont brûlé des milliers de livres d'auteurs juifs, de gauche ou pacifistes." },
+    { "question": "Quel film Leni Riefenstahl a-t-elle tourné sur les Jeux olympiques de Berlin ?", "choix": ["Metropolis", "Triumph des Willens", "Das Leben der Anderen", "Olympia"], "reponse": 3, "explication": "Olympia (1938) ; Triumph des Willens (1935) porte sur le congrès nazi de Nuremberg." },
+    { "question": "Qui a fondé le cabaret antinazi « Die Pfeffermühle » ?", "choix": ["Erika et Klaus Mann", "Bertolt Brecht et Helene Weigel", "Kurt Tucholsky", "Wolf Biermann"], "reponse": 0, "explication": "Erika et Klaus Mann, avec Therese Giehse, à Munich le 1er janvier 1933 ; le cabaret a continué en exil." },
+    { "question": "Que signifie « ausgebürgert werden » ?", "choix": ["Être naturalisé", "Être élu maire", "Être déchu de sa nationalité", "Être arrêté"], "reponse": 2, "explication": "Wolf Biermann a été ausgebürgert par la RDA en 1976." },
+    { "question": "Dans quel pays Thomas Mann a-t-il vécu la plus grande partie de son exil pendant la guerre ?", "choix": ["Aux États-Unis", "En URSS", "Au Mexique", "En Turquie"], "reponse": 0, "explication": "Après la Suisse, il s'installe aux États-Unis en 1938 et s'adresse aux Allemands par la BBC." },
+    { "question": "Complétez : « Viele Bücher … 1933 verbrannt. »", "choix": ["werden", "wurde", "wurden", "worden"], "reponse": 2, "explication": "Passif prétérit au pluriel : wurden + participe II." },
+    { "question": "Quel style artistique était imposé en RDA ?", "choix": ["L'expressionnisme", "Le réalisme socialiste", "Le romantisme", "Le Bauhaus"], "reponse": 1, "explication": "Le réalisme socialiste glorifiait le travail et l'avenir socialiste." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Allemand, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65234/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

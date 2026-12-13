@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "anglais",
+  "nom": "Anglais",
+  "court": "An",
+  "niveau": "1re",
+  "voies": ["generale", "technologique"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": {
+    "titre": "Programme d'anglais du lycée général et technologique (arrêté du 5 mai 2025, BO n° 22 du 29 mai 2025), en 1re dès la rentrée 2026",
+    "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A"
+  },
+  "chapitres": [
+    "identites-et-echanges",
+    "diversite-et-inclusion",
+    "art-et-pouvoir",
+    "innovations-scientifiques-et-responsabilite",
+    "etre-humain-et-nature",
+    "aires-anglophones-americaines",
+    "methode-comprehension-ecrit",
+    "methode-comprehension-oral",
+    "methode-expression-ecrite",
+    "methode-expression-orale",
+    "grammaire-present-et-futur",
+    "grammaire-preterit-et-past-perfect",
+    "grammaire-present-perfect",
+    "grammaire-modaux",
+    "grammaire-voix-passive",
+    "grammaire-hypothese-souhait-regret",
+    "grammaire-gerondif-et-infinitif",
+    "grammaire-groupe-nominal",
+    "grammaire-comparatifs-superlatifs",
+    "grammaire-propositions-relatives",
+    "grammaire-discours-indirect",
+    "grammaire-connecteurs-et-mise-en-relief",
+    "grammaire-phrasal-verbs-et-questions"
+  ]
+}

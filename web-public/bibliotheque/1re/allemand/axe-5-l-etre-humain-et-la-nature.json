@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "id": "allemand/axe-5-l-etre-humain-et-la-nature",
+  "titre": "Axe 5 : L'être humain et la nature",
+  "theme": "Axes culturels",
+  "resume": "La nature en Allemagne, du romantisme à l'écologie politique : nature en ville (Schrebergärten, Tempelhofer Feld), parcs nationaux et Humboldt, les Verts et l'Energiewende, la culture du corps libre. Vocabulaire, repères vérifiés, structures et exercices.",
+  "dureeMin": 45,
+  "motsCles": ["l'être humain et la nature", "Romantik", "Caspar David Friedrich", "Naturschutz", "Nationalpark", "Humboldt", "Schrebergarten", "Tempelhofer Feld", "Die Grünen", "Energiewende", "Atomausstieg", "FKK", "Wald"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Refuge des **romantiques**, utopie des mouvements de jeunesse et de la **Lebensreform** qui fuyaient la ville industrielle, la nature est en Allemagne un **motif culturel et politique** à l'origine d'une défense précoce de l'environnement.",
+        "Quatre objets d'étude possibles : **Parks, Schrebergärten, Datschen** (la nature dans la ville) ; **Naturdenkmäler, Naturschutzgebiete** (les espaces protégés, une invention allemande ?) ; **Die Grünen** (la nature, enjeu politique) ; **Freie Körperkultur** (la culture du corps libre).",
+        "Repères à connaître : **Caspar David Friedrich**, **Alexander von Humboldt**, le premier parc national (**Bayerischer Wald**, 1970), la fondation des **Grünen** (1980), l'**Energiewende** et la sortie du nucléaire (2023), le **Tempelhofer Feld** (référendum de 2014).",
+        "Pour en parler : le **passif avec modal** (Die Natur muss geschützt werden), **anstatt … zu / ohne … zu**, **es ist höchste Zeit, dass …** et le **subjonctif II** pour proposer."
+      ] },
+      { "type": "encadre", "label": "Problématique", "text": "**Ist die Natur für die Deutschen ein Zufluchtsort oder ein politisches Kampffeld?** La forêt des contes, la mer de nuages de Friedrich, les jardins ouvriers, les parcs nationaux, le parti des Verts : la relation à la nature dit beaucoup de l'identité allemande. Mais le pays est-il vraiment un modèle écologique ?" },
+      { "type": "partie", "title": "Vocabulaire de l'axe", "subtitle": "Wortschatz" },
+      { "type": "definitions", "title": "La nature et le sentiment de la nature", "items": [
+        { "term": "die Landschaft (-en)", "definition": "le paysage. **Die Berge, das Meer, der See** : les montagnes, la mer, le lac." },
+        { "term": "der Wald (¨-er)", "definition": "la forêt, très présente dans les contes et l'imaginaire allemand. **Die Waldeinsamkeit** : la solitude de la forêt (mot romantique)." },
+        { "term": "die Sehnsucht", "definition": "la nostalgie, le désir ardent de quelque chose de lointain (mot clé du romantisme). **Die Sehnsucht nach der Natur** : le désir de nature." },
+        { "term": "im Einklang mit der Natur leben", "definition": "vivre en harmonie avec la nature. **Die Rückkehr zur Natur** : le retour à la nature." },
+        { "term": "die Grünfläche (-n) / der Park (-s)", "definition": "l'espace vert / le parc." },
+        { "term": "der Schrebergarten (¨) / die Laube", "definition": "le jardin ouvrier (familial) / la petite cabane du jardin. **Der Gartenzwerg** : le nain de jardin." },
+        { "term": "die Datsche (-n)", "definition": "en RDA, la petite maison de week-end avec jardin, à la campagne." },
+        { "term": "die Freikörperkultur (FKK)", "definition": "la « culture du corps libre » : le naturisme. **Die Nacktheit** : la nudité." }
+      ] },
+      { "type": "definitions", "title": "Protéger l'environnement", "items": [
+        { "term": "der Naturschutz / das Naturschutzgebiet", "definition": "la protection de la nature / la réserve naturelle. **Unter Naturschutz stehen** : être protégé." },
+        { "term": "das Naturdenkmal (¨-er)", "definition": "le monument naturel (un arbre, un rocher, une cascade protégés)." },
+        { "term": "die Artenvielfalt", "definition": "la biodiversité. **Die Art (-en)** : l'espèce ; **aus/sterben** : disparaître." },
+        { "term": "die Umwelt / umweltfreundlich", "definition": "l'environnement / écologique, respectueux de l'environnement." },
+        { "term": "nachhaltig / die Nachhaltigkeit", "definition": "durable / le développement durable (le mot vient de la gestion des forêts allemandes au XVIIIe siècle)." },
+        { "term": "die Energiewende", "definition": "la transition énergétique : sortir du nucléaire et du charbon, développer les **erneuerbare Energien** (énergies renouvelables)." },
+        { "term": "der Atomausstieg", "definition": "la sortie du nucléaire. **Das Atomkraftwerk (AKW)** : la centrale nucléaire." },
+        { "term": "der Klimawandel / der Klimaschutz", "definition": "le changement climatique / la protection du climat." }
+      ] },
+      { "type": "partie", "title": "Repères culturels", "subtitle": "Das muss man wissen" },
+      { "type": "definitions", "title": "Du romantisme à la Lebensreform", "items": [
+        { "term": "Caspar David Friedrich (1774-1840)", "definition": "Peintre romantique. **Der Wanderer über dem Nebelmeer** (vers 1818, Hamburger Kunsthalle) : un homme vu de dos contemple une mer de nuages. **Kreidefelsen auf Rügen** (1818) : les falaises de craie de l'île de Rügen. La nature y exprime l'infini, le sentiment religieux et la solitude de l'individu." },
+        { "term": "Les contes des frères Grimm", "definition": "Publiés à partir de 1812, ils font de la **forêt** un lieu de danger et de merveilleux (Hänsel und Gretel, Rotkäppchen)." },
+        { "term": "Alexander von Humboldt (1769-1859)", "definition": "Naturaliste et explorateur : voyage en Amérique latine (1799-1804), puis le grand ouvrage **Kosmos**. Il pense la nature comme un tout et emploie le mot **Naturdenkmal**. Daniel Kehlmann le met en scène dans le roman **Die Vermessung der Welt** (2005)." },
+        { "term": "Lebensreform et Wandervogel", "definition": "Vers 1900, face à l'industrialisation, des mouvements prônent une vie simple : alimentation végétarienne, vêtements amples, air pur, naturisme. Les jeunes du **Wandervogel** (né à Berlin-Steglitz vers 1900) partent en randonnée et chantent autour du feu." }
+      ] },
+      { "type": "extrait", "title": "Un poème romantique à connaître (première strophe)", "author": "Joseph von Eichendorff, Mondnacht (1837)", "lines": [
+        "Es war, als hätt' der Himmel",
+        "Die Erde still geküsst,",
+        "Dass sie im Blütenschimmer",
+        "Von ihm nun träumen müsst'."
+      ] },
+      { "type": "definitions", "title": "Nature en ville et espaces protégés", "items": [
+        { "term": "Schrebergärten", "definition": "Ils portent le nom du médecin de Leipzig Moritz Schreber (1808-1861), qui voulait faire jouer les enfants au grand air. Il existe aujourd'hui près de 900 000 jardins familiaux en Allemagne : lieux de détente, de lien social, et de plus en plus prisés des jeunes urbains." },
+        { "term": "Englischer Garten et Tempelhofer Feld", "definition": "Le **Englischer Garten** de Munich (créé en 1789) est l'un des plus grands parcs urbains du monde. À Berlin, l'ancien aéroport de **Tempelhof** (fermé en 2008) est devenu un parc ; en 2014, un référendum citoyen (« 100 % Tempelhofer Feld ») a empêché d'y construire." },
+        { "term": "Nationalparks", "definition": "Le premier parc national allemand est celui de la **Forêt bavaroise** (Bayerischer Wald, 1970). La **mer des Wadden** (Wattenmeer), sur la mer du Nord, est inscrite au patrimoine mondial de l'Unesco depuis 2009. La lande de Lunebourg est l'une des plus anciennes réserves naturelles." },
+        { "term": "FKK", "definition": "Le naturisme naît en Allemagne à la fin du XIXe siècle, comme libération du corps loin de la ville. En RDA, il était très répandu sur les plages de la Baltique. Des espaces FKK existent encore dans des parcs urbains (Englischer Garten, Tiergarten)." }
+      ] },
+      { "type": "chronologie", "title": "L'écologie politique", "items": [
+        { "date": "1970", "event": "Création du premier parc national (Bayerischer Wald)." },
+        { "date": "Années 1970-1980", "event": "Mouvement antinucléaire (Wyhl, Brokdorf, Gorleben) ; peur du « Waldsterben » (dépérissement des forêts dû aux pluies acides)." },
+        { "date": "1980", "event": "Fondation du parti **Die Grünen** à Karlsruhe ; entrée au Bundestag en 1983." },
+        { "date": "1998-2005", "event": "Premier gouvernement fédéral avec les Verts (coalition avec le SPD de Gerhard Schröder ; Joschka Fischer ministre des Affaires étrangères). Loi sur les énergies renouvelables (2000) et premier accord de sortie du nucléaire." },
+        { "date": "2011", "event": "Après l'accident de Fukushima, le gouvernement d'Angela Merkel accélère la sortie du nucléaire. Winfried Kretschmann devient le premier ministre-président vert (Bade-Wurtemberg)." },
+        { "date": "2019", "event": "Grandes marches **Fridays for Future** des lycéens pour le climat (Luisa Neubauer en Allemagne)." },
+        { "date": "2023", "event": "Arrêt des trois dernières centrales nucléaires allemandes (15 avril)." }
+      ] },
+      { "type": "partie", "title": "Structures pour en parler", "subtitle": "Nützliche Strukturen" },
+      { "type": "tableau", "title": "Phrases modèles", "columns": ["Je veux…", "Structure", "Exemple"], "rows": [
+        ["dire ce qu'il faut faire", "passif avec modal : participe II + werden", "Die Wälder **müssen** besser **geschützt werden**."],
+        ["dire l'urgence", "es ist höchste Zeit, dass …", "Es ist höchste Zeit, dass wir weniger Energie **verbrauchen**."],
+        ["proposer une alternative", "(an)statt … zu + infinitif", "**Anstatt** mit dem Auto **zu fahren**, nehmen viele Berliner das Fahrrad."],
+        ["exprimer un souhait", "ich würde gern / ich hätte gern", "Ich **würde gern** einen Schrebergarten **haben**."],
+        ["exprimer une condition", "wenn … (verbe à la fin), futur", "**Wenn** wir nichts **tun**, **wird** die Artenvielfalt weiter **sinken**."],
+        ["comparer de façon irréelle", "als ob + subjonctif II", "Auf dem Tempelhofer Feld fühlt man sich, **als ob** man auf dem Land **wäre**."]
+      ] },
+      { "type": "methode", "title": "Décrire et interpréter un tableau", "steps": [
+        "Je présente l'œuvre : titre, peintre, date, mouvement (Das Gemälde „…“ wurde um … von … gemalt.).",
+        "Je décris d'abord l'ensemble, puis les plans : im Vordergrund, in der Mitte, im Hintergrund, links, rechts.",
+        "Je relève couleurs, lumière et composition (Die Farben sind hell / dunkel, kalt / warm).",
+        "J'interprète : quel sentiment, quel message ? (Der Maler will zeigen, dass … / Das Bild drückt … aus.)",
+        "Je relie l'œuvre à l'axe et je donne mon avis personnel (Mich fasziniert …, weil …)."
+      ], "example": "Das Gemälde „Der Wanderer über dem Nebelmeer“ wurde um 1818 von Caspar David Friedrich gemalt. Im Vordergrund steht ein Mann auf einem Felsen. Wir sehen ihn nur von hinten. Vor ihm liegt ein Meer aus Nebel, im Hintergrund sieht man Berge. Der Maler will zeigen, wie klein der Mensch vor der unendlichen Natur ist. Das Bild drückt die romantische Sehnsucht aus. Mich fasziniert es, weil sich jeder an die Stelle des Wanderers setzen kann." },
+      { "type": "attention", "title": "", "items": [
+        "Passif avec modal : le modal est conjugué, puis **participe II + werden** à la fin : Die Natur **muss** geschützt **werden** (et non « muss werden geschützt »).",
+        "Dans **anstatt … zu** et **ohne … zu**, **zu** se place juste avant l'infinitif, ou entre la particule et le verbe : anstatt ein**zu**kaufen.",
+        "**Die Umwelt** (l'environnement) ≠ **die Welt** (le monde) ; **der See** (le lac) ≠ **die See** (la mer).",
+        "**Die Grünen** se conjugue au pluriel : Die Grünen **sind** 1980 gegründet worden / **wurden** 1980 gegründet."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez au passif : « Man muss die Wälder schützen. »", "answer": "**Die Wälder müssen geschützt werden.** Le modal s'accorde avec le nouveau sujet (die Wälder → müssen) ; participe II + werden à la fin." },
+        { "question": "Reliez avec anstatt … zu : « Viele Berliner fahren nicht mit dem Auto. Sie fahren mit dem Fahrrad. »", "answer": "**Anstatt mit dem Auto zu fahren, fahren viele Berliner mit dem Fahrrad.** La subordonnée infinitive occupe la première place, donc le verbe conjugué suit immédiatement (fahren viele Berliner)." },
+        { "question": "Traduisez : « Les Verts ont été fondés en 1980 et sont entrés au Bundestag en 1983. »", "answer": "**Die Grünen wurden 1980 gegründet und kamen 1983 in den Bundestag.** (Ou : sind 1983 in den Bundestag eingezogen.)" },
+        { "question": "Expliquez en allemand ce qu'est un Schrebergarten.", "answer": "Exemple : **Ein Schrebergarten ist ein kleiner Garten am Rand der Stadt. Dort bauen die Menschen Obst und Gemüse an, entspannen sich in ihrer Laube und treffen ihre Nachbarn. Es gibt in Deutschland fast 900 000 Kleingärten.**" },
+        { "question": "Dans les vers d'Eichendorff « Es war, als hätt' der Himmel / Die Erde still geküsst », quelle forme verbale reconnaissez-vous et quel sens a-t-elle ?", "answer": "**Als hätte … geküsst** : comparaison irréelle (als / als ob) au **subjonctif II passé**. Le poète ne dit pas que le ciel a embrassé la terre, il compare la nuit de lune à ce baiser imaginaire. On dirait aujourd'hui : Es war, als ob der Himmel die Erde still geküsst hätte." },
+        { "question": "Expression écrite (10 à 12 lignes) : Ist Deutschland ein Vorreiter beim Umweltschutz?", "answer": "Plan possible : introduction (die Deutschen und die Natur, von der Romantik bis heute) ; oui (Nationalparks, die Grünen seit 1980, Atomausstieg 2023, Fahrradstädte) ; mais (Kohle, Autoindustrie, kein allgemeines Tempolimit) ; conclusion nuancée (Zwar …, aber … ; Es ist höchste Zeit, dass …)." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que représente « Der Wanderer über dem Nebelmeer » de Caspar David Friedrich ?", "choix": ["Un paysan au travail", "Une ville industrielle", "Un homme vu de dos contemplant une mer de nuages", "Une forêt en flammes"], "reponse": 2, "explication": "Tableau romantique (vers 1818) : l'individu face à l'infini de la nature." },
+    { "question": "Quel est le premier parc national allemand ?", "choix": ["Bayerischer Wald (1970)", "Wattenmeer (2009)", "Englischer Garten (1789)", "Tempelhofer Feld (2010)"], "reponse": 0, "explication": "La Forêt bavaroise devient parc national en 1970." },
+    { "question": "En quelle année le parti Die Grünen a-t-il été fondé ?", "choix": ["1968", "1989", "1998", "1980"], "reponse": 3, "explication": "Fondé à Karlsruhe en 1980, il entre au Bundestag en 1983 et au gouvernement fédéral en 1998." },
+    { "question": "Que s'est-il passé le 15 avril 2023 ?", "choix": ["Le vote de l'Energiewende", "L'arrêt des trois dernières centrales nucléaires allemandes", "La création des Fridays for Future", "La fermeture de l'aéroport de Tempelhof"], "reponse": 1, "explication": "C'est la fin de la sortie du nucléaire, accélérée après Fukushima (2011)." },
+    { "question": "Que signifie « die Sehnsucht » ?", "choix": ["Le désir ardent, la nostalgie", "La sécheresse", "La lumière de la lune", "La randonnée"], "reponse": 0, "explication": "Un mot clé du romantisme allemand, souvent difficile à traduire." },
+    { "question": "Complétez : « Die Natur muss besser … »", "choix": ["schützen werden", "geschützt werden", "geschützt wird", "werden geschützt"], "reponse": 1, "explication": "Passif avec modal : participe II + werden à la fin de la phrase." },
+    { "question": "Pourquoi le Tempelhofer Feld est-il célèbre ?", "choix": ["C'est le plus vieux jardin ouvrier", "C'est une forêt protégée depuis 1900", "Un référendum de 2014 a empêché de construire sur cet ancien aéroport devenu parc", "C'est là qu'ont été fondés les Verts"], "reponse": 2, "explication": "Les Berlinois ont voté pour garder ce grand espace libre en pleine ville." }
+  ],
+  "sources": [
+    { "titre": "Programme d'allemand du lycée général et technologique (annexe 2, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/sites/default/files/ensel621_annexe2.pdf" },
+    { "titre": "Allemand, lycée : repères culturels et objets d'étude possibles (Eduscol, 2025)", "url": "https://eduscol.education.fr/document/65234/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

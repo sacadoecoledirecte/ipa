@@ -1,0 +1,243 @@
+{
+  "format": 1,
+  "id": "geographie/france-systemes-productifs",
+  "titre": "La France : les systèmes productifs entre valorisation locale et intégration européenne et mondiale",
+  "theme": "Thème 2 : Une diversification des espaces et des acteurs de la production",
+  "resume": "Les lieux et les acteurs de la production en France (outre-mer inclus), la valorisation des ressources locales et l'intégration à l'Europe et au monde, avec chiffres Insee, pôles de compétitivité, croquis et plan de composition.",
+  "dureeMin": 50,
+  "motsCles": ["système productif", "France", "pôles de compétitivité", "désindustrialisation", "réindustrialisation", "valorisation locale", "AOP", "Union européenne", "Aerospace Valley", "outre-mer", "France 2030"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Le système productif français est dominé par les **services** : en 2023, l'industrie représente **12,7 %** des emplois, la construction **6,3 %**, l'agriculture **2,5 %** ; le reste, près de **8 emplois sur 10**, relève du tertiaire (Insee, enquête Emploi).",
+          "La production se concentre dans les **métropoles** (l'Île-de-France produit environ 30 % du PIB), sur certains **littoraux** (zones industrialo-portuaires du Havre, de Dunkerque, de Fos-sur-Mer) et le long des grands axes.",
+          "L'État et les régions soutiennent l'innovation : **55 pôles de compétitivité** ont été labellisés pour 2023-2026 ; le plan **France 2030** (2021) prévoit 54 milliards d'euros pour l'industrie de demain.",
+          "Les territoires **valorisent leurs ressources locales** : produits sous signe de qualité (AOP), savoir-faire industriels, patrimoine et tourisme (la France reste la première destination touristique mondiale, avec environ 100 millions de visiteurs internationaux estimés en 2024).",
+          "Le système productif est **intégré à l'Europe** (marché unique, Airbus, premier partenaire commercial) et **au monde** (grandes firmes françaises, exportations aéronautiques, agroalimentaires, luxe).",
+          "Les **outre-mer** ont des systèmes productifs spécifiques : base spatiale de Kourou en Guyane, nickel en Nouvelle-Calédonie, tourisme, agriculture d'exportation, immense espace maritime."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les systèmes productifs français s'appuient-ils à la fois sur des ressources et des acteurs locaux et sur une intégration croissante à l'Europe et au monde ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Système productif", "definition": "Ensemble des activités productives d'un territoire (agriculture, industrie, services), de leurs acteurs et des liens qui les unissent entre elles et avec le reste du monde." },
+          { "term": "Pôle de compétitivité", "definition": "Réseau d'entreprises, de laboratoires et d'organismes de formation d'un même territoire, labellisé par l'État depuis 2004-2005, qui coopèrent sur des projets innovants dans un domaine (aéronautique, santé, numérique…)." },
+          { "term": "Désindustrialisation", "definition": "Baisse de la part de l'industrie dans l'emploi et la richesse produite, par fermetures d'usines, délocalisations ou gains de productivité." },
+          { "term": "Réindustrialisation", "definition": "Retour ou création d'activités industrielles sur un territoire, souvent soutenu par l'État (batteries, médicaments, semi-conducteurs)." },
+          { "term": "Valorisation", "definition": "Fait de tirer parti d'une ressource locale (produit, paysage, savoir-faire, patrimoine) pour créer de la richesse." },
+          { "term": "AOP", "definition": "Appellation d'origine protégée : signe européen qui garantit qu'un produit est élaboré dans une zone précise selon un savoir-faire reconnu (comté, roquefort, champagne)." },
+          { "term": "Zone économique exclusive (ZEE)", "definition": "Espace maritime, jusqu'à 200 milles marins des côtes, où un État exploite seul les ressources. Grâce à ses outre-mer, la France a la deuxième ZEE du monde, d'environ 10 millions de km²." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Les lieux et les acteurs de la production en France",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "texte",
+        "title": "Une géographie de la production qui change",
+        "text": "Pendant les Trente Glorieuses, les grandes régions industrielles étaient le **Nord**, la **Lorraine** (charbon, sidérurgie, textile) et la région parisienne. Depuis les années 1970, la **désindustrialisation** a frappé ces régions : fermeture des mines et de nombreuses usines, chômage, friches.\n\nAujourd'hui, la production est dominée par les **services** : commerce, santé, enseignement, transports, services aux entreprises, tourisme. Ces activités se concentrent dans les **métropoles**, et d'abord à Paris : l'Île-de-France produit environ 30 % du PIB national (Insee, 2024) et accueille la plupart des sièges sociaux (La Défense).\n\nLes espaces productifs les plus dynamiques sont les **métropoles** et leurs technopôles (Toulouse, Lyon, Grenoble, Nantes, Rennes, Sophia Antipolis près de Nice), les **littoraux** (ports, tourisme), les **régions frontalières** (Alsace, Savoie, Lorraine vers le Luxembourg) et les grands **axes de transport** (vallée du Rhône).\n\nL'industrie n'a pas disparu : elle reste forte dans l'aéronautique, l'automobile, l'agroalimentaire, la chimie, la pharmacie, le luxe et l'énergie (nucléaire)."
+      },
+      {
+        "type": "liste",
+        "title": "Les acteurs du système productif",
+        "items": [
+          "**Les entreprises** : grandes firmes françaises présentes dans le monde entier (Airbus, TotalEnergies, LVMH, L'Oréal, Sanofi), PME et entreprises de taille intermédiaire, start-ups.",
+          "**L'État** : il fixe les règles, finance la recherche, labellise les **pôles de compétitivité** (55 pour la période 2023-2026) et lance des plans comme **France 2030** (54 milliards d'euros annoncés en 2021).",
+          "**Les régions** : elles sont chargées du développement économique depuis la loi NOTRe de 2015 et aident les entreprises.",
+          "**Les métropoles et intercommunalités** : elles aménagent zones d'activités, technopôles et transports.",
+          "**L'Union européenne** : marché unique, fonds régionaux, politique agricole commune, règles de concurrence.",
+          "**Les universités et les centres de recherche** (CNRS, CEA) : ils innovent en lien avec les entreprises."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Valoriser les ressources locales",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "texte",
+        "title": "Des territoires qui misent sur leurs atouts",
+        "text": "Les territoires cherchent à **valoriser** ce qu'ils ont de spécifique. Dans l'agriculture et l'agroalimentaire, les **signes de qualité** (AOP, IGP, label rouge) permettent de vendre plus cher des produits liés à un terroir : le roquefort a obtenu la première appellation d'origine en France en 1925 ; le comté, le champagne ou les vins de Bordeaux s'exportent dans le monde entier.\n\nDans l'industrie, des **savoir-faire** anciens ont été modernisés : l'horlogerie et la mécanique de précision dans le Jura et en Haute-Savoie (vallée de l'Arve), la plasturgie à Oyonnax, le luxe et la maroquinerie dans de petites villes.\n\nLe **tourisme** valorise le patrimoine, les paysages et la culture : la France revendique la place de première destination touristique mondiale, avec environ 100 millions de visiteurs internationaux estimés en 2024 et 71 milliards d'euros de recettes internationales.\n\nCette valorisation locale crée des emplois qui ne peuvent pas être délocalisés et permet à des espaces ruraux ou à des petites villes de rester dynamiques."
+      },
+      {
+        "type": "exemple",
+        "title": "Étude de cas : l'aéronautique dans le Sud-Ouest, du local au mondial",
+        "statement": "Montrer que l'industrie aéronautique du Sud-Ouest relie un territoire local à l'Europe et au monde.",
+        "solution": "**Un ancrage local** : Toulouse accueille depuis l'entre-deux-guerres une industrie aéronautique (lignes Latécoère, puis Sud-Aviation et le Concorde). Le pôle de compétitivité **Aerospace Valley**, en Occitanie et en Nouvelle-Aquitaine, réunit grandes entreprises, centaines de PME sous-traitantes, écoles d'ingénieurs et laboratoires.\n\n**Une intégration européenne** : Airbus, dont les chaînes d'assemblage sont à Toulouse et à Hambourg, reçoit des pièces fabriquées en France, en Allemagne, en Espagne et au Royaume-Uni.\n\n**Une intégration mondiale** : les avions sont vendus aux compagnies du monde entier (766 livraisons en 2024) et l'aéronautique est l'un des premiers postes d'exportation de la France.\n\n**Des fragilités** : forte dépendance à un seul secteur, sensibilité aux crises (chute du trafic aérien en 2020), difficultés de recrutement et de chaîne d'approvisionnement."
+      },
+      {
+        "type": "partie",
+        "title": "Une intégration européenne et mondiale",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "liste",
+        "title": "Comment le système productif français s'ouvre sur l'Europe et le monde",
+        "items": [
+          "**Le marché unique européen** (depuis 1993) permet la libre circulation des marchandises, des services, des capitaux et des personnes ; l'Union européenne est le premier partenaire commercial de la France.",
+          "**Des coopérations industrielles européennes** : Airbus, le lanceur Ariane, des projets communs dans les batteries et les semi-conducteurs.",
+          "**Des firmes françaises mondiales** dans l'énergie, le luxe, les cosmétiques, l'agroalimentaire, la pharmacie, le transport maritime.",
+          "**Des exportations** fortes dans l'aéronautique, les vins et spiritueux, les cosmétiques, les produits pharmaceutiques et les produits agricoles (la France est le premier producteur agricole de l'Union européenne).",
+          "**Des investissements étrangers** : des firmes étrangères s'installent en France, attirées par la position au cœur de l'Europe, les infrastructures et la main-d'œuvre qualifiée.",
+          "**Des ports et aéroports interfaces** : Le Havre et Marseille-Fos, Roissy-Charles-de-Gaulle, même si les ports français restent loin derrière Rotterdam et Anvers.",
+          "**Une réindustrialisation** encouragée : par exemple la « vallée de la batterie » dans les Hauts-de-France, où une première usine géante de batteries (ACC) a été inaugurée en 2023."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les outre-mer : des systèmes productifs spécifiques",
+        "text": "Les territoires ultramarins ont des économies très dépendantes de la métropole et des transferts publics, avec un chômage souvent élevé. Mais ils ont aussi des atouts productifs propres :\n\nLa **Guyane** accueille le **Centre spatial guyanais** de Kourou, d'où décollent les fusées européennes Ariane (le premier vol d'Ariane 6 a eu lieu en 2024). La **Nouvelle-Calédonie** possède d'importantes réserves de **nickel**, une ressource stratégique, mais son industrie traverse une crise. Les **Antilles** et **La Réunion** produisent banane, canne à sucre et rhum, et vivent beaucoup du **tourisme**.\n\nEnfin, les outre-mer donnent à la France la **deuxième ZEE du monde**, avec des ressources halieutiques et peut-être minérales."
+      },
+      {
+        "type": "plan",
+        "title": "Croquis : les dynamiques des espaces productifs français dans la mondialisation (légende organisée)",
+        "parts": [
+          {
+            "title": "Des espaces productifs majeurs",
+            "points": [
+              "Grand carré rouge : Paris et l'Île-de-France, premier espace productif (environ 30 % du PIB).",
+              "Carrés orange : métropoles et technopôles dynamiques (Lyon, Toulouse, Bordeaux, Nantes, Rennes, Grenoble, Sophia Antipolis).",
+              "Plage hachurée rouge : l'axe Paris-Lyon-Marseille et la vallée du Rhône."
+            ]
+          },
+          {
+            "title": "Des espaces qui se transforment",
+            "points": [
+              "Plage grise : anciennes régions industrielles en reconversion (Nord, Lorraine), avec un symbole de réindustrialisation (batteries dans les Hauts-de-France).",
+              "Plage verte : grandes régions agricoles et agroalimentaires (Bassin parisien, Bretagne).",
+              "Plage jaune : espaces touristiques (littoraux méditerranéen et atlantique, Alpes)."
+            ]
+          },
+          {
+            "title": "Une ouverture sur l'Europe et le monde",
+            "points": [
+              "Ancres bleues : grands ports et zones industrialo-portuaires (Le Havre, Dunkerque, Marseille-Fos).",
+              "Avion : aéroport de Roissy-Charles-de-Gaulle.",
+              "Flèches vers l'extérieur : intégration à la mégalopole européenne et aux régions frontalières (Suisse, Luxembourg, Allemagne).",
+              "Cartouches outre-mer : Kourou (spatial), Nouvelle-Calédonie (nickel), Antilles et Réunion (tourisme, agriculture)."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan de composition : « Les systèmes productifs français entre valorisation locale et intégration européenne et mondiale »",
+        "parts": [
+          {
+            "title": "Partie I – Des lieux et des acteurs de la production variés",
+            "points": ["Un système dominé par les services, une industrie qui reste forte dans certains secteurs", "Le poids de Paris et des métropoles", "Des acteurs publics et privés à toutes les échelles"]
+          },
+          {
+            "title": "Partie II – Des territoires qui valorisent leurs ressources locales",
+            "points": ["Produits de terroir et signes de qualité", "Savoir-faire industriels et pôles de compétitivité", "Tourisme et patrimoine"]
+          },
+          {
+            "title": "Partie III – Une intégration européenne et mondiale",
+            "points": ["Marché unique et coopérations européennes (Airbus)", "Firmes, exportations et ports ouverts sur le monde", "Outre-mer et réindustrialisation : atouts et fragilités"]
+          }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Dire que la France n'a plus d'industrie : elle a perdu des emplois industriels mais reste puissante dans l'aéronautique, le luxe, la pharmacie ou l'agroalimentaire.",
+          "Oublier l'**agriculture** et le **tourisme** : ce sont aussi des systèmes productifs.",
+          "Oublier les **outre-mer**, explicitement demandés par le programme.",
+          "Opposer local et mondial : le programme insiste sur leur **articulation** (un produit local comme le champagne s'exporte dans le monde entier)."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Les systèmes productifs français",
+        "branches": [
+          { "title": "Structure", "items": ["Tertiaire : près de 8 emplois sur 10", "Industrie : 12,7 % (2023)", "Agriculture : 2,5 % (2023)"] },
+          { "title": "Lieux", "items": ["Île-de-France : 30 % du PIB", "Métropoles et technopôles", "Littoraux et ports"] },
+          { "title": "Valorisation locale", "items": ["AOP", "Savoir-faire", "Tourisme : environ 100 millions de visiteurs (2024)"] },
+          { "title": "Intégration", "items": ["Marché unique", "Airbus, Ariane", "Firmes mondiales, exportations"] },
+          { "title": "Acteurs", "items": ["55 pôles de compétitivité", "France 2030", "Régions, UE"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Qu'est-ce qu'un pôle de compétitivité ? Donner un exemple.",
+            "answer": "C'est un réseau d'entreprises, de laboratoires et d'établissements de formation d'un même territoire, labellisé par l'État, qui coopèrent sur des projets innovants dans un domaine précis. Exemple : Aerospace Valley, en Occitanie et en Nouvelle-Aquitaine, pour l'aéronautique et le spatial. 55 pôles ont été labellisés pour 2023-2026."
+          },
+          {
+            "question": "Montrer, avec deux exemples, qu'un territoire peut valoriser une ressource locale.",
+            "answer": "Le roquefort, première appellation d'origine française (1925), fait vivre éleveurs et caves de l'Aveyron et s'exporte. La vallée de l'Arve, en Haute-Savoie, a transformé un savoir-faire horloger ancien en industrie du décolletage (pièces de précision) pour l'automobile et l'aéronautique. Dans les deux cas, une ressource locale crée des emplois difficiles à délocaliser."
+          },
+          {
+            "question": "Citer trois éléments qui montrent l'intégration européenne du système productif français.",
+            "answer": "Le marché unique (depuis 1993), qui fait de l'Union européenne le premier partenaire commercial de la France ; les coopérations industrielles comme Airbus ou Ariane ; les financements européens (politique agricole commune, fonds régionaux)."
+          },
+          {
+            "question": "Pourquoi peut-on dire que les outre-mer ont des systèmes productifs spécifiques ?",
+            "answer": "Leurs économies dépendent beaucoup de la métropole et des emplois publics, avec un chômage élevé. Mais ils ont des activités propres : le Centre spatial guyanais de Kourou, le nickel en Nouvelle-Calédonie, la banane, la canne à sucre et le rhum aux Antilles et à La Réunion, et le tourisme. Ils offrent aussi à la France la deuxième ZEE du monde."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle part des emplois l'industrie représente-t-elle en France en 2023 (Insee) ?",
+      "choix": ["Environ 2,5 %", "Environ 12,7 %", "Environ 35 %", "Environ 50 %"],
+      "reponse": 1,
+      "explication": "Selon l'enquête Emploi de l'Insee, l'industrie représente 12,7 % des emplois en 2023 ; le tertiaire domine largement."
+    },
+    {
+      "question": "Combien de pôles de compétitivité ont été labellisés pour la période 2023-2026 ?",
+      "choix": ["5", "15", "55", "550"],
+      "reponse": 2,
+      "explication": "L'État a labellisé 55 pôles de compétitivité pour la phase V (2023-2026)."
+    },
+    {
+      "question": "Où se trouve le Centre spatial d'où décollent les fusées Ariane ?",
+      "choix": ["À Kourou, en Guyane", "À Toulouse", "En Nouvelle-Calédonie", "À La Réunion"],
+      "reponse": 0,
+      "explication": "Le Centre spatial guyanais de Kourou est un atout productif majeur de l'outre-mer."
+    },
+    {
+      "question": "Quel produit a obtenu la première appellation d'origine en France, en 1925 ?",
+      "choix": ["Le champagne", "Le comté", "Le camembert", "Le roquefort"],
+      "reponse": 3,
+      "explication": "Le roquefort est la première appellation d'origine française (loi de 1925)."
+    },
+    {
+      "question": "Quel plan, annoncé en 2021, prévoit 54 milliards d'euros pour l'industrie de demain ?",
+      "choix": ["Action cœur de ville", "France 2030", "Plan Marshall", "Agenda rural"],
+      "reponse": 1,
+      "explication": "France 2030 finance notamment les batteries, l'hydrogène, le nucléaire, la santé et l'aéronautique."
+    },
+    {
+      "question": "Qui est le premier partenaire commercial de la France ?",
+      "choix": ["Les États-Unis", "La Chine", "L'Union européenne", "Le Royaume-Uni"],
+      "reponse": 2,
+      "explication": "Grâce au marché unique, l'essentiel des échanges de la France se fait avec les autres pays de l'Union européenne."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de 2de et de 1re (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Insee : Emploi, chômage, revenus du travail, professions et secteurs d'activité (édition 2024)", "url": "https://www.insee.fr/fr/statistiques/7767045" },
+    { "titre": "Ministère de l'Économie : labellisation de 55 pôles de compétitivité pour 2023-2026", "url": "https://www.entreprises.gouv.fr/la-dge/actualites/labellisation-de-55-poles-de-competitivite-pour-la-phase-v-2023-2026" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

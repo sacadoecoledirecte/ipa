@@ -1,0 +1,174 @@
+{
+  "format": 1,
+  "id": "francais-bac/oral-deroulement-et-bareme",
+  "titre": "L'oral du bac de français : déroulement, barème et lecture",
+  "theme": "L'oral",
+  "resume": "Comment se passe l'épreuve orale anticipée de français : le récapitulatif, la préparation, l'exposé sur un texte (lecture, explication, grammaire), la présentation de l'œuvre choisie et l'entretien, et comment réussir la lecture à voix haute.",
+  "dureeMin": 25,
+  "motsCles": ["oral du bac de français", "épreuve orale", "récapitulatif", "lecture à voix haute", "explication linéaire", "question de grammaire", "œuvre choisie", "entretien", "barème"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "**30 minutes de préparation**, puis **20 minutes d'épreuve** ; coefficient 5 dans les deux voies.",
+          "**Première partie (12 minutes, 12 points)** : situer et lire le texte (2 points), l'expliquer de façon linéaire (8 points), répondre à la question de grammaire (2 points).",
+          "**Seconde partie (8 minutes, 8 points)** : présenter l'œuvre que tu as choisie, puis dialoguer avec l'examinateur.",
+          "Tout repose sur le **récapitulatif** établi par ton professeur : les textes étudiés en 1re et l'œuvre que tu as choisie."
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Le déroulement de l'épreuve",
+        "steps": [
+          "Accueil : tu donnes une copie de ton récapitulatif. Ce temps (environ 10 minutes avec le remplissage de la fiche d'évaluation) ne réduit ni ta préparation ni ton épreuve.",
+          "L'examinateur te remet une fiche, que tu signes : elle indique le texte, le passage à expliquer et la question de grammaire.",
+          "Préparation : 30 minutes, avec un exemplaire des textes sans aucune annotation.",
+          "Première partie (12 minutes) : situation du texte et lecture, explication linéaire, question de grammaire.",
+          "Seconde partie (8 minutes) : présentation de l'œuvre choisie, puis entretien. L'examinateur ne revient pas sur la première partie."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Le barème",
+        "columns": ["Moment", "Ce que tu fais", "Points"],
+        "rows": [
+          ["Lecture", "Tu situes brièvement le texte dans l'œuvre ou le parcours, puis tu le lis à voix haute de façon juste et expressive.", "2"],
+          ["Explication linéaire", "Tu expliques un passage d'une vingtaine de lignes au fil du texte.", "8"],
+          ["Question de grammaire", "Tu analyses la syntaxe d'une courte phrase ou d'une partie de phrase du passage.", "2"],
+          ["Œuvre choisie et entretien", "Tu présentes l'œuvre et les raisons de ton choix, puis tu réponds aux relances de l'examinateur.", "8"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Le récapitulatif",
+        "items": [
+          { "term": "Ce qu'il contient", "definition": "La liste des œuvres et des textes étudiés en 1re, une copie de ces textes, et une partie individuelle qui indique l'œuvre que tu as choisie pour la seconde partie. Il est signé par ton professeur et porte le cachet du lycée." },
+          { "term": "Combien de textes", "definition": "Pour chaque objet d'étude : au moins 4 textes en voie générale, au moins 3 en voie technologique, avec au minimum 2 extraits de l'œuvre et 1 extrait du parcours associé." },
+          { "term": "Tes documents", "definition": "Pour la première partie, ton exemplaire des textes doit être vierge de toute annotation. Pour l'œuvre choisie, des passages surlignés et des annotations limitées, non rédigées, sont tolérés." },
+          { "term": "Candidat individuel", "definition": "Si tu passes le bac en candidat individuel ou dans un établissement privé hors contrat, tu constitues toi-même ton récapitulatif, en conformité avec les programmes." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Réussir la lecture à voix haute",
+        "subtitle": "2 points à ne pas laisser filer"
+      },
+      {
+        "type": "methode",
+        "title": "Situer et lire le texte",
+        "steps": [
+          "Situe le texte en deux ou trois phrases : auteur, œuvre, place du passage dans l'œuvre ou lien avec le parcours.",
+          "Lis lentement, d'une voix claire, en levant les yeux de temps en temps vers l'examinateur.",
+          "Respecte la ponctuation : pause aux points, intonation montante aux questions, élan aux exclamations.",
+          "En poésie, fais entendre le vers : e muets prononcés devant une consonne, liaisons, diérèses, sans marteler les syllabes.",
+          "Au théâtre, fais entendre le changement de personnage et le ton de chaque réplique.",
+          "Entraîne-toi à voix haute, pendant l'année, sur tous les textes du récapitulatif."
+        ],
+        "example": "Pour « Demain, dès l'aube… » de Victor Hugo : « Ce poème appartient aux Contemplations (1856), au livre IV, « Pauca meae », que Hugo consacre à sa fille Léopoldine, morte noyée en 1843. Il est daté du 3 septembre 1847, veille de l'anniversaire de sa mort. » Puis lecture lente, avec une pause marquée avant le dernier mot du vers 11, « tombe »."
+      },
+      {
+        "type": "definitions",
+        "title": "Ce que l'examinateur évalue dans la première partie",
+        "items": [
+          { "term": "Situer et lire", "definition": "Un texte situé avec précision ; une lecture fluide qui rend compte du sens et des effets du texte." },
+          { "term": "Comprendre, analyser, interpréter", "definition": "Saisir le sens littéral, commenter les éléments les plus utiles, construire une interprétation justifiée par l'analyse." },
+          { "term": "Mobiliser ses connaissances", "definition": "Se servir de la connaissance de l'œuvre et du parcours pour éclairer l'extrait." },
+          { "term": "Conduire un oral", "definition": "Organiser son propos dans le temps imparti, respecter la langue d'un oral scolaire, s'adresser à l'auditeur." },
+          { "term": "Analyser un fait de langue", "definition": "Répondre à la question de grammaire en mobilisant les notions du programme." }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Arriver sans copie du récapitulatif.",
+          "Annoter l'exemplaire des textes qui sert à la première partie : il doit être vierge.",
+          "Lire trop vite, sans jamais regarder l'examinateur.",
+          "Finir en 4 minutes ou déborder largement : l'organisation du propos dans le temps imparti est évaluée.",
+          "Parler familièrement : l'oral suit les normes d'un oral scolaire (langue correcte, vocabulaire précis)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "",
+        "items": [
+          "Pendant les 30 minutes : environ 20 minutes pour l'explication, 5 pour la grammaire, 5 pour relire tes notes et préparer ton introduction.",
+          "Au brouillon, écris des mots clés et des citations, pas un texte entièrement rédigé : tu dois parler, pas lire.",
+          "Pour la seconde partie, prépare chez toi une présentation de ton œuvre de quelques minutes au plus."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Combien de points rapportent la lecture, l'explication et la grammaire ?",
+            "answer": "Lecture (avec la situation du texte) : 2 points ; explication linéaire : 8 points ; question de grammaire : 2 points. La première partie vaut donc 12 points, la seconde 8 points."
+          },
+          {
+            "question": "Tu es en voie technologique. Combien de textes au minimum ton récapitulatif contient-il pour chaque objet d'étude ?",
+            "answer": "Au moins 3 textes par objet d'étude : au minimum 2 extraits de l'œuvre étudiée et 1 extrait du parcours associé (sauf mention justifiant une anomalie)."
+          },
+          {
+            "question": "Peux-tu surligner ton exemplaire de l'œuvre choisie ?",
+            "answer": "Oui : pour l'œuvre choisie (seconde partie), des passages surlignés et des annotations limitées et non rédigées sont tolérés. En revanche, les textes de la première partie doivent être vierges de toute annotation."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Combien de temps dure la préparation de l'oral ?",
+      "choix": ["10 minutes", "20 minutes", "30 minutes", "1 heure"],
+      "reponse": 2,
+      "explication": "La préparation dure 30 minutes."
+    },
+    {
+      "question": "Combien de temps dure l'épreuve elle-même ?",
+      "choix": ["20 minutes", "12 minutes", "30 minutes", "45 minutes"],
+      "reponse": 0,
+      "explication": "20 minutes : 12 pour la première partie, 8 pour la seconde."
+    },
+    {
+      "question": "Combien de points vaut l'explication linéaire ?",
+      "choix": ["2", "12", "10", "8"],
+      "reponse": 3,
+      "explication": "L'explication linéaire est notée sur 8 points."
+    },
+    {
+      "question": "Sur quoi porte la seconde partie de l'oral ?",
+      "choix": ["Un second texte du récapitulatif", "L'œuvre choisie par le candidat et un entretien", "La question de grammaire", "Un texte inconnu"],
+      "reponse": 1,
+      "explication": "Le candidat présente l'œuvre qu'il a choisie et dialogue avec l'examinateur."
+    },
+    {
+      "question": "En voie générale, combien de textes au minimum par objet d'étude dans le récapitulatif ?",
+      "choix": ["2", "3", "4", "6"],
+      "reponse": 2,
+      "explication": "Au moins 4 textes par objet d'étude en voie générale, au moins 3 en voie technologique."
+    },
+    {
+      "question": "Que doit contenir l'exemplaire des textes pour la première partie ?",
+      "choix": ["Aucune annotation", "Des annotations limitées", "Les réponses rédigées", "Le plan de l'explication"],
+      "reponse": 0,
+      "explication": "Pour la première partie, les documents doivent être vierges de toute annotation."
+    },
+    {
+      "question": "L'examinateur peut-il, pendant l'entretien, revenir sur l'explication ?",
+      "choix": ["Oui, toujours", "Seulement si le candidat le demande", "Oui, pour la grammaire", "Non, il ne revient pas sur la première partie"],
+      "reponse": 3,
+      "explication": "La note de service précise que l'examinateur ne revient pas sur la première partie de l'épreuve."
+    }
+  ],
+  "sources": [
+    { "titre": "Note de service du 11-9-2026 : épreuves anticipées de français (BO spécial n° 4 du 17 septembre 2026)", "url": "https://www.education.gouv.fr/bo/2026/Special4/MENE2622658N" },
+    { "titre": "BO spécial n° 4 du 17 septembre 2026 (PDF complet avec les grilles d'évaluation de l'oral)", "url": "https://www.education.gouv.fr/sites/default/files/document/20260917boenjsspe4pdf-520753.pdf" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

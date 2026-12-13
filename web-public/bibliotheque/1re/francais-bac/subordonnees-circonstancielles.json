@@ -1,0 +1,162 @@
+{
+  "format": 1,
+  "id": "francais-bac/subordonnees-circonstancielles",
+  "titre": "Les subordonnées circonstancielles : cause, conséquence, but, condition, concession",
+  "theme": "Grammaire",
+  "resume": "Les subordonnées conjonctives compléments circonstanciels de cause, de conséquence, de but, de condition et de concession : conjonctions, modes, systèmes hypothétiques, et autres moyens d'exprimer les mêmes relations logiques.",
+  "dureeMin": 35,
+  "motsCles": ["subordonnée circonstancielle", "cause", "conséquence", "but", "condition", "concession", "conjonction de subordination", "système hypothétique", "subjonctif", "connecteurs logiques"],
+  "fiche": {
+    "label": "Fiche de grammaire",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Une **subordonnée conjonctive circonstancielle** est introduite par une **conjonction** ou une **locution conjonctive** de subordination et a la fonction de **complément circonstanciel**.",
+          "Au programme de 1re : **cause, conséquence, but, condition, concession** (le temps et la comparaison existent aussi).",
+          "Le **mode** dépend souvent de la conjonction : subjonctif pour le **but** et après « bien que », « quoique » ; indicatif pour la **cause**.",
+          "Après **« si »** de condition, jamais de conditionnel : « si j'avais », pas « si j'aurais ».",
+          "Les mêmes relations s'expriment aussi par des **connecteurs**, des **groupes prépositionnels** (à cause de, malgré) ou par la juxtaposition."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les conjonctions et les modes",
+        "columns": ["Valeur", "Conjonctions et locutions", "Mode", "Exemple"],
+        "rows": [
+          ["Cause", "parce que, puisque, comme, étant donné que, vu que, sous prétexte que", "Indicatif", "Comme il pleuvait, nous sommes restés."],
+          ["Conséquence", "si bien que, de sorte que, au point que, si… que, tant… que, tellement… que", "Indicatif (subjonctif après « trop… pour que », « assez… pour que »)", "Il a tant plu que la rivière a débordé."],
+          ["But", "pour que, afin que, de peur que, de crainte que", "Subjonctif", "Je parle lentement pour que tu comprennes."],
+          ["Condition", "si, à condition que, pourvu que, à moins que, au cas où", "Indicatif après « si » ; subjonctif après « à condition que », « pourvu que », « à moins que » ; conditionnel après « au cas où »", "Si tu viens, nous partirons ensemble."],
+          ["Concession et opposition", "bien que, quoique, même si, alors que, tandis que, quand bien même", "Subjonctif après « bien que », « quoique » ; indicatif après « même si », « alors que », « tandis que » ; conditionnel après « quand bien même »", "Bien qu'il soit fatigué, il continue."]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "Règle",
+        "title": "Les systèmes hypothétiques avec « si »",
+        "text": "Si + présent, puis futur (ou présent, ou impératif) : la condition est possible. Si + imparfait, puis conditionnel présent : potentiel ou irréel du présent. Si + plus-que-parfait, puis conditionnel passé : irréel du passé.",
+        "example": "Si tu viens, je serai content. Si tu venais, je serais content. Si tu étais venu, j'aurais été content."
+      },
+      {
+        "type": "definitions",
+        "title": "Bien distinguer",
+        "items": [
+          { "term": "Cause et conséquence", "definition": "La même relation vue dans un sens ou dans l'autre : il reste chez lui parce qu'il est malade (cause) ; il est si malade qu'il reste chez lui (conséquence)." },
+          { "term": "But et conséquence", "definition": "Le but est visé, pas encore réalisé (subjonctif) ; la conséquence est un résultat (indicatif) : il parle fort pour qu'on l'entende (but) ; il parle si fort qu'on l'entend (conséquence)." },
+          { "term": "Concession et opposition", "definition": "La concession admet un fait qui aurait dû empêcher le résultat (bien qu'il pleuve, il sort) ; l'opposition met deux faits en contraste (il travaille alors que son frère dort)." },
+          { "term": "« Puisque » et « parce que »", "definition": "« Parce que » apporte une cause ; « puisque » présente la cause comme déjà connue ou évidente pour l'interlocuteur, ce qui est utile pour argumenter." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "D'autres moyens d'exprimer les mêmes relations",
+        "columns": ["Valeur", "Connecteurs", "Groupes prépositionnels"],
+        "rows": [
+          ["Cause", "car, en effet", "à cause de, grâce à, en raison de, par (par peur)"],
+          ["Conséquence", "donc, ainsi, c'est pourquoi, par conséquent", "au point de (+ infinitif)"],
+          ["But", "(pas de connecteur courant)", "pour, afin de, en vue de, de peur de"],
+          ["Condition", "sinon, dans ce cas", "en cas de, à condition de"],
+          ["Concession", "pourtant, cependant, néanmoins, toutefois", "malgré, en dépit de"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser une subordonnée circonstancielle à l'oral",
+        "steps": [
+          "Délimite la subordonnée et la principale.",
+          "Nomme le mot introducteur : conjonction ou locution conjonctive de subordination.",
+          "Donne la fonction : complément circonstanciel de… (sa valeur) du verbe de la principale.",
+          "Justifie le mode si la question le demande.",
+          "Si l'on te demande une transformation, propose une autre construction de même sens."
+        ],
+        "example": "« Puisque tu es là, aide-moi. » : la subordonnée « Puisque tu es là », introduite par la conjonction « puisque », est complément circonstanciel de cause du verbe « aide » ; elle est à l'indicatif, car la cause est présentée comme un fait. Transformation avec un connecteur : « Tu es là, alors aide-moi. »"
+      },
+      {
+        "type": "exemple",
+        "title": "Changer la relation logique",
+        "statement": "À partir des deux faits « il pleut » et « nous restons à la maison », exprime la cause, la conséquence et la condition ; puis, avec « nous sortons », la concession.",
+        "solution": "Cause : « Nous restons à la maison parce qu'il pleut. » Conséquence : « Il pleut tellement que nous restons à la maison. » Condition : « S'il pleut, nous resterons à la maison. » Concession : « Bien qu'il pleuve, nous sortons. » (subjonctif après « bien que »)."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "« Si j'aurais su » est fautif : après « si » de condition, on emploie l'imparfait ou le plus-que-parfait (si j'avais su).",
+          "« Bien qu'il est » est fautif : « bien que » demande le subjonctif (bien qu'il soit).",
+          "« Après que » se construit avec l'indicatif (après qu'il est parti), contrairement à « avant que », suivi du subjonctif.",
+          "Confondre « quoique » (= bien que) et « quoi que » (= quelle que soit la chose que) : quoi qu'il dise.",
+          "Confondre « car », conjonction de coordination, et « parce que », locution de subordination."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          {
+            "question": "Quelle est la valeur de la subordonnée : « Il travaille afin que ses enfants puissent étudier » ? Justifie le mode.",
+            "answer": "Subordonnée circonstancielle de but, introduite par la locution « afin que » ; le verbe « puissent » est au subjonctif, car le but est une action visée, pas encore réalisée."
+          },
+          {
+            "question": "Corrige : « Si j'aurais le temps, je viendrais. »",
+            "answer": "« Si j'avais le temps, je viendrais. » Après « si » de condition, imparfait ; dans la principale, conditionnel présent."
+          },
+          {
+            "question": "Transforme avec une subordonnée de concession : « Malgré sa fatigue, il a terminé la course. »",
+            "answer": "« Bien qu'il soit fatigué, il a terminé la course. » (français courant) ou, dans une langue soutenue : « Bien qu'il fût fatigué, il termina la course. » Le groupe prépositionnel « malgré sa fatigue » devient une subordonnée au subjonctif."
+          },
+          {
+            "question": "Identifie la valeur : « Il parle si bas qu'on ne l'entend pas. »",
+            "answer": "Subordonnée circonstancielle de conséquence, introduite par la locution corrélative « si… que », à l'indicatif : le résultat est présenté comme réel."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Quelle conjonction introduit une subordonnée de but ?",
+      "choix": ["parce que", "si bien que", "pour que", "bien que"],
+      "reponse": 2,
+      "explication": "« Pour que » exprime le but, suivi du subjonctif."
+    },
+    {
+      "question": "Quel mode suit « parce que » ?",
+      "choix": ["Le subjonctif", "L'indicatif", "Le conditionnel", "L'impératif"],
+      "reponse": 1,
+      "explication": "La cause est présentée comme un fait : indicatif."
+    },
+    {
+      "question": "« Si tu étais venu, j'aurais été content » exprime…",
+      "choix": ["l'irréel du passé", "le potentiel", "une condition future", "une cause"],
+      "reponse": 0,
+      "explication": "Si + plus-que-parfait, puis conditionnel passé : irréel du passé."
+    },
+    {
+      "question": "Quelle est la valeur de « Bien qu'il pleuve, nous sortons » ?",
+      "choix": ["Cause", "Conséquence", "But", "Concession"],
+      "reponse": 3,
+      "explication": "La pluie aurait dû empêcher la sortie : c'est une concession."
+    },
+    {
+      "question": "Quelle phrase exprime une conséquence ?",
+      "choix": ["Il crie pour qu'on l'entende.", "Il crie parce qu'il a peur.", "Il crie si fort qu'on l'entend de loin.", "Il crie bien qu'il ait peur."],
+      "reponse": 2,
+      "explication": "« si… que » + indicatif présente un résultat : c'est une conséquence."
+    },
+    {
+      "question": "Quel groupe prépositionnel exprime la concession ?",
+      "choix": ["à cause de", "malgré", "afin de", "en cas de"],
+      "reponse": 1,
+      "explication": "« Malgré » exprime la concession, comme « bien que » dans une subordonnée."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de français de 2de et de 1re, voies générale et technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm" },
+    { "titre": "La question de grammaire de l'épreuve anticipée orale de français : précisions (Eduscol, 2022)", "url": "https://eduscol.education.fr/document/40098/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

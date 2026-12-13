@@ -1,0 +1,114 @@
+{
+  "format": 1,
+  "id": "maths/vocabulaire-ensembliste-et-logique",
+  "titre": "Vocabulaire ensembliste et logique",
+  "theme": "Vocabulaire ensembliste et logique",
+  "resume": "Ensembles (appartenance, inclusion, intersection, réunion, complémentaire, cardinal, produit cartésien), implication, réciproque, contraposée, conditions nécessaires et suffisantes, négation et types de raisonnement.",
+  "dureeMin": 35,
+  "motsCles": ["vocabulaire ensembliste", "logique", "intersection", "réunion", "complémentaire", "implication", "réciproque", "contraposée", "condition nécessaire", "condition suffisante", "négation", "quantificateurs", "raisonnement par l'absurde", "contre-exemple"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **ensemble** est une collection d'objets, ses **éléments**. On écrit x ∈ A (« x appartient à A ») et A ⊂ B (« A est inclus dans B ») quand tout élément de A est aussi dans B.",
+        "A ∩ B (« A inter B ») contient les éléments communs à A et B ; A ∪ B (« A union B ») contient ceux qui sont dans A **ou** dans B (éventuellement dans les deux).",
+        "Une **implication** « si P alors Q » a une **réciproque** « si Q alors P », pas forcément vraie, et une **contraposée** « si non Q alors non P », vraie exactement quand l'implication l'est.",
+        "Pour montrer qu'une proposition « pour tout x… » est fausse, **un seul contre-exemple** suffit ; pour montrer qu'elle est vraie, des exemples ne suffisent jamais.",
+        "La **négation** échange « pour tout » et « il existe », ainsi que « et » et « ou ».",
+        "Quatre raisonnements à connaître : le contre-exemple, la **disjonction des cas**, le **raisonnement par l'absurde** et le **raisonnement par contraposée**."
+      ] },
+      { "type": "partie", "title": "Ensembles", "subtitle": "Notations et opérations" },
+      { "type": "definitions", "title": "Vocabulaire des ensembles", "items": [
+        { "term": "Élément, appartenance", "definition": "x ∈ A signifie que x est un élément de A ; x ∉ A signifie qu'il ne l'est pas. Exemple : 3 ∈ ℕ mais −3 ∉ ℕ." },
+        { "term": "Ensemble vide", "definition": "Noté ∅, il ne contient aucun élément. Attention : {0} n'est pas vide, il contient le nombre 0." },
+        { "term": "Sous-ensemble, inclusion", "definition": "A ⊂ B si tout élément de A est aussi un élément de B. Exemple : ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ. Un ensemble donné en extension s'écrit entre accolades : {1 ; 2 ; 3}." },
+        { "term": "Intersection A ∩ B", "definition": "Ensemble des éléments qui appartiennent à A **et** à B." },
+        { "term": "Réunion A ∪ B", "definition": "Ensemble des éléments qui appartiennent à A **ou** à B (le « ou » est inclusif : un élément des deux est dans la réunion)." },
+        { "term": "Complémentaire", "definition": "Si A ⊂ E, le complémentaire de A dans E, noté Ā ou E \\ A, est l'ensemble des éléments de E qui ne sont pas dans A." },
+        { "term": "Cardinal", "definition": "Card(A) est le nombre d'éléments d'un ensemble fini A. Exemple : Card({2 ; 4 ; 6}) = 3." },
+        { "term": "Couple, produit cartésien", "definition": "Un couple (x ; y) est formé de deux objets dans un ordre précis : (1 ; 2) ≠ (2 ; 1). Le produit cartésien E × F est l'ensemble des couples (x ; y) avec x ∈ E et y ∈ F. Exemple : {1 ; 2} × {a ; b} = {(1 ; a) ; (1 ; b) ; (2 ; a) ; (2 ; b)}." }
+      ] },
+      { "type": "tableau", "title": "Ensembles de nombres et intervalles", "columns": ["Notation", "Signification", "Exemple"], "rows": [
+        ["ℕ", "entiers naturels", "0 ; 1 ; 2 ; 3…"],
+        ["ℤ", "entiers relatifs", "−5 ; 0 ; 12"],
+        ["ℚ", "rationnels (quotients a/b d'entiers, b ≠ 0)", "1/3 ; −7/2"],
+        ["ℝ", "réels", "√2 ; π"],
+        ["[a ; b]", "réels x tels que a ≤ x ≤ b", "[−1 ; 3] contient −1 et 3"],
+        ["]a ; b[", "réels x tels que a < x < b", "]0 ; 1[ ne contient ni 0 ni 1"],
+        ["[a ; +∞[", "réels x tels que x ≥ a", "[2 ; +∞[ : les réels supérieurs ou égaux à 2"],
+        ["]−∞ ; b[", "réels x tels que x < b", "]−∞ ; 0[ : les réels strictement négatifs"]
+      ] },
+      { "type": "propriete", "label": "Propriété", "title": "Cardinal d'une réunion", "text": "Pour deux ensembles finis A et B : Card(A ∪ B) = Card(A) + Card(B) − Card(A ∩ B). On retire les éléments communs, sinon ils seraient comptés deux fois.", "example": "Dans une classe, 18 élèves font du théâtre, 10 font de la chorale et 4 font les deux : 18 + 10 − 4 = 24 élèves font au moins l'une des deux activités." },
+      { "type": "exemple", "title": "Calculer avec des ensembles", "statement": "E est l'ensemble des entiers de 1 à 10, A l'ensemble des nombres pairs de E et B celui des multiples de 3 de E. Déterminer A ∩ B, A ∪ B, Ā (complémentaire de A dans E) et Card(A ∪ B).", "solution": "A = {2 ; 4 ; 6 ; 8 ; 10} et B = {3 ; 6 ; 9}. A ∩ B = {6} : c'est le seul nombre pair et multiple de 3. A ∪ B = {2 ; 3 ; 4 ; 6 ; 8 ; 9 ; 10}. Ā = {1 ; 3 ; 5 ; 7 ; 9}, les nombres impairs de E. Card(A ∪ B) = 5 + 3 − 1 = 7, ce que confirme le comptage." },
+      { "type": "partie", "title": "Logique", "subtitle": "Propositions et raisonnements" },
+      { "type": "definitions", "title": "Propositions et connecteurs", "items": [
+        { "term": "Proposition", "definition": "Phrase mathématique qui est soit vraie, soit fausse. « 7 est un nombre premier » est vraie ; « 2 + 2 = 5 » est fausse." },
+        { "term": "« et », « ou »", "definition": "« P et Q » est vraie quand P et Q sont vraies toutes les deux. « P ou Q » est vraie quand au moins l'une des deux l'est : le « ou » mathématique est **inclusif**." },
+        { "term": "Implication P ⇒ Q", "definition": "« Si P alors Q » : chaque fois que P est vraie, Q est vraie. Exemple : « si x = 2 alors x² = 4 »." },
+        { "term": "Réciproque", "definition": "La réciproque de « P ⇒ Q » est « Q ⇒ P ». Elle peut être fausse : « si x² = 4 alors x = 2 » est fausse, car x = −2 convient aussi." },
+        { "term": "Contraposée", "definition": "La contraposée de « P ⇒ Q » est « non Q ⇒ non P ». Elle est vraie exactement quand l'implication est vraie." },
+        { "term": "Équivalence P ⇔ Q", "definition": "L'implication et sa réciproque sont vraies toutes les deux : « P si et seulement si Q ». Exemple : pour un réel x, 2x + 1 = 7 ⇔ x = 3." },
+        { "term": "Condition nécessaire, condition suffisante", "definition": "Si P ⇒ Q est vraie, P est une **condition suffisante** pour Q et Q est une **condition nécessaire** pour P. Être un carré suffit pour être un rectangle ; être un rectangle est nécessaire pour être un carré." }
+      ] },
+      { "type": "liste", "title": "Statut des égalités, des lettres et quantificateurs", "items": [
+        "Une **identité** est vraie pour toutes les valeurs des lettres : (a + b)² = a² + 2ab + b².",
+        "Une **équation** est une égalité dont on cherche les valeurs qui la rendent vraie : 2x + 1 = 7 a pour unique solution 3.",
+        "Une lettre peut être une **variable** (x dans f(x) = x²), une **inconnue** (x dans l'équation 2x + 1 = 7) ou un **paramètre** (m dans « la droite d'équation y = mx + 2 » : fixé, mais quelconque).",
+        "Les **quantificateurs** « pour tout » et « il existe » précisent pour quelles valeurs une proposition est affirmée. Les symboles ∀ et ∃ ne sont pas exigibles, les mots oui.",
+        "Une **quantification implicite** se cache souvent dans un « si… alors » : « si x > 2 alors x² > 4 » veut dire « pour tout réel x, si x > 2 alors x² > 4 »."
+      ] },
+      { "type": "tableau", "title": "Écrire une négation", "columns": ["Proposition", "Sa négation"], "rows": [
+        ["P et Q", "non P ou non Q"],
+        ["P ou Q", "non P et non Q"],
+        ["Pour tout x, P(x)", "Il existe x tel que non P(x)"],
+        ["Il existe x tel que P(x)", "Pour tout x, non P(x)"],
+        ["x > 3", "x ≤ 3"],
+        ["Pour tout x, si P(x) alors Q(x)", "Il existe x tel que P(x) soit vraie et Q(x) fausse"]
+      ] },
+      { "type": "methode", "title": "Montrer qu'une proposition est fausse : le contre-exemple", "steps": [
+        "Repérer la quantification « pour tout… », souvent implicite.",
+        "Chercher une valeur particulière pour laquelle l'hypothèse est vraie mais la conclusion fausse.",
+        "Rédiger : « Pour x = …, on a …, donc la proposition est fausse. »"
+      ], "example": "« Pour tout réel x, x² ≥ x. » Pour x = 0,5 : x² = 0,25 et 0,25 < 0,5. La proposition est donc fausse." },
+      { "type": "methode", "title": "Raisonner par contraposée", "steps": [
+        "Écrire la contraposée de l'implication à démontrer : « si non Q alors non P ».",
+        "Démontrer cette contraposée, souvent plus facile.",
+        "Conclure : l'implication de départ est vraie, puisqu'elle a la même valeur de vérité que sa contraposée."
+      ], "example": "Montrer que, pour tout entier n, si n² est pair alors n est pair. Contraposée : si n est impair, alors n² est impair. Si n = 2k + 1 avec k entier, n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, donc n² est impair. La contraposée est vraie, donc la propriété aussi." },
+      { "type": "exemple", "title": "Raisonnement par disjonction des cas", "statement": "Montrer que, pour tout entier naturel n, le nombre n(n + 1) est pair.", "solution": "On sépare deux cas qui couvrent toutes les possibilités. Si n est pair, n = 2k avec k entier et n(n + 1) = 2k(n + 1) est pair. Si n est impair, n + 1 est pair : n + 1 = 2k et n(n + 1) = 2kn est pair. Dans tous les cas, n(n + 1) est pair." },
+      { "type": "exemple", "title": "Raisonnement par l'absurde : √2 n'est pas rationnel", "statement": "Montrer que √2 ne peut pas s'écrire comme un quotient de deux entiers.", "solution": "On suppose le contraire : √2 = p/q avec p et q entiers naturels non nuls et la fraction **irréductible**. Alors p² = 2q², donc p² est pair, donc p est pair (propriété démontrée par contraposée plus haut) : p = 2k. Alors 4k² = 2q², soit q² = 2k² : q² est pair, donc q est pair. p et q sont tous deux pairs, donc la fraction p/q se simplifie par 2 : cela contredit l'hypothèse « irréductible ». La supposition de départ est donc fausse : √2 n'est pas rationnel." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Ne pas confondre ∈ et ⊂ : on écrit 2 ∈ ℕ (un élément) mais {2} ⊂ ℕ (un ensemble).",
+        "La réciproque d'une propriété vraie peut être fausse : « si un entier est multiple de 4, il est pair » est vraie, mais 6 est pair sans être multiple de 4.",
+        "La négation de « x > 0 » est « x ≤ 0 », pas « x < 0 ».",
+        "La négation de « tous les élèves ont réussi » est « au moins un élève n'a pas réussi », pas « aucun élève n'a réussi ».",
+        "Le complémentaire dépend de l'ensemble de référence E : toujours le préciser.",
+        "Vérifier une propriété sur quelques exemples ne la démontre pas."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "E est l'ensemble des entiers de 1 à 12, A celui des multiples de 4 et B celui des diviseurs de 12 (tous dans E). Déterminer A ∩ B, A ∪ B, le complémentaire de B dans E et Card(A ∪ B).", "answer": "A = {4 ; 8 ; 12} et B = {1 ; 2 ; 3 ; 4 ; 6 ; 12}. A ∩ B = {4 ; 12}. A ∪ B = {1 ; 2 ; 3 ; 4 ; 6 ; 8 ; 12}. Complémentaire de B dans E : {5 ; 7 ; 8 ; 9 ; 10 ; 11}. Card(A ∪ B) = 3 + 6 − 2 = 7." },
+        { "question": "Écrire la réciproque et la contraposée de : « Si un quadrilatère est un losange, alors ses diagonales sont perpendiculaires. » Sont-elles vraies ?", "answer": "Réciproque : « Si les diagonales d'un quadrilatère sont perpendiculaires, alors c'est un losange. » Elle est fausse : le quadrilatère A(0 ; 1), B(1 ; 0), C(0 ; −3), D(−1 ; 0) a ses diagonales sur les axes, donc perpendiculaires, mais AB = √2 et BC = √10, ce n'est pas un losange. Contraposée : « Si les diagonales d'un quadrilatère ne sont pas perpendiculaires, alors ce n'est pas un losange. » Elle est vraie, comme la propriété de départ." },
+        { "question": "Écrire la négation de : a) « Tous les élèves de la classe ont la moyenne. » b) « Il existe un réel x tel que x² = −1. » c) « x ≥ 2 et x < 5 ».", "answer": "a) Au moins un élève de la classe n'a pas la moyenne. b) Pour tout réel x, x² ≠ −1. c) x < 2 ou x ≥ 5." },
+        { "question": "Vrai ou faux ? Justifier : « Pour tous réels a et b, (a + b)² = a² + b². »", "answer": "Faux. Contre-exemple : a = b = 1 donne (1 + 1)² = 4 alors que 1² + 1² = 2. En réalité (a + b)² = a² + 2ab + b², égal à a² + b² seulement si ab = 0." },
+        { "question": "x est un réel. Compléter par « nécessaire », « suffisante » ou « nécessaire et suffisante » : a) « x = 3 » est une condition … pour que x² = 9. b) « x > 0 » est une condition … pour que x > 5. c) « 2x − 4 = 0 » est une condition … pour que x = 2.", "answer": "a) Suffisante : x = 3 ⇒ x² = 9, mais x = −3 donne aussi x² = 9, donc elle n'est pas nécessaire. b) Nécessaire : x > 5 ⇒ x > 0, mais x = 1 est positif sans dépasser 5, donc elle n'est pas suffisante. c) Nécessaire et suffisante : 2x − 4 = 0 ⇔ x = 2." },
+        { "question": "Montrer par contraposée que, pour tout entier n, si n² est impair alors n est impair.", "answer": "Contraposée : si n est pair, alors n² est pair. Si n = 2k avec k entier, n² = 4k² = 2(2k²), qui est pair. La contraposée est vraie, donc la propriété l'est aussi." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle écriture est correcte ?", "choix": ["{2} ∈ ℕ", "2 ⊂ ℕ", "2 ∈ ℕ", "ℕ ∈ ℤ"], "reponse": 2, "explication": "2 est un élément : on utilise ∈. {2} est un ensemble : on écrirait {2} ⊂ ℕ. De même ℕ ⊂ ℤ." },
+    { "question": "A = {1 ; 2 ; 3 ; 4} et B = {3 ; 4 ; 5}. Que vaut A ∩ B ?", "choix": ["{1 ; 2 ; 3 ; 4 ; 5}", "{3 ; 4}", "{1 ; 2}", "{5}"], "reponse": 1, "explication": "L'intersection contient les éléments communs : 3 et 4. {1 ; 2 ; 3 ; 4 ; 5} est la réunion." },
+    { "question": "La contraposée de « si P alors Q » est :", "choix": ["si Q alors P", "si non P alors non Q", "si non Q alors non P", "P et non Q"], "reponse": 2, "explication": "La contraposée échange et nie les deux propositions : non Q ⇒ non P. « Si Q alors P » est la réciproque." },
+    { "question": "La négation de « pour tout réel x, x² ≥ 0 » est :", "choix": ["pour tout réel x, x² < 0", "il existe un réel x tel que x² < 0", "il existe un réel x tel que x² ≥ 0", "pour tout réel x, x² ≤ 0"], "reponse": 1, "explication": "« Pour tout » devient « il existe » et x² ≥ 0 devient x² < 0." },
+    { "question": "Pour un entier, « être divisible par 6 » est une condition … pour être pair.", "choix": ["suffisante", "nécessaire", "nécessaire et suffisante", "ni nécessaire ni suffisante"], "reponse": 0, "explication": "Divisible par 6 ⇒ pair, car 6 = 2 × 3. Mais 4 est pair sans être divisible par 6 : la condition est suffisante, pas nécessaire." },
+    { "question": "Pour démontrer qu'une propriété « pour tout x » est fausse, il suffit :", "choix": ["de trouver un exemple où elle est vraie", "de trouver un contre-exemple", "de la vérifier pour x = 0", "d'écrire sa réciproque"], "reponse": 1, "explication": "Un seul contre-exemple suffit à prouver qu'une proposition universelle est fausse." },
+    { "question": "Card(A) = 12, Card(B) = 8 et Card(A ∩ B) = 5. Que vaut Card(A ∪ B) ?", "choix": ["20", "15", "25", "7"], "reponse": 1, "explication": "Card(A ∪ B) = 12 + 8 − 5 = 15." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Contraposée (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Contrapos%C3%A9e" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

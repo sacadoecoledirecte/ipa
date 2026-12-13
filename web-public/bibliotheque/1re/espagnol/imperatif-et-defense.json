@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "id": "espagnol/imperatif-et-defense",
+  "titre": "L'impératif et la défense",
+  "theme": "Grammaire",
+  "resume": "Donner un ordre ou un conseil à toutes les personnes (tú, vosotros, usted, ustedes, nosotros), les huit impératifs irréguliers, la défense avec no + subjonctif, la place des pronoms (dímelo, no me lo digas) et les verbes pronominaux. Tableaux et exercices corrigés.",
+  "dureeMin": 35,
+  "motsCles": ["impératif", "défense", "no + subjonctif", "enclise", "usted", "vosotros", "verbes pronominaux", "ordre", "conseil"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Tú** : 3e personne du singulier du présent (**habla, come, vive**), sauf huit irréguliers : **di, haz, ve, pon, sal, sé, ten, ven**.",
+        "**Vosotros** : infinitif avec **-d** à la place du -r (**hablad, comed, vivid**).",
+        "**Usted, ustedes, nosotros** : formes du **subjonctif présent** (**hable, hablen, hablemos**).",
+        "**Défense** (ordre négatif) : **no + subjonctif présent** à toutes les personnes : **no hables, no habléis, no hable**.",
+        "À l'impératif affirmatif, les pronoms se **collent** à la fin du verbe (**dímelo**) ; à la défense, ils se placent **avant** (**no me lo digas**)."
+      ] },
+      { "type": "tableau", "title": "Impératif affirmatif et défense : hablar", "columns": ["Personne", "Ordre", "Défense"], "rows": [
+        ["tú", "habla", "no hables"],
+        ["usted", "hable", "no hable"],
+        ["nosotros", "hablemos", "no hablemos"],
+        ["vosotros", "hablad", "no habléis"],
+        ["ustedes", "hablen", "no hablen"]
+      ] },
+      { "type": "tableau", "title": "Les huit impératifs irréguliers (tú)", "columns": ["Infinitif", "Ordre (tú)", "Défense (tú)"], "rows": [
+        ["decir", "di", "no digas"],
+        ["hacer", "haz", "no hagas"],
+        ["ir", "ve", "no vayas"],
+        ["poner", "pon", "no pongas"],
+        ["salir", "sal", "no salgas"],
+        ["ser", "sé", "no seas"],
+        ["tener", "ten", "no tengas"],
+        ["venir", "ven", "no vengas"]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Les verbes à diphtongue et à affaiblissement", "text": "Ils gardent leurs modifications : à **tú**, on part du présent (piensa, vuelve, pide) ; à **usted, ustedes, nosotros**, on part du subjonctif (piense, vuelvan, pidamos). Le **vosotros** affirmatif reste régulier (pensad, volved, pedid).", "example": "Vuelve pronto. Pidan la cuenta, por favor. No volváis tarde." },
+      { "type": "propriete", "label": "Règle", "title": "La place des pronoms (enclise)", "text": "Impératif **affirmatif** : les pronoms se placent **après** le verbe et s'y **soudent**, dans l'ordre complément indirect + complément direct : **dámelo**, **díselo** (le / les devient **se** devant lo, la, los, las).\nOn ajoute un **accent écrit** pour garder l'accent tonique à sa place : mira → **mírame** ; da → **dámelo** ; escucha → **escúchalo**.\n**Défense** : les pronoms restent **devant** le verbe : **no me lo digas**, **no lo hagas**.", "example": "Cómpralo. / No lo compres. Dígamelo usted. / No me lo diga." },
+      { "type": "tableau", "title": "Les verbes pronominaux : levantarse", "columns": ["Personne", "Ordre", "Défense"], "rows": [
+        ["tú", "levántate", "no te levantes"],
+        ["usted", "levántese", "no se levante"],
+        ["nosotros", "levantémonos (le -s tombe)", "no nos levantemos"],
+        ["vosotros", "levantaos (le -d tombe)", "no os levantéis"],
+        ["ustedes", "levántense", "no se levanten"]
+      ] },
+      { "type": "liste", "title": "Autres façons de donner un ordre ou un conseil", "items": [
+        "**A + infinitif**, à l'oral, pour un ordre collectif : **¡A comer!** **¡A trabajar!**",
+        "**Hay que + infinitif** (consigne générale) : Hay que respetar las normas.",
+        "Une question au conditionnel ou au présent, plus polie : **¿Podrías** cerrar la puerta? **¿Me pasas** la sal?",
+        "Un verbe de conseil + subjonctif : **Te aconsejo que** descanses. **Te recomiendo que** visites Quito."
+      ] },
+      { "type": "methode", "title": "Rédiger des conseils ou des consignes", "steps": [
+        "Je choisis la personne selon le destinataire : tú ou vosotros (amis), usted ou ustedes (adultes inconnus, cadre formel).",
+        "Je forme l'ordre affirmatif selon la personne (présent pour tú, -d pour vosotros, subjonctif pour les autres).",
+        "Pour les interdictions, j'emploie no + subjonctif présent.",
+        "Je place les pronoms : collés après un ordre, devant une défense ; j'ajoute l'accent écrit si nécessaire."
+      ], "example": "Consejos para un viaje a los Andes (a un amigo): Bebe mucha agua y toma mate de coca. Camina despacio los primeros días. No olvides tu chaqueta: por la noche hace frío. Y si te sientes mal, ¡no te preocupes y descansa!" },
+      { "type": "attention", "title": "", "items": [
+        "**No hablas** (tu ne parles pas) n'est pas une défense : il faut **no hables**.",
+        "**No hablad** n'existe pas : la défense de vosotros est **no habléis**.",
+        "**Ve** = va (ir) mais aussi « il voit » (ver) ; **sé** = sois (ser) mais aussi « je sais » (saber) : le contexte tranche.",
+        "Exception : **irse** fait **idos** à vosotros (et **vámonos** à nosotros).",
+        "Pensez à l'accent écrit après enclise : **siéntate**, **dímelo**, **cállate**."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Mettez à l'impératif (tú) puis à la défense (tú) : hacer los deberes, salir solo, decir la verdad.", "answer": "**Haz los deberes / No hagas los deberes. Sal solo / No salgas solo. Di la verdad / No digas la verdad.**" },
+        { "question": "Mettez à la forme de politesse (usted) : « Siéntate y espera un momento. »", "answer": "**Siéntese y espere un momento.** (subjonctif présent ; le pronom se se colle au verbe avec accent écrit.)" },
+        { "question": "Remplacez les compléments par des pronoms : « Da el libro a tu hermano. » puis mettez à la défense.", "answer": "**Dáselo.** (le devient se devant lo ; accent écrit) / **No se lo des.**" },
+        { "question": "Mettez à la 2e personne du pluriel (vosotros), à l'affirmatif puis à la défense : levantarse temprano.", "answer": "**Levantaos temprano.** (le -d tombe devant os) / **No os levantéis temprano.**" },
+        { "question": "Rédigez cinq consignes (ustedes) pour des touristes qui visitent Machu Picchu, dont deux interdictions.", "answer": "Exemple : **Lleven agua y protección solar. Sigan los caminos señalados. Respeten los horarios de visita. No toquen los muros incas. No dejen basura en el sitio.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est l'impératif de « tener » à la 2e personne du singulier ?", "choix": ["tiene", "ten", "tenga", "tened"], "reponse": 1, "explication": "Tener fait partie des huit irréguliers : ten." },
+    { "question": "Comment dit-on « ne parle pas » (tú) ?", "choix": ["no habla", "no hablas", "no hables", "no hablad"], "reponse": 2, "explication": "Défense = no + subjonctif présent : no hables." },
+    { "question": "Quelle est la forme correcte de « comer » à l'impératif avec vosotros ?", "choix": ["comed", "comáis", "comad", "comid"], "reponse": 0, "explication": "Vosotros : on remplace le -r de l'infinitif par -d : comed." },
+    { "question": "Comment dit-on « dis-le-moi » (tú) ?", "choix": ["me lo di", "dimelo", "dímelo", "di me lo"], "reponse": 2, "explication": "Pronoms soudés après l'impératif affirmatif, avec un accent écrit pour garder l'accent tonique." },
+    { "question": "Quelle est la défense de « siéntate » ?", "choix": ["no siéntate", "no te sientas", "no sientes", "no te sientes"], "reponse": 3, "explication": "No + subjonctif présent, pronom devant le verbe : no te sientes." },
+    { "question": "Quelle forme correspond à « asseyons-nous » ?", "choix": ["sentémonos", "sentemosnos", "nos sentemos", "sentamos"], "reponse": 0, "explication": "Avec nosotros, le -s final tombe devant nos : sentémonos." },
+    { "question": "Pour s'adresser poliment à un adulte inconnu, on dit :", "choix": ["Pasa, por favor.", "Pasad, por favor.", "Pase, por favor.", "Pasas, por favor."], "reponse": 2, "explication": "Usted se construit avec le subjonctif présent : pase." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario A1-A2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

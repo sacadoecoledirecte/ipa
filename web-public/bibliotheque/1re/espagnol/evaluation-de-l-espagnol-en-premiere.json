@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "id": "espagnol/evaluation-de-l-espagnol-en-premiere",
+  "titre": "Comment est évalué l'espagnol en 1re (LVA et LVB)",
+  "theme": "Méthode",
+  "resume": "Les règles en vigueur : contrôle continu (moyenne annuelle de 1re coefficient 3), quatre activités langagières évaluées, niveaux visés du CECRL (B1+ en LVA, B1 en LVB), axes au programme, attestation de langues en fin de terminale, et comment s'organiser pour progresser.",
+  "dureeMin": 20,
+  "motsCles": ["évaluation", "contrôle continu", "baccalauréat", "coefficient", "CECRL", "B1", "B2", "attestation de langues vivantes", "activités langagières", "LVA", "LVB"],
+  "fiche": {
+    "label": "Fiche méthode",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "En 1re, l'espagnol (LVA ou LVB) n'a **pas d'épreuve finale** : il est évalué en **contrôle continu**, par vos professeurs, tout au long de l'année.",
+        "Votre **moyenne annuelle de 1re** compte pour le bac avec un **coefficient 3** ; celle de terminale aussi (coefficient 3), soit un **coefficient 6** au total par langue.",
+        "Les quatre **activités langagières** sont évaluées : **compréhension de l'écrit (CE)**, **compréhension de l'oral (CO)**, **expression écrite (EE)** et **expression orale (EO)**, en continu et en interaction.",
+        "Niveaux visés en fin de 1re (programme 2025) : **B1+ en LVA**, **B1 en LVB** ; en fin de terminale : **B2 en LVA**, **B1 en LVB**.",
+        "En fin de terminale, vous recevez une **attestation de langues vivantes** qui indique votre niveau du CECRL dans chaque activité, d'après vos résultats en classe."
+      ] },
+      { "type": "tableau", "title": "L'essentiel en un tableau", "columns": ["Question", "Réponse"], "rows": [
+        ["Qui évalue ?", "Vos professeurs d'espagnol, en classe, selon le projet d'évaluation de votre lycée."],
+        ["Sur quels supports ?", "Des **documents authentiques** (articles, vidéos, extraits de romans, affiches, chansons…) liés aux axes étudiés en classe."],
+        ["Combien d'évaluations ?", "Plusieurs par trimestre ; le guide national conseille d'évaluer au moins trois activités langagières par trimestre, en les variant."],
+        ["Avec quels critères ?", "Les **grilles nationales** adossées au CECRL : on évalue ce que vous savez faire, pas seulement les erreurs."],
+        ["Quel poids au bac ?", "Coefficient 3 en 1re + coefficient 3 en terminale pour la LVA, idem pour la LVB ; le contrôle continu représente 40 % de la note finale du bac."],
+        ["Et la voie technologique ?", "Même principe ; s'y ajoute l'**ETLV** (enseignement technologique en langue vivante), intégré à la moyenne de la langue concernée."]
+      ] },
+      { "type": "definitions", "title": "Les niveaux du CECRL (Cadre européen commun de référence pour les langues)", "items": [
+        { "term": "A2", "definition": "Je comprends des phrases simples sur des sujets familiers et je peux décrire mon environnement avec des moyens simples." },
+        { "term": "B1", "definition": "Je comprends l'essentiel d'un document clair sur un sujet familier ; je peux raconter, décrire, donner mon avis et le justifier simplement." },
+        { "term": "B1+", "definition": "Le signe + indique que le niveau supérieur est atteint dans au moins une activité langagière : par exemple B1 partout et B2 en compréhension de l'écrit." },
+        { "term": "B2", "definition": "Je comprends les idées principales et les détails de documents plus complexes, y compris le point de vue de l'auteur ; je peux argumenter de façon claire et détaillée." }
+      ] },
+      { "type": "liste", "title": "Le programme culturel de 1re (six axes)", "items": [
+        "**Axe 1** : Identités et échanges.",
+        "**Axe 2** : Diversité et inclusion.",
+        "**Axe 3** : Art et pouvoir.",
+        "**Axe 4** : Innovations scientifiques et responsabilité.",
+        "**Axe 5** : L'être humain et la nature.",
+        "**Axe 6** : L'espace andin, la colonne vertébrale de l'Amérique du Sud.",
+        "En **voie générale**, cinq axes sur six sont étudiés dans l'année, dont **obligatoirement l'axe 6** ; en **voie technologique**, au moins trois, l'axe 6 étant vivement recommandé."
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Le calcul du niveau de l'attestation", "text": "Vos professeurs indiquent dans votre livret scolaire votre niveau dans chacune des quatre activités langagières. Vous obtenez un niveau global (A2, B1, B2…) **si vous l'atteignez dans les quatre activités** ; si vous atteignez un niveau supérieur dans au moins une activité, le niveau global est suivi d'un **+**.", "example": "CO : B1, CE : B2, EE : B1, EO : B1 → niveau global B1+." },
+      { "type": "methode", "title": "S'organiser pour progresser toute l'année", "steps": [
+        "Je tiens un carnet de vocabulaire par axe (mot, traduction, exemple) et je le révise régulièrement.",
+        "Je revois les points de grammaire au fur et à mesure (conjugaisons surtout) avec les fiches de grammaire.",
+        "Je m'expose à l'espagnol chaque semaine : une vidéo courte, un podcast, une chanson, un article.",
+        "Je lis les grilles d'évaluation et les remarques de mes copies pour savoir quoi améliorer.",
+        "Avant une évaluation, je m'entraîne dans les conditions : prise de notes en CO, compte rendu en CE, prise de parole chronométrée en EO."
+      ], "example": "Planning type d'une semaine : lundi 10 min de vocabulaire ; mercredi une vidéo de 3 min avec prise de notes ; vendredi 15 min de conjugaison ; dimanche je m'enregistre 2 minutes en présentant un document du cours." },
+      { "type": "attention", "title": "", "items": [
+        "Une absence non justifiée à une évaluation peut peser sur la moyenne : chaque évaluation compte pour le bac.",
+        "L'**ordre de vos langues** (LVA, LVB) choisi en début de 1re est celui de l'examen : on ne peut plus le changer ensuite, sauf cas très exceptionnel.",
+        "Ne négligez pas l'oral : il compte autant que l'écrit dans l'attestation et dans la moyenne.",
+        "Les candidats non scolarisés (candidats individuels) passent des évaluations ponctuelles : leur format est différent et fixé par note de service."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Quel coefficient a la moyenne annuelle d'espagnol LVB de 1re dans le bac ?", "answer": "**Coefficient 3** (et 3 de plus pour la terminale, soit 6 au total pour la LVB)." },
+        { "question": "Un élève obtient B1 en CO, B1 en EO, A2 en EE et B2 en CE. Quel sera son niveau global ?", "answer": "**A2+** : le niveau global est le niveau atteint dans les quatre activités (ici A2, à cause de l'EE), avec un + car il dépasse ce niveau dans au moins une activité." },
+        { "question": "Quel axe est obligatoire en 1re en voie générale ?", "answer": "**L'axe 6 : l'espace andin, la colonne vertébrale de l'Amérique du Sud.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Comment l'espagnol est-il évalué en 1re pour un élève scolarisé ?", "choix": ["Par une épreuve finale en juin", "En contrôle continu, tout au long de l'année", "Uniquement à l'oral", "Il n'est pas évalué en 1re"], "reponse": 1, "explication": "Les LVA et LVB sont évaluées en contrôle continu : la moyenne annuelle compte pour le bac." },
+    { "question": "Quel niveau est visé en fin de 1re en LVA (programme 2025) ?", "choix": ["A2", "B1", "B1+", "C1"], "reponse": 2, "explication": "Le programme fixe B1+ en LVA et B1 en LVB pour la fin de la 1re." },
+    { "question": "Combien d'activités langagières sont évaluées ?", "choix": ["Deux : l'écrit et l'oral", "Quatre : CO, CE, EE, EO", "Une seule : l'expression écrite", "Six"], "reponse": 1, "explication": "Compréhension de l'oral et de l'écrit, expression écrite et orale (en continu et en interaction)." },
+    { "question": "Que signifie le « + » dans « B1+ » ?", "choix": ["Le niveau B2 est atteint dans au moins une activité langagière", "L'élève a eu plus de 15/20", "L'élève parle très bien à l'oral", "C'est une note bonus"], "reponse": 0, "explication": "Le + signale qu'au moins une activité est au niveau supérieur." },
+    { "question": "Quel est le coefficient total de la LVA au bac (1re + terminale) ?", "choix": ["2", "4", "8", "6"], "reponse": 3, "explication": "3 en 1re + 3 en terminale = 6." },
+    { "question": "Quand l'attestation de langues vivantes est-elle délivrée ?", "choix": ["En fin de seconde", "Après une épreuve spéciale en 1re", "À l'issue du bac, d'après les résultats de terminale en classe", "Seulement en voie technologique"], "reponse": 2, "explication": "Le niveau est apprécié par les professeurs en fin de terminale ; l'attestation est délivrée avec les résultats du bac." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Mémento : modalités de l'évaluation en cycle terminal du lycée GT (Eduscol, septembre 2025)", "url": "https://eduscol.education.fr/document/67636/download" },
+    { "titre": "Guide de l'évaluation des apprentissages au lycée général et technologique (Eduscol, novembre 2023)", "url": "https://eduscol.education.fr/document/5470/download" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "id": "physique-chimie/schema-de-lewis-geometrie-et-polarite",
+  "titre": "Schéma de Lewis, géométrie et polarité des entités",
+  "theme": "Constitution et transformations de la matière",
+  "resume": "Établir le schéma de Lewis d'une molécule ou d'un ion, en déduire sa géométrie, puis utiliser l'électronégativité pour savoir si une liaison et une entité sont polaires.",
+  "dureeMin": 50,
+  "motsCles": ["schéma de Lewis", "doublet liant", "doublet non liant", "lacune électronique", "géométrie des molécules", "électronégativité", "liaison polarisée", "molécule polaire", "charges partielles", "règle de l'octet"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le **schéma de Lewis** représente tous les électrons de valence d'une entité : **doublets liants** (liaisons covalentes, traits entre atomes) et **doublets non liants** (traits ou paires de points sur un atome).",
+          "Dans les entités stables, H est entouré de **2 électrons** (duet) ; C, N, O, Cl sont entourés de **8 électrons** (octet). Un atome auquel il manque un doublet porte une **lacune électronique** (H⁺, par exemple).",
+          "Les doublets (liants et non liants) autour d'un atome central **se repoussent** et s'écartent au maximum : c'est ce qui fixe la **géométrie** (linéaire, coudée, pyramidale, tétraédrique).",
+          "L'**électronégativité** χ mesure l'aptitude d'un atome à attirer les électrons d'une liaison. Elle augmente **de gauche à droite** dans une période et **de bas en haut** dans une colonne.",
+          "Une liaison est **polarisée** si les électronégativités sont assez différentes : δ− sur l'atome le plus électronégatif, δ+ sur l'autre. Une molécule est **polaire** si le centre des charges δ+ ne coïncide pas avec celui des charges δ−."
+        ]
+      },
+      { "type": "partie", "title": "Établir un schéma de Lewis", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Électrons de valence", "definition": "Électrons de la dernière couche occupée, lus dans la configuration électronique ou grâce au numéro de colonne : H : 1 ; C : 4 ; N : 5 ; O : 6 ; Cl : 7 ; Na : 1." },
+          { "term": "Doublet liant", "definition": "Paire d'électrons mise en commun entre deux atomes : c'est une liaison covalente simple. Une liaison double compte 2 doublets liants, une triple en compte 3." },
+          { "term": "Doublet non liant", "definition": "Paire d'électrons de valence qui appartient à un seul atome et ne participe pas à une liaison." },
+          { "term": "Lacune électronique", "definition": "Absence d'un doublet par rapport à la règle du duet ou de l'octet, représentée par un petit rectangle vide. Exemple : l'ion H⁺ n'a aucun électron, il porte une lacune." },
+          { "term": "Charge d'un ion dans le schéma", "definition": "On place la charge sur l'atome qui « possède » un électron de plus ou de moins qu'à l'état isolé (en comptant tous ses doublets non liants et la moitié des électrons de ses liaisons)." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Établir le schéma de Lewis d'une molécule ou d'un ion",
+        "steps": [
+          "Je détermine le nombre d'électrons de valence de chaque atome (tableau périodique).",
+          "Je fais le total ; pour un ion, j'enlève un électron par charge + ou j'en ajoute un par charge −. Le nombre de doublets est la moitié de ce total.",
+          "J'écris l'enchaînement des atomes : H fait 1 liaison, O en fait en général 2, N 3, C 4, Cl 1.",
+          "Je place les doublets liants, puis je complète avec les doublets non liants pour respecter le duet (H) et l'octet (C, N, O, Cl).",
+          "Je vérifie que le nombre total de doublets est respecté et je place la charge éventuelle sur le bon atome."
+        ],
+        "example": "Ion oxonium H₃O⁺ : électrons de valence 3 × 1 + 6 − 1 = 8, soit 4 doublets. O est lié aux trois H (3 doublets liants) et garde 1 doublet non liant : il est entouré de 8 électrons. O « possède » 2 + 3 = 5 électrons au lieu de 6 : il porte la charge +."
+      },
+      {
+        "type": "tableau",
+        "title": "Les entités du programme",
+        "columns": ["Entité", "Doublets", "Description du schéma de Lewis"],
+        "rows": [
+          ["H₂", "1 liant", "H–H"],
+          ["O₂", "2 liants, 4 non liants", "O=O, chaque O porte 2 doublets non liants"],
+          ["N₂", "3 liants, 2 non liants", "N≡N, chaque N porte 1 doublet non liant"],
+          ["HCl", "1 liant, 3 non liants", "H–Cl, Cl porte 3 doublets non liants"],
+          ["H₂O", "2 liants, 2 non liants", "H–O–H, O porte 2 doublets non liants"],
+          ["CO₂", "4 liants, 4 non liants", "O=C=O, chaque O porte 2 doublets non liants"],
+          ["NH₃", "3 liants, 1 non liant", "N lié à 3 H, avec 1 doublet non liant"],
+          ["CH₄", "4 liants", "C lié à 4 H, aucun doublet non liant"],
+          ["H₃O⁺", "3 liants, 1 non liant", "O lié à 3 H, 1 doublet non liant, charge + sur O"],
+          ["NH₄⁺", "4 liants", "N lié à 4 H, charge + sur N"],
+          ["OH⁻", "1 liant, 3 non liants", "O–H, O porte 3 doublets non liants et la charge −"],
+          ["Cl⁻ et O²⁻", "4 non liants", "l'atome est entouré de 4 doublets non liants, charge − ou 2−"],
+          ["Na⁺ et H⁺", "aucun électron de valence", "symbole et charge ; H⁺ porte une lacune électronique"]
+        ]
+      },
+      { "type": "partie", "title": "De la structure à la géométrie", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Géométrie autour d'un atome central",
+        "columns": ["Doublets autour de l'atome central", "Géométrie", "Exemples"],
+        "rows": [
+          ["4 liants, 0 non liant", "tétraédrique (angles d'environ 109,5°)", "CH₄, NH₄⁺"],
+          ["3 liants, 1 non liant", "pyramidale à base triangulaire (angles d'environ 107°)", "NH₃, H₃O⁺"],
+          ["2 liants, 2 non liants", "coudée (angle d'environ 104,5° pour H₂O)", "H₂O"],
+          ["2 liaisons doubles, 0 non liant", "linéaire (180°)", "CO₂"],
+          ["entité de 2 atomes", "linéaire", "H₂, O₂, N₂, HCl"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi ces formes ?",
+        "text": "Les doublets d'électrons sont tous chargés négativement : ils se repoussent. Autour d'un atome central, ils se placent donc le plus loin possible les uns des autres. Quatre doublets s'orientent vers les sommets d'un tétraèdre.\n\nLa géométrie décrite est celle des **atomes** : un doublet non liant occupe une direction mais on ne le « voit » pas dans la forme. Ainsi NH₃ et H₂O ont toutes deux 4 doublets autour de l'atome central, mais NH₃ (1 doublet non liant) est pyramidale et H₂O (2 doublets non liants) est coudée.\n\nUne liaison double compte comme une seule direction : dans CO₂, le carbone a 2 directions de liaison, d'où la forme linéaire."
+      },
+      { "type": "partie", "title": "Électronégativité et polarité", "subtitle": "" },
+      {
+        "type": "tableau",
+        "title": "Électronégativités (échelle de Pauling)",
+        "columns": ["Atome", "χ", "Remarque"],
+        "rows": [
+          ["H", "2,20", ""],
+          ["C", "2,55", "liaison C–H très peu polarisée"],
+          ["N", "3,04", ""],
+          ["O", "3,44", "deuxième élément le plus électronégatif"],
+          ["F", "3,98", "le plus électronégatif"],
+          ["Cl", "3,16", ""],
+          ["Na", "0,93", "très peu électronégatif (métal)"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer si une entité est polaire",
+        "steps": [
+          "Pour chaque liaison, je calcule Δχ ; si elle est polarisée (en général Δχ ≥ 0,4 environ, seuil conventionnel souvent rappelé par l'énoncé), je note δ− sur l'atome le plus électronégatif et δ+ sur l'autre.",
+          "Je dessine la géométrie de l'entité à partir de son schéma de Lewis.",
+          "Je repère le centre géométrique des charges partielles positives (G+) et celui des charges négatives (G−).",
+          "Si G+ et G− sont confondus, l'entité est apolaire ; sinon elle est polaire. Une entité sans liaison polarisée est apolaire."
+        ],
+        "example": "CO₂ : Δχ(C, O) = 3,44 − 2,55 = 0,89, les liaisons C=O sont polarisées (δ+ sur C, δ− sur chaque O). Mais la molécule est linéaire et symétrique : le centre des charges δ− (milieu des deux O) est sur le carbone, comme δ+. CO₂ est apolaire. H₂O : liaisons O–H polarisées (Δχ = 1,24) et molécule coudée : le centre des δ+ (entre les deux H) ne coïncide pas avec δ− (sur O). H₂O est polaire."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Une molécule qui a des liaisons polarisées n'est **pas forcément polaire** : la géométrie peut compenser (CO₂, CCl₄).",
+          "Ne confonds pas électrons de valence et numéro atomique : O a Z = 8 mais seulement **6** électrons de valence.",
+          "Pour un ion, n'oublie pas d'**ajouter ou retirer** des électrons avant de compter les doublets.",
+          "H ne fait **qu'une seule liaison** et n'a jamais de doublet non liant.",
+          "Les doublets non liants comptent pour la géométrie, mais la forme décrite ne tient compte que de la position des **atomes**."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Établir le schéma de Lewis de l'ion hydroxyde OH⁻ et justifier la place de la charge.", "answer": "Électrons de valence : 6 + 1 + 1 = 8, soit 4 doublets. O est lié à H (1 doublet liant) et porte 3 doublets non liants. O possède 6 + 1 = 7 électrons au lieu de 6 : il porte la charge −." },
+          { "question": "Prévoir la géométrie de la molécule d'ammoniac NH₃ et dire si elle est polaire. (χ(N) = 3,04 ; χ(H) = 2,20)", "answer": "N : 3 doublets liants et 1 doublet non liant, donc 4 doublets : géométrie pyramidale à base triangulaire. Δχ = 0,84 : liaisons N–H polarisées (δ− sur N, δ+ sur les H). Le centre des δ+ est au milieu du triangle des H, celui des δ− sur N, au sommet : ils ne coïncident pas, NH₃ est polaire." },
+          { "question": "Le méthane CH₄ est-il polaire ?", "answer": "Δχ(C, H) = 2,55 − 2,20 = 0,35 : liaison considérée comme non polarisée. De plus, la molécule est tétraédrique et symétrique. CH₄ est apolaire." },
+          { "question": "Le tétrachlorométhane CCl₄ est tétraédrique. Ses liaisons sont-elles polarisées ? La molécule est-elle polaire ? (χ(Cl) = 3,16)", "answer": "Δχ(C, Cl) = 3,16 − 2,55 = 0,61 : liaisons polarisées (δ− sur Cl, δ+ sur C). Mais les 4 atomes de chlore sont disposés symétriquement : le centre des δ− est au centre du tétraèdre, sur le carbone. CCl₄ est apolaire." },
+          { "question": "Pourquoi l'ion H⁺ peut-il se lier à une molécule d'eau pour former H₃O⁺ ?", "answer": "H⁺ n'a aucun électron : il porte une lacune électronique. L'oxygène de l'eau possède 2 doublets non liants ; l'un d'eux peut être mis en commun avec H⁺ pour former une nouvelle liaison O–H, ce qui donne H₃O⁺." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien de doublets non liants porte l'atome d'oxygène dans H₂O ?", "choix": ["0", "1", "2", "3"], "reponse": 2, "explication": "8 électrons de valence au total, 4 doublets : 2 liants (O–H) et 2 non liants sur O." },
+    { "question": "Quelle est la géométrie de la molécule CO₂ ?", "choix": ["Linéaire", "Coudée", "Pyramidale", "Tétraédrique"], "reponse": 0, "explication": "Le carbone a deux liaisons doubles et aucun doublet non liant : deux directions opposées." },
+    { "question": "Dans une même période, l'électronégativité :", "choix": ["diminue de gauche à droite", "augmente de gauche à droite", "est constante", "ne dépend que de la masse"], "reponse": 1, "explication": "Elle augmente de gauche à droite dans une période et de bas en haut dans une colonne." },
+    { "question": "Quelle molécule est polaire ?", "choix": ["CO₂", "CH₄", "N₂", "H₂O"], "reponse": 3, "explication": "H₂O a des liaisons polarisées et une géométrie coudée : les centres des charges partielles ne coïncident pas." },
+    { "question": "Dans la liaison H–Cl, la charge partielle négative est portée par :", "choix": ["H, moins électronégatif", "Cl, plus électronégatif", "les deux atomes", "aucun atome"], "reponse": 1, "explication": "χ(Cl) = 3,16 > χ(H) = 2,20 : Cl attire les électrons de la liaison, il porte δ−." },
+    { "question": "Quelle entité porte une lacune électronique ?", "choix": ["H⁺", "Cl⁻", "NH₃", "OH⁻"], "reponse": 0, "explication": "H⁺ n'a plus aucun électron : il lui manque un doublet pour respecter la règle du duet." },
+    { "question": "Une molécule de géométrie pyramidale à base triangulaire possède autour de l'atome central :", "choix": ["2 doublets liants et 2 non liants", "4 doublets liants", "3 doublets liants et 1 non liant", "2 liaisons doubles"], "reponse": 2, "explication": "C'est le cas de NH₃ : 3 liaisons N–H et 1 doublet non liant sur N." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Représentation de Lewis (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Repr%C3%A9sentation_de_Lewis" },
+    { "titre": "Électronégativité (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89lectron%C3%A9gativit%C3%A9" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

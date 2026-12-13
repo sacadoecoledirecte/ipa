@@ -1,0 +1,189 @@
+{
+  "format": 1,
+  "id": "enseignement-scientifique/le-rayonnement-solaire",
+  "titre": "Le rayonnement solaire",
+  "theme": "Thème 2 : Le Soleil, notre source d'énergie",
+  "resume": "Fusion et perte de masse du Soleil, spectre du corps noir, lois de Wien et de Stefan, puissance reçue selon l'inclinaison des rayons, variations selon l'heure, la saison et la latitude, Soleil et santé.",
+  "dureeMin": 45,
+  "motsCles": ["rayonnement solaire", "corps noir", "loi de Wien", "loi de Stefan", "spectre", "longueur d'onde", "équivalence masse-énergie", "puissance solaire", "saisons", "latitude"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Au cœur du Soleil, la **fusion de l'hydrogène** libère l'énergie qui le maintient à très haute température. D'après la **relation d'Einstein** E = m × c², cette énergie s'accompagne d'une **perte de masse** : environ 4 millions de tonnes par seconde.",
+          "Comme tout corps matériel, le Soleil émet des **ondes électromagnétiques**. Son spectre est modélisé par celui d'un **corps noir**, qui ne dépend que de la **température** de surface.",
+          "**Loi de Wien** : λmax × T = 2,898 × 10⁻³ m·K. Plus un corps est chaud, plus sa longueur d'onde d'émission maximale est courte.",
+          "**Loi de Stefan** : la puissance émise par unité de surface est proportionnelle à **T⁴** (puissance quatrième de la température).",
+          "La puissance reçue par une surface est **maximale** quand les rayons arrivent **perpendiculairement** à cette surface. La puissance reçue par m² de sol varie donc avec l'**heure**, la **saison** et la **latitude**."
+        ]
+      },
+      { "type": "partie", "title": "L'énergie du Soleil", "subtitle": "Fusion et équivalence masse-énergie" },
+      {
+        "type": "formules",
+        "title": "",
+        "items": [
+          { "formula": "E = m × c²", "legend": "Relation d'Einstein. E : énergie en joules (J) ; m : masse en kilogrammes (kg) ; c : vitesse de la lumière dans le vide, c ≈ 3,00 × 10⁸ m/s." },
+          { "formula": "Δm = E / c²", "legend": "Masse perdue quand une énergie E est libérée." },
+          { "formula": "P = E / Δt", "legend": "Puissance en watts (W) = énergie en joules (J) / durée en secondes (s). Un watt, c'est un joule par seconde." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "La perte de masse du Soleil",
+        "statement": "Le Soleil rayonne une puissance P ≈ 3,8 × 10²⁶ W. Calculer la masse qu'il perd chaque seconde, puis la comparer à sa masse (2,0 × 10³⁰ kg).",
+        "solution": "En 1 s, le Soleil libère E = 3,8 × 10²⁶ J.\nΔm = E / c² = 3,8 × 10²⁶ / (3,00 × 10⁸)² = 3,8 × 10²⁶ / 9,0 × 10¹⁶ ≈ 4,2 × 10⁹ kg, soit environ 4 millions de tonnes par seconde.\nEn un milliard d'années (environ 3,2 × 10¹⁶ s), cela fait environ 1,3 × 10²⁶ kg, soit moins de 0,01 % de la masse du Soleil : cette perte est énorme à notre échelle mais faible à l'échelle du Soleil."
+      },
+      { "type": "partie", "title": "Le spectre du corps noir", "subtitle": "Lois de Wien et de Stefan" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Onde électromagnétique", "definition": "Rayonnement caractérisé par sa longueur d'onde λ : ultraviolet (moins de 400 nm), visible (environ 400 à 800 nm), infrarouge (plus de 800 nm)…" },
+          { "term": "Corps noir", "definition": "Objet idéal qui absorbe tout le rayonnement qu'il reçoit et dont le rayonnement émis ne dépend que de sa température. Les étoiles, la Terre ou le corps humain en sont de bons modèles." },
+          { "term": "Spectre d'émission", "definition": "Courbe qui donne l'intensité du rayonnement émis en fonction de la longueur d'onde." },
+          { "term": "λmax", "definition": "Longueur d'onde pour laquelle l'émission est maximale (le sommet de la courbe)." },
+          { "term": "Température absolue", "definition": "Température en kelvins (K) : T = θ + 273,15, avec θ en degrés Celsius." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Les lois du corps noir",
+        "items": [
+          { "formula": "λmax × T = 2,898 × 10⁻³ m·K", "legend": "Loi de Wien. λmax en mètres (m), T en kelvins (K). Donc λmax = 2,898 × 10⁻³ / T et T = 2,898 × 10⁻³ / λmax : λmax est inversement proportionnelle à T." },
+          { "formula": "P / S = σ × T⁴", "legend": "Loi de Stefan. P/S : puissance émise par unité de surface (W/m²) ; σ = 5,67 × 10⁻⁸ W·m⁻²·K⁻⁴ (constante de Stefan-Boltzmann) ; T en kelvins." },
+          { "formula": "T = θ + 273,15", "legend": "Conversion : T en kelvins, θ en degrés Celsius. Exemple : 15 °C ↔ 288 K." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Quelques corps noirs",
+        "columns": ["Objet", "Température de surface", "λmax (loi de Wien)", "Domaine"],
+        "rows": [
+          ["Étoile très chaude", "10 000 K", "≈ 290 nm", "Ultraviolet"],
+          ["Soleil", "≈ 5 800 K", "≈ 500 nm", "Visible"],
+          ["Étoile rouge", "≈ 3 000 K", "≈ 970 nm", "Proche infrarouge"],
+          ["Corps humain", "≈ 310 K (37 °C)", "≈ 9,3 µm", "Infrarouge"],
+          ["Surface de la Terre", "≈ 288 K (15 °C)", "≈ 10 µm", "Infrarouge"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Déterminer λmax sur un spectre et appliquer la loi de Wien",
+        "steps": [
+          "Je repère le sommet de la courbe du spectre et je lis sur l'axe horizontal la longueur d'onde correspondante : c'est λmax.",
+          "Je convertis λmax en mètres (1 nm = 10⁻⁹ m ; 1 µm = 10⁻⁶ m).",
+          "Je calcule T = 2,898 × 10⁻³ / λmax, en kelvins.",
+          "Je vérifie l'ordre de grandeur (quelques milliers de kelvins pour une étoile, quelques centaines pour une planète)."
+        ],
+        "example": "Le spectre d'une étoile présente un maximum à λmax = 362 nm = 3,62 × 10⁻⁷ m. T = 2,898 × 10⁻³ / 3,62 × 10⁻⁷ ≈ 8,0 × 10³ K. Cette étoile est plus chaude que le Soleil (≈ 5 800 K), et son maximum est dans l'ultraviolet proche : elle paraît blanc-bleu."
+      },
+      {
+        "type": "exemple",
+        "title": "Utiliser la loi de Stefan",
+        "statement": "Calculer la puissance émise par m² de la surface du Soleil (T ≈ 5 800 K). Comment varie cette puissance pour une étoile deux fois plus chaude ?",
+        "solution": "P / S = σ × T⁴ = 5,67 × 10⁻⁸ × (5 800)⁴ ≈ 5,67 × 10⁻⁸ × 1,13 × 10¹⁵ ≈ 6,4 × 10⁷ W/m², soit 64 millions de watts par mètre carré.\nSi T est multipliée par 2, T⁴ est multipliée par 2⁴ = 16 : chaque m² de l'étoile émet 16 fois plus de puissance."
+      },
+      { "type": "partie", "title": "La puissance solaire reçue sur Terre", "subtitle": "Heure, saison, latitude" },
+      {
+        "type": "propriete",
+        "label": "Propriété",
+        "title": "Puissance reçue par une surface plane",
+        "text": "La puissance radiative reçue du Soleil par une surface plane est **proportionnelle à l'aire** de la surface. Elle dépend de l'**angle α entre la normale** à la surface (la droite perpendiculaire à la surface) et la **direction du Soleil** : elle est **maximale** pour α = 0° (rayons perpendiculaires à la surface) et **nulle** pour α = 90° (rayons rasants).",
+        "example": "On peut l'écrire P = P₀ × S × cos α, avec P₀ la puissance reçue par m² d'une surface perpendiculaire aux rayons (W/m²) et S l'aire (m²). Avec P₀ = 1 000 W/m² et S = 2 m² : pour α = 0°, P = 2 000 W ; pour α = 60°, P = 2 000 × cos 60° = 2 000 × 0,5 = 1 000 W."
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi la puissance reçue par m² de sol varie",
+        "text": "Un même faisceau de lumière solaire, quand il arrive incliné, s'étale sur une plus grande surface de sol : chaque mètre carré reçoit moins de puissance. Plus le Soleil est haut dans le ciel, plus la puissance reçue par m² est grande.\n\n**Selon l'heure** : le Soleil est bas le matin et le soir, et au plus haut vers midi (heure solaire). **Selon la saison** : l'axe de rotation de la Terre est incliné d'environ 23,4° ; en été (dans l'hémisphère Nord), le Soleil monte plus haut et les journées sont plus longues. Ce n'est pas la distance au Soleil qui fait les saisons : la Terre est au plus près du Soleil début janvier, en plein hiver boréal. **Selon la latitude** : près de l'équateur, les rayons arrivent presque verticalement ; près des pôles, ils sont rasants. Cela explique la **zonation climatique** (zones chaudes, tempérées, froides)."
+      },
+      {
+        "type": "tableau",
+        "title": "Hauteur h du Soleil à midi à Paris (latitude ≈ 48,9° N)",
+        "columns": ["Date", "Hauteur h du Soleil à midi", "Part de P₀ reçue par un sol horizontal (égale à sin h)"],
+        "rows": [
+          ["Solstice d'été (vers le 21 juin)", "90° − 48,9° + 23,4° = 64,5°", "sin 64,5° ≈ 0,90, soit 90 %"],
+          ["Équinoxes (vers le 20 mars et le 22 septembre)", "90° − 48,9° = 41,1°", "sin 41,1° ≈ 0,66, soit 66 %"],
+          ["Solstice d'hiver (vers le 21 décembre)", "90° − 48,9° − 23,4° = 17,7°", "sin 17,7° ≈ 0,30, soit 30 %"]
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Analyser des données de températures et calculer une moyenne",
+        "steps": [
+          "J'organise les données (tableau, graphique) en repérant les unités et la période.",
+          "Je calcule la moyenne : somme des valeurs divisée par le nombre de valeurs.",
+          "Je compare les moyennes ou les écarts entre lieux ou saisons.",
+          "J'explique les différences avec la hauteur du Soleil (latitude, saison) et la durée du jour."
+        ],
+        "example": "Températures moyennes mensuelles d'une ville de France (°C), de janvier à décembre : 5 ; 6 ; 9 ; 12 ; 16 ; 19 ; 21 ; 21 ; 18 ; 13 ; 9 ; 6. Somme = 155, donc moyenne annuelle = 155 / 12 ≈ 12,9 °C. L'écart entre juillet-août (21 °C) et janvier (5 °C) est de 16 °C : en été, le Soleil est plus haut et les jours plus longs, donc le sol reçoit plus d'énergie."
+      },
+      {
+        "type": "liste",
+        "title": "Le Soleil et la santé",
+        "items": [
+          "Les **ultraviolets** (UV) du Soleil provoquent coups de soleil et vieillissement de la peau, et augmentent le risque de **cancers de la peau** (dont le mélanome). Ils peuvent aussi abîmer les yeux.",
+          "Une exposition modérée a un effet utile : elle permet à la peau de fabriquer de la **vitamine D**.",
+          "Prévention : éviter le Soleil aux heures où il est le plus haut (de 12 h à 16 h en été en France), se couvrir (vêtements, chapeau, lunettes de soleil), utiliser une crème solaire en complément, consulter l'**indice UV**."
+        ]
+      },
+      { "type": "partie", "title": "Histoire des sciences", "subtitle": "Stefan, Boltzmann, Planck, Einstein" },
+      {
+        "type": "chronologie",
+        "title": "L'étude du rayonnement thermique",
+        "items": [
+          { "date": "1860", "event": "Gustav **Kirchhoff** introduit la notion de **corps noir**." },
+          { "date": "1879", "event": "Josef **Stefan** établit, à partir de mesures, que la puissance rayonnée est proportionnelle à T⁴." },
+          { "date": "1884", "event": "Ludwig **Boltzmann**, son ancien élève, démontre cette loi par le raisonnement théorique : c'est la loi de Stefan-Boltzmann." },
+          { "date": "1893", "event": "Wilhelm **Wien** établit sa loi : la longueur d'onde du maximum d'émission est inversement proportionnelle à la température (prix Nobel de physique 1911)." },
+          { "date": "1900", "event": "Max **Planck** explique la forme du spectre du corps noir en supposant que l'énergie est échangée par « paquets » (quanta) : c'est le début de la physique quantique (prix Nobel 1918)." },
+          { "date": "1905", "event": "Albert **Einstein** propose que la lumière est formée de quanta (les photons) et publie la relation E = m × c²." }
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Le devenir du Soleil",
+        "text": "Le Soleil a environ 4,6 milliards d'années. Dans environ 5 milliards d'années, il aura épuisé l'hydrogène de son cœur : il gonflera en **géante rouge**, puis finira en **naine blanche**, un petit astre très dense qui se refroidira lentement."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Dans les lois de Wien et de Stefan, T est en **kelvins** (pas en °C) et λmax en **mètres** (pas en nm).",
+          "Wien : si T double, λmax est divisée par 2. Stefan : si T double, la puissance par m² est multipliée par 2⁴ = 16, pas par 2.",
+          "Les saisons ne s'expliquent pas par la distance Terre-Soleil, mais par l'**inclinaison** de l'axe de rotation de la Terre.",
+          "L'angle α de la formule est mesuré entre la **normale** à la surface et la direction du Soleil, pas entre la surface et les rayons."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Le spectre de l'étoile Bételgeuse présente un maximum vers 830 nm. Estimer sa température de surface.", "answer": "λmax = 830 nm = 8,30 × 10⁻⁷ m. T = 2,898 × 10⁻³ / 8,30 × 10⁻⁷ ≈ 3,5 × 10³ K. C'est une étoile plus froide que le Soleil, de couleur rouge-orangé." },
+          { "question": "Le filament d'une ancienne lampe à incandescence est à 2 700 K. Calculer λmax et expliquer pourquoi ces lampes chauffent beaucoup.", "answer": "λmax = 2,898 × 10⁻³ / 2 700 ≈ 1,07 × 10⁻⁶ m, soit environ 1 070 nm : c'est dans l'infrarouge. L'essentiel du rayonnement émis n'est pas visible : il chauffe au lieu d'éclairer." },
+          { "question": "La surface de l'étoile Sirius est à environ 9 900 K, celle du Soleil à 5 800 K. Combien de fois plus de puissance chaque m² de Sirius émet-il ?", "answer": "D'après la loi de Stefan, le rapport vaut (9 900 / 5 800)⁴ ≈ (1,71)⁴ ≈ 8,5. Chaque m² de Sirius émet environ 8,5 fois plus de puissance qu'un m² du Soleil." },
+          { "question": "Un panneau solaire de 1,5 m² reçoit P₀ = 1 000 W/m². L'angle entre sa normale et la direction du Soleil vaut 30°. Calculer la puissance reçue, puis dire comment l'orienter pour la rendre maximale.", "answer": "P = P₀ × S × cos α = 1 000 × 1,5 × cos 30° ≈ 1 500 × 0,866 ≈ 1,3 × 10³ W. Elle est maximale quand α = 0°, c'est-à-dire quand le panneau est perpendiculaire aux rayons du Soleil : on aurait alors 1 500 W." },
+          { "question": "Expliquer pourquoi il fait plus froid aux pôles qu'à l'équateur.", "answer": "Aux pôles, les rayons du Soleil arrivent très inclinés (rasants) : un même faisceau s'étale sur une grande surface, donc chaque m² de sol reçoit peu de puissance. À l'équateur, les rayons arrivent presque perpendiculairement au sol toute l'année : la puissance reçue par m² est bien plus grande." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que dit la loi de Wien ?", "choix": ["λmax est proportionnelle à T", "λmax est inversement proportionnelle à T", "La puissance émise est proportionnelle à T⁴", "λmax ne dépend pas de T"], "reponse": 1, "explication": "λmax × T = 2,898 × 10⁻³ m·K : plus le corps est chaud, plus λmax est petite." },
+    { "question": "Le maximum d'émission du Soleil (≈ 5 800 K) est situé :", "choix": ["dans l'infrarouge lointain", "dans les rayons X", "dans le visible, vers 500 nm", "dans les ondes radio"], "reponse": 2, "explication": "λmax = 2,898 × 10⁻³ / 5 800 ≈ 5,0 × 10⁻⁷ m = 500 nm." },
+    { "question": "Si la température de surface d'une étoile double, la puissance qu'elle émet par m² est multipliée par :", "choix": ["16", "2", "4", "8"], "reponse": 0, "explication": "Loi de Stefan : P/S = σ × T⁴, donc 2⁴ = 16." },
+    { "question": "Pourquoi le Soleil perd-il de la masse ?", "choix": ["Parce qu'il refroidit", "Parce que la Terre l'attire", "Parce qu'il s'évapore dans l'espace sous forme d'eau", "Parce que l'énergie libérée par la fusion correspond à une perte de masse (E = m × c²)"], "reponse": 3, "explication": "L'équivalence masse-énergie : l'énergie rayonnée correspond à une diminution de la masse du Soleil, environ 4 millions de tonnes par seconde." },
+    { "question": "Quelle est la cause principale des saisons ?", "choix": ["La variation de la distance Terre-Soleil", "L'inclinaison de l'axe de rotation de la Terre", "Les variations de l'activité du Soleil", "La rotation de la Lune"], "reponse": 1, "explication": "L'axe de rotation est incliné d'environ 23,4° : la hauteur du Soleil et la durée du jour changent au cours de l'année." },
+    { "question": "Une surface plane reçoit une puissance solaire maximale quand :", "choix": ["les rayons sont parallèles à la surface", "la surface est horizontale, quelle que soit l'heure", "les rayons arrivent perpendiculairement à la surface", "le Soleil est à l'horizon"], "reponse": 2, "explication": "L'angle entre la normale à la surface et la direction du Soleil est alors nul." }
+  ],
+  "sources": [
+    { "titre": "Programme d'enseignement scientifique de 1re générale (BO n° 25 du 22 juin 2023)", "url": "https://www.education.gouv.fr/sites/default/files/ensel806_annexe.pdf" },
+    { "titre": "Loi du déplacement de Wien (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_du_d%C3%A9placement_de_Wien" },
+    { "titre": "Loi de Stefan-Boltzmann (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_de_Stefan-Boltzmann" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

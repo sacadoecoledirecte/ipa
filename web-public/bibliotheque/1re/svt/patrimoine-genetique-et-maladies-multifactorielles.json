@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "id": "svt/patrimoine-genetique-et-maladies-multifactorielles",
+  "titre": "Patrimoine génétique et santé : les maladies multifactorielles",
+  "theme": "Variation génétique et santé",
+  "resume": "Maladies dues à de nombreux gènes et à l'environnement (diabète de type 2, maladies cardiovasculaires), facteurs de risque, épidémiologie descriptive et analytique (cohortes, cas-témoins, risque relatif) et regard critique sur les affirmations du type « le gène de… ».",
+  "dureeMin": 40,
+  "motsCles": ["maladie multifactorielle", "polygénique", "facteur de risque", "susceptibilité génétique", "épidémiologie", "étude de cohorte", "étude cas-témoins", "risque relatif", "diabète de type 2", "maladie cardiovasculaire", "mode de vie", "esprit critique"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La plupart des maladies d'origine génétique ne dépendent pas d'un seul gène mais de l'**interaction de nombreux gènes**, qui ne sont pas tous connus : elles sont **polygéniques**.",
+          "Certains allèles rendent **plus probable** l'apparition d'une maladie, sans la rendre certaine : le **fond génétique** de chacun intervient dans sa santé.",
+          "Le **mode de vie** et les **conditions du milieu** (alimentation, activité physique, tabac, exposition au soleil…) interagissent avec ces gènes : ce sont des maladies **multifactorielles**, comme le diabète de type 2 ou les maladies cardiovasculaires.",
+          "On identifie les causes d'une maladie par un **raisonnement statistique** : l'**épidémiologie**, descriptive (qui, où, quand ?) ou analytique (quels facteurs de risque ?), avec des **études de cohortes** et des **études cas-témoins**.",
+          "Ces connaissances permettent d'exercer son **esprit critique** face aux discours simplificateurs (« le gène de l'obésité ») et d'adapter ses comportements face aux risques."
+        ]
+      },
+      { "type": "partie", "title": "Des maladies aux causes multiples", "subtitle": "Gènes et environnement" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Maladie multifactorielle", "definition": "Maladie dont l'apparition dépend de plusieurs facteurs : de nombreux gènes et des facteurs de l'environnement et du mode de vie." },
+          { "term": "Facteur de risque", "definition": "Caractéristique (allèle, comportement, exposition) associée à une **augmentation de la probabilité** de développer une maladie." },
+          { "term": "Susceptibilité génétique", "definition": "Augmentation du risque de maladie liée à certains allèles. Elle ne s'exprime souvent que si d'autres conditions sont réunies." },
+          { "term": "Prévalence", "definition": "Proportion de personnes atteintes d'une maladie dans une population, à un moment donné." },
+          { "term": "Incidence", "definition": "Nombre de **nouveaux cas** apparus pendant une période donnée (souvent un an), rapporté à la population." }
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un exemple : le diabète de type 2",
+        "text": "Le diabète se caractérise par un excès chronique de glucose dans le sang (hyperglycémie). En France, plus de 9 personnes diabétiques sur 10 ont un **diabète de type 2**. Au départ, les cellules du foie, des muscles et du tissu adipeux deviennent moins sensibles à l'insuline (**insulinorésistance**) ; le pancréas compense en produisant plus d'insuline, puis ses cellules s'épuisent.\n\n**Côté gènes** : aucun gène n'est à lui seul responsable. Des centaines de variants génétiques, chacun avec un petit effet, augmentent la susceptibilité ; avoir un parent diabétique est un facteur de risque.\n\n**Côté mode de vie** : le facteur principal est une alimentation déséquilibrée (trop grasse, trop sucrée), la **sédentarité**, le **surpoids** et l'obésité. C'est pourquoi la prévention repose sur l'activité physique régulière et une alimentation équilibrée."
+      },
+      {
+        "type": "tableau",
+        "title": "Facteurs génétiques et environnementaux",
+        "columns": ["Maladie", "Facteurs génétiques", "Facteurs de l'environnement et du mode de vie"],
+        "rows": [
+          ["Diabète de type 2", "Nombreux variants de susceptibilité, antécédents familiaux", "Sédentarité, alimentation trop riche, surpoids"],
+          ["Maladies cardiovasculaires (infarctus, AVC)", "Antécédents familiaux, allèles influençant le cholestérol ou la tension artérielle", "Tabac, hypertension, excès de cholestérol, sédentarité, diabète"],
+          ["Cancers de la peau", "Peau claire, nombreux grains de beauté (déterminés en partie génétiquement)", "Exposition aux UV : soleil, coups de soleil dans l'enfance, cabines de bronzage"]
+        ]
+      },
+      {
+        "type": "propriete",
+        "label": "À retenir",
+        "title": "Un risque, pas un destin",
+        "text": "Un allèle de susceptibilité **augmente une probabilité** : une personne qui le porte peut ne jamais être malade, et une personne qui ne le porte pas peut l'être. Pour une maladie multifactorielle, le risque résulte de la combinaison du fond génétique et du mode de vie : agir sur les facteurs de l'environnement permet souvent de **réduire le risque**, même en cas de prédisposition génétique.",
+        "example": "Deux personnes ont la même prédisposition familiale au diabète de type 2 : celle qui a une activité physique régulière et un poids stable a un risque nettement plus faible que celle qui est sédentaire et en surpoids."
+      },
+      { "type": "partie", "title": "L'épidémiologie", "subtitle": "Raisonner sur des populations" },
+      {
+        "type": "tableau",
+        "title": "Les approches de l'épidémiologie",
+        "columns": ["Approche", "Question posée", "Méthode"],
+        "rows": [
+          ["Épidémiologie descriptive", "Qui est touché, où, quand ? Combien ?", "Mesurer la prévalence et l'incidence, comparer selon l'âge, le sexe, la région ; cartographier la maladie"],
+          ["Étude de cohorte (analytique)", "Les personnes exposées à un facteur tombent-elles plus souvent malades ?", "Suivre dans le temps un grand groupe de personnes, exposées ou non au facteur, et comparer la fréquence d'apparition de la maladie"],
+          ["Étude cas-témoins (analytique)", "Les malades ont-ils été plus souvent exposés au facteur ?", "Comparer l'exposition passée de malades (les cas) et de personnes non malades de même âge et de même sexe (les témoins)"]
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Calculs utiles",
+        "items": [
+          { "formula": "Prévalence = nombre de malades / population totale", "legend": "À un moment donné ; souvent exprimée en pourcentage." },
+          { "formula": "Incidence = nouveaux cas pendant la période / population suivie", "legend": "Souvent exprimée pour 100 000 personnes et par an." },
+          { "formula": "Risque relatif = fréquence de la maladie chez les exposés / fréquence chez les non-exposés", "legend": "Égal à 1 : pas d'association. Supérieur à 1 : le facteur est associé à une augmentation du risque. Inférieur à 1 : facteur protecteur." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Exploiter une étude de cohorte",
+        "steps": [
+          "Je repère les groupes comparés (exposés et non-exposés), leur effectif et la durée du suivi.",
+          "Je calcule la fréquence de la maladie dans chaque groupe.",
+          "Je calcule le risque relatif.",
+          "Je conclus prudemment : une association est montrée ; je cherche si d'autres facteurs (âge, tabac…) pourraient l'expliquer."
+        ],
+        "example": "Données simplifiées : sur 10 000 personnes obèses suivies 10 ans, 800 développent un diabète de type 2 (8 %) ; sur 10 000 personnes de poids normal, 200 (2 %). Risque relatif = 8 / 2 = 4 : dans cette cohorte, l'obésité est associée à un risque multiplié par 4."
+      },
+      {
+        "type": "texte",
+        "title": "Les limites : corrélation n'est pas causalité",
+        "text": "Une étude peut montrer que deux phénomènes vont ensemble (une **corrélation**) sans que l'un cause l'autre. Un **facteur de confusion** peut tromper : par exemple, si les buveurs de café fument plus souvent que les autres, on pourrait croire à tort que le café cause des cancers du poumon. Les épidémiologistes comparent donc des groupes **semblables** (même âge, même sexe, mêmes habitudes) et utilisent de **grands effectifs** pour limiter le rôle du hasard.\n\nPour la part génétique, on compare par exemple la fréquence de la maladie chez les vrais et les faux jumeaux, ou l'on cherche, dans les génomes de milliers de malades et de non-malades, les allèles plus fréquents chez les malades. Les grandes cohortes, comme celle de Framingham (États-Unis), suivie depuis 1948, ont permis d'identifier les principaux facteurs de risque cardiovasculaire."
+      },
+      {
+        "type": "methode",
+        "title": "Évaluer une affirmation sur la santé",
+        "steps": [
+          "Je repère la source : étude scientifique publiée, organisme de santé, ou simple opinion ?",
+          "Je cherche la méthode : combien de personnes ? Une comparaison avec un groupe témoin ? Une étude de cohorte ou cas-témoins ?",
+          "Je distingue une **association** d'une **cause** et je cherche d'éventuels facteurs de confusion.",
+          "Je regarde l'ampleur de l'effet : un risque multiplié par 1,1 n'a pas la même importance qu'un risque multiplié par 10.",
+          "Je me méfie des formules simplificatrices : « le gène de… » ou « le facteur déterminant » pour une maladie multifactorielle."
+        ],
+        "example": "Titre : « On a trouvé le gène du diabète ! » En réalité, l'étude montre qu'un allèle est un peu plus fréquent chez les diabétiques. Il augmente légèrement le risque, parmi des centaines d'autres variants, et son effet dépend du mode de vie : ce n'est pas « le » gène du diabète."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Ne confonds pas **maladie génétique monogénique** (un gène, transmission prévisible) et **maladie multifactorielle** (nombreux gènes + environnement, risque statistique).",
+          "Prévalence (tous les malades à un instant) et incidence (les nouveaux cas sur une période) sont différentes.",
+          "Un risque relatif de 2 ne veut pas dire que la moitié des exposés seront malades : le risque est **doublé** par rapport aux non-exposés.",
+          "Une corrélation ne prouve pas une causalité.",
+          "Avoir des facteurs de risque n'entraîne pas forcément la maladie ; ne pas en avoir ne protège pas totalement."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Dans une étude cas-témoins, 120 diabétiques sur 200 (les cas) étaient sédentaires, contre 60 sur 200 chez les témoins. Interpréter.", "answer": "Les cas sont sédentaires dans 60 % des situations (120/200), les témoins dans 30 % (60/200). La sédentarité est deux fois plus fréquente chez les diabétiques : elle est associée au diabète de type 2. Pour parler de facteur de risque, il faut vérifier que les deux groupes sont comparables (âge, poids, alimentation) et que d'autres études vont dans le même sens." },
+          { "question": "Une cohorte suit 50 000 fumeurs et 50 000 non-fumeurs pendant 10 ans. 600 fumeurs et 150 non-fumeurs font un infarctus. Calculer le risque relatif et conclure.", "answer": "Fréquence chez les fumeurs : 600 / 50 000 = 1,2 %. Chez les non-fumeurs : 150 / 50 000 = 0,3 %. Risque relatif = 1,2 / 0,3 = 4. Dans cette cohorte, le tabac est associé à un risque d'infarctus multiplié par 4 : c'est un facteur de risque cardiovasculaire." },
+          { "question": "Pourquoi dit-on que le diabète de type 2 est une maladie multifactorielle ?", "answer": "Son apparition dépend à la fois de facteurs génétiques (des centaines de variants qui augmentent chacun un peu la susceptibilité, d'où l'importance des antécédents familiaux) et de facteurs du mode de vie (sédentarité, alimentation trop riche, surpoids). Aucun facteur ne suffit à lui seul : c'est leur combinaison qui augmente la probabilité de la maladie." },
+          { "question": "Un article affirme : « Les personnes qui portent des lunettes de soleil ont plus de cancers de la peau. Les lunettes de soleil sont donc dangereuses. » Critiquer ce raisonnement.", "answer": "C'est une corrélation, pas une preuve de causalité. Un facteur de confusion l'explique : les personnes qui portent souvent des lunettes de soleil sont celles qui s'exposent beaucoup au soleil. C'est l'exposition aux UV, facteur de risque connu, qui augmente le risque de cancer de la peau, pas les lunettes. Il faudrait comparer des groupes ayant la même exposition au soleil." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qu'est-ce qu'une maladie multifactorielle ?", "choix": ["Une maladie due à un seul gène", "Une maladie due à plusieurs gènes et à des facteurs de l'environnement", "Une maladie toujours héréditaire", "Une maladie infectieuse"], "reponse": 1, "explication": "Fond génétique et mode de vie interagissent dans la probabilité d'apparition." },
+    { "question": "Que mesure l'incidence d'une maladie ?", "choix": ["Les nouveaux cas sur une période", "Le nombre total de malades à un instant", "La gravité des symptômes", "Le nombre de gènes impliqués"], "reponse": 0, "explication": "La prévalence compte tous les malades à un instant ; l'incidence, les nouveaux cas." },
+    { "question": "Dans une étude cas-témoins, on compare :", "choix": ["des jumeaux", "des personnes suivies pendant des années selon leur exposition", "l'exposition passée de malades et de non-malades", "des animaux de laboratoire"], "reponse": 2, "explication": "Les cas (malades) et les témoins (non malades, comparables) sont interrogés sur leur exposition passée." },
+    { "question": "Un risque relatif de 3 signifie que :", "choix": ["3 % des exposés sont malades", "la maladie est certaine chez les exposés", "le facteur protège", "les exposés ont un risque 3 fois plus élevé que les non-exposés"], "reponse": 3, "explication": "Le risque relatif compare les fréquences de la maladie entre exposés et non-exposés." },
+    { "question": "Porter un allèle de susceptibilité au diabète de type 2 :", "choix": ["entraîne toujours la maladie", "augmente la probabilité de la maladie", "protège contre la maladie", "n'a aucun lien avec la santé"], "reponse": 1, "explication": "C'est un facteur de risque parmi d'autres, dont l'effet dépend aussi du mode de vie." },
+    { "question": "Qu'est-ce qu'un facteur de confusion ?", "choix": ["Un troisième facteur qui crée une fausse association entre deux autres", "Une erreur de calcul", "Un gène inconnu", "Un symptôme trompeur"], "reponse": 0, "explication": "Exemple : le tabac peut faire croire à tort que le café cause le cancer du poumon." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Diabète de type 2 (Inserm)", "url": "https://www.inserm.fr/dossier/diabete-type-2/" },
+    { "titre": "Épidémiologie (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9miologie" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

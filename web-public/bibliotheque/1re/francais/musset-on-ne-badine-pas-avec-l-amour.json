@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "id": "francais/musset-on-ne-badine-pas-avec-l-amour",
+  "titre": "Musset, On ne badine pas avec l'amour — parcours « les jeux du cœur et de la parole »",
+  "theme": "Le théâtre du XVIIe au XXIe siècle",
+  "resume": "Musset et le romantisme, le proverbe dramatique, le résumé des trois actes, Perdican, Camille et Rosette, les répliques clés, le mélange du comique et du tragique, le parcours et des pistes de dissertation.",
+  "dureeMin": 50,
+  "motsCles": ["Musset", "On ne badine pas avec l'amour", "jeux du cœur et de la parole", "Perdican", "Camille", "Rosette", "proverbe", "romantisme", "orgueil", "George Sand"],
+  "fiche": {
+    "label": "Fiche d'œuvre",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Alfred de Musset** (1810-1857), poète et dramaturge romantique, publie **On ne badine pas avec l'amour** en **1834** dans la Revue des Deux Mondes. La pièce, écrite pour être lue, n'est jouée qu'en **1861**, après sa mort.",
+        "C'est un **proverbe dramatique** en **trois actes** et en **prose** : le titre est la leçon de la pièce, « on ne joue pas avec l'amour ».",
+        "Les cousins **Perdican** et **Camille** devraient se marier. Mais Camille, élevée au couvent, refuse l'amour par peur de souffrir ; par dépit, Perdican courtise la paysanne **Rosette**. Leur jeu d'**orgueil** finit en drame : Rosette en meurt.",
+        "La pièce **mêle les registres** : comique (les fantoches Blazius, Bridaine, Dame Pluche, le Baron) et tragique (le dénouement), lyrisme et ironie.",
+        "Parcours **« les jeux du cœur et de la parole »** : au théâtre, l'amour se dit, se cache, se joue en paroles ; les mots peuvent séduire, blesser et tuer."
+      ] },
+      { "type": "partie", "title": "L'auteur et le contexte", "subtitle": "Le romantisme" },
+      { "type": "chronologie", "title": "Repères", "items": [
+        { "date": "1810", "event": "Naissance d'Alfred de Musset à Paris." },
+        { "date": "1830", "event": "Échec de sa première pièce jouée ; il décide d'écrire un théâtre à lire, « dans un fauteuil »." },
+        { "date": "1833-1835", "event": "Liaison passionnée et orageuse avec la romancière **George Sand** (voyage à Venise)." },
+        { "date": "1833", "event": "Les Caprices de Marianne." },
+        { "date": "1834", "event": "**On ne badine pas avec l'amour** et **Lorenzaccio**." },
+        { "date": "1836", "event": "La Confession d'un enfant du siècle (roman) ; Il ne faut jurer de rien." },
+        { "date": "1857", "event": "Mort de Musset." },
+        { "date": "1861", "event": "Première représentation d'On ne badine pas avec l'amour à la Comédie-Française." }
+      ] },
+      { "type": "encadre", "label": "Contexte", "text": "Musset appartient à la génération romantique, celle du « **mal du siècle** » : des jeunes gens désenchantés, qui ont grandi après l'épopée napoléonienne et ne trouvent plus d'idéal. La pièce porte la trace de sa liaison douloureuse avec **George Sand** : Musset reprend dans la grande tirade de Perdican (acte II, scène 5) des phrases d'une lettre de Sand écrite depuis Venise." },
+      { "type": "partie", "title": "L'œuvre", "subtitle": "Personnages et résumé" },
+      { "type": "definitions", "title": "Personnages", "items": [
+        { "term": "Perdican", "definition": "Fils du Baron, jeune homme qui vient d'obtenir son diplôme de docteur à Paris ; spontané, sensible, mais orgueilleux et capable de cruauté." },
+        { "term": "Camille", "definition": "Nièce du Baron, sortie du couvent ; méfiante envers l'amour à cause des récits des religieuses ; fière, intelligente, elle veut un amour éternel ou rien." },
+        { "term": "Rosette", "definition": "Sœur de lait de Camille, jeune paysanne naïve et sincère ; elle devient l'instrument, puis la victime du jeu des deux cousins." },
+        { "term": "Le Baron", "definition": "Père de Perdican ; il a tout organisé pour marier les cousins et s'affole quand son plan échoue." },
+        { "term": "Maître Blazius, Maître Bridaine, Dame Pluche", "definition": "Le gouverneur de Perdican, le curé et la gouvernante de Camille : personnages grotesques, gourmands, ivrognes ou prudes, qui apportent le comique." },
+        { "term": "Le Chœur", "definition": "Groupe de paysans qui commente l'action, comme le chœur de la tragédie grecque, souvent avec ironie." }
+      ] },
+      { "type": "tableau", "title": "Résumé des trois actes", "columns": ["Acte", "Ce qui se passe"], "rows": [
+        ["**Acte I**", "Retour au château de Perdican et de Camille. Le Baron veut les marier. Camille accueille son cousin froidement, refuse même de l'embrasser. Perdican, déçu, se promène au village et remarque Rosette."],
+        ["**Acte II**", "Camille annonce qu'elle repart au couvent. Perdican fait la cour à Rosette pour piquer Camille. À la fontaine (scène 5), grande explication : Camille raconte les malheurs d'une religieuse, Louise, et dit sa peur de souffrir ; Perdican lui répond par un éloge passionné de l'amour."],
+        ["**Acte III**", "Perdican intercepte une lettre de Camille qui se vante de l'avoir désespéré. Blessé, il joue la comédie de l'amour à Rosette sous les yeux de Camille, et annonce qu'il l'épousera. Camille riposte en faisant avouer à Perdican qu'il l'aime, devant Rosette cachée. Enfin, dans l'oratoire, les deux cousins se déclarent leur amour ; Rosette, qui a tout entendu, meurt. Camille part : « Elle est morte. Adieu, Perdican ! »"]
+      ] },
+      { "type": "partie", "title": "Comprendre l'œuvre", "subtitle": "Répliques clés" },
+      { "type": "extrait", "title": "Fin de la tirade de Perdican (acte II, scène 5), extraits", "author": "Alfred de Musset", "lines": [
+        "Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux ou lâches, méprisables et sensuels ;",
+        "toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées ; […]",
+        "il y a au monde une chose sainte et sublime, c'est l'union de deux de ces êtres si imparfaits et si affreux.",
+        "On est souvent trompé en amour, souvent blessé et souvent malheureux ; […]",
+        "J'ai souffert souvent, je me suis trompé quelquefois, mais j'ai aimé.",
+        "C'est moi qui ai vécu, et non pas un être factice créé par mon orgueil et mon ennui."
+      ] },
+      { "type": "analyse", "title": "Ce que montrent ces répliques", "items": [
+        { "quote": "Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux ou lâches", "device": "Accumulation d'adjectifs péjoratifs, généralisation (« tous »)", "meaning": "Perdican commence par une vision noire de l'humanité, pour mieux la renverser ensuite : c'est une concession avant l'éloge de l'amour." },
+        { "quote": "il y a au monde une chose sainte et sublime", "device": "Antithèse avec ce qui précède, vocabulaire religieux", "meaning": "L'amour est **sacré** malgré l'imperfection humaine : Perdican oppose au couvent une autre religion, celle de l'amour." },
+        { "quote": "J'ai souffert souvent, je me suis trompé quelquefois, mais j'ai aimé.", "device": "Rythme ternaire, conjonction « mais », passé composé", "meaning": "La souffrance est le prix d'une vie véritable : c'est la réponse à Camille, qui veut aimer sans souffrir." },
+        { "quote": "Je veux aimer, mais je ne veux pas souffrir", "device": "Parallélisme, opposition (Camille, acte II, scène 5)", "meaning": "Le dilemme de Camille : un idéal d'amour absolu, mais une peur de la douleur qui la paralyse." },
+        { "quote": "Orgueil, le plus fatal des conseillers humains, qu'es-tu venu faire entre cette fille et moi ?", "device": "Apostrophe, personnification de l'orgueil (Perdican, acte III, scène 8)", "meaning": "Perdican nomme enfin le vrai coupable : leur **orgueil** à tous deux a empêché l'aveu et provoqué le drame." },
+        { "quote": "Elle est morte. Adieu, Perdican !", "device": "Phrases brèves, dernière réplique de la pièce", "meaning": "Dénouement **tragique** : la mort de Rosette sépare définitivement les cousins. On ne badine pas avec l'amour." }
+      ] },
+      { "type": "liste", "title": "Un mélange des registres", "items": [
+        "Le **comique** : les fantoches (Blazius et Bridaine qui se disputent pour une place à table, Dame Pluche choquée de tout), le Baron dépassé.",
+        "Le **lyrisme** : les déclarations de Perdican, la nature (fontaine, bois), les souvenirs d'enfance.",
+        "L'**ironie** : le Chœur commente, les personnages se jouent les uns des autres.",
+        "Le **tragique** : la mort de Rosette, victime innocente, et la séparation finale."
+      ] },
+      { "type": "partie", "title": "Le parcours : les jeux du cœur et de la parole", "subtitle": "Mettre l'œuvre en perspective" },
+      { "type": "texte", "title": "Dire l'amour au théâtre", "text": "Au théâtre, l'amour n'existe que **par la parole** : les personnages se déclarent, se cachent, se provoquent, se mentent. Chez Musset, la parole est un **jeu** dangereux : Perdican et Camille se défient, se piquent, rusent avec des lettres et des témoins cachés, au lieu de se dire simplement qu'ils s'aiment. Ce jeu fait une victime réelle.\n\nPour le parcours : **Marivaux**, Le Jeu de l'amour et du hasard (1730) et Les Fausses Confidences (1737), où les maîtres et valets se masquent et où le langage amoureux est subtil (le « **marivaudage** ») ; **Molière**, Le Misanthrope (1666), sur la sincérité ; **Musset**, Les Caprices de Marianne (1833) ; **Rostand**, Cyrano de Bergerac (1897), où l'un parle à la place d'un autre ; au XXe siècle, les silences et malentendus de **Nathalie Sarraute**." },
+      { "type": "definitions", "title": "Notions", "items": [
+        { "term": "Proverbe dramatique", "definition": "Pièce courte qui illustre un proverbe, à l'origine jeu de salon ; Musset en fait un genre poétique et grave." },
+        { "term": "Badiner", "definition": "Plaisanter, jouer avec légèreté. Le titre signifie qu'on ne peut pas jouer impunément avec les sentiments." },
+        { "term": "Marivaudage", "definition": "Échange amoureux raffiné, fait de détours, de jeux de mots et de sous-entendus, à la manière de Marivaux." },
+        { "term": "Théâtre dans un fauteuil", "definition": "Théâtre écrit pour être lu, libre des contraintes de la scène (lieux multiples, mélange des tons)." }
+      ] },
+      { "type": "plan", "title": "Piste de dissertation : « On ne badine pas avec l'amour est-il une comédie ou une tragédie ? »", "parts": [
+        { "title": "I. Une comédie", "points": ["Les fantoches comiques : Blazius, Bridaine, Dame Pluche, le Baron.", "Les jeux de dépit amoureux entre les cousins.", "Le titre de proverbe, léger en apparence."] },
+        { "title": "II. Une tragédie", "points": ["L'orgueil qui empêche l'aveu, comme une fatalité.", "La mort d'une innocente, Rosette.", "La séparation finale des amants."] },
+        { "title": "III. Un drame romantique qui mêle les deux", "points": ["Le mélange des registres voulu par les romantiques.", "Le passage du jeu au drame : on ne joue pas impunément avec l'amour.", "Une pièce sur le danger des mots et des masques."] }
+      ] },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "La pièce est en **prose**, pas en vers.",
+        "Rosette n'est pas une rivale qui calcule : elle est **sincère** et devient la victime du jeu des deux cousins.",
+        "Le titre est un **proverbe** : cite-le exactement, avec « badine » (et non « badinez »).",
+        "Ne mets pas toute la faute sur Camille : **les deux** cousins jouent par orgueil, Perdican compris."
+      ] },
+      { "type": "exercices", "title": "Je m'entraîne", "items": [
+        { "question": "Que signifie le titre de la pièce ?", "answer": "« Badiner », c'est plaisanter, jouer avec légèreté. Le titre affirme qu'on ne doit pas **jouer avec l'amour** : les sentiments sont sérieux, et le jeu de séduction et d'orgueil de Perdican et Camille conduit à la mort de Rosette. C'est la morale du proverbe." },
+        { "question": "Pourquoi Camille refuse-t-elle d'abord l'amour ?", "answer": "Élevée au couvent, elle a entendu les religieuses raconter leurs malheurs amoureux, notamment **Louise**. Elle a peur d'être trompée et de souffrir ; elle veut un amour éternel et parfait, ou rien : « Je veux aimer, mais je ne veux pas souffrir »." },
+        { "question": "En quoi Rosette est-elle une victime ?", "answer": "Perdican la courtise pour rendre Camille jalouse, lui promet le mariage sans l'aimer vraiment, et Camille l'utilise comme témoin caché pour prouver que Perdican l'aime. Naïve et sincère, Rosette est le **jouet** de leur orgueil ; découvrant la vérité, elle meurt." },
+        { "question": "Sujet : « Dans les jeux de l'amour, la parole est-elle une arme ? » Appuie-toi sur Musset et le parcours.", "answer": "I. Oui : les mots blessent (lettre de Camille, déclarations feintes à Rosette, dialogue de défi). II. Mais la parole est aussi le seul moyen de dire l'amour (tirade de Perdican, aveu final dans l'oratoire ; chez Marivaux, les mots révèlent les cœurs). III. Le danger vient de l'orgueil qui détourne la parole de la sincérité : la parole devient arme quand elle sert à jouer, non à se dire." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "En quelle année la pièce est-elle publiée ?", "choix": ["1830", "1834", "1857", "1861"], "reponse": 1, "explication": "En 1834 ; elle n'est jouée qu'en 1861." },
+    { "question": "Quel lien unit Perdican et Camille ?", "choix": ["Ils sont frère et sœur", "Ils sont cousins", "Ils sont voisins", "Ils sont mariés"], "reponse": 1, "explication": "Camille est la nièce du Baron, père de Perdican." },
+    { "question": "Qui est Rosette ?", "choix": ["La gouvernante de Camille", "Une religieuse", "La sœur de lait de Camille", "La sœur de Perdican"], "reponse": 2, "explication": "Une jeune paysanne, sœur de lait de Camille." },
+    { "question": "Comment finit la pièce ?", "choix": ["Par un double mariage", "Camille épouse Perdican", "Perdican part à Paris", "Rosette meurt et Camille part"], "reponse": 3, "explication": "« Elle est morte. Adieu, Perdican ! »" },
+    { "question": "Qui dit « Je veux aimer, mais je ne veux pas souffrir » ?", "choix": ["Camille", "Rosette", "Dame Pluche", "Perdican"], "reponse": 0, "explication": "Camille, à l'acte II, scène 5." },
+    { "question": "Quel est le parcours associé ?", "choix": ["Mensonge et comédie", "Théâtre et dispute", "Les jeux du cœur et de la parole", "Théâtre et stratagème"], "reponse": 2, "explication": "« Les jeux du cœur et de la parole »." },
+    { "question": "Dans quelle forme la pièce est-elle écrite ?", "choix": ["En prose", "En alexandrins", "En octosyllabes", "En vers libres"], "reponse": 0, "explication": "En prose, en trois actes." }
+  ],
+  "sources": [
+    { "titre": "Œuvres au programme de 1re pour 2026-2027 (BO n° 30 du 24 juillet 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N" },
+    { "titre": "On ne badine pas avec l'amour, texte intégral (Wikisource)", "url": "https://fr.wikisource.org/wiki/On_ne_badine_pas_avec_l%E2%80%99amour/Texte_entier" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

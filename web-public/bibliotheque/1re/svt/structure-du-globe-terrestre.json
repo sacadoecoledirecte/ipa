@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "id": "svt/structure-du-globe-terrestre",
+  "titre": "La structure du globe terrestre",
+  "theme": "La dynamique interne de la Terre",
+  "resume": "Contrastes entre continents et océans (altitudes, roches, densités), apport des ondes sismiques (croûte, manteau, noyau, lithosphère et asthénosphère, modèle PREM) et structure thermique de la Terre (gradient, conduction, convection).",
+  "dureeMin": 50,
+  "motsCles": ["structure du globe", "croûte continentale", "croûte océanique", "granite", "basalte", "gabbro", "ondes sismiques", "Moho", "lithosphère", "asthénosphère", "modèle PREM", "gradient géothermique", "convection"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Les altitudes de la Terre se répartissent autour de **deux valeurs dominantes** : les continents (vers 0 à 1 000 m) et les fonds océaniques (vers −4 000 à −5 000 m). Ce contraste reflète deux **croûtes** différentes.",
+          "La **croûte continentale**, épaisse (30 km en moyenne) et peu dense (environ 2,7), est surtout faite de **granites**. La **croûte océanique**, mince (environ 7 km) et plus dense (environ 2,9), est faite de **basaltes** et de **gabbros**.",
+          "Un **séisme** est une libération brutale d'énergie lors de la rupture de roches soumises à des contraintes. Les **ondes sismiques** qu'il produit renseignent sur l'intérieur de la Terre : **croûte, manteau, noyau** (externe liquide, interne solide).",
+          "D'après son comportement mécanique, on distingue la **lithosphère**, rigide et cassante (croûte + sommet du manteau), et l'**asthénosphère**, plus **ductile**, en dessous. La lithosphère océanique est moins épaisse que la lithosphère continentale.",
+          "La température augmente avec la profondeur (**gradient géothermique**). La chaleur se propage par **conduction** dans la lithosphère et par **convection** dans le manteau, qui est en mouvement lent."
+        ]
+      },
+      { "type": "partie", "title": "Continents et océans : deux croûtes", "subtitle": "Altitudes, roches, densités" },
+      {
+        "type": "texte",
+        "title": "Une répartition des altitudes à deux pics",
+        "text": "Si l'on trace la proportion de la surface terrestre en fonction de l'altitude, on n'obtient pas une seule bosse mais **deux pics** : l'un vers 0 à +1 000 m (les continents), l'autre vers −4 000 à −5 000 m (les plaines abyssales des océans). Les altitudes intermédiaires sont rares. On parle de **distribution bimodale**.\n\nCe contraste de relief correspond à un contraste **géologique** : les continents et les fonds océaniques ne sont pas faits des mêmes roches, qui n'ont pas la même densité."
+      },
+      {
+        "type": "tableau",
+        "title": "Comparer les deux croûtes",
+        "columns": ["", "Croûte continentale", "Croûte océanique"],
+        "rows": [
+          ["Roches", "Variées en surface (sédimentaires, métamorphiques, magmatiques) ; en profondeur, surtout des **granites**", "**Basaltes** en surface, **gabbros** en dessous"],
+          ["Épaisseur", "30 km en moyenne, jusqu'à 70 km sous les grandes chaînes de montagnes", "Environ 7 km"],
+          ["Densité moyenne", "Environ 2,7", "Environ 2,9 à 3"],
+          ["Âge des roches", "Jusqu'à environ 4 milliards d'années", "Moins de 200 millions d'années"]
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Les roches à connaître",
+        "items": [
+          { "term": "Granite", "definition": "Roche magmatique à **structure grenue** (tous les minéraux sont visibles à l'œil nu, jointifs), formée par refroidissement lent en profondeur. Minéraux : **quartz**, **feldspaths**, **micas**. Densité environ 2,7." },
+          { "term": "Basalte", "definition": "Roche magmatique à **structure microlitique** : un verre et de petits cristaux (microlites), avec quelques cristaux plus gros. Formée par refroidissement rapide en surface. Minéraux : **pyroxène**, **feldspath plagioclase**, parfois olivine." },
+          { "term": "Gabbro", "definition": "Roche de même composition chimique que le basalte, mais à **structure grenue**, car refroidie lentement en profondeur." },
+          { "term": "Péridotite", "definition": "Roche du **manteau**, très riche en **olivine** (minéral vert), avec des pyroxènes. Densité environ 3,3." },
+          { "term": "Densité", "definition": "Rapport de la masse volumique d'une roche à celle de l'eau (1 g/cm³). Une densité de 2,7 correspond à 2,7 g/cm³." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Mesurer la densité d'une roche",
+        "steps": [
+          "Je pèse l'échantillon sec : masse m (en g).",
+          "Je le plonge dans une éprouvette graduée contenant de l'eau et je lis l'élévation du niveau : c'est son volume V (en cm³ ou mL).",
+          "Je calcule la masse volumique ρ = m / V (en g/cm³), puis la densité d = ρ / 1 (sans unité).",
+          "Je compare avec les valeurs de référence pour identifier le type de croûte."
+        ],
+        "example": "Un échantillon de 81 g fait monter l'eau de 30 mL. ρ = 81 / 30 = 2,7 g/cm³ : d = 2,7, valeur typique d'un granite de croûte continentale."
+      },
+      { "type": "partie", "title": "Ce que disent les ondes sismiques", "subtitle": "Une échographie de la Terre" },
+      {
+        "type": "etapes",
+        "title": "Comment naît un séisme",
+        "steps": [
+          "Des roches sont soumises à des **contraintes** (forces) : elles se déforment et accumulent de l'énergie.",
+          "Quand la contrainte dépasse leur résistance, elles se **rompent** brutalement le long d'une **faille**, au **foyer** (ou hypocentre).",
+          "L'énergie libérée se propage dans toutes les directions sous forme d'**ondes sismiques**.",
+          "Les ondes atteignent la surface (l'**épicentre** est le point de la surface à la verticale du foyer) et sont enregistrées par des **sismomètres** du monde entier."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les ondes de volume",
+        "columns": ["", "Ondes P", "Ondes S"],
+        "rows": [
+          ["Mouvement", "Compression et dilatation dans le sens de propagation", "Cisaillement, perpendiculaire à la propagation"],
+          ["Vitesse", "Les plus rapides (environ 6 km/s dans la croûte) : arrivent en **premier**", "Plus lentes (environ 3,5 km/s dans la croûte)"],
+          ["Milieux traversés", "Solides et liquides", "**Solides seulement** : elles ne traversent pas les liquides"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des discontinuités qui révèlent des couches",
+        "text": "La vitesse des ondes dépend du matériau traversé (nature, rigidité, température). Quand elles changent brutalement de milieu, les ondes sont **réfléchies** ou **réfractées** (déviées), comme la lumière. Les sismologues ont ainsi repéré des **discontinuités** :\n\nLe **Moho** (découvert par Mohorovičić en 1909) sépare la **croûte** du **manteau** : vers 7 km sous les océans, 30 km en moyenne sous les continents. Les ondes P y passent d'environ 6 à 8 km/s.\n\nLa **discontinuité de Gutenberg** (1914), vers **2 900 km**, sépare le manteau du **noyau**. Les ondes S ne traversent pas le noyau externe : il est **liquide**. Les ondes P y sont ralenties et déviées, ce qui crée une **zone d'ombre** : entre environ 105° et 143° de distance de l'épicentre (mesurée en angle depuis le centre de la Terre), on n'enregistre pas d'ondes P directes.\n\nLa **discontinuité de Lehmann** (1936), vers **5 150 km**, sépare le noyau externe liquide du **noyau interne solide**. Le centre de la Terre est à 6 371 km.\n\nCes données sont rassemblées dans un modèle de référence, le **modèle PREM** (Preliminary Reference Earth Model, 1981), qui donne la vitesse des ondes et la densité à chaque profondeur."
+      },
+      {
+        "type": "tableau",
+        "title": "Lithosphère et asthénosphère",
+        "columns": ["", "Lithosphère", "Asthénosphère"],
+        "rows": [
+          ["Composition", "Croûte + partie supérieure du manteau (manteau lithosphérique)", "Manteau (péridotite)"],
+          ["Comportement", "**Rigide, cassante** : siège de nombreux séismes", "**Ductile** : se déforme lentement sans casser (elle reste solide)"],
+          ["Repère sismique", "Vitesses des ondes élevées", "Zone où les ondes sont **ralenties** (zone à moindre vitesse), vers 100 km de profondeur sous les océans"],
+          ["Épaisseur", "Océanique : de presque 0 à la dorsale jusqu'à environ 100 km ; continentale : environ 150 km en moyenne, davantage sous les continents les plus anciens", "Sous la lithosphère"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les séismes des fosses océaniques",
+        "text": "Près des fosses océaniques, les foyers des séismes s'alignent sur un **plan incliné** qui plonge sous la plaque voisine, jusqu'à environ 700 km de profondeur (le plan de Wadati-Benioff). Ces séismes se produisent dans une plaque froide et **cassante** qui s'enfonce, alors que l'asthénosphère qui l'entoure, plus chaude et **ductile**, en produit très peu. Les séismes permettent donc de distinguer deux comportements mécaniques du manteau."
+      },
+      {
+        "type": "methode",
+        "title": "Calculer la distance d'un séisme avec les ondes P et S",
+        "steps": [
+          "Sur le sismogramme, je repère l'arrivée des ondes P (premières secousses) et celle des ondes S.",
+          "Je mesure le décalage Δt entre les deux arrivées (en s).",
+          "Les deux ondes parcourent la même distance d : d / vS − d / vP = Δt, donc d = Δt × vP × vS / (vP − vS).",
+          "Je calcule d avec les vitesses données et je vérifie l'ordre de grandeur."
+        ],
+        "example": "vP = 6 km/s, vS = 3,5 km/s, Δt = 10 s. d = 10 × 6 × 3,5 / (6 − 3,5) = 210 / 2,5 = 84 km. Avec trois stations, on localise l'épicentre à l'intersection de trois cercles."
+      },
+      { "type": "partie", "title": "La chaleur interne de la Terre", "subtitle": "Conduction et convection" },
+      {
+        "type": "texte",
+        "title": "Une température qui augmente avec la profondeur",
+        "text": "Dans les mines et les forages, la température augmente en moyenne d'environ **3 °C tous les 100 m**, soit **30 °C par km** : c'est le **gradient géothermique**. Cette chaleur provient surtout de la **désintégration d'éléments radioactifs** (uranium, thorium, potassium) et de la chaleur héritée de la formation de la Terre.\n\nCe gradient n'est pas le même partout. Il est **fort** dans la lithosphère, où la chaleur se transmet par **conduction** (de proche en proche, sans déplacement de matière), un mode de transfert peu efficace. Il est **faible** dans le manteau sous la lithosphère, où la chaleur est transportée par **convection** : la roche chaude, moins dense, monte très lentement, tandis que la roche froide, plus dense, descend. Ce mouvement (quelques centimètres par an) se fait **à l'état solide**.\n\nLa **tomographie sismique** cartographie de petites variations de vitesse des ondes par rapport au modèle PREM (de l'ordre de 1 à 2 %). Les zones où les ondes sont plus lentes sont interprétées comme plus **chaudes**, celles où elles sont plus rapides comme plus **froides** : ce sont les traces de la convection du manteau."
+      },
+      {
+        "type": "exemple",
+        "title": "La température au centre de la Terre",
+        "statement": "On suppose que le gradient de surface, 30 °C/km, reste le même jusqu'au centre de la Terre (6 371 km). Calculer la température obtenue et discuter ce résultat.",
+        "solution": "T ≈ 15 + 30 × 6 371 ≈ 191 000 °C. C'est absurde : à cette température, toute la Terre serait fondue, et même vaporisée, alors que les ondes S montrent que le manteau est solide. Le gradient diminue donc avec la profondeur : la convection du manteau évacue efficacement la chaleur. Les estimations actuelles donnent environ 1 300 °C à la base de la lithosphère et de l'ordre de 5 000 à 6 000 °C au centre."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "L'**asthénosphère n'est pas liquide** : elle est solide mais ductile. La seule enveloppe liquide de l'intérieur du globe est le **noyau externe**.",
+          "Lithosphère et croûte ne sont pas synonymes : la lithosphère comprend **la croûte et le sommet du manteau**.",
+          "Les ondes S ne traversent pas les liquides : c'est leur absence au-delà de 105° environ qui prouve que le noyau externe est liquide.",
+          "Basalte et gabbro ont la même composition ; seule leur **structure** diffère (microlitique ou grenue), à cause de la vitesse de refroidissement.",
+          "La convection du manteau est un mouvement de roches **solides**, extrêmement lent."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Expliquer pourquoi la courbe de répartition des altitudes présente deux pics.", "answer": "La surface terrestre est formée de deux types de croûte. La croûte continentale, épaisse et peu dense (environ 2,7), forme des reliefs élevés, autour de 0 à 1 000 m. La croûte océanique, mince et plus dense (environ 2,9), forme les fonds océaniques, vers −4 000 à −5 000 m. Chaque pic correspond à un type de croûte." },
+          { "question": "Un sismographe enregistre les ondes P puis les ondes S avec 20 s d'écart. Avec vP = 6 km/s et vS = 3,5 km/s, à quelle distance est le foyer ?", "answer": "d = Δt × vP × vS / (vP − vS) = 20 × 6 × 3,5 / 2,5 = 420 / 2,5 = 168 km." },
+          { "question": "Quels arguments sismiques montrent que le noyau externe est liquide ?", "answer": "Les ondes S, qui ne se propagent pas dans les liquides, ne traversent pas le noyau externe : on ne les enregistre pas au-delà d'environ 105° de l'épicentre. De plus, les ondes P sont brutalement ralenties à 2 900 km de profondeur, ce qui les dévie et crée une zone d'ombre entre environ 105° et 143°." },
+          { "question": "Pourquoi le gradient géothermique est-il plus fort dans la lithosphère que dans le manteau sous-jacent ?", "answer": "Dans la lithosphère, rigide, la chaleur ne peut se transmettre que par conduction, un mécanisme peu efficace : la température augmente vite avec la profondeur. Dans le manteau sous la lithosphère, la roche chaude monte et la roche froide descend : la convection transporte la chaleur efficacement et homogénéise la température, d'où un gradient faible." },
+          { "question": "Un échantillon de roche de 58 g a un volume de 20 cm³. Calculer sa densité et proposer une roche.", "answer": "ρ = 58 / 20 = 2,9 g/cm³, donc d = 2,9. Cette valeur correspond à un basalte ou à un gabbro de la croûte océanique (le granite est vers 2,7, la péridotite vers 3,3). L'observation de la structure (microlitique ou grenue) permettra de choisir." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quelle roche est la plus représentative de la croûte continentale en profondeur ?", "choix": ["Le basalte", "Le granite", "La péridotite", "Le gabbro"], "reponse": 1, "explication": "Malgré la diversité des roches en surface, la croûte continentale est surtout faite de granites." },
+    { "question": "Quelle est l'épaisseur moyenne de la croûte océanique ?", "choix": ["Environ 7 km", "Environ 30 km", "Environ 100 km", "Environ 2 900 km"], "reponse": 0, "explication": "La croûte océanique (basaltes et gabbros) mesure environ 7 km." },
+    { "question": "Pourquoi les ondes S ne traversent-elles pas le noyau externe ?", "choix": ["Il est trop chaud", "Il est trop dense", "Il est liquide", "Il est trop profond"], "reponse": 2, "explication": "Les ondes S ne se propagent que dans les solides." },
+    { "question": "Qu'est-ce que la lithosphère ?", "choix": ["La croûte seulement", "Le manteau entier", "La partie liquide du globe", "La croûte et le sommet du manteau, rigides"], "reponse": 3, "explication": "La lithosphère est une couche rigide qui comprend la croûte et le manteau lithosphérique." },
+    { "question": "Que signifie un gradient géothermique de 30 °C/km ?", "choix": ["La température augmente de 30 °C par kilomètre de profondeur", "La surface se réchauffe de 30 °C par an", "Le noyau est à 30 °C", "La température baisse de 30 °C par km"], "reponse": 0, "explication": "C'est l'augmentation moyenne de température avec la profondeur près de la surface." },
+    { "question": "Comment la chaleur est-elle principalement transportée dans le manteau sous la lithosphère ?", "choix": ["Par conduction seulement", "Par convection", "Par rayonnement", "Par les ondes sismiques"], "reponse": 1, "explication": "Le manteau est animé de mouvements de convection, un mode de transfert de chaleur efficace." },
+    { "question": "Basalte et gabbro diffèrent par :", "choix": ["leur composition chimique", "leur densité très différente", "leur structure, liée à la vitesse de refroidissement", "leur origine continentale"], "reponse": 2, "explication": "Même composition, mais le basalte (microlitique) a refroidi vite et le gabbro (grenu) lentement." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Structure interne de la Terre (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Structure_interne_de_la_Terre" },
+    { "titre": "Modèle PREM (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_PREM" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

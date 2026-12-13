@@ -1,0 +1,164 @@
+{
+  "format": 1,
+  "id": "svt/vaccination-et-immunotherapie",
+  "titre": "L'utilisation de l'immunité adaptative en santé : vaccination et immunothérapie",
+  "theme": "Le fonctionnement du système immunitaire humain",
+  "resume": "Principe de la vaccination préventive (antigène, adjuvant, mémoire, rappels), histoire et succès des vaccins, couverture vaccinale et immunité de groupe, vaccins contre des cancers, immunothérapie et anticorps monoclonaux.",
+  "dureeMin": 40,
+  "motsCles": ["vaccination", "vaccin", "adjuvant", "rappel", "cellules mémoire", "couverture vaccinale", "immunité de groupe", "rougeole", "variole", "immunothérapie", "anticorps monoclonaux", "vaccin thérapeutique", "papillomavirus"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "La **vaccination préventive** consiste à injecter des produits **immunogènes mais non pathogènes** (virus atténués, particules virales, protéines…). Elle déclenche une réaction immunitaire et la formation d'un **réservoir de cellules mémoire** dirigées contre l'agent d'une maladie.",
+          "L'**adjuvant** du vaccin aide à déclencher la **réaction innée**, indispensable à l'installation de la réaction adaptative, un peu comme l'inflammation lors d'une infection naturelle.",
+          "Les **rappels** déclenchent une réponse secondaire qui renforce et prolonge la protection. La vaccination peut se faire **à tout âge**.",
+          "Dans une population, la protection est optimale au-delà d'un certain **taux de couverture vaccinale**, qui bloque la circulation de l'agent infectieux : on peut en effet transmettre un agent sans être malade. Le **bénéfice collectif** est très largement supérieur au risque individuel.",
+          "L'**immunothérapie** (vaccins thérapeutiques, **anticorps monoclonaux**) utilise l'immunité pour soigner, notamment certains **cancers**. Elle se distingue de la vaccination, qui est **préventive**."
+        ]
+      },
+      { "type": "partie", "title": "La vaccination préventive", "subtitle": "Protéger l'individu" },
+      {
+        "type": "chronologie",
+        "title": "Quelques grandes dates",
+        "items": [
+          { "date": "1796", "event": "Edward **Jenner** inocule à un enfant le pus d'une lésion de vaccine (une maladie bénigne de la vache), puis montre qu'il est protégé contre la variole. Le mot « vaccin » vient de là." },
+          { "date": "1879-1885", "event": "Louis **Pasteur** et ses collaborateurs mettent au point des vaccins à partir de microbes atténués : choléra des poules, charbon des moutons, puis la **rage** (1885)." },
+          { "date": "1890", "event": "Emil von **Behring** et Shibasaburo Kitasato montrent que le sérum d'un animal immunisé protège contre la diphtérie et le tétanos : naissance de la sérothérapie." },
+          { "date": "1980", "event": "L'Organisation mondiale de la santé déclare la **variole éradiquée** grâce à une vaccination mondiale : c'est la seule maladie humaine éradiquée à ce jour." },
+          { "date": "Depuis 1988", "event": "Campagne mondiale contre la **poliomyélite** : les cas ont diminué de plus de 99 % ; le virus sauvage ne circule plus que dans quelques pays." }
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Comment un vaccin protège",
+        "steps": [
+          "On injecte un vaccin contenant des **antigènes** de l'agent pathogène, sous une forme incapable de provoquer la maladie, et souvent un **adjuvant**.",
+          "L'adjuvant et le vaccin déclenchent une **réaction innée** locale : les cellules dendritiques captent les antigènes et migrent vers les ganglions.",
+          "Une **réponse adaptative primaire** se met en place : sélection, amplification et différenciation des lymphocytes spécifiques, production d'anticorps.",
+          "Il se forme des **cellules mémoire** (LB et LT) à longue durée de vie.",
+          "Plus tard, si le vrai pathogène entre dans l'organisme, les cellules mémoire déclenchent une **réponse secondaire** rapide et forte, qui l'élimine avant l'apparition de la maladie."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Ce que contient un vaccin",
+        "columns": ["Composant", "Exemples", "Rôle"],
+        "rows": [
+          ["Agent vivant atténué", "Rougeole, oreillons, rubéole", "Se multiplie un peu sans rendre malade : réponse forte et durable"],
+          ["Agent inactivé (tué) ou fragments", "Poliomyélite (vaccin injectable), grippe, hépatite B, papillomavirus", "Apporte les antigènes sans aucun risque de multiplication"],
+          ["Toxine rendue inoffensive (anatoxine)", "Tétanos, diphtérie", "Protège contre la toxine produite par la bactérie"],
+          ["ARN messager", "Certains vaccins contre la Covid-19", "Fait fabriquer brièvement une protéine du virus par nos cellules"],
+          ["Adjuvant", "Sels d'aluminium, par exemple", "Stimule la réaction innée, indispensable au déclenchement de la réponse adaptative"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Pourquoi des rappels ?",
+        "text": "Après une première injection, la concentration d'anticorps augmente après un délai, puis diminue : c'est une réponse primaire. Une nouvelle injection, le **rappel**, déclenche une **réponse secondaire** : le délai est court, la concentration d'anticorps monte beaucoup plus haut et reste élevée plus longtemps, et le stock de cellules mémoire augmente. Pour certains vaccins, les rappels doivent être renouvelés au cours de la vie (tétanos, par exemple) car la protection diminue avec le temps.\n\nLa vaccination améliore les capacités de défense d'un individu dont le phénotype immunitaire est modelé au fil de ses expositions aux antigènes : elle **enrichit** ce phénotype sans exposer à la maladie."
+      },
+      { "type": "partie", "title": "Protéger la population", "subtitle": "La couverture vaccinale" },
+      {
+        "type": "texte",
+        "title": "L'immunité de groupe",
+        "text": "Une personne infectée transmet l'agent pathogène à d'autres, **même sans être malade** elle-même (porteur sain). Si une proportion suffisante de la population est immunisée, chaque malade transmet l'agent à moins d'une personne en moyenne : l'agent **ne circule plus**. Les personnes non vaccinées (nourrissons trop jeunes, personnes immunodéprimées qui ne peuvent pas recevoir certains vaccins) sont alors protégées **indirectement**.\n\nLe seuil à atteindre dépend du **nombre de reproduction de base**, R₀ : le nombre moyen de personnes qu'un malade contamine dans une population sans aucune immunité. Plus la maladie est contagieuse, plus la couverture vaccinale nécessaire est élevée."
+      },
+      {
+        "type": "formules",
+        "title": "Calculer la couverture vaccinale nécessaire",
+        "items": [
+          { "formula": "p = 1 − 1/R₀", "legend": "p : proportion minimale de personnes immunisées pour bloquer la circulation de l'agent ; R₀ : nombre moyen de personnes contaminées par un malade dans une population non immunisée." },
+          { "formula": "couverture nécessaire = p / E", "legend": "E : efficacité du vaccin (entre 0 et 1). Si le vaccin ne protège pas tout le monde, il faut vacciner davantage." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer le taux de couverture efficace : la rougeole",
+        "steps": [
+          "Je relève R₀ dans le document.",
+          "Je calcule p = 1 − 1/R₀.",
+          "Si l'efficacité du vaccin est donnée, je divise p par cette efficacité.",
+          "Je compare le résultat avec la couverture réelle et je conclus sur le risque d'épidémie."
+        ],
+        "example": "La rougeole est très contagieuse : R₀ est de l'ordre de 15. p = 1 − 1/15 ≈ 0,93. Il faut donc qu'environ 93 % de la population soit immunisée. Avec un vaccin efficace à 97 % (deux doses) : 0,93 / 0,97 ≈ 0,96, soit environ 96 % de couverture. Si la couverture réelle est plus faible, des épidémies de rougeole restent possibles."
+      },
+      {
+        "type": "encadre",
+        "label": "Bénéfice collectif et risque individuel",
+        "text": "Comme tout médicament, un vaccin peut avoir des effets indésirables : le plus souvent bénins (douleur au point d'injection, fièvre), très rarement graves. Ces risques sont surveillés en permanence. Ils sont sans commune mesure avec les décès et les séquelles que les vaccins évitent : la variole, qui a tué des centaines de millions de personnes au cours de l'histoire, a disparu. Certaines rumeurs reposent sur des études fausses : l'article de 1998 qui prétendait relier le vaccin contre la rougeole, les oreillons et la rubéole à l'autisme a été démontré frauduleux et retiré par sa revue en 2010."
+      },
+      { "type": "partie", "title": "Soigner grâce à l'immunité", "subtitle": "Vaccins contre des cancers et immunothérapie" },
+      {
+        "type": "tableau",
+        "title": "Prévenir ou soigner ?",
+        "columns": ["", "Vaccination préventive", "Immunothérapie", "Sérothérapie"],
+        "rows": [
+          ["Principe", "Déclencher une réponse adaptative et une mémoire avant toute infection", "Stimuler ou aider les défenses contre une maladie déjà présente (cancer)", "Injecter des anticorps déjà fabriqués"],
+          ["Délai d'action", "Plusieurs jours à semaines, protection durable", "Variable", "Immédiat, mais protection de courte durée (pas de mémoire)"],
+          ["Exemples", "Rougeole, tétanos, hépatite B, papillomavirus", "Anticorps monoclonaux contre des cancers du sein ou du côlon ; vaccins thérapeutiques (surtout en essais)", "Sérum contre le tétanos chez un blessé non vacciné, sérums contre les venins"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Des vaccins qui préviennent des cancers",
+        "text": "Certains virus favorisent des cancers : le **virus de l'hépatite B** (cancer du foie) et les **papillomavirus humains** (cancer du col de l'utérus et d'autres cancers). En empêchant ces infections, les vaccins correspondants luttent **indirectement** contre ces cancers. Ce sont des vaccins **préventifs**, à ne pas confondre avec les **vaccins thérapeutiques**, qui cherchent à stimuler l'immunité contre un cancer déjà présent et dont la plupart sont encore en développement."
+      },
+      {
+        "type": "etapes",
+        "title": "Produire des anticorps monoclonaux",
+        "steps": [
+          "On injecte l'antigène choisi (par exemple une protéine présente à la surface de cellules cancéreuses) à une souris.",
+          "On prélève ses **lymphocytes B**, dont certains produisent des anticorps contre cet antigène.",
+          "On les fusionne avec des cellules cancéreuses de lymphocytes, capables de se diviser indéfiniment : on obtient des **hybridomes** (méthode de Köhler et Milstein, 1975).",
+          "On sélectionne l'hybridome qui produit l'anticorps voulu et on le cultive : il forme un **clone** qui sécrète en grande quantité **un seul type d'anticorps**, d'où le nom de « monoclonal ».",
+          "Aujourd'hui, on modifie ces anticorps pour qu'ils ressemblent à des anticorps humains (anticorps humanisés), ce qui limite les réactions du patient contre eux."
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Les anticorps monoclonaux contre les cancers",
+        "text": "Un anticorps monoclonal reconnaît **spécifiquement** une molécule. En cancérologie, il peut se fixer sur une protéine très abondante à la surface des cellules cancéreuses et bloquer un signal qui les fait proliférer, ou les signaler au système immunitaire. Par exemple, le **trastuzumab** cible la protéine HER2, présente en excès dans une partie des cancers du sein. D'autres anticorps « lèvent les freins » des lymphocytes T pour qu'ils attaquent la tumeur (travaux récompensés par le prix Nobel 2018).\n\nCes traitements ont amélioré la survie de nombreux patients. Ils posent aussi une question **économique** : ils coûtent souvent plusieurs dizaines de milliers d'euros par patient et par an, ce qui pèse sur les systèmes de santé et pose la question de l'accès de tous aux soins."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Un vaccin **préventif** ne soigne pas une maladie déjà déclarée : il prépare l'organisme avant la rencontre avec l'agent pathogène.",
+          "Le vaccin agit grâce aux **cellules mémoire**, pas grâce aux anticorps injectés : ce n'est pas un sérum.",
+          "L'adjuvant n'est pas un antigène : il sert à déclencher la **réaction innée** nécessaire.",
+          "Le seuil de couverture vaccinale protège aussi les non-vaccinés : se vacciner est un geste **individuel et collectif**.",
+          "La description exhaustive des types de vaccins et des calendriers vaccinaux n'est pas attendue au programme."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Expliquer pourquoi le vaccin contre la rougeole comporte deux injections.", "answer": "La première injection déclenche une réponse primaire : après un délai, production modérée d'anticorps et formation de cellules mémoire. La seconde injection déclenche une réponse secondaire, plus rapide et plus forte, grâce à ces cellules mémoire : la quantité d'anticorps et le stock de cellules mémoire augmentent, la protection devient plus sûre et plus durable. Les deux doses permettent aussi de protéger les rares personnes qui n'auraient pas répondu à la première." },
+          { "question": "Pour une maladie, R₀ = 5. Quelle proportion de la population doit être immunisée ? Avec un vaccin efficace à 90 %, quelle couverture vaccinale faut-il ?", "answer": "p = 1 − 1/5 = 0,8 : 80 % de la population doit être immunisée. Avec une efficacité de 0,9 : 0,8 / 0,9 ≈ 0,89, soit environ 89 % de couverture vaccinale." },
+          { "question": "Un blessé non vacciné contre le tétanos arrive aux urgences. Pourquoi lui injecte-t-on à la fois des anticorps contre la toxine tétanique et un vaccin ?", "answer": "Les anticorps (sérothérapie) agissent immédiatement contre la toxine, alors que la réponse au vaccin demande plusieurs jours : ils protègent tout de suite. Mais ils disparaissent en quelques semaines et ne laissent pas de mémoire. Le vaccin, lui, déclenche une réponse adaptative et la formation de cellules mémoire : il assure une protection durable." },
+          { "question": "Expliquer en quoi le vaccin contre les papillomavirus lutte contre le cancer du col de l'utérus. Est-ce une immunothérapie ?", "answer": "Les papillomavirus provoquent des infections qui, lorsqu'elles persistent, peuvent conduire à un cancer du col de l'utérus. Le vaccin déclenche une réponse adaptative et la formation de cellules mémoire contre ces virus : en cas d'exposition, l'infection est empêchée, donc le cancer aussi. Ce n'est pas une immunothérapie : c'est une vaccination préventive, faite avant toute infection, qui agit indirectement contre le cancer." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Quel est le rôle de l'adjuvant dans un vaccin ?", "choix": ["Tuer le virus", "Déclencher la réaction innée nécessaire à la réponse adaptative", "Remplacer les anticorps", "Servir d'antigène"], "reponse": 1, "explication": "Il prépare la réaction adaptative, comme l'inflammation lors d'une infection naturelle." },
+    { "question": "Sur quoi repose la protection durable apportée par un vaccin ?", "choix": ["Sur les cellules mémoire", "Sur l'adjuvant", "Sur la fièvre", "Sur les anticorps injectés"], "reponse": 0, "explication": "Les cellules mémoire déclenchent une réponse secondaire rapide et forte lors d'un contact avec le pathogène." },
+    { "question": "Si R₀ = 10, quelle proportion de la population doit être immunisée ?", "choix": ["10 %", "50 %", "100 %", "90 %"], "reponse": 3, "explication": "p = 1 − 1/10 = 0,9." },
+    { "question": "Quelle maladie a été éradiquée grâce à la vaccination ?", "choix": ["La rougeole", "La grippe", "La variole", "Le tétanos"], "reponse": 2, "explication": "L'OMS a déclaré la variole éradiquée en 1980." },
+    { "question": "Qu'est-ce qu'un anticorps monoclonal ?", "choix": ["Un anticorps produit par un seul clone de cellules, dirigé contre un seul antigène", "Un mélange d'anticorps contre plusieurs microbes", "Un vaccin vivant atténué", "Un antibiotique"], "reponse": 0, "explication": "Il est produit par un hybridome cloné et reconnaît une seule cible." },
+    { "question": "Quelle est la différence entre vaccination préventive et immunothérapie ?", "choix": ["Il n'y en a aucune", "La vaccination soigne un cancer déclaré", "La vaccination prépare l'organisme avant l'infection, l'immunothérapie traite une maladie présente", "L'immunothérapie utilise des antibiotiques"], "reponse": 2, "explication": "Le programme insiste sur cette différence : prévenir ou soigner." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Immunité de groupe (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_de_groupe" },
+    { "titre": "Anticorps monoclonal (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Anticorps_monoclonal" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

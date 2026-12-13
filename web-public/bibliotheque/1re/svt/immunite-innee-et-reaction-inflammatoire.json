@@ -1,0 +1,166 @@
+{
+  "format": 1,
+  "id": "svt/immunite-innee-et-reaction-inflammatoire",
+  "titre": "L'immunité innée et la réaction inflammatoire",
+  "theme": "Le fonctionnement du système immunitaire humain",
+  "resume": "Organisation du système immunitaire, caractères de l'immunité innée, cellules et molécules de la réaction inflammatoire aiguë, phagocytose, et action des médicaments antalgiques et anti-inflammatoires.",
+  "dureeMin": 40,
+  "motsCles": ["immunité innée", "réaction inflammatoire", "inflammation", "macrophage", "phagocytose", "cellule dendritique", "mastocyte", "médiateurs chimiques", "interleukines", "organes lymphoïdes", "anti-inflammatoires", "système immunitaire"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Le **système immunitaire** est formé d'**organes**, de **cellules** et de **molécules** qui coopèrent pour protéger l'organisme contre les agents infectieux, les cellules cancéreuses et les dommages des tissus.",
+          "Il comprend deux étages : l'**immunité innée**, présente chez **tous les animaux**, et l'**immunité adaptative**, propre aux **vertébrés**, qui s'y ajoute.",
+          "L'immunité innée est **génétiquement déterminée**, présente **dès la naissance**, sans apprentissage. Elle repose sur une dizaine de types de cellules munies de **récepteurs** qui reconnaissent des motifs communs à de nombreux intrus, et sur une centaine de molécules circulantes, dont les **interleukines**.",
+          "Très **rapide** et présente partout, elle intervient **en premier**. La **réaction inflammatoire aiguë** en est l'élément essentiel : rougeur, chaleur, gonflement, douleur.",
+          "La réaction inflammatoire **prépare le déclenchement de l'immunité adaptative**. Des médicaments **anti-inflammatoires** et **antalgiques** peuvent en atténuer les symptômes."
+        ]
+      },
+      { "type": "partie", "title": "Le système immunitaire", "subtitle": "Des organes, des cellules, des molécules" },
+      {
+        "type": "texte",
+        "title": "Un système diffus",
+        "text": "L'**immunité** est l'ensemble des mécanismes qui protègent l'organisme des agents infectieux (bactéries, virus, champignons, parasites), des cellules cancéreuses et des lésions des tissus. Tous les êtres vivants possèdent des systèmes de défense adaptés à leurs caractéristiques.\n\nChez les animaux, ces défenses comprennent des cellules de **surveillance** qui patrouillent sans relâche dans tout l'organisme, et des mécanismes de **réaction** déclenchés par la détection d'un élément étranger ou d'une cellule modifiée. Le système immunitaire n'est pas un organe isolé : ses cellules circulent dans le **sang** et la **lymphe** et se concentrent dans les **organes lymphoïdes**."
+      },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Organes lymphoïdes", "definition": "Organes du système immunitaire. **Primaires** : la moelle osseuse (production des cellules immunitaires) et le thymus (maturation des lymphocytes T). **Secondaires** : ganglions lymphatiques, rate, amygdales…, où se déclenchent les réponses adaptatives." },
+          { "term": "Leucocytes", "definition": "Globules blancs : l'ensemble des cellules immunitaires." },
+          { "term": "Macrophage", "definition": "Grosse cellule des tissus, issue d'un leucocyte du sang (le monocyte), capable de **phagocytose**." },
+          { "term": "Cellule dendritique", "definition": "Cellule sentinelle des tissus, à longs prolongements, qui capture des éléments étrangers puis migre vers les ganglions pour les présenter aux lymphocytes." },
+          { "term": "Mastocyte", "definition": "Cellule sentinelle des tissus, riche en granules de **médiateurs chimiques** (comme l'histamine) qu'elle libère au contact d'un danger." },
+          { "term": "Granulocyte neutrophile", "definition": "Leucocyte très abondant dans le sang, recruté en grand nombre sur le lieu d'une infection, où il phagocyte les microbes." },
+          { "term": "Médiateurs chimiques de l'inflammation", "definition": "Molécules libérées par les cellules sentinelles (histamine, prostaglandines, interleukines…) qui déclenchent et entretiennent l'inflammation." },
+          { "term": "Interleukines", "definition": "Molécules de communication entre les cellules immunitaires." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les deux étages de l'immunité",
+        "columns": ["", "Immunité innée", "Immunité adaptative"],
+        "rows": [
+          ["Présence", "Chez tous les animaux, apparue chez leur ancêtre commun", "Chez les vertébrés seulement"],
+          ["Mise en place", "Dès la naissance, sans apprentissage", "Après une première rencontre avec un antigène"],
+          ["Rapidité", "Immédiate (minutes, heures)", "Plusieurs jours lors d'un premier contact"],
+          ["Reconnaissance", "Motifs communs à de nombreux intrus", "Motifs précis, propres à chaque agent (spécificité)"],
+          ["Mémoire", "Non", "Oui : cellules mémoire"]
+        ]
+      },
+      { "type": "partie", "title": "La réaction inflammatoire aiguë", "subtitle": "Exemple : une écharde infectée" },
+      {
+        "type": "etapes",
+        "title": "Le déroulement de la réaction inflammatoire",
+        "steps": [
+          "Des microbes pénètrent dans un tissu par une plaie (écharde, coupure) : la **barrière** de la peau est franchie.",
+          "Les cellules **sentinelles** du tissu (macrophages, cellules dendritiques, mastocytes) **détectent** les microbes grâce à leurs **récepteurs de surface**, qui reconnaissent des motifs moléculaires communs à de nombreux microbes.",
+          "Elles libèrent des **médiateurs chimiques** (histamine, prostaglandines, interleukines).",
+          "Ces médiateurs **dilatent les vaisseaux sanguins** et les rendent **plus perméables** : du plasma passe dans le tissu.",
+          "Ils **attirent** des leucocytes du sang (granulocytes neutrophiles, monocytes), qui traversent la paroi des vaisseaux et s'accumulent sur le lieu de l'infection.",
+          "Ces cellules **phagocytent** les microbes et les débris ; les monocytes deviennent des macrophages.",
+          "Les **cellules dendritiques** chargées de fragments de microbes migrent par la lymphe vers les **ganglions** : elles y déclenchent l'**immunité adaptative**.",
+          "Si l'infection est éliminée, l'inflammation s'arrête et le tissu se répare."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Expliquer les symptômes",
+        "columns": ["Symptôme", "Cause"],
+        "rows": [
+          ["Rougeur", "Dilatation des vaisseaux : plus de sang afflue dans la zone"],
+          ["Chaleur", "Même cause : afflux de sang chaud venu de l'intérieur du corps"],
+          ["Gonflement (œdème)", "Les vaisseaux plus perméables laissent sortir du plasma dans le tissu"],
+          ["Douleur", "Des médiateurs (comme les prostaglandines) stimulent les terminaisons nerveuses, aidés par la pression de l'œdème"]
+        ]
+      },
+      {
+        "type": "etapes",
+        "title": "Les étapes de la phagocytose",
+        "steps": [
+          "**Adhésion** : le phagocyte reconnaît le microbe grâce à ses récepteurs et s'y fixe.",
+          "**Ingestion** : la membrane du phagocyte entoure le microbe (prolongements appelés pseudopodes), qui se retrouve enfermé dans une vésicule.",
+          "**Digestion** : des vésicules remplies d'enzymes (lysosomes) fusionnent avec elle ; le microbe est détruit.",
+          "**Rejet** des débris hors de la cellule ; certains fragments sont conservés pour être présentés aux lymphocytes."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Comparer des tissus avant et pendant une inflammation",
+        "steps": [
+          "Je repère le type de document (coupe histologique au microscope, photographie) et l'échelle.",
+          "Je décris le tissu sain : taille des vaisseaux, nombre de leucocytes, espace entre les cellules.",
+          "Je décris le tissu enflammé avec les mêmes critères et je compare, en chiffrant si possible.",
+          "J'interprète chaque différence en la reliant à un mécanisme de l'inflammation et à un symptôme."
+        ],
+        "example": "Dans le tissu enflammé, les vaisseaux sont plus larges (vasodilatation, donc rougeur et chaleur), l'espace entre les cellules est plus grand (œdème, donc gonflement) et l'on compte de nombreux leucocytes hors des vaisseaux (recrutement des phagocytes)."
+      },
+      {
+        "type": "chronologie",
+        "title": "Quelques repères",
+        "items": [
+          { "date": "Ier siècle", "event": "Le médecin romain Celse décrit les quatre signes de l'inflammation : rougeur, chaleur, gonflement, douleur." },
+          { "date": "1882", "event": "Élie **Metchnikoff** observe des cellules mobiles qui englobent des corps étrangers chez des larves d'étoile de mer : il découvre la **phagocytose** (prix Nobel 1908)." },
+          { "date": "1996", "event": "L'équipe de Jules **Hoffmann** montre chez la drosophile le rôle d'un récepteur (Toll) dans la défense innée contre les champignons. Des récepteurs semblables existent chez les mammifères : les mécanismes de l'immunité innée sont très **conservés** au cours de l'évolution (prix Nobel 2011)." }
+        ]
+      },
+      { "type": "partie", "title": "Les médicaments de l'inflammation", "subtitle": "Soulager sans gêner la défense" },
+      {
+        "type": "tableau",
+        "title": "Antalgiques et anti-inflammatoires",
+        "columns": ["Famille", "Exemples", "Action"],
+        "rows": [
+          ["Anti-inflammatoires non stéroïdiens (AINS)", "Ibuprofène, aspirine, kétoprofène", "Bloquent les enzymes qui fabriquent les **prostaglandines** : moins de douleur, de fièvre et d'inflammation"],
+          ["Anti-inflammatoires stéroïdiens (corticoïdes)", "Dérivés de la cortisone", "Freinent fortement et largement la réaction inflammatoire"],
+          ["Antalgiques simples", "Paracétamol", "Diminuent la douleur et la fièvre, mais n'ont pratiquement pas d'effet anti-inflammatoire"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Utiliser ces médicaments avec prudence",
+        "text": "L'inflammation est **utile** : elle concentre les défenses sur le lieu de l'infection et prépare l'immunité adaptative. Ces médicaments soulagent les symptômes mais ne traitent pas la cause. Les anti-inflammatoires peuvent même, dans certaines infections, **masquer** leur aggravation ou favoriser des complications : en France, l'Agence du médicament (ANSM) a rappelé ce risque en 2019 pour l'ibuprofène et le kétoprofène. Ils ont aussi des effets indésirables (estomac, reins). On ne les prend que sur conseil d'un médecin ou d'un pharmacien, à la dose la plus faible et pendant la durée la plus courte possibles."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "Innée ne veut pas dire « inefficace » : l'immunité innée élimine seule la plupart des infections du quotidien.",
+          "Le gonflement n'est pas dû aux microbes eux-mêmes mais au **plasma** sorti des vaisseaux.",
+          "Un **antalgique** soulage la douleur ; un **anti-inflammatoire** freine la réaction inflammatoire. Le paracétamol est un antalgique, pas un anti-inflammatoire.",
+          "Les cellules dendritiques font le lien entre immunité innée et adaptative : elles capturent l'intrus **dans le tissu**, puis vont le présenter aux lymphocytes **dans les ganglions**.",
+          "La description détaillée des récepteurs de l'immunité innée et des motifs qu'ils reconnaissent n'est pas au programme."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Citer les quatre symptômes de l'inflammation aiguë et expliquer chacun d'eux.", "answer": "Rougeur et chaleur : les médiateurs chimiques dilatent les vaisseaux, le sang afflue. Gonflement : les vaisseaux deviennent plus perméables et du plasma passe dans le tissu (œdème). Douleur : certains médiateurs, comme les prostaglandines, stimulent les terminaisons nerveuses, et l'œdème comprime le tissu." },
+          { "question": "Expliquer pourquoi l'immunité innée agit plus vite que l'immunité adaptative.", "answer": "Les cellules de l'immunité innée sont déjà présentes partout dans les tissus et possèdent dès la naissance des récepteurs qui reconnaissent des motifs communs à de nombreux microbes : elles réagissent immédiatement, sans apprentissage. L'immunité adaptative doit d'abord sélectionner, multiplier et différencier les rares lymphocytes spécifiques de l'intrus, ce qui prend plusieurs jours." },
+          { "question": "On mesure l'épaisseur de l'œdème provoqué chez des souris par une substance irritante : 4 mm sans traitement, 2 mm avec un AINS. Interpréter.", "answer": "Avec l'AINS, l'œdème est deux fois moins épais : le médicament diminue la réaction inflammatoire. En bloquant la fabrication des prostaglandines, il réduit la dilatation et la perméabilité des vaisseaux, donc le passage du plasma dans le tissu. Il faudrait vérifier que les deux groupes sont comparables et assez nombreux." },
+          { "question": "Décrire le rôle des cellules dendritiques au cours d'une infection.", "answer": "Dans le tissu infecté, les cellules dendritiques détectent les microbes grâce à leurs récepteurs, les phagocytent et participent à l'inflammation. Chargées de fragments de microbes, elles migrent ensuite par la lymphe vers les ganglions lymphatiques, où elles présentent ces fragments aux lymphocytes : elles déclenchent ainsi l'immunité adaptative." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Chez quels êtres vivants trouve-t-on une immunité innée ?", "choix": ["Seulement chez l'être humain", "Seulement chez les vertébrés", "Chez tous les animaux", "Seulement chez les mammifères"], "reponse": 2, "explication": "L'immunité innée est apparue chez l'ancêtre commun des animaux ; l'adaptative est propre aux vertébrés." },
+    { "question": "Quelle est la cause de la rougeur lors d'une inflammation ?", "choix": ["La dilatation des vaisseaux sanguins", "La multiplication des bactéries", "La sortie du plasma", "La destruction de la peau"], "reponse": 0, "explication": "Les médiateurs chimiques dilatent les vaisseaux : le sang afflue." },
+    { "question": "Qu'est-ce que la phagocytose ?", "choix": ["La production d'anticorps", "La division des lymphocytes", "La libération d'histamine", "L'ingestion et la digestion d'un élément étranger par une cellule"], "reponse": 3, "explication": "Adhésion, ingestion, digestion, rejet des débris." },
+    { "question": "Quel est le rôle des médiateurs chimiques de l'inflammation ?", "choix": ["Fabriquer des anticorps", "Dilater les vaisseaux et attirer les leucocytes", "Tuer directement les virus", "Former les globules rouges"], "reponse": 1, "explication": "Histamine, prostaglandines et interleukines déclenchent et entretiennent l'inflammation." },
+    { "question": "Comment agissent les AINS comme l'ibuprofène ?", "choix": ["Ils tuent les bactéries", "Ils stimulent l'immunité adaptative", "Ils bloquent la fabrication des prostaglandines", "Ils augmentent la perméabilité des vaisseaux"], "reponse": 2, "explication": "Moins de prostaglandines : moins de douleur, de fièvre et d'inflammation." },
+    { "question": "Quel organe produit les cellules immunitaires ?", "choix": ["La moelle osseuse", "Le foie", "Le cœur", "Le pancréas"], "reponse": 0, "explication": "La moelle osseuse est un organe lymphoïde primaire ; le thymus en est un autre." }
+  ],
+  "sources": [
+    { "titre": "Programme de SVT de 1re générale, spécialité (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm" },
+    { "titre": "Inflammation (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Inflammation" },
+    { "titre": "Immunité innée (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_inn%C3%A9e" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

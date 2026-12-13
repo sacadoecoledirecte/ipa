@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "id": "espagnol/choisir-le-temps-du-passe",
+  "titre": "Choisir le bon temps du passé : imparfait, passé simple ou passé composé ?",
+  "theme": "Grammaire",
+  "resume": "Savoir quand employer le passé simple, l'imparfait, le passé composé et le plus-que-parfait en espagnol : marqueurs de temps, récit (cadre et événements), différences avec le français et l'Amérique latine, récit annoté et exercices corrigés.",
+  "dureeMin": 40,
+  "motsCles": ["temps du passé", "pretérito indefinido", "pretérito imperfecto", "pretérito perfecto", "récit au passé", "marqueurs temporels", "plus-que-parfait"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "**Passé simple** (indefinido) : action **terminée** dans une période **terminée** : ayer, el año pasado, en 1810, hace dos años.",
+        "**Passé composé** (perfecto) : action passée dans une période **qui n'est pas terminée** (hoy, esta semana, este año) ou expérience jusqu'à maintenant (ya, todavía no, nunca, alguna vez).",
+        "**Imparfait** : **cadre et description** du passé (décor, âge, heure, sentiments), **habitude**, action **en cours** quand une autre survient.",
+        "**Plus-que-parfait** : action **antérieure** à un autre moment passé.",
+        "Dans un récit : l'imparfait pose le **décor**, le passé simple fait **avancer l'histoire**."
+      ] },
+      { "type": "tableau", "title": "Les quatre temps du passé", "columns": ["Temps", "Emploi", "Marqueurs fréquents", "Exemple"], "rows": [
+        ["Passé simple", "action ponctuelle, achevée, dans une période révolue ; suite d'événements", "ayer, anoche, el lunes pasado, en 1975, hace un mes, de repente", "En 1975 murió Franco."],
+        ["Passé composé", "période non achevée ; expérience ; passé lié au présent", "hoy, esta mañana, este año, ya, todavía no, nunca, alguna vez", "Este año he leído tres novelas."],
+        ["Imparfait", "description, habitude, action en cours, âge, heure", "antes, de niño, siempre, cada día, a menudo, mientras", "De niño iba al pueblo cada verano."],
+        ["Plus-que-parfait", "antériorité dans le passé", "ya, antes, nunca (dans un récit au passé)", "Cuando llegué, ya se habían ido."]
+      ] },
+      { "type": "propriete", "label": "Règle", "title": "Passé simple ou passé composé ?", "text": "En espagnol d'Espagne, tout dépend de la **période** dans laquelle on situe l'action :\nla période est **terminée** → **passé simple** : Ayer **visité** el Prado.\nla période **inclut le moment présent** → **passé composé** : Hoy **he visitado** el Prado.\nLe passé composé français ne se traduit donc pas toujours par le passé composé espagnol : « J'ai vu ce film l'année dernière » → **Vi** esta película el año pasado.\nEn **Amérique latine** (et dans certaines régions d'Espagne), le passé simple est beaucoup plus employé, même avec hoy : Hoy **visité** el museo.", "example": "Esta semana he trabajado mucho, pero la semana pasada trabajé poco." },
+      { "type": "propriete", "label": "Règle", "title": "Imparfait ou passé simple dans un récit ?", "text": "L'**imparfait** montre l'action **en train de se dérouler**, sans en voir la fin : c'est le décor, la description, l'habitude.\nLe **passé simple** présente l'action comme un **tout achevé** : c'est l'événement qui fait avancer l'histoire.\nAction en cours **interrompue** : imparfait + passé simple : **Leía** cuando **sonó** el teléfono.", "example": "Era de noche y llovía. Los migrantes esperaban en silencio. De repente, el tren llegó y todos subieron al techo." },
+      { "type": "exemple", "title": "Un récit annoté", "statement": "Justifiez le temps de chaque verbe : « Cuando Sara tenía dieciocho años, vivía en Madrid. Un día decidió irse a Roma con Erasmus. Las primeras semanas fueron difíciles porque no hablaba italiano. Antes de salir, había estudiado un poco, pero no era suficiente. Hoy dice: este viaje me ha cambiado la vida. »", "solution": "**tenía, vivía** : imparfait, cadre (âge, situation). **decidió** : passé simple, événement ponctuel (un día). **fueron** : passé simple, période close et vue comme un tout (las primeras semanas). **hablaba, era** : imparfait, description d'un état. **había estudiado** : plus-que-parfait, antérieur au départ. **dice** : présent. **ha cambiado** : passé composé, le voyage a encore des conséquences aujourd'hui." },
+      { "type": "methode", "title": "Raconter un événement au passé", "steps": [
+        "Je pose le cadre à l'imparfait : moment, lieu, personnages, temps qu'il faisait, sentiments (Era…, Hacía…, Había…, Estaba…).",
+        "Je raconte les actions successives au passé simple, avec des connecteurs (primero, luego, después, de repente, al final).",
+        "J'utilise le plus-que-parfait pour revenir en arrière (había…).",
+        "Je termine par un bilan au présent ou au passé composé si l'histoire a des effets aujourd'hui."
+      ], "example": "Eran las once de la noche y hacía frío. Estaba sola en la estación porque había perdido el último tren. De repente, un señor se acercó y me ofreció ayuda. Al final, llegué a casa a las dos. Desde entonces, siempre miro los horarios antes de salir." },
+      { "type": "attention", "title": "", "items": [
+        "**Hace + durée** (il y a) appelle le passé simple : **Llegó hace dos años** (et non ha llegado).",
+        "L'**heure** et l'**âge** dans le passé sont à l'imparfait : **Eran** las diez. **Tenía** quince años.",
+        "Avec **ya, todavía no, nunca, alguna vez** (expérience jusqu'à maintenant), l'espagnol d'Espagne préfère le passé composé : ¿**Has estado** alguna vez en México?",
+        "Ne traduisez pas machinalement le passé composé français : il correspond souvent au **passé simple** espagnol.",
+        "Une durée précise et close (durante tres años, toda la vida de alguien qui est mort) prend le passé simple : **Vivió** en París durante tres años."
+      ] },
+      { "type": "astuce", "title": "", "items": [
+        "Imaginez un film : l'**imparfait** est le décor filmé en plan large, le **passé simple** est l'action qui se produit au premier plan.",
+        "Demandez-vous : « La période est-elle finie ? » Oui → passé simple. Non → passé composé."
+      ] },
+      { "type": "exercices", "title": "", "items": [
+        { "question": "Passé simple ou passé composé ? « Esta mañana (yo, desayunar) tarde, pero ayer (yo, desayunar) a las siete. »", "answer": "**he desayunado** (esta mañana : période non terminée) ; **desayuné** (ayer : période terminée)." },
+        { "question": "Imparfait ou passé simple ? « Mientras (nosotros, cenar), (llamar) mi tía. »", "answer": "**cenábamos** (action en cours) ; **llamó** (action ponctuelle qui l'interrompt)." },
+        { "question": "Traduisez : « Il y a trois ans, j'ai voyagé au Pérou. Il faisait beau et j'avais seize ans. »", "answer": "**Hace tres años viajé a Perú. Hacía buen tiempo y tenía dieciséis años.** (hace + durée → passé simple ; description et âge → imparfait.)" },
+        { "question": "Mettez les verbes au temps qui convient : « Cuando Pizarro (llegar) a Cajamarca, Atahualpa (estar) allí con su ejército. Los españoles lo (capturar) y después lo (ejecutar). »", "answer": "**llegó** (événement), **estaba** (situation, décor), **capturaron** et **ejecutaron** (actions successives achevées)." },
+        { "question": "Écrivez un court récit (6 lignes) qui commence par « Era un día de invierno… », avec au moins deux imparfaits, trois passés simples et un plus-que-parfait.", "answer": "Exemple : **Era un día de invierno y hacía mucho frío. Lucía esperaba el autobús delante del instituto. De repente, vio a un chico que lloraba. Se acercó y le preguntó qué pasaba. El chico había perdido su cartera con el dinero del viaje. Lucía le prestó dinero y los dos subieron juntos al autobús.**" }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Complétez : « Ayer … al cine con mis amigos. »", "choix": ["he ido", "iba", "fui", "había ido"], "reponse": 2, "explication": "Ayer = période terminée : passé simple." },
+    { "question": "Complétez : « Esta semana … mucho. »", "choix": ["he estudiado", "estudié", "estudiaba", "estudiara"], "reponse": 0, "explication": "Esta semana = période non terminée : passé composé (en espagnol d'Espagne)." },
+    { "question": "Complétez : « Cuando … niño, vivía en Bogotá. »", "choix": ["fui", "era", "he sido", "sea"], "reponse": 1, "explication": "Description d'un état passé : imparfait." },
+    { "question": "Complétez : « Dormía cuando … el teléfono. »", "choix": ["sonaba", "ha sonado", "suena", "sonó"], "reponse": 3, "explication": "Action ponctuelle qui interrompt une action en cours : passé simple." },
+    { "question": "Comment traduire « Il est arrivé il y a deux jours » ?", "choix": ["Ha llegado hace dos días.", "Llegaba hace dos días.", "Llegó hace dos días.", "Había llegado hace dos días."], "reponse": 2, "explication": "Hace + durée situe l'action dans une période close : passé simple." },
+    { "question": "Quel temps exprime une action antérieure à une autre action passée ?", "choix": ["Le plus-que-parfait", "L'imparfait", "Le passé composé", "Le futur"], "reponse": 0, "explication": "Ex. : Cuando llegué, ya había salido." },
+    { "question": "Complétez : « … las ocho cuando empezó la película. »", "choix": ["Fueron", "Eran", "Han sido", "Son"], "reponse": 1, "explication": "L'heure dans le passé est à l'imparfait : eran las ocho." }
+  ],
+  "sources": [
+    { "titre": "Programme d'espagnol du lycée général et technologique (annexe 10, BO n° 22 du 29 mai 2025)", "url": "https://www.education.gouv.fr/bo/2025/Hebdo22/MENE2504621A" },
+    { "titre": "Plan curricular del Instituto Cervantes : gramática, inventario B1-B2", "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

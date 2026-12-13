@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "id": "maths/probabilites-conditionnelles",
+  "titre": "Probabilités conditionnelles et formule des probabilités totales",
+  "theme": "Probabilités et statistiques",
+  "resume": "Probabilité de B sachant A, calculs dans un tableau croisé d'effectifs ou un arbre pondéré, partition de l'univers et formule des probabilités totales, inversion du conditionnement (faux positifs).",
+  "dureeMin": 45,
+  "motsCles": ["probabilités conditionnelles", "probabilité sachant", "arbre pondéré", "tableau croisé", "formule des probabilités totales", "partition de l'univers", "système complet d'évènements", "intersection", "faux positifs", "inversion du conditionnement"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Si P(A) ≠ 0, la **probabilité de B sachant A** est **P_A(B) = P(A ∩ B)/P(A)** : c'est la probabilité de B quand on sait que A est réalisé.",
+        "Formule du produit : **P(A ∩ B) = P(A) × P_A(B)** : on multiplie les probabilités le long d'un chemin de l'arbre.",
+        "Dans un **tableau croisé** d'effectifs avec tirage équiprobable, P_A(B) = (effectif de A ∩ B)/(effectif de A).",
+        "**Formule des probabilités totales** : si A₁, …, Aₙ forment une **partition** de l'univers, P(B) = P(A₁ ∩ B) + … + P(Aₙ ∩ B). Avec A et Ā : **P(B) = P(A) × P_A(B) + P(Ā) × P_Ā(B)**.",
+        "**P_A(B) et P_B(A) sont différentes** : pour passer de l'une à l'autre, on utilise P_B(A) = P(A ∩ B)/P(B)."
+      ] },
+      { "type": "partie", "title": "Rappels et définition", "subtitle": "Évènements et probabilité conditionnelle" },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "Univers Ω, évènement", "definition": "Ω est l'ensemble des issues d'une expérience aléatoire ; un évènement est une partie de Ω. En situation d'équiprobabilité, P(A) = Card(A)/Card(Ω)." },
+        { "term": "Contraire Ā", "definition": "Ā est réalisé quand A ne l'est pas : P(Ā) = 1 − P(A)." },
+        { "term": "A ∩ B et A ∪ B", "definition": "A ∩ B : A et B sont réalisés tous les deux. A ∪ B : au moins l'un des deux est réalisé. P(A ∪ B) = P(A) + P(B) − P(A ∩ B)." },
+        { "term": "Évènements incompatibles", "definition": "A ∩ B = ∅ : ils ne peuvent pas se produire en même temps, et alors P(A ∪ B) = P(A) + P(B)." },
+        { "term": "Probabilité conditionnelle P_A(B)", "definition": "Pour P(A) ≠ 0, P_A(B) = P(A ∩ B)/P(A). On restreint l'univers aux issues de A. Elle se lit « probabilité de B sachant A ». On a P_A(B) + P_A(B̄) = 1." }
+      ] },
+      { "type": "tableau", "title": "Exemple de tableau croisé : 400 lycéens interrogés", "columns": ["", "Fait du sport (S)", "Pas de sport", "Total"], "rows": [
+        ["Seconde (D)", "120", "80", "200"],
+        ["Première", "90", "110", "200"],
+        ["Total", "210", "190", "400"]
+      ] },
+      { "type": "methode", "title": "Calculer dans un tableau croisé", "steps": [
+        "Identifier la population de référence : toute la population, ou seulement un groupe (« parmi les… », « sachant que… »).",
+        "Effectif cherché divisé par l'effectif de cette population de référence.",
+        "Traduire avec les notations : P(A ∩ B), P_A(B) ou P_B(A)."
+      ], "example": "On choisit un lycéen au hasard. P(S) = 210/400 = 0,525. P(D ∩ S) = 120/400 = 0,3. Sachant qu'il est en seconde : P_D(S) = 120/200 = 0,6. Sachant qu'il fait du sport : P_S(D) = 120/210 = 4/7 ≈ 0,571. P_D(S) et P_S(D) sont différentes." },
+      { "type": "partie", "title": "Arbres pondérés et probabilités totales", "subtitle": "Les règles de calcul" },
+      { "type": "liste", "title": "Règles d'un arbre pondéré", "items": [
+        "Les branches du premier niveau portent P(A) et P(Ā) ; celles du second niveau portent des **probabilités conditionnelles** : P_A(B), P_A(B̄), P_Ā(B), P_Ā(B̄).",
+        "La somme des probabilités des branches issues d'un même nœud vaut 1.",
+        "La probabilité d'un chemin est le **produit** des probabilités de ses branches : c'est la probabilité de l'intersection, par exemple P(A ∩ B) = P(A) × P_A(B).",
+        "La probabilité d'un évènement est la **somme** des probabilités des chemins qui y mènent."
+      ] },
+      { "type": "propriete", "label": "Théorème", "title": "Formule des probabilités totales", "text": "Des évènements A₁, A₂, …, Aₙ de probabilités non nulles forment une partition de l'univers (ou système complet d'évènements) s'ils sont deux à deux incompatibles et si leur réunion est Ω. Alors, pour tout évènement B : P(B) = P(A₁ ∩ B) + P(A₂ ∩ B) + … + P(Aₙ ∩ B) = P(A₁) × P_A₁(B) + … + P(Aₙ) × P_Aₙ(B).", "example": "Cas le plus fréquent, avec la partition {A ; Ā} : P(B) = P(A) × P_A(B) + P(Ā) × P_Ā(B). Si P(A) = 0,4, P_A(B) = 0,5 et P_Ā(B) = 0,2, alors P(B) = 0,4 × 0,5 + 0,6 × 0,2 = 0,2 + 0,12 = 0,32." },
+      { "type": "methode", "title": "Résoudre un exercice avec un arbre", "steps": [
+        "Nommer les évènements avec des lettres et repérer dans l'énoncé les probabilités simples et les probabilités conditionnelles (« parmi », « sachant que », « chez les… »).",
+        "Construire l'arbre : au premier niveau la partition (souvent A et Ā), au second niveau B et B̄, puis compléter les branches par « 1 − … ».",
+        "Calculer les intersections en multipliant le long des chemins.",
+        "Calculer P(B) avec la formule des probabilités totales, en citant la partition utilisée.",
+        "Pour une probabilité « inversée » P_B(A), diviser P(A ∩ B) par P(B)."
+      ], "example": "Une usine a trois machines : M₁ fait 50 % de la production, M₂ 30 % et M₃ 20 %. Elles produisent respectivement 2 %, 3 % et 5 % de pièces défectueuses (D). M₁, M₂, M₃ forment une partition : P(D) = 0,5 × 0,02 + 0,3 × 0,03 + 0,2 × 0,05 = 0,01 + 0,009 + 0,01 = 0,029. Une pièce défectueuse vient de M₃ avec la probabilité P_D(M₃) = 0,01/0,029 = 10/29 ≈ 0,345." },
+      { "type": "exemple", "title": "Inversion du conditionnement : le piège des faux positifs", "statement": "Une maladie touche 2 % d'une population. Un test est positif chez 95 % des malades et chez 3 % des non-malades (faux positifs). On choisit une personne au hasard ; M : « elle est malade », T : « son test est positif ». Calculer P(T), puis la probabilité d'être malade sachant que le test est positif.", "solution": "Arbre : P(M) = 0,02, P_M(T) = 0,95, P(M̄) = 0,98, P_M̄(T) = 0,03. Probabilités totales : P(T) = 0,02 × 0,95 + 0,98 × 0,03 = 0,019 + 0,0294 = 0,0484. Puis P_T(M) = P(M ∩ T)/P(T) = 0,019/0,0484 ≈ 0,39. Moins de 4 personnes testées positives sur 10 sont malades : la maladie est rare, donc les faux positifs, pris parmi les 98 % de non-malades, sont plus nombreux que les vrais positifs. Ne pas confondre P_M(T) = 0,95 et P_T(M) ≈ 0,39." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Une branche du second niveau porte une probabilité conditionnelle, pas P(B).",
+        "« 30 % des filles sont internes » donne P_F(I) = 0,3, pas P(F ∩ I) = 0,3.",
+        "P(A ∩ B) = P(A) × P_A(B), et non P(A) × P(B) (sauf évènements indépendants).",
+        "Dans la formule des probabilités totales, les évènements de la partition doivent être incompatibles et couvrir tous les cas.",
+        "P_A(B) n'est définie que si P(A) ≠ 0."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Avec le tableau des 400 lycéens, on choisit un lycéen au hasard. Calculer la probabilité qu'il soit en première sachant qu'il fait du sport, puis qu'il fasse du sport sachant qu'il est en première.", "answer": "Sachant qu'il fait du sport (210 lycéens) : 90/210 = 3/7 ≈ 0,43. Sachant qu'il est en première (200 lycéens) : 90/200 = 0,45." },
+        { "question": "P(A) = 0,3, P_A(B) = 0,8 et P_Ā(B) = 0,4. Calculer P(A ∩ B), P(B) et P_B(A).", "answer": "P(A ∩ B) = 0,3 × 0,8 = 0,24. P(B) = 0,24 + 0,7 × 0,4 = 0,24 + 0,28 = 0,52. P_B(A) = 0,24/0,52 = 6/13 ≈ 0,46." },
+        { "question": "Dans un club, 70 % des membres sont adultes (A). Parmi les adultes, 20 % pratiquent la compétition (C), et 23 % de l'ensemble des membres la pratiquent. Quelle proportion des jeunes (non adultes) pratique la compétition ?", "answer": "P(A ∩ C) = 0,7 × 0,2 = 0,14. Probabilités totales : P(Ā ∩ C) = P(C) − P(A ∩ C) = 0,23 − 0,14 = 0,09. Donc P_Ā(C) = 0,09/0,3 = 0,3 : 30 % des jeunes font de la compétition." },
+        { "question": "Dans l'exemple des trois machines, calculer la probabilité qu'une pièce défectueuse vienne de M₁, puis la probabilité qu'une pièce soit non défectueuse.", "answer": "P_D(M₁) = 0,01/0,029 = 10/29 ≈ 0,345 (autant que pour M₃). P(D̄) = 1 − 0,029 = 0,971." },
+        { "question": "Dans l'exemple du test, calculer la probabilité qu'une personne testée négative ne soit pas malade.", "answer": "P(T̄) = 1 − 0,0484 = 0,9516. P(M̄ ∩ T̄) = 0,98 × 0,97 = 0,9506. P_T̄(M̄) = 0,9506/0,9516 ≈ 0,999 : un test négatif est très rassurant." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "P(A) = 0,5 et P(A ∩ B) = 0,2. Que vaut P_A(B) ?", "choix": ["0,1", "0,4", "0,7", "2,5"], "reponse": 1, "explication": "P_A(B) = P(A ∩ B)/P(A) = 0,2/0,5 = 0,4." },
+    { "question": "Dans un arbre, les branches partant de A portent :", "choix": ["P_A(B) et P_A(B̄)", "P(B) et P(B̄)", "P(A ∩ B) et P(A ∩ B̄)", "P_B(A) et P_B̄(A)"], "reponse": 0, "explication": "Au second niveau, on lit des probabilités sachant A." },
+    { "question": "P(A) = 0,6, P_A(B) = 0,5 et P_Ā(B) = 0,25. P(B) vaut :", "choix": ["0,75", "0,3", "0,4", "0,125"], "reponse": 2, "explication": "0,6 × 0,5 + 0,4 × 0,25 = 0,3 + 0,1 = 0,4." },
+    { "question": "« 40 % des clients qui ont acheté un vélo ont pris une assurance. » Cela donne :", "choix": ["P(V ∩ A) = 0,4", "P_A(V) = 0,4", "P(A) = 0,4", "P_V(A) = 0,4"], "reponse": 3, "explication": "On se place parmi les acheteurs de vélo (V) : c'est une probabilité sachant V." },
+    { "question": "P(A ∩ B) = 0,12 et P(B) = 0,4. P_B(A) vaut :", "choix": ["0,048", "0,3", "0,52", "0,28"], "reponse": 1, "explication": "P_B(A) = 0,12/0,4 = 0,3." },
+    { "question": "Pour appliquer la formule des probabilités totales avec A₁, A₂, A₃, il faut que ces évènements :", "choix": ["soient indépendants", "aient la même probabilité", "forment une partition de l'univers", "contiennent B"], "reponse": 2, "explication": "Deux à deux incompatibles, de réunion Ω, de probabilités non nulles." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Formule des probabilités totales (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Formule_des_probabilit%C3%A9s_totales" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

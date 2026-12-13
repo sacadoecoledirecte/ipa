@@ -1,0 +1,146 @@
+{
+  "format": 1,
+  "id": "physique-chimie/interactions-fondamentales-et-champs",
+  "titre": "Interactions électrostatique et gravitationnelle, notion de champ",
+  "theme": "Mouvement et interactions",
+  "resume": "Charge électrique et électrisation, loi de Coulomb, loi de la gravitation universelle et leurs analogies, expressions vectorielles des forces, champ de gravitation, champ électrostatique et lignes de champ.",
+  "dureeMin": 50,
+  "motsCles": ["loi de Coulomb", "interaction électrostatique", "gravitation universelle", "champ de gravitation", "champ électrostatique", "ligne de champ", "charge électrique", "électrisation", "influence électrostatique", "vecteur force"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Deux corps chargés exercent l'un sur l'autre une **force électrostatique** : **attractive** si les charges sont de signes contraires, **répulsive** si elles sont de même signe.",
+          "**Loi de Coulomb** : F = k × |q_A × q_B| / d², avec k = 9,0 × 10⁹ N·m²·C⁻². **Loi de la gravitation** : F = G × m_A × m_B / d², avec G = 6,67 × 10⁻¹¹ N·m²·kg⁻², toujours **attractive**.",
+          "Les deux lois se ressemblent : forces portées par la droite qui joint les deux corps, proportionnelles au produit des charges (ou des masses), inversement proportionnelles au **carré de la distance**.",
+          "Un corps crée autour de lui un **champ** : champ de gravitation g⃗ = F⃗ / m (en N·kg⁻¹), champ électrostatique E⃗ = F⃗ / q (en N·C⁻¹ ou V·m⁻¹).",
+          "Une **ligne de champ** est une courbe tangente en chacun de ses points au vecteur champ, orientée dans le même sens que lui."
+        ]
+      },
+      { "type": "partie", "title": "L'interaction électrostatique", "subtitle": "" },
+      {
+        "type": "definitions",
+        "title": "Vocabulaire",
+        "items": [
+          { "term": "Charge électrique q", "definition": "Grandeur en coulombs (C), positive ou négative. Toute charge est un multiple de la charge élémentaire e = 1,6 × 10⁻¹⁹ C (proton : +e ; électron : −e)." },
+          { "term": "Électrisation", "definition": "Un corps frotté peut gagner ou perdre des électrons : il devient chargé négativement ou positivement. La charge totale se conserve." },
+          { "term": "Influence électrostatique", "definition": "Un corps chargé approché d'un corps neutre y déplace des charges (électrons libres d'un métal, ou déformation des nuages électroniques d'un isolant) : la face proche prend une charge de signe opposé, d'où une attraction. C'est pourquoi une règle frottée attire des petits morceaux de papier neutres." }
+        ]
+      },
+      {
+        "type": "formules",
+        "title": "Loi de Coulomb",
+        "items": [
+          { "formula": "F = k × |q_A × q_B| / d²", "legend": "F : valeur de la force (N) ; q_A, q_B : charges (C) ; d : distance entre les deux charges ponctuelles (m) ; k = 9,0 × 10⁹ N·m²·C⁻²." },
+          { "formula": "F⃗(A/B) = k × q_A × q_B / d² × u⃗(AB)", "legend": "Expression vectorielle : u⃗(AB) est le vecteur unitaire dirigé de A vers B. Si q_A × q_B > 0, la force exercée sur B est dans le sens de u⃗(AB) : B est repoussé. Si q_A × q_B < 0, elle est opposée : B est attiré." },
+          { "formula": "F⃗(A/B) = −F⃗(B/A)", "legend": "Principe des actions réciproques : les deux forces ont même valeur, même direction et des sens opposés." }
+        ]
+      },
+      { "type": "partie", "title": "L'interaction gravitationnelle", "subtitle": "" },
+      {
+        "type": "formules",
+        "title": "Loi de la gravitation universelle",
+        "items": [
+          { "formula": "F = G × m_A × m_B / d²", "legend": "F en N ; masses en kg ; d : distance entre les centres des corps à symétrie sphérique (m) ; G = 6,67 × 10⁻¹¹ N·m²·kg⁻²." },
+          { "formula": "F⃗(A/B) = −G × m_A × m_B / d² × u⃗(AB)", "legend": "Le signe − traduit l'attraction : la force exercée par A sur B est dirigée de B vers A." }
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Analogies et différences",
+        "columns": ["", "Interaction électrostatique", "Interaction gravitationnelle"],
+        "rows": [
+          ["Grandeur en jeu", "charge électrique q (C)", "masse m (kg)"],
+          ["Valeur", "F = k |q_A q_B| / d²", "F = G m_A m_B / d²"],
+          ["Dépendance avec la distance", "en 1/d²", "en 1/d²"],
+          ["Sens", "attractive ou répulsive", "toujours attractive"],
+          ["Échelle où elle domine", "atomes, molécules, matière (cohésion)", "astres : planètes, étoiles, galaxies"]
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Comparer les deux interactions dans l'atome d'hydrogène",
+        "statement": "Dans l'atome d'hydrogène, l'électron et le proton sont séparés de d = 5,3 × 10⁻¹¹ m. Calculer la force électrostatique et la force gravitationnelle entre eux. Données : e = 1,6 × 10⁻¹⁹ C ; mₑ = 9,11 × 10⁻³¹ kg ; mₚ = 1,67 × 10⁻²⁷ kg.",
+        "solution": "F(électrostatique) = 9,0 × 10⁹ × (1,6 × 10⁻¹⁹)² / (5,3 × 10⁻¹¹)² ≈ 8,2 × 10⁻⁸ N.\nF(gravitation) = 6,67 × 10⁻¹¹ × 9,11 × 10⁻³¹ × 1,67 × 10⁻²⁷ / (5,3 × 10⁻¹¹)² ≈ 3,6 × 10⁻⁴⁷ N.\nLe rapport vaut environ 2 × 10³⁹ : à l'échelle de l'atome, l'interaction gravitationnelle est totalement négligeable. À l'échelle des astres, globalement neutres, c'est au contraire la gravitation qui domine."
+      },
+      { "type": "partie", "title": "La notion de champ", "subtitle": "" },
+      {
+        "type": "texte",
+        "title": "Pourquoi parler de champ ?",
+        "text": "Un corps de masse M modifie les propriétés de l'espace autour de lui : en chaque point, il crée un **champ de gravitation** g⃗. Un autre corps de masse m placé en ce point subit alors la force F⃗ = m × g⃗. De même, une charge Q crée un **champ électrostatique** E⃗, et une charge q placée en ce point subit F⃗ = q × E⃗.\n\nLe champ ne dépend que de la source et du point considéré, pas du corps que l'on y place. C'est un **vecteur** défini en chaque point de l'espace.\n\nAu voisinage de la Terre, le champ de gravitation se confond pratiquement avec le **champ de pesanteur** : son intensité vaut environ 9,8 N·kg⁻¹ et le poids d'un objet est P⃗ = m × g⃗."
+      },
+      {
+        "type": "formules",
+        "title": "Champs créés par une masse ou une charge ponctuelle",
+        "items": [
+          { "formula": "g⃗ = F⃗ / m et g = G × M / d²", "legend": "Champ de gravitation créé par une masse M à la distance d (N·kg⁻¹). Il est dirigé vers le centre de l'astre." },
+          { "formula": "E⃗ = F⃗ / q et E = k × |Q| / d²", "legend": "Champ électrostatique créé par une charge Q à la distance d (N·C⁻¹, ou V·m⁻¹). Il s'éloigne de Q si Q > 0 et se dirige vers Q si Q < 0." },
+          { "formula": "F⃗ = q × E⃗", "legend": "Si q > 0, la force a le sens du champ ; si q < 0 (électron), elle est de sens opposé." },
+          { "formula": "E = U / d", "legend": "Entre deux plaques parallèles chargées (condensateur plan) séparées de d, soumises à la tension U, le champ est uniforme et orienté de la plaque positive vers la plaque négative." }
+        ]
+      },
+      {
+        "type": "liste",
+        "title": "Lignes de champ",
+        "items": [
+          "Autour d'un astre à symétrie sphérique, les lignes du champ de gravitation sont des droites **radiales orientées vers son centre**.",
+          "Autour d'une charge positive, les lignes du champ électrostatique sont radiales et **sortantes** ; autour d'une charge négative, elles sont radiales et **entrantes**.",
+          "Entre les plaques d'un condensateur plan, les lignes de champ sont des droites **parallèles** : le champ est **uniforme** (même valeur, même direction, même sens partout).",
+          "On peut repérer expérimentalement la direction du champ électrostatique avec des grains de semoule dans de l'huile, qui s'alignent sur les lignes de champ."
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Calculer et représenter une force d'interaction",
+        "steps": [
+          "Je repère les deux corps, leurs charges (ou masses) et la distance entre leurs centres, convertie en mètres.",
+          "Je calcule la valeur de la force avec la loi de Coulomb ou de la gravitation (avec la valeur absolue du produit des charges).",
+          "Je détermine le sens : attractif (vers l'autre corps) ou répulsif (en s'éloignant).",
+          "Je représente les deux forces opposées, de même longueur, sur la droite qui joint les deux corps, avec une échelle."
+        ],
+        "example": "Deux charges q_A = +2,0 µC et q_B = +3,0 µC sont à 10 cm l'une de l'autre. F = 9,0 × 10⁹ × 2,0 × 10⁻⁶ × 3,0 × 10⁻⁶ / 0,10² ≈ 5,4 N. Les charges sont de même signe : les forces sont répulsives, chacune dirigée vers l'extérieur, de valeur 5,4 N."
+      },
+      {
+        "type": "attention",
+        "title": "",
+        "items": [
+          "La distance est **au carré** : si d double, la force est divisée par **4**, pas par 2.",
+          "Convertis tout en unités SI : µC en C (1 µC = 10⁻⁶ C), cm ou km en m.",
+          "Pour la gravitation entre astres, d est la distance **entre les centres**, pas entre les surfaces : pour un satellite à l'altitude h, d = R_T + h.",
+          "La force gravitationnelle exercée par la Terre sur la Lune et celle exercée par la Lune sur la Terre ont **la même valeur**.",
+          "Sur un électron, la force électrique est de sens **opposé** au champ E⃗, car sa charge est négative."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "",
+        "items": [
+          { "question": "Calculer l'intensité du champ de gravitation terrestre à la surface de la Terre, puis à l'altitude de la Station spatiale internationale (400 km). Données : M_T = 5,97 × 10²⁴ kg ; R_T = 6,37 × 10⁶ m.", "answer": "À la surface : g = 6,67 × 10⁻¹¹ × 5,97 × 10²⁴ / (6,37 × 10⁶)² ≈ 9,81 N·kg⁻¹. À 400 km : d = 6,37 × 10⁶ + 4,0 × 10⁵ = 6,77 × 10⁶ m, g ≈ 6,67 × 10⁻¹¹ × 5,97 × 10²⁴ / (6,77 × 10⁶)² ≈ 8,7 N·kg⁻¹. Le champ ne s'annule pas en orbite : il est seulement un peu plus faible." },
+          { "question": "Calculer la force d'attraction gravitationnelle entre la Terre et la Lune. Données : M_L = 7,35 × 10²² kg ; distance Terre-Lune 3,84 × 10⁸ m.", "answer": "F = 6,67 × 10⁻¹¹ × 5,97 × 10²⁴ × 7,35 × 10²² / (3,84 × 10⁸)² ≈ 2,0 × 10²⁰ N. La Terre attire la Lune et la Lune attire la Terre avec cette même valeur." },
+          { "question": "Que devient la force électrostatique entre deux charges si la distance qui les sépare est divisée par 3 ?", "answer": "F est inversement proportionnelle à d². Si d est divisée par 3, d² est divisée par 9 : la force est multipliée par 9." },
+          { "question": "Un électron se trouve entre les plaques d'un condensateur plan soumis à U = 200 V, distantes de 4,0 cm. Calculer E, puis la force subie par l'électron, et la comparer à son poids (mₑ = 9,11 × 10⁻³¹ kg ; g = 9,81 N·kg⁻¹).", "answer": "E = U / d = 200 / 0,040 = 5,0 × 10³ V·m⁻¹. F = e × E = 1,6 × 10⁻¹⁹ × 5,0 × 10³ = 8,0 × 10⁻¹⁶ N, dirigée vers la plaque positive (sens opposé à E⃗). Poids : P = 9,11 × 10⁻³¹ × 9,81 ≈ 8,9 × 10⁻³⁰ N, environ 10¹⁴ fois plus petit : le poids est négligeable." },
+          { "question": "Pourquoi une règle en plastique frottée attire-t-elle de petits morceaux de papier, pourtant électriquement neutres ?", "answer": "Par influence électrostatique : la règle chargée déforme la répartition des charges dans le papier. La face du papier proche de la règle se charge avec le signe opposé à celui de la règle, la face éloignée avec le même signe. L'attraction sur la face proche l'emporte sur la répulsion de la face éloignée (la force diminue avec la distance) : le papier est attiré." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Deux charges de même signe :", "choix": ["s'attirent", "se repoussent", "n'interagissent pas", "s'attirent seulement si elles sont proches"], "reponse": 1, "explication": "L'interaction électrostatique est répulsive entre charges de même signe." },
+    { "question": "Si la distance entre deux masses double, la force gravitationnelle :", "choix": ["est divisée par 4", "est divisée par 2", "double", "ne change pas"], "reponse": 0, "explication": "F est proportionnelle à 1/d² : (2d)² = 4d²." },
+    { "question": "L'unité du champ de gravitation est :", "choix": ["N", "N·C⁻¹", "kg·N⁻¹", "N·kg⁻¹"], "reponse": 3, "explication": "g = F / m : des newtons par kilogramme." },
+    { "question": "Une ligne de champ est :", "choix": ["la trajectoire d'une charge", "une courbe tangente en chaque point au vecteur champ", "une droite reliant deux charges", "une courbe où le champ est nul"], "reponse": 1, "explication": "C'est la définition d'une ligne de champ, orientée dans le sens du champ." },
+    { "question": "Quelle est la différence essentielle entre la force de gravitation et la force électrostatique ?", "choix": ["La gravitation dépend de la distance", "La force électrostatique est toujours attractive", "La gravitation est toujours attractive", "La gravitation ne s'exerce qu'au contact"], "reponse": 2, "explication": "La gravitation est toujours attractive ; la force électrostatique peut être attractive ou répulsive." },
+    { "question": "Un électron placé dans un champ électrostatique E⃗ subit une force :", "choix": ["de même sens que E⃗", "nulle", "perpendiculaire à E⃗", "de sens opposé à E⃗"], "reponse": 3, "explication": "F⃗ = q × E⃗ avec q = −e < 0 : la force est opposée au champ." }
+  ],
+  "sources": [
+    { "titre": "Programme de physique-chimie de spécialité de 1re générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901635A.htm" },
+    { "titre": "Loi de Coulomb (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_de_Coulomb_(%C3%A9lectrostatique)" },
+    { "titre": "Loi universelle de la gravitation (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Loi_universelle_de_la_gravitation" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

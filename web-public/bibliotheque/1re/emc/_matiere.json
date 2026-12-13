@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "emc",
+  "nom": "Enseignement moral et civique",
+  "court": "EMC",
+  "niveau": "1re",
+  "voies": ["generale", "technologique"],
+  "categorie": "tronc-commun",
+  "series": [],
+  "programme": { "titre": "Programme d'enseignement moral et civique du CP à la terminale (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), en 1re depuis 2025", "url": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A" },
+  "chapitres": ["solidarite-et-fraternite", "egalite-femmes-hommes", "discriminations-et-societe-inclusive", "racisme-antisemitisme-haines", "laicite-et-pluralisme", "indivisibilite-et-decentralisation", "nationalite-et-citoyennete", "memoire-et-patriotisme-constitutionnel", "defense-et-securite-nationale"]
+}

@@ -1,0 +1,243 @@
+{
+  "format": 1,
+  "id": "ses/vote-affaire-individuelle-ou-collective",
+  "titre": "Voter : une affaire individuelle ou collective ?",
+  "theme": "Sociologie et science politique",
+  "resume": "Taux d'inscription, de participation et d'abstention (calculs sur la présidentielle 2022), facteurs de la participation, vote individuel et vote collectif (variables lourdes), volatilité électorale et vote intermittent (Insee 2022).",
+  "dureeMin": 50,
+  "motsCles": ["vote", "participation électorale", "abstention", "taux d'inscription", "sentiment de compétence politique", "intégration sociale", "vote sur enjeu", "variables lourdes", "identification partisane", "clivage gauche-droite", "volatilité électorale", "vote intermittent"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "L'essentiel",
+        "items": [
+          "Trois indicateurs : le **taux d'inscription** (inscrits / personnes en âge et en droit de voter), le **taux de participation** (votants / inscrits) et le **taux d'abstention** (abstentionnistes / inscrits = 100 − taux de participation).",
+          "La **participation** dépend de facteurs **inégalement partagés** : **intégration sociale**, **intérêt pour la politique**, **sentiment de compétence politique** (plus élevés chez les diplômés et les personnes âgées), et de **variables contextuelles** : **enjeux perçus** et **type d'élection** (forte à la présidentielle, faible aux régionales).",
+          "Le vote est un **acte individuel** : l'électeur exprime des préférences selon le contexte et l'**offre électorale** (candidats, programmes, enjeux).",
+          "C'est aussi un **acte collectif** : il exprime des **appartenances sociales** (religion, classe sociale, âge, diplôme, territoire) qui pèsent sur les choix.",
+          "La **volatilité électorale** prend deux formes : l'**intermittence du vote** (en 2022, **48 %** des inscrits ont voté par intermittence aux présidentielle et législatives, Insee) et le **changement de préférences**. Elle reflète la recomposition des variables sociales, le **déclin de l'identification partisane** (clivage gauche/droite) et le poids croissant du **contexte**."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Quand un électeur glisse son bulletin dans l'urne, fait-il un choix personnel en fonction des candidats et des enjeux, ou exprime-t-il surtout les appartenances sociales qui ont façonné ses opinions ?"
+      },
+      {
+        "type": "definitions",
+        "title": "Les notions à maîtriser",
+        "items": [
+          { "term": "Inscrits", "definition": "Personnes inscrites sur les listes électorales. En France, l'inscription est automatique à 18 ans pour les jeunes recensés, mais il faut se réinscrire après un déménagement." },
+          { "term": "Mal-inscription", "definition": "Fait d'être inscrit dans un autre bureau de vote que celui de son domicile actuel (après un déménagement), ce qui complique le vote." },
+          { "term": "Votants", "definition": "Inscrits qui se sont déplacés pour voter (y compris ceux qui ont voté blanc ou nul)." },
+          { "term": "Suffrages exprimés", "definition": "Votes valables en faveur d'un candidat ou d'une liste : votants moins bulletins blancs et nuls." },
+          { "term": "Abstention", "definition": "Fait, pour un inscrit, de ne pas voter." },
+          { "term": "Sentiment de compétence politique", "definition": "Sentiment d'être capable de comprendre la politique et de se faire une opinion légitime ; il est plus fort chez les diplômés (Daniel Gaxie, Le Cens caché, 1978)." },
+          { "term": "Variables lourdes", "definition": "Caractéristiques sociales durables qui influencent le vote : religion, classe sociale, patrimoine, âge, diplôme, genre, lieu de résidence." },
+          { "term": "Identification partisane", "definition": "Attachement durable à un parti ou à un camp politique, souvent transmis par la famille." },
+          { "term": "Vote sur enjeu", "definition": "Vote déterminé par la position des candidats sur les problèmes jugés importants par l'électeur au moment de l'élection (pouvoir d'achat, immigration, climat…)." },
+          { "term": "Volatilité électorale", "definition": "Instabilité des comportements électoraux d'une élection à l'autre : vote intermittent ou changement de choix." },
+          { "term": "Vote intermittent", "definition": "Fait de voter à certains tours ou à certaines élections et de s'abstenir à d'autres." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Mesurer la participation",
+        "subtitle": "Partie I"
+      },
+      {
+        "type": "formules",
+        "title": "Les taux à savoir calculer",
+        "items": [
+          { "formula": "Taux d'inscription = inscrits / population en âge et en droit de voter × 100", "legend": "Mesure la part des électeurs potentiels qui peuvent effectivement voter." },
+          { "formula": "Taux de participation = votants / inscrits × 100", "legend": "Calculé par rapport aux inscrits, pas à toute la population." },
+          { "formula": "Taux d'abstention = abstentionnistes / inscrits × 100 = 100 − taux de participation", "legend": "Ne compte pas les non-inscrits, qui ne votent pas non plus." },
+          { "formula": "Part des blancs et nuls = (votants − exprimés) / votants × 100", "legend": "Les pourcentages des candidats sont calculés sur les suffrages exprimés." }
+        ]
+      },
+      {
+        "type": "exemple",
+        "title": "Exercice résolu : le second tour de l'élection présidentielle du 24 avril 2022",
+        "statement": "Résultats proclamés par le Conseil constitutionnel : 48 752 339 inscrits, 35 096 478 votants, 32 057 325 suffrages exprimés ; Emmanuel Macron : 18 768 639 voix ; Marine Le Pen : 13 288 686 voix. Calculer le taux de participation, le taux d'abstention, la part des blancs et nuls et le score du vainqueur en % des exprimés puis en % des inscrits.",
+        "solution": "**Taux de participation** = 35 096 478 / 48 752 339 × 100 ≈ **72,0 %**.\n**Taux d'abstention** = 100 − 72,0 ≈ **28,0 %** (28,01 % exactement).\n**Blancs et nuls** = 35 096 478 − 32 057 325 = 3 039 153, soit 3 039 153 / 35 096 478 × 100 ≈ **8,7 % des votants**.\n**Score d'Emmanuel Macron** = 18 768 639 / 32 057 325 × 100 ≈ **58,55 % des exprimés**, mais 18 768 639 / 48 752 339 × 100 ≈ **38,5 % des inscrits**.\n\n**Interprétation** : le président élu a obtenu la majorité des suffrages exprimés, mais moins de 4 inscrits sur 10 ont voté pour lui. Le choix de la base de calcul (exprimés, votants ou inscrits) change beaucoup la lecture d'un résultat."
+      },
+      {
+        "type": "tableau",
+        "title": "Participation au premier tour selon le type d'élection (France hors Français de l'étranger et collectivités d'outre-mer, source : Insee d'après le ministère de l'Intérieur)",
+        "columns": ["Élection", "Taux de participation"],
+        "rows": [
+          ["Présidentielle 2022", "75,3 %"],
+          ["Législatives 2024", "67,9 %"],
+          ["Européennes 2024", "53,0 %"],
+          ["Municipales 2020", "44,6 %"],
+          ["Régionales 2021", "33,3 %"]
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Lire ce tableau sans se tromper",
+        "items": [
+          "Phrase de lecture : « Au premier tour de l'élection présidentielle de 2022, 75,3 % des inscrits ont voté (France hors Français de l'étranger et collectivités d'outre-mer, Insee). »",
+          "Le **champ** compte : en incluant les Français de l'étranger, qui votent moins, le ministère de l'Intérieur annonce des taux plus bas (par exemple **51,49 %** aux européennes de 2024 et **66,71 %** au premier tour des législatives de 2024).",
+          "Les municipales de 2020 se sont tenues au début de l'épidémie de Covid-19, ce qui a fortement réduit la participation : un exemple de **variable contextuelle**."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Pourquoi vote-t-on (ou pas) ?",
+        "subtitle": "Partie II"
+      },
+      {
+        "type": "tableau",
+        "title": "Les facteurs de la participation électorale",
+        "columns": ["Facteur", "Effet", "Illustration"],
+        "rows": [
+          ["Intégration sociale", "Plus on est inséré (emploi stable, famille, ancienneté dans la commune, associations), plus on vote", "Les jeunes, les chômeurs, les personnes récemment installées votent moins"],
+          ["Intérêt pour la politique", "Ceux qui suivent l'actualité politique et en parlent votent davantage", "Discussions politiques en famille"],
+          ["Sentiment de compétence politique", "Se sentir capable de juger pousse à voter ; il augmente avec le diplôme", "En 2022, 30 % d'abstention systématique chez les inscrits non diplômés contre 10 % chez les diplômés du supérieur (Insee)"],
+          ["Âge", "L'abstention systématique est forte chez les jeunes et chez les très âgés", "En 2022, 24 % des 18-34 ans se sont abstenus à tous les tours (Insee)"],
+          ["Enjeux perçus", "Une élection jugée décisive ou serrée mobilise", "Forte participation aux législatives anticipées de 2024"],
+          ["Type d'élection", "La présidentielle mobilise plus que les élections locales ou européennes", "Écart de plus de 40 points entre la présidentielle 2022 et les régionales 2021"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Un acte individuel et collectif",
+        "subtitle": "Partie III"
+      },
+      {
+        "type": "texte",
+        "title": "Le vote, acte collectif : le poids des appartenances sociales",
+        "text": "Les premières études électorales ont montré que le vote dépend fortement du groupe social. Aux États-Unis, l'équipe de Paul **Lazarsfeld** (*The People's Choice*, 1944) conclut qu'un électeur « pense politiquement comme il est socialement ». L'école de **Michigan** (*The American Voter*, 1960) insiste sur l'**identification partisane**, transmise par la famille dès l'enfance.\n\nEn France, deux **variables lourdes** ont longtemps dominé : la **religion** (les catholiques pratiquants votaient très majoritairement à droite) et la **classe sociale** (les ouvriers votaient majoritairement à gauche : c'est le « vote de classe »). D'autres appartenances comptent : le patrimoine, le diplôme, l'âge, le lieu de résidence (grandes villes et territoires ruraux ne votent pas de la même façon)."
+      },
+      {
+        "type": "texte",
+        "title": "Le vote, acte individuel : préférences, contexte et offre électorale",
+        "text": "Le vote se fait dans l'**isoloir** : c'est un choix personnel et secret. L'électeur exprime des **préférences** en fonction du **contexte** (situation économique, événements, campagne) et de l'**offre électorale** (quels candidats se présentent, avec quels programmes).\n\nAvec la scolarisation et la diffusion de l'information, un électeur plus autonome peut pratiquer le **vote sur enjeu** : il choisit le candidat le plus proche de lui sur les questions qu'il juge prioritaires. Il peut aussi **voter stratégiquement** (vote « utile ») pour un candidat bien placé plutôt que pour son préféré.\n\nLes deux dimensions ne s'opposent pas : les enjeux jugés prioritaires et les préférences dépendent eux-mêmes en partie de la position sociale."
+      },
+      {
+        "type": "partie",
+        "title": "La volatilité électorale",
+        "subtitle": "Partie IV"
+      },
+      {
+        "type": "liste",
+        "title": "Des formes variées de volatilité",
+        "items": [
+          "**L'intermittence du vote** : selon l'Insee, aux élections présidentielle et législatives de 2022, **36 %** des inscrits ont voté à tous les tours, **16 %** à aucun, et **48 %** par intermittence. Le vote intermittent est devenu le comportement le plus fréquent.",
+          "**Le changement de préférences** : voter pour un camp à une élection, pour un autre à l'élection suivante, ou changer d'un tour à l'autre.",
+          "**Pourquoi ?** D'abord l'**affaiblissement ou la recomposition des variables sociales** : la pratique religieuse a reculé, le vote ouvrier s'est dispersé (abstention, vote pour l'extrême droite) et de nouveaux clivages apparaissent (diplôme, territoire, âge).",
+          "Ensuite le **déclin de l'identification politique** : moins d'électeurs se sentent durablement attachés à un parti, et le **clivage gauche/droite** structure moins les choix, comme l'a montré la recomposition de l'offre politique à partir de 2017.",
+          "Enfin le **renforcement des variables contextuelles** : enjeux du moment, personnalité des candidats, déroulement de la campagne, perception de l'importance de l'élection."
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Les pièges à éviter",
+        "items": [
+          "Calculer le taux d'abstention par rapport à la population totale : il se calcule par rapport aux **inscrits**.",
+          "Confondre **votants** et **suffrages exprimés** : les blancs et nuls sont des votants mais pas des exprimés.",
+          "Croire que les abstentionnistes sont toujours les mêmes : la plupart des électeurs sont **intermittents**.",
+          "Opposer de façon tranchée vote individuel et vote collectif : le choix individuel est socialement influencé.",
+          "Comparer des taux qui n'ont pas le même **champ** (avec ou sans Français de l'étranger)."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour réussir le contrôle",
+        "items": [
+          "Ordre des bases de calcul : **population électorale → inscrits → votants → exprimés**.",
+          "Pour la participation, distingue toujours **facteurs sociaux** (intégration, intérêt, compétence) et **facteurs contextuels** (enjeux, type d'élection).",
+          "Cite au moins un chiffre Insee 2022 : 36 % votants systématiques, 16 % abstentionnistes systématiques, 48 % intermittents."
+        ]
+      },
+      {
+        "type": "carte",
+        "center": "Le vote",
+        "branches": [
+          { "title": "Mesures", "items": ["Taux d'inscription", "Participation = votants / inscrits", "Abstention = 100 − participation"] },
+          { "title": "Participation", "items": ["Intégration sociale", "Intérêt, compétence politique", "Enjeux, type d'élection"] },
+          { "title": "Acte collectif", "items": ["Variables lourdes", "Religion, classe sociale", "Identification partisane"] },
+          { "title": "Acte individuel", "items": ["Préférences, contexte", "Offre électorale", "Vote sur enjeu, vote utile"] },
+          { "title": "Volatilité", "items": ["Vote intermittent : 48 % (2022)", "Changement de préférences", "Déclin du clivage gauche/droite"] }
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          {
+            "question": "Dans une commune, 10 000 personnes de nationalité française ont 18 ans ou plus ; 9 200 sont inscrites et 6 440 ont voté. Calculez les taux d'inscription, de participation et d'abstention.",
+            "answer": "Taux d'inscription = 9 200 / 10 000 × 100 = 92 %. Taux de participation = 6 440 / 9 200 × 100 = 70 %. Taux d'abstention = 100 − 70 = 30 % des inscrits. Remarque : seuls 6 440 / 10 000 × 100 = 64,4 % des électeurs potentiels ont voté, car il faut ajouter les non-inscrits aux abstentionnistes."
+          },
+          {
+            "question": "Montrez que la participation électorale dépend de facteurs inégalement partagés dans la population.",
+            "answer": "Voter suppose d'abord d'être inséré dans la société : les personnes ayant un emploi stable, une famille, des liens dans leur commune votent plus que les jeunes ou les chômeurs. Cela suppose aussi de s'intéresser à la politique et de se sentir compétent pour juger ; or ce sentiment augmente avec le diplôme. Selon l'Insee, en 2022, 30 % des inscrits non diplômés se sont abstenus à tous les tours des présidentielle et législatives, contre 10 % des diplômés du supérieur. Ces ressources étant inégalement réparties, la participation l'est aussi."
+          },
+          {
+            "question": "En quoi le vote est-il à la fois un acte individuel et un acte collectif ?",
+            "answer": "C'est un acte individuel : chaque électeur choisit seul et en secret, en fonction de ses préférences, du contexte et de l'offre électorale ; il peut voter sur un enjeu qui lui tient à cœur ou voter utile. C'est aussi un acte collectif : ses choix sont liés à ses appartenances sociales (religion, classe sociale, diplôme, âge, territoire) et à l'identification partisane transmise par sa famille. Lazarsfeld résumait ainsi : on pense politiquement comme on est socialement."
+          },
+          {
+            "question": "Qu'est-ce que la volatilité électorale ? Donnez deux explications.",
+            "answer": "La volatilité électorale désigne l'instabilité des comportements électoraux : un électeur vote à certaines élections et pas à d'autres (vote intermittent, 48 % des inscrits en 2022 selon l'Insee), ou change de camp d'une élection à l'autre. Elle s'explique par le déclin de l'identification partisane (moins d'électeurs attachés durablement à un parti, clivage gauche/droite moins structurant) et par le poids croissant des variables contextuelles (enjeux du moment, candidats, campagne), tandis que les variables lourdes comme la religion pèsent moins."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Le taux de participation se calcule ainsi :",
+      "choix": ["votants / population totale × 100", "votants / inscrits × 100", "exprimés / votants × 100", "inscrits / votants × 100"],
+      "reponse": 1,
+      "explication": "La participation se rapporte aux inscrits."
+    },
+    {
+      "question": "Au second tour de la présidentielle 2022, le taux d'abstention a été de :",
+      "choix": ["8,7 %", "38,5 %", "28,01 %", "51,49 %"],
+      "reponse": 2,
+      "explication": "35 096 478 votants pour 48 752 339 inscrits : participation de 71,99 %, abstention de 28,01 %."
+    },
+    {
+      "question": "Les bulletins blancs et nuls sont comptés parmi :",
+      "choix": ["les votants mais pas les exprimés", "les exprimés", "les abstentionnistes", "les non-inscrits"],
+      "reponse": 0,
+      "explication": "L'électeur s'est déplacé, mais son vote n'est attribué à aucun candidat."
+    },
+    {
+      "question": "Le sentiment de compétence politique :",
+      "choix": ["est le même pour tous", "diminue avec le diplôme", "n'a pas d'effet sur le vote", "augmente avec le diplôme et favorise la participation"],
+      "reponse": 3,
+      "explication": "Notion de Daniel Gaxie (Le Cens caché, 1978)."
+    },
+    {
+      "question": "Selon l'Insee, quelle part des inscrits a voté par intermittence aux élections présidentielle et législatives de 2022 ?",
+      "choix": ["16 %", "36 %", "48 %", "90 %"],
+      "reponse": 2,
+      "explication": "36 % ont voté à tous les tours, 16 % à aucun, 48 % par intermittence."
+    },
+    {
+      "question": "Le « vote sur enjeu » signifie que l'électeur vote :",
+      "choix": ["selon la position des candidats sur les problèmes qu'il juge prioritaires", "comme ses parents", "selon sa religion", "au hasard"],
+      "reponse": 0,
+      "explication": "Il traduit le poids des variables contextuelles et une plus grande autonomie de l'électeur."
+    },
+    {
+      "question": "Quelle élection mobilise le plus les électeurs en France ?",
+      "choix": ["Les régionales", "Les européennes", "Les municipales", "La présidentielle"],
+      "reponse": 3,
+      "explication": "75,3 % de participation au premier tour en 2022, contre 33,3 % aux régionales de 2021 (Insee, hors Français de l'étranger)."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme de SES de 1re générale (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901639A.htm" },
+    { "titre": "Insee Première n° 1928 : Élections présidentielle et législatives de 2022, seul un tiers des électeurs a voté à tous les tours", "url": "https://www.insee.fr/fr/statistiques/6658145" },
+    { "titre": "Insee : Taux de participation au premier tour lors des dernières élections", "url": "https://www.insee.fr/fr/statistiques/2134437" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

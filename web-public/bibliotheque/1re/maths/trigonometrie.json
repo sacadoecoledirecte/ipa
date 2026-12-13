@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "id": "maths/trigonometrie",
+  "titre": "Trigonométrie : cercle trigonométrique, radian, cosinus et sinus",
+  "theme": "Analyse",
+  "resume": "Cercle trigonométrique, longueur d'arc et radian, enroulement de la droite des réels, cosinus et sinus d'un réel, valeurs remarquables (avec leur démonstration) et angles associés lus sur le cercle ; approximation de π par la méthode d'Archimède.",
+  "dureeMin": 45,
+  "motsCles": ["trigonométrie", "cercle trigonométrique", "radian", "longueur d'arc", "enroulement", "cosinus", "sinus", "valeurs remarquables", "angles associés", "méthode d'Archimède", "pi"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Le **cercle trigonométrique** est le cercle de centre O et de rayon 1, parcouru dans le **sens direct** (inverse des aiguilles d'une montre), dans un repère orthonormé (O ; I, J).",
+        "Le **radian** est l'unité d'angle telle qu'un angle de 1 rad intercepte un arc de longueur 1 sur ce cercle : **π rad = 180°** et un tour complet vaut 2π rad.",
+        "En **enroulant** la droite des réels autour du cercle, chaque réel x correspond à un point M(x). Les réels x et **x + 2kπ** (k entier) donnent le même point.",
+        "**cos x** est l'**abscisse** de M(x) et **sin x** son **ordonnée**. Donc −1 ≤ cos x ≤ 1, −1 ≤ sin x ≤ 1 et **cos²x + sin²x = 1**.",
+        "Valeurs remarquables : cos(π/6) = √3/2, sin(π/6) = 1/2 ; cos(π/4) = sin(π/4) = √2/2 ; cos(π/3) = 1/2, sin(π/3) = √3/2.",
+        "Les **symétries du cercle** donnent cosinus et sinus de −x, π − x, π + x et π/2 − x à partir de ceux de x."
+      ] },
+      { "type": "partie", "title": "Cercle trigonométrique et radian", "subtitle": "Mesurer un angle par une longueur d'arc" },
+      { "type": "definitions", "title": "Définitions", "items": [
+        { "term": "Cercle trigonométrique", "definition": "Cercle de centre O, de rayon 1, orienté : le sens direct (positif) est le sens inverse des aiguilles d'une montre. Il passe par I(1 ; 0), J(0 ; 1), I'(−1 ; 0) et J'(0 ; −1)." },
+        { "term": "Radian", "definition": "Un angle au centre mesure 1 radian s'il intercepte sur le cercle trigonométrique un arc de longueur 1. Le cercle entier a pour longueur 2π, donc un tour = 2π rad = 360° et π rad = 180°." },
+        { "term": "Longueur d'arc", "definition": "Sur un cercle de rayon R, un angle au centre de θ radians intercepte un arc de longueur L = R × θ. Sur le cercle trigonométrique (R = 1), la longueur de l'arc est égale à la mesure de l'angle." },
+        { "term": "Enroulement, image d'un réel", "definition": "On enroule la droite des réels, graduée avec la même unité et tangente au cercle en I, autour du cercle : le réel x vient sur un point M(x), image de x. Si x > 0, on tourne dans le sens direct ; si x < 0, dans le sens indirect. x et x + 2π ont la même image (un tour de plus)." }
+      ] },
+      { "type": "tableau", "title": "Correspondance degrés et radians", "columns": ["Degrés", "Radians", "Position sur le cercle"], "rows": [
+        ["0°", "0", "point I(1 ; 0)"],
+        ["30°", "π/6", "premier quart, près de I"],
+        ["45°", "π/4", "milieu du premier quart"],
+        ["60°", "π/3", "premier quart, près de J"],
+        ["90°", "π/2", "point J(0 ; 1)"],
+        ["180°", "π", "point I'(−1 ; 0)"],
+        ["270°", "3π/2", "point J'(0 ; −1)"],
+        ["360°", "2π", "retour au point I"]
+      ] },
+      { "type": "formules", "title": "Conversions", "items": [
+        { "formula": "angle en radians = angle en degrés × π/180", "legend": "Exemple : 150° = 150π/180 = 5π/6 rad." },
+        { "formula": "angle en degrés = angle en radians × 180/π", "legend": "Exemple : 3π/4 rad = 3 × 180/4 = 135°." },
+        { "formula": "L = R × θ", "legend": "Longueur d'un arc de cercle de rayon R intercepté par un angle au centre de θ radians." }
+      ] },
+      { "type": "partie", "title": "Cosinus et sinus d'un réel", "subtitle": "Coordonnées du point M(x)" },
+      { "type": "propriete", "label": "Définition et propriétés", "title": "Cosinus et sinus", "text": "Si M(x) est l'image du réel x sur le cercle trigonométrique, cos x est l'abscisse de M(x) et sin x son ordonnée : M(x) a pour coordonnées (cos x ; sin x). Pour tout réel x : −1 ≤ cos x ≤ 1, −1 ≤ sin x ≤ 1, cos(x + 2π) = cos x, sin(x + 2π) = sin x et cos²x + sin²x = 1 (théorème de Pythagore, car OM = 1).", "example": "Lien avec le triangle rectangle : si 0 < x < π/2 et H est le projeté de M(x) sur l'axe des abscisses, le triangle OHM est rectangle en H, d'hypoténuse OM = 1. Alors cos x = OH/OM (adjacent sur hypoténuse) et sin x = HM/OM (opposé sur hypoténuse) : on retrouve les définitions du collège." },
+      { "type": "tableau", "title": "Valeurs remarquables", "columns": ["x", "cos x", "sin x"], "rows": [
+        ["0", "1", "0"],
+        ["π/6", "√3/2", "1/2"],
+        ["π/4", "√2/2", "√2/2"],
+        ["π/3", "1/2", "√3/2"],
+        ["π/2", "0", "1"],
+        ["π", "−1", "0"]
+      ] },
+      { "type": "propriete", "label": "Démonstration", "title": "Cosinus et sinus de π/4 et de π/3", "text": "Pour x = π/4 : l'angle IOM mesure 45°, donc le triangle OHM, rectangle en H, est aussi isocèle : OH = HM, c'est-à-dire cos x = sin x > 0. Avec cos²x + sin²x = 1, on obtient 2cos²x = 1, donc cos(π/4) = sin(π/4) = 1/√2 = √2/2. Pour x = π/3 : OI = OM = 1 et l'angle IOM mesure 60°, donc le triangle OIM est équilatéral. Sa hauteur issue de M est aussi médiane : H est le milieu de [OI], donc cos(π/3) = OH = 1/2. Puis sin²(π/3) = 1 − 1/4 = 3/4 et sin(π/3) > 0, donc sin(π/3) = √3/2.", "example": "Les valeurs de π/6 s'en déduisent par la symétrie d'axe y = x : cos(π/6) = sin(π/3) = √3/2 et sin(π/6) = cos(π/3) = 1/2." },
+      { "type": "tableau", "title": "Angles associés (lus par symétrie sur le cercle)", "columns": ["Réel", "Symétrie qui envoie M(x) sur ce point", "cos et sin"], "rows": [
+        ["−x", "symétrie d'axe (Ox)", "cos(−x) = cos x ; sin(−x) = −sin x"],
+        ["π − x", "symétrie d'axe (Oy)", "cos(π − x) = −cos x ; sin(π − x) = sin x"],
+        ["π + x", "symétrie de centre O", "cos(π + x) = −cos x ; sin(π + x) = −sin x"],
+        ["π/2 − x", "symétrie d'axe la droite y = x", "cos(π/2 − x) = sin x ; sin(π/2 − x) = cos x"]
+      ] },
+      { "type": "methode", "title": "Placer un point et lire son cosinus et son sinus", "steps": [
+        "Retirer ou ajouter des multiples de 2π pour se ramener à un réel de ]−π ; π] (ou de [0 ; 2π[).",
+        "Écrire ce réel à l'aide d'un angle de référence : π − a, π + a, −a… avec a ∈ {π/6 ; π/4 ; π/3}.",
+        "Placer le point dans le bon quart de cercle et lire les signes : cos > 0 à droite de l'axe des ordonnées, sin > 0 au-dessus de l'axe des abscisses.",
+        "Donner les valeurs absolues grâce aux valeurs remarquables de a."
+      ], "example": "2π/3 = π − π/3 : point dans le quart en haut à gauche, cos(2π/3) = −1/2 et sin(2π/3) = √3/2. 13π/6 = 2π + π/6 : même point que π/6. 5π/3 = 2π − π/3 a la même image que −π/3 : cos = 1/2 et sin = −√3/2." },
+      { "type": "exemple", "title": "Résoudre une équation simple sur le cercle", "statement": "Résoudre cos x = 1/2 sur ]−π ; π], puis sin x = −1/2 sur ]−π ; π].", "solution": "cos x = 1/2 : on cherche les points du cercle d'abscisse 1/2. Il y en a deux, symétriques par rapport à l'axe des abscisses : M(π/3) et M(−π/3). S = {−π/3 ; π/3}. sin x = −1/2 : points d'ordonnée −1/2, symétriques par rapport à l'axe des ordonnées : M(−π/6) et M(−π + π/6) = M(−5π/6). S = {−5π/6 ; −π/6}." },
+      { "type": "code", "title": "Approcher π par la méthode d'Archimède", "language": "python", "code": "from math import sqrt\n\ndef archimede(etapes):\n    n = 6        # hexagone régulier inscrit dans le cercle de rayon 1\n    c = 1        # son côté vaut 1 (six triangles équilatéraux)\n    for k in range(etapes):\n        c = sqrt(2 - sqrt(4 - c * c))   # côté du polygone à 2n côtés\n        n = 2 * n\n    return n, n * c / 2   # demi-périmètre, plus petit que pi\n\nfor e in range(5):\n    print(archimede(e))\n# (6, 3.0) (12, 3.1058...) (24, 3.1326...) (48, 3.1393...) (96, 3.1410...)", "explanation": "Le périmètre d'un polygone régulier inscrit dans un cercle de rayon 1 est un peu plus petit que la longueur du cercle, 2π : son demi-périmètre approche π par défaut. En doublant le nombre de côtés (6, 12, 24, 48, 96), l'approximation s'améliore. Archimède, au IIIe siècle avant J.-C., a ainsi encadré π entre 3 + 10/71 et 3 + 1/7 avec des polygones à 96 côtés, inscrits et circonscrits." },
+      { "type": "attention", "title": "Pièges fréquents", "items": [
+        "Régler la calculatrice en mode radian quand les angles sont en radians.",
+        "Le cosinus se lit sur l'axe des abscisses, le sinus sur l'axe des ordonnées : ne pas les inverser.",
+        "cos(π/3) = 1/2 et cos(π/6) = √3/2, et non l'inverse : penser que π/3 (60°) est plus proche de J, donc d'abscisse plus petite.",
+        "Un même point du cercle correspond à une infinité de réels : x, x + 2π, x − 2π…",
+        "cos²x signifie (cos x)², pas cos(x²)."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "Convertir 150° et 72° en radians, puis 3π/4 rad en degrés.", "answer": "150° = 150π/180 = 5π/6 rad ; 72° = 72π/180 = 2π/5 rad ; 3π/4 rad = 3 × 180°/4 = 135°." },
+        { "question": "Calculer la longueur d'un arc de cercle de rayon 5 cm intercepté par un angle au centre de π/3 rad.", "answer": "L = R × θ = 5 × π/3 = 5π/3 ≈ 5,24 cm." },
+        { "question": "Donner le cosinus et le sinus de 3π/4, 4π/3, −2π/3 et 11π/6.", "answer": "3π/4 = π − π/4 : cos = −√2/2, sin = √2/2. 4π/3 = π + π/3 : cos = −1/2, sin = −√3/2. −2π/3 = 4π/3 − 2π, même point : cos = −1/2, sin = −√3/2. 11π/6 = 2π − π/6, même point que −π/6 : cos = √3/2, sin = −1/2." },
+        { "question": "Quel est le point du cercle associé à 25π/4 ? En déduire cos(25π/4) et sin(25π/4).", "answer": "25π/4 = 24π/4 + π/4 = 6π + π/4 = 3 × 2π + π/4 : même point que π/4. Donc cos(25π/4) = sin(25π/4) = √2/2." },
+        { "question": "On sait que cos x = 3/5 et que x ∈ ]−π/2 ; 0[. Calculer sin x.", "answer": "sin²x = 1 − cos²x = 1 − 9/25 = 16/25. Sur ]−π/2 ; 0[, le point est sous l'axe des abscisses, donc sin x < 0 : sin x = −4/5." },
+        { "question": "Simplifier A = cos(π − x) + cos(π + x) + sin(π/2 − x).", "answer": "A = −cos x − cos x + cos x = −cos x." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Combien de radians mesure un angle de 60° ?", "choix": ["π/6", "π/4", "π/3", "2π/3"], "reponse": 2, "explication": "60 × π/180 = π/3." },
+    { "question": "Que vaut cos(π/6) ?", "choix": ["1/2", "√3/2", "√2/2", "0"], "reponse": 1, "explication": "Valeur remarquable : cos(π/6) = √3/2 et sin(π/6) = 1/2." },
+    { "question": "Le point M(x) du cercle trigonométrique a pour coordonnées :", "choix": ["(sin x ; cos x)", "(x ; cos x)", "(cos x ; x)", "(cos x ; sin x)"], "reponse": 3, "explication": "Abscisse cos x, ordonnée sin x." },
+    { "question": "Quel réel a la même image que π/3 sur le cercle trigonométrique ?", "choix": ["7π/3", "4π/3", "−π/3", "2π/3"], "reponse": 0, "explication": "7π/3 = π/3 + 2π : un tour de plus." },
+    { "question": "Que vaut sin(5π/6) ?", "choix": ["−1/2", "√3/2", "1/2", "−√3/2"], "reponse": 2, "explication": "5π/6 = π − π/6 et sin(π − x) = sin x = 1/2." },
+    { "question": "Pour tout réel x, cos²x + sin²x vaut :", "choix": ["0", "1", "2", "cos 2x"], "reponse": 1, "explication": "Le point M(x) est à la distance 1 de O : théorème de Pythagore." },
+    { "question": "cos(−x) est égal à :", "choix": ["cos x", "−cos x", "sin x", "−sin x"], "reponse": 0, "explication": "M(−x) est le symétrique de M(x) par rapport à l'axe des abscisses : même abscisse." }
+  ],
+  "sources": [
+    { "titre": "Programme de spécialité mathématiques de 1re générale (BO n° 14 du 2 avril 2026)", "url": "https://www.education.gouv.fr/bo/2026/Hebdo14/MENE2602917A" },
+    { "titre": "Cercle trigonométrique (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Cercle_trigonom%C3%A9trique" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

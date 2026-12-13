@@ -1,0 +1,194 @@
+{
+  "format": 1,
+  "id": "histoire-geo-techno/espaces-ruraux-multifonctionnalite",
+  "titre": "Les espaces ruraux : une multifonctionnalité toujours plus marquée",
+  "theme": "Géographie · Thème 3 : Les espaces ruraux, une multifonctionnalité marquée",
+  "resume": "Des espaces ruraux aux fonctions de plus en plus variées (agricole, résidentielle, touristique, environnementale, industrielle) et de plus en plus liés aux villes. Sujets d'étude : les espaces périurbains et l'agrotourisme en France.",
+  "dureeMin": 35,
+  "motsCles": ["espaces ruraux", "multifonctionnalité", "périurbanisation", "espace périurbain", "fragmentation", "agriculture", "agrotourisme", "néo-ruraux", "artificialisation", "France ultramarine", "circuits courts"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Un **espace rural** est un espace peu densément peuplé, où dominent les paysages agricoles et naturels. En France, selon l'Insee, les communes rurales rassemblent **88 % des communes** et **un tiers de la population** (2017).",
+          "L'**agriculture** reste importante, mais elle n'est plus la seule fonction : les espaces ruraux deviennent **multifonctionnels** (fonctions résidentielle, touristique, environnementale, industrielle, énergétique).",
+          "Ils sont de plus en plus **liés aux villes** : les citadins y habitent (périurbanisation), s'y détendent, y achètent des produits locaux ; les ruraux travaillent souvent en ville.",
+          "Les espaces ruraux sont **divers** : rural sous l'influence des villes et dynamique, rural touristique, rural agricole productif, rural isolé qui perd des habitants et des services.",
+          "La multiplication des fonctions crée une **fragmentation** de l'espace et des **conflits d'usage** (terres agricoles grignotées, désaccords entre agriculteurs et nouveaux habitants)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment les espaces ruraux se transforment-ils en accueillant des fonctions de plus en plus variées, en lien étroit avec les villes ?"
+      },
+      {
+        "type": "partie",
+        "title": "Des espaces ruraux aux fonctions de plus en plus variées",
+        "subtitle": "Dans le monde et en France"
+      },
+      {
+        "type": "tableau",
+        "title": "Les fonctions des espaces ruraux",
+        "columns": ["Fonction", "Exemples", "Acteurs"],
+        "rows": [
+          ["Agricole", "Grandes cultures, élevage, vignobles ; agriculture productiviste ou agriculture biologique et circuits courts", "Agriculteurs, coopératives, industrie agroalimentaire, politique agricole commune (PAC)"],
+          ["Résidentielle", "Lotissements, résidences secondaires, installation de néo-ruraux et de retraités", "Ménages, communes, promoteurs immobiliers"],
+          ["Touristique et récréative", "Randonnée, gîtes, agrotourisme, stations de montagne", "Touristes, collectivités, offices de tourisme, agriculteurs"],
+          ["Environnementale", "Parcs naturels, forêts, protection de la biodiversité et des paysages", "État, régions, associations, gestionnaires de parcs"],
+          ["Industrielle et énergétique", "Agroalimentaire, entrepôts logistiques, éoliennes, panneaux solaires, méthanisation", "Entreprises, collectivités, agriculteurs"]
+        ]
+      },
+      {
+        "type": "texte",
+        "title": "Un monde rural transformé",
+        "text": "À l'échelle mondiale, les espaces ruraux restent très peuplés dans une grande partie de l'Afrique subsaharienne et de l'Asie du Sud, où l'agriculture fait encore vivre une grande partie de la population. Selon l'ONU, l'Afrique subsaharienne est la seule grande région où la population rurale continue d'augmenter fortement. Dans les pays riches, l'agriculture emploie peu de monde mais reste puissante grâce à la mécanisation.\n\nEn France, l'agriculture s'est concentrée : on compte **389 000 exploitations** en métropole en 2020, contre 490 000 en 2010, et elles sont de plus en plus grandes (69 hectares en moyenne). Les campagnes ne se vident pas pour autant : depuis les années 1970-1980, beaucoup de communes rurales regagnent des habitants grâce aux citadins qui viennent s'y installer.\n\nCes nouveaux usages rendent l'espace rural **multifonctionnel** mais aussi **fragmenté** : champs, lotissements, zones commerciales et entrepôts, espaces protégés se juxtaposent. Les **conflits d'usage** se multiplient : nuisances agricoles reprochées par les nouveaux habitants, hausse du prix des terres, **artificialisation** des sols (en 2021, la loi Climat et résilience a fixé l'objectif de « zéro artificialisation nette » en 2050, dont les modalités font débat)."
+      },
+      {
+        "type": "liste",
+        "title": "Des espaces ruraux contrastés",
+        "items": [
+          "**Le rural sous influence urbaine** : proche des villes, il gagne des habitants et des activités ; c'est l'espace périurbain.",
+          "**Le rural touristique** : littoraux, montagnes, régions de patrimoine, où l'économie dépend du tourisme et des résidences secondaires.",
+          "**Le rural agricole productif** : grandes plaines céréalières (Beauce, Champagne), régions d'élevage intensif (Bretagne), tournées vers l'exportation.",
+          "**Le rural isolé** : peu dense, loin des métropoles (une partie du Massif central, de l'intérieur du pays), il perd des habitants et des services publics (écoles, médecins, commerces)."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : les espaces périurbains en France",
+        "subtitle": "France métropolitaine et ultramarine"
+      },
+      {
+        "type": "liste",
+        "title": "Le périurbain, entre ville et campagne",
+        "items": [
+          "**Définition** : espace situé autour des villes, où se mêlent paysages ruraux (champs, bois) et constructions récentes, et dont une partie importante des habitants travaille dans la ville voisine.",
+          "**Causes** : désir d'une maison individuelle avec jardin, terrains moins chers qu'en ville, usage généralisé de l'automobile, construction de rocades et de voies rapides.",
+          "**De profondes recompositions** : l'agriculture recule au profit des **lotissements pavillonnaires**, des **zones commerciales**, des **plateformes logistiques** le long des autoroutes, des équipements de loisirs (golfs, parcs).",
+          "**Des mobilités quotidiennes** : les navettes domicile-travail en voiture allongent les temps de trajet et coûtent cher ; en 2018, le mouvement des Gilets jaunes, né d'une hausse des taxes sur les carburants, a mis en lumière cette dépendance automobile.",
+          "**Des débats** : jusqu'où le périurbain peut-il s'étendre ? Ces communes sont-elles encore rurales ? La limitation de l'artificialisation pousse à densifier les bourgs plutôt qu'à construire sur les champs.",
+          "**En outre-mer** : à La Réunion, le manque de place sur le littoral pousse l'urbanisation vers les pentes de l'île, au détriment des terres agricoles comme les champs de canne à sucre ; autour de Fort-de-France (Martinique), la périurbanisation gagne aussi les communes voisines."
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Sujet d'étude au choix : l'agrotourisme en France",
+        "subtitle": "France métropolitaine et ultramarine"
+      },
+      {
+        "type": "liste",
+        "title": "Valoriser l'agriculture et les produits du terroir",
+        "items": [
+          "**Définition** : forme de tourisme qui valorise l'agriculture et les produits du terroir : vente directe à la ferme, fermes-auberges, gîtes et chambres d'hôtes à la ferme, fermes pédagogiques, visites de caves, de fromageries ou de distilleries, routes des vins.",
+          "**Des acteurs variés** : des agriculteurs qui diversifient leurs revenus, des réseaux nationaux (« Bienvenue à la ferme » des chambres d'agriculture, « Accueil paysan »), des collectivités et des offices de tourisme.",
+          "**Un soutien public** : les politiques nationales et européennes de développement rural (second pilier de la politique agricole commune, programme européen LEADER) financent des projets locaux.",
+          "**En outre-mer** : en Martinique, les distilleries de rhum agricole, protégé par une appellation d'origine contrôlée depuis 1996, attirent de nombreux visiteurs ; à La Réunion, des exploitations font découvrir la culture de la vanille.",
+          "**Des effets positifs** : complément de revenu pour les agriculteurs, diversification des fonctions de l'espace rural, développement économique, arrivée de populations saisonnières et parfois permanentes, mise en valeur du patrimoine.",
+          "**Des limites** : les flux restent **modestes** à l'échelle nationale ; l'activité est saisonnière ; la fréquentation peut menacer le patrimoine rural (bâti, paysages, traditions) qu'elle prétend valoriser."
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions du programme",
+        "items": [
+          { "term": "Espace rural", "definition": "Espace de faible densité où dominent les paysages agricoles et naturels. Depuis 2020, l'Insee considère comme rurales les communes peu denses ou très peu denses." },
+          { "term": "Multifonctionnalité", "definition": "Fait pour un espace d'accueillir plusieurs fonctions à la fois : agricole, résidentielle, touristique, environnementale, industrielle." },
+          { "term": "Fragmentation", "definition": "Division de l'espace en morceaux juxtaposés aux usages et aux populations différents, peu reliés entre eux." },
+          { "term": "Périurbanisation", "definition": "Extension de la ville sur les espaces ruraux voisins, par la construction de logements et d'activités en périphérie des agglomérations." },
+          { "term": "Néo-ruraux", "definition": "Anciens citadins venus s'installer à la campagne." },
+          { "term": "Artificialisation", "definition": "Transformation d'un sol naturel, agricole ou forestier en sol bâti, goudronné ou aménagé." }
+        ]
+      },
+      {
+        "type": "methode",
+        "title": "Construire une réponse argumentée en géographie",
+        "steps": [
+          "J'analyse le sujet : je définis les **mots-clés** et je repère l'**échelle** demandée (monde, France, local).",
+          "Je formule une **problématique**.",
+          "Je construis un plan thématique en 2 ou 3 parties (exemple : fonctions, acteurs, enjeux).",
+          "J'appuie chaque idée sur des **exemples localisés** (nom de lieu, chiffre daté, acteur).",
+          "Si possible, j'ajoute un **schéma** simple pour illustrer mon propos et je conclus en répondant à la problématique."
+        ],
+        "example": "Sujet : « Montrez que les espaces ruraux français sont multifonctionnels. » I. Une fonction agricole toujours importante mais transformée (389 000 exploitations en 2020, plus grandes et plus spécialisées). II. De nouvelles fonctions : résidentielle (périurbanisation), touristique (agrotourisme, rhum de Martinique), environnementale (parcs naturels). III. Des conséquences : fragmentation, conflits d'usage, artificialisation des sols."
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "Rural ne veut pas dire agricole : la majorité des habitants des espaces ruraux ne sont pas agriculteurs.",
+          "Les campagnes françaises ne se vident pas toutes : le rural proche des villes gagne des habitants, seul le rural isolé en perd.",
+          "Ne confonds pas **périurbain** (couronne autour des villes, encore en partie rurale) et **banlieue** (bâti continu de l'agglomération).",
+          "L'agrotourisme est en essor mais reste **modeste** en nombre de visiteurs par rapport au tourisme balnéaire ou urbain."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Je m'entraîne",
+        "items": [
+          {
+            "question": "Définissez la multifonctionnalité des espaces ruraux et donnez trois exemples de fonctions.",
+            "answer": "La multifonctionnalité est le fait qu'un espace rural assure plusieurs fonctions à la fois. Exemples : fonction agricole (cultures et élevage), fonction résidentielle (lotissements des périurbains, résidences secondaires), fonction touristique (gîtes, agrotourisme), fonction environnementale (parcs naturels, forêts)."
+          },
+          {
+            "question": "Pourquoi les espaces périurbains se sont-ils étendus en France ?",
+            "answer": "De nombreux ménages souhaitent une maison individuelle avec jardin ; les terrains sont moins chers loin des centres ; l'automobile et les voies rapides permettent de travailler en ville tout en habitant à la campagne. Les communes ont accueilli des lotissements, puis des zones commerciales et logistiques ont suivi."
+          },
+          {
+            "question": "Montrez que l'agrotourisme contribue au renouveau des espaces ruraux, mais présente des limites.",
+            "answer": "Il apporte un complément de revenu aux agriculteurs, diversifie les fonctions des espaces ruraux, met en valeur les produits et le patrimoine (fermes-auberges, distilleries de rhum en Martinique) et attire des visiteurs. Mais les flux restent modestes, l'activité est saisonnière, et l'afflux de touristes peut dégrader le patrimoine bâti, les paysages ou les traditions."
+          }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    {
+      "question": "Selon l'Insee, quelle part de la population française vit dans une commune rurale (définition de 2020) ?",
+      "choix": ["Environ 5 %", "Environ deux tiers", "Environ un tiers", "Environ 88 %"],
+      "reponse": 2,
+      "explication": "Les communes rurales représentent 88 % des communes mais environ 33 % de la population (2017)."
+    },
+    {
+      "question": "Qu'est-ce que la périurbanisation ?",
+      "choix": ["Le retour des citadins vers le centre-ville", "L'extension de la ville sur les espaces ruraux voisins", "La disparition des villages", "La construction de tours en centre-ville"],
+      "reponse": 1,
+      "explication": "Lotissements, zones commerciales et entrepôts gagnent les campagnes autour des villes."
+    },
+    {
+      "question": "Combien d'exploitations agricoles compte la France métropolitaine en 2020 ?",
+      "choix": ["Environ 389 000", "Environ 39 000", "Environ 1,6 million", "Environ 3,9 millions"],
+      "reponse": 0,
+      "explication": "Le recensement agricole 2020 en compte 389 000, contre 490 000 en 2010."
+    },
+    {
+      "question": "Lequel de ces exemples relève de l'agrotourisme ?",
+      "choix": ["Un séjour dans un club de vacances en bord de mer", "Un week-end dans une capitale européenne", "Une croisière en Méditerranée", "Une visite de distillerie de rhum agricole en Martinique"],
+      "reponse": 3,
+      "explication": "L'agrotourisme valorise l'agriculture et les produits du terroir."
+    },
+    {
+      "question": "Comment appelle-t-on la transformation d'un sol agricole ou naturel en sol bâti ou goudronné ?",
+      "choix": ["La déprise", "L'artificialisation", "La littoralisation", "La gentrification"],
+      "reponse": 1,
+      "explication": "La loi Climat et résilience de 2021 fixe l'objectif de « zéro artificialisation nette » en 2050."
+    },
+    {
+      "question": "Quel type d'espace rural perd des habitants et des services ?",
+      "choix": ["Le rural périurbain", "Le rural isolé, loin des métropoles", "Le rural touristique littoral", "Toutes les communes rurales"],
+      "reponse": 1,
+      "explication": "Le rural proche des villes gagne des habitants ; le rural isolé, lui, en perd."
+    }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première technologique (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm" },
+    { "titre": "Insee, Une nouvelle définition du rural (2021)", "url": "https://www.insee.fr/fr/statistiques/5039991" },
+    { "titre": "Périurbanisation, glossaire (Géoconfluences, ENS de Lyon)", "url": "https://geoconfluences.ens-lyon.fr/glossaire/periurbanisation" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}

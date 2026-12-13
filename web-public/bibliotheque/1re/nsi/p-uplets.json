@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "id": "nsi/p-uplets",
+  "titre": "Les p-uplets (tuples) et p-uplets nommés",
+  "theme": "Représentation des données : types construits",
+  "resume": "Le type tuple de Python : création, accès par indice, non-modification, affectation multiple, fonctions qui renvoient plusieurs valeurs, et les p-uplets nommés (enregistrements) représentés par des dictionnaires.",
+  "dureeMin": 35,
+  "motsCles": ["p-uplet", "tuple", "p-uplet nommé", "enregistrement", "immuable", "affectation multiple", "return plusieurs valeurs", "indice", "type construit"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      { "type": "retenir", "title": "", "items": [
+        "Un **p-uplet** (en Python, un **tuple**) est une suite **ordonnée** de p valeurs, qui peuvent être de **types différents** : `eleve = (\"Léa\", 16, True)`.",
+        "On accède à un élément par son **indice**, à partir de **0** : `eleve[0]` vaut `\"Léa\"` ; `len(eleve)` vaut 3.",
+        "Un tuple est **non modifiable** (immuable) : `eleve[1] = 17` provoque une erreur (TypeError).",
+        "L'**affectation multiple** décompose un tuple : `nom, age, interne = eleve`.",
+        "Une fonction peut **renvoyer un p-uplet** pour donner plusieurs résultats : `return q, r`.",
+        "Un **p-uplet nommé** (ou enregistrement) regroupe des valeurs dans des **champs nommés** ; en Python, on le représente par un **dictionnaire** : `{\"nom\": \"Lovelace\", \"naissance\": 1815}`."
+      ] },
+      { "type": "definitions", "title": "Vocabulaire", "items": [
+        { "term": "p-uplet", "definition": "Suite finie et ordonnée de p éléments : un couple si p = 2, un triplet si p = 3. Exemple : les coordonnées (3, 4) d'un point." },
+        { "term": "Type construit", "definition": "Type de données fabriqué à partir des types de base (entiers, flottants, booléens, chaînes) : tuple, liste, dictionnaire." },
+        { "term": "Immuable", "definition": "Qui ne peut pas être modifié après sa création. Les tuples et les chaînes sont immuables ; les listes et les dictionnaires ne le sont pas." },
+        { "term": "Enregistrement (p-uplet nommé)", "definition": "Ensemble de valeurs de types différents rangées dans des champs nommés, comme une fiche : nom, prénom, date de naissance." }
+      ] },
+      { "type": "partie", "title": "Les tuples en Python", "subtitle": "Créer, lire, décomposer" },
+      { "type": "code", "title": "Manipuler un tuple", "language": "python", "code": "eleve = (\"Léa\", 16, True)\nprint(eleve[0], eleve[-1], len(eleve))   # Léa True 3\nprint(16 in eleve)                        # True\n\nnom, age, interne = eleve     # affectation multiple\nprint(nom, age)               # Léa 16\n\nfor x in eleve:               # parcours\n    print(x)\n\nt = (5,)                      # tuple d'un seul élément : virgule obligatoire\npoint = (3, 4)\nprint(point + (5,))           # (3, 4, 5) : un nouveau tuple\n\n# point[0] = 10  -> TypeError : on ne peut pas modifier un tuple", "explanation": "Un tuple s'écrit entre parenthèses, les éléments séparés par des virgules. L'indice −1 désigne le dernier élément. L'affectation multiple demande autant de variables que d'éléments. Pour un seul élément, la virgule est indispensable : (5) est simplement l'entier 5. La concaténation + ne modifie pas le tuple : elle en crée un nouveau." },
+      { "type": "code", "title": "Une fonction qui renvoie un p-uplet", "language": "python", "code": "def division(a, b):\n    \"\"\"Quotient et reste de la division euclidienne de a par b.\"\"\"\n    return a // b, a % b\n\nq, r = division(17, 5)\nprint(q, r)              # 3 2\n\ndef min_max(tab):\n    \"\"\"Plus petite et plus grande valeur d'un tableau non vide.\"\"\"\n    mini = tab[0]\n    maxi = tab[0]\n    for x in tab:\n        if x < mini:\n            mini = x\n        if x > maxi:\n            maxi = x\n    return (mini, maxi)\n\nprint(min_max([12, 5, 18, 9]))   # (5, 18)", "explanation": "return a // b, a % b renvoie un seul objet : le tuple (3, 2) pour 17 et 5 (17 = 5 × 3 + 2). On le récupère d'un coup avec une affectation multiple. min_max parcourt le tableau une seule fois et renvoie les deux résultats ensemble ; les parenthèses autour du tuple renvoyé sont facultatives." },
+      { "type": "astuce", "title": "Échanger deux variables", "items": [
+        "`a, b = b, a` échange les valeurs de a et b sans variable intermédiaire : Python construit d'abord le tuple (b, a), puis le décompose."
+      ] },
+      { "type": "partie", "title": "Les p-uplets nommés", "subtitle": "Des champs avec un nom" },
+      { "type": "texte", "title": "Pourquoi nommer les champs ?", "text": "Avec le tuple (\"Lovelace\", \"Ada\", 1815), il faut se souvenir que l'indice 2 correspond à l'année de naissance. Un **p-uplet nommé** donne un nom à chaque champ : on écrit `ada[\"naissance\"]` au lieu de `ada[2]`, ce qui rend le programme plus lisible et moins fragile.\n\nEn Python, le programme de NSI représente les p-uplets nommés par des **dictionnaires**, dont les clés sont les noms des champs. Une **table de données** est alors une liste de p-uplets nommés qui ont les mêmes champs (voir le chapitre sur les tables)." },
+      { "type": "code", "title": "Un enregistrement avec un dictionnaire", "language": "python", "code": "ada = {\"nom\": \"Lovelace\", \"prenom\": \"Ada\", \"naissance\": 1815}\nprint(ada[\"prenom\"], ada[\"naissance\"])   # Ada 1815\n\neleves = [{\"nom\": \"Léa\", \"note\": 15},\n          {\"nom\": \"Tom\", \"note\": 11}]\nfor e in eleves:\n    print(e[\"nom\"], e[\"note\"])", "explanation": "Chaque champ est accessible par son nom (la clé). La liste eleves est une petite table : chaque élément est un enregistrement qui a les mêmes champs, nom et note. Contrairement à un tuple, un dictionnaire est modifiable." },
+      { "type": "tableau", "title": "Tuple, liste ou p-uplet nommé ?", "columns": ["Type", "Accès", "Modifiable", "Usage typique"], "rows": [
+        ["tuple (p-uplet)", "Par indice : t[0]", "Non", "Quelques valeurs liées : coordonnées, résultats d'une fonction"],
+        ["list (tableau)", "Par indice : L[0]", "Oui", "Beaucoup de valeurs du même type"],
+        ["dict (p-uplet nommé)", "Par nom de champ : d[\"nom\"]", "Oui", "Enregistrement : une ligne d'une table"]
+      ] },
+      { "type": "attention", "title": "Pièges classiques", "items": [
+        "`(5)` n'est pas un tuple mais l'entier 5 ; un tuple d'un élément s'écrit `(5,)`.",
+        "Les indices commencent à **0** : le dernier élément d'un p-uplet de taille p a l'indice **p − 1**.",
+        "On ne peut pas modifier un tuple : pour « changer » une valeur, on crée un nouveau tuple.",
+        "Dans `a, b = f()`, il faut **autant de variables** que de valeurs renvoyées, sinon erreur (ValueError).",
+        "Les tuples se comparent élément par élément : `(1, 2) < (1, 3)` vaut True et `(2, 0) < (1, 9)` vaut False."
+      ] },
+      { "type": "exercices", "title": "Exercices corrigés", "items": [
+        { "question": "t = (\"NSI\", 2026, 4.5). Que valent t[1], t[-1] et len(t) ? Que fait t[0] = \"SNT\" ?", "answer": "t[1] vaut 2026, t[-1] vaut 4.5 et len(t) vaut 3. t[0] = \"SNT\" provoque une erreur TypeError, car un tuple n'est pas modifiable." },
+        { "question": "Écrire une fonction `milieu(A, B)` qui reçoit deux points sous forme de couples (x, y) et renvoie le couple des coordonnées du milieu.", "answer": "def milieu(A, B): xA, yA = A ; xB, yB = B ; return ((xA + xB) / 2, (yA + yB) / 2). Par exemple, milieu((1, 2), (5, 8)) renvoie (3.0, 5.0)." },
+        { "question": "Écrire une fonction `stats(notes)` qui renvoie la plus petite note, la plus grande et la moyenne d'une liste non vide.", "answer": "def stats(notes): return min(notes), max(notes), sum(notes) / len(notes). stats([12, 15, 9]) renvoie (9, 15, 12.0)." },
+        { "question": "Que valent a et b après : a, b = 1, 2 puis a, b = b, a ?", "answer": "Le tuple (b, a) = (2, 1) est construit avant l'affectation : a vaut 2 et b vaut 1. Les valeurs sont échangées." },
+        { "question": "Représenter le livre « Les Misérables », de Victor Hugo, paru en 1862, par un p-uplet nommé, puis afficher l'auteur.", "answer": "livre = {\"titre\": \"Les Misérables\", \"auteur\": \"Victor Hugo\", \"annee\": 1862} puis print(livre[\"auteur\"]), qui affiche Victor Hugo." }
+      ] }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Que vaut `(\"a\", \"b\", \"c\")[1]` ?", "choix": ["\"a\"", "\"b\"", "\"c\"", "Une erreur"], "reponse": 1, "explication": "Les indices commencent à 0 : l'indice 1 est le deuxième élément." },
+    { "question": "Que se passe-t-il avec `t = (1, 2)` puis `t[0] = 5` ?", "choix": ["t vaut (5, 2)", "t vaut (5, 1, 2)", "Rien", "Une erreur TypeError"], "reponse": 3, "explication": "Un tuple est immuable." },
+    { "question": "Que renvoie la fonction `def f(): return 3, 4` ?", "choix": ["Le tuple (3, 4)", "Seulement 3", "Seulement 4", "Une erreur"], "reponse": 0, "explication": "Les valeurs séparées par une virgule forment un tuple." },
+    { "question": "Quel est le type de `(7)` ?", "choix": ["tuple", "list", "int", "str"], "reponse": 2, "explication": "Sans virgule, les parenthèses ne créent pas de tuple : il faut écrire (7,)." },
+    { "question": "En Python, comment représente-t-on un p-uplet nommé dans le programme de NSI ?", "choix": ["Par une chaîne", "Par un dictionnaire", "Par un flottant", "Par une boucle"], "reponse": 1, "explication": "Les clés du dictionnaire sont les noms des champs." },
+    { "question": "Après `x, y = (8, 3)`, que vaut y ?", "choix": ["8", "(8, 3)", "11", "3"], "reponse": 3, "explication": "L'affectation multiple donne 8 à x et 3 à y." }
+  ],
+  "sources": [
+    { "titre": "Programme de NSI de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm" },
+    { "titre": "Structures de données : n-uplets et séquences (documentation Python)", "url": "https://docs.python.org/fr/3/tutorial/datastructures.html" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-12"
+}

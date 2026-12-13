@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "id": "histoire/europe-entre-restauration-et-revolution",
+  "titre": "L'Europe entre restauration et révolution (1814-1848)",
+  "theme": "Thème 1 : L'Europe face aux révolutions",
+  "resume": "La restauration de l'ordre monarchique (Chartes de 1814 et 1830, congrès de Vienne), l'essor du mouvement des nationalités et les poussées révolutionnaires de 1830 et 1848.",
+  "dureeMin": 45,
+  "motsCles": ["Restauration", "congrès de Vienne", "Metternich", "Charte de 1814", "Trois Glorieuses", "monarchie de Juillet", "mouvement des nationalités", "massacre de Chios", "Mazzini", "Printemps des peuples", "1848", "libéralisme"],
+  "fiche": {
+    "label": "Fiche de cours",
+    "blocks": [
+      {
+        "type": "retenir",
+        "title": "",
+        "items": [
+          "Après la chute de Napoléon, les vainqueurs veulent **clore la Révolution** : ils restaurent les monarchies et redessinent l'Europe au **congrès de Vienne** (1814-1815), dominé par **Metternich**.",
+          "La France connaît deux **monarchies constitutionnelles** : la **Restauration** (Charte de 1814) et la **monarchie de Juillet** (Charte révisée de 1830). Le suffrage y reste **censitaire**.",
+          "Le congrès de Vienne veut une **paix durable** grâce à de nouvelles règles diplomatiques : **équilibre** entre les puissances, **légitimité** des dynasties, **concert européen** et congrès réguliers.",
+          "Mais il ignore les aspirations des peuples : le **mouvement des nationalités** et le **libéralisme** se diffusent par les écrits, les discours, les exilés et les sociétés secrètes (Jeune-Italie de Mazzini).",
+          "L'ordre de Vienne est fragilisé par l'**indépendance grecque** (1830), puis par les poussées révolutionnaires de **1830** et de **1848** (« Printemps des peuples »)."
+        ]
+      },
+      {
+        "type": "encadre",
+        "label": "Problématique",
+        "text": "Comment l'Europe des monarchies tente-t-elle de clore la Révolution après 1815, et pourquoi cet ordre est-il remis en cause par les idées libérales et nationales jusqu'en 1848 ?"
+      },
+      {
+        "type": "chronologie",
+        "title": "Les dates à connaître",
+        "items": [
+          { "date": "4 juin 1814", "event": "Louis XVIII **octroie la Charte** : début de la Restauration." },
+          { "date": "Septembre 1814 - 9 juin 1815", "event": "**Congrès de Vienne** ; l'Acte final est signé le 9 juin 1815, quelques jours avant Waterloo." },
+          { "date": "26 septembre 1815", "event": "**Sainte-Alliance** entre la Russie, l'Autriche et la Prusse." },
+          { "date": "1820-1823", "event": "Révolutions libérales en Espagne et en Italie, **écrasées** par l'Autriche (1821) et par la France (Espagne, 1823)." },
+          { "date": "1821", "event": "Début de l'**insurrection grecque** contre l'Empire ottoman." },
+          { "date": "Avril 1822", "event": "**Massacre de Chios** par les troupes ottomanes." },
+          { "date": "1824", "event": "Delacroix expose **Scènes des massacres de Scio** au Salon ; Charles X devient roi." },
+          { "date": "20 octobre 1827", "event": "Bataille de **Navarin** : les flottes britannique, française et russe détruisent la flotte ottomane et égyptienne." },
+          { "date": "1830", "event": "L'**indépendance de la Grèce** est reconnue par les puissances." },
+          { "date": "27, 28 et 29 juillet 1830", "event": "Les **Trois Glorieuses** renversent Charles X." },
+          { "date": "9 août 1830", "event": "**Louis-Philippe** devient « roi des Français » : début de la monarchie de Juillet." },
+          { "date": "1830-1831", "event": "Révolution et **indépendance de la Belgique** ; insurrection polonaise écrasée par la Russie." },
+          { "date": "1831", "event": "**Mazzini** fonde la **Jeune-Italie** à Marseille." },
+          { "date": "22-24 février 1848", "event": "Révolution à Paris : abdication de Louis-Philippe, proclamation de la **Deuxième République**." },
+          { "date": "Mars 1848", "event": "Révolutions à Vienne (fuite de Metternich), Berlin, Milan, Venise, en Hongrie : le **Printemps des peuples**." },
+          { "date": "1849", "event": "**Reprise en main** : la Hongrie est écrasée, la République romaine renversée, le parlement de Francfort échoue." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Notions clés",
+        "items": [
+          { "term": "Restauration", "definition": "Retour des Bourbons sur le trône de France (1814-1830), avec Louis XVIII puis Charles X. Plus largement, volonté de restaurer l'ordre monarchique en Europe après 1815." },
+          { "term": "Charte", "definition": "Texte constitutionnel de la monarchie. La Charte de 1814 est **octroyée** par le roi ; celle de 1830 est présentée comme un **contrat** entre le roi et la nation." },
+          { "term": "Suffrage censitaire", "definition": "Droit de vote réservé aux hommes qui paient un certain montant d'impôt (le **cens**) : quelques dizaines de milliers d'électeurs sous la Restauration, environ 240 000 à la fin de la monarchie de Juillet." },
+          { "term": "Légitimité", "definition": "Principe du congrès de Vienne : rendre leur trône aux dynasties « légitimes » renversées par la Révolution et Napoléon." },
+          { "term": "Équilibre européen", "definition": "Principe diplomatique : aucune puissance ne doit dominer l'Europe comme la France napoléonienne l'a fait." },
+          { "term": "Concert européen", "definition": "Système de concertation entre les grandes puissances (congrès réguliers) pour maintenir la paix et l'ordre établi en 1815." },
+          { "term": "Libéralisme", "definition": "Courant politique qui défend les libertés individuelles (presse, opinion), un régime constitutionnel et parlementaire, contre l'absolutisme." },
+          { "term": "Mouvement des nationalités", "definition": "Aspiration des peuples partageant une langue, une culture, une histoire à former un **État-nation** indépendant (Grecs, Italiens, Allemands, Polonais, Hongrois…)." },
+          { "term": "Philhellénisme", "definition": "Mouvement de soutien européen aux Grecs insurgés : comités, collectes, volontaires (Byron), œuvres d'art et de littérature." },
+          { "term": "Société secrète", "definition": "Association clandestine de militants libéraux ou nationaux (carbonari en Italie, Jeune-Italie) qui préparent des insurrections." },
+          { "term": "Printemps des peuples", "definition": "Vague de révolutions libérales et nationales qui touche une grande partie de l'Europe en 1848." }
+        ]
+      },
+      {
+        "type": "definitions",
+        "title": "Acteurs clés",
+        "items": [
+          { "term": "Klemens von Metternich (1773-1859)", "definition": "Ministre des Affaires étrangères puis chancelier de l'empire d'Autriche, organisateur du congrès de Vienne et défenseur de l'ordre conservateur jusqu'à sa chute en mars 1848." },
+          { "term": "Louis XVIII et Charles X", "definition": "Frères de Louis XVI, rois de France sous la Restauration (1814-1824 et 1824-1830). Charles X, plus autoritaire, est renversé par les Trois Glorieuses." },
+          { "term": "Louis-Philippe (1773-1850)", "definition": "Duc d'Orléans, « roi des Français » de 1830 à 1848. Son régime, favorable à la bourgeoisie, refuse d'élargir le droit de vote." },
+          { "term": "Giuseppe Mazzini (1805-1872)", "definition": "Patriote italien, exilé, fondateur de la **Jeune-Italie** (1831) pour une Italie unie, indépendante et républicaine." },
+          { "term": "Eugène Delacroix (1798-1863)", "definition": "Peintre romantique : Scènes des massacres de Scio (1824), La Liberté guidant le peuple (1830)." }
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "Clore la Révolution : restaurer l'ordre monarchique",
+        "subtitle": "1814-1815"
+      },
+      {
+        "type": "texte",
+        "title": "Le congrès de Vienne et la nouvelle diplomatie",
+        "text": "De septembre 1814 à juin 1815, les souverains et diplomates européens se réunissent à **Vienne**, sous la direction du ministre autrichien **Metternich**. Les quatre vainqueurs (Autriche, Prusse, Russie, Royaume-Uni) dominent les discussions ; la France vaincue, représentée par Talleyrand, parvient à s'y faire entendre.\n\nLe congrès redessine la carte de l'Europe selon deux principes : la **légitimité** (les dynasties renversées retrouvent leur trône) et l'**équilibre** (aucune puissance ne doit dominer). La France est ramenée à peu près à ses frontières d'avant les guerres révolutionnaires. La Prusse s'agrandit en Rhénanie, l'Autriche reçoit la Lombardie-Vénétie, la Russie contrôle l'essentiel de la Pologne, la Belgique est unie aux Pays-Bas. Une **Confédération germanique** de 39 États est créée sous présidence autrichienne. Les peuples ne sont pas consultés : Italiens, Polonais, Allemands, Belges restent divisés ou dominés.\n\nPour que la paix dure, les puissances inventent de **nouvelles règles diplomatiques** : se concerter régulièrement lors de **congrès** (le « concert européen »), garantir ensemble l'ordre établi, intervenir contre les révolutions. La **Sainte-Alliance** (1815) unit les monarques russe, autrichien et prussien au nom des principes chrétiens. L'Autriche écrase ainsi les révolutions de Naples et du Piémont (1821) et la France rétablit le roi absolu d'Espagne (1823). L'Europe connaît une longue période sans guerre générale."
+      },
+      {
+        "type": "tableau",
+        "title": "Deux expériences de monarchie constitutionnelle en France",
+        "columns": ["", "Charte de 1814 (Restauration)", "Charte révisée de 1830 (monarchie de Juillet)"],
+        "rows": [
+          ["Origine", "**Octroyée** par Louis XVIII, roi « par la grâce de Dieu »", "Acceptée par Louis-Philippe, « roi des Français » : un contrat avec la nation"],
+          ["Symboles", "Drapeau blanc des Bourbons ; catholicisme religion d'État", "**Drapeau tricolore** ; catholicisme religion « de la majorité des Français »"],
+          ["Pouvoirs", "Roi fort ; Chambre des pairs nommée et Chambre des députés élue ; l'article 14 permet au roi de prendre des ordonnances", "Rôle accru des Chambres ; le roi ne peut plus suspendre les lois"],
+          ["Droit de vote", "Suffrage censitaire très restreint (cens de 300 francs)", "Suffrage censitaire un peu élargi (cens de 200 francs), mais toujours limité aux plus riches"],
+          ["Fin", "Les ordonnances de Charles X provoquent les **Trois Glorieuses** (juillet 1830)", "Le refus d'élargir le suffrage provoque la **révolution de février 1848**"]
+        ]
+      },
+      {
+        "type": "partie",
+        "title": "L'essor du mouvement des nationalités",
+        "subtitle": "Les années 1820-1840"
+      },
+      {
+        "type": "texte",
+        "title": "Des idées qui circulent malgré la répression",
+        "text": "Malgré la censure et la police, les idées **libérales** (libertés, constitution) et **nationales** (droit des peuples à former un État) se diffusent. Elles circulent par les **écrits** (journaux, brochures, poèmes, histoires nationales), les **discours**, les **associations**, souvent secrètes comme les **carbonari** en Italie. Les **exilés** politiques (Italiens, Polonais, Allemands) se retrouvent à Paris, Londres ou en Suisse. En 1831, **Giuseppe Mazzini** fonde à Marseille la **Jeune-Italie**, qui veut une Italie unie, indépendante et républicaine, puis la Jeune-Europe (1834). Le **romantisme** exalte le peuple, sa langue et son passé.\n\nLa **cause grecque** est la première grande victoire du mouvement des nationalités. En 1821, les Grecs se soulèvent contre l'Empire ottoman. En avril 1822, les troupes ottomanes massacrent la population de l'île de **Chios** : environ 25 000 morts et 45 000 personnes réduites en esclavage, selon les estimations. L'émotion est immense en Europe : c'est l'essor du **philhellénisme**, illustré par le tableau de Delacroix (Salon de 1824), le poème de Victor Hugo L'Enfant (Les Orientales, 1829) ou l'engagement du poète anglais Byron, mort en Grèce en 1824.\n\nPoussés par l'opinion et par leurs intérêts en Méditerranée, le Royaume-Uni, la France et la Russie interviennent : à **Navarin** (20 octobre 1827), ils détruisent la flotte ottomane et égyptienne. L'**indépendance de la Grèce** est reconnue en 1830. Pour la première fois, les puissances acceptent qu'un peuple se libère d'un souverain « légitime » : l'ordre de Vienne est ébranlé."
+      },
+      {
+        "type": "citation",
+        "text": "Les Turcs ont passé là. Tout est ruine et deuil.",
+        "author": "Victor Hugo, « L'Enfant », Les Orientales (1829)",
+        "comment": "Premier vers d'un poème inspiré par le massacre de Chios : la littérature romantique mobilise l'opinion européenne en faveur des Grecs."
+      },
+      {
+        "type": "partie",
+        "title": "Les poussées révolutionnaires de 1830 et de 1848",
+        "subtitle": "1830-1849"
+      },
+      {
+        "type": "texte",
+        "title": "1830 : les Trois Glorieuses et leurs échos",
+        "text": "Charles X, roi depuis 1824, gouverne avec les « ultras », partisans d'un retour à l'ordre d'avant 1789. En juillet 1830, ses **ordonnances** suspendent la liberté de la presse, dissolvent la Chambre et restreignent encore le droit de vote. Les Parisiens (ouvriers, artisans, étudiants, bourgeois libéraux) se soulèvent pendant **trois journées, les 27, 28 et 29 juillet 1830** : ce sont les **Trois Glorieuses**. Charles X s'exile. Les libéraux, qui craignent une république, appellent le duc d'Orléans : **Louis-Philippe** devient « roi des Français » et adopte le drapeau tricolore. Delacroix immortalise l'événement dans **La Liberté guidant le peuple**.\n\nLa révolution française de 1830 a des échos en Europe. La **Belgique** se soulève contre les Pays-Bas et obtient son indépendance, reconnue par les puissances (1831). En revanche, l'insurrection **polonaise** est écrasée par la Russie (1831) et les soulèvements en Italie centrale sont réprimés par l'Autriche."
+      },
+      {
+        "type": "texte",
+        "title": "1848 : le Printemps des peuples",
+        "text": "La monarchie de Juillet, régime de la bourgeoisie aisée, refuse d'élargir le droit de vote. En février 1848, l'interdiction d'un banquet réformiste provoque une insurrection à Paris : Louis-Philippe abdique le 24 février et la **Deuxième République** est proclamée.\n\nLa révolution gagne l'Europe en mars 1848. À **Vienne**, Metternich doit fuir ; à **Berlin**, le roi de Prusse promet une constitution ; Milan et Venise se soulèvent contre l'Autriche ; les **Hongrois** réclament leur autonomie ; un **parlement** élu se réunit à **Francfort** pour préparer l'unité allemande. Ces révolutions sont à la fois **libérales** (constitutions, libertés) et **nationales** (unité de l'Allemagne et de l'Italie, autonomie des Hongrois, des Tchèques).\n\nEn 1849, les souverains reprennent la main : l'armée autrichienne, aidée par la Russie, écrase la Hongrie ; les troupes françaises renversent la République romaine ; le roi de Prusse refuse la couronne impériale offerte par le parlement de Francfort. Mais des acquis demeurent : le **suffrage universel masculin** en France, l'abolition du servage dans l'empire d'Autriche, une constitution au Piémont. Surtout, l'idée nationale est désormais au cœur de la vie politique européenne."
+      },
+      {
+        "type": "etapes",
+        "title": "Causes et conséquences",
+        "steps": [
+          "1815 : l'ordre de Vienne restaure les monarchies et ignore les aspirations nationales et libérales.",
+          "Les idées libérales et nationales circulent (écrits, exilés, sociétés secrètes, romantisme).",
+          "Insurrection grecque (1821) et massacre de Chios (1822) : l'opinion européenne se mobilise.",
+          "Intervention des puissances (Navarin, 1827) : indépendance grecque (1830), première brèche dans l'ordre de Vienne.",
+          "1830 : les Trois Glorieuses remplacent Charles X par Louis-Philippe ; la Belgique devient indépendante.",
+          "1848 : révolutions libérales et nationales dans une grande partie de l'Europe, chute de Metternich.",
+          "1849 : retour à l'ordre, mais le suffrage universel masculin en France et l'idée nationale s'imposent durablement."
+        ]
+      },
+      {
+        "type": "tableau",
+        "title": "Les repères du programme (points de passage et d'ouverture)",
+        "columns": ["Repère", "Ce qu'il faut savoir", "Ce qu'il montre"],
+        "rows": [
+          ["1815 : Metternich et le congrès de Vienne", "Le chancelier autrichien dirige le congrès qui réorganise l'Europe selon la légitimité et l'équilibre ; il défend ensuite l'ordre conservateur par le concert européen.", "La volonté de clore la Révolution et de bâtir une paix durable par une nouvelle diplomatie, mais sans tenir compte des peuples."],
+          ["1822 : le massacre de Chios", "En avril 1822, les troupes ottomanes massacrent les habitants de l'île grecque (environ 25 000 morts, 45 000 esclaves selon les estimations). Delacroix et Hugo en font des œuvres célèbres.", "L'essor du mouvement des nationalités et du philhellénisme ; le rôle de l'opinion publique qui pousse les puissances à intervenir."],
+          ["1830 : les Trois Glorieuses", "Les 27, 28 et 29 juillet 1830, les Parisiens renversent Charles X ; Louis-Philippe devient roi des Français et révise la Charte.", "L'échec du retour à l'ordre ancien et le passage à une monarchie plus libérale ; une révolution qui a des échos en Europe (Belgique, Pologne, Italie)."]
+        ]
+      },
+      {
+        "type": "plan",
+        "title": "Plan possible de composition : « L'Europe entre restauration et révolution (1814-1848) »",
+        "parts": [
+          { "title": "I. Restaurer l'ordre monarchique et bâtir une paix durable (1814-1815)", "points": ["A. Le congrès de Vienne : légitimité et équilibre", "B. Une nouvelle diplomatie : concert européen, Sainte-Alliance, interventions", "C. En France, la Restauration et la Charte de 1814"] },
+          { "title": "II. Un ordre contesté par les idées libérales et nationales", "points": ["A. La circulation des hommes et des idées (exilés, sociétés secrètes, Jeune-Italie)", "B. La cause grecque : du massacre de Chios à l'indépendance (1830)"] },
+          { "title": "III. Deux poussées révolutionnaires : 1830 et 1848", "points": ["A. 1830 : les Trois Glorieuses, la monarchie de Juillet et les échos européens", "B. 1848 : le Printemps des peuples", "C. 1849 : l'échec apparent, mais des acquis durables"] }
+        ]
+      },
+      {
+        "type": "attention",
+        "title": "Pièges à éviter",
+        "items": [
+          "La Restauration n'est pas un retour pur et simple à l'« Ancien Régime » : la Charte garde l'égalité civile, le Code civil et une Chambre élue.",
+          "En 1830, la France ne devient **pas** une république : c'est une nouvelle monarchie constitutionnelle (monarchie de Juillet).",
+          "Ne confonds pas **libéralisme** (libertés, constitution) et **nationalisme** (droit d'un peuple à former un État) : en 1848 les deux vont souvent ensemble, mais ce sont deux idées différentes.",
+          "Le massacre de Chios a lieu en **1822**, l'indépendance grecque est reconnue en **1830** : ne mélange pas les deux dates.",
+          "L'échec des révolutions de 1848-1849 n'efface pas tout : suffrage universel masculin en France, fin du servage en Autriche."
+        ]
+      },
+      {
+        "type": "astuce",
+        "title": "Pour retenir",
+        "items": [
+          "Les deux principes de Vienne commencent par la même idée de stabilité : **L**égitimité et **É**quilibre.",
+          "Trois Glorieuses = trois jours de juillet 1830 (27, 28, 29) ; Printemps des peuples = 1848.",
+          "Pour Chios, pense au trio : **massacre** (1822), **tableau** de Delacroix (1824), **poème** de Hugo (1829)."
+        ]
+      },
+      {
+        "type": "exercices",
+        "title": "Exercices corrigés",
+        "items": [
+          { "question": "Quels sont les deux grands principes du congrès de Vienne ? Donne un exemple pour chacun.", "answer": "La légitimité : les dynasties renversées retrouvent leur trône (les Bourbons en France avec Louis XVIII). L'équilibre : aucune puissance ne doit dominer l'Europe ; la France est ramenée à peu près à ses frontières d'avant les guerres révolutionnaires et entourée d'États renforcés (Pays-Bas agrandis de la Belgique, Prusse installée en Rhénanie)." },
+          { "question": "Compare les Chartes de 1814 et de 1830.", "answer": "Points communs : ce sont deux monarchies constitutionnelles avec des Chambres et un suffrage censitaire, qui gardent l'égalité civile. Différences : la Charte de 1814 est octroyée par un roi « par la grâce de Dieu », avec le drapeau blanc et le catholicisme religion d'État ; la Charte de 1830 fait de Louis-Philippe le « roi des Français », reprend le drapeau tricolore, abaisse le cens et limite le pouvoir du roi. La seconde est plus libérale, mais le droit de vote reste réservé aux riches." },
+          { "question": "Pourquoi le massacre de Chios est-il un tournant pour la cause grecque ?", "answer": "En avril 1822, les troupes ottomanes massacrent ou réduisent en esclavage une grande partie des habitants de Chios. L'événement, connu grâce à la presse et représenté par Delacroix (1824) et Hugo (1829), indigne l'opinion européenne : c'est l'essor du philhellénisme. Sous cette pression, et pour leurs intérêts, le Royaume-Uni, la France et la Russie interviennent (Navarin, 1827), ce qui conduit à l'indépendance de la Grèce en 1830." },
+          { "question": "Montre que le Printemps des peuples est à la fois libéral et national.", "answer": "Libéral : les révolutionnaires réclament des constitutions, des libertés et un élargissement du droit de vote (suffrage universel masculin en France, promesse de constitution en Prusse). National : ils veulent l'unité de l'Allemagne (parlement de Francfort) et de l'Italie (soulèvements de Milan et Venise contre l'Autriche) ou l'autonomie de peuples dominés (Hongrois, Tchèques). Ces mouvements sont réprimés en 1849, mais l'idée nationale s'impose durablement." },
+          { "question": "Question problématisée : dans quelle mesure l'ordre établi au congrès de Vienne est-il remis en cause entre 1815 et 1848 ?", "answer": "Introduction : présenter le congrès de Vienne et son objectif (clore la Révolution, paix durable). Partie 1, un ordre solide : longue paix, concert européen, interventions victorieuses contre les révolutions (Naples 1821, Espagne 1823), répression des Polonais et des Italiens en 1831. Partie 2, un ordre contesté : circulation des idées libérales et nationales, indépendance grecque (1830), Trois Glorieuses et indépendance belge, Printemps des peuples et chute de Metternich (1848). Conclusion : en 1849 l'ordre semble rétabli, mais le principe des nationalités a progressé et conduira aux unités italienne et allemande." }
+        ]
+      }
+    ],
+    "beyondSources": ""
+  },
+  "quiz": [
+    { "question": "Qui dirige le congrès de Vienne ?", "choix": ["Talleyrand", "Metternich", "Bismarck", "Mazzini"], "reponse": 1, "explication": "Le ministre autrichien Metternich organise le congrès (1814-1815) et défend ensuite l'ordre conservateur." },
+    { "question": "Que signifie le principe de « légitimité » ?", "choix": ["Le droit des peuples à disposer d'eux-mêmes", "L'élection des rois", "Le retour sur le trône des dynasties renversées par la Révolution", "La séparation des pouvoirs"], "reponse": 2, "explication": "Le congrès de Vienne rend leur trône aux dynasties « légitimes », comme les Bourbons en France." },
+    { "question": "Quel peintre a représenté le massacre de Chios ?", "choix": ["Delacroix", "David", "Goya", "Courbet"], "reponse": 0, "explication": "Delacroix expose les Scènes des massacres de Scio au Salon de 1824." },
+    { "question": "Quel régime naît des Trois Glorieuses de 1830 ?", "choix": ["La Deuxième République", "Le Second Empire", "La Restauration", "La monarchie de Juillet"], "reponse": 3, "explication": "Louis-Philippe devient « roi des Français » : c'est la monarchie de Juillet (1830-1848)." },
+    { "question": "Quel pays obtient son indépendance à la suite de la révolution de 1830 ?", "choix": ["La Pologne", "L'Italie", "La Belgique", "La Hongrie"], "reponse": 2, "explication": "La Belgique se sépare des Pays-Bas ; l'insurrection polonaise, elle, est écrasée par la Russie." },
+    { "question": "Qu'est-ce que la Jeune-Italie ?", "choix": ["Une association fondée par Mazzini en 1831 pour une Italie unie et républicaine", "Le royaume d'Italie proclamé en 1861", "Une armée autrichienne", "Un journal de Metternich"], "reponse": 0, "explication": "Mazzini fonde la Jeune-Italie à Marseille en 1831 ; c'est un exemple de la circulation des idées nationales." },
+    { "question": "En 1848, que se passe-t-il à Vienne ?", "choix": ["Le congrès réunit les puissances", "Metternich doit fuir devant la révolution", "L'empereur proclame la république", "Les Grecs obtiennent leur indépendance"], "reponse": 1, "explication": "En mars 1848, la révolution à Vienne chasse Metternich, symbole de l'ordre de 1815." }
+  ],
+  "sources": [
+    { "titre": "Programme d'histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019)", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf" },
+    { "titre": "Eduscol, ressource d'accompagnement : L'Europe face aux révolutions", "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegcom1histtheme1europerevolution1169455pdf-83031.pdf" },
+    { "titre": "Massacre de Chios (Wikipédia)", "url": "https://fr.wikipedia.org/wiki/Massacre_de_Chios" }
+  ],
+  "redaction": "Rédigée avec l'IA d'après le programme officiel",
+  "date": "2026-12-01"
+}
