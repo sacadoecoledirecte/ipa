@@ -320,8 +320,16 @@ export type FicheBlock =
   /** Idée mise en avant avec son nom : Problématique, Contexte, Thèse… */
   | { type: 'encadre'; label: string; text: string }
   | { type: 'exercices'; title: string; items: Array<{ question: string; answer: string }> }
+  /**
+   * Illustration de la banque (image ou schéma, page /admin) : seulement dans les fiches de la bibliothèque,
+   * jamais demandée à l'IA. `media` : son identifiant ; `taille` : largeur dans la fiche.
+   */
+  | { type: 'figure'; media: string; legende: string; credit: string; taille: FigureTaille }
 
 export type FicheBlockType = FicheBlock['type']
+/** Les blocs que l'IA peut écrire (tous sauf les illustrations). */
+export type AiBlockType = Exclude<FicheBlockType, 'figure'>
+export type FigureTaille = 'petite' | 'moyenne' | 'grande'
 
 /**
  * Fiche de révision : une suite de blocs choisis par l'IA (voir FicheBlock), mise en page par
@@ -792,6 +800,23 @@ export interface EdApi {
   /** Appli Windows : la clé qui chiffre l'école reliée au compte Sacado (le reste se fait dans le processus principal). */
   schoolLink?: {
     setKey(v: { k: string; at: number } | null): Promise<AuthStatus>
+  }
+  /**
+   * Aperçu EcoleDirecte pour les autres appareils (core/apercu.ts) : vérifie et envoie la copie tout de suite
+   * (interrupteur qu'on vient d'activer). Absent de l'aperçu de l'interface (dev:ui).
+   */
+  apercu?: {
+    push(): Promise<'sent' | 'same' | 'off' | 'skip' | 'error'>
+  }
+  /**
+   * Aperçu EcoleDirecte (site, /apercu) : l'interface habituelle affiche une copie envoyée par un autre appareil,
+   * sans rien pouvoir modifier (renderer/src/apercuApi.ts). Absent partout ailleurs.
+   */
+  readOnly?: {
+    /** Date de la synchro qui a produit la copie. */
+    at: number
+    /** « ton PC (appli Windows) », « ton téléphone Android »… */
+    from: string
   }
   auth: {
     status(): Promise<AuthStatus>

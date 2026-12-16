@@ -13,6 +13,7 @@
 import { ApiError, bump, clip, json, rec } from './common.mjs'
 import { LANGUES, SERIES, SPECIALITES, specialitesCount } from '../src/shared/library.ts'
 import { sendMail } from './mail.mjs'
+import { adminEmails, isAdminWith } from './contenu.mjs'
 
 const DAY = 86_400_000
 const MINUTE = 60_000
@@ -22,6 +23,16 @@ export const SESSION_COOKIE = 'sacado_s'
 
 const NIVEAUX = ['6e', '5e', '4e', '3e', '2nde', '1re', 'tle']
 const VOIES = ['generale', 'technologique', 'professionnelle']
+
+/**
+ * Aperçu EcoleDirecte (table user_apercu, migration 0006) : la copie chiffrée envoyée par l'appareil.
+ * Limite D1 : 2 Mo par ligne ; une copie compressée fait en général 10 à 60 Ko. 400 000 caractères
+ * (≈ 300 Ko chiffrés) laissent de la marge sans laisser grossir la base.
+ */
+export const APERCU_MAX = 400_000
+const APERCU_SOURCES = ['windows', 'extension', 'android', 'ios', 'web']
+/** Une copie qui n'a pas été mise à jour depuis 90 jours est effacée (ménage horaire). */
+const APERCU_KEEP_MS = 90 * DAY
 
 const enc = new TextEncoder()
 
@@ -83,8 +94,12 @@ function listOf(v) {
   }
 }
 
+/** Adresses des administrateurs (variable ADMIN_EMAILS du Worker), relues à chaque requête (handleAuth). */
+let admins = new Set()
+
 /** @param {Record<string, any>} row */
 function publicUser(row) {
+  const admin = isAdminWith(admins, row)
   return {
     id: String(row.id),
     email: String(row.email),
@@ -95,7 +110,8 @@ function publicUser(row) {
     serie: row.serie ? String(row.serie) : '',
     langues: listOf(row.langues),
     verifie: Boolean(row.verified_at),
-    creeLe: Number(row.created_at)
+    creeLe: Number(row.created_at),
+    ...(admin ? { admin: true } : {})
   }
 }
 
@@ -180,7 +196,8 @@ async function checkCode(env, db, email, purpose, code, now) {
 function profileOf(body) {
   const prenom = clip(body.prenom, 60).replace(/\s+/g, ' ').slice(0, 30) || null
   const niveau = NIVEAUX.includes(body.niveau) ? body.niveau : null
-  const voie = VOIES.includes(body.voie) ? body.voie : null
+  // Pas de voie (ni de spécialité) avant la 1re : au collège et en seconde, tout le monde a les mêmes matières.
+  const voie = (niveau === '1re' || niveau === 'tle') && VOIES.includes(body.voie) ? body.voie : null
   const pick = (/** @type {unknown} */ v, /** @type {{ id: string }[]} */ allowed, /** @type {number} */ max) =>
     [...new Set(Array.isArray(v) ? v.filter((x) => allowed.some((a) => a.id === x)) : [])].slice(0, max)
   const max = specialitesCount(niveau ?? '', voie ?? '')
@@ -198,6 +215,7 @@ function profileOf(body) {
 export async function handleAuth(request, env, path, body, now) {
   if (!path.startsWith('/auth/')) return null
   const db = /** @type {D1Database} */ (env.DB)
+  admins = adminEmails(env)
   const method = request.method
 
   if (method === 'POST') {
@@ -277,7 +295,9 @@ export async function handleAuth(request, env, path, body, now) {
       db.prepare('UPDATE users SET pass_salt = ?1, pass_hash = ?2, verified_at = COALESCE(verified_at, ?3), seen_at = ?3 WHERE id = ?4').bind(salt, await passHash(env, salt, key), now, row.id),
       db.prepare('DELETE FROM sessions WHERE user_id = ?').bind(row.id),
       // La connexion à l'école était chiffrée avec l'ancien mot de passe : illisible désormais.
-      db.prepare('DELETE FROM user_ecole WHERE user_id = ?').bind(row.id)
+      db.prepare('DELETE FROM user_ecole WHERE user_id = ?').bind(row.id),
+      // L'aperçu aussi : on l'efface (l'interrupteur reste comme l'élève l'avait mis).
+      db.prepare('UPDATE user_apercu SET body = NULL, source = NULL, size = 0, updated_at = 0 WHERE user_id = ?').bind(row.id)
     ])
     const fresh = await db.prepare('SELECT * FROM users WHERE id = ?').bind(row.id).first()
     return reply(200, { user: publicUser(/** @type {any} */ (fresh)) }, await openSession(db, request, String(row.id), now))
@@ -345,6 +365,7 @@ export async function handleAuth(request, env, path, body, now) {
       db.prepare('DELETE FROM sessions WHERE user_id = ?').bind(userId),
       db.prepare('DELETE FROM user_state WHERE user_id = ?').bind(userId),
       db.prepare('DELETE FROM user_ecole WHERE user_id = ?').bind(userId),
+      db.prepare('DELETE FROM user_apercu WHERE user_id = ?').bind(userId),
       db.prepare('DELETE FROM email_codes WHERE email = ?').bind(user.email),
       db.prepare('DELETE FROM users WHERE id = ?').bind(userId)
     ])
@@ -365,7 +386,7 @@ export async function handleAuth(request, env, path, body, now) {
 
   if (path === '/auth/state' && method === 'POST') {
     const s = rec(body.state)
-    const text = JSON.stringify({ methode: s.methode ?? null, progres: rec(s.progres), recent: Array.isArray(s.recent) ? s.recent.slice(0, 20) : [] })
+    const text = JSON.stringify({ methode: s.methode ?? null, progres: rec(s.progres), recent: Array.isArray(s.recent) ? s.recent.slice(0, 20) : [], exos: rec(s.exos) })
     if (text.length > 200_000) throw new ApiError(413, 'Trop lourd pour être envoyé.')
     await db
       .prepare('INSERT INTO user_state (user_id, body, updated_at) VALUES (?1, ?2, ?3) ON CONFLICT(user_id) DO UPDATE SET body = ?2, updated_at = ?3')
@@ -395,17 +416,70 @@ export async function handleAuth(request, env, path, body, now) {
     return json(200, { updatedAt: now })
   }
 
+  // Aperçu EcoleDirecte, chiffré par l'appareil qui a EcoleDirecte (le serveur ne le lit pas), pour l'iPhone.
+  // GET ?meta=1 : seulement l'état (activé ? quand ? d'où ?), sans la copie.
+  if (path === '/auth/apercu' && method === 'GET') {
+    const meta = new URL(request.url).searchParams.get('meta') === '1'
+    const row = await db
+      .prepare(`SELECT ${meta ? '' : 'body, '}source, size, updated_at FROM user_apercu WHERE user_id = ?`)
+      .bind(userId)
+      .first()
+    return json(200, {
+      enabled: !!row,
+      ...(meta ? {} : { body: row?.body ? String(row.body) : null }),
+      source: row?.source ? String(row.source) : null,
+      size: row ? Number(row.size) : 0,
+      updatedAt: row ? Number(row.updated_at) : 0
+    })
+  }
+
+  if (path === '/auth/apercu' && method === 'POST') {
+    // L'interrupteur « Voir mes notes sur mes autres appareils ». Le couper efface la copie.
+    if (body.enabled === false) {
+      await db.prepare('DELETE FROM user_apercu WHERE user_id = ?').bind(userId).run()
+      return json(200, { enabled: false, source: null, size: 0, updatedAt: 0 })
+    }
+    if (body.enabled === true) {
+      await bump(db, `apercu-switch:${userId}`, 30, 60 * MINUTE, now, 'Trop de changements : réessaie dans une heure.')
+      await db.prepare('INSERT INTO user_apercu (user_id, enabled_at) VALUES (?1, ?2) ON CONFLICT(user_id) DO NOTHING').bind(userId, now).run()
+      const row = await db.prepare('SELECT source, size, updated_at FROM user_apercu WHERE user_id = ?').bind(userId).first()
+      return json(200, { enabled: true, source: row?.source ?? null, size: Number(row?.size ?? 0), updatedAt: Number(row?.updated_at ?? 0) })
+    }
+    // Une copie : texte chiffré seulement (« iv.données » en base64url), jamais lu ici.
+    const text = typeof body.body === 'string' ? body.body : ''
+    if (text.length > APERCU_MAX) throw new ApiError(413, 'Aperçu trop lourd pour être envoyé.')
+    if (!/^[A-Za-z0-9_-]{16}\.[A-Za-z0-9_-]{20,}$/.test(text)) throw new ApiError(400, 'Requête incomplète : recharge la page.')
+    const source = APERCU_SOURCES.includes(body.source) ? String(body.source) : null
+    if (!source) throw new ApiError(400, 'Requête incomplète : recharge la page.')
+    await bump(db, `apercu:${userId}`, 30, 60 * MINUTE, now, 'Trop d’envois : réessaie dans une heure.')
+    // « at » : la date de la synchro (rechiffrement après un changement de mot de passe : on garde l'ancienne).
+    const at = Number(body.at)
+    const updatedAt = Number.isFinite(at) && at > now - APERCU_KEEP_MS && at <= now ? Math.round(at) : now
+    const r = await db
+      .prepare('UPDATE user_apercu SET body = ?1, source = ?2, size = ?3, updated_at = ?4 WHERE user_id = ?5')
+      .bind(text, source, text.length, updatedAt, userId)
+      .run()
+    // Pas de ligne : l'élève ne l'a pas activé (ou l'a coupé entre-temps). Rien n'est gardé.
+    if (!r.meta.changes) throw new ApiError(409, 'L’aperçu n’est pas activé sur ce compte.', { reason: 'off' })
+    return json(200, { enabled: true, source, size: text.length, updatedAt })
+  }
+
   throw new ApiError(404, 'Adresse inconnue.')
 }
 
-/** Ménage horaire : sessions et codes expirés, comptes sans connexion depuis 2 ans. @param {D1Database} db @param {number} now */
+/**
+ * Ménage horaire : sessions et codes expirés, aperçus EcoleDirecte sans mise à jour depuis 90 jours,
+ * comptes sans connexion depuis 2 ans. @param {D1Database} db @param {number} now
+ */
 export async function purgeAuth(db, now) {
   const old = now - 730 * DAY
   await db.batch([
     db.prepare('DELETE FROM sessions WHERE expires_at <= ?').bind(now),
     db.prepare('DELETE FROM email_codes WHERE expires_at <= ?').bind(now),
+    db.prepare('UPDATE user_apercu SET body = NULL, source = NULL, size = 0, updated_at = 0 WHERE body IS NOT NULL AND updated_at < ?').bind(now - APERCU_KEEP_MS),
     db.prepare('DELETE FROM user_state WHERE user_id IN (SELECT id FROM users WHERE seen_at < ?)').bind(old),
     db.prepare('DELETE FROM user_ecole WHERE user_id IN (SELECT id FROM users WHERE seen_at < ?)').bind(old),
+    db.prepare('DELETE FROM user_apercu WHERE user_id IN (SELECT id FROM users WHERE seen_at < ?)').bind(old),
     db.prepare('DELETE FROM sessions WHERE user_id IN (SELECT id FROM users WHERE seen_at < ?)').bind(old),
     db.prepare('DELETE FROM users WHERE seen_at < ?').bind(old)
   ])

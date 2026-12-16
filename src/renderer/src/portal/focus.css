@@ -1,0 +1,499 @@
+/* Séance de révision en mode concentration (SessionPage.tsx) : plein écran, fond sombre, une étape à la fois. */
+
+.portal-focus {
+  background: #15110d;
+}
+.focus {
+  --f-bg: #15110d;
+  --f-card: #221c16;
+  --f-line: rgba(255, 243, 230, 0.12);
+  --f-text: #fff3e6;
+  --f-soft: rgba(255, 243, 230, 0.66);
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: var(--f-text);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(255, 107, 44, 0.22), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(255, 176, 32, 0.12), transparent 60%),
+    var(--f-bg);
+}
+.focus-loading {
+  display: grid;
+  place-items: center;
+  color: var(--f-soft);
+}
+
+/* ---------- Barre du haut : quitter, progression, plein écran */
+.focus-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left));
+  background: linear-gradient(var(--f-bg), rgba(21, 17, 13, 0.85) 70%, transparent);
+}
+.focus-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1.5px solid var(--f-line);
+  background: var(--f-card);
+  color: var(--f-text);
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s;
+}
+.focus-icon:hover {
+  transform: scale(1.06);
+  background: #2d251d;
+}
+.focus-progress {
+  flex: 1;
+  display: flex;
+  gap: 6px;
+}
+.focus-progress button {
+  flex: 1;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 99px;
+  background: var(--f-line);
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+.focus-progress button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--accent, #ff6b2c);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+.focus-progress button.done::after {
+  transform: scaleX(1);
+  background: #ffb020;
+}
+.focus-progress button.on::after {
+  transform: scaleX(1);
+}
+
+/* ---------- La scène */
+.focus-stage {
+  flex: 1;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 8px max(16px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  overflow-x: hidden;
+}
+.focus-card {
+  padding: 26px 28px;
+  border-radius: 30px;
+  background: var(--f-card);
+  border: 1.5px solid var(--f-line);
+}
+.focus-card h1 {
+  margin: 6px 0 18px;
+  font-size: clamp(26px, 4.5vw, 40px);
+  line-height: 1.15;
+  color: var(--f-text);
+}
+.focus-kicker {
+  color: #ffb020;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+.focus-tip {
+  color: var(--f-soft);
+  font-weight: 600;
+}
+
+/* ---------- Accueil de la séance */
+.focus-intro {
+  margin-top: 4vh;
+  animation: focus-rise 0.5s cubic-bezier(0.2, 1, 0.3, 1) both;
+}
+.focus-plan {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.focus-plan li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: rgba(255, 243, 230, 0.05);
+  animation: focus-rise 0.45s cubic-bezier(0.2, 1, 0.3, 1) both;
+}
+.focus-plan li b {
+  flex: 1;
+}
+.focus-plan li span:last-child {
+  color: var(--f-soft);
+  font-weight: 700;
+  font-size: 14px;
+}
+.focus-plan-icon,
+.focus-step-icon {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--accent, #ff6b2c);
+  color: #18120c;
+}
+.focus-plan-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* ---------- Boutons */
+.focus-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.focus-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1.5px solid var(--f-line);
+  background: var(--f-card);
+  color: var(--f-text);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+.focus-btn:hover {
+  transform: translateY(-2px);
+}
+.focus-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+.focus-btn.primary {
+  border-color: transparent;
+  background: var(--accent, #ff6b2c);
+  color: #18120c;
+  box-shadow: 0 4px 0 #a53d10;
+}
+.focus-btn.ghost {
+  background: transparent;
+}
+.focus-btn.big {
+  min-height: 58px;
+  padding: 0 30px;
+  font-size: 18px;
+}
+.focus-btn.pulse {
+  animation: focus-pulse 1.6s ease-in-out infinite;
+}
+
+/* ---------- Une étape (glisse depuis la droite) */
+.focus-step {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.focus-step-next {
+  animation: focus-in-right 0.45s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+.focus-step-back {
+  animation: focus-in-left 0.45s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+.focus-step-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.focus-step-head > div:not(.focus-timer) {
+  flex: 1;
+  min-width: 0;
+}
+.focus-step-head h2 {
+  margin: 0;
+  font-size: clamp(22px, 3.5vw, 30px);
+  color: var(--f-text);
+}
+.focus-step-head p {
+  margin: 2px 0 0;
+  color: var(--f-soft);
+}
+.focus-step-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+}
+.focus-step-foot {
+  position: sticky;
+  bottom: 0;
+  padding: 14px 0 max(4px, env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, var(--f-bg) 40%);
+}
+
+.focus-timer {
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px 4px 4px;
+  border-radius: 999px;
+  background: var(--f-card);
+  border: 1.5px solid var(--f-line);
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-size: 14px;
+}
+.focus-timer svg {
+  width: 30px;
+  height: 30px;
+  transform: rotate(-90deg);
+}
+.focus-timer circle {
+  fill: none;
+  stroke-width: 4;
+}
+.focus-timer .track {
+  stroke: var(--f-line);
+}
+.focus-timer .fill {
+  stroke: #ffb020;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+.focus-timer button {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  color: var(--f-soft);
+  cursor: pointer;
+}
+.focus-timer.over {
+  border-color: #ffb020;
+  color: #ffb020;
+}
+
+/* La fiche reste une feuille claire, lisible. */
+.focus-sheet {
+  border-radius: 22px;
+  overflow: hidden;
+  background: #fff;
+  color: #18120c;
+}
+.focus-video {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.focus-video iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 22px;
+  background: #000;
+}
+.focus-video-meta {
+  color: var(--f-soft);
+  font-size: 14px;
+}
+.focus-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #7be0a2;
+  font-weight: 800;
+  animation: focus-rise 0.4s ease both;
+}
+.focus-task {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+.focus-notes {
+  width: 100%;
+  padding: 16px;
+  border-radius: 18px;
+  border: 1.5px solid var(--f-line);
+  background: rgba(255, 243, 230, 0.04);
+  color: var(--f-text);
+  font: inherit;
+  font-size: 17px;
+  line-height: 1.6;
+  resize: vertical;
+}
+.focus-notes:focus {
+  outline: none;
+  border-color: #ffb020;
+}
+.focus-big-tip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+.focus-task .focus-sheet {
+  align-self: stretch;
+}
+
+/* Le quiz garde ses couleurs (cartes claires) sur le fond sombre. */
+.focus .pt-quiz,
+.focus .pt-card {
+  color: var(--pt-ink);
+}
+
+/* ---------- Pause : on respire */
+.focus-breathe {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: min(46vh, 340px);
+}
+.focus-breathe span {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 176, 32, 0.55), rgba(255, 107, 44, 0.15) 70%);
+  animation: focus-breathe 8s ease-in-out infinite;
+}
+.focus-breathe b {
+  position: relative;
+  font-size: 22px;
+}
+
+/* ---------- Fin */
+.focus-end {
+  position: relative;
+  margin-top: 6vh;
+  text-align: center;
+  overflow: hidden;
+  animation: focus-rise 0.5s cubic-bezier(0.2, 1, 0.3, 1) both;
+}
+.focus-end .focus-actions {
+  justify-content: center;
+}
+.focus-end p {
+  color: var(--f-soft);
+  font-weight: 600;
+}
+.focus-confetti i {
+  position: absolute;
+  top: -10px;
+  left: calc(var(--i) * 7.2%);
+  width: 8px;
+  height: 14px;
+  border-radius: 2px;
+  background: hsl(calc(var(--i) * 27 + 20) 95% 60%);
+  animation: focus-fall 1.8s calc(var(--i) * 70ms) cubic-bezier(0.3, 0.6, 0.5, 1) both;
+}
+
+@keyframes focus-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@keyframes focus-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+}
+@keyframes focus-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+}
+@keyframes focus-pulse {
+  50% {
+    box-shadow:
+      0 4px 0 #a53d10,
+      0 0 0 8px rgba(255, 107, 44, 0.25);
+  }
+}
+@keyframes focus-breathe {
+  0%,
+  100% {
+    transform: scale(0.7);
+  }
+  50% {
+    transform: scale(1.35);
+  }
+}
+@keyframes focus-fall {
+  to {
+    transform: translateY(240px) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+/* Téléphone en paysage (vidéo) : la vidéo prend toute la hauteur. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .focus-bar {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+  .focus-step-head p {
+    display: none;
+  }
+  .focus-video iframe {
+    height: calc(100dvh - 150px);
+    width: auto;
+    max-width: 100%;
+    align-self: center;
+  }
+}
+@media (max-width: 760px) {
+  .focus-card {
+    padding: 20px 18px;
+    border-radius: 24px;
+  }
+  .focus-step-head {
+    flex-wrap: wrap;
+  }
+  .focus-step-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .focus-step-foot .focus-btn.primary {
+    flex: 1;
+    justify-content: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .focus *,
+  .focus *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

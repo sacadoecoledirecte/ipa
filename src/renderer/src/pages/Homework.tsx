@@ -19,7 +19,7 @@ import { useToast } from '../components/Toasts'
 import { DoneCheck, Empty, ErrorNote, OfflineNote, PageHeader, Segmented, Spinner, SubjectDot, subjectVars } from '../components/ui'
 import { useApp } from '../lib/context'
 import { addDays, capitalize, countdown, dayMonth, daysUntil, errorMessage, longDay, plural, relativeDay, ymd } from '../lib/format'
-import { api, useResource } from '../lib/hooks'
+import { api, isReadOnly, useResource } from '../lib/hooks'
 import { uuid } from '../../../core/util'
 import { SiteTestCard, SiteTodoCard } from '../components/SiteCards'
 import { lineKey, siteTodos, upcomingSiteTests, useSiteDone, useTeacherSites, type SiteTestItem, type SiteTodo } from '../lib/teacherSite'
@@ -236,7 +236,7 @@ function Upcoming({ view, setView }: { view: View; setView: (v: View) => void })
         </button>
       </PageHeader>
 
-      <TaskComposer subjects={subjects} autoFocus={params.newTask === '1'} onAdd={(t) => void saveTask(t)} />
+      {!isReadOnly() && <TaskComposer subjects={subjects} autoFocus={params.newTask === '1'} onAdd={(t) => void saveTask(t)} />}
 
       <div className="toolbar">
         <Segmented<Filter>
@@ -413,7 +413,7 @@ function HomeworkCard({
               </span>
             )}
             {h.done && <span className="pill pill-ok">Fait</span>}
-            {h.isTest && (
+            {h.isTest && !isReadOnly() && (
               <button className="link-btn hw-revise" onClick={() => navigate('revisions', { testId: String(h.id) })}>
                 <Sparkles size={13} /> Réviser avec l’IA
               </button>
@@ -516,12 +516,14 @@ function DayByDay({ view, setView, initialDate }: { view: View; setView: (v: Vie
                 <div className="hw-card-title">
                   <span className="hw-subject">{e.subject}</span>
                   {e.isTest && <span className="pill pill-danger">Contrôle</span>}
-                  <button
-                    className="link-btn hw-revise"
-                    onClick={() => navigate('revisions', { subject: e.subject, subjectCode: e.subjectCode })}
-                  >
-                    <Sparkles size={13} /> Réviser ce cours
-                  </button>
+                  {!isReadOnly() && (
+                    <button
+                      className="link-btn hw-revise"
+                      onClick={() => navigate('revisions', { subject: e.subject, subjectCode: e.subjectCode })}
+                    >
+                      <Sparkles size={13} /> Réviser ce cours
+                    </button>
+                  )}
                 </div>
                 {e.teacher && <div className="hw-card-meta">{e.teacher}</div>}
               </div>

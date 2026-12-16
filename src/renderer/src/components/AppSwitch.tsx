@@ -8,18 +8,23 @@ import { BookOpen, GraduationCap } from 'lucide-react'
 export function AppSwitch({
   side,
   school,
-  onSame
+  onSame,
+  ecoleHref = '/ecole'
 }: {
   /** Le côté affiché. */
   side: 'fiches' | 'ecole'
   school: 'ed' | 'pronote'
   /** Clic sur le côté déjà affiché (revenir à son accueil sans recharger). */
   onSame?: () => void
+  /** Adresse du côté « école » : l'appli (/ecole), ou l'aperçu EcoleDirecte en lecture seule (/apercu). */
+  ecoleHref?: string
 }): ReactNode {
   const same = (target: 'fiches' | 'ecole') => (e: MouseEvent) => {
-    if (target !== side || !onSame) return
-    e.preventDefault()
-    onSame()
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+    if (target === side && onSame) {
+      e.preventDefault()
+      onSame()
+    }
   }
   return (
     <nav className="app-switch" aria-label="Fiches de révision ou mon école">
@@ -27,7 +32,7 @@ export function AppSwitch({
         <BookOpen size={16} />
         <span>Révisions</span>
       </a>
-      <a href="/ecole" className={side === 'ecole' ? 'on' : ''} aria-current={side === 'ecole' ? 'page' : undefined} onClick={same('ecole')}>
+      <a href={ecoleHref} className={side === 'ecole' ? 'on' : ''} aria-current={side === 'ecole' ? 'page' : undefined} onClick={same('ecole')}>
         <GraduationCap size={16} />
         <span>{school === 'pronote' ? 'Pronote' : 'EcoleDirecte'}</span>
       </a>

@@ -9,6 +9,8 @@
 import type { ReactNode } from 'react'
 import {
   BookA,
+  Plus,
+  X,
   Brain,
   CalendarClock,
   CheckCheck,
@@ -28,10 +30,12 @@ import {
   TriangleAlert,
   Workflow
 } from 'lucide-react'
-import { blockTitle, exerciseStarts, ficheBlocks, ROMAN, splitMarkdown } from '../../../shared/fiche'
+import { blockTitle, defaultTitle, exerciseStarts, ficheBlocks, ROMAN, splitMarkdown } from '../../../shared/fiche'
 import type { FicheBlock, FicheContent, RevisionDoc } from '../../../shared/types'
 import logo from '../assets/logo.png'
 import { longDay } from '../lib/format'
+import { mediaUrl } from '../lib/media'
+import { Add, Del, T, useBlockEdit, type EditPath } from './ficheEdit'
 import { Markdown, Md } from './Markdown'
 import { subjectVars } from './ui'
 
@@ -79,15 +83,17 @@ const ICON: Record<Tone, ReactNode> = {
 }
 
 /** Un encadré : pictogramme + nom (même couleur pour le même type, sur toutes les fiches). */
-function Box({ tone, title, kicker, children }: { tone: Tone; title?: string; kicker?: string; children: ReactNode }): ReactNode {
+function Box({ tone, title, kicker, edit, children }: { tone: Tone; title?: string; kicker?: ReactNode; edit?: { v: string; at: EditPath; ph: string }; children: ReactNode }): ReactNode {
+  const ed = useBlockEdit()
+  const editable = !!ed && !!edit
   return (
     <section className={`fs-block fs-${tone}`}>
-      {title && (
+      {(title || editable) && (
         <h2 className="fs-block-title">
           <span className="fs-icon">{ICON[tone]}</span>
           <span className="fs-block-names">
             {kicker && <span className="fs-block-kicker">{kicker}</span>}
-            <Md text={title} />
+            {editable ? <T v={edit.v} at={edit.at} ph={edit.ph} /> : <Md text={title!} />}
           </span>
         </h2>
       )}
@@ -96,12 +102,19 @@ function Box({ tone, title, kicker, children }: { tone: Tone; title?: string; ki
   )
 }
 
-function Points({ items }: { items: string[] }): ReactNode {
+/** Titre d'un encadré : celui de la fiche, sinon le titre par défaut du type (affiché en aide dans l'éditeur). */
+function titled(b: FicheBlock & { title: string }): { title: string; edit: { v: string; at: EditPath; ph: string } } {
+  return { title: blockTitle(b), edit: { v: b.title, at: ['title'], ph: defaultTitle(b.type) || 'Titre (facultatif)' } }
+}
+
+function Points({ items, at = ['items'] }: { items: string[]; at?: EditPath }): ReactNode {
+  const ed = useBlockEdit()
+  const shown = ed && !items.length ? [''] : items
   return (
     <ul className="fs-points">
-      {items.map((p, k) => (
+      {shown.map((p, k) => (
         <li key={k}>
-          <Md text={p} />
+          <T v={p} at={[...at, k]} ph="Un point à retenir (Entrée : point suivant)" item={{ list: at, i: k }} />
         </li>
       ))}
     </ul>
@@ -120,7 +133,9 @@ function WriteLines({ n }: { n: number }): ReactNode {
 }
 
 function Table({ columns, rows }: { columns: string[]; rows: string[][] }): ReactNode {
+  const ed = useBlockEdit()
   const cols = columns.length ? columns : (rows[0] ?? []).map(() => '')
+  if (ed) return <EditTable columns={cols} rows={rows} />
   return (
     <div className="fs-table-wrap">
       <table className="fs-table">
@@ -151,10 +166,76 @@ function Table({ columns, rows }: { columns: string[]; rows: string[][] }): Reac
   )
 }
 
+/** Tableau dans l'éditeur : chaque case se modifie ; + ligne, + colonne, et × pour en enlever. */
+function EditTable({ columns, rows }: { columns: string[]; rows: string[][] }): ReactNode {
+  const ed = useBlockEdit()!
+  const width = Math.max(1, columns.length)
+  const addCol = (): void => {
+    ed.set(['columns'], [...columns, ''])
+    ed.set(['rows'], rows.map((r) => [...r, ...Array(Math.max(0, width - r.length)).fill(''), '']))
+  }
+  const delCol = (k: number): void => {
+    if (width <= 1) return
+    ed.set(['columns'], columns.filter((_, i) => i !== k))
+    ed.set(['rows'], rows.map((r) => r.filter((_, i) => i !== k)))
+  }
+  return (
+    <div className="fs-table-wrap edit-table">
+      <table className="fs-table">
+        <thead>
+          <tr>
+            {Array.from({ length: width }, (_, k) => (
+              <th key={k}>
+                <T v={columns[k] ?? ''} at={['columns', k]} ph={`Colonne ${k + 1}`} />
+                {width > 1 && (
+                  <button type="button" className="edit-del" title="Enlever cette colonne" aria-label="Enlever cette colonne" onMouseDown={(e) => e.preventDefault()} onClick={() => delCol(k)}>
+                    <X size={13} />
+                  </button>
+                )}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, i) => (
+            <tr key={i}>
+              {Array.from({ length: width }, (_, k) => (
+                <td key={k}>
+                  <T v={r[k] ?? ''} at={['rows', i, k]} ph="…" />
+                  {k === width - 1 && <Del at={['rows']} i={i} label="Enlever cette ligne" />}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <span className="edit-adds">
+        <Add at={['rows']} make={() => Array(width).fill('')} label="Ligne" />
+        <button type="button" className="edit-add" onMouseDown={(e) => e.preventDefault()} onClick={addCol}>
+          <Plus size={14} /> Colonne
+        </button>
+      </span>
+    </div>
+  )
+}
+
 /** Texte à apprendre : une ligne par vers, numéros tous les 5 vers (si le texte est long). */
 function Excerpt({ lines }: { lines: string[] }): ReactNode {
+  const ed = useBlockEdit()
   const counted = lines.filter(Boolean).length >= 6
   let n = 0
+  if (ed)
+    return (
+      <div className="fs-lines edit-lines">
+        {(lines.length ? lines : ['']).map((l, i) => (
+          <div key={i} className="fs-line">
+            <span>
+              <T v={l} at={['lines', i]} ph="Un vers, une ligne (Entrée : ligne suivante ; ligne vide : nouvelle strophe)" item={{ list: ['lines'], i }} />
+            </span>
+          </div>
+        ))}
+      </div>
+    )
   return (
     <div className={`fs-lines${counted ? ' counted' : ''}`}>
       {lines.map((l, i) => {
@@ -173,120 +254,157 @@ function Excerpt({ lines }: { lines: string[] }): ReactNode {
   )
 }
 
+/** Illustration de la banque (image ou schéma), avec sa légende et son crédit. */
+function Figure({ b }: { b: Extract<FicheBlock, { type: 'figure' }> }): ReactNode {
+  const ed = useBlockEdit()
+  return (
+    <figure className={`fs-figure ${b.taille}`}>
+      <img src={mediaUrl(b.media)} alt={b.legende ? b.legende.replace(/[*`]/g, '') : 'Illustration'} loading="lazy" decoding="async" />
+      {(b.legende || b.credit || ed) && (
+        <figcaption>
+          {(b.legende || ed) && (
+            <span className="fs-figure-legend">
+              <T v={b.legende} at={['legende']} ph="Légende (facultative)" />
+            </span>
+          )}
+          {(b.credit || ed) && (
+            <small className="fs-figure-credit">
+              <T v={b.credit} at={['credit']} ph="Crédit : source, auteur (facultatif)" plain />
+            </small>
+          )}
+        </figcaption>
+      )}
+    </figure>
+  )
+}
+
 function Block({ b, start, compact }: { b: FicheBlock; start: number; compact: boolean }): ReactNode {
+  const ed = useBlockEdit()
   switch (b.type) {
     case 'partie':
       return (
         <header className="fs-part">
-          {b.subtitle && <span className="fs-part-sub">{b.subtitle}</span>}
+          {(b.subtitle || ed) && (
+            <span className="fs-part-sub">
+              <T v={b.subtitle} at={['subtitle']} ph="Sur-titre (Partie 1, Mouvement 2…)" plain />
+            </span>
+          )}
           <h2 className="fs-part-title">
-            <Md text={b.title} />
+            <T v={b.title} at={['title']} ph="Titre de la partie" />
           </h2>
         </header>
       )
     case 'retenir':
       return (
-        <Box tone="key" title={blockTitle(b)}>
+        <Box tone="key" {...titled(b)}>
           <Points items={b.items} />
         </Box>
       )
     case 'texte':
       return (
         <section className="fs-prose">
-          {b.title && (
+          {(b.title || ed) && (
             <h3 className="fs-prose-title">
-              <Md text={b.title} />
+              <T v={b.title} at={['title']} ph="Titre (facultatif)" />
             </h3>
           )}
-          {b.text
-            .split(/\n\s*\n/)
-            .filter((p) => p.trim())
-            .map((p, i) => (
-              <p key={i}>
-                <Md text={p.trim()} />
-              </p>
-            ))}
+          {ed ? (
+            <T v={b.text} at={['text']} ph="Le cours (Entrée : nouveau paragraphe)" multi />
+          ) : (
+            b.text
+              .split(/\n\s*\n/)
+              .filter((p) => p.trim())
+              .map((p, i) => (
+                <p key={i}>
+                  <Md text={p.trim()} />
+                </p>
+              ))
+          )}
         </section>
       )
     case 'liste':
       return (
-        <Box tone="lesson" title={b.title}>
+        <Box tone="lesson" title={b.title} edit={{ v: b.title, at: ['title'], ph: 'Titre (facultatif)' }}>
           <Points items={b.items} />
         </Box>
       )
     case 'definitions':
       return (
-        <Box tone="def" title={blockTitle(b)}>
+        <Box tone="def" {...titled(b)}>
           <dl className="fs-defs">
-            {b.items.map((n, i) => (
+            {(ed && !b.items.length ? [{ term: '', definition: '' }] : b.items).map((n, i) => (
               <div key={i} className="fs-def-item">
-                {n.term && (
+                {(n.term || ed) && (
                   <dt>
-                    <Md text={n.term} />
+                    <T v={n.term} at={['items', i, 'term']} ph="Mot" />
                   </dt>
                 )}
                 <dd>
-                  <Md text={n.definition} />
+                  <T v={n.definition} at={['items', i, 'definition']} ph="Sa définition (Entrée : définition suivante)" item={{ list: ['items'], i, field: 'term', make: () => ({ term: '', definition: '' }) }} />
                 </dd>
+                <Del at={['items']} i={i} />
               </div>
             ))}
           </dl>
+          <Add at={['items']} make={() => ({ term: '', definition: '' })} label="Définition" />
         </Box>
       )
     case 'propriete':
       return (
         <section className="fs-prop">
           <div className="fs-prop-head">
-            <span className="fs-prop-label">{b.label || 'Propriété'}</span>
-            {b.title && <Md text={b.title} />}
+            <span className="fs-prop-label">{ed ? <T v={b.label} at={['label']} ph="Propriété" plain /> : b.label || 'Propriété'}</span>
+            {(b.title || ed) && <T v={b.title} at={['title']} ph="Nom (facultatif)" />}
           </div>
-          {b.text && (
+          {(b.text || ed) && (
             <div className="fs-prop-text">
-              <Md text={b.text} />
+              <T v={b.text} at={['text']} ph="L’énoncé à connaître" />
             </div>
           )}
-          {b.example && (
+          {(b.example || ed) && (
             <div className="fs-example">
               <span className="fs-example-label">Exemple</span>
-              <Md text={b.example} />
+              <T v={b.example} at={['example']} ph="Un exemple (facultatif)" />
             </div>
           )}
         </section>
       )
     case 'formules':
       return (
-        <Box tone="formula" title={blockTitle(b)}>
+        <Box tone="formula" {...titled(b)}>
           <div className={`fs-formula-grid${b.items.length > 1 && b.items.every((f) => f.formula.length <= 34 && f.legend.length <= 110) ? ' two' : ''}`}>
-            {b.items.map((f, i) => (
+            {(ed && !b.items.length ? [{ formula: '', legend: '' }] : b.items).map((f, i) => (
               <div key={i} className="fs-formula-card">
                 <span className="fs-formula-main">
-                  <Md text={f.formula} />
+                  <T v={f.formula} at={['items', i, 'formula']} ph="La formule" />
                 </span>
-                {f.legend && (
+                {(f.legend || ed) && (
                   <span className="fs-formula-legend">
-                    <Md text={f.legend} />
+                    <T v={f.legend} at={['items', i, 'legend']} ph="Ce que veut dire chaque lettre" item={{ list: ['items'], i, field: 'formula', make: () => ({ formula: '', legend: '' }) }} />
                   </span>
                 )}
+                <Del at={['items']} i={i} />
               </div>
             ))}
           </div>
+          <Add at={['items']} make={() => ({ formula: '', legend: '' })} label="Formule" />
         </Box>
       )
     case 'methode':
       return (
-        <Box tone="method" title={b.title || 'Méthode'} kicker={b.title ? 'Méthode' : undefined}>
+        <Box tone="method" title={b.title || 'Méthode'} kicker={b.title || ed ? 'Méthode' : undefined} edit={{ v: b.title, at: ['title'], ph: 'Nom de la méthode (facultatif)' }}>
           <ol className="fs-steps">
-            {b.steps.map((s, k) => (
+            {(ed && !b.steps.length ? [''] : b.steps).map((s, k) => (
               <li key={k}>
                 <span className="fs-n">{k + 1}</span>
-                <Md text={s} />
+                <T v={s} at={['steps', k]} ph="Une étape (Entrée : étape suivante)" item={{ list: ['steps'], i: k }} />
               </li>
             ))}
           </ol>
-          {b.example && (
+          {(b.example || ed) && (
             <div className="fs-example">
               <span className="fs-example-label">Exemple</span>
-              <Md text={b.example} />
+              <T v={b.example} at={['example']} ph="Un exemple (facultatif)" />
             </div>
           )}
         </Box>
@@ -298,104 +416,120 @@ function Block({ b, start, compact }: { b: FicheBlock; start: number; compact: b
             <span className="fs-icon">
               <ClipboardCheck size={17} />
             </span>
-            <Md text={b.title || 'Exemple'} />
+            {ed ? <T v={b.title} at={['title']} ph="Exemple" /> : <Md text={b.title || 'Exemple'} />}
           </h2>
-          {b.statement && (
+          {(b.statement || ed) && (
             <div className="fs-solved-q">
-              <Md text={b.statement} />
+              <T v={b.statement} at={['statement']} ph="L’énoncé" />
             </div>
           )}
-          {b.solution && (
+          {(b.solution || ed) && (
             <div className="fs-solved-a">
               <span className="fs-example-label">Solution</span>
-              <Md text={b.solution} />
+              <T v={b.solution} at={['solution']} ph="La solution rédigée" />
             </div>
           )}
         </section>
       )
     case 'tableau':
       return (
-        <Box tone="memo" title={blockTitle(b)}>
+        <Box tone="memo" {...titled(b)}>
           <Table columns={b.columns} rows={b.rows} />
         </Box>
       )
     case 'chronologie':
       return (
-        <Box tone="time" title={blockTitle(b)}>
+        <Box tone="time" {...titled(b)}>
           <ol className="fs-timeline">
-            {b.items.map((e, i) => (
+            {(ed && !b.items.length ? [{ date: '', event: '' }] : b.items).map((e, i) => (
               <li key={i}>
                 <span className="fs-time-date">
-                  <Md text={e.date} />
+                  <T v={e.date} at={['items', i, 'date']} ph="Date" />
                 </span>
                 <span className="fs-time-event">
-                  <Md text={e.event} />
+                  <T v={e.event} at={['items', i, 'event']} ph="Ce qui s’est passé (Entrée : date suivante)" item={{ list: ['items'], i, field: 'date', make: () => ({ date: '', event: '' }) }} />
                 </span>
+                <Del at={['items']} i={i} />
               </li>
             ))}
           </ol>
+          <Add at={['items']} make={() => ({ date: '', event: '' })} label="Date" />
         </Box>
       )
     case 'analyse':
       return (
-        <Box tone="analyse" title={blockTitle(b)}>
+        <Box tone="analyse" {...titled(b)}>
           <div className="fs-analysis">
             <div className="fs-analysis-head">
               <span>Citation</span>
               <span>Procédé</span>
               <span>Interprétation</span>
             </div>
-            {b.items.map((a, i) => (
+            {(ed && !b.items.length ? [{ quote: '', device: '', meaning: '' }] : b.items).map((a, i) => (
               <div key={i} className="fs-analysis-row">
                 <span className="fs-quote-text">
-                  {a.quote && (
-                    <>
-                      «&nbsp;
-                      <Md text={a.quote} />
-                      &nbsp;»
-                    </>
+                  {ed ? (
+                    <T v={a.quote} at={['items', i, 'quote']} ph="Citation" />
+                  ) : (
+                    a.quote && (
+                      <>
+                        «&nbsp;
+                        <Md text={a.quote} />
+                        &nbsp;»
+                      </>
+                    )
                   )}
                 </span>
                 <span className="fs-device">
-                  <Md text={a.device} />
+                  <T v={a.device} at={['items', i, 'device']} ph="Procédé" />
                 </span>
                 <span>
-                  <Md text={a.meaning} />
+                  <T v={a.meaning} at={['items', i, 'meaning']} ph="Interprétation (Entrée : ligne suivante)" item={{ list: ['items'], i, field: 'quote', make: () => ({ quote: '', device: '', meaning: '' }) }} />
+                  <Del at={['items']} i={i} />
                 </span>
               </div>
             ))}
           </div>
+          <Add at={['items']} make={() => ({ quote: '', device: '', meaning: '' })} label="Ligne" />
         </Box>
       )
     case 'citation':
       return (
         <figure className="fs-citation">
           <blockquote>
-            <Md text={b.text} />
+            <T v={b.text} at={['text']} ph="La citation" />
           </blockquote>
-          {b.author && <figcaption>— {b.author}</figcaption>}
-          {b.comment && (
+          {(b.author || ed) && (
+            <figcaption>
+              — <T v={b.author} at={['author']} ph="Auteur" plain />
+            </figcaption>
+          )}
+          {(b.comment || ed) && (
             <p className="fs-citation-comment">
-              <Md text={b.comment} />
+              <T v={b.comment} at={['comment']} ph="Ce qu’elle montre (facultatif)" />
             </p>
           )}
         </figure>
       )
     case 'extrait':
       return (
-        <Box tone="extrait" title={blockTitle(b)}>
-          {b.author && <p className="fs-extrait-author">{b.author}</p>}
+        <Box tone="extrait" {...titled(b)}>
+          {(b.author || ed) && (
+            <p className="fs-extrait-author">
+              <T v={b.author} at={['author']} ph="Auteur, œuvre (facultatif)" plain />
+            </p>
+          )}
           <Excerpt lines={b.lines} />
         </Box>
       )
     case 'etapes': {
-      const inline = b.steps.length >= 2 && b.steps.length <= 4 && b.steps.every((s) => s.length <= 38)
+      const inline = !ed && b.steps.length >= 2 && b.steps.length <= 4 && b.steps.every((s) => s.length <= 38)
       return (
-        <Box tone="chain" title={blockTitle(b)}>
+        <Box tone="chain" {...titled(b)}>
           <ol className={`fs-chain-list${inline ? ' inline' : ''}`}>
-            {b.steps.map((s, i) => (
+            {(ed && !b.steps.length ? [''] : b.steps).map((s, i) => (
               <li key={i}>
-                <Md text={s} />
+                <T v={s} at={['steps', i]} ph="Une étape (Entrée : étape suivante)" item={{ list: ['steps'], i }} />
               </li>
             ))}
           </ol>
@@ -404,20 +538,21 @@ function Block({ b, start, compact }: { b: FicheBlock; start: number; compact: b
     }
     case 'plan':
       return (
-        <Box tone="plan" title={blockTitle(b)}>
+        <Box tone="plan" {...titled(b)}>
           <ol className="fs-plan-list">
-            {b.parts.map((p, i) => (
+            {(ed && !b.parts.length ? [{ title: '', points: [] }] : b.parts).map((p, i) => (
               <li key={i}>
                 <div className="fs-plan-part">
                   <span className="fs-n fs-roman">{ROMAN[i] ?? i + 1}</span>
-                  <Md text={p.title} />
+                  <T v={p.title} at={['parts', i, 'title']} ph="Grande partie" />
+                  <Del at={['parts']} i={i} label="Enlever cette partie" />
                 </div>
-                {p.points.length > 0 && (
+                {(p.points.length > 0 || ed) && (
                   <ol className="fs-plan-points">
-                    {p.points.map((pt, k) => (
+                    {(ed && !p.points.length ? [''] : p.points).map((pt, k) => (
                       <li key={k}>
                         <span className="fs-plan-letter">{String.fromCharCode(65 + k)}.</span>
-                        <Md text={pt} />
+                        <T v={pt} at={['parts', i, 'points', k]} ph="Sous-partie (Entrée : suivante)" item={{ list: ['parts', i, 'points'], i: k }} />
                       </li>
                     ))}
                   </ol>
@@ -425,72 +560,90 @@ function Block({ b, start, compact }: { b: FicheBlock; start: number; compact: b
               </li>
             ))}
           </ol>
+          <Add at={['parts']} make={() => ({ title: '', points: [] })} label="Partie" />
         </Box>
       )
     case 'carte':
       return (
-        <Box tone="map" title={b.center || 'Carte mentale'} kicker={b.center ? 'Carte mentale' : undefined}>
+        <Box tone="map" title={b.center || 'Carte mentale'} kicker={b.center || ed ? 'Carte mentale' : undefined} edit={{ v: b.center, at: ['center'], ph: 'Le thème au centre' }}>
           <div className="fs-map-grid">
-            {b.branches.map((br, i) => (
+            {(ed && !b.branches.length ? [{ title: '', items: [] }] : b.branches).map((br, i) => (
               <div key={i} className={`fs-branch fs-branch-${i % 8}`}>
                 <span className="fs-branch-title">
-                  <Md text={br.title} />
+                  <T v={br.title} at={['branches', i, 'title']} ph="Branche" />
+                  <Del at={['branches']} i={i} label="Enlever cette branche" />
                 </span>
-                <Points items={br.items} />
+                <Points items={br.items} at={['branches', i, 'items']} />
               </div>
             ))}
           </div>
+          <Add at={['branches']} make={() => ({ title: '', items: [] })} label="Branche" />
         </Box>
       )
     case 'code':
       return (
-        <Box tone="code" title={blockTitle(b)} kicker={b.language || undefined}>
+        <Box tone="code" {...titled(b)} kicker={ed ? <T v={b.language} at={['language']} ph="Langage" plain /> : b.language || undefined}>
           <pre className="fs-code-pre">
-            <code>{b.code}</code>
+            <code>
+              <T v={b.code} at={['code']} ph="Le programme" plain />
+            </code>
           </pre>
-          {b.explanation && (
+          {(b.explanation || ed) && (
             <div className="fs-code-explain">
-              <Md text={b.explanation} />
+              <T v={b.explanation} at={['explanation']} ph="Ce qu’il fait (facultatif)" />
             </div>
           )}
         </Box>
       )
     case 'attention':
       return (
-        <Box tone="warn" title={blockTitle(b)}>
+        <Box tone="warn" {...titled(b)}>
           <Points items={b.items} />
         </Box>
       )
     case 'astuce':
       return (
-        <Box tone="tip" title={blockTitle(b)}>
+        <Box tone="tip" {...titled(b)}>
           <Points items={b.items} />
         </Box>
       )
     case 'encadre':
       return (
-        <Box tone="callout" title={b.label || 'À savoir'}>
+        <Box tone="callout" title={b.label || 'À savoir'} edit={{ v: b.label, at: ['label'], ph: 'À savoir' }}>
           <div className="fs-callout-text">
-            <Md text={b.text} />
+            <T v={b.text} at={['text']} ph="L’idée à mettre en avant" />
           </div>
         </Box>
       )
     case 'exercices':
       return (
-        <Box tone="train" title={blockTitle(b)}>
+        <Box tone="train" {...titled(b)}>
           <ol className="fs-questions">
-            {b.items.map((q, i) => (
+            {(ed && !b.items.length ? [{ question: '', answer: '' }] : b.items).map((q, i) => (
               <li key={i}>
                 <span className="fs-n">{start + i}</span>
-                <Md text={q.question} />
+                <T v={q.question} at={['items', i, 'question']} ph="La question (Entrée : question suivante)" item={{ list: ['items'], i, field: 'question', make: () => ({ question: '', answer: '' }) }} />
+                {ed && (
+                  <span className="edit-answer">
+                    <span className="fs-example-label">Réponse (dans le corrigé)</span>
+                    <T v={q.answer} at={['items', i, 'answer']} ph="La réponse attendue" />
+                  </span>
+                )}
+                <Del at={['items']} i={i} />
                 {compact && <WriteLines n={2} />}
               </li>
             ))}
           </ol>
+          <Add at={['items']} make={() => ({ question: '', answer: '' })} label="Question" />
         </Box>
       )
+    case 'figure':
+      return <Figure b={b} />
   }
 }
+
+/** Un bloc de fiche, dessiné comme pour les élèves (l'éditeur de la page /admin l'entoure de son contexte). */
+export { Block as FicheBlockView }
 
 function Blocks({ f, compact }: { f: FicheContent; compact: boolean }): ReactNode {
   const list = ficheBlocks(f)

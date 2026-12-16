@@ -2,31 +2,112 @@
 // - HeroArt : la grande scène de l'accueil (le sac Sacado, des livres, un crayon) ;
 // - Spot : petites illustrations des sections (idée, cible, minuteur, cadenas, livres, notes, calendrier, vidéo) ;
 // - SubjectArt : le visuel d'une matière (sa couleur, son pictogramme), et subjectColor pour ses cartes.
+//   Couleur et icônes peuvent être choisies depuis la page /admin (une icône de la liste ICONES, un emoji ou
+//   une image) ; sinon, celles prévues ici pour chaque matière.
 
 import type { ReactNode } from 'react'
 import {
+  Activity,
   Atom,
+  Award,
+  Banknote,
+  Binary,
+  Bird,
+  BookMarked,
   BookOpen,
+  Bot,
+  Brain,
+  Briefcase,
+  Brush,
+  Bug,
+  Building2,
   Calculator,
+  Camera,
+  Castle,
   ChartLine,
+  ChefHat,
+  Church,
+  Clapperboard,
   Code2,
+  Coins,
+  Compass,
+  Cpu,
+  Crown,
+  Database,
   Dna,
+  Drama,
+  Droplets,
+  Dumbbell,
+  Earth,
+  Factory,
   Feather,
+  Film,
+  Flag,
   FlaskConical,
+  Gavel,
   Globe2,
+  GraduationCap,
+  Guitar,
+  Handshake,
+  Headphones,
+  Heart,
+  HeartPulse,
+  Hourglass,
+  Infinity as InfinityIcon,
   Landmark,
   Languages,
   Leaf,
+  Library,
+  Lightbulb,
   type LucideIcon,
+  Magnet,
   Map as MapIcon,
+  Medal,
+  Megaphone,
   MessageCircle,
+  Mic,
+  Microscope,
+  Monitor,
+  Mountain,
+  Music,
+  Network,
+  Newspaper,
+  NotebookPen,
+  Orbit,
+  Palette,
+  Percent,
   PenLine,
+  Pi,
+  Plane,
+  Puzzle,
+  Pyramid,
+  Recycle,
+  Rocket,
+  Ruler,
   Scale,
   Scroll,
+  Shapes,
+  Shield,
   Sigma,
   Sparkles,
-  Telescope
+  Sprout,
+  Star,
+  Stethoscope,
+  Sun,
+  Swords,
+  Telescope,
+  Terminal,
+  Thermometer,
+  TreePine,
+  Trophy,
+  Users,
+  Variable,
+  Vote,
+  Wind,
+  Wrench,
+  Zap
 } from 'lucide-react'
+import type { LibIcone, LibMatiere } from '../../../shared/library'
 
 const INK = '#18120c'
 const CREAM = '#fff8ef'
@@ -43,10 +124,27 @@ export const PASTELS = {
 } as const
 export type Pastel = keyof typeof PASTELS
 
+/** Les pictogrammes qu'on peut choisir pour une matière (page /admin), par leur nom. */
+export const ICONES: Record<string, LucideIcon> = {
+  Sigma, Calculator, Pi, Percent, Variable, InfinityIcon, Shapes, Ruler, Compass, ChartLine,
+  FlaskConical, Atom, Microscope, Dna, Leaf, Sprout, TreePine, Bug, Bird, Magnet, Zap, Thermometer, Droplets, Wind, Sun, Orbit, Telescope, Rocket,
+  Globe2, Earth, MapIcon, Mountain, Landmark, Scroll, Castle, Pyramid, Crown, Swords, Shield, Flag, Hourglass,
+  Scale, Gavel, Vote, Handshake, Users, Newspaper, Megaphone, Church,
+  Feather, PenLine, NotebookPen, BookOpen, BookMarked, Library, Drama, Languages, MessageCircle, Mic,
+  Code2, Terminal, Binary, Cpu, Database, Network, Bot, Monitor, Wrench, Factory,
+  Coins, Banknote, Briefcase, Building2,
+  Palette, Brush, Camera, Film, Clapperboard, Music, Guitar, Headphones,
+  Dumbbell, Trophy, Medal, Activity, HeartPulse, Stethoscope, Heart, ChefHat, Plane,
+  GraduationCap, Lightbulb, Brain, Puzzle, Star, Award, Sparkles, Recycle
+}
+
 interface SubjectLook {
   color: Pastel
   icon: LucideIcon
   icon2: LucideIcon
+  /** Icônes choisies depuis la page /admin (emoji ou image, ou un pictogramme de la liste). */
+  custom?: LibIcone
+  custom2?: LibIcone
 }
 
 const LOOKS: Record<string, SubjectLook> = {
@@ -67,23 +165,55 @@ const LOOKS: Record<string, SubjectLook> = {
   anglais: { color: 'lilac', icon: Languages, icon2: MessageCircle },
   espagnol: { color: 'pink', icon: MessageCircle, icon2: Languages },
   allemand: { color: 'lemon', icon: Languages, icon2: MessageCircle },
-  emc: { color: 'sky', icon: Scale, icon2: Landmark }
+  emc: { color: 'sky', icon: Scale, icon2: Landmark },
+  hlp: { color: 'lilac', icon: Brain, icon2: Feather },
+  si: { color: 'sky', icon: Wrench, icon2: Cpu },
+  llcer: { color: 'pink', icon: Languages, icon2: BookOpen },
+  llca: { color: 'lemon', icon: Scroll, icon2: Landmark },
+  arts: { color: 'pink', icon: Palette, icon2: Music },
+  'biologie-ecologie': { color: 'mint', icon: Sprout, icon2: Bird },
+  eppcs: { color: 'peach', icon: Dumbbell, icon2: Trophy }
 }
 
 const FALLBACK: SubjectLook = { color: 'peach', icon: BookOpen, icon2: Sparkles }
 
-export function subjectLook(id: string): SubjectLook {
-  return LOOKS[id] ?? FALLBACK
+/** Ce qu'il faut pour dessiner une matière : son identifiant, et ce qui a été choisi pour elle en ligne. */
+type MatiereLook = Pick<LibMatiere, 'id'> & Partial<Pick<LibMatiere, 'couleur' | 'icone' | 'icone2'>>
+
+export function subjectLook(m: string | MatiereLook): SubjectLook {
+  const o = typeof m === 'string' ? { id: m } : m
+  const base = LOOKS[o.id] ?? FALLBACK
+  const lucide = (i: LibIcone | undefined): LucideIcon | undefined => (i && 'lucide' in i ? ICONES[i.lucide] : undefined)
+  return {
+    color: o.couleur && o.couleur in PASTELS ? o.couleur : base.color,
+    icon: lucide(o.icone) ?? base.icon,
+    icon2: lucide(o.icone2) ?? base.icon2,
+    custom: o.icone && !('lucide' in o.icone) ? o.icone : undefined,
+    custom2: o.icone2 && !('lucide' in o.icone2) ? o.icone2 : undefined
+  }
 }
 
 /** Couleur d'une matière pour le fond de ses cartes : une variable CSS (pastel en clair, teinte sombre en sombre). */
-export function subjectColor(id: string): string {
-  return `var(--pt-${subjectLook(id).color})`
+export function subjectColor(m: string | MatiereLook): string {
+  return `var(--pt-${subjectLook(m).color})`
+}
+
+/** Une icône choisie en ligne : emoji ou image (les pictogrammes de la liste sont dessinés directement). */
+export function CustomIcon({ icone, size, className = '' }: { icone: LibIcone; size: number; className?: string }): ReactNode {
+  if ('emoji' in icone)
+    return (
+      <span className={`pt-custom-icon ${className}`} style={{ fontSize: size * 0.82, lineHeight: 1, width: size, height: size }} aria-hidden="true">
+        {icone.emoji}
+      </span>
+    )
+  if ('image' in icone) return <img className={`pt-custom-icon ${className}`} src={icone.image} width={size} height={size} alt="" aria-hidden="true" />
+  const Icon = ICONES[icone.lucide] ?? BookOpen
+  return <Icon className={className} size={size} />
 }
 
 /** Visuel d'une matière : une pastille de couleur, une forme, et son pictogramme. */
-export function SubjectArt({ id, size = 64 }: { id: string; size?: number }): ReactNode {
-  const look = subjectLook(id)
+export function SubjectArt({ id, m, size = 64 }: { id: string; m?: MatiereLook; size?: number }): ReactNode {
+  const look = subjectLook(m ?? id)
   const Icon = look.icon
   return (
     <span className="pt-art-subject" style={{ width: size, height: size, background: INK }} aria-hidden="true">
@@ -92,14 +222,18 @@ export function SubjectArt({ id, size = 64 }: { id: string; size?: number }): Re
         <path d="M6 46c6-10 18-12 26-6s20 6 26-2v26H6z" fill={PASTELS[look.color]} opacity=".9" />
         <path d="M13 13l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill={CREAM} />
       </svg>
-      <Icon className="pt-art-icon" size={size * 0.42} strokeWidth={2.2} color={CREAM} />
+      {look.custom ? (
+        <CustomIcon icone={look.custom} size={size * 0.46} className="pt-art-icon" />
+      ) : (
+        <Icon className="pt-art-icon" size={size * 0.42} strokeWidth={2.2} color={CREAM} />
+      )}
     </span>
   )
 }
 
 /** Grand pictogramme de matière pour une page (en-tête de la matière). */
-export function SubjectBanner({ id }: { id: string }): ReactNode {
-  const look = subjectLook(id)
+export function SubjectBanner({ id, m }: { id: string; m?: MatiereLook }): ReactNode {
+  const look = subjectLook(m ?? id)
   const A = look.icon
   const B = look.icon2
   return (
@@ -107,8 +241,20 @@ export function SubjectBanner({ id }: { id: string }): ReactNode {
       <circle cx="160" cy="58" r="48" fill={YELLOW} />
       <rect x="36" y="36" width="110" height="110" rx="34" fill={INK} transform="rotate(-6 91 91)" />
       <rect x="120" y="92" width="72" height="56" rx="20" fill={CREAM} stroke={INK} strokeWidth="4" transform="rotate(8 156 120)" />
-      <A x={58} y={56} size={66} color={CREAM} strokeWidth={2} />
-      <B x={137} y={101} size={38} color={INK} strokeWidth={2.4} />
+      {look.custom ? (
+        <foreignObject x={56} y={54} width={70} height={70}>
+          <CustomIcon icone={look.custom} size={70} />
+        </foreignObject>
+      ) : (
+        <A x={58} y={56} size={66} color={CREAM} strokeWidth={2} />
+      )}
+      {look.custom2 ? (
+        <foreignObject x={136} y={100} width={40} height={40}>
+          <CustomIcon icone={look.custom2} size={40} />
+        </foreignObject>
+      ) : (
+        <B x={137} y={101} size={38} color={INK} strokeWidth={2.4} />
+      )}
       <path d="M28 24l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill={INK} />
       <circle cx="204" cy="140" r="6" fill={INK} />
     </svg>

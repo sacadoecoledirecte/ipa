@@ -7,6 +7,7 @@ import { CommandPalette } from './components/CommandPalette'
 import { InstallBanner } from './components/InstallBanner'
 import { MiniWidget } from './components/MiniWidget'
 import { MobileTabBar, MobileTopBar } from './components/MobileNav'
+import { ReadOnlyBar } from './components/ReadOnlyBar'
 import { SectionTabs, Sidebar } from './components/Sidebar'
 import { ToastProvider } from './components/Toasts'
 import { Spinner } from './components/ui'
@@ -86,6 +87,8 @@ export default function App(): ReactNode {
   // Il y lit aussi un résumé des notes et du cahier de textes (gardé sur l'appareil) pour ses conseils
   // de révision ; si l'élève est venu du portail pour relier son école, on l'y ramène ensuite.
   useEffect(() => {
+    // Aperçu EcoleDirecte (copie en lecture seule) : l'école n'est pas reliée sur cet appareil.
+    if (api().readOnly) return
     if (auth.state === 'logged-in') {
       const provider = auth.account.provider === 'pronote' ? 'pronote' : 'ed'
       setSchool(provider)
@@ -338,6 +341,7 @@ function Layout({ page, params, settings }: { page: Page; params: Record<string,
         <main className="main">
           <div className="titlebar drag" />
           <MobileTopBar />
+          <ReadOnlyBar />
           <SectionTabs />
           <div className="page" key={`${page}-${JSON.stringify(params)}`}>
             {page === 'accueil' && <Dashboard />}

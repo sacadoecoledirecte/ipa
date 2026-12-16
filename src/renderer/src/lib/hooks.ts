@@ -6,6 +6,11 @@ export function api(): Window['ed'] {
   return window.ed
 }
 
+/** Aperçu EcoleDirecte (/apercu) : la copie d'un autre appareil, rien ne se modifie (apercuApi.ts). */
+export function isReadOnly(): boolean {
+  return !!window.ed?.readOnly
+}
+
 export interface Resource<T> {
   data: T | null
   loading: boolean

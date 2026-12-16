@@ -45,7 +45,7 @@ Papillon, [Pawnote-LTS](https://github.com/BlocksHub/Pawnote-LTS) 1.6.4 (même l
 |---|---|
 | PC | **extension Sacado** pour Chrome / Edge / Firefox (le site reste le même), ou l'appli Windows |
 | Android | appli (APK), ou Firefox + l'extension |
-| iPhone | appli iOS installée avec **AltStore** ou **SideStore** (identifiant Apple gratuit) |
+| iPhone | pas encore : le site dans Safari (fiches, compte, Pronote), appli iOS non proposée |
 
 La page **ed-sacado.com/installer** explique tout ça ; l'écran de connexion du site y renvoie quand l'extension
 n'est pas là (`src/shared/edRelay.ts`). Le serveur ne peut plus vérifier un compte EcoleDirecte pour relier un
@@ -65,6 +65,9 @@ cookie GTK est renvoyé au site (en-tête X-GTK). Rien n'est gardé ni envoyé a
 - Boutiques : Microsoft Edge Add-ons (gratuit), addons.mozilla.org (gratuit), Chrome Web Store (5 $ une fois).
 
 ### Appli iPhone (`ios/`)
+
+**Plus proposée sur le site** (décembre 2026) : sans l'App Store, l'installer avec AltStore / SideStore est trop
+long. Sur iPhone, Sacado s'utilise dans Safari (fiches, compte, Pronote). Le code et le workflow restent :
 
 Le même site dans une WebView (Capacitor iOS, Swift Package Manager), avec des requêtes natives comme sur
 Android. Le .ipa est fabriqué **sans signature** sur un Mac de GitHub : onglet *Actions* → « Appli iPhone » →

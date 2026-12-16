@@ -20,7 +20,7 @@ import {
   time,
   ymd
 } from '../lib/format'
-import { api, useNow, useResource } from '../lib/hooks'
+import { api, isReadOnly, useNow, useResource } from '../lib/hooks'
 import { lineKey, revisionParams, siteTodos, testLabel, upcomingSiteTests, useSiteDone, useTeacherSites, type SiteTodo } from '../lib/teacherSite'
 import { clarifyLine } from '../../../shared/siteClarify'
 
@@ -235,16 +235,18 @@ export function Dashboard(): ReactNode {
                           <div className="test-date">{relativeDay(t.date)}</div>
                         </div>
                         <span className={`pill ${n <= 1 ? 'pill-danger' : n <= 3 ? 'pill-warn' : ''}`}>{countdown(t.date)}</span>
-                        <button
-                          className="btn btn-small test-revise"
-                          onClick={(e) => {
-                            e.stopPropagation()
-                            navigate('revisions', { testId: String(t.id) })
-                          }}
-                          title="Préparer une fiche, un quiz…"
-                        >
-                          <Sparkles size={13} /> Réviser
-                        </button>
+                        {!isReadOnly() && (
+                          <button
+                            className="btn btn-small test-revise"
+                            onClick={(e) => {
+                              e.stopPropagation()
+                              navigate('revisions', { testId: String(t.id) })
+                            }}
+                            title="Préparer une fiche, un quiz…"
+                          >
+                            <Sparkles size={13} /> Réviser
+                          </button>
+                        )}
                       </li>
                     )
                   })}

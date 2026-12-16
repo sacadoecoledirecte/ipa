@@ -25,6 +25,20 @@ async function boot(): Promise<void> {
     createRoot(document.getElementById('root')!).render(<InstallPage />)
     return
   }
+  // Site : aperçu EcoleDirecte (iPhone, navigateur sans l'extension) : l'interface habituelle, en lecture seule,
+  // sur la copie envoyée par un autre appareil de l'élève. Sans copie lisible, le portail explique pourquoi.
+  if (__WEB__ && /^\/apercu(?:\/|$)/.test(location.pathname) && location.hash !== '#mini') {
+    const { createApercuApi } = await import('./apercuApi')
+    const readOnly = await createApercuApi()
+    if (readOnly) {
+      window.ed = readOnly
+      document.documentElement.dataset.platform = 'web'
+      document.title = 'Mon EcoleDirecte · Sacado'
+      createRoot(document.getElementById('root')!).render(<App />)
+      registerSiteWorker()
+      return
+    }
+  }
   // Site : le portail de révision (accueil, fiches, séances), sans connexion ni démarrage du cœur.
   // L'appli EcoleDirecte / Pronote est à /ecole (et aux adresses de ses pages : /devoirs, /notes…).
   if (portalEnabled() && PORTAL_PATH.test(location.pathname) && location.hash !== '#mini') {

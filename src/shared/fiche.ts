@@ -6,7 +6,7 @@
 // ressemble pas à un chapitre de maths ni à un poème à apprendre). Sacado dessine chaque type de
 // bloc toujours de la même façon (code couleur fixe, à l'écran comme en PDF A4).
 
-import type { FicheBlock, FicheBlockType, FicheContent, RevisionDoc } from './types'
+import type { AiBlockType, FicheBlock, FicheBlockType, FicheContent, FigureTaille, RevisionDoc } from './types'
 
 // ------------------------------------------------------- Les balises
 
@@ -39,7 +39,7 @@ interface BlockSpec {
  * Le catalogue des balises : la même liste sert au schéma JSON, au prompt, et à la mise en page
  * (components/FicheSheet.tsx, lib/fichePdf.ts).
  */
-const BLOCKS: Record<FicheBlockType, BlockSpec> = {
+const BLOCKS: Record<AiBlockType, BlockSpec> = {
   partie: {
     fields: { title: str(), subtitle: str('Petite précision au-dessus du titre, ou ""') },
     use: "ouvre une grande partie de la fiche (un chapitre, un mouvement du texte, une période, un thème). subtitle : précision courte au-dessus du titre (« Mouvement 1 · vers 1 à 8 », « 1789-1792 ») ou \"\""
@@ -131,10 +131,24 @@ const BLOCKS: Record<FicheBlockType, BlockSpec> = {
 }
 
 /** Les champs de chaque balise (vérification des fiches de la bibliothèque : scripts/library/check.ts). */
-export const BLOCK_FIELDS = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, Object.keys(spec.fields)])) as Record<FicheBlockType, string[]>
+export const BLOCK_FIELDS = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, Object.keys(spec.fields)])) as Record<AiBlockType, string[]>
 
 /** Quand utiliser chaque balise (même texte que dans le prompt de l'IA). */
-export const BLOCK_USES = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, spec.use])) as Record<FicheBlockType, string>
+export const BLOCK_USES = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, spec.use])) as Record<AiBlockType, string>
+
+/** Forme d'un champ de balise (schéma JSON simplifié) : l'éditeur de fiches de la page /admin s'en sert. */
+export interface BlockFieldSchema {
+  type: 'string' | 'array' | 'object'
+  description?: string
+  items?: BlockFieldSchema
+  properties?: Record<string, BlockFieldSchema>
+}
+
+/** Les champs de chaque balise, avec leur forme (éditeur de fiches de la page /admin). */
+export const BLOCK_SCHEMAS = Object.fromEntries(Object.entries(BLOCKS).map(([type, spec]) => [type, spec.fields])) as unknown as Record<
+  AiBlockType,
+  Record<string, BlockFieldSchema>
+>
 
 /** Titre par défaut de chaque bloc quand l'IA n'en a pas donné. */
 const DEFAULT_TITLE: Partial<Record<FicheBlockType, string>> = {
@@ -153,6 +167,11 @@ const DEFAULT_TITLE: Partial<Record<FicheBlockType, string>> = {
   attention: 'Attention aux pièges',
   astuce: 'Astuces pour retenir',
   exercices: 'Je m’entraîne'
+}
+
+/** Titre par défaut d'un type de bloc ("" s'il n'en a pas). */
+export function defaultTitle(type: FicheBlockType): string {
+  return DEFAULT_TITLE[type] ?? ''
 }
 
 /** Titre affiché d'un bloc (celui de l'IA, sinon le titre par défaut ; "" pour un texte ou une liste sans titre). */
@@ -374,6 +393,7 @@ const ALIASES: Record<string, FicheBlockType> = {
 /** Type d'un bloc : la balise écrite par l'IA, un de ses mots-clés, sinon deviné d'après ses champs. */
 function blockType(o: Record<string, unknown>): FicheBlockType | null {
   const t = typeof o.type === 'string' ? fold(o.type) : ''
+  if (t === 'figure') return 'figure'
   if (t in BLOCKS) return t as FicheBlockType
   if (ALIASES[t]) return ALIASES[t]
   if (t.endsWith('s') && (t.slice(0, -1) in BLOCKS || ALIASES[t.slice(0, -1)])) return (ALIASES[t.slice(0, -1)] ?? t.slice(0, -1)) as FicheBlockType
@@ -419,12 +439,22 @@ function lines(v: unknown, text: unknown): string[] {
   return out
 }
 
-/** Un bloc écrit par l'IA → bloc propre (longueurs bornées), ou null s'il est vide. */
-function normalizeBlock(o: Record<string, unknown>): FicheBlock | null {
+const FIGURE_TAILLES: FigureTaille[] = ['petite', 'moyenne', 'grande']
+
+/**
+ * Un bloc écrit par l'IA → bloc propre (longueurs bornées), ou null s'il est vide. `figures` : illustrations de la
+ * banque acceptées (fiches de la bibliothèque seulement ; jamais dans une réponse de l'IA).
+ */
+function normalizeBlock(o: Record<string, unknown>, figures: boolean): FicheBlock | null {
   const type = blockType(o)
   const title = item(pick(o, 'title', 'titre', 'heading', 'name'), 200)
   const strItems = (n: number, max: number): string[] => items(pick(o, 'items', 'points', 'list', 'content'), n, max)
   switch (type) {
+    case 'figure': {
+      const media = typeof o.media === 'string' && /^[a-z0-9]{6,32}$/.test(o.media) ? o.media : ''
+      const taille = FIGURE_TAILLES.includes(o.taille as FigureTaille) ? (o.taille as FigureTaille) : 'moyenne'
+      return figures && media ? { type, media, legende: clip(o.legende, 400), credit: item(o.credit, 200), taille } : null
+    }
     case 'partie':
       return title ? { type, title, subtitle: item(pick(o, 'subtitle', 'kicker', 'soustitre'), 160) } : null
     case 'retenir':
@@ -564,15 +594,18 @@ function legacyBlocks(o: Record<string, unknown>): unknown[] {
   ]
 }
 
-/** Réponse de l'IA (ou fiche reçue d'un autre élève) → fiche propre en blocs, aux longueurs bornées. */
-export function normalizeFiche(input: unknown): FicheContent {
+/**
+ * Réponse de l'IA (ou fiche reçue d'un autre élève) → fiche propre en blocs, aux longueurs bornées.
+ * `figures` : fiche de la bibliothèque (page /admin), qui peut avoir des illustrations de la banque.
+ */
+export function normalizeFiche(input: unknown, { figures = false }: { figures?: boolean } = {}): FicheContent {
   const o = rec(input)
   const beyond = clip(o.beyondSources, 600)
   const source = Array.isArray(o.blocks) ? o.blocks : legacyBlocks(o)
   return {
     label: item(o.label, 60),
     blocks: source
-      .map((b) => normalizeBlock(rec(b)))
+      .map((b) => normalizeBlock(rec(b), figures))
       .filter((b): b is FicheBlock => b !== null)
       .slice(0, 150),
     beyondSources: NOTHING.test(beyond) ? '' : beyond
@@ -738,6 +771,8 @@ function blockMarkdown(b: FicheBlock, start: number): string[] {
       return [`**${b.label || 'À savoir'} :** ${b.text}`]
     case 'exercices':
       return [...head, ...b.items.map((q, i) => `${start + i}. ${q.question}`)]
+    case 'figure':
+      return b.legende ? [`*Illustration : ${b.legende}*`] : []
   }
 }
 

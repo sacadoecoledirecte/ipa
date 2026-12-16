@@ -4,6 +4,7 @@
 // (et les fusionne à la connexion) : il les retrouve sur tous ses appareils.
 
 import { useEffect, useState, useSyncExternalStore } from 'react'
+import type { ExFile, ExIndex } from '../../../shared/exercices'
 import type { ChapterProgress, LibFiche, LibraryIndex, Methode, Voie } from '../../../shared/library'
 import { isNativeApp, siteRequest } from '../../../web/siteHttp'
 
@@ -29,6 +30,12 @@ async function libFile<T>(path: string, what: string, init?: RequestInit): Promi
   return (await r.json()) as T
 }
 
+/** Après une modification depuis la page /admin : la bibliothèque est relue. */
+export function reloadLibrary(): void {
+  indexPromise = null
+  fiches.clear()
+}
+
 export function loadIndex(): Promise<LibraryIndex> {
   if (!indexPromise) {
     indexPromise = libFile<LibraryIndex>('/bibliotheque/index.json', 'bibliothèque', { cache: 'no-cache' })
@@ -52,6 +59,40 @@ export function loadFiche(niveau: string, matiere: string, chapitre: string): Pr
   return p
 }
 
+// ------------------------------------------------------------ Exercices
+
+let exIndexPromise: Promise<ExIndex> | null = null
+
+/** Ce qui existe comme exercices (public). */
+export function loadExIndex(): Promise<ExIndex> {
+  if (!exIndexPromise) {
+    exIndexPromise = libFile<ExIndex>('/bibliotheque/exercices/index.json', 'liste des exercices', { cache: 'no-cache' })
+    exIndexPromise.catch(() => {
+      exIndexPromise = null
+    })
+  }
+  return exIndexPromise
+}
+
+const exFiles = new Map<string, Promise<ExFile>>()
+
+/** Les exercices d'une matière (élèves connectés). */
+export function loadExercices(niveau: string, matiere: string): Promise<ExFile> {
+  const key = `${niveau}/${matiere}`
+  let p = exFiles.get(key)
+  if (!p) {
+    p = libFile<ExFile>(`/bibliotheque/exercices/${key}.json`, 'liste des exercices')
+    p.catch(() => exFiles.delete(key))
+    exFiles.set(key, p)
+  }
+  return p
+}
+
+/** Ce chapitre a-t-il des exercices à part ? (ses exercices ne sont alors plus à la fin de la fiche) */
+export function chapterExercises(index: ExIndex | null, niveau: string, matiere: string, chapitre: string): number {
+  return index?.matieres.find((m) => m.niveau === niveau && m.matiere === matiere)?.chapitres[chapitre] ?? 0
+}
+
 /** Résultat d'un chargement (null tant qu'il n'est pas fini). */
 export function useLoad<T>(load: () => Promise<T>, deps: unknown[]): { data: T | null; error: string | null } {
   const [state, setState] = useState<{ data: T | null; error: string | null }>({ data: null, error: null })
@@ -73,18 +114,26 @@ export function useLoad<T>(load: () => Promise<T>, deps: unknown[]): { data: T |
 
 export type Route =
   | { name: 'home' }
-  | { name: 'catalog'; voie: Voie | null; toutes: boolean }
-  | { name: 'subject'; niveau: string; matiere: string }
+  /** `classe` : une autre classe que celle de l'élève (sélecteur de classe). */
+  | { name: 'catalog'; voie: Voie | null; toutes: boolean; classe: string | null }
+  /** Une matière : ses catégories ; `categorie` : les fiches d'une catégorie (?categorie=…). */
+  | { name: 'subject'; niveau: string; matiere: string; categorie: string | null }
   | { name: 'fiche'; niveau: string; matiere: string; chapitre: string }
   | { name: 'session'; niveau: string; matiere: string; chapitre: string }
   | { name: 'methode' }
+  /** Exercices : le choix (?classe, matière, ?chapitre, ?type) ou un exercice (/exercices/<niveau>/<matiere>/<id>). */
+  | { name: 'exercices'; niveau: string | null; matiere: string | null; exercice: string | null; chapitre: string | null; type: string | null }
   | { name: 'connexion'; suite: string }
   | { name: 'inscription'; suite: string }
   | { name: 'oubli' }
   | { name: 'compte'; section: CompteSection | null }
   | { name: 'confidentialite' }
+  | { name: 'apercu' }
+  /** Administration de la bibliothèque : /admin, /admin/<niveau>/<matiere>, /admin/<niveau>/<matiere>/<chapitre>. */
+  | { name: 'admin'; niveau: string | null; matiere: string | null; chapitre: string | null }
 
 const VOIE_IDS: Voie[] = ['generale', 'technologique', 'professionnelle']
+const NIVEAU_IDS = ['6e', '5e', '4e', '3e', '2nde', '1re', 'tle']
 
 /** Les rubriques de « Mon compte » (/compte/<rubrique>), comme les Paramètres de l'appli. */
 export const COMPTE_SECTIONS = ['ecole', 'classe', 'email', 'mot-de-passe', 'supprimer'] as const
@@ -96,6 +145,10 @@ export function parseRoute(pathname: string, search: string): Route {
     .filter(Boolean)
     .map((p) => decodeURIComponent(p))
   if (parts[0] === 'ma-methode') return { name: 'methode' }
+  if (parts[0] === 'exercices') {
+    const q = new URLSearchParams(search)
+    return { name: 'exercices', niveau: parts[1] ?? null, matiere: parts[2] ?? null, exercice: parts[3] ?? null, chapitre: q.get('chapitre'), type: q.get('type') }
+  }
   // « suite » : où revenir après la connexion (une adresse du portail seulement).
   const suite = new URLSearchParams(search).get('suite') ?? ''
   const back = /^\/(?!\/)/.test(suite) ? suite : '/'
@@ -104,30 +157,49 @@ export function parseRoute(pathname: string, search: string): Route {
   if (parts[0] === 'mot-de-passe-oublie') return { name: 'oubli' }
   if (parts[0] === 'compte') return { name: 'compte', section: (COMPTE_SECTIONS as readonly string[]).includes(parts[1] ?? '') ? (parts[1] as CompteSection) : null }
   if (parts[0] === 'confidentialite') return { name: 'confidentialite' }
+  if (parts[0] === 'apercu') return { name: 'apercu' }
+  if (parts[0] === 'admin') return { name: 'admin', niveau: parts[1] ?? null, matiere: parts[2] ?? null, chapitre: parts[3] ?? null }
   if (parts[0] === 'reviser' && parts.length === 4) return { name: 'session', niveau: parts[1]!, matiere: parts[2]!, chapitre: parts[3]! }
   if (parts[0] === 'fiches') {
     if (parts.length === 4) return { name: 'fiche', niveau: parts[1]!, matiere: parts[2]!, chapitre: parts[3]! }
-    if (parts.length === 3) return { name: 'subject', niveau: parts[1]!, matiere: parts[2]! }
+    if (parts.length === 3) return { name: 'subject', niveau: parts[1]!, matiere: parts[2]!, categorie: new URLSearchParams(search).get('categorie') || null }
     const q = new URLSearchParams(search)
     const voie = q.get('voie') as Voie | null
-    return { name: 'catalog', voie: voie && VOIE_IDS.includes(voie) ? voie : null, toutes: q.get('toutes') === '1' }
+    const classe = q.get('classe')
+    return { name: 'catalog', voie: voie && VOIE_IDS.includes(voie) ? voie : null, toutes: q.get('toutes') === '1', classe: classe && NIVEAU_IDS.includes(classe) ? classe : null }
   }
   return { name: 'home' }
 }
 
 export const paths = {
   home: '/',
-  catalog: (voie?: Voie | null, toutes = false): string => {
+  catalog: (voie?: Voie | null, toutes = false, classe?: string | null): string => {
     const q = new URLSearchParams()
+    if (classe) q.set('classe', classe)
     if (voie) q.set('voie', voie)
     if (toutes) q.set('toutes', '1')
     const t = q.toString()
     return t ? `/fiches?${t}` : '/fiches'
   },
-  subject: (niveau: string, matiere: string): string => `/fiches/${niveau}/${matiere}`,
+  subject: (niveau: string, matiere: string, categorie?: string | null): string =>
+    `/fiches/${niveau}/${matiere}${categorie ? `?categorie=${encodeURIComponent(categorie)}` : ''}`,
   fiche: (niveau: string, matiere: string, chapitre: string): string => `/fiches/${niveau}/${matiere}/${chapitre}`,
   session: (niveau: string, matiere: string, chapitre: string): string => `/reviser/${niveau}/${matiere}/${chapitre}`,
   methode: '/ma-methode',
+  exercices: (niveau?: string | null, matiere?: string | null, opts: { chapitre?: string | null; type?: string | null } = {}): string => {
+    const q = new URLSearchParams()
+    if (opts.chapitre) q.set('chapitre', opts.chapitre)
+    if (opts.type) q.set('type', opts.type)
+    const t = q.toString()
+    return `/exercices${niveau ? `/${niveau}` : ''}${niveau && matiere ? `/${matiere}` : ''}${t ? `?${t}` : ''}`
+  },
+  exercice: (niveau: string, matiere: string, id: string, opts: { chapitre?: string | null; type?: string | null } = {}): string => {
+    const q = new URLSearchParams()
+    if (opts.chapitre) q.set('chapitre', opts.chapitre)
+    if (opts.type) q.set('type', opts.type)
+    const t = q.toString()
+    return `/exercices/${niveau}/${matiere}/${id}${t ? `?${t}` : ''}`
+  },
   connexion: (suite?: string): string => (suite && suite !== '/' ? `/connexion?suite=${encodeURIComponent(suite)}` : '/connexion'),
   inscription: (suite?: string): string => (suite && suite !== '/' ? `/inscription?suite=${encodeURIComponent(suite)}` : '/inscription'),
   oubli: '/mot-de-passe-oublie',
@@ -137,7 +209,14 @@ export const paths = {
   compteEcole: '/compte/ecole',
   confidentialite: '/confidentialite',
   /** L'appli EcoleDirecte / Pronote. */
-  ecole: '/ecole'
+  ecole: '/ecole',
+  /** Aperçu EcoleDirecte en lecture seule (iPhone…), d'après la dernière synchro d'un autre appareil. */
+  apercu: '/apercu',
+  /** Administration de la bibliothèque (comptes administrateurs). */
+  admin: (niveau?: string, matiere?: string, chapitre?: string): string => ['/admin', niveau, matiere, chapitre].filter(Boolean).map((p, i) => (i ? encodeURIComponent(p!) : p)).join('/'),
+  /** Onglets de l'administration : comptes et banque de schémas. */
+  adminComptes: '/admin/comptes',
+  adminSchemas: '/admin/schemas'
 }
 
 // ------------------------------------------------------- Gardé sur l'appareil
@@ -146,6 +225,7 @@ const KEYS = {
   methode: 'sacado:methode',
   progres: 'sacado:progres',
   recent: 'sacado:recent',
+  exos: 'sacado:exos',
   /** Posé par l'appli EcoleDirecte / Pronote quand l'élève est connecté : « ed » ou « pronote ». */
   ecole: 'sacado:ecole'
 }
@@ -183,16 +263,24 @@ export interface LocalState {
   methode: Methode | null
   progres: Record<string, ChapterProgress>
   recent: string[]
+  /** Exercices faits : « niveau/matiere/id » → meilleur score (0 à 1) et date. */
+  exos: Record<string, ExResult>
+}
+
+export interface ExResult {
+  score: number
+  at: number
 }
 
 export function exportLocal(): LocalState {
-  return { methode: getMethode(), progres: allProgress(), recent: getRecent() }
+  return { methode: getMethode(), progres: allProgress(), recent: getRecent(), exos: allExos() }
 }
 
 export function importLocal(s: LocalState): void {
   write(KEYS.methode, s.methode)
   write(KEYS.progres, s.progres)
   write(KEYS.recent, s.recent)
+  write(KEYS.exos, s.exos)
 }
 
 /** À la déconnexion : rien ne reste sur l'appareil (ordinateur partagé, au CDI…). */
@@ -200,6 +288,7 @@ export function clearLocal(): void {
   write(KEYS.methode, null)
   write(KEYS.progres, null)
   write(KEYS.recent, null)
+  write(KEYS.exos, null)
 }
 
 let version = 0
@@ -266,4 +355,20 @@ export function getSchool(): 'ed' | 'pronote' | null {
 
 export function setSchool(provider: 'ed' | 'pronote' | null): void {
   if (getSchool() !== provider) write(KEYS.ecole, provider)
+}
+
+export function allExos(): Record<string, ExResult> {
+  const r = read<Record<string, ExResult>>(KEYS.exos, {})
+  return r && typeof r === 'object' ? r : {}
+}
+
+/** Un exercice fini : on garde le meilleur score (les 300 derniers exercices). */
+export function saveExo(key: string, score: number): void {
+  const all = allExos()
+  const before = all[key]
+  all[key] = { score: Math.max(score, before?.score ?? 0), at: Date.now() }
+  const keep = Object.entries(all)
+    .sort((a, b) => b[1].at - a[1].at)
+    .slice(0, 300)
+  write(KEYS.exos, Object.fromEntries(keep))
 }

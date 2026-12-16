@@ -219,7 +219,8 @@ function checkMatiere(niveau: string, matiere: string): void {
 const targets = process.argv.slice(2).filter((a) => !a.startsWith('--'))
 const all: [string, string][] = []
 if (existsSync(ROOT))
-  for (const niveau of readdirSync(ROOT).filter((d) => statSync(join(ROOT, d)).isDirectory()))
+  // « exercices » : les exercices corrigés (autre format, page /exercices), pas des fiches.
+  for (const niveau of readdirSync(ROOT).filter((d) => d !== 'exercices' && statSync(join(ROOT, d)).isDirectory()))
     for (const matiere of readdirSync(join(ROOT, niveau)).filter((d) => statSync(join(ROOT, niveau, d)).isDirectory())) all.push([niveau, matiere])
 const chosen = targets.length ? all.filter(([n, m]) => targets.includes(`${n}/${m}`)) : all
 for (const t of targets) if (!all.some(([n, m]) => `${n}/${m}` === t)) console.log(`  ERREUR ${t} : dossier introuvable dans web-public/bibliotheque/`), errors++

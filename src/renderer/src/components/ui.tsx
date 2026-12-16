@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode } from 'react'
 import { Check, CloudOff, Loader2 } from 'lucide-react'
 import { subjectHue } from '../../../shared/subjects'
 import { fmtAgo } from '../lib/format'
+import { isReadOnly } from '../lib/hooks'
 
 /** Variables CSS de couleur pour une matière (--h = teinte). */
 export function subjectVars(name: string, code?: string): CSSProperties {
@@ -117,6 +118,8 @@ export function DoneCheck({
   disabled?: boolean
   label: string
 }): ReactNode {
+  // Aperçu en lecture seule : on voit ce qui est fait, on le coche sur l'appareil qui a EcoleDirecte.
+  const readOnly = isReadOnly()
   return (
     <button
       type="button"
@@ -125,9 +128,9 @@ export function DoneCheck({
         e.stopPropagation()
         onChange(!done)
       }}
-      disabled={disabled}
+      disabled={disabled || readOnly}
       aria-pressed={done}
-      title={done ? 'Marquer comme non fait' : 'Marquer comme fait'}
+      title={readOnly ? 'Lecture seule' : done ? 'Marquer comme non fait' : 'Marquer comme fait'}
       aria-label={label}
     >
       <Check size={13} strokeWidth={3} />

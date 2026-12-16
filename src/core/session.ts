@@ -35,7 +35,11 @@ interface Credentials {
 
 const message = (e: unknown): string => (e instanceof Error ? e.message : String(e))
 
-class Session extends Emitter<{ changed: AuthStatus }> {
+class Session extends Emitter<{
+  changed: AuthStatus
+  /** L'élève s'est déconnecté lui-même (pas une session expirée) : l'aperçu EcoleDirecte est effacé (core/apercu.ts). */
+  'user-logout': { provider: ProviderKind; demo: boolean }
+}> {
   readonly client = new EdClient()
   readonly pronote = new PronoteConnector(
     () => this.deviceUUID(),
@@ -361,6 +365,7 @@ class Session extends Emitter<{ changed: AuthStatus }> {
 
   logout(): AuthStatus {
     const kind = this.kind()
+    const demo = !!this.account?.demo
     if (kind === 'pronote') {
       // On garde l'établissement et l'identifiant, mais plus le jeton (ni le compte de démonstration).
       const s = secrets.read()?.pronote
@@ -382,7 +387,9 @@ class Session extends Emitter<{ changed: AuthStatus }> {
     this.needsLogin = false
     cache.clear()
     syncState.clear()
-    return this.loggedOut({ provider: kind })
+    const status = this.loggedOut({ provider: kind })
+    this.emit('user-logout', { provider: kind, demo })
+    return status
   }
 
   isLoggedIn(): boolean {

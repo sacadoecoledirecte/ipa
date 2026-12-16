@@ -27,6 +27,9 @@ const api: EdApi = {
   schoolLink: {
     setKey: (v) => invoke('link:setKey', v)
   },
+  apercu: {
+    push: () => invoke('apercu:push')
+  },
   pronote: {
     search: (query) => invoke('pronote:search', query),
     nearby: (latitude, longitude) => invoke('pronote:nearby', latitude, longitude),

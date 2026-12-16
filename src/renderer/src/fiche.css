@@ -1471,3 +1471,52 @@
   border: 0;
   padding: 6px 2px 0;
 }
+
+/* ------------------------------------------- Illustration de la banque (image ou schéma, page /admin) */
+.fs-figure {
+  margin: 0.2em auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45em;
+  width: 72%;
+  max-width: 100%;
+  break-inside: avoid;
+}
+.fs-figure.petite {
+  width: 45%;
+}
+.fs-figure.grande {
+  width: 100%;
+}
+.fs-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 14px;
+  background: #fff;
+}
+.fs-figure figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15em;
+  text-align: center;
+  max-width: 100%;
+}
+.fs-figure-legend {
+  color: var(--ink-2);
+  font-size: 0.95em;
+}
+.fs-figure-credit {
+  color: var(--ink-3, #646b7c);
+  font-size: 0.78em;
+}
+@media (max-width: 640px) {
+  .fs-figure,
+  .fs-figure.petite {
+    width: 100%;
+  }
+}

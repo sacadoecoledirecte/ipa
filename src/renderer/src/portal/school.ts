@@ -7,6 +7,9 @@ import type { AuthStatus } from '../../../shared/types'
 import { clearNotes, refreshNotes } from './notes'
 import { desktopKeySynced, fetchLinked, readLinkKey } from '../../../web/schoolLinkKey'
 import { isNativeApp } from '../../../web/siteHttp'
+import { extensionVersion } from '../../../web/extension'
+import { APERCU_EVERY_MS } from '../../../shared/apercu'
+import { refreshApercu } from './apercu'
 import { getSchool, setSchool } from './store'
 
 let loading: Promise<void> | null = null
@@ -121,4 +124,25 @@ export function prefetchSchoolApp(): void {
 export async function startSchoolInBackground(): Promise<void> {
   await loadCore()
   follow(await settled())
+}
+
+const BACKGROUND_AT = 'sacado:apercu-fond'
+
+/**
+ * Site sur ordinateur, avec l'extension : si « Voir mes notes sur mes autres appareils » est activé et
+ * qu'EcoleDirecte est relié ici, le cœur démarre derrière les fiches (au plus une fois par quart d'heure) :
+ * la synchro a lieu et la copie part vers l'iPhone sans qu'il faille ouvrir l'onglet EcoleDirecte.
+ */
+export async function syncApercuInBackground(): Promise<void> {
+  if (!__WEB__ || isNativeApp() || window.ed || getSchool() !== 'ed' || !extensionVersion()) return
+  const meta = await refreshApercu()
+  if (!meta?.enabled) return
+  try {
+    const last = Number(localStorage.getItem(BACKGROUND_AT)) || 0
+    if (Date.now() - last < APERCU_EVERY_MS) return
+    localStorage.setItem(BACKGROUND_AT, String(Date.now()))
+  } catch {
+    return
+  }
+  await startSchoolInBackground()
 }

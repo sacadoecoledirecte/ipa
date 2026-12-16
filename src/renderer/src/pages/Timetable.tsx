@@ -7,7 +7,7 @@ import { useToast } from '../components/Toasts'
 import { ErrorNote, OfflineNote, PageHeader, Spinner, subjectVars } from '../components/ui'
 import { useApp } from '../lib/context'
 import { addDays, capitalize, errorMessage, longDay, minutesOfDay, mondayOf, roomLabel, time, ymd } from '../lib/format'
-import { api, useBackClose, useIsNarrow, useNow, useResource } from '../lib/hooks'
+import { api, isReadOnly, useBackClose, useIsNarrow, useNow, useResource } from '../lib/hooks'
 
 const PX_PER_MIN = 1.15
 
@@ -120,15 +120,17 @@ export function Timetable(): ReactNode {
             <ChevronRight size={18} />
           </button>
         </div>
-        <button className="btn" onClick={() => setExporting(true)} title="Exporter vers Google Agenda, Outlook ou ton téléphone">
-          <CalendarPlus size={16} /> Exporter
-        </button>
+        {!isReadOnly() && (
+          <button className="btn" onClick={() => setExporting(true)} title="Exporter vers Google Agenda, Outlook ou ton téléphone">
+            <CalendarPlus size={16} /> Exporter
+          </button>
+        )}
         <button className="btn btn-icon" onClick={() => void edt.reload()} title="Actualiser" disabled={edt.loading}>
           <RefreshCw size={16} className={edt.loading ? 'spin' : ''} />
         </button>
       </PageHeader>
 
-      {exporting && <ExportDialog onClose={() => setExporting(false)} />}
+      {exporting && !isReadOnly() && <ExportDialog onClose={() => setExporting(false)} />}
 
       {edt.error && !edt.data && <ErrorNote error={edt.error} onRetry={() => void edt.reload()} />}
 

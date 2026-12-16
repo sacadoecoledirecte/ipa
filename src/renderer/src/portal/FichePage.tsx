@@ -1,20 +1,19 @@
 // Une fiche de la bibliothèque : la fiche elle-même (même mise en page que les fiches de l'IA dans
-// l'appli), le temps qu'il faut à cet élève, la lecture à voix haute, le PDF et le quiz.
+// l'appli), le temps qu'il faut à cet élève, le PDF et le quiz.
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { Clapperboard, FileDown, Headphones, ListChecks, Pause, Play, Square } from 'lucide-react'
+import { Clapperboard, FileDown, ListChecks, NotebookPen, Play } from 'lucide-react'
 import { formatMinutes } from '../../../shared/library'
 import { FicheSheet, type SheetDoc } from '../components/FicheSheet'
 import { Videos } from './Videos'
-import { findChapter, Link, Loading, NotFound, timeFor } from './Portal'
-import { Quiz } from './Quiz'
-import { speechText, useSpeech } from './speech'
-import { getMethode, getProgress, loadFiche, loadIndex, markOpened, paths, updateProgress, useLoad, useStored } from './store'
+import { AdminEditLink, findChapter, Link, Loading, NotFound, timeFor } from './Portal'
+import { QuizSets } from './Quiz'
+import { chapterExercises, getMethode, getProgress, loadExIndex, loadFiche, loadIndex, markOpened, paths, updateProgress, useLoad, useStored } from './store'
 
 export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matiere: string; chapitre: string }): ReactNode {
   const index = useLoad(loadIndex, [])
+  const exIndex = useLoad(loadExIndex, [])
   const fiche = useLoad(() => loadFiche(niveau, matiere, chapitre), [niveau, matiere, chapitre])
-  const speech = useSpeech()
   const [pdfBusy, setPdfBusy] = useState(false)
   const [pdfError, setPdfError] = useState<string | null>(null)
   const quizRef = useRef<HTMLDivElement>(null)
@@ -24,6 +23,8 @@ export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matie
 
   const found = index.data ? findChapter(index.data, niveau, matiere, chapitre) : null
   const f = fiche.data
+  // Chapitre avec des exercices à part (page Exercices) : ils ne sont plus à la fin de la fiche (ni du PDF).
+  const exCount = chapterExercises(exIndex.data, niveau, matiere, chapitre)
 
   useEffect(() => {
     if (!f) return
@@ -41,10 +42,10 @@ export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matie
             subjectCode: found.m.id,
             createdAt: Date.parse(f.date) || Date.now(),
             sources: f.sources.map((s) => s.titre),
-            fiche: f.fiche
+            fiche: exCount ? { ...f.fiche, blocks: (f.fiche.blocks ?? []).filter((b) => b.type !== 'exercices') } : f.fiche
           }
         : null,
-    [f, found]
+    [f, found, exCount]
   )
 
   if (index.error || fiche.error) return fiche.error?.includes('existe pas') ? <NotFound /> : <Loading error={index.error ?? fiche.error} />
@@ -58,8 +59,8 @@ export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matie
     setPdfBusy(true)
     setPdfError(null)
     try {
-      const { fichePdf } = await import('../lib/fichePdf')
-      const bytes = await fichePdf(doc)
+      const [{ fichePdf }, { pdfFigures }] = await Promise.all([import('../lib/fichePdf'), import('../lib/media')])
+      const bytes = await fichePdf({ ...doc, figures: await pdfFigures(doc.fiche?.blocks ?? []) })
       const url = URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'application/pdf' }))
       const a = document.createElement('a')
       a.href = url
@@ -99,22 +100,6 @@ export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matie
           <Link to={paths.session(niveau, m.id, c.id)} className="pt-btn pt-btn-primary">
             <Play size={16} /> Réviser ce chapitre
           </Link>
-          {speech.supported &&
-            (speech.state === 'idle' ? (
-              <button type="button" className="pt-btn" onClick={() => speech.play(speechText(f.titre, f.fiche))}>
-                <Headphones size={16} /> Écouter
-              </button>
-            ) : (
-              <span className="pt-btn-group">
-                <button type="button" className="pt-btn" onClick={speech.state === 'playing' ? speech.pause : speech.resume}>
-                  {speech.state === 'playing' ? <Pause size={16} /> : <Play size={16} />}
-                  {speech.state === 'playing' ? 'Pause' : 'Reprendre'}
-                </button>
-                <button type="button" className="pt-btn" onClick={speech.stop} aria-label="Arrêter la lecture">
-                  <Square size={14} />
-                </button>
-              </span>
-            ))}
           <button type="button" className="pt-btn" onClick={() => void pdf()} disabled={pdfBusy}>
             <FileDown size={16} /> {pdfBusy ? 'PDF…' : 'PDF'}
           </button>
@@ -124,8 +109,13 @@ export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matie
             </button>
           )}
           <button type="button" className="pt-btn" onClick={() => quizRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
-            <ListChecks size={16} /> Je me teste
+            <ListChecks size={16} /> Quiz
           </button>
+          {exCount > 0 && (
+            <Link to={paths.exercices(niveau, m.id, { chapitre: c.id })} className="pt-btn">
+              <NotebookPen size={16} /> Exercices ({exCount})
+            </Link>
+          )}
         </div>
         {pdfError && <p className="pt-error-line">Le PDF n’a pas pu être fabriqué : {pdfError}</p>}
       </div>
@@ -159,11 +149,13 @@ export function FichePage({ niveau, matiere, chapitre }: { niveau: string; matie
       )}
 
       <div ref={quizRef} className="pt-quiz-wrap">
-        <Quiz
-          questions={f.quiz}
+        <QuizSets
+          f={f}
+          chapterKey={key}
           onDone={(ok, total) => updateProgress(key, (p) => ({ ...p, quiz: { ok, total, at: Date.now() } }))}
         />
       </div>
+      <AdminEditLink to={paths.admin(niveau, matiere, chapitre)} label="Modifier cette fiche" />
     </>
   )
 }

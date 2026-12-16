@@ -1,0 +1,949 @@
+{
+  "format": 1,
+  "niveau": "1re",
+  "matiere": "histoire",
+  "types": [
+    { "id": "cours", "nom": "Questions de cours", "icone": "MessageCircleQuestion" },
+    { "id": "document", "nom": "Étude de document", "icone": "FileText" },
+    { "id": "reperes", "nom": "Repères", "icone": "CalendarClock" }
+  ],
+  "exercices": [
+    {
+      "id": "rev-cours",
+      "chapitre": "revolution-francaise-et-empire",
+      "type": "cours",
+      "titre": "La Révolution et l’Empire en 4 questions",
+      "minutes": 12,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Qu’est-ce que la souveraineté nationale, proclamée en 1789 ?",
+          "motsCles": ["nation", ["pouvoir", "souveraineté"], ["roi", "monarque"], ["citoyens", "représentants", "députés"]],
+          "corrige": "Le pouvoir appartient à la nation, c’est-à-dire à l’ensemble des citoyens, et non plus au roi qui le tenait de Dieu. La nation l’exerce par ses représentants élus (les députés)."
+        },
+        {
+          "question": "Cite deux droits proclamés par la Déclaration des droits de l’homme et du citoyen (août 1789).",
+          "motsCles": [["liberté", "libres"], ["égalité", "égaux"], ["propriété", "sûreté", "résistance à l’oppression"]],
+          "corrige": "La DDHC (26 août 1789) proclame que les hommes « naissent et demeurent libres et égaux en droits » : liberté, égalité devant la loi, propriété, sûreté, résistance à l’oppression. Elle met fin aux privilèges de l’Ancien Régime."
+        },
+        {
+          "question": "Pourquoi parle-t-on de « Terreur » en 1793-1794 ?",
+          "motsCles": [["guerre", "menacée"], ["suspects", "exécutions", "guillotine"], ["Robespierre", "Comité de salut public"], ["libertés", "suspendues"]],
+          "corrige": "La République, menacée par la guerre extérieure et les révoltes (Vendée), suspend les libertés. Le Comité de salut public (Robespierre) fait arrêter et exécuter les « suspects » : environ 17 000 condamnations à mort. La Terreur prend fin avec la chute de Robespierre (juillet 1794)."
+        },
+        {
+          "question": "Qu’est-ce que Napoléon garde de la Révolution, et qu’est-ce qu’il supprime ?",
+          "motsCles": ["Code civil", ["égalité", "fin des privilèges"], ["libertés", "censure", "autoritaire"], ["empereur", "1804"]],
+          "corrige": "Il garde des acquis : égalité devant la loi, fin des privilèges, propriété (Code civil de 1804). Mais il supprime les libertés politiques : régime autoritaire, censure, police, plébiscites ; il se fait sacrer empereur en 1804."
+        }
+      ]
+    },
+    {
+      "id": "rev-doc",
+      "chapitre": "revolution-francaise-et-empire",
+      "type": "document",
+      "titre": "Qu’est-ce que le tiers état ?",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 20,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Un pamphlet de 1789",
+          "presentation": "L’abbé Sieyès, membre du clergé élu député du tiers état, publie ce texte en janvier 1789, avant la réunion des états généraux.",
+          "source": "D’après Emmanuel-Joseph Sieyès, Qu’est-ce que le tiers état ?, janvier 1789.",
+          "texte": "Qu’est-ce que le tiers état ? Tout. Qu’a-t-il été jusqu’à présent dans l’ordre politique ? Rien. Que demande-t-il ? À être quelque chose.\n\nQui donc oserait dire que le tiers état n’a pas en lui tout ce qu’il faut pour former une nation complète ? Il est l’homme fort et robuste dont un bras est encore enchaîné. Si l’on ôtait l’ordre privilégié, la nation ne serait pas quelque chose de moins, mais quelque chose de plus.\n\nLe tiers embrasse donc tout ce qui appartient à la nation ; et tout ce qui n’est pas le tiers ne peut pas se regarder comme étant de la nation."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document : nature, auteur, date, contexte.",
+          "motsCles": ["pamphlet", "Sieyès", "1789", ["états généraux", "Ancien Régime"]],
+          "corrige": "C’est un pamphlet (texte politique engagé) de l’abbé Sieyès, publié en janvier 1789, juste avant la réunion des états généraux convoqués par Louis XVI, dans une société d’ordres (clergé, noblesse, tiers état)."
+        },
+        {
+          "question": "Selon Sieyès, quelle est la place du tiers état dans la société, et quelle est sa place politique ?",
+          "motsCles": [["tout", "toute la nation"], ["rien", "pas de pouvoir"], ["privilégiés", "noblesse", "clergé"]],
+          "corrige": "Le tiers état est « tout » : il fait vivre le pays et représente presque toute la population (98 %). Pourtant il n’est « rien » politiquement : les privilégiés (clergé et noblesse) dominent et votent par ordre."
+        },
+        {
+          "question": "Explique la phrase : « tout ce qui n’est pas le tiers ne peut pas se regarder comme étant de la nation ».",
+          "motsCles": ["nation", ["privilèges", "privilégiés"], ["égalité", "égaux"]],
+          "corrige": "Pour Sieyès, la nation est l’ensemble des citoyens égaux. Les privilégiés, qui vivent selon des lois à part (les privilèges), se mettent eux-mêmes hors de la nation. C’est une nouvelle conception de la nation : un corps de citoyens égaux, et non plus les sujets d’un roi."
+        },
+        {
+          "question": "Montre que ces idées s’appliquent dès l’été 1789.",
+          "motsCles": [["Assemblée nationale", "17 juin"], ["4 août", "abolition des privilèges"], ["DDHC", "Déclaration des droits"]],
+          "corrige": "Le 17 juin 1789, les députés du tiers se proclament Assemblée nationale. La nuit du 4 août abolit les privilèges, et la DDHC (26 août) proclame l’égalité en droits et la souveraineté de la nation."
+        }
+      ]
+    },
+    {
+      "id": "rev-reperes",
+      "chapitre": "revolution-francaise-et-empire",
+      "type": "reperes",
+      "titre": "Les dates de la Révolution et de l’Empire",
+      "minutes": 6,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de la prise de la Bastille ?", "courte": true, "motsCles": ["1789"], "corrige": "14 juillet 1789." },
+        { "question": "Année de la proclamation de la République en France ?", "courte": true, "motsCles": ["1792"], "corrige": "Septembre 1792, après la chute de la monarchie (10 août 1792)." },
+        { "question": "Année de l’exécution de Louis XVI ?", "courte": true, "motsCles": ["1793"], "corrige": "21 janvier 1793." },
+        { "question": "Année du coup d’État de Bonaparte (18 Brumaire) ?", "courte": true, "motsCles": ["1799"], "corrige": "Novembre 1799 : Bonaparte devient Premier consul." },
+        { "question": "Année du Code civil et du sacre de Napoléon ?", "courte": true, "motsCles": ["1804"], "corrige": "1804." },
+        { "question": "Quelle bataille met fin à l’Empire en 1815 ?", "courte": true, "motsCles": ["Waterloo"], "corrige": "Waterloo (juin 1815)." }
+      ]
+    },
+
+    {
+      "id": "europe-cours",
+      "chapitre": "europe-entre-restauration-et-revolution",
+      "type": "cours",
+      "titre": "Restauration et révolutions (1814-1848)",
+      "minutes": 12,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Quel est le but du congrès de Vienne (1814-1815) ?",
+          "motsCles": [["redessiner", "carte de l’Europe"], ["monarchies", "rois"], ["révolutions", "idées révolutionnaires"], "Metternich"],
+          "corrige": "Les vainqueurs de Napoléon (Autriche de Metternich, Russie, Prusse, Royaume-Uni) redessinent la carte de l’Europe, rétablissent les monarchies et veulent empêcher toute nouvelle révolution. Les aspirations des peuples ne sont pas prises en compte."
+        },
+        {
+          "question": "Qu’est-ce que le libéralisme politique au XIXe siècle ?",
+          "motsCles": [["libertés", "liberté"], ["constitution", "charte"], ["parlement", "élus", "assemblée"]],
+          "corrige": "C’est le courant qui défend les libertés individuelles (expression, presse) et un pouvoir limité par une constitution et contrôlé par une assemblée élue."
+        },
+        {
+          "question": "Qu’est-ce que le mouvement des nationalités ? Donne un exemple.",
+          "motsCles": [["peuples", "nations"], ["État", "indépendance", "unité"], ["Grèce", "Italie", "Belgique", "Pologne", "Allemagne"]],
+          "corrige": "C’est la volonté des peuples partageant une langue, une histoire et une culture de former leur propre État (indépendance ou unité). Exemples : l’indépendance de la Grèce (1830), de la Belgique (1830), les révoltes polonaises, l’unité italienne (Mazzini)."
+        },
+        {
+          "question": "Pourquoi parle-t-on de « Printemps des peuples » en 1848 ?",
+          "motsCles": ["1848", ["révolutions", "soulèvements"], ["Europe", "plusieurs pays"], ["échec", "réprimés"]],
+          "corrige": "En 1848, des révolutions libérales et nationales éclatent presque en même temps dans de nombreux pays (France, États allemands, Autriche, Italie, Hongrie). La plupart sont réprimées dès 1849, mais elles diffusent les idées libérales et nationales."
+        }
+      ]
+    },
+    {
+      "id": "europe-doc",
+      "chapitre": "europe-entre-restauration-et-revolution",
+      "type": "document",
+      "titre": "Mazzini et la nation italienne",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 20,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Les instructions de la Jeune Italie",
+          "presentation": "Giuseppe Mazzini, révolutionnaire italien exilé, fonde en 1831 la « Jeune Italie », une société secrète qui veut faire l’unité de l’Italie, alors divisée en plusieurs États dont certains sont dominés par l’Autriche.",
+          "source": "D’après Giuseppe Mazzini, Instructions générales pour les membres de la Jeune Italie, 1831.",
+          "texte": "La Jeune Italie est républicaine et unitaire. Nous voulons une Italie une, indépendante, libre.\n\nLa nation, c’est l’ensemble des Italiens unis par une même langue, une même histoire et des frontières que Dieu lui-même a tracées : les Alpes et la mer.\n\nAucune nation ne peut être libre si elle n’est pas maîtresse d’elle-même. L’Italie doit chasser l’étranger qui l’opprime. Le peuple tout entier doit être appelé à l’insurrection."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document et son auteur.",
+          "motsCles": ["Mazzini", "1831", ["Jeune Italie", "société secrète"], ["Italie divisée", "unité"]],
+          "corrige": "Ce sont les instructions de la Jeune Italie, société secrète fondée en 1831 par Giuseppe Mazzini, révolutionnaire exilé qui veut faire l’unité de l’Italie, alors morcelée en plusieurs États."
+        },
+        {
+          "question": "Comment Mazzini définit-il la nation italienne ?",
+          "motsCles": ["langue", "histoire", ["frontières", "Alpes", "territoire"]],
+          "corrige": "La nation est un peuple qui partage une même langue, une même histoire et un territoire aux frontières « naturelles » (les Alpes et la mer)."
+        },
+        {
+          "question": "Quel est son projet politique et par quel moyen veut-il l’atteindre ?",
+          "motsCles": [["république", "républicaine"], ["unité", "une", "unitaire"], ["indépendance", "chasser l’étranger", "Autriche"], ["insurrection", "peuple"]],
+          "corrige": "Il veut une Italie unie, indépendante et républicaine, libérée de la domination étrangère (l’Autriche). Le moyen : l’insurrection du peuple, c’est-à-dire une révolution."
+        },
+        {
+          "question": "Ce projet a-t-il réussi en 1848 ?",
+          "motsCles": [["échec", "échoue", "réprimé"], ["Autriche", "Autrichiens"], ["1861", "Piémont", "Cavour"]],
+          "corrige": "Non : en 1848-1849, les révolutions italiennes (comme la République romaine de Mazzini) sont écrasées, notamment par l’Autriche. L’unité se fera plus tard (1861) sous la direction du Piémont de Cavour, et sous la forme d’une monarchie, pas d’une république."
+        }
+      ]
+    },
+    {
+      "id": "europe-reperes",
+      "chapitre": "europe-entre-restauration-et-revolution",
+      "type": "reperes",
+      "titre": "Repères 1814-1848",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Quel congrès réorganise l’Europe après Napoléon ?", "courte": true, "motsCles": ["Vienne"], "corrige": "Le congrès de Vienne (1814-1815)." },
+        { "question": "Qui est le ministre autrichien symbole de la Restauration ?", "courte": true, "motsCles": ["Metternich"], "corrige": "Metternich." },
+        { "question": "Année des Trois Glorieuses en France ?", "courte": true, "motsCles": ["1830"], "corrige": "Juillet 1830 : Charles X est renversé, Louis-Philippe devient roi (monarchie de Juillet)." },
+        { "question": "Année de l’indépendance de la Grèce, reconnue par les puissances ?", "courte": true, "motsCles": [["1830", "1832"]], "corrige": "1830 (protocole de Londres), confirmée en 1832." },
+        { "question": "Année du Printemps des peuples ?", "courte": true, "motsCles": ["1848"], "corrige": "1848." }
+      ]
+    },
+
+    {
+      "id": "deuxrep-cours",
+      "chapitre": "deuxieme-republique-et-second-empire",
+      "type": "cours",
+      "titre": "De la IIe République au Second Empire",
+      "minutes": 12,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Quelles sont les deux grandes mesures de la Deuxième République en 1848 ?",
+          "motsCles": ["suffrage universel masculin", ["abolition de l’esclavage", "esclavage"]],
+          "corrige": "Le suffrage universel masculin (tous les hommes de plus de 21 ans votent) et l’abolition de l’esclavage dans les colonies (décret du 27 avril 1848, porté par Victor Schœlcher)."
+        },
+        {
+          "question": "Pourquoi peut-on dire que la République est fragile dès juin 1848 ?",
+          "motsCles": [["Ateliers nationaux", "juin 1848"], ["ouvriers", "insurrection"], ["répression", "réprimés"], ["conservateurs", "parti de l’Ordre"]],
+          "corrige": "La fermeture des Ateliers nationaux provoque l’insurrection des ouvriers parisiens (journées de juin 1848), durement réprimée. La République devient conservatrice (parti de l’Ordre) et perd le soutien populaire."
+        },
+        {
+          "question": "Comment Louis-Napoléon Bonaparte arrive-t-il au pouvoir puis devient-il empereur ?",
+          "motsCles": [["élu président", "décembre 1848"], ["coup d’État", "2 décembre 1851"], "plébiscite", ["empereur", "1852", "Napoléon III"]],
+          "corrige": "Il est élu président de la République au suffrage universel en décembre 1848. Ne pouvant être réélu, il fait un coup d’État le 2 décembre 1851, puis rétablit l’Empire en 1852 : il devient Napoléon III. Les deux étapes sont approuvées par plébiscite."
+        },
+        {
+          "question": "Le Second Empire est-il une démocratie ? Justifie.",
+          "motsCles": [["autoritaire", "pas une démocratie"], ["suffrage universel", "plébiscite"], ["censure", "opposants", "candidats officiels"], ["libéral", "1860"]],
+          "corrige": "Pas vraiment : le suffrage universel est conservé (plébiscites), mais le régime est autoritaire (censure, opposants exilés comme Victor Hugo, candidats officiels). Il se libéralise à partir des années 1860 (droit de grève en 1864)."
+        }
+      ]
+    },
+    {
+      "id": "deuxrep-doc",
+      "chapitre": "deuxieme-republique-et-second-empire",
+      "type": "document",
+      "titre": "Victor Hugo contre Napoléon III",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 20,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Un pamphlet écrit en exil",
+          "presentation": "Député à l’Assemblée, Victor Hugo s’oppose au coup d’État du 2 décembre 1851. Il doit s’exiler à Bruxelles, puis à Jersey et Guernesey, d’où il publie ce texte en 1852.",
+          "source": "D’après Victor Hugo, Napoléon le Petit, 1852.",
+          "texte": "Le 2 décembre, un homme a violé la Constitution qu’il avait juré de défendre. Il a dissous l’Assemblée, arrêté les représentants du peuple, fait tirer sur les passants.\n\nPuis il a demandé au peuple d’approuver son crime. Sept millions de voix ont dit oui. Mais un vote obtenu sous la peur, sans liberté de la presse, sans liberté de réunion, n’absout rien.\n\nCet homme a tout pris : la liberté, la tribune, le journal. Il ne reste que lui."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document.",
+          "motsCles": ["Victor Hugo", "1852", ["exil", "exilé"], ["pamphlet", "Napoléon le Petit"]],
+          "corrige": "C’est un extrait de Napoléon le Petit, pamphlet publié en 1852 par Victor Hugo, député républicain exilé après le coup d’État du 2 décembre 1851 de Louis-Napoléon Bonaparte."
+        },
+        {
+          "question": "Que reproche Victor Hugo au coup d’État ?",
+          "motsCles": [["Constitution", "violé"], ["Assemblée", "dissous"], ["arrestations", "arrêté", "tirer"]],
+          "corrige": "Louis-Napoléon a violé la Constitution qu’il avait juré de respecter : il a dissous l’Assemblée, fait arrêter les députés et réprimé par la force ceux qui résistaient."
+        },
+        {
+          "question": "Pourquoi, selon Hugo, le plébiscite ne rend-il pas le pouvoir légitime ?",
+          "motsCles": ["plébiscite", ["peur", "pression"], ["liberté de la presse", "sans liberté", "libertés"]],
+          "corrige": "Le plébiscite (plus de 7 millions de « oui ») a été organisé sous la peur, sans liberté de la presse ni de réunion : pour Hugo, un vote n’est démocratique que si les libertés existent."
+        },
+        {
+          "question": "Que montre ce document sur l’« entrée dans l’âge démocratique » ?",
+          "motsCles": ["suffrage universel", ["libertés", "liberté"], ["autoritaire", "Empire"]],
+          "corrige": "Le suffrage universel masculin ne suffit pas à faire une démocratie : sans libertés (presse, réunion, opposition), il peut servir un régime autoritaire. L’apprentissage de la démocratie est donc difficile."
+        }
+      ]
+    },
+    {
+      "id": "deuxrep-reperes",
+      "chapitre": "deuxieme-republique-et-second-empire",
+      "type": "reperes",
+      "titre": "Repères 1848-1870",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de l’abolition de l’esclavage dans les colonies françaises ?", "courte": true, "motsCles": ["1848"], "corrige": "1848 (décret du 27 avril)." },
+        { "question": "Qui porte cette abolition ?", "courte": true, "motsCles": ["Schœlcher"], "corrige": "Victor Schœlcher." },
+        { "question": "Date du coup d’État de Louis-Napoléon Bonaparte ?", "courte": true, "motsCles": ["1851"], "corrige": "2 décembre 1851." },
+        { "question": "Année où Napoléon III devient empereur ?", "courte": true, "motsCles": ["1852"], "corrige": "1852." },
+        { "question": "Année de la reconnaissance du droit de grève ?", "courte": true, "motsCles": ["1864"], "corrige": "1864 (loi Ollivier)." },
+        { "question": "Année de la chute du Second Empire ?", "courte": true, "motsCles": ["1870"], "corrige": "1870, après la défaite de Sedan (4 septembre : proclamation de la République)." }
+      ]
+    },
+
+    {
+      "id": "indus-cours",
+      "chapitre": "industrialisation-et-transformations-en-france",
+      "type": "cours",
+      "titre": "L’industrialisation en France",
+      "minutes": 12,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Pourquoi le chemin de fer est-il au cœur de l’industrialisation sous le Second Empire ?",
+          "motsCles": [["chemin de fer", "train", "rail"], ["acier", "charbon", "fer"], ["transport", "marchandises", "marché national"]],
+          "corrige": "Le réseau passe d’environ 3 000 à 17 000 km entre 1851 et 1870. Il consomme du charbon et du fer (sidérurgie), transporte vite marchandises et voyageurs et unifie le marché national."
+        },
+        {
+          "question": "Quel rôle jouent les banques dans cette croissance ?",
+          "motsCles": [["banques", "crédit"], ["épargne", "capitaux"], ["Pereire", "Crédit lyonnais", "Société générale"]],
+          "corrige": "De nouvelles banques (Crédit mobilier des frères Pereire, Crédit lyonnais, Société générale) collectent l’épargne et la prêtent aux entreprises : elles financent les chemins de fer et l’industrie."
+        },
+        {
+          "question": "Qu’est-ce que la « question sociale » ?",
+          "motsCles": [["ouvriers", "monde ouvrier"], ["misère", "pauvreté", "conditions de vie"], ["travail des enfants", "longues journées", "salaires"]],
+          "corrige": "C’est le problème posé par la misère du monde ouvrier : longues journées, bas salaires, travail des enfants, logements insalubres. Elle fait naître le mouvement ouvrier et le socialisme."
+        },
+        {
+          "question": "Comment Paris est-il transformé par Haussmann ?",
+          "motsCles": ["Haussmann", ["boulevards", "avenues"], ["hygiène", "égouts", "insalubre"], ["ordre", "barricades", "contrôler"]],
+          "corrige": "Le préfet Haussmann perce de grands boulevards, construit égouts, parcs et immeubles. Buts : hygiène, circulation, prestige, mais aussi empêcher les barricades. Les ouvriers sont repoussés vers l’est et les faubourgs."
+        }
+      ]
+    },
+    {
+      "id": "indus-doc",
+      "chapitre": "industrialisation-et-transformations-en-france",
+      "type": "document",
+      "titre": "Le réseau ferré français en chiffres",
+      "consigne": "Étudie le tableau, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Longueur du réseau ferré et production de charbon en France",
+          "presentation": "Chiffres arrondis tirés des statistiques historiques de la France.",
+          "source": "D’après les statistiques historiques de l’INSEE (chiffres arrondis).",
+          "tableau": [
+            ["Année", "Réseau ferré (km)", "Charbon extrait (millions de tonnes)"],
+            ["1850", "3 000", "4,4"],
+            ["1860", "9 400", "8,3"],
+            ["1870", "17 400", "13,3"],
+            ["1913", "40 000", "40,8"]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Décris l’évolution du réseau ferré entre 1850 et 1870.",
+          "motsCles": [["multiplié", "x 6", "fois", "augmente"], "17 400", "3 000"],
+          "corrige": "Le réseau passe de 3 000 à 17 400 km : il est presque multiplié par 6 en vingt ans, surtout sous le Second Empire."
+        },
+        {
+          "question": "Quel lien fais-tu entre les deux colonnes ?",
+          "motsCles": ["charbon", ["locomotives", "machines à vapeur", "acier"], ["sidérurgie", "industrie"]],
+          "corrige": "Le chemin de fer consomme beaucoup de charbon (locomotives à vapeur) et d’acier pour les rails : il entraîne les mines et la sidérurgie. Les deux courbes montent ensemble."
+        },
+        {
+          "question": "Quelles conséquences ce réseau a-t-il sur la société et l’économie ?",
+          "motsCles": [["marché national", "échanges", "commerce"], ["exode rural", "migrations", "villes"], ["temps de trajet", "vitesse"]],
+          "corrige": "Il crée un marché national (produits vendus dans tout le pays), réduit les temps de trajet, favorise l’exode rural vers les villes industrielles et désenclave les campagnes."
+        }
+      ]
+    },
+    {
+      "id": "indus-reperes",
+      "chapitre": "industrialisation-et-transformations-en-france",
+      "type": "reperes",
+      "titre": "Repères de l’industrialisation",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Quel préfet transforme Paris sous le Second Empire ?", "courte": true, "motsCles": ["Haussmann"], "corrige": "Le baron Haussmann, préfet de la Seine (1853-1870)." },
+        { "question": "Année du droit de grève ?", "courte": true, "motsCles": ["1864"], "corrige": "1864." },
+        { "question": "Quels frères banquiers fondent le Crédit mobilier ?", "courte": true, "motsCles": ["Pereire"], "corrige": "Les frères Pereire (1852)." },
+        { "question": "Comment appelle-t-on le départ des paysans vers les villes ?", "courte": true, "motsCles": ["exode rural"], "corrige": "L’exode rural." },
+        { "question": "Quelle source d’énergie domine la première industrialisation ?", "courte": true, "motsCles": ["charbon"], "corrige": "Le charbon (machine à vapeur)." }
+      ]
+    },
+
+    {
+      "id": "etats-cours",
+      "chapitre": "france-et-construction-de-nouveaux-etats",
+      "type": "cours",
+      "titre": "Unités italienne et allemande",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Quel rôle joue Napoléon III dans l’unité italienne ?",
+          "motsCles": [["aide", "soutient", "allié"], ["Piémont", "Cavour"], ["Autriche", "1859", "Solférino", "Magenta"], ["Nice", "Savoie"]],
+          "corrige": "Il s’allie au Piémont de Cavour contre l’Autriche (victoires de Magenta et Solférino, 1859). En échange, la France obtient Nice et la Savoie (traité de Turin, 1860, confirmé par plébiscite)."
+        },
+        {
+          "question": "Comment Bismarck réalise-t-il l’unité allemande ?",
+          "motsCles": ["Bismarck", "Prusse", ["guerres", "guerre"], ["Danemark", "Autriche", "Sadowa", "France"]],
+          "corrige": "Le chancelier prussien Bismarck fait l’unité « par le fer et par le sang » : trois guerres victorieuses contre le Danemark (1864), l’Autriche (Sadowa, 1866) et la France (1870-1871)."
+        },
+        {
+          "question": "Que se passe-t-il le 18 janvier 1871 ?",
+          "motsCles": [["Reich", "Empire allemand"], ["Versailles", "galerie des Glaces"], ["Guillaume Ier", "empereur"]],
+          "corrige": "L’Empire allemand (IIe Reich) est proclamé dans la galerie des Glaces du château de Versailles ; le roi de Prusse Guillaume Ier devient empereur allemand. C’est une humiliation pour la France."
+        },
+        {
+          "question": "Quelles sont les conséquences du traité de Francfort (1871) pour la France ?",
+          "motsCles": [["Alsace", "Moselle", "Lorraine"], ["indemnité", "5 milliards"], ["revanche", "rancœur"]],
+          "corrige": "La France perd l’Alsace et une partie de la Lorraine (la Moselle) et paie 5 milliards de francs-or. Cette perte nourrit un désir de revanche jusqu’en 1914."
+        }
+      ]
+    },
+    {
+      "id": "etats-doc",
+      "chapitre": "france-et-construction-de-nouveaux-etats",
+      "type": "document",
+      "titre": "Une protestation des députés alsaciens et lorrains",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 20,
+      "niveau": 3,
+      "documents": [
+        {
+          "titre": "La déclaration de Bordeaux",
+          "presentation": "Le 1er mars 1871, l’Assemblée nationale réunie à Bordeaux accepte les conditions de paix allemandes. Les députés élus en Alsace et en Moselle lisent alors cette protestation.",
+          "source": "D’après la déclaration des députés d’Alsace et de Lorraine à l’Assemblée nationale, Bordeaux, 1er mars 1871.",
+          "texte": "Nous déclarons nul et non avenu un pacte qui dispose de nous sans notre consentement.\n\nL’Alsace et la Lorraine ne veulent pas être séparées de la France. Livrées à l’étranger, elles proclament leur volonté de rester françaises.\n\nVos frères d’Alsace et de Lorraine, séparés en ce moment de la famille commune, conserveront à la France une affection fidèle jusqu’au jour où elle viendra reprendre sa place."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document et son contexte.",
+          "motsCles": [["députés", "Alsace"], "1871", ["défaite", "guerre de 1870", "Sedan"], ["traité", "paix", "Francfort"]],
+          "corrige": "C’est une déclaration lue le 1er mars 1871 à Bordeaux par les députés d’Alsace et de Moselle, après la défaite de la France contre la Prusse et ses alliés (1870-1871), quand l’Assemblée accepte de céder ces territoires (préliminaires du traité de Francfort)."
+        },
+        {
+          "question": "Pourquoi les députés refusent-ils l’annexion ?",
+          "motsCles": [["consentement", "sans leur avis"], ["rester françaises", "volonté"]],
+          "corrige": "Les habitants n’ont pas été consultés : on dispose d’eux « sans [leur] consentement ». Ils affirment leur volonté de rester français."
+        },
+        {
+          "question": "Quelle conception de la nation ce texte défend-il, face à celle des Allemands ?",
+          "motsCles": [["volonté", "choix", "consentement"], ["langue", "culture", "ethnique"], "Renan"],
+          "corrige": "Une nation fondée sur la volonté des habitants d’appartenir à une communauté (conception « élective », défendue ensuite par Renan). Les Allemands justifient l’annexion par la langue et la culture germaniques (conception « ethnique »)."
+        },
+        {
+          "question": "Quelle est la conséquence de cette annexion sur les relations franco-allemandes ?",
+          "motsCles": [["revanche", "esprit de revanche"], ["provinces perdues", "Alsace-Moselle"], ["tensions", "rivalité", "1914"]],
+          "corrige": "Elle crée une rivalité durable : en France se développe l’esprit de revanche et le souvenir des « provinces perdues », une des tensions qui mènent à la guerre de 1914."
+        }
+      ]
+    },
+    {
+      "id": "etats-reperes",
+      "chapitre": "france-et-construction-de-nouveaux-etats",
+      "type": "reperes",
+      "titre": "Repères des unités",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année du rattachement de Nice et de la Savoie à la France ?", "courte": true, "motsCles": ["1860"], "corrige": "1860 (traité de Turin)." },
+        { "question": "Année de la proclamation du royaume d’Italie ?", "courte": true, "motsCles": ["1861"], "corrige": "1861." },
+        { "question": "Qui mène l’expédition des Mille en Sicile ?", "courte": true, "motsCles": ["Garibaldi"], "corrige": "Garibaldi (1860)." },
+        { "question": "Bataille où Napoléon III est fait prisonnier ?", "courte": true, "motsCles": ["Sedan"], "corrige": "Sedan, 2 septembre 1870." },
+        { "question": "Année de la proclamation de l’Empire allemand ?", "courte": true, "motsCles": ["1871"], "corrige": "18 janvier 1871, à Versailles." }
+      ]
+    },
+
+    {
+      "id": "rep-cours",
+      "chapitre": "mise-en-oeuvre-du-projet-republicain",
+      "type": "cours",
+      "titre": "La République s’installe",
+      "minutes": 14,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Qu’est-ce que la Commune de Paris (1871) et comment se termine-t-elle ?",
+          "motsCles": [["insurrection", "révolte"], ["Paris", "parisiens"], ["Semaine sanglante", "répression"], ["Louise Michel", "communards"]],
+          "corrige": "De mars à mai 1871, Paris se soulève contre le gouvernement de Thiers et l’Assemblée monarchiste. Les communards (dont Louise Michel) prennent des mesures sociales et démocratiques. La Commune est écrasée lors de la Semaine sanglante (mai 1871) : des milliers de morts."
+        },
+        {
+          "question": "Pourquoi les lois Ferry (1881-1882) sont-elles essentielles au projet républicain ?",
+          "motsCles": [["gratuite", "obligatoire", "laïque"], ["école", "instruction"], ["citoyens", "former"]],
+          "corrige": "Elles rendent l’école primaire gratuite, obligatoire (6-13 ans) et laïque. L’école doit former des citoyens éclairés, attachés à la République et à la patrie."
+        },
+        {
+          "question": "Que prévoit la loi du 9 décembre 1905 ?",
+          "motsCles": [["séparation", "Églises et de l’État"], ["liberté de conscience", "culte"], ["ne reconnaît", "ne salarie", "aucun culte"]],
+          "corrige": "La séparation des Églises et de l’État : la République garantit la liberté de conscience et de culte, mais ne reconnaît, ne salarie et ne subventionne aucun culte. C’est un pilier de la laïcité."
+        },
+        {
+          "question": "En quoi l’affaire Dreyfus divise-t-elle la France ?",
+          "motsCles": ["Dreyfus", ["antisémitisme", "juif"], ["dreyfusards", "Zola", "J’accuse"], ["innocent", "réhabilité"]],
+          "corrige": "Le capitaine Dreyfus, juif, est condamné à tort pour trahison (1894). La France se déchire entre antidreyfusards (armée, nationalistes, antisémites) et dreyfusards (Zola, « J’accuse… ! », 1898) qui défendent la justice et les droits de l’homme. Dreyfus est réhabilité en 1906."
+        }
+      ]
+    },
+    {
+      "id": "rep-doc",
+      "chapitre": "mise-en-oeuvre-du-projet-republicain",
+      "type": "document",
+      "titre": "« J’accuse… ! »",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 20,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "La lettre de Zola au président de la République",
+          "presentation": "Le 13 janvier 1898, l’écrivain Émile Zola publie une lettre ouverte au président Félix Faure dans le journal L’Aurore de Clemenceau, deux jours après l’acquittement du vrai coupable, le commandant Esterhazy.",
+          "source": "D’après Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898.",
+          "texte": "Mon devoir est de parler, je ne veux pas être complice. Mes nuits seraient hantées par le spectre de l’innocent qui expie, dans la plus affreuse des tortures, un crime qu’il n’a pas commis.\n\nJ’accuse le conseil de guerre d’avoir violé le droit en condamnant un accusé sur une pièce restée secrète, et j’accuse le second conseil de guerre d’avoir couvert cette illégalité en acquittant sciemment un coupable.\n\nJe n’ai qu’une passion, celle de la lumière, au nom de l’humanité qui a tant souffert et qui a droit au bonheur."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document.",
+          "motsCles": ["Zola", "1898", ["L’Aurore", "journal"], ["lettre ouverte", "président"]],
+          "corrige": "C’est une lettre ouverte d’Émile Zola au président de la République, publiée en une du journal L’Aurore le 13 janvier 1898, au cœur de l’affaire Dreyfus."
+        },
+        {
+          "question": "Que dénonce Zola ?",
+          "motsCles": [["innocent", "Dreyfus"], ["pièce secrète", "illégalité", "violé le droit"], ["acquitté", "coupable", "Esterhazy"]],
+          "corrige": "Il dénonce la condamnation d’un innocent (Dreyfus) sur une pièce secrète, contraire aux droits de la défense, et l’acquittement volontaire du vrai coupable, Esterhazy, par l’armée."
+        },
+        {
+          "question": "Pourquoi ce texte est-il un acte courageux ?",
+          "motsCles": [["procès", "condamné", "diffamation"], ["armée", "accuse"], ["exil", "Angleterre"]],
+          "corrige": "Zola accuse nommément des chefs de l’armée : il sait qu’il sera poursuivi. Il est condamné pour diffamation et doit s’exiler en Angleterre."
+        },
+        {
+          "question": "Quel rôle jouent la presse et les intellectuels dans la République, d’après ce document ?",
+          "motsCles": [["liberté de la presse", "1881"], ["opinion publique"], ["intellectuels", "engagement"]],
+          "corrige": "Grâce à la liberté de la presse (loi de 1881), un intellectuel peut alerter l’opinion publique et défendre la justice : c’est la naissance de l’engagement des « intellectuels », qui fait vivre le débat démocratique."
+        }
+      ]
+    },
+    {
+      "id": "rep-reperes",
+      "chapitre": "mise-en-oeuvre-du-projet-republicain",
+      "type": "reperes",
+      "titre": "Repères de la IIIe République",
+      "minutes": 6,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de la Commune de Paris ?", "courte": true, "motsCles": ["1871"], "corrige": "1871 (mars-mai)." },
+        { "question": "Années des lois constitutionnelles de la IIIe République ?", "courte": true, "motsCles": ["1875"], "corrige": "1875." },
+        { "question": "Années des lois Ferry sur l’école ?", "courte": true, "motsCles": [["1881", "1882"]], "corrige": "1881-1882." },
+        { "question": "Année de la loi sur la liberté de la presse ?", "courte": true, "motsCles": ["1881"], "corrige": "1881 (29 juillet)." },
+        { "question": "Année de la loi de séparation des Églises et de l’État ?", "courte": true, "motsCles": ["1905"], "corrige": "1905 (9 décembre)." },
+        { "question": "Année du « J’accuse… ! » de Zola ?", "courte": true, "motsCles": ["1898"], "corrige": "1898." }
+      ]
+    },
+
+    {
+      "id": "societe-cours",
+      "chapitre": "societe-francaise-jusqu-en-1914",
+      "type": "cours",
+      "titre": "La société française avant 1914",
+      "minutes": 12,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Qu’est-ce qui change avec la seconde révolution industrielle (fin du XIXe siècle) ?",
+          "motsCles": [["électricité", "pétrole"], ["automobile", "chimie", "acier"], ["grandes entreprises", "usines"]],
+          "corrige": "De nouvelles énergies (électricité, pétrole) et de nouvelles industries (chimie, automobile, acier) apparaissent, avec de grandes entreprises et de grandes usines."
+        },
+        {
+          "question": "La France est-elle encore un pays rural en 1914 ? Justifie.",
+          "motsCles": [["rurale", "paysans", "campagnes"], ["moitié", "56 %", "majorité"]],
+          "corrige": "Oui : vers 1911, environ 56 % des Français vivent à la campagne et l’agriculture reste la première activité. L’industrialisation est plus lente qu’en Allemagne ou au Royaume-Uni."
+        },
+        {
+          "question": "Comment le mouvement ouvrier s’organise-t-il ?",
+          "motsCles": [["syndicats", "1884"], "CGT", ["SFIO", "socialistes", "Jaurès"], ["grèves", "1er mai"]],
+          "corrige": "Les syndicats sont autorisés en 1884 ; la CGT est créée en 1895. Les socialistes s’unissent dans la SFIO (1905, Jaurès). Les ouvriers luttent par la grève et le 1er mai (journée de 8 heures)."
+        },
+        {
+          "question": "Quelle est la place des femmes dans la société avant 1914 ?",
+          "motsCles": [["vote", "pas le droit de vote"], ["mineures", "Code civil", "mari"], ["travail", "ouvrières", "institutrices"], ["féministes", "suffragettes"]],
+          "corrige": "Elles n’ont pas le droit de vote et restent soumises à leur mari (Code civil). Beaucoup travaillent (ouvrières, domestiques, institutrices). Des féministes réclament l’égalité, sans l’obtenir avant 1944."
+        }
+      ]
+    },
+    {
+      "id": "societe-doc",
+      "chapitre": "societe-francaise-jusqu-en-1914",
+      "type": "document",
+      "titre": "La fusillade de Fourmies",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 18,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Le 1er mai 1891 à Fourmies (Nord)",
+          "presentation": "Récit fait d’après les journaux de l’époque. Fourmies est une ville textile du Nord ; les ouvriers y manifestent pour la journée de 8 heures.",
+          "source": "D’après les comptes rendus de la presse, mai 1891.",
+          "texte": "Le 1er mai 1891, les ouvriers des filatures de Fourmies font grève et défilent pour réclamer la journée de huit heures. Le patronat a fait appel à l’armée.\n\nDans l’après-midi, la troupe, équipée du nouveau fusil Lebel, tire sur la foule rassemblée devant la mairie. On relève neuf morts, dont plusieurs jeunes de moins de vingt ans, et une trentaine de blessés.\n\nL’émotion est immense dans tout le pays. À la Chambre, des députés interpellent le gouvernement."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Que réclament les ouvriers de Fourmies ?",
+          "motsCles": [["journée de huit heures", "8 heures"], ["grève", "manifestation"], "1er mai"],
+          "corrige": "Ils font grève et manifestent le 1er mai pour obtenir la journée de travail de 8 heures."
+        },
+        {
+          "question": "Comment l’État répond-il ? Quel est le bilan ?",
+          "motsCles": [["armée", "troupe", "soldats"], ["tire", "fusillade"], ["neuf morts", "9 morts"]],
+          "corrige": "L’armée, appelée par le patronat, tire sur la foule : 9 morts (dont des jeunes) et une trentaine de blessés."
+        },
+        {
+          "question": "Que révèle cet événement sur la question ouvrière à la fin du XIXe siècle ?",
+          "motsCles": [["conditions de travail", "longues journées"], ["répression", "violence"], ["mouvement ouvrier", "syndicats", "socialistes"]],
+          "corrige": "Les conditions de travail sont dures (journées de 10 à 12 heures) et les grèves sont souvent réprimées. L’événement renforce le mouvement ouvrier et les socialistes, qui font du 1er mai une journée de lutte."
+        }
+      ]
+    },
+    {
+      "id": "societe-reperes",
+      "chapitre": "societe-francaise-jusqu-en-1914",
+      "type": "reperes",
+      "titre": "Repères de la Belle Époque",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de la loi autorisant les syndicats ?", "courte": true, "motsCles": ["1884"], "corrige": "1884 (loi Waldeck-Rousseau)." },
+        { "question": "Année de création de la CGT ?", "courte": true, "motsCles": ["1895"], "corrige": "1895." },
+        { "question": "Année de la fusillade de Fourmies ?", "courte": true, "motsCles": ["1891"], "corrige": "1891." },
+        { "question": "Quel grand dirigeant socialiste est assassiné en 1914 ?", "courte": true, "motsCles": ["Jaurès"], "corrige": "Jean Jaurès, le 31 juillet 1914." },
+        { "question": "Quelle grande famille d’industriels dirige Le Creusot ?", "courte": true, "motsCles": ["Schneider"], "corrige": "Les Schneider." }
+      ]
+    },
+
+    {
+      "id": "colonies-cours",
+      "chapitre": "metropole-et-colonies",
+      "type": "cours",
+      "titre": "L’empire colonial français",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Quels arguments Jules Ferry donne-t-il pour justifier la colonisation ?",
+          "motsCles": [["économique", "débouchés", "matières premières"], ["puissance", "prestige", "politique"], ["civiliser", "mission civilisatrice", "races supérieures"]],
+          "corrige": "Des arguments économiques (débouchés pour l’industrie, matières premières), politiques (puissance et prestige de la France après 1871) et « humanitaires » : la prétendue mission civilisatrice des « races supérieures » (discours de 1885)."
+        },
+        {
+          "question": "Qui s’oppose à la colonisation et pourquoi ?",
+          "motsCles": ["Clemenceau", ["droits de l’homme", "races supérieures"], ["revanche", "Alsace", "ligne bleue des Vosges"]],
+          "corrige": "Clemenceau, au nom des droits de l’homme (il refuse l’idée de « races supérieures ») et parce que la colonisation détourne la France de la revanche contre l’Allemagne. Les nationalistes partagent ce second argument."
+        },
+        {
+          "question": "Qu’est-ce que le code de l’indigénat ?",
+          "motsCles": [["indigènes", "colonisés"], ["sujets", "pas citoyens"], ["sanctions", "travail forcé", "punitions"]],
+          "corrige": "Un ensemble de règles (1881 en Algérie, puis étendu) qui soumet les colonisés à un régime à part : ils sont « sujets » et non citoyens, et peuvent être punis sans jugement (amendes, prison, travail forcé)."
+        },
+        {
+          "question": "Décris la société coloniale.",
+          "motsCles": [["inégale", "inégalités", "hiérarchie"], ["colons", "Européens"], ["colonisés", "indigènes"], ["ségrégation", "séparés"]],
+          "corrige": "C’est une société inégale et hiérarchisée : les colons européens dominent (terres, postes, droits), les colonisés subissent l’impôt, le travail forcé et la ségrégation (quartiers séparés). Il existe quelques intermédiaires (élites locales)."
+        }
+      ]
+    },
+    {
+      "id": "colonies-doc",
+      "chapitre": "metropole-et-colonies",
+      "type": "document",
+      "titre": "Ferry contre Clemenceau (1885)",
+      "consigne": "Compare les deux discours, puis réponds aux questions.",
+      "minutes": 22,
+      "niveau": 3,
+      "documents": [
+        {
+          "titre": "Document 1 : Jules Ferry",
+          "presentation": "Discours à la Chambre des députés, 28 juillet 1885, pour défendre sa politique coloniale.",
+          "source": "D’après Jules Ferry, discours à la Chambre des députés, 28 juillet 1885.",
+          "texte": "La politique coloniale est fille de la politique industrielle. Les nations ont besoin de débouchés.\n\nIl faut dire ouvertement que les races supérieures ont un droit vis-à-vis des races inférieures, parce qu’il y a un devoir pour elles : le devoir de les civiliser.\n\nUne nation qui se replie sur elle-même et ne rayonne pas descend au troisième ou au quatrième rang."
+        },
+        {
+          "titre": "Document 2 : Georges Clemenceau",
+          "presentation": "Réponse à Jules Ferry à la Chambre, 30 juillet 1885.",
+          "source": "D’après Georges Clemenceau, discours à la Chambre des députés, 30 juillet 1885.",
+          "texte": "Races supérieures ! Races inférieures ! C’est bientôt dit. Je ne comprends pas qu’on ait pu dire cela ici.\n\nNon, il n’y a pas de droit des nations dites supérieures contre les nations inférieures. C’est la négation du droit.\n\nParler de civilisation, c’est joindre à la violence l’hypocrisie."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quels sont les trois arguments de Ferry ?",
+          "motsCles": [["économique", "débouchés", "industrielle"], ["civiliser", "races supérieures"], ["puissance", "rang", "rayonne"]],
+          "corrige": "Économique : trouver des débouchés pour l’industrie. Prétendument humanitaire : les « races supérieures » auraient le devoir de « civiliser ». Politique : garder le rang de grande puissance."
+        },
+        {
+          "question": "Comment Clemenceau lui répond-il ?",
+          "motsCles": [["races", "refuse"], ["droit", "négation du droit"], ["violence", "hypocrisie"]],
+          "corrige": "Il refuse l’idée de races supérieures, contraire au droit et aux droits de l’homme. Pour lui, la « civilisation » n’est qu’un prétexte qui cache la violence de la conquête : c’est de l’hypocrisie."
+        },
+        {
+          "question": "Quelle opinion l’emporte à la fin du XIXe siècle ? Justifie.",
+          "motsCles": [["Ferry", "colonisation"], ["empire", "deuxième empire colonial"], ["Indochine", "Afrique", "AOF"]],
+          "corrige": "Celle de Ferry : la France se constitue le deuxième empire colonial du monde (Afrique du Nord, AOF, AEF, Madagascar, Indochine). L’idée de supériorité européenne est alors très répandue."
+        }
+      ]
+    },
+    {
+      "id": "colonies-reperes",
+      "chapitre": "metropole-et-colonies",
+      "type": "reperes",
+      "titre": "Repères coloniaux",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de la prise d’Alger ?", "courte": true, "motsCles": ["1830"], "corrige": "1830." },
+        { "question": "Année du code de l’indigénat (en Algérie) ?", "courte": true, "motsCles": ["1881"], "corrige": "1881." },
+        { "question": "Année du débat Ferry-Clemenceau sur la colonisation ?", "courte": true, "motsCles": ["1885"], "corrige": "1885." },
+        { "question": "Que veut dire le sigle AOF ?", "courte": true, "motsCles": ["Afrique-Occidentale française"], "corrige": "Afrique-Occidentale française (créée en 1895)." },
+        { "question": "Crise franco-britannique de 1898 au Soudan ?", "courte": true, "motsCles": ["Fachoda"], "corrige": "Fachoda (1898)." }
+      ]
+    },
+
+    {
+      "id": "pgm-cours",
+      "chapitre": "premiere-guerre-mondiale-embrasement-mondial",
+      "type": "cours",
+      "titre": "Les étapes de la Grande Guerre",
+      "minutes": 12,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Pourquoi la guerre de mouvement de 1914 se transforme-t-elle en guerre de position ?",
+          "motsCles": [["Marne", "septembre 1914"], ["tranchées", "s’enterrent"], ["front", "stabilise", "aucun camp ne perce"]],
+          "corrige": "Le plan allemand échoue à la bataille de la Marne (septembre 1914). Les armées, incapables de percer, s’enterrent dans des tranchées : le front se stabilise de la mer du Nord à la Suisse."
+        },
+        {
+          "question": "En quoi cette guerre est-elle mondiale ?",
+          "motsCles": [["colonies", "empires coloniaux"], ["Japon", "États-Unis", "Ottoman"], ["Dardanelles", "Moyen-Orient", "Afrique", "océans"]],
+          "corrige": "Les puissances mobilisent leurs empires coloniaux (soldats, ressources), de nouveaux pays entrent en guerre (Japon, Empire ottoman, Italie, États-Unis) et les combats ont lieu hors d’Europe (Dardanelles, Moyen-Orient, Afrique) et sur les mers."
+        },
+        {
+          "question": "Pourquoi 1917 est-elle une année tournant ?",
+          "motsCles": [["États-Unis", "entrée en guerre"], ["Russie", "révolution"], ["mutineries", "lassitude"]],
+          "corrige": "Les États-Unis entrent en guerre (avril), la Russie, en révolution, sort du conflit (paix de Brest-Litovsk en 1918) et la lassitude provoque des mutineries et des grèves."
+        },
+        {
+          "question": "Comment se termine la guerre ?",
+          "motsCles": [["armistice", "11 novembre 1918"], ["offensives", "1918"], ["Allemagne", "capitule", "Rethondes"]],
+          "corrige": "Après l’échec des dernières offensives allemandes et la contre-offensive alliée de l’été 1918, l’Allemagne signe l’armistice le 11 novembre 1918 à Rethondes."
+        }
+      ]
+    },
+    {
+      "id": "pgm-doc",
+      "chapitre": "premiere-guerre-mondiale-embrasement-mondial",
+      "type": "document",
+      "titre": "Les pertes militaires de la guerre",
+      "consigne": "Étudie le tableau, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Soldats morts pendant la Première Guerre mondiale (estimations)",
+          "presentation": "Estimations arrondies couramment retenues par les historiens.",
+          "source": "D’après les estimations reprises par le Centre de recherche de l’Historial de la Grande Guerre (chiffres arrondis).",
+          "tableau": [
+            ["Pays", "Soldats mobilisés (millions)", "Soldats morts (millions)"],
+            ["Allemagne", "13,2", "2"],
+            ["Russie", "15,8", "1,8"],
+            ["France (avec l’empire)", "8,4", "1,4"],
+            ["Autriche-Hongrie", "9", "1,1"],
+            ["Royaume-Uni (avec l’empire)", "8,9", "0,9"],
+            ["États-Unis", "4,3", "0,1"]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quels pays ont perdu le plus de soldats ?",
+          "motsCles": ["Allemagne", "Russie", "France"],
+          "corrige": "L’Allemagne (environ 2 millions), la Russie (1,8 million) et la France (1,4 million)."
+        },
+        {
+          "question": "Calcule la part des mobilisés français morts. Que constates-tu ?",
+          "motsCles": [["16", "17 %", "un sur six"], ["énorme", "très élevé", "saignée"]],
+          "corrige": "1,4 / 8,4 ≈ 17 % : environ un mobilisé français sur six est mort. C’est une saignée démographique (génération décimée)."
+        },
+        {
+          "question": "Pourquoi les pertes américaines sont-elles beaucoup plus faibles ?",
+          "motsCles": [["1917", "tard"], ["peu de temps", "fin de la guerre"]],
+          "corrige": "Les États-Unis entrent en guerre seulement en avril 1917 et leurs troupes combattent surtout en 1918 : ils subissent beaucoup moins longtemps la guerre."
+        },
+        {
+          "question": "Pourquoi tant de morts ? Donne deux raisons.",
+          "motsCles": [["artillerie", "obus", "mitrailleuse"], ["offensives", "assauts"], ["durée", "quatre ans"], ["masse", "millions de soldats"]],
+          "corrige": "La puissance de feu industrielle (artillerie, mitrailleuses, gaz), les offensives meurtrières pour de faibles gains (Verdun, la Somme), la durée du conflit (plus de quatre ans) et des armées de masse."
+        }
+      ]
+    },
+    {
+      "id": "pgm-reperes",
+      "chapitre": "premiere-guerre-mondiale-embrasement-mondial",
+      "type": "reperes",
+      "titre": "Repères 1914-1918",
+      "minutes": 6,
+      "niveau": 1,
+      "questions": [
+        { "question": "Dans quelle ville l’archiduc François-Ferdinand est-il assassiné ?", "courte": true, "motsCles": ["Sarajevo"], "corrige": "Sarajevo, 28 juin 1914." },
+        { "question": "Quelle bataille arrête l’offensive allemande en septembre 1914 ?", "courte": true, "motsCles": ["Marne"], "corrige": "La Marne." },
+        { "question": "Année de la bataille de Verdun ?", "courte": true, "motsCles": ["1916"], "corrige": "1916 (février-décembre)." },
+        { "question": "Année de l’entrée en guerre des États-Unis ?", "courte": true, "motsCles": ["1917"], "corrige": "Avril 1917." },
+        { "question": "Date de l’armistice ?", "courte": true, "motsCles": [["11 novembre 1918", "1918"]], "corrige": "11 novembre 1918." }
+      ]
+    },
+
+    {
+      "id": "societes-guerre-cours",
+      "chapitre": "societes-en-guerre-1914-1918",
+      "type": "cours",
+      "titre": "Les civils dans la guerre",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Qu’est-ce qu’une guerre totale ?",
+          "motsCles": [["toutes les ressources", "mobilise"], ["économie", "économie de guerre"], ["civils", "population"], ["propagande", "esprits"]],
+          "corrige": "Une guerre qui mobilise toutes les ressources d’un pays : les hommes, l’économie (économie de guerre), les civils, les colonies et les esprits (propagande, censure). Les civils deviennent aussi des cibles."
+        },
+        {
+          "question": "Quel est le rôle des femmes pendant la guerre ?",
+          "motsCles": [["remplacent", "hommes partis"], ["usines", "munitionnettes"], ["champs", "agriculture"], ["infirmières", "Marie Curie"]],
+          "corrige": "Elles remplacent les hommes partis au front : aux champs, dans les usines d’armement (les « munitionnettes »), dans les transports, comme infirmières. Marie Curie organise des unités de radiologie mobiles."
+        },
+        {
+          "question": "Qu’arrive-t-il aux Arméniens à partir de 1915 ?",
+          "motsCles": ["génocide", ["Empire ottoman", "Jeunes-Turcs"], ["déportations", "massacres"], ["1,2", "1,5 million", "million"]],
+          "corrige": "Le gouvernement jeune-turc de l’Empire ottoman organise leur extermination à partir du 24 avril 1915 : massacres et déportations vers les déserts de Syrie. Environ 1,2 à 1,5 million de morts : c’est un génocide."
+        },
+        {
+          "question": "Pourquoi y a-t-il des grèves et des mutineries en 1917 ?",
+          "motsCles": [["lassitude", "épuisement"], ["Chemin des Dames", "offensives inutiles"], ["prix", "salaires", "vie chère"]],
+          "corrige": "Après trois ans de guerre, la lassitude est forte : les soldats refusent les offensives meurtrières (échec du Chemin des Dames), les ouvrières et ouvriers protestent contre la vie chère et les cadences."
+        }
+      ]
+    },
+    {
+      "id": "societes-guerre-doc",
+      "chapitre": "societes-en-guerre-1914-1918",
+      "type": "document",
+      "titre": "L’appel aux femmes françaises",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 18,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Appel du président du Conseil",
+          "presentation": "Le 7 août 1914, quelques jours après la mobilisation générale, le président du Conseil René Viviani s’adresse aux paysannes françaises. Les moissons ne sont pas terminées.",
+          "source": "D’après René Viviani, Appel aux femmes françaises, 7 août 1914.",
+          "texte": "Debout, femmes françaises, jeunes enfants, filles et fils de la patrie !\n\nRemplacez sur le champ du travail ceux qui sont sur le champ de bataille. Préparez-vous à leur montrer, demain, la terre cultivée, les récoltes rentrées, les champs ensemencés.\n\nIl n’y a pas, dans ces heures graves, de labeur infime. Tout est grand qui sert le pays."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document et son contexte.",
+          "motsCles": ["Viviani", "1914", ["mobilisation", "début de la guerre"], ["appel", "femmes"]],
+          "corrige": "C’est un appel du président du Conseil René Viviani, le 7 août 1914, juste après la mobilisation générale : les hommes partent au front alors que les moissons ne sont pas finies."
+        },
+        {
+          "question": "Que demande-t-il aux femmes et aux enfants ?",
+          "motsCles": [["remplacer", "remplacez"], ["travail des champs", "récoltes", "moissons"]],
+          "corrige": "De remplacer les hommes mobilisés dans les travaux des champs : finir les moissons, cultiver et semer."
+        },
+        {
+          "question": "En quoi ce texte illustre-t-il la guerre totale ?",
+          "motsCles": [["civils", "arrière"], ["mobilise", "mobilisation"], ["économie", "nourrir"]],
+          "corrige": "Les civils de l’arrière sont mobilisés au service de la guerre : l’économie (ici l’agriculture, pour nourrir l’armée et le pays) devient un effort de guerre à part entière."
+        },
+        {
+          "question": "Le rôle des femmes s’arrête-t-il aux champs ?",
+          "motsCles": [["usines", "munitionnettes"], ["infirmières", "hôpitaux"], ["transports", "tramways", "services"]],
+          "corrige": "Non : elles travaillent aussi dans les usines d’armement (munitionnettes), comme infirmières, dans les transports et les administrations. Mais elles n’obtiennent pas le droit de vote en France après la guerre."
+        }
+      ]
+    },
+    {
+      "id": "societes-guerre-reperes",
+      "chapitre": "societes-en-guerre-1914-1918",
+      "type": "reperes",
+      "titre": "Repères des sociétés en guerre",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Date du début du génocide des Arméniens ?", "courte": true, "motsCles": [["24 avril 1915", "1915"]], "corrige": "24 avril 1915." },
+        { "question": "Comment appelle-t-on les ouvrières des usines d’armement ?", "courte": true, "motsCles": ["munitionnettes"], "corrige": "Les munitionnettes." },
+        { "question": "Année des mutineries dans l’armée française ?", "courte": true, "motsCles": ["1917"], "corrige": "1917." },
+        { "question": "Quelle scientifique crée les « petites Curies » (radiologie mobile) ?", "courte": true, "motsCles": [["Marie Curie", "Curie"]], "corrige": "Marie Curie." },
+        { "question": "Comment appelle-t-on le contrôle des journaux et des lettres par l’État ?", "courte": true, "motsCles": ["censure"], "corrige": "La censure." }
+      ]
+    },
+
+    {
+      "id": "sortie-cours",
+      "chapitre": "sortir-de-la-guerre-1918-1923",
+      "type": "cours",
+      "titre": "Sortir de la guerre",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Quel est le bilan humain de la guerre ?",
+          "motsCles": [["10 millions", "9 à 10 millions"], ["blessés", "gueules cassées", "mutilés"], ["veuves", "orphelins"]],
+          "corrige": "Environ 10 millions de soldats tués, des millions de blessés et de mutilés (les « gueules cassées »), des veuves et des orphelins, et des millions de civils morts (génocide des Arméniens, grippe espagnole)."
+        },
+        {
+          "question": "Qu’est-ce que les « quatorze points » du président Wilson ?",
+          "motsCles": ["Wilson", ["droit des peuples à disposer d’eux-mêmes", "peuples"], ["SDN", "Société des nations"], ["paix", "diplomatie ouverte"]],
+          "corrige": "Un programme de paix présenté en janvier 1918 par le président américain Wilson : droit des peuples à disposer d’eux-mêmes, liberté des mers, diplomatie ouverte, et création d’une Société des nations (SDN)."
+        },
+        {
+          "question": "Que prévoit le traité de Versailles pour l’Allemagne ?",
+          "motsCles": [["responsable", "article 231"], ["réparations", "payer"], ["Alsace-Moselle", "territoires"], ["armée", "100 000", "démilitarisée"]],
+          "corrige": "L’Allemagne est jugée responsable de la guerre (article 231), doit payer des réparations, perd des territoires (Alsace-Moselle, corridor de Dantzig) et son armée est limitée à 100 000 hommes. Les Allemands parlent de « diktat »."
+        },
+        {
+          "question": "Quels nouveaux États apparaissent en Europe ?",
+          "motsCles": [["Pologne"], ["Tchécoslovaquie"], ["Yougoslavie", "royaume des Serbes"], ["empires", "fin des empires"]],
+          "corrige": "Après la chute des empires (allemand, austro-hongrois, russe, ottoman), apparaissent la Pologne, la Tchécoslovaquie, la Yougoslavie (royaume des Serbes, Croates et Slovènes), les États baltes… Mais des minorités restent dans chaque État."
+        }
+      ]
+    },
+    {
+      "id": "sortie-doc",
+      "chapitre": "sortir-de-la-guerre-1918-1923",
+      "type": "document",
+      "titre": "Le traité de Versailles vu d’Allemagne",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 18,
+      "niveau": 3,
+      "documents": [
+        {
+          "titre": "Un journal allemand le jour de la signature",
+          "presentation": "Le traité de paix est signé le 28 juin 1919 dans la galerie des Glaces de Versailles, cinq ans jour pour jour après l’attentat de Sarajevo. Le texte vient d’un journal nationaliste allemand.",
+          "source": "D’après la Deutsche Zeitung, 28 juin 1919.",
+          "texte": "Vengeance ! Nation allemande !\n\nAujourd’hui, dans la galerie des Glaces de Versailles, un traité honteux est signé. N’oubliez pas ! Le peuple allemand reconquerra, par un travail obstiné, la place à laquelle il a droit parmi les nations.\n\nPuis viendra la revanche pour la honte de 1919."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document.",
+          "motsCles": [["journal", "Deutsche Zeitung"], "1919", ["traité de Versailles", "signature"], ["nationaliste", "allemand"]],
+          "corrige": "C’est un article du journal nationaliste allemand Deutsche Zeitung publié le 28 juin 1919, jour de la signature du traité de Versailles."
+        },
+        {
+          "question": "Comment le traité est-il vu par ce journal ? Pourquoi ?",
+          "motsCles": [["honteux", "honte", "humiliation"], ["imposé", "diktat"], ["responsable", "réparations", "territoires"]],
+          "corrige": "Comme un traité honteux, un « diktat » imposé sans négociation : l’Allemagne est déclarée responsable de la guerre, doit payer des réparations, perd des territoires et son armée."
+        },
+        {
+          "question": "Quel danger ce document annonce-t-il pour la paix ?",
+          "motsCles": [["revanche", "vengeance"], ["nationalisme", "nationalistes"], ["paix fragile", "nouvelle guerre"]],
+          "corrige": "Le désir de vengeance et de revanche, que les nationalistes (puis les nazis) exploiteront : la paix de 1919 est fragile et porte en elle de futures tensions."
+        }
+      ]
+    },
+    {
+      "id": "sortie-reperes",
+      "chapitre": "sortir-de-la-guerre-1918-1923",
+      "type": "reperes",
+      "titre": "Repères 1918-1923",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de signature du traité de Versailles ?", "courte": true, "motsCles": ["1919"], "corrige": "28 juin 1919." },
+        { "question": "Quel président américain propose les « quatorze points » ?", "courte": true, "motsCles": ["Wilson"], "corrige": "Woodrow Wilson (janvier 1918)." },
+        { "question": "Que veut dire SDN ?", "courte": true, "motsCles": ["Société des nations"], "corrige": "Société des nations (créée en 1920, siège à Genève)." },
+        { "question": "Année du traité de Lausanne (fin de la guerre gréco-turque) ?", "courte": true, "motsCles": ["1923"], "corrige": "1923." },
+        { "question": "Quel document d’identité est créé pour les réfugiés apatrides ?", "courte": true, "motsCles": [["passeport Nansen", "Nansen"]], "corrige": "Le passeport Nansen (1922)." }
+      ]
+    }
+  ]
+}

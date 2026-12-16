@@ -12,7 +12,6 @@ import {
   QrCode,
   Search,
   ShieldQuestion,
-  Smartphone,
   Sparkles,
   TriangleAlert
 } from 'lucide-react'
@@ -125,8 +124,14 @@ export function SchoolLogin({ status, onStatus, embedded = false }: Props & { em
           <>
             Tes identifiants sont chiffrés sur {thisDevice()} et ne sont envoyés qu’à EcoleDirecte
             {api().platform === 'web' && hasExtension() ? ', directement depuis ton navigateur (extension Sacado)' : ''}
-            {embedded ? ' (et gardés chiffrés avec ton compte Sacado, illisibles pour nous, pour tes autres appareils)' : ''}. Sacado n’est pas une
-            application officielle d’EcoleDirecte.
+            {embedded
+              ? ' (et gardés avec ton compte Sacado pour tes autres appareils, chiffrés avec ton mot de passe Sacado : illisibles pour nous, effacés quand tu te déconnectes)'
+              : ''}
+            .
+            {embedded
+              ? ' Tes notes restent sur ton appareil. Si tu actives « Voir mes notes sur mes autres appareils », une copie de tes notes, devoirs et emploi du temps (jamais tes messages, ni le contenu de tes fichiers) est chiffrée de la même façon, et effacée quand tu le coupes ou te déconnectes.'
+              : ''}{' '}
+            Sacado n’est pas une application officielle d’EcoleDirecte.
           </>
         ) : (
           <>
@@ -252,14 +257,11 @@ function EdBlockedNotice({ onTry }: { onTry: () => void }): ReactNode {
         <span>{RELAY_BLOCKED_MESSAGE}</span>
       </div>
       {device === 'ios' ? (
-        <>
-          <div className="ed-blocked-actions">
-            <a className="btn btn-small btn-primary" href={`${INSTALL_PAGE}#iphone`}>
-              <Smartphone size={14} /> Installer Sacado sur iPhone
-            </a>
-          </div>
-          <p className="ed-blocked-note">Avec AltStore ou SideStore, gratuitement. Pronote, lui, marche toujours sur le site.</p>
-        </>
+        <p className="ed-blocked-note">
+          Sur iPhone, EcoleDirecte ne marche pas en direct. Pour y voir quand même tes notes, devoirs et emploi du temps, active « Voir mes notes sur mes
+          autres appareils » dans Mon compte : ton PC ou ton téléphone Android t’en enverra une copie, en lecture seule. Tes fiches de révision et Pronote,
+          eux, marchent sur le site.
+        </p>
       ) : android ? (
         <>
           <div className="ed-blocked-actions">

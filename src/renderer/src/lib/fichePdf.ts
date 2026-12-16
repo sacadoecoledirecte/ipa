@@ -49,12 +49,23 @@ import { blockTitle, exerciseStarts, ficheBlocks, splitMarkdown } from '../../..
 import { subjectHue } from '../../../shared/subjects'
 import type { FicheBlock, FicheContent, RevisionDoc } from '../../../shared/types'
 
-export type PdfDoc = Pick<RevisionDoc, 'title' | 'subject' | 'subjectCode' | 'topic' | 'testDate' | 'createdAt' | 'sources' | 'fiche' | 'markdown' | 'from'>
+/** Illustration de la banque, déjà chargée : un schéma (SVG) ou une image (data:image/png|jpeg). */
+export interface PdfFigure {
+  svg?: string
+  image?: string
+  w: number
+  h: number
+}
+
+export type PdfDoc = Pick<RevisionDoc, 'title' | 'subject' | 'subjectCode' | 'topic' | 'testDate' | 'createdAt' | 'sources' | 'fiche' | 'markdown' | 'from'> & {
+  /** Fiches de la bibliothèque : leurs illustrations, par identifiant. */
+  figures?: Record<string, PdfFigure>
+}
 
 // ------------------------------------------------------------------ Mesures
 
-/** Taille du texte : 11 px de la fiche A4 choisie par l'élève (≈ 8 points). */
-const S = 8.25
+/** Taille du texte (≈ 10 points) : tout le reste (titres, marges des encadrés, icônes) en découle. */
+const S = 10.25
 const PAGE_W = 595.28
 const MARGIN = 25.5 // 9 mm
 const W = PAGE_W - 2 * MARGIN
@@ -348,6 +359,21 @@ interface Ctx {
   accent: string
   soft: string
   mid: string
+  figures?: Record<string, PdfFigure>
+}
+
+/** Une illustration de la banque, centrée, avec sa légende et son crédit. */
+function figure(b: Extract<FicheBlock, { type: 'figure' }>, x: Ctx): Node[] {
+  const f = x.figures?.[b.media]
+  if (!f || (!f.svg && !f.image)) return []
+  const maxW = b.taille === 'petite' ? W * 0.45 : b.taille === 'grande' ? W : W * 0.72
+  const width = Math.min(maxW, f.svg ? maxW : Math.max(f.w * 0.75, W * 0.3))
+  const height = Math.min((width * f.h) / Math.max(1, f.w), 842 * 0.55)
+  const pic: Node = f.svg ? { svg: f.svg, fit: [width, height], alignment: 'center' } : { image: f.image, fit: [width, height], alignment: 'center' }
+  const below: Node[] = []
+  if (b.legende) below.push(para(b.legende, { color: C.ink2, fontSize: S * 0.92 }, { alignment: 'center', margin: [0, S * 0.45, 0, 0] }))
+  if (b.credit) below.push({ text: clean(b.credit), color: C.ink3, fontSize: S * 0.75, alignment: 'center', margin: [0, S * 0.15, 0, 0] })
+  return [{ stack: [pic, ...below], unbreakable: true, margin: [0, 0, 0, GAP] }]
 }
 
 /** Fond et couleur du titre de chaque type d'encadré (le même sur toutes les fiches). */
@@ -896,6 +922,8 @@ function block(b: FicheBlock, x: Ctx, start: number): Node[] {
     }
     case 'exercices':
       return [box(C.trainBg, boxTitle('train', blockTitle(b), C.trainInk), b.items.map((q, i) => numbered(start + i, q.question, C.trainInk, {}, [writeLines(2)])))]
+    case 'figure':
+      return figure(b, x)
   }
 }
 
@@ -996,7 +1024,7 @@ export async function fichePdf(doc: PdfDoc): Promise<Uint8Array> {
     ],
     margin: [0, S * 0.9, 0, S * 0.9]
   }
-  const x: Ctx = { accent, soft: accentSoft, mid: accentMid }
+  const x: Ctx = { accent, soft: accentSoft, mid: accentMid, figures: doc.figures }
   const content = doc.fiche ? blocks(doc.fiche, x) : doc.markdown ? markdownBlocks(doc.markdown, x) : []
   const tail: Node[] = []
   if (doc.fiche?.beyondSources) tail.push(para(`Hors des documents fournis : ${doc.fiche.beyondSources}`, { color: C.ink3, fontSize: S * 0.95 }, { margin: [S * 0.3, 0, 0, S * 0.6] }))

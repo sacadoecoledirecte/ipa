@@ -5,7 +5,7 @@
 //   npm run build:web  → dist-web/ (site à mettre en ligne, et contenu de l'appli Android)
 
 import { readFileSync } from 'node:fs'
-import { resolve } from 'node:path'
+import { join, resolve } from 'node:path'
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 // @ts-expect-error module JavaScript sans types
@@ -13,6 +13,7 @@ import { sendWebResponse, toWebRequest } from './server/node-adapter.mjs'
 // @ts-expect-error module JavaScript sans types
 import { handleProxy } from './server/proxy.mjs'
 import { buildLibraryIndex } from './scripts/library/catalog'
+import { buildExerciseIndex } from './scripts/library/exercices'
 
 const pkg = JSON.parse(readFileSync(resolve(__dirname, 'package.json'), 'utf8')) as { version: string }
 
@@ -102,14 +103,16 @@ function libraryIndex(): Plugin {
     name: 'sacado-library-index',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        if (req.url?.split('?')[0] !== '/bibliotheque/index.json') return next()
+        const path = req.url?.split('?')[0]
+        if (path !== '/bibliotheque/index.json' && path !== '/bibliotheque/exercices/index.json') return next()
         res.setHeader('Content-Type', 'application/json; charset=utf-8')
         res.setHeader('Cache-Control', 'no-store')
-        res.end(JSON.stringify(buildLibraryIndex(root)))
+        res.end(JSON.stringify(path === '/bibliotheque/index.json' ? buildLibraryIndex(root) : buildExerciseIndex(join(root, 'exercices'))))
       })
     },
     generateBundle() {
       this.emitFile({ type: 'asset', fileName: 'bibliotheque/index.json', source: JSON.stringify(buildLibraryIndex(root)) })
+      this.emitFile({ type: 'asset', fileName: 'bibliotheque/exercices/index.json', source: JSON.stringify(buildExerciseIndex(join(root, 'exercices'))) })
     }
   }
 }

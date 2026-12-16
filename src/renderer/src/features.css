@@ -1820,3 +1820,66 @@ code {
   gap: 8px;
   margin-top: 6px;
 }
+
+/* ============================================ Aperçu EcoleDirecte en lecture seule (/apercu, ReadOnlyBar.tsx) */
+
+.ro-bar {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 36px 16px;
+}
+.ro-bar-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.ro-bar-inner svg {
+  flex: none;
+}
+.ro-bar-inner p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 8px;
+}
+.ro-bar-inner strong {
+  font-weight: 700;
+}
+.ro-bar-inner span {
+  color: var(--text-2);
+}
+.ro-bar-inner a {
+  flex: none;
+  color: inherit;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ro-bar.old .ro-bar-inner {
+  background: var(--warn-soft);
+  color: var(--warn-text);
+}
+.ro-bar.old .ro-bar-inner span {
+  color: inherit;
+}
+@media (max-width: 760px) {
+  .ro-bar {
+    padding: 8px calc(14px + var(--sar)) 4px calc(14px + var(--sal));
+  }
+  [data-style='nouveau'] .ro-bar {
+    padding-left: calc(16px + var(--sal));
+    padding-right: calc(16px + var(--sar));
+  }
+  .ro-bar-inner {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+}

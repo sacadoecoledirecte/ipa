@@ -1,0 +1,855 @@
+{
+  "format": 1,
+  "niveau": "3e",
+  "matiere": "histoire",
+  "types": [
+    { "id": "cours", "nom": "Questions de cours", "icone": "MessageCircleQuestion" },
+    { "id": "document", "nom": "Analyse de document", "icone": "FileText" },
+    { "id": "reperes", "nom": "Repères", "icone": "CalendarClock" }
+  ],
+  "exercices": [
+    {
+      "id": "medecine-cours",
+      "chapitre": "un-siecle-de-transformations-scientifiques-et-technologiques-l-exemple",
+      "type": "cours",
+      "titre": "Un siècle de progrès médicaux",
+      "minutes": 10,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Qu’a découvert Alexander Fleming en 1928, et pourquoi est-ce important ?",
+          "motsCles": [["pénicilline", "antibiotique"], ["infections", "bactéries"], ["millions de vies", "sauver", "guérir"]],
+          "corrige": "Fleming découvre la pénicilline, le premier antibiotique. Produite en masse à partir de la Seconde Guerre mondiale, elle soigne les infections causées par des bactéries et sauve des millions de vies."
+        },
+        {
+          "question": "Cite deux autres progrès de la médecine depuis 1914.",
+          "motsCles": [["vaccins", "vaccination"], ["radiographie", "imagerie", "scanner", "IRM"], ["greffe", "transplantation"], ["ADN", "génétique"]],
+          "corrige": "Exemples : les vaccins (tuberculose, polio…), l’imagerie médicale (radiographie, scanner, IRM), les greffes d’organes (premier cœur greffé en 1967), la génétique (structure de l’ADN en 1953)."
+        },
+        {
+          "question": "Quelles conséquences ces progrès ont-ils sur les sociétés ?",
+          "motsCles": [["espérance de vie", "vivre plus longtemps"], ["mortalité infantile", "baisse de la mortalité"], ["vieillissement", "population"]],
+          "corrige": "L’espérance de vie augmente fortement (en France, environ 50 ans en 1914, plus de 80 ans aujourd’hui) et la mortalité infantile baisse. La population vieillit."
+        },
+        {
+          "question": "Pourquoi ces progrès posent-ils aussi des problèmes ?",
+          "motsCles": [["inégalités", "pays pauvres", "accès"], ["éthique", "bioéthique"], ["coût", "Sécurité sociale"]],
+          "corrige": "Tout le monde n’y a pas accès (inégalités entre pays riches et pauvres), ils coûtent cher (financement de la Sécurité sociale) et soulèvent des débats éthiques (génétique, fin de vie) : des lois de bioéthique encadrent la recherche."
+        }
+      ]
+    },
+    {
+      "id": "medecine-doc",
+      "chapitre": "un-siecle-de-transformations-scientifiques-et-technologiques-l-exemple",
+      "type": "document",
+      "titre": "L’espérance de vie en France",
+      "consigne": "Étudie le tableau, puis réponds aux questions.",
+      "minutes": 12,
+      "niveau": 1,
+      "documents": [
+        {
+          "titre": "Espérance de vie à la naissance en France (en années)",
+          "presentation": "Chiffres arrondis pour la France entière.",
+          "source": "D’après l’INSEE et l’INED (chiffres arrondis).",
+          "tableau": [
+            ["Année", "Femmes", "Hommes"],
+            ["1900", "48", "45"],
+            ["1950", "69", "63"],
+            ["2000", "83", "75"],
+            ["2023", "85", "80"]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Décris l’évolution de l’espérance de vie entre 1900 et 2023.",
+          "motsCles": [["augmente", "hausse", "progresse"], ["35 ans", "près de 40 ans", "presque doublé"]],
+          "corrige": "Elle augmente très fortement : de 48 à 85 ans pour les femmes, de 45 à 80 ans pour les hommes, soit environ 35 ans de plus en un siècle."
+        },
+        {
+          "question": "Explique cette évolution avec deux progrès médicaux.",
+          "motsCles": [["antibiotiques", "pénicilline"], ["vaccins", "vaccination"], ["hygiène", "Sécurité sociale", "accès aux soins"]],
+          "corrige": "Les antibiotiques (pénicilline) et les vaccins font reculer les maladies infectieuses ; la Sécurité sociale (1945) permet à tous de se soigner."
+        },
+        {
+          "question": "Que remarques-tu entre les femmes et les hommes ?",
+          "motsCles": [["femmes", "plus longtemps"], ["écart", "différence"]],
+          "corrige": "Les femmes vivent plus longtemps que les hommes : l’écart est d’environ 5 ans aujourd’hui."
+        }
+      ]
+    },
+    {
+      "id": "medecine-reperes",
+      "chapitre": "un-siecle-de-transformations-scientifiques-et-technologiques-l-exemple",
+      "type": "reperes",
+      "titre": "Repères de la médecine",
+      "minutes": 4,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de la découverte de la pénicilline ?", "courte": true, "motsCles": ["1928"], "corrige": "1928, par Alexander Fleming." },
+        { "question": "Année de création de la Sécurité sociale ?", "courte": true, "motsCles": ["1945"], "corrige": "1945." },
+        { "question": "Année de la découverte de la structure de l’ADN ?", "courte": true, "motsCles": ["1953"], "corrige": "1953 (Watson, Crick, avec les travaux de Rosalind Franklin)." },
+        { "question": "Quelle scientifique, prix Nobel, développe la radiologie pendant la Grande Guerre ?", "courte": true, "motsCles": [["Marie Curie", "Curie"]], "corrige": "Marie Curie." }
+      ]
+    },
+
+    {
+      "id": "pgm3-cours",
+      "chapitre": "la-premiere-guerre-mondiale-vers-une-guerre-totale-1914-1918",
+      "type": "cours",
+      "titre": "Vers une guerre totale",
+      "minutes": 10,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Quelles sont les trois phases de la guerre ?",
+          "motsCles": [["guerre de mouvement", "1914"], ["guerre de position", "tranchées"], ["retour du mouvement", "1918"]],
+          "corrige": "1914 : guerre de mouvement. 1915-1917 : guerre de position dans les tranchées. 1918 : retour de la guerre de mouvement jusqu’à l’armistice du 11 novembre."
+        },
+        {
+          "question": "Pourquoi Verdun est-elle un exemple de violence de masse ?",
+          "motsCles": ["1916", ["300 000 morts", "morts", "pertes"], ["obus", "artillerie"], ["enfer", "conditions"]],
+          "corrige": "La bataille de Verdun (février-décembre 1916) fait plus de 300 000 morts français et allemands. Les soldats subissent des millions d’obus, la boue, le froid, la faim et la peur."
+        },
+        {
+          "question": "Qu’est-ce que le génocide des Arméniens ?",
+          "motsCles": [["Empire ottoman", "Turcs"], "1915", ["extermination", "massacres", "déportations"], ["1,2 million", "million"]],
+          "corrige": "À partir de 1915, le gouvernement de l’Empire ottoman organise l’extermination des Arméniens : massacres et déportations. Environ 1,2 million de morts. C’est un génocide : la volonté de détruire un peuple."
+        },
+        {
+          "question": "Pourquoi parle-t-on de guerre totale ?",
+          "motsCles": [["civils", "arrière"], ["économie", "usines"], ["propagande", "censure"], ["femmes", "colonies"]],
+          "corrige": "Toute la société est mobilisée : soldats, civils, femmes, colonies, économie (usines d’armement) et esprits (propagande, censure). Les civils deviennent aussi des victimes."
+        }
+      ]
+    },
+    {
+      "id": "pgm3-doc",
+      "chapitre": "la-premiere-guerre-mondiale-vers-une-guerre-totale-1914-1918",
+      "type": "document",
+      "titre": "Une lettre de Verdun",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Lettre d’un soldat à ses parents",
+          "presentation": "Lettre d’un soldat français écrite pendant la bataille de Verdun, publiée dans un recueil de lettres de poilus.",
+          "source": "D’après une lettre de soldat, mars 1916.",
+          "texte": "Mes chers parents,\n\nNous sommes montés en ligne il y a quatre jours. Depuis, les obus n’arrêtent pas de tomber, jour et nuit. Nous sommes dans des trous remplis de boue, à côté des camarades morts qu’on ne peut pas enterrer.\n\nNous n’avons pas mangé chaud depuis deux jours, la soupe n’arrive pas. On a soif. Je ne sais pas si je reviendrai.\n\nNe vous inquiétez pas trop. Je pense à vous."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document : nature, auteur, date.",
+          "motsCles": ["lettre", ["soldat", "poilu"], "1916", "Verdun"],
+          "corrige": "C’est une lettre d’un soldat français (un « poilu ») à ses parents, écrite en mars 1916 pendant la bataille de Verdun."
+        },
+        {
+          "question": "Relève trois difficultés vécues par le soldat.",
+          "motsCles": [["obus", "bombardements"], "boue", ["faim", "soupe", "manger"], ["soif"], ["morts", "cadavres"]],
+          "corrige": "Les bombardements continus (obus), la boue, la faim et la soif, la présence des camarades morts, la peur de mourir."
+        },
+        {
+          "question": "Pourquoi cette lettre montre-t-elle une violence de masse ?",
+          "motsCles": [["artillerie", "obus"], ["morts", "nombreux"], ["soldats", "masse"]],
+          "corrige": "Les soldats subissent une puissance de feu industrielle (artillerie) qui tue en très grand nombre : à Verdun, plus de 300 000 morts en dix mois."
+        },
+        {
+          "question": "Pourquoi le soldat rassure-t-il ses parents ?",
+          "motsCles": [["censure", "contrôle du courrier"], ["inquiéter", "protéger"]],
+          "corrige": "Il ne veut pas les inquiéter ; de plus, le courrier est surveillé par la censure, qui interdit de trop décrire la réalité du front."
+        }
+      ]
+    },
+    {
+      "id": "pgm3-reperes",
+      "chapitre": "la-premiere-guerre-mondiale-vers-une-guerre-totale-1914-1918",
+      "type": "reperes",
+      "titre": "Repères de la Grande Guerre",
+      "minutes": 4,
+      "niveau": 1,
+      "questions": [
+        { "question": "Années de la Première Guerre mondiale ?", "courte": true, "motsCles": ["1914", "1918"], "corrige": "1914-1918." },
+        { "question": "Année de la bataille de Verdun ?", "courte": true, "motsCles": ["1916"], "corrige": "1916." },
+        { "question": "Année de la révolution russe ?", "courte": true, "motsCles": ["1917"], "corrige": "1917 (février puis octobre : Lénine et les bolcheviks prennent le pouvoir)." },
+        { "question": "Date de l’armistice ?", "courte": true, "motsCles": ["11 novembre 1918"], "corrige": "11 novembre 1918." },
+        { "question": "Année du traité de Versailles ?", "courte": true, "motsCles": ["1919"], "corrige": "1919." }
+      ]
+    },
+
+    {
+      "id": "totalit-cours",
+      "chapitre": "les-regimes-totalitaires-dans-les-annees-1930",
+      "type": "cours",
+      "titre": "Staline et Hitler",
+      "minutes": 10,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Qu’est-ce qu’un régime totalitaire ?",
+          "motsCles": [["parti unique", "chef"], ["contrôle", "toute la société"], ["propagande", "embrigadement"], ["terreur", "police politique"]],
+          "corrige": "Un régime où un chef et un parti unique contrôlent tout : la vie politique, l’économie, mais aussi la vie privée et les pensées. Il utilise la propagande, l’embrigadement de la jeunesse et la terreur (police politique, camps)."
+        },
+        {
+          "question": "Quelle est l’idéologie de l’URSS de Staline ?",
+          "motsCles": ["communisme", ["société sans classes", "égalité"], ["collectivisation", "propriété collective"]],
+          "corrige": "Le communisme : construire une société sans classes sociales, où les moyens de production (terres, usines) sont collectifs. Staline impose la collectivisation des terres et des plans quinquennaux."
+        },
+        {
+          "question": "Quelle est l’idéologie de l’Allemagne nazie ?",
+          "motsCles": [["race", "aryenne", "racisme"], ["antisémitisme", "Juifs"], ["espace vital", "nationalisme"]],
+          "corrige": "Le nazisme : un nationalisme raciste qui affirme la supériorité d’une prétendue « race aryenne », un antisémitisme violent (lois de Nuremberg en 1935) et la conquête d’un « espace vital » à l’est."
+        },
+        {
+          "question": "Qu’est-ce que la Grande Terreur et le goulag ?",
+          "motsCles": [["1936", "1938"], ["exécutions", "arrestations", "purges"], ["camps", "travail forcé"]],
+          "corrige": "La Grande Terreur (1936-1938) est une vague d’arrestations et d’exécutions (environ 700 000 morts). Le goulag est le système des camps de travail forcé où des millions de Soviétiques sont envoyés."
+        }
+      ]
+    },
+    {
+      "id": "totalit-doc",
+      "chapitre": "les-regimes-totalitaires-dans-les-annees-1930",
+      "type": "document",
+      "titre": "Encadrer la jeunesse allemande",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Un discours de Hitler sur la jeunesse",
+          "presentation": "Discours prononcé par Adolf Hitler en 1938 à Reichenberg, devant des membres du parti nazi.",
+          "source": "D’après un discours d’Adolf Hitler, Reichenberg, décembre 1938.",
+          "texte": "Cette jeunesse n’apprend rien d’autre qu’à penser allemand, à agir allemand.\n\nÀ dix ans, ces garçons entrent dans nos organisations. Quatre ans plus tard, ils passent dans les Jeunesses hitlériennes, où nous les gardons encore quatre ans. Ensuite, ils entrent au Parti, au Front du travail, puis à l’armée.\n\nEt ils ne seront plus jamais libres de toute leur vie."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document.",
+          "motsCles": ["discours", "Hitler", "1938"],
+          "corrige": "C’est un discours d’Adolf Hitler, chef de l’Allemagne nazie, prononcé en 1938 devant des membres du parti."
+        },
+        {
+          "question": "Comment la jeunesse est-elle encadrée ? Relève les étapes.",
+          "motsCles": [["dix ans", "10 ans"], "Jeunesses hitlériennes", ["Parti", "Front du travail"], "armée"],
+          "corrige": "Dès 10 ans, les garçons entrent dans les organisations nazies, puis dans les Jeunesses hitlériennes (14-18 ans), ensuite dans le Parti, le Front du travail et l’armée : ils sont encadrés toute leur vie."
+        },
+        {
+          "question": "Quel est le but de cet encadrement ?",
+          "motsCles": [["penser", "idéologie"], ["obéir", "soumission", "fidélité"], ["homme nouveau", "nazis"]],
+          "corrige": "Façonner un « homme nouveau » totalement acquis à l’idéologie nazie, qui pense et agit comme le régime le veut et obéit au Führer."
+        },
+        {
+          "question": "Explique la dernière phrase. Que montre-t-elle du régime ?",
+          "motsCles": [["libres", "liberté"], ["totalitaire", "contrôle total"]],
+          "corrige": "« Ils ne seront plus jamais libres » : le régime veut contrôler l’individu toute sa vie, jusque dans ses pensées. C’est la définition même d’un régime totalitaire."
+        }
+      ]
+    },
+    {
+      "id": "totalit-reperes",
+      "chapitre": "les-regimes-totalitaires-dans-les-annees-1930",
+      "type": "reperes",
+      "titre": "Repères des totalitarismes",
+      "minutes": 4,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de l’arrivée d’Hitler au pouvoir ?", "courte": true, "motsCles": ["1933"], "corrige": "Janvier 1933." },
+        { "question": "Année des lois de Nuremberg ?", "courte": true, "motsCles": ["1935"], "corrige": "1935." },
+        { "question": "Années de la Grande Terreur en URSS ?", "courte": true, "motsCles": ["1936", "1938"], "corrige": "1936-1938." },
+        { "question": "Nom donné aux camps de travail forcé soviétiques ?", "courte": true, "motsCles": ["goulag"], "corrige": "Le goulag." },
+        { "question": "Nuit de violences antisémites en Allemagne en novembre 1938 ?", "courte": true, "motsCles": [["Nuit de cristal", "cristal"]], "corrige": "La Nuit de cristal (9-10 novembre 1938)." }
+      ]
+    },
+
+    {
+      "id": "sgm-cours",
+      "chapitre": "la-seconde-guerre-mondiale-une-guerre-d-aneantissement-1939-1945",
+      "type": "cours",
+      "titre": "Une guerre d’anéantissement",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Pourquoi la Seconde Guerre mondiale est-elle une guerre d’anéantissement ?",
+          "motsCles": [["détruire", "anéantir", "exterminer"], ["civils", "populations"], ["60 millions", "morts"]],
+          "corrige": "Les belligérants veulent détruire complètement l’ennemi, y compris les populations civiles (bombardements, massacres, génocide). Environ 60 millions de morts, dont une majorité de civils."
+        },
+        {
+          "question": "Pourquoi Stalingrad est-elle un tournant ?",
+          "motsCles": [["1942", "1943"], ["défaite allemande", "première grande défaite"], ["recul", "Armée rouge"]],
+          "corrige": "La bataille de Stalingrad (été 1942-février 1943) est la première grande défaite allemande : l’Armée rouge encercle et détruit la 6e armée allemande. Ensuite, les Allemands reculent à l’est."
+        },
+        {
+          "question": "Comment la guerre se termine-t-elle dans le Pacifique ?",
+          "motsCles": [["Hiroshima", "Nagasaki"], ["bombe atomique", "atomique"], ["capitulation", "Japon", "septembre 1945"]],
+          "corrige": "Les États-Unis lancent deux bombes atomiques sur Hiroshima (6 août 1945) et Nagasaki (9 août). Le Japon capitule le 2 septembre 1945."
+        },
+        {
+          "question": "Comment les nazis ont-ils organisé le génocide des Juifs et des Tziganes ?",
+          "motsCles": [["Einsatzgruppen", "fusillades"], ["camps d’extermination", "chambres à gaz", "Auschwitz"], ["ghettos", "déportation"], ["6 millions", "six millions"]],
+          "corrige": "D’abord par des fusillades massives (Einsatzgruppen) à l’est, puis dans des centres de mise à mort équipés de chambres à gaz (Auschwitz-Birkenau, Treblinka…) où les Juifs et les Tziganes d’Europe sont déportés. Environ 6 millions de Juifs sont assassinés : c’est la Shoah."
+        }
+      ]
+    },
+    {
+      "id": "sgm-doc",
+      "chapitre": "la-seconde-guerre-mondiale-une-guerre-d-aneantissement-1939-1945",
+      "type": "document",
+      "titre": "Témoigner d’Auschwitz",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "L’arrivée à Auschwitz-Birkenau",
+          "presentation": "Témoignage d’une déportée juive française arrivée à Auschwitz-Birkenau en 1944, raconté après son retour. Le texte est un résumé fait pour l’exercice.",
+          "source": "D’après des témoignages de déportés recueillis après 1945 (texte adapté).",
+          "texte": "Le train s’est arrêté après trois jours dans un wagon à bestiaux, sans eau. Des SS criaient. On nous a fait descendre sur le quai.\n\nUn officier nous faisait passer devant lui et indiquait la droite ou la gauche. Ma mère et mon petit frère sont partis d’un côté, moi de l’autre. Je ne les ai jamais revus.\n\nPlus tard, une détenue m’a montré la fumée des cheminées. J’ai compris."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document et son contexte.",
+          "motsCles": [["témoignage", "déportée"], "Auschwitz", ["1944", "Seconde Guerre mondiale"], ["juive", "Juifs"]],
+          "corrige": "C’est le témoignage d’une déportée juive française arrivée à Auschwitz-Birkenau en 1944, pendant la Seconde Guerre mondiale, au moment du génocide des Juifs."
+        },
+        {
+          "question": "Décris les conditions du voyage et de l’arrivée.",
+          "motsCles": [["wagon", "train"], ["sans eau", "trois jours"], ["SS", "violence", "cris"]],
+          "corrige": "Les déportés voyagent plusieurs jours entassés dans des wagons à bestiaux, sans eau. À l’arrivée, les SS les font descendre brutalement sur le quai."
+        },
+        {
+          "question": "Qu’est-ce que la « sélection » décrite dans le texte ?",
+          "motsCles": [["sélection", "trier"], ["chambres à gaz", "tués", "assassinés"], ["travail", "aptes"]],
+          "corrige": "Un officier SS trie les déportés : ceux jugés aptes au travail entrent dans le camp ; les autres (enfants, personnes âgées, malades, beaucoup de mères) sont envoyés directement dans les chambres à gaz et assassinés le jour même."
+        },
+        {
+          "question": "Pourquoi ces témoignages sont-ils importants aujourd’hui ?",
+          "motsCles": [["mémoire", "se souvenir"], ["preuve", "négationnisme"], ["transmettre", "jeunes"]],
+          "corrige": "Ils prouvent la réalité du génocide face aux négationnistes, permettent de transmettre la mémoire des victimes et de comprendre où mènent le racisme et l’antisémitisme."
+        }
+      ]
+    },
+    {
+      "id": "sgm-reperes",
+      "chapitre": "la-seconde-guerre-mondiale-une-guerre-d-aneantissement-1939-1945",
+      "type": "reperes",
+      "titre": "Repères 1939-1945",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Années de la Seconde Guerre mondiale ?", "courte": true, "motsCles": ["1939", "1945"], "corrige": "1939-1945." },
+        { "question": "Quelle attaque japonaise fait entrer les États-Unis dans la guerre ?", "courte": true, "motsCles": ["Pearl Harbor"], "corrige": "Pearl Harbor, 7 décembre 1941." },
+        { "question": "Bataille tournant sur le front de l’Est (1942-1943) ?", "courte": true, "motsCles": ["Stalingrad"], "corrige": "Stalingrad." },
+        { "question": "Date de la capitulation allemande ?", "courte": true, "motsCles": ["8 mai 1945"], "corrige": "8 mai 1945." },
+        { "question": "Première ville détruite par une bombe atomique ?", "courte": true, "motsCles": ["Hiroshima"], "corrige": "Hiroshima, 6 août 1945." },
+        { "question": "Plus grand centre de mise à mort nazi ?", "courte": true, "motsCles": [["Auschwitz", "Birkenau"]], "corrige": "Auschwitz-Birkenau." }
+      ]
+    },
+
+    {
+      "id": "gf-cours",
+      "chapitre": "la-guerre-froide-1947-1991",
+      "type": "cours",
+      "titre": "La Guerre froide",
+      "minutes": 10,
+      "niveau": 1,
+      "questions": [
+        {
+          "question": "Pourquoi parle-t-on de « Guerre froide » ?",
+          "motsCles": [["États-Unis", "URSS"], ["pas d’affrontement direct", "jamais directement"], ["arme nucléaire", "dissuasion"], ["tensions", "rivalité"]],
+          "corrige": "Les États-Unis et l’URSS s’opposent pendant plus de 40 ans sans jamais se faire directement la guerre, notamment à cause de la menace nucléaire. Ils s’affrontent par des crises, des conflits indirects et la propagande."
+        },
+        {
+          "question": "Quels sont les deux blocs et leurs modèles ?",
+          "motsCles": [["bloc de l’Ouest", "États-Unis", "capitalisme", "démocratie libérale"], ["bloc de l’Est", "URSS", "communisme"]],
+          "corrige": "Le bloc de l’Ouest, mené par les États-Unis (démocratie libérale, capitalisme), et le bloc de l’Est, mené par l’URSS (régimes communistes à parti unique, économie planifiée)."
+        },
+        {
+          "question": "Pourquoi Berlin est-elle un symbole de la Guerre froide ?",
+          "motsCles": [["blocus", "1948"], ["Mur", "1961"], ["divisée", "coupée en deux"], ["chute", "1989"]],
+          "corrige": "Berlin est divisée en secteurs. L’URSS fait le blocus de Berlin-Ouest en 1948-1949, puis le Mur est construit en 1961 pour empêcher les fuites vers l’Ouest. Sa chute, le 9 novembre 1989, annonce la fin de la Guerre froide."
+        },
+        {
+          "question": "Comment la Guerre froide se termine-t-elle ?",
+          "motsCles": [["1991", "disparition de l’URSS"], ["Gorbatchev", "réformes"], ["chute du Mur", "1989"]],
+          "corrige": "Les réformes de Gorbatchev, la crise économique et les révolutions dans les pays de l’Est (chute du Mur en 1989) mènent à la disparition de l’URSS en décembre 1991."
+        }
+      ]
+    },
+    {
+      "id": "gf-doc",
+      "chapitre": "la-guerre-froide-1947-1991",
+      "type": "document",
+      "titre": "Le rideau de fer",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Le discours de Fulton",
+          "presentation": "L’ancien Premier ministre britannique Winston Churchill prononce ce discours aux États-Unis, à Fulton (Missouri), le 5 mars 1946, devant le président Truman.",
+          "source": "Résumé du discours de Winston Churchill à Fulton, 5 mars 1946 (avec une courte citation traduite).",
+          "texte": "Churchill affirme que, « de Stettin dans la Baltique à Trieste dans l’Adriatique, un rideau de fer est descendu à travers le continent ».\n\nIl explique que toutes les capitales d’Europe centrale et orientale (Varsovie, Prague, Budapest, Bucarest…) se trouvent désormais derrière cette ligne, sous l’influence de l’URSS et sous un contrôle de plus en plus fort de Moscou.\n\nSelon lui, les partis communistes, très minoritaires dans ces pays, y prennent partout le pouvoir pour y installer des régimes totalitaires. Il appelle les États-Unis et le Royaume-Uni à rester unis face à cette menace."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document.",
+          "motsCles": ["Churchill", "1946", ["discours", "Fulton"]],
+          "corrige": "C’est un discours de Winston Churchill, ancien Premier ministre britannique, prononcé à Fulton (États-Unis) le 5 mars 1946, au lendemain de la Seconde Guerre mondiale."
+        },
+        {
+          "question": "Qu’est-ce que le « rideau de fer » ?",
+          "motsCles": [["frontière", "ligne"], ["sépare", "coupe", "division"], ["Europe", "Est et Ouest"]],
+          "corrige": "Une ligne qui coupe l’Europe en deux, de la Baltique à l’Adriatique : à l’est, les pays contrôlés par l’URSS ; à l’ouest, les démocraties libérales."
+        },
+        {
+          "question": "Que reproche Churchill à l’URSS ?",
+          "motsCles": [["contrôle", "domination", "influence"], ["communistes", "totalitaire"], ["Europe de l’Est", "Europe centrale"]],
+          "corrige": "D’imposer sa domination aux pays d’Europe centrale et orientale libérés par l’Armée rouge, en installant des communistes au pouvoir pour y établir des régimes totalitaires."
+        },
+        {
+          "question": "Pourquoi ce discours annonce-t-il la Guerre froide ?",
+          "motsCles": [["deux blocs", "blocs"], ["opposition", "rivalité"], ["1947", "doctrine Truman"]],
+          "corrige": "Il décrit un monde coupé en deux camps opposés. Un an plus tard (1947), la doctrine Truman et la doctrine Jdanov officialisent la division en deux blocs : la Guerre froide commence."
+        }
+      ]
+    },
+    {
+      "id": "gf-reperes",
+      "chapitre": "la-guerre-froide-1947-1991",
+      "type": "reperes",
+      "titre": "Repères de la Guerre froide",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de création de l’ONU ?", "courte": true, "motsCles": ["1945"], "corrige": "1945." },
+        { "question": "Année du début de la Guerre froide ?", "courte": true, "motsCles": ["1947"], "corrige": "1947." },
+        { "question": "Année de la construction du Mur de Berlin ?", "courte": true, "motsCles": ["1961"], "corrige": "1961." },
+        { "question": "Année de la chute du Mur de Berlin ?", "courte": true, "motsCles": ["1989"], "corrige": "9 novembre 1989." },
+        { "question": "Année de la disparition de l’URSS ?", "courte": true, "motsCles": ["1991"], "corrige": "Décembre 1991." },
+        { "question": "Traités fondateurs de la CEE en 1957 ?", "courte": true, "motsCles": [["traités de Rome", "Rome"]], "corrige": "Les traités de Rome." }
+      ]
+    },
+
+    {
+      "id": "decol-cours",
+      "chapitre": "des-colonies-aux-etats-nouvellement-independants",
+      "type": "cours",
+      "titre": "La décolonisation",
+      "minutes": 10,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Qu’est-ce que la décolonisation ?",
+          "motsCles": [["colonies", "colonisés"], ["indépendance", "indépendants"], ["après 1945", "1945"]],
+          "corrige": "C’est le processus par lequel les colonies deviennent des États indépendants, surtout entre 1945 et 1975."
+        },
+        {
+          "question": "Pourquoi les peuples colonisés réclament-ils leur indépendance après 1945 ?",
+          "motsCles": [["affaiblies", "puissances coloniales affaiblies"], ["ONU", "droit des peuples"], ["participé", "guerre", "soldats coloniaux"], ["nationalistes", "élites"]],
+          "corrige": "Les puissances coloniales sont affaiblies par la guerre, les colonisés y ont participé, l’ONU, les États-Unis et l’URSS défendent le droit des peuples à disposer d’eux-mêmes, et des élites nationalistes formées en Europe mènent la lutte."
+        },
+        {
+          "question": "Comment l’Inde obtient-elle son indépendance ?",
+          "motsCles": ["Gandhi", ["non-violence", "pacifique"], "1947", ["partition", "Pakistan"]],
+          "corrige": "Gandhi mène une lutte non violente (désobéissance civile, boycott) contre les Britanniques. L’indépendance est obtenue en 1947, mais avec la partition entre l’Inde et le Pakistan, qui provoque des violences et des déplacements de millions de personnes."
+        },
+        {
+          "question": "Comment l’Algérie obtient-elle son indépendance ?",
+          "motsCles": [["guerre", "1954"], "FLN", ["accords d’Évian", "1962"]],
+          "corrige": "Par une guerre (1954-1962) menée par le FLN contre la France. Elle se termine par les accords d’Évian (mars 1962) et l’indépendance en juillet 1962."
+        }
+      ]
+    },
+    {
+      "id": "decol-doc",
+      "chapitre": "des-colonies-aux-etats-nouvellement-independants",
+      "type": "document",
+      "titre": "Gandhi et la non-violence",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "La désobéissance civile",
+          "presentation": "En 1930, Gandhi organise la « marche du sel » pour protester contre le monopole britannique sur le sel. Le texte résume les principes qu’il présente à ses partisans.",
+          "source": "D’après les principes de Gandhi exposés pendant la marche du sel, 1930 (texte adapté).",
+          "texte": "Nous ne voulons pas chasser les Anglais par la violence. Nous voulons qu’ils comprennent que l’Inde ne peut plus être gouvernée sans le consentement des Indiens.\n\nNous refuserons d’obéir aux lois injustes, comme celle qui nous interdit de récolter notre propre sel. Nous n’achèterons plus les tissus anglais : nous filerons nous-mêmes notre coton.\n\nSi l’on nous frappe, nous ne rendrons pas les coups. Si l’on nous emprisonne, nous irons en prison."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document et son contexte.",
+          "motsCles": ["Gandhi", "1930", ["marche du sel", "sel"], ["Inde", "colonie britannique", "Britanniques"]],
+          "corrige": "Ce texte présente les principes de Gandhi pendant la marche du sel (1930), une protestation contre le monopole britannique sur le sel en Inde, alors colonie du Royaume-Uni."
+        },
+        {
+          "question": "Quels moyens d’action Gandhi propose-t-il ?",
+          "motsCles": [["désobéissance", "refuser d’obéir"], ["boycott", "tissus anglais"], ["non-violence", "ne pas rendre les coups"]],
+          "corrige": "La désobéissance civile (ne plus obéir aux lois injustes), le boycott des produits anglais (tissus) et la non-violence absolue, même face à la répression."
+        },
+        {
+          "question": "Pourquoi ces méthodes sont-elles efficaces ?",
+          "motsCles": [["opinion", "monde entier"], ["masses", "millions d’Indiens"], ["économie", "coûte"]],
+          "corrige": "Elles mobilisent des millions d’Indiens, touchent l’économie britannique (boycott) et montrent au monde entier la violence de la répression coloniale, ce qui affaiblit le Royaume-Uni."
+        },
+        {
+          "question": "Quel est le résultat en 1947 ?",
+          "motsCles": [["indépendance", "1947"], ["partition", "Pakistan"]],
+          "corrige": "L’Inde devient indépendante en 1947, mais elle est divisée entre l’Inde (majorité hindoue) et le Pakistan (majorité musulmane) : la partition provoque des violences et des millions de réfugiés."
+        }
+      ]
+    },
+    {
+      "id": "decol-reperes",
+      "chapitre": "des-colonies-aux-etats-nouvellement-independants",
+      "type": "reperes",
+      "titre": "Repères de la décolonisation",
+      "minutes": 4,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de l’indépendance de l’Inde ?", "courte": true, "motsCles": ["1947"], "corrige": "1947." },
+        { "question": "Années de la guerre d’Algérie ?", "courte": true, "motsCles": ["1954", "1962"], "corrige": "1954-1962." },
+        { "question": "Accords qui mettent fin à la guerre d’Algérie ?", "courte": true, "motsCles": [["Évian", "accords d’Évian"]], "corrige": "Les accords d’Évian (mars 1962)." },
+        { "question": "Année de l’indépendance de la plupart des colonies françaises d’Afrique subsaharienne ?", "courte": true, "motsCles": ["1960"], "corrige": "1960." },
+        { "question": "Comment appelle-t-on l’ensemble des pays nouvellement indépendants et pauvres ?", "courte": true, "motsCles": ["Tiers-Monde"], "corrige": "Le Tiers-Monde (conférence de Bandung, 1955)." }
+      ]
+    },
+
+    {
+      "id": "geopol-cours",
+      "chapitre": "geopolitique-du-monde-actuel",
+      "type": "cours",
+      "titre": "Le monde depuis 1991",
+      "minutes": 10,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Pourquoi dit-on que le monde est devenu multipolaire ?",
+          "motsCles": [["plusieurs puissances", "pôles"], ["Chine", "Inde", "Brésil", "émergentes"], ["États-Unis", "superpuissance"]],
+          "corrige": "Après 1991, les États-Unis sont la seule superpuissance, mais d’autres puissances émergent (Chine, Inde, Brésil, Russie, Union européenne) : le pouvoir est partagé entre plusieurs pôles."
+        },
+        {
+          "question": "Pourquoi les États-Unis restent-ils la première puissance ?",
+          "motsCles": [["armée", "militaire"], ["économie", "dollar", "entreprises"], ["culture", "soft power", "influence"]],
+          "corrige": "Ils ont la première armée du monde, une économie et des entreprises très puissantes (le dollar, les géants du numérique) et une forte influence culturelle (cinéma, musique, internet)."
+        },
+        {
+          "question": "En quoi l’Union européenne est-elle un acteur original ?",
+          "motsCles": [["union d’États", "27 États"], ["euro", "monnaie unique"], ["Maastricht", "1992"], ["paix", "coopération"]],
+          "corrige": "C’est une union de 27 États démocratiques qui partagent des institutions, un marché unique et, pour 20 d’entre eux, une monnaie (l’euro). Créée par le traité de Maastricht (1992), elle est une puissance économique, mais moins militaire."
+        },
+        {
+          "question": "Pourquoi le Moyen-Orient est-il un foyer de conflits ?",
+          "motsCles": [["pétrole", "ressources"], ["conflit israélo-palestinien", "Israël", "Palestine"], ["religions", "Jérusalem"], ["terrorisme", "guerres", "Irak", "Syrie"]],
+          "corrige": "La région concentre d’énormes ressources en pétrole, des lieux saints (Jérusalem), le conflit israélo-palestinien, des guerres (Irak, Syrie) et des groupes terroristes, avec l’intervention des grandes puissances."
+        }
+      ]
+    },
+    {
+      "id": "geopol-doc",
+      "chapitre": "geopolitique-du-monde-actuel",
+      "type": "document",
+      "titre": "Les puissances en chiffres",
+      "consigne": "Étudie le tableau, puis réponds aux questions.",
+      "minutes": 12,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Quelques indicateurs de puissance (2023)",
+          "presentation": "Chiffres arrondis.",
+          "source": "D’après la Banque mondiale et le SIPRI (chiffres arrondis, 2023).",
+          "tableau": [
+            ["Puissance", "Population (millions)", "PIB (milliers de milliards de $)", "Dépenses militaires (milliards de $)"],
+            ["États-Unis", "335", "27", "915"],
+            ["Chine", "1 410", "18", "300"],
+            ["Union européenne", "450", "18", "300"],
+            ["Inde", "1 430", "3,5", "85"],
+            ["Russie", "145", "2", "110"]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quelle est la première puissance ? Justifie avec deux chiffres.",
+          "motsCles": ["États-Unis", ["27", "PIB"], ["915", "dépenses militaires"]],
+          "corrige": "Les États-Unis : premier PIB (27 000 milliards de dollars) et premières dépenses militaires (915 milliards), trois fois plus que la Chine."
+        },
+        {
+          "question": "Que montrent les chiffres de la Chine ?",
+          "motsCles": [["deuxième", "rattrape"], ["population", "1 410"], ["puissance émergente", "émergente"]],
+          "corrige": "La Chine est devenue la deuxième puissance économique et militaire, avec une immense population : c’est la grande puissance émergente qui concurrence les États-Unis."
+        },
+        {
+          "question": "Pourquoi la puissance de l’Union européenne est-elle surtout économique ?",
+          "motsCles": [["PIB", "économique"], ["pas d’armée commune", "armées nationales", "défense"]],
+          "corrige": "Son PIB est égal à celui de la Chine, mais elle n’a pas d’armée commune : sa défense dépend des États membres et de l’OTAN."
+        }
+      ]
+    },
+    {
+      "id": "geopol-reperes",
+      "chapitre": "geopolitique-du-monde-actuel",
+      "type": "reperes",
+      "titre": "Repères du monde actuel",
+      "minutes": 4,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année du traité de Maastricht ?", "courte": true, "motsCles": ["1992"], "corrige": "1992." },
+        { "question": "Année de la mise en circulation des pièces et billets en euros ?", "courte": true, "motsCles": ["2002"], "corrige": "2002." },
+        { "question": "Date des attentats contre le World Trade Center ?", "courte": true, "motsCles": [["11 septembre 2001", "2001"]], "corrige": "11 septembre 2001." },
+        { "question": "Groupe de pays émergents formé avec le Brésil, la Russie, l’Inde, la Chine et l’Afrique du Sud ?", "courte": true, "motsCles": ["BRICS"], "corrige": "Les BRICS." }
+      ]
+    },
+
+    {
+      "id": "e2g-cours",
+      "chapitre": "la-republique-de-l-entre-deux-guerres-victorieuse-et-fragilisee",
+      "type": "cours",
+      "titre": "La République entre les deux guerres",
+      "minutes": 10,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Que se passe-t-il au congrès de Tours en 1920 ?",
+          "motsCles": [["divisés", "scission"], ["SFIO", "socialistes"], ["Parti communiste", "communistes"], ["révolution russe", "Moscou"]],
+          "corrige": "Les socialistes de la SFIO se divisent : la majorité, attirée par la révolution russe, fonde le Parti communiste (lié à Moscou) ; la minorité, avec Léon Blum, garde la SFIO."
+        },
+        {
+          "question": "Pourquoi le 6 février 1934 inquiète-t-il les républicains ?",
+          "motsCles": [["ligues", "extrême droite"], ["émeute", "manifestation violente"], ["Assemblée", "Chambre des députés"], ["menace", "fascisme"]],
+          "corrige": "Les ligues d’extrême droite manifestent violemment devant la Chambre des députés (15 morts). Les républicains y voient une menace fasciste contre la République."
+        },
+        {
+          "question": "Qu’est-ce que le Front populaire ?",
+          "motsCles": [["alliance", "union"], ["communistes", "socialistes", "radicaux"], "1936", "Léon Blum"],
+          "corrige": "Une alliance des partis de gauche (communistes, socialistes, radicaux) contre le fascisme et la crise. Elle gagne les élections de 1936 ; Léon Blum devient président du Conseil."
+        },
+        {
+          "question": "Quelles réformes sociales le Front populaire adopte-t-il ?",
+          "motsCles": [["congés payés", "deux semaines"], ["40 heures", "semaine de 40 heures"], ["accords de Matignon", "salaires", "conventions collectives"]],
+          "corrige": "Les accords de Matignon (hausse des salaires, délégués du personnel, conventions collectives), deux semaines de congés payés et la semaine de 40 heures (juin 1936)."
+        }
+      ]
+    },
+    {
+      "id": "e2g-doc",
+      "chapitre": "la-republique-de-l-entre-deux-guerres-victorieuse-et-fragilisee",
+      "type": "document",
+      "titre": "Les premiers congés payés",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 12,
+      "niveau": 1,
+      "documents": [
+        {
+          "titre": "Souvenirs de l’été 1936",
+          "presentation": "Témoignage d’une ouvrière parisienne racontant ses premières vacances, recueilli des années plus tard. Texte adapté pour l’exercice.",
+          "source": "D’après des témoignages d’ouvriers sur l’été 1936 (texte adapté).",
+          "texte": "En août 1936, pour la première fois de ma vie, j’ai eu quinze jours de vacances payés. Avec mon mari, nous avons pris le train avec un billet à prix réduit.\n\nJe n’avais jamais vu la mer. Nous sommes restés des heures sur la plage, sans rien faire, juste à regarder.\n\nOn avait l’impression d’être enfin des gens comme les autres."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document.",
+          "motsCles": [["témoignage", "ouvrière"], "1936", ["congés payés", "vacances"]],
+          "corrige": "C’est le témoignage d’une ouvrière parisienne sur ses premières vacances, en août 1936, grâce aux congés payés du Front populaire."
+        },
+        {
+          "question": "Quelles mesures du Front populaire permettent ce voyage ?",
+          "motsCles": [["congés payés", "quinze jours"], ["billet", "réduction", "Léo Lagrange"]],
+          "corrige": "La loi sur les congés payés (deux semaines payées par an) et les billets de train à prix réduit (« billets Lagrange »)."
+        },
+        {
+          "question": "Pourquoi ce moment est-il important pour les ouvriers ?",
+          "motsCles": [["dignité", "comme les autres"], ["loisirs", "temps libre"], ["première fois", "nouveauté"]],
+          "corrige": "Pour la première fois, les ouvriers ont droit aux loisirs et au repos payé : ils se sentent reconnus et dignes (« des gens comme les autres »)."
+        }
+      ]
+    },
+    {
+      "id": "e2g-reperes",
+      "chapitre": "la-republique-de-l-entre-deux-guerres-victorieuse-et-fragilisee",
+      "type": "reperes",
+      "titre": "Repères de l’entre-deux-guerres",
+      "minutes": 4,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année du congrès de Tours ?", "courte": true, "motsCles": ["1920"], "corrige": "1920." },
+        { "question": "Date de la manifestation des ligues devant la Chambre ?", "courte": true, "motsCles": [["6 février 1934", "1934"]], "corrige": "6 février 1934." },
+        { "question": "Année de la victoire du Front populaire ?", "courte": true, "motsCles": ["1936"], "corrige": "1936." },
+        { "question": "Qui dirige le gouvernement du Front populaire ?", "courte": true, "motsCles": [["Léon Blum", "Blum"]], "corrige": "Léon Blum." }
+      ]
+    },
+
+    {
+      "id": "vichy-cours",
+      "chapitre": "effondrement-et-refondation-republicaine-1940-1946",
+      "type": "cours",
+      "titre": "Vichy, la Résistance, la Libération",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Que se passe-t-il en France en juin-juillet 1940 ?",
+          "motsCles": [["défaite", "débâcle"], ["armistice", "22 juin"], ["Pétain", "pleins pouvoirs"], ["fin de la IIIe République", "10 juillet"]],
+          "corrige": "L’armée française est battue (débâcle). Le maréchal Pétain signe l’armistice le 22 juin 1940 ; le 10 juillet, les parlementaires lui donnent les pleins pouvoirs : c’est la fin de la IIIe République."
+        },
+        {
+          "question": "Pourquoi le régime de Vichy est-il autoritaire, antisémite et collaborateur ?",
+          "motsCles": [["autoritaire", "Pétain", "pas d’élections"], ["antisémite", "statut des Juifs", "rafle"], ["collaboration", "Allemagne", "Montoire"]],
+          "corrige": "Autoritaire : Pétain concentre tous les pouvoirs, il n’y a plus d’élections ni de libertés (Révolution nationale). Antisémite : statut des Juifs (octobre 1940), rafle du Vél’ d’Hiv (1942). Collaborateur : il aide l’Allemagne nazie (entrevue de Montoire, police française, STO)."
+        },
+        {
+          "question": "Comment la Résistance s’organise-t-elle ?",
+          "motsCles": [["de Gaulle", "France libre", "18 juin"], ["Jean Moulin", "unifier"], ["CNR", "Conseil national de la Résistance"], ["maquis", "réseaux", "mouvements"]],
+          "corrige": "À Londres, de Gaulle lance l’appel du 18 juin 1940 et crée la France libre. En France, des mouvements, réseaux et maquis se forment. Jean Moulin les unifie dans le Conseil national de la Résistance (CNR) en 1943."
+        },
+        {
+          "question": "Comment la République est-elle refondée à la Libération ?",
+          "motsCles": [["vote des femmes", "droit de vote"], ["Sécurité sociale"], ["nationalisations"], ["IVe République", "1946"]],
+          "corrige": "Le GPRF (de Gaulle) applique le programme du CNR : droit de vote des femmes (1944), Sécurité sociale et nationalisations (1945). Une nouvelle constitution fonde la IVe République (1946)."
+        }
+      ]
+    },
+    {
+      "id": "vichy-doc",
+      "chapitre": "effondrement-et-refondation-republicaine-1940-1946",
+      "type": "document",
+      "titre": "L’appel du 18 juin 1940",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Un appel lancé depuis Londres",
+          "presentation": "Le 17 juin 1940, Pétain annonce à la radio qu’il faut cesser le combat. Le lendemain, le général de Gaulle, réfugié à Londres, s’exprime sur la radio britannique, la BBC.",
+          "source": "Résumé de l’appel du général de Gaulle sur la BBC, 18 juin 1940 (avec de courtes citations).",
+          "texte": "De Gaulle rappelle que le gouvernement de Pétain, prenant prétexte de la défaite, a demandé à l’ennemi de cesser le combat.\n\nPour lui, la défaite n’est pas définitive : « la France n’est pas seule ». Elle a un vaste empire colonial, elle peut s’allier à l’Empire britannique qui continue la lutte, et compter sur l’immense industrie des États-Unis. Il insiste : cette guerre est une guerre mondiale.\n\nIl invite les officiers, soldats, ingénieurs et ouvriers français présents en Grande-Bretagne à le rejoindre, et conclut que « la flamme de la résistance française ne doit pas s’éteindre »."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document : nature, auteur, date, lieu.",
+          "motsCles": [["appel", "discours radiodiffusé"], "de Gaulle", "18 juin 1940", ["Londres", "BBC"]],
+          "corrige": "C’est un appel radiodiffusé du général de Gaulle, lancé depuis Londres sur la BBC le 18 juin 1940, au lendemain du discours de Pétain demandant l’arrêt des combats."
+        },
+        {
+          "question": "Que refuse de Gaulle ?",
+          "motsCles": [["armistice", "cesser le combat"], ["défaite", "définitive"]],
+          "corrige": "Il refuse l’armistice demandé par Pétain et l’idée que la défaite est définitive."
+        },
+        {
+          "question": "Quels arguments donne-t-il pour continuer la guerre ?",
+          "motsCles": [["empire", "colonies"], ["Empire britannique", "Royaume-Uni", "alliés"], ["guerre mondiale", "mondiale"]],
+          "corrige": "La France n’est pas seule : elle a son empire colonial, elle peut s’allier au Royaume-Uni qui continue la lutte, et la guerre est mondiale (d’autres puissances, comme les États-Unis, peuvent entrer en guerre)."
+        },
+        {
+          "question": "Quelle est la portée de cet appel ?",
+          "motsCles": [["France libre", "naissance"], ["Résistance", "symbole"], ["peu entendu", "mémoire"]],
+          "corrige": "Peu entendu sur le moment, il devient le texte fondateur de la France libre et le symbole de la Résistance : de Gaulle incarne la France qui refuse la défaite et la collaboration."
+        }
+      ]
+    },
+    {
+      "id": "vichy-reperes",
+      "chapitre": "effondrement-et-refondation-republicaine-1940-1946",
+      "type": "reperes",
+      "titre": "Repères 1940-1946",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Date de l’appel du général de Gaulle ?", "courte": true, "motsCles": ["18 juin 1940"], "corrige": "18 juin 1940." },
+        { "question": "Date du vote des pleins pouvoirs à Pétain ?", "courte": true, "motsCles": [["10 juillet 1940", "1940"]], "corrige": "10 juillet 1940." },
+        { "question": "Année de la rafle du Vél’ d’Hiv ?", "courte": true, "motsCles": ["1942"], "corrige": "Juillet 1942." },
+        { "question": "Qui unifie la Résistance intérieure en 1943 ?", "courte": true, "motsCles": [["Jean Moulin", "Moulin"]], "corrige": "Jean Moulin." },
+        { "question": "Année du droit de vote des femmes en France ?", "courte": true, "motsCles": ["1944"], "corrige": "1944 (premier vote en 1945)." },
+        { "question": "Année de la libération de Paris ?", "courte": true, "motsCles": ["1944"], "corrige": "Août 1944." }
+      ]
+    },
+
+    {
+      "id": "v-cours",
+      "chapitre": "la-ve-republique-a-l-epreuve-de-la-duree",
+      "type": "cours",
+      "titre": "La Ve République",
+      "minutes": 12,
+      "niveau": 2,
+      "questions": [
+        {
+          "question": "Pourquoi la Ve République est-elle créée en 1958 ?",
+          "motsCles": [["guerre d’Algérie", "Algérie"], ["crise", "instabilité", "IVe République"], ["de Gaulle", "rappelé"]],
+          "corrige": "La IVe République, instable, ne parvient pas à régler la guerre d’Algérie. Après la crise de mai 1958, de Gaulle est rappelé au pouvoir et fait adopter une nouvelle constitution par référendum (septembre 1958)."
+        },
+        {
+          "question": "Quels sont les pouvoirs du président dans la Ve République ?",
+          "motsCles": [["suffrage universel direct", "élu par le peuple", "1962"], ["Premier ministre", "nomme"], ["dissoudre", "référendum"], ["article 16", "pouvoirs exceptionnels"]],
+          "corrige": "Le président a des pouvoirs forts : il nomme le Premier ministre, peut dissoudre l’Assemblée, organiser un référendum et prendre les pleins pouvoirs en cas de crise (article 16). Depuis 1962, il est élu au suffrage universel direct."
+        },
+        {
+          "question": "Qu’est-ce que Mai 68 ?",
+          "motsCles": [["étudiants", "jeunes"], ["grève générale", "ouvriers", "grèves"], ["société", "contestation", "liberté"]],
+          "corrige": "Une crise étudiante, sociale et politique : les étudiants contestent l’autorité et la société de consommation, puis une grève générale paralyse le pays (près de 7 millions de grévistes). De Gaulle reprend la main en dissolvant l’Assemblée."
+        },
+        {
+          "question": "Qu’est-ce que l’alternance et la cohabitation ?",
+          "motsCles": [["alternance", "1981", "Mitterrand"], ["cohabitation", "président et Premier ministre de bords opposés"], ["1986", "Chirac"]],
+          "corrige": "L’alternance : en 1981, la gauche (Mitterrand) arrive au pouvoir pour la première fois dans la Ve République, ce qui prouve la solidité des institutions. La cohabitation : un président et un Premier ministre de camps opposés (Mitterrand-Chirac en 1986)."
+        }
+      ]
+    },
+    {
+      "id": "v-doc",
+      "chapitre": "la-ve-republique-a-l-epreuve-de-la-duree",
+      "type": "document",
+      "titre": "La loi Veil (1975)",
+      "consigne": "Lis le document, puis réponds aux questions.",
+      "minutes": 15,
+      "niveau": 2,
+      "documents": [
+        {
+          "titre": "Le discours de Simone Veil",
+          "presentation": "Le 26 novembre 1974, la ministre de la Santé Simone Veil présente devant l’Assemblée nationale le projet de loi qui dépénalise l’interruption volontaire de grossesse (IVG). Elle est violemment attaquée par une partie des députés. Résumé du discours.",
+          "source": "Résumé du discours de Simone Veil à l’Assemblée nationale, 26 novembre 1974.",
+          "texte": "La ministre constate que la loi qui interdit l’avortement n’est plus appliquée : chaque année, environ 300 000 femmes avortent en cachette, souvent dans des conditions dangereuses pour leur santé.\n\nElle explique qu’aucune femme ne recourt de gaieté de cœur à l’avortement, et que le projet veut mettre fin au désordre et à l’injustice : les femmes riches peuvent aller avorter à l’étranger, les autres non.\n\nLe texte prévoit d’encadrer l’IVG (délai, consultation) sans l’encourager."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Présente le document et son contexte.",
+          "motsCles": ["Simone Veil", ["1974", "1975"], ["Assemblée nationale", "députés"], ["IVG", "avortement"]],
+          "corrige": "C’est le résumé du discours de Simone Veil, ministre de la Santé, devant l’Assemblée nationale le 26 novembre 1974, pour présenter la loi sur l’interruption volontaire de grossesse (IVG), votée en janvier 1975."
+        },
+        {
+          "question": "Quels arguments Simone Veil utilise-t-elle ?",
+          "motsCles": [["300 000", "nombreuses femmes"], ["clandestins", "en cachette", "dangereux", "santé"], ["injustice", "riches", "étranger"]],
+          "corrige": "La loi ancienne n’est plus appliquée : environ 300 000 avortements clandestins par an, dangereux pour la santé des femmes. C’est aussi une injustice sociale : seules les femmes riches peuvent avorter à l’étranger."
+        },
+        {
+          "question": "Pourquoi ce débat montre-t-il l’adaptation de la loi aux évolutions de la société ?",
+          "motsCles": [["société", "évolution", "mœurs"], ["femmes", "droits des femmes", "émancipation"], ["Mai 68", "féministes"]],
+          "corrige": "Depuis les années 1960 (féministes, Mai 68), la société change : les femmes réclament le droit de disposer de leur corps. Le législateur adapte la loi à cette évolution, comme avec la majorité à 18 ans (1974) ou le divorce par consentement mutuel (1975)."
+        }
+      ]
+    },
+    {
+      "id": "v-reperes",
+      "chapitre": "la-ve-republique-a-l-epreuve-de-la-duree",
+      "type": "reperes",
+      "titre": "Repères de la Ve République",
+      "minutes": 5,
+      "niveau": 1,
+      "questions": [
+        { "question": "Année de la Constitution de la Ve République ?", "courte": true, "motsCles": ["1958"], "corrige": "1958." },
+        { "question": "Année de l’élection du président au suffrage universel direct (référendum) ?", "courte": true, "motsCles": ["1962"], "corrige": "1962." },
+        { "question": "Année de la crise de Mai 68 ?", "courte": true, "motsCles": ["1968"], "corrige": "1968." },
+        { "question": "Année de la loi Veil ?", "courte": true, "motsCles": ["1975"], "corrige": "1975." },
+        { "question": "Année de l’élection de François Mitterrand (première alternance) ?", "courte": true, "motsCles": ["1981"], "corrige": "1981." },
+        { "question": "Année de la première cohabitation ?", "courte": true, "motsCles": ["1986"], "corrige": "1986 (Mitterrand président, Chirac Premier ministre)." }
+      ]
+    }
+  ]
+}

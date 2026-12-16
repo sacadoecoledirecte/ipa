@@ -26,6 +26,7 @@ import type {
   Settings,
   SyncStatus
 } from '../shared/types'
+import { pushApercu, startApercu } from './apercu'
 import { pullSchoolLink, watchSchoolLink } from './schoolLink'
 import { createWebPlatform, handleNotificationClick, pickFiles, requestNotifications } from './platform'
 
@@ -78,6 +79,8 @@ export async function createWebApi(): Promise<EdApi> {
   // Site : la connexion à l'école suit le compte Sacado (reprise ici si un autre appareil l'a changée).
   await pullSchoolLink().catch(() => undefined)
   watchSchoolLink()
+  // Aperçu EcoleDirecte pour les autres appareils (iPhone…), si l'élève l'a activé : après chaque synchro.
+  startApercu()
 
   // Connexion automatique en arrière-plan : l'interface affiche l'écran de chargement en attendant.
   void session
@@ -119,6 +122,9 @@ export async function createWebApi(): Promise<EdApi> {
 
   const api: EdApi = {
     platform: platform.kind,
+    apercu: {
+      push: () => wrap(() => pushApercu(true))
+    },
     auth: {
       status: () => wrap(() => session.status()),
       login: (username, password, remember) => wrap(() => session.login(username, password, remember)),

@@ -4,7 +4,7 @@
 import { isNativeApp } from '../../../web/siteHttp'
 
 /** Les adresses du portail (le reste du site est l'appli EcoleDirecte / Pronote, à partir de /ecole). */
-export const PORTAL_PATH = /^\/(?:$|fiches(?:\/|$)|reviser\/|(?:ma-methode|connexion|inscription|mot-de-passe-oublie|compte(?:\/[a-z-]+)?|confidentialite)\/?$)/
+export const PORTAL_PATH = /^\/(?:$|fiches(?:\/|$)|reviser\/|apercu(?:\/|$)|admin(?:\/|$)|exercices(?:\/|$)|(?:ma-methode|connexion|inscription|mot-de-passe-oublie|compte(?:\/[a-z-]+)?|confidentialite)\/?$)/
 
 /** Vrai sur le site web, dans les applis mobiles et dans l'appli Windows installée (servie à app://sacado/). */
 export function portalEnabled(): boolean {

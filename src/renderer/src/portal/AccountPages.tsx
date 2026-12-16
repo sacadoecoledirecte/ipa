@@ -2,8 +2,11 @@
 // et l'encadré qui remplace une fiche (ou une séance) tant que l'élève n'est pas connecté.
 
 import { lazy, Suspense, useEffect, useId, useState, type FormEvent, type ReactNode } from 'react'
-import { ArrowLeft, ArrowRight, BookOpen, ChevronRight, Eye, EyeOff, GraduationCap, Lock, LogOut, Timer, MailCheck, ShieldCheck, Trash2, UserRound } from 'lucide-react'
-import { LANGUES, NIVEAUX, SERIES, sessionLength, SPECIALITES, specialitesCount, VOIES, type ProfilScolaire, type Voie } from '../../../shared/library'
+import { ArrowLeft, ArrowRight, BookOpen, ChevronRight, Eye, EyeOff, GraduationCap, Lock, LogOut, PenLine, Smartphone, Timer, MailCheck, ShieldCheck, Trash2, UserRound } from 'lucide-react'
+import { APERCU_SOURCE_LABEL } from '../../../shared/apercu'
+import { hasVoie, NIVEAUX, sessionLength, SPECIALITES, specialitesCount, VOIES, type ProfilScolaire, type Voie } from '../../../shared/library'
+import { langueOptions, niveauOptions, serieOptions, specialiteOptions, voieOptions } from './choices'
+import { Picker } from './Picker'
 import {
   AuthError,
   changePassword,
@@ -20,9 +23,10 @@ import {
   useAccount,
   type Account
 } from './auth'
+import { apercuReady, refreshApercu, setApercuEnabled, useApercuMeta } from './apercu'
 import { Spot } from './Illustrations'
 import { findChapter, Link, Loading, useGo } from './Portal'
-import { schoolLogout, useSchoolAuth } from './school'
+import { loadCore, schoolLogout, useSchoolAuth } from './school'
 import { getMethode, getSchool, loadIndex, paths, useLoad, useStored, type CompteSection } from './store'
 
 // ------------------------------------------------------------ Briques
@@ -155,7 +159,7 @@ export function AuthGate({ niveau, matiere, chapitre, what }: { niveau?: string;
       )}
       <h1>Crée ton compte pour {what}</h1>
       <p className="pt-sub">
-        C’est gratuit et sans pub. Avec ton compte, tu retrouves ta méthode, ta progression et tes chapitres à revoir sur tous tes appareils.
+        Gratuit, sans pub. Ta progression suit sur tous tes appareils.
       </p>
       {auth.status === 'offline' && <p className="pt-form-error">Sacado n’arrive pas à vérifier ton compte : vérifie ta connexion, puis recharge la page.</p>}
       <div className="pt-row">
@@ -236,143 +240,134 @@ export function LoginPage({ suite }: { suite: string }): ReactNode {
 
 // ------------------------------------------------------------ Classe, voie, spécialités, langues
 
-const VOIE_LEVELS = new Set(['1re', 'tle'])
-
-export const EMPTY_PROFIL: ProfilScolaire = { niveau: '1re', voie: 'generale', specialites: [], serie: '', langues: ['anglais'] }
+export const EMPTY_PROFIL: ProfilScolaire = { niveau: '', voie: '', specialites: [], serie: '', langues: ['anglais'] }
 
 /** Ce qui manque au profil (null : il est complet). */
 export function profilProblem(p: ProfilScolaire): string | null {
+  if (!p.niveau) return 'Choisis ta classe.'
   const n = specialitesCount(p.niveau, p.voie)
   if (n && p.specialites.length !== n) return `Choisis tes ${n} spécialités.`
   if (p.voie === 'technologique' && !p.serie) return 'Choisis ta série.'
   return null
 }
 
-/** Le profil envoyé au serveur : seulement ce qui a du sens pour cette classe et cette voie. */
+/** Le profil envoyé au serveur : seulement ce qui a du sens pour cette classe (pas de voie avant la 1re). */
 export function cleanProfil(p: ProfilScolaire): ProfilScolaire {
-  const voie = VOIE_LEVELS.has(p.niveau) ? p.voie : ''
+  const voie = hasVoie(p.niveau) ? p.voie || 'generale' : ''
   return {
     niveau: p.niveau,
     voie,
     specialites: specialitesCount(p.niveau, voie) ? p.specialites : [],
     serie: voie === 'technologique' ? p.serie : '',
-    langues: p.langues.filter(Boolean)
+    langues: p.niveau === '6e' ? p.langues.slice(0, 1).filter(Boolean) : p.langues.filter(Boolean)
   }
 }
 
-function ProfilFields({ value, onChange, error }: { value: ProfilScolaire; onChange: (p: ProfilScolaire) => void; error?: string }): ReactNode {
+/** Nouvelle classe : la voie et les spécialités repartent de zéro (elles n'existent qu'en 1re et en terminale). */
+function withNiveau(p: ProfilScolaire, niveau: string): ProfilScolaire {
+  return { ...p, niveau, voie: hasVoie(niveau) ? p.voie || 'generale' : '', specialites: niveau === p.niveau ? p.specialites : [], serie: hasVoie(niveau) ? p.serie : '' }
+}
+
+function useReadyLevels(): { ready: Set<string> | undefined; written: (niveau: string) => Set<string> | undefined } {
   const { data: index } = useLoad(loadIndex, [])
-  const written = new Set(index?.niveaux.find((n) => n.id === value.niveau)?.matieres.map((m) => m.id) ?? [])
-  const set = (patch: Partial<ProfilScolaire>): void => onChange({ ...value, ...patch })
-  const voie = VOIE_LEVELS.has(value.niveau) ? value.voie : ''
+  return {
+    ready: index ? new Set(index.niveaux.map((n) => n.id)) : undefined,
+    written: (niveau) => (index ? new Set(index.niveaux.find((n) => n.id === niveau)?.matieres.map((m) => m.id) ?? []) : undefined)
+  }
+}
+
+/** Voie, série et spécialités (1re et terminale seulement). */
+function VoieFields({ value, set, error }: { value: ProfilScolaire; set: (patch: Partial<ProfilScolaire>) => void; error?: string }): ReactNode {
+  const { written } = useReadyLevels()
+  const voie = value.voie || 'generale'
   const count = specialitesCount(value.niveau, voie)
+  return (
+    <>
+      <div className="pt-field">
+        <span className="pt-label">Ta voie</span>
+        <Picker inline label="Ta voie" options={voieOptions()} value={voie} onChange={(v) => set({ voie: v as Voie, specialites: [], serie: '' })} />
+      </div>
+      {voie === 'technologique' && (
+        <div className="pt-field">
+          <span className="pt-label">Ta série</span>
+          <Picker label="Ta série" options={serieOptions()} value={value.serie} onChange={(v) => set({ serie: v })} invalid={!!error && !value.serie} />
+        </div>
+      )}
+      {count > 0 && (
+        <div className="pt-field">
+          <span className="pt-label">
+            Tes {count} spécialités <span className="pt-label-count">{value.specialites.length}/{count}</span>
+          </span>
+          <Picker
+            inline
+            compact
+            label={`Tes ${count} spécialités`}
+            options={specialiteOptions(written(value.niveau))}
+            multiple={{ max: count }}
+            value={value.specialites}
+            onChange={(v: string[]) => set({ specialites: v })}
+          />
+        </div>
+      )}
+    </>
+  )
+}
+
+/** Langues vivantes A et B (une seule en 6e). */
+function LangueFields({ value, set }: { value: ProfilScolaire; set: (patch: Partial<ProfilScolaire>) => void }): ReactNode {
   const lv = (i: number, id: string): void => {
     const l = [...value.langues]
     l[i] = id
     set({ langues: l.filter((x, k) => x && (k === i || x !== id)) })
   }
+  const opts = langueOptions()
+  return (
+    <div className="pt-field-row">
+      {(value.niveau === '6e' ? [0] : [0, 1]).map((i) => (
+        <div key={i} className="pt-field">
+          <span className="pt-label">{i === 0 ? 'Langue vivante A' : 'Langue vivante B'}</span>
+          <Picker
+            label={i === 0 ? 'Langue vivante A' : 'Langue vivante B'}
+            placeholder={i === 0 ? 'Choisis…' : 'Aucune'}
+            options={i === 1 ? [{ id: '', label: 'Aucune' }, ...opts.filter((o) => o.id !== value.langues[0])] : opts.filter((o) => o.id !== value.langues[1])}
+            value={value.langues[i] ?? ''}
+            onChange={(v) => lv(i, v)}
+          />
+        </div>
+      ))}
+    </div>
+  )
+}
+
+/** Tout le profil sur une page (« Mon compte »). */
+function ProfilFields({ value, onChange, error }: { value: ProfilScolaire; onChange: (p: ProfilScolaire) => void; error?: string }): ReactNode {
+  const { ready } = useReadyLevels()
+  const set = (patch: Partial<ProfilScolaire>): void => onChange({ ...value, ...patch })
   return (
     <div className="pt-profil">
-      <div className="pt-field-row">
-        <Field label="Ta classe">
-          {(id) => (
-            <select
-              id={id}
-              value={value.niveau}
-              onChange={(e) => set({ niveau: e.target.value, voie: VOIE_LEVELS.has(e.target.value) ? value.voie || 'generale' : '', specialites: [] })}
-            >
-              {NIVEAUX.map((n) => (
-                <option key={n.id} value={n.id}>
-                  {n.nom}
-                </option>
-              ))}
-            </select>
-          )}
-        </Field>
-        {VOIE_LEVELS.has(value.niveau) && (
-          <Field label="Ta voie">
-            {(id) => (
-              <select id={id} value={value.voie} onChange={(e) => set({ voie: e.target.value as Voie, specialites: [], serie: '' })}>
-                {(Object.keys(VOIES) as Voie[]).map((v) => (
-                  <option key={v} value={v}>
-                    {VOIES[v]}
-                  </option>
-                ))}
-              </select>
-            )}
-          </Field>
-        )}
-        {voie === 'technologique' && (
-          <Field label="Ta série">
-            {(id) => (
-              <select id={id} value={value.serie} onChange={(e) => set({ serie: e.target.value })}>
-                <option value="">Choisis…</option>
-                {SERIES.map((x) => (
-                  <option key={x.id} value={x.id}>
-                    {x.nom}
-                  </option>
-                ))}
-              </select>
-            )}
-          </Field>
-        )}
+      <div className="pt-field">
+        <span className="pt-label">Ta classe</span>
+        <Picker inline pills label="Ta classe" options={niveauOptions(ready)} value={value.niveau} onChange={(n) => onChange(withNiveau(value, n))} />
       </div>
-      {count > 0 && (
-        <fieldset className="pt-picks">
-          <legend>
-            Tes {count} spécialités <span>{value.specialites.length}/{count}</span>
-          </legend>
-          <div className="pt-pick-list">
-            {SPECIALITES.map((sp) => {
-              const on = value.specialites.includes(sp.id)
-              const full = !on && value.specialites.length >= count
-              return (
-                <button
-                  key={sp.id}
-                  type="button"
-                  className={`pt-pick ${on ? 'on' : ''}`}
-                  aria-pressed={on}
-                  disabled={full}
-                  onClick={() => set({ specialites: on ? value.specialites.filter((x) => x !== sp.id) : [...value.specialites, sp.id] })}
-                >
-                  {sp.nom}
-                  {index && !written.has(sp.id) && <small>bientôt</small>}
-                </button>
-              )
-            })}
-          </div>
-        </fieldset>
-      )}
-      {value.niveau !== '6e' && (
-        <div className="pt-field-row">
-          {[0, 1].map((i) => (
-            <Field key={i} label={i === 0 ? 'Langue vivante A' : 'Langue vivante B'}>
-              {(id) => (
-                <select id={id} value={value.langues[i] ?? ''} onChange={(e) => lv(i, e.target.value)}>
-                  <option value="">{i === 0 ? 'Choisis…' : 'Aucune'}</option>
-                  {LANGUES.map((l) => (
-                    <option key={l.id} value={l.id} disabled={value.langues.includes(l.id) && value.langues[i] !== l.id}>
-                      {l.nom}
-                    </option>
-                  ))}
-                </select>
-              )}
-            </Field>
-          ))}
-        </div>
-      )}
+      {hasVoie(value.niveau) && <VoieFields value={value} set={set} error={error} />}
+      <LangueFields value={value} set={set} />
       {error && <span className="pt-field-error">{error}</span>}
     </div>
   )
 }
 
-// ------------------------------------------------------------ Inscription
+// ------------------------------------------------------------ Inscription (un écran après l'autre)
+
+type SignupStep = 'compte' | 'classe' | 'voie' | 'fin'
 
 export function SignupPage({ suite }: { suite: string }): ReactNode {
   const go = useGo()
   const auth = useAccount()
+  const { ready } = useReadyLevels()
   const [form, setForm] = useState({ prenom: '', email: '', password: '', accord: false })
   const [profil, setProfil] = useState<ProfilScolaire>(EMPTY_PROFIL)
+  const [step, setStep] = useState<SignupStep>('compte')
+  const [dir, setDir] = useState<'next' | 'back'>('next')
   const [busy, setBusy] = useState(false)
   const [errors, setErrors] = useState<Errors>({})
   const [verify, setVerify] = useState<{ devCode?: string } | null>(null)
@@ -383,23 +378,46 @@ export function SignupPage({ suite }: { suite: string }): ReactNode {
     if (auth.status === 'in' && !busy && !verify) go(suite)
   }, [auth.status, busy, go, suite, verify])
 
-  const submit = async (e: FormEvent): Promise<void> => {
+  const steps: SignupStep[] = ['compte', 'classe', ...(hasVoie(profil.niveau) ? (['voie'] as const) : []), 'fin']
+  const at = steps.indexOf(step)
+  const move = (to: SignupStep, d: 'next' | 'back'): void => {
+    setDir(d)
+    setErrors({})
+    setStep(to)
+  }
+  const next = (): void => move(steps[at + 1]!, 'next')
+  const back = (): void => move(steps[at - 1]!, 'back')
+
+  const submitCompte = (e: FormEvent): void => {
     e.preventDefault()
     const local: Errors = {}
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) local.email = 'Cette adresse e-mail n’est pas valide.'
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.trim())) local.email = 'Adresse e-mail pas valide.'
     if (form.password.length < PASSWORD_MIN) local.password = `Au moins ${PASSWORD_MIN} caractères.`
-    if (!form.accord) local.accord = 'Coche la case pour créer ton compte.'
-    const problem = profilProblem(cleanProfil(profil))
-    if (problem) local.profil = problem
     setErrors(local)
-    if (Object.keys(local).length) return
+    if (!Object.keys(local).length) next()
+  }
+
+  const submitVoie = (e: FormEvent): void => {
+    e.preventDefault()
+    const problem = profilProblem(cleanProfil(profil))
+    if (problem) return setErrors({ profil: problem })
+    next()
+  }
+
+  const submit = async (e: FormEvent): Promise<void> => {
+    e.preventDefault()
+    if (!form.accord) return setErrors({ accord: 'Coche la case pour continuer.' })
     setBusy(true)
+    setErrors({})
     try {
       const r = await signup({ ...form, ...cleanProfil(profil) })
       if (r.mailSent) setVerify({ devCode: r.devCode })
       else go(suite)
     } catch (err) {
-      setErrors(errorsOf(err))
+      const errs = errorsOf(err)
+      setErrors(errs)
+      // Adresse déjà prise, mot de passe refusé : retour au premier écran.
+      if (errs.email || errs.password) move('compte', 'back')
     } finally {
       setBusy(false)
     }
@@ -407,45 +425,121 @@ export function SignupPage({ suite }: { suite: string }): ReactNode {
 
   if (verify) return <VerifyStep devCode={verify.devCode} onDone={() => go(suite)} />
 
+  const head = (title: string): ReactNode => (
+    <div className="pt-steps-head">
+      {at > 0 ? (
+        <button type="button" className="pt-steps-back" onClick={back} aria-label="Retour">
+          <ArrowLeft size={20} />
+        </button>
+      ) : (
+        <span />
+      )}
+      <div className="pt-steps-dots" aria-label={`Étape ${at + 1} sur ${steps.length}`}>
+        {steps.map((s, i) => (
+          <span key={s} className={i < at ? 'done' : i === at ? 'on' : ''} />
+        ))}
+      </div>
+      <span />
+      <h1>{title}</h1>
+    </div>
+  )
+
   return (
     <section className="pt-auth">
-      <form className="pt-card pt-auth-card" onSubmit={(e) => void submit(e)} noValidate>
-        <h1>Créer mon compte</h1>
-        <p className="pt-sub">Gratuit, sans pub. Il te faut juste une adresse e-mail.</p>
-        <Field label="Prénom (facultatif)" hint="Pour te dire bonjour, c’est tout.">
-          {(id, d) => <input id={id} value={form.prenom} onChange={(e) => set('prenom', e.target.value)} autoComplete="given-name" maxLength={30} aria-describedby={d} />}
-        </Field>
-        <Field label="Adresse e-mail" error={errors.email} hint="Elle sert seulement à te connecter et à retrouver ton mot de passe.">
-          {(id, d) => (
-            <input id={id} type="email" value={form.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" aria-describedby={d} aria-invalid={!!errors.email || undefined} required />
+      <div className="pt-card pt-auth-card pt-wizard">
+        <div key={step} className={`pt-step pt-step-${dir}`}>
+          {step === 'compte' && (
+            <form onSubmit={submitCompte} noValidate>
+              {head('Créer mon compte')}
+              <p className="pt-sub">Gratuit, sans pub.</p>
+              <Field label="Adresse e-mail" error={errors.email}>
+                {(id, d) => (
+                  <input id={id} type="email" value={form.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" aria-describedby={d} aria-invalid={!!errors.email || undefined} required autoFocus />
+                )}
+              </Field>
+              <Field label="Mot de passe" error={errors.password} hint={`${PASSWORD_MIN} caractères minimum.`}>
+                {(id, d) => <PasswordInput id={id} value={form.password} onChange={(v) => set('password', v)} autoComplete="new-password" describedBy={d} invalid={!!errors.password} />}
+              </Field>
+              <FormError text={errors.form} />
+              <button type="submit" className="pt-btn pt-btn-primary pt-btn-big pt-btn-wide">
+                Continuer <ArrowRight size={18} />
+              </button>
+              <div className="pt-auth-links">
+                <span>
+                  Déjà un compte ? <Link to={paths.connexion(suite)}>Connecte-toi</Link>
+                </span>
+              </div>
+            </form>
           )}
-        </Field>
-        <Field label="Mot de passe" error={errors.password} hint={`Au moins ${PASSWORD_MIN} caractères. Une petite phrase, c’est encore mieux.`}>
-          {(id, d) => <PasswordInput id={id} value={form.password} onChange={(v) => set('password', v)} autoComplete="new-password" describedBy={d} invalid={!!errors.password} />}
-        </Field>
-        <ProfilFields value={profil} onChange={setProfil} error={errors.profil} />
-        <p className="pt-fineprint">Sacado n’affiche que les fiches de tes matières. Tu pourras changer ça dans « Mon compte ».</p>
-        <label className={`pt-check ${errors.accord ? 'invalid' : ''}`}>
-          <input type="checkbox" checked={form.accord} onChange={(e) => set('accord', e.target.checked)} />
-          <span>
-            J’ai lu{' '}
-            <a href={paths.confidentialite} target="_blank" rel="noopener">
-              ce que Sacado garde sur moi
-            </a>
-            . Si j’ai moins de 15 ans, un de mes parents est d’accord.
-          </span>
-        </label>
-        {errors.accord && <span className="pt-field-error">{errors.accord}</span>}
-        <FormError text={errors.form} />
-        <button type="submit" className="pt-btn pt-btn-primary pt-btn-big pt-btn-wide" disabled={busy}>
-          {busy ? 'Création du compte…' : 'Créer mon compte'}
-        </button>
-        <div className="pt-auth-links">
-          <span>
-            Déjà un compte ? <Link to={paths.connexion(suite)}>Connecte-toi</Link>
-          </span>
+
+          {step === 'classe' && (
+            <div>
+              {head('Tu es en quelle classe ?')}
+              <div className="pt-class-grid">
+                {niveauOptions(ready, true).map((n, i) => (
+                  <button
+                    key={n.id}
+                    type="button"
+                    className={`pt-class-card ${profil.niveau === n.id ? 'on' : ''}`}
+                    style={{ animationDelay: `${i * 35}ms` }}
+                    onClick={() => {
+                      const p = withNiveau(profil, n.id)
+                      setProfil(p)
+                      setDir('next')
+                      setErrors({})
+                      setStep(hasVoie(n.id) ? 'voie' : 'fin')
+                    }}
+                  >
+                    <b>{n.id}</b>
+                    <span>{n.label}</span>
+                    {ready && !ready.has(n.id) && <small>fiches bientôt</small>}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {step === 'voie' && (
+            <form onSubmit={submitVoie} noValidate>
+              {head(profil.niveau === 'tle' ? 'Ta terminale' : 'Ta première')}
+              <div className="pt-profil">
+                <VoieFields value={profil} set={(patch) => setProfil((p) => ({ ...p, ...patch }))} error={errors.profil} />
+              </div>
+              {errors.profil && <p className="pt-form-error">{errors.profil}</p>}
+              <button type="submit" className="pt-btn pt-btn-primary pt-btn-big pt-btn-wide">
+                Continuer <ArrowRight size={18} />
+              </button>
+            </form>
+          )}
+
+          {step === 'fin' && (
+            <form onSubmit={(e) => void submit(e)} noValidate>
+              {head('Dernière étape')}
+              <Field label="Prénom (facultatif)">
+                {(id, d) => <input id={id} value={form.prenom} onChange={(e) => set('prenom', e.target.value)} autoComplete="given-name" maxLength={30} aria-describedby={d} autoFocus />}
+              </Field>
+              <div className="pt-profil">
+                <LangueFields value={profil} set={(patch) => setProfil((p) => ({ ...p, ...patch }))} />
+              </div>
+              <label className={`pt-check ${errors.accord ? 'invalid' : ''}`}>
+                <input type="checkbox" checked={form.accord} onChange={(e) => set('accord', e.target.checked)} />
+                <span>
+                  J’ai lu{' '}
+                  <a href={paths.confidentialite} target="_blank" rel="noopener">
+                    ce que Sacado garde sur moi
+                  </a>
+                  . Moins de 15 ans : un parent est d’accord.
+                </span>
+              </label>
+              {errors.accord && <span className="pt-field-error">{errors.accord}</span>}
+              <FormError text={errors.form} />
+              <button type="submit" className="pt-btn pt-btn-primary pt-btn-big pt-btn-wide" disabled={busy}>
+                {busy ? 'Création…' : 'Créer mon compte'}
+              </button>
+            </form>
+          )}
         </div>
-      </form>
+      </div>
     </section>
   )
 }
@@ -561,7 +655,7 @@ export function ForgotPage(): ReactNode {
       {step === 'email' ? (
         <form className="pt-card pt-auth-card" onSubmit={(e) => void send(e)} noValidate>
           <h1>Mot de passe oublié</h1>
-          <p className="pt-sub">Donne l’adresse de ton compte : on t’envoie un code pour choisir un nouveau mot de passe.</p>
+          <p className="pt-sub">On t’envoie un code par e-mail.</p>
           <Field label="Adresse e-mail" error={errors.email}>
             {(id, d) => <input id={id} type="email" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" aria-describedby={d} required autoFocus />}
           </Field>
@@ -690,6 +784,19 @@ function AccountHome({ user }: { user: Account }): ReactNode {
         <Rubrique to={paths.confidentialite} icon={<Lock size={20} />} tint="var(--pt-mint)" title="Confidentialité" summary="Ce que Sacado garde, et où" />
       </section>
 
+      {user.admin && (
+        <section className="pt-settings-group" aria-labelledby="g-admin">
+          <h2 id="g-admin">Administration</h2>
+          <Rubrique
+            to={paths.admin()}
+            icon={<PenLine size={20} />}
+            tint="var(--pt-lilac)"
+            title="Modifier la bibliothèque"
+            summary="Matières, catégories, fiches, quiz, vidéos et icônes"
+          />
+        </section>
+      )}
+
       <section className="pt-settings-group" aria-labelledby="g-fin">
         <h2 id="g-fin">Quitter</h2>
         <button
@@ -728,7 +835,12 @@ function AccountSection({ user, section }: { user: Account; section: CompteSecti
         </span>
         <h1>{r.title}</h1>
       </section>
-      {section === 'ecole' && <SchoolCard />}
+      {section === 'ecole' && (
+        <>
+          <SchoolCard />
+          <ApercuCard />
+        </>
+      )}
       {section === 'classe' && <ProfileCard user={user} />}
       {section === 'email' && <EmailCard user={user} />}
       {section === 'mot-de-passe' && <PasswordCard user={user} />}
@@ -785,7 +897,7 @@ function EmailCard({ user }: { user: Account }): ReactNode {
           </form>
         ) : (
           <>
-            <p className="pt-sub">Confirme ton adresse : c’est elle qui te permettra de retrouver ton compte si tu oublies ton mot de passe.</p>
+            <p className="pt-sub">Utile si tu oublies ton mot de passe.</p>
             <FormError text={errors.form} />
             <button type="button" className="pt-btn" onClick={() => void send()}>
               Recevoir un code
@@ -799,8 +911,8 @@ function EmailCard({ user }: { user: Account }): ReactNode {
 function ProfileCard({ user }: { user: Account }): ReactNode {
   const [prenom, setPrenom] = useState(user.prenom)
   const [profil, setProfil] = useState<ProfilScolaire>({
-    niveau: user.niveau || '1re',
-    voie: user.voie || (VOIE_LEVELS.has(user.niveau || '1re') ? 'generale' : ''),
+    niveau: user.niveau || '',
+    voie: user.voie || (hasVoie(user.niveau) ? 'generale' : ''),
     specialites: user.specialites ?? [],
     serie: user.serie ?? '',
     langues: user.langues ?? []
@@ -919,8 +1031,8 @@ function SchoolCard(): ReactNode {
           </h2>
           <p className="pt-sub">
             {account
-              ? 'Ton école est reliée : tes notes, ton cahier de textes et ta messagerie sont dans l’onglet du menu, et Sacado te dit quoi réviser d’après tes notes.'
-              : 'Connecte-toi ici avec ton compte EcoleDirecte ou Pronote. Tu retrouves ensuite tes notes, ton cahier de textes et ta messagerie dans le menu, et Sacado te dit quels chapitres réviser. Ta connexion suit ton compte Sacado : sur un autre appareil, connecte-toi juste à Sacado. Tes notes restent sur ton appareil.'}
+              ? 'Ton école est reliée.'
+              : 'Notes, devoirs et messages ici, et Sacado te dit quoi réviser. Tes notes restent sur ton appareil.'}
           </p>
         </div>
       </div>
@@ -948,7 +1060,10 @@ function SchoolCard(): ReactNode {
               disabled={busy}
               onClick={() => {
                 setBusy(true)
+                // Se déconnecter d'EcoleDirecte coupe aussi l'aperçu pour les autres appareils, et l'efface.
+                const erase = status.account.provider !== 'pronote' || !!status.account.demo
                 void schoolLogout()
+                  .then(() => (erase ? setApercuEnabled(false).catch(() => undefined) : undefined))
                   .then(() => window.ed.auth.status())
                   .then(setStatus)
                   .catch(() => undefined)
@@ -966,6 +1081,106 @@ function SchoolCard(): ReactNode {
           </Suspense>
         </div>
       )}
+    </section>
+  )
+}
+
+/**
+ * « Voir mes notes sur mes autres appareils » (désactivé par défaut) : l'appareil qui a EcoleDirecte (PC, Android)
+ * envoie une copie chiffrée de sa dernière synchro, lue en lecture seule sur l'iPhone (/apercu).
+ */
+function ApercuCard(): ReactNode {
+  const meta = useApercuMeta()
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const [note, setNote] = useState<string | null>(null)
+  useEffect(() => {
+    void refreshApercu()
+    // Cet appareil a EcoleDirecte : la copie part après chaque synchro (core/apercu.ts) ; l'état suit, un peu après.
+    // (Le cœur est déjà chargé sur cette page par la carte de l'école, juste au-dessus.)
+    let alive = true
+    let off: (() => void) | undefined
+    let timer: ReturnType<typeof setTimeout> | undefined
+    void loadCore().then(() => {
+      if (!alive) return
+      off = window.ed.on('sync-updated', (st) => {
+        if (st.running) return
+        clearTimeout(timer)
+        timer = setTimeout(() => void refreshApercu(), 4000)
+      })
+    })
+    return () => {
+      alive = false
+      off?.()
+      clearTimeout(timer)
+    }
+  }, [])
+  const on = !!meta?.enabled
+  const toggle = async (next: boolean): Promise<void> => {
+    setBusy(true)
+    setError(null)
+    setNote(null)
+    try {
+      await setApercuEnabled(next)
+      // Cet appareil a EcoleDirecte (PC, Android) : la première copie part tout de suite.
+      if (next && window.ed?.apercu) {
+        const r = await window.ed.apercu.push().catch(() => 'error' as const)
+        if (r === 'sent' || r === 'same') setNote('Première copie envoyée depuis cet appareil.')
+        await refreshApercu()
+      }
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e))
+    } finally {
+      setBusy(false)
+    }
+  }
+  const ago = meta?.updatedAt ? new Date(meta.updatedAt).toLocaleString('fr-FR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : ''
+  return (
+    <section className="pt-card pt-account-card pt-apercu-card" aria-labelledby="apercu-title">
+      <h2 id="apercu-title">
+        <Smartphone size={20} /> EcoleDirecte sur mes autres appareils
+      </h2>
+      <label className="pt-apercu-toggle">
+        <span>
+          <b>Voir mes notes sur mes autres appareils</b>
+          <span className="pt-sub">
+            Pour ton iPhone, ou un navigateur sans l’extension, où EcoleDirecte ne marche pas en direct : ton PC (appli Windows ou extension) ou ton
+            téléphone Android, connecté à EcoleDirecte, envoie après chaque synchro (au plus toutes les 15 minutes) une copie de tes notes, devoirs,
+            emploi du temps et vie scolaire. Tu la vois ici, en lecture seule, dans l’onglet EcoleDirecte.
+          </span>
+        </span>
+        <input type="checkbox" role="switch" className="switch" checked={on} disabled={busy || !meta} onChange={(e) => void toggle(e.target.checked)} />
+      </label>
+      <ul>
+        <li>Chiffrée sur ton appareil avec ton mot de passe Sacado : le serveur ne garde qu’un texte illisible. Personne, même nous, ne peut la lire.</li>
+        <li>Jamais tes messages. Des fichiers joints, seulement leurs noms : ils s’ouvrent sur ton PC ou ton téléphone.</li>
+        <li>
+          Effacée quand tu coupes cet interrupteur, quand tu cliques sur « Déconnecter EcoleDirecte », quand tu supprimes ton compte ou réinitialises ton
+          mot de passe, et après 90 jours sans mise à jour.
+        </li>
+      </ul>
+      {on && (
+        <div className="pt-apercu-state" role="status">
+          {apercuReady(meta) ? (
+            <>
+              <span>
+                Dernière copie : le {ago}
+                {meta?.source ? ` depuis ${APERCU_SOURCE_LABEL[meta.source]}` : ''}.
+              </span>
+              <a href={paths.apercu} className="pt-btn pt-btn-dark">
+                Ouvrir l’aperçu <ArrowRight size={16} />
+              </a>
+            </>
+          ) : (
+            <span>
+              Pas encore de copie : ouvre Sacado sur ton PC ou ton téléphone Android, connecté à EcoleDirecte. Elle partira à sa prochaine synchro (en
+              général moins de 30 minutes).
+            </span>
+          )}
+        </div>
+      )}
+      {note && <p className="pt-fineprint">{note}</p>}
+      <FormError text={error ?? undefined} />
     </section>
   )
 }
@@ -1050,6 +1265,15 @@ export function PrivacyPage(): ReactNode {
             supprimes ton compte, ou si tu réinitialises ton mot de passe.
           </li>
           <li>
+            Si tu actives <b>« Voir mes notes sur mes autres appareils »</b> (désactivé au départ, dans Mon compte → EcoleDirecte · Pronote) : une copie
+            de tes notes, devoirs, emploi du temps et vie scolaire EcoleDirecte, envoyée par ton PC ou ton téléphone Android après chaque synchro (au plus
+            toutes les 15 minutes), pour la voir sur ton iPhone. Jamais tes messages ; des fichiers joints, seulement leurs noms. Elle est compressée puis{' '}
+            <b>chiffrée dans ton appareil</b> (AES-256) avec la même clé que ta connexion à l’école, tirée de ton mot de passe Sacado : le serveur ne garde
+            qu’un texte illisible, avec sa date, sa taille et le type d’appareil qui l’a envoyée. Elle est effacée quand tu coupes l’interrupteur, quand tu
+            cliques sur « Déconnecter EcoleDirecte », quand tu supprimes ton compte, si tu réinitialises ton mot de passe, ou après 90 jours sans mise à
+            jour.
+          </li>
+          <li>
             Tes réponses à <b>« Ma façon de réviser »</b>, ta <b>progression</b> (séances faites, scores aux quiz, chapitres à revoir) et tes fiches récentes :
             pour les retrouver sur tous tes appareils.
           </li>
@@ -1057,8 +1281,9 @@ export function PrivacyPage(): ReactNode {
         <h2>Ce qui n’est pas gardé</h2>
         <ul>
           <li>
-            Rien de ce que tu as sur EcoleDirecte ou Pronote : tes notes, ton cahier de textes et tes messages sont lus et résumés <b>sur ton appareil</b>{' '}
-            pour te conseiller des chapitres, et ne sont jamais envoyés au serveur de Sacado.
+            Rien de lisible de ce que tu as sur EcoleDirecte ou Pronote : tes notes, ton cahier de textes et tes messages sont lus et résumés{' '}
+            <b>sur ton appareil</b> pour te conseiller des chapitres. Ils ne sont jamais envoyés en clair au serveur de Sacado ; seule la copie chiffrée de
+            l’aperçu, si tu l’actives, y est gardée. Tes messages et le contenu de tes fichiers joints n’y vont jamais.
           </li>
           <li>Pas de traceur, pas de publicité, pas de mesure d’audience.</li>
           <li>

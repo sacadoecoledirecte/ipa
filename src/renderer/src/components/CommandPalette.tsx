@@ -31,7 +31,7 @@ import {
 import { ofSubject } from '../../../shared/subjects'
 import { useApp } from '../lib/context'
 import { fmtNum, messageDate, relativeDay } from '../lib/format'
-import { api, useBackClose } from '../lib/hooks'
+import { api, isReadOnly, useBackClose } from '../lib/hooks'
 
 interface Item {
   id: string
@@ -133,7 +133,9 @@ export function CommandPalette({ onClose }: { onClose: () => void }): ReactNode 
         }
       }
     ]
-    setItems([...pages, ...actions])
+    // Aperçu en lecture seule : ni messages, ni tâches, ni révisions, ni export.
+    const hidden = isReadOnly() ? new Set(['page-messages', 'page-revisions', 'a-msg', 'a-task', 'a-fiche', 'a-export']) : null
+    setItems([...pages, ...actions].filter((x) => !hidden?.has(x.id)))
 
     // Données en cache (aucune requête réseau).
     void (async () => {

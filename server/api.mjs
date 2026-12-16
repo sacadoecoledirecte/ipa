@@ -13,7 +13,8 @@
 
 // Même nettoyage des fiches et même calcul de la date de suppression que dans l'appli.
 import { normalizeFiche, shareExpiry } from '../src/shared/fiche.ts'
-import { handleAuth, purgeAuth } from './accounts.mjs'
+import { handleAuth, purgeAuth, sessionUser } from './accounts.mjs'
+import { ADMIN_BODY_LIMITS, handleAdmin } from './contenu.mjs'
 import { ApiError, b64ToBytes, bump, clip, json, list, randomCode, rec } from './common.mjs'
 import { eraseAccountDrive, handleDrive, purgeDrive } from './drive.mjs'
 import { verifyPronote } from './pronote.mjs'
@@ -44,7 +45,7 @@ const LIMITS = {
 const KINDS = ['fiche', 'quiz', 'flashcards']
 
 /** Taille maximale du corps des requêtes, selon l'adresse (envoi de fichiers par morceaux de 1 Mo en base64). */
-const BODY_LIMITS = { '/library': 1_500_000, '/drive/upload/part': 1_500_000, '/drive/revision': 600_000, '/tasks': 600_000 }
+const BODY_LIMITS = { '/library': 1_500_000, '/drive/upload/part': 1_500_000, '/drive/revision': 600_000, '/tasks': 600_000, '/auth/apercu': 420_000, ...ADMIN_BODY_LIMITS }
 
 // ------------------------------------------------------------ Outils
 
@@ -370,6 +371,9 @@ export async function handleApi(request, env) {
     // Comptes Sacado du portail de révision (e-mail + mot de passe, cookie de session).
     const authRes = await handleAuth(request, env, path, body, now)
     if (authRes) return authRes
+
+    // Bibliothèque modifiée en ligne par un administrateur (server/contenu.mjs).
+    if (path.startsWith('/admin/')) return /** @type {Response} */ (await handleAdmin(request, env, path, body, now, await sessionUser(db, request, now)))
 
     // Inscription d'un appareil (au premier partage ou au premier code saisi).
     if (method === 'POST' && path === '/device') {

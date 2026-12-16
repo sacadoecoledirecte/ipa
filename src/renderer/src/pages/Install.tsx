@@ -4,7 +4,7 @@
 // que la connexion parte de l'appareil de l'élève. D'où :
 //  - ordinateur : l'extension Sacado pour le navigateur (le site reste le même) ou l'appli Windows ;
 //  - Android : l'appli (APK), ou Firefox + l'extension ;
-//  - iPhone : l'appli, installée avec AltStore ou SideStore (identifiant Apple gratuit).
+//  - iPhone : le site dans Safari (fiches, compte, Pronote) ; pas d'appli proposée (trop long sans l'App Store).
 
 import { useState, type ReactNode } from 'react'
 import { ArrowLeft, Check, Download, Monitor, Puzzle, Smartphone } from 'lucide-react'
@@ -94,37 +94,16 @@ export function InstallPage(): ReactNode {
           <Smartphone size={18} /> iPhone
         </h2>
         <p>
-          Apple ne permet pas d’installer une appli hors de l’App Store sans passer par un outil comme <b>AltStore</b> ou <b>SideStore</b>. Ils
-          utilisent ton identifiant Apple (gratuit) pour installer Sacado sur ton iPhone.
+          Sur iPhone, Sacado s’utilise dans <b>Safari</b> : tes fiches de révision, ton compte et <b>Pronote</b> marchent directement sur le site.
+          EcoleDirecte n’y marche pas en direct : active <b>« Voir mes notes sur mes autres appareils »</b> dans ton compte, et tu y verras, en
+          lecture seule, tes notes, devoirs et emploi du temps envoyés par ton PC ou ton téléphone Android.
         </p>
         <ol className="install-steps">
+          <li>Ouvre ed-sacado.com dans Safari.</li>
           <li>
-            Installe <a href="https://altstore.io" rel="noopener">AltStore</a> (il faut un PC ou un Mac allumé sur le même Wi-Fi) ou{' '}
-            <a href="https://sidestore.io" rel="noopener">SideStore</a> (sans ordinateur une fois installé). Suis leur guide : il faut un
-            ordinateur la première fois.
-          </li>
-          <li>
-            Sur l’iPhone, active le <b>mode développeur</b> : Réglages → Confidentialité et sécurité → Mode développeur.
-          </li>
-          <li>
-            {DOWNLOADS.ios ? (
-              <a className="btn btn-small btn-primary" href={DOWNLOADS.ios} rel="noopener">
-                <Download size={14} /> Télécharger Sacado (.ipa)
-              </a>
-            ) : (
-              <span>
-                Télécharge Sacado (.ipa) : <b>bientôt disponible</b>.
-              </span>
-            )}
-          </li>
-          <li>
-            Dans AltStore ou SideStore : onglet <b>Mes applis</b> → <b>+</b> → choisis le fichier Sacado.
+            Touche <b>Partager</b> → <b>Sur l’écran d’accueil</b> : Sacado s’ouvre ensuite comme une appli.
           </li>
         </ol>
-        <p className="install-note">
-          Avec un identifiant Apple gratuit, l’appli doit être renouvelée tous les 7 jours : AltStore le fait tout seul quand ton ordinateur est
-          allumé sur le même Wi-Fi, SideStore depuis l’iPhone. Trois applis au maximum peuvent être installées ainsi.
-        </p>
       </section>
 
       <p className="install-back">

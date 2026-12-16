@@ -5,7 +5,7 @@ import type { ReactNode } from 'react'
 import { RefreshCw, Search } from 'lucide-react'
 import logo from '../assets/logo.png'
 import { useApp } from '../lib/context'
-import { useNow } from '../lib/hooks'
+import { api, useNow } from '../lib/hooks'
 import { useNav } from '../lib/sections'
 import { portalEnabled } from '../portal/site'
 import { AppSwitch } from './AppSwitch'
@@ -22,7 +22,12 @@ export function MobileTopBar(): ReactNode {
         // Site : le même sélecteur que sur les fiches, pour y revenir d'un clic.
         <div className="m-switch-brand">
           <img src={logo} alt="" width={28} height={28} />
-          <AppSwitch side="ecole" school={account.provider === 'pronote' ? 'pronote' : 'ed'} onSame={() => navigate('accueil')} />
+          <AppSwitch
+            side="ecole"
+            school={account.provider === 'pronote' ? 'pronote' : 'ed'}
+            ecoleHref={api().readOnly ? '/apercu' : undefined}
+            onSame={() => navigate('accueil')}
+          />
         </div>
       ) : (
         <button className="m-brand" onClick={() => navigate('accueil')} aria-label="Accueil">

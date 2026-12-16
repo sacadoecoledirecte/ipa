@@ -1,0 +1,1860 @@
+/* Page /admin (administration de la bibliothèque) : chargée seulement avec la page. Couleurs du portail. */
+
+.edit-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-bottom: 90px;
+}
+.edit-head p {
+  max-width: 760px;
+}
+.portal .edit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 24px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+  color: var(--pt-ink);
+}
+.edit-card h2,
+.edit-level h2 {
+  margin: 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.edit-h3 {
+  margin: 8px 0 0;
+  font-size: 16px;
+}
+.edit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.edit-grid2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px 16px;
+}
+.edit-span2 {
+  grid-column: 1 / -1;
+}
+
+/* Champs */
+.edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.edit-field > span,
+.edit-field > legend {
+  font-weight: 700;
+  font-size: 14px;
+}
+.edit-field > span em {
+  font-weight: 500;
+  font-style: normal;
+  color: var(--pt-soft);
+}
+.edit-field small {
+  color: var(--pt-soft);
+  font-size: 12.5px;
+}
+.edit-field input,
+.edit-field select,
+.edit-field textarea,
+.edit-input,
+.edit-table input,
+.edit-table textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  font: inherit;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+.edit-field textarea,
+.edit-table textarea {
+  resize: vertical;
+  line-height: 1.45;
+}
+.edit-input {
+  flex: 1;
+  min-width: 0;
+}
+.edit-field input:focus,
+.edit-field select:focus,
+.edit-field textarea:focus,
+.edit-input:focus,
+.edit-table input:focus,
+.edit-table textarea:focus {
+  outline: 2px solid var(--pt-orange);
+  outline-offset: 1px;
+}
+.mono,
+.edit-field textarea.mono {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 13.5px;
+}
+.edit-inline {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.edit-inline > legend {
+  width: 100%;
+  margin-bottom: 6px;
+}
+.edit-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+.edit-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--pt-orange);
+}
+.edit-error {
+  color: #c2410c;
+  font-weight: 650;
+}
+
+/* Boutons */
+.portal .pt-btn.edit-small {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 14px;
+}
+.portal .pt-btn.edit-danger {
+  color: #c2410c;
+  border-color: rgba(194, 65, 12, 0.4);
+}
+.edit-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-card);
+  color: var(--pt-ink);
+  cursor: pointer;
+  padding: 0;
+}
+.edit-icon:hover:not(:disabled) {
+  border-color: var(--pt-ink);
+}
+.edit-icon.danger:hover:not(:disabled) {
+  color: #c2410c;
+  border-color: #c2410c;
+}
+.edit-icon:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.edit-mini-actions {
+  display: inline-flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+/* Bibliothèque */
+.edit-level {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.edit-level-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.edit-subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 12px;
+}
+.portal a.edit-subject {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 22px;
+  color: var(--pt-ink);
+  text-decoration: none;
+  border: 2px solid transparent;
+}
+.portal a.edit-subject:hover {
+  border-color: var(--pt-ink);
+}
+.edit-subject.gone {
+  opacity: 0.55;
+}
+.edit-subject-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.edit-subject-text > span {
+  font-size: 13.5px;
+  color: var(--pt-soft);
+}
+.edit-badges {
+  display: inline-flex;
+  gap: 6px;
+}
+.edit-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 750;
+  background: var(--pt-card);
+  color: var(--pt-ink);
+  border: 1.5px solid var(--pt-line);
+  margin-left: 6px;
+}
+.edit-badges .edit-badge {
+  margin-left: 0;
+}
+.edit-badge.add {
+  border-color: #16a34a;
+}
+.edit-badge.mod {
+  border-color: var(--pt-orange);
+}
+.edit-badge.del {
+  border-color: #c2410c;
+  color: #c2410c;
+}
+.edit-warn {
+  border-color: #c2410c !important;
+}
+
+/* Matière */
+.edit-subject-head p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.edit-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.edit-swatch {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 2px solid var(--pt-line);
+  color: var(--pt-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.edit-swatch.default {
+  background: var(--pt-card);
+}
+.edit-swatch.on {
+  border-color: var(--pt-ink);
+  box-shadow: 0 0 0 2px var(--pt-orange);
+}
+.edit-icons-row {
+  display: grid;
+  grid-template-columns: 170px 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+.edit-art-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 10px;
+  border-radius: 22px;
+  text-align: center;
+}
+.edit-iconpicker {
+  border: 1.5px solid var(--pt-line);
+  border-radius: 18px;
+  padding: 12px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.edit-iconpicker > legend {
+  font-weight: 750;
+  padding: 0 6px;
+}
+.edit-icon-preview {
+  display: inline-grid;
+  place-items: center;
+  min-width: 52px;
+  height: 52px;
+  padding: 0 8px;
+  border-radius: 14px;
+  background: var(--pt-cream);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-icon-preview em {
+  font-size: 13px;
+  color: var(--pt-soft);
+  font-style: normal;
+}
+.edit-tabs-small {
+  margin: 0;
+}
+.edit-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+  gap: 6px;
+  max-height: 210px;
+  overflow: auto;
+  padding: 2px;
+}
+.edit-icon-choice {
+  display: grid;
+  place-items: center;
+  height: 42px;
+  border-radius: 12px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-card);
+  color: var(--pt-ink);
+  cursor: pointer;
+}
+.edit-icon-choice.on {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+}
+.edit-emoji-input {
+  font-size: 26px !important;
+  max-width: 120px;
+}
+.edit-emoji {
+  font-size: 22px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-card);
+  cursor: pointer;
+}
+.edit-file {
+  position: relative;
+  overflow: hidden;
+  align-self: flex-start;
+}
+.edit-file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.edit-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.edit-list-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 14px;
+  background: var(--pt-cream);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-list-item.gone {
+  opacity: 0.7;
+}
+.edit-count {
+  white-space: nowrap;
+  font-size: 13px;
+}
+.edit-fiche-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+.portal .edit-fiche-text a {
+  color: var(--pt-ink);
+}
+.edit-fiche-text .pt-sub {
+  font-size: 13px;
+}
+.edit-source .edit-input:first-child {
+  flex: 1.2;
+}
+
+/* Barre d'enregistrement, toujours visible en bas */
+.edit-savebar {
+  position: sticky;
+  bottom: 12px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 999px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+.edit-notice {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-weight: 650;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.edit-notice.ok {
+  background: var(--pt-mint);
+}
+.edit-notice.error {
+  background: var(--pt-peach);
+  color: #9a3412;
+}
+
+/* Quiz */
+.edit-quizzes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.edit-quiz-title {
+  max-width: 320px;
+  font-weight: 750;
+  font-size: 18px !important;
+}
+.edit-questions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.edit-question {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--pt-cream);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-choices {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.edit-choices > legend {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.edit-choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.edit-choice input[type='radio'] {
+  width: 20px;
+  height: 20px;
+  accent-color: #16a34a;
+  flex-shrink: 0;
+}
+.edit-choice.right .edit-input {
+  border-color: #16a34a;
+}
+.edit-try {
+  border-radius: 18px;
+  border: 1.5px dashed var(--pt-line);
+  padding: 8px;
+}
+.edit-json {
+  width: 100%;
+  min-height: 420px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  box-sizing: border-box;
+}
+
+@media (max-width: 760px) {
+  .edit-icons-row {
+    grid-template-columns: 1fr;
+  }
+  .edit-savebar {
+    border-radius: 20px;
+    bottom: 76px;
+  }
+}
+
+/* ============================================================ Administration 2 : onglets, explorateur, éditeur */
+
+.edit-grow {
+  flex: 1;
+}
+.edit-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.edit-icon.on {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+  border-color: var(--pt-ink);
+}
+.portal a.edit-icon {
+  color: var(--pt-ink);
+  text-decoration: none;
+}
+
+/* Onglets du haut */
+.edit-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+  align-self: flex-start;
+}
+.portal a.edit-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  color: var(--pt-ink);
+  text-decoration: none;
+  font-weight: 750;
+}
+.portal a.edit-tab:hover {
+  background: var(--pt-cream);
+}
+.portal a.edit-tab.active {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+}
+
+/* Cartes des matières, avec leur crayon */
+.edit-subject-wrap {
+  position: relative;
+}
+.edit-subject-wrap .edit-subject {
+  height: 100%;
+  box-sizing: border-box;
+  padding-right: 52px !important;
+}
+.edit-subject-wrap.gone {
+  opacity: 0.55;
+}
+.edit-pencil {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.edit-pencil:hover {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+}
+.edit-pencil:focus-visible {
+  outline: 2px solid var(--pt-orange);
+  outline-offset: 2px;
+}
+
+/* Fenêtres */
+body.edit-dialog-open {
+  overflow: hidden;
+}
+.edit-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(24, 18, 12, 0.45);
+  overflow: auto;
+}
+.edit-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(560px, 100%);
+  max-height: calc(100vh - 40px);
+  border-radius: 26px;
+  background: var(--pt-card);
+  color: var(--pt-ink);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+.edit-dialog.wide {
+  width: min(1080px, 100%);
+}
+.edit-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 10px 24px;
+}
+.edit-dialog-head h2 {
+  margin: 0;
+  font-size: 21px;
+}
+.edit-dialog-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 6px 24px 20px;
+  overflow: auto;
+}
+.edit-dialog-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 20px;
+  border-top: 1.5px solid var(--pt-line);
+}
+.edit-matiere-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px !important;
+  border-radius: 22px;
+  margin: 0 !important;
+  min-height: 0 !important;
+}
+.edit-matiere-preview b {
+  font-size: 22px;
+}
+.edit-matiere-preview > span {
+  margin-left: auto;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--pt-cream);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+/* Petit message « Annuler » */
+.edit-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 70;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 32px);
+  padding: 10px 10px 10px 18px;
+  border-radius: 999px;
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+  font-weight: 650;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.3);
+  animation: edit-toast-in 0.18s ease-out;
+}
+.edit-toast.error {
+  background: #9a3412;
+  color: #fff;
+}
+@keyframes edit-toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+}
+.edit-toast-undo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--pt-orange);
+  color: #fff;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.edit-toast-close {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.75;
+}
+
+/* ---------------------------------------------- Explorateur d'une matière */
+.edit-explorer-head {
+  position: relative;
+}
+.edit-explorer-head p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.edit-explorer-head .edit-pencil {
+  top: 18px;
+  right: 18px;
+  width: 42px;
+  height: 42px;
+}
+.edit-explorer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.edit-explorer-help {
+  margin: -6px 0 0;
+}
+.edit-explorer-help svg {
+  vertical-align: -2px;
+}
+.edit-tree,
+.edit-fiches {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.edit-tree {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.edit-folder {
+  border-radius: 20px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-folder.dragging {
+  opacity: 0.45;
+}
+.edit-folder-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 56px;
+  padding: 6px 10px 6px 6px;
+  border-radius: 18px;
+}
+.edit-folder-row[draggable='true'] {
+  cursor: grab;
+}
+.edit-grip {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  color: var(--pt-soft);
+  flex-shrink: 0;
+}
+.edit-folder-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--pt-orange);
+  cursor: pointer;
+}
+.edit-folder-toggle:focus-visible,
+.edit-folder-name:focus-visible,
+.portal .edit-fiche-link:focus-visible {
+  outline: 2px solid var(--pt-orange);
+  outline-offset: 1px;
+}
+.edit-chevron {
+  color: var(--pt-ink);
+  transition: transform 0.15s;
+}
+.edit-folder.open .edit-chevron {
+  transform: rotate(90deg);
+}
+.edit-folder-name {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 4px;
+  border: 0;
+  background: none;
+  color: var(--pt-ink);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.edit-folder-name.sans {
+  font-style: italic;
+  color: var(--pt-soft);
+}
+.edit-name-input {
+  flex: 1;
+  font-weight: 750;
+}
+.edit-folder-count {
+  flex-shrink: 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--pt-cream);
+  font-size: 12.5px;
+  font-weight: 750;
+  color: var(--pt-soft);
+}
+.edit-row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+.edit-folder-row:hover .edit-row-actions,
+.edit-folder-row:focus-within .edit-row-actions,
+.edit-fiche-row:hover .edit-row-actions,
+.edit-fiche-row:focus-within .edit-row-actions,
+.edit-row-actions.always {
+  opacity: 1;
+}
+@media (hover: none) {
+  .edit-row-actions {
+    opacity: 1;
+  }
+}
+.edit-fiches {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 10px 10px 40px;
+}
+.edit-fiche-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px 6px 4px;
+  border-radius: 14px;
+  cursor: grab;
+}
+.edit-fiche-row:hover {
+  background: var(--pt-cream);
+}
+.edit-fiche-row.dragging {
+  opacity: 0.4;
+}
+.edit-fiche-icon {
+  flex-shrink: 0;
+  color: var(--pt-soft);
+}
+.portal .edit-fiche-link {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 4px 6px;
+  border-radius: 10px;
+  color: var(--pt-ink);
+  text-decoration: none;
+}
+.edit-fiche-link b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.portal .edit-fiche-link:hover b {
+  text-decoration: underline;
+}
+.edit-fiche-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  color: var(--pt-soft);
+}
+.edit-fiche-meta .edit-badge {
+  margin-left: 6px;
+  font-size: 11px;
+  padding: 0 7px;
+}
+.edit-empty {
+  padding: 10px 12px;
+  color: var(--pt-soft);
+  font-size: 14px;
+  border: 1.5px dashed var(--pt-line);
+  border-radius: 14px;
+}
+/* Où la fiche ou la catégorie glissée va arriver */
+.drop-before::before,
+.drop-after::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--pt-orange);
+  pointer-events: none;
+}
+.drop-before::before {
+  top: -2px;
+}
+.drop-after::after {
+  bottom: -2px;
+}
+.edit-folder-row.drop-into {
+  background: var(--pt-peach);
+  outline: 2px dashed var(--pt-orange);
+  outline-offset: -2px;
+}
+.edit-folder-add {
+  list-style: none;
+}
+.edit-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1.5px dashed var(--pt-line);
+  background: transparent;
+  color: var(--pt-soft);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.edit-add:hover {
+  color: var(--pt-ink);
+  border-color: var(--pt-ink);
+}
+.edit-deleted {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ---------------------------------------------- Éditeur de fiche */
+.edit-fiche-page {
+  gap: 14px;
+}
+.edit-toolbar {
+  position: sticky;
+  top: 8px;
+  z-index: 8;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 999px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.edit-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.edit-subtab {
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 0;
+  background: none;
+  color: var(--pt-ink);
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+.edit-subtab:hover {
+  background: var(--pt-cream);
+}
+.edit-subtab.active {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+}
+.edit-fiche-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.edit-palette {
+  position: sticky;
+  top: 76px;
+  max-height: calc(100vh - 92px);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 22px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-palette-help {
+  margin: 0;
+  font-size: 13px;
+  color: var(--pt-soft);
+}
+.edit-palette-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.edit-palette-group h3 {
+  margin: 4px 0 2px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--pt-soft);
+}
+.edit-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: 12px;
+  border: 1.5px solid transparent;
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  font: inherit;
+  text-align: left;
+  cursor: grab;
+}
+.edit-tile:hover,
+.edit-tile:focus-visible {
+  border-color: var(--pt-ink);
+  outline: none;
+}
+.edit-tile:active {
+  cursor: grabbing;
+}
+.edit-tile-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: var(--tile, #f3f5f9);
+  color: var(--tile-ink, #1d2130);
+}
+.edit-tile-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.edit-tile-text b {
+  font-size: 14px;
+}
+.edit-tile-text small {
+  font-size: 11.5px;
+  color: var(--pt-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Couleur de chaque encadré, comme sur la fiche */
+.tone-retenir {
+  --tile: #fff8dc;
+  --tile-ink: #7a5600;
+}
+.tone-definitions {
+  --tile: #e8f1ff;
+  --tile-ink: #1d4e98;
+}
+.tone-methode,
+.tone-exemple {
+  --tile: #e6f5ec;
+  --tile-ink: #17673f;
+}
+.tone-exercices {
+  --tile: #f1ecff;
+  --tile-ink: #5a39a8;
+}
+.tone-attention {
+  --tile: #fff3a0;
+  --tile-ink: #7a5d00;
+}
+.tone-astuce {
+  --tile: #ffecf4;
+  --tile-ink: #a3215e;
+}
+.tone-analyse,
+.tone-citation {
+  --tile: #fdeee8;
+  --tile-ink: #9a3d1c;
+}
+.tone-plan,
+.tone-carte {
+  --tile: #e2f4f3;
+  --tile-ink: #0f6b66;
+}
+.tone-extrait {
+  --tile: #fbf7ee;
+  --tile-ink: #6b5531;
+}
+.tone-code {
+  --tile: #1f2330;
+  --tile-ink: #eef0f5;
+}
+.tone-figure,
+.tone-encadre,
+.tone-propriete {
+  --tile: #ffe1cc;
+  --tile-ink: #9a3412;
+}
+
+/* La fiche, modifiable sur place */
+.edit-canvas-wrap {
+  min-width: 0;
+}
+.edit-canvas.fsheet {
+  margin: 0;
+}
+.edit-blocks {
+  position: relative;
+  min-height: 120px;
+}
+.edit-blk {
+  position: relative;
+  border-radius: 24px;
+  outline: 2px solid transparent;
+  outline-offset: 6px;
+  transition: outline-color 0.12s;
+}
+.edit-blk:hover,
+.edit-blk:focus-within {
+  outline-color: var(--pt-line);
+}
+.edit-blk:focus-within {
+  outline-color: rgba(255, 107, 44, 0.45);
+}
+.edit-blk.dragging {
+  opacity: 0.35;
+}
+.edit-blk-tools {
+  position: absolute;
+  top: -16px;
+  right: 10px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 4px 3px 3px;
+  border-radius: 12px;
+  background: var(--pt-card, #fff);
+  border: 1.5px solid var(--pt-line);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transition: opacity 0.12s;
+  font-family: inherit;
+  font-size: 12.5px;
+  user-select: none;
+}
+.edit-blk:hover > .edit-blk-tools,
+.edit-blk:focus-within > .edit-blk-tools {
+  opacity: 1;
+}
+@media (hover: none) {
+  .edit-blk-tools {
+    opacity: 1;
+  }
+}
+.edit-blk-tools .edit-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+.edit-handle {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  cursor: grab;
+  touch-action: none;
+}
+.edit-handle:active {
+  cursor: grabbing;
+}
+.edit-blk-name {
+  padding: 0 6px;
+  font-weight: 750;
+  color: var(--pt-soft);
+  white-space: nowrap;
+}
+.edit-blk-select {
+  min-height: 28px;
+  border-radius: 8px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  font: inherit;
+  font-size: 12.5px;
+}
+.edit-drop-line {
+  height: 4px;
+  margin: -9px 0 5px;
+  border-radius: 4px;
+  background: var(--pt-orange);
+  box-shadow: 0 0 0 3px rgba(255, 107, 44, 0.25);
+}
+.edit-blocks.is-dragging {
+  outline: 2px dashed rgba(255, 107, 44, 0.35);
+  outline-offset: 8px;
+  border-radius: 20px;
+}
+.edit-canvas-empty,
+.edit-canvas-note {
+  margin: 0;
+  padding: 14px;
+  text-align: center;
+  color: var(--pt-soft, #646b7c);
+  font-size: 14px;
+  border: 1.5px dashed var(--pt-line, #e2e5ec);
+  border-radius: 16px;
+}
+.edit-canvas-note {
+  margin-top: 14px;
+  border: 0;
+  font-size: 13px;
+}
+
+/* Un texte modifiable dans la fiche */
+.edit-canvas .edit-text {
+  display: inline-block;
+  min-width: 2ch;
+  max-width: 100%;
+  border-radius: 6px;
+  outline: none;
+  cursor: text;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  transition: background 0.1s;
+}
+.edit-canvas div.edit-text,
+.edit-canvas .edit-text.multi {
+  display: block;
+}
+.edit-canvas .edit-text:hover {
+  background: rgba(255, 107, 44, 0.08);
+}
+.edit-canvas .edit-text:focus {
+  background: rgba(255, 107, 44, 0.1);
+  box-shadow: 0 0 0 2px rgba(255, 107, 44, 0.55);
+}
+.edit-canvas .edit-text[data-empty]::before {
+  content: attr(data-ph);
+  color: rgba(100, 107, 124, 0.7);
+  font-weight: 450;
+  font-style: italic;
+  pointer-events: none;
+}
+.edit-canvas .edit-text.multi p {
+  margin: 0 0 0.7em;
+}
+.edit-canvas .edit-text.multi p:last-child {
+  margin-bottom: 0;
+}
+.edit-canvas .fs-code-pre .edit-text {
+  display: block;
+  white-space: pre;
+  overflow-x: auto;
+}
+.edit-canvas .fs-code-pre .edit-text:hover,
+.edit-canvas .fs-code-pre .edit-text:focus {
+  background: rgba(255, 255, 255, 0.08);
+}
+.edit-canvas .edit-del {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-left: 6px;
+  vertical-align: middle;
+  border-radius: 7px;
+  border: 0;
+  background: rgba(0, 0, 0, 0.06);
+  color: #9a3412;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+.edit-canvas li:hover > .edit-del,
+.edit-canvas div:hover > .edit-del,
+.edit-canvas span:hover > .edit-del,
+.edit-canvas th:hover > .edit-del,
+.edit-canvas td:hover > .edit-del,
+.edit-canvas .edit-del:focus-visible {
+  opacity: 1;
+}
+@media (hover: none) {
+  .edit-canvas .edit-del {
+    opacity: 1;
+  }
+}
+.edit-canvas .edit-add {
+  margin-top: 8px;
+  min-height: 28px;
+  font-size: 12.5px;
+  background: rgba(255, 255, 255, 0.55);
+}
+.edit-canvas .edit-adds {
+  display: flex;
+  gap: 6px;
+}
+.edit-canvas .edit-table th,
+.edit-canvas .edit-table td {
+  position: relative;
+}
+.edit-canvas .edit-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.6);
+  width: 100%;
+  box-sizing: border-box;
+}
+.edit-canvas .fs-figure img {
+  outline: 1.5px solid var(--pt-line, #e2e5ec);
+}
+
+/* Barre gras / italique / code */
+.edit-formatbar {
+  position: fixed;
+  z-index: 50;
+  transform: translate(-50%, calc(-100% - 10px));
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--pt-ink);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.edit-formatbar button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--pt-cream);
+  cursor: pointer;
+}
+.edit-formatbar button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------------------------------------------- Comptes */
+.edit-accounts-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.edit-accounts-bar .pt-chips {
+  margin: 0;
+}
+.edit-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 240px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--pt-line);
+  background: var(--pt-card);
+}
+.edit-search input {
+  flex: 1;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: var(--pt-ink);
+  font: inherit;
+  outline: none;
+}
+.edit-search:focus-within {
+  outline: 2px solid var(--pt-orange);
+}
+.edit-accounts {
+  display: flex;
+  flex-direction: column;
+  border-radius: 22px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+  overflow: hidden;
+}
+.edit-account {
+  display: grid;
+  grid-template-columns: minmax(220px, 2.2fr) 1fr 1fr 1fr 1.2fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--pt-line);
+  font-size: 14px;
+}
+.edit-account.head {
+  border-top: 0;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--pt-soft);
+}
+.edit-account.me {
+  background: var(--pt-cream);
+}
+.edit-account-who {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.edit-account-who > span:last-child {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.edit-account-mail {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--pt-soft);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.edit-account-mail .ok {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+.edit-account-mail .warn {
+  color: #c2410c;
+  flex-shrink: 0;
+}
+.edit-avatar {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--pt-peach);
+  font-weight: 800;
+}
+.edit-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--pt-mint);
+  font-weight: 750;
+  font-size: 12.5px;
+}
+.edit-role.site {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+}
+.edit-role.pending {
+  background: var(--pt-lemon);
+}
+.edit-role.none {
+  background: var(--pt-cream);
+  color: var(--pt-soft);
+}
+
+/* ---------------------------------------------- Banque de schémas et d'images */
+.edit-bank-search {
+  max-width: 260px;
+}
+.edit-bank {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+.edit-bank.small {
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+.edit-media {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 10px;
+  border-radius: 20px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+  color: var(--pt-ink);
+}
+button.edit-media {
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+button.edit-media:hover,
+button.edit-media:focus-visible {
+  border-color: var(--pt-ink);
+  outline: none;
+}
+.edit-media-thumb {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  background:
+    repeating-conic-gradient(#f1f2f5 0% 25%, #ffffff 0% 50%) 50% / 16px 16px;
+  overflow: hidden;
+}
+.edit-media-thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.edit-media figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.edit-media b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.edit-media-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--pt-soft);
+}
+.edit-media-meta .edit-badge {
+  margin: 0;
+}
+.edit-file.busy {
+  opacity: 0.6;
+}
+
+/* L'outil de dessin */
+.edit-draw {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.edit-draw-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.edit-draw-name {
+  max-width: 360px;
+  font-weight: 750;
+}
+.edit-draw-main {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 270px;
+  gap: 14px;
+  align-items: start;
+}
+.edit-draw-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 16px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-draw-tool {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 0;
+  background: none;
+  color: var(--pt-ink);
+  cursor: pointer;
+}
+.edit-draw-tool:hover {
+  background: var(--pt-cream);
+}
+.edit-draw-tool.on {
+  background: var(--pt-ink);
+  color: var(--pt-cream);
+}
+.edit-draw-tool input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.edit-draw-stage {
+  min-width: 0;
+}
+.edit-draw-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  border-radius: 14px;
+  border: 1.5px solid var(--pt-line);
+  background: #fff;
+  touch-action: none;
+  user-select: none;
+}
+.edit-draw-svg.tool-select .edit-shape {
+  cursor: move;
+}
+.edit-draw-svg:not(.tool-select) {
+  cursor: crosshair;
+}
+.edit-handle-dot {
+  cursor: pointer;
+}
+.edit-handle-dot.h-nw,
+.edit-handle-dot.h-se {
+  cursor: nwse-resize;
+}
+.edit-handle-dot.h-ne,
+.edit-handle-dot.h-sw {
+  cursor: nesw-resize;
+}
+.edit-handle-dot.h-n,
+.edit-handle-dot.h-s {
+  cursor: ns-resize;
+}
+.edit-handle-dot.h-e,
+.edit-handle-dot.h-w {
+  cursor: ew-resize;
+}
+.edit-draw-help {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+}
+.edit-draw-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  background: var(--pt-card);
+  border: 1.5px solid var(--pt-line);
+}
+.edit-draw-panel h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.edit-draw-panel .pt-chip {
+  min-height: 30px;
+  font-size: 12.5px;
+  padding: 0 10px;
+}
+.edit-mini {
+  flex: 1;
+  min-width: 90px;
+}
+.edit-mini input[type='number'] {
+  min-height: 34px;
+}
+.edit-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.edit-color {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 8px;
+  border: 1.5px solid rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+.edit-color.on {
+  box-shadow:
+    0 0 0 2px var(--pt-card),
+    0 0 0 4px var(--pt-orange);
+}
+.edit-color.none {
+  background: linear-gradient(135deg, #fff 45%, #e5484d 45% 55%, #fff 55%);
+}
+.edit-color.custom {
+  display: grid;
+  place-items: center;
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+}
+.edit-color.custom input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.edit-draw-actions {
+  padding-top: 8px;
+  border-top: 1px solid var(--pt-line);
+}
+.edit-draw.compact .edit-draw-main {
+  grid-template-columns: auto minmax(0, 1fr) 240px;
+}
+
+@media (max-width: 1100px) {
+  .edit-fiche-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .edit-palette {
+    position: static;
+    max-height: none;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 10px;
+  }
+  .edit-palette-help {
+    display: none;
+  }
+  .edit-palette-group {
+    flex-direction: row;
+    align-items: center;
+  }
+  .edit-palette-group h3 {
+    display: none;
+  }
+  .edit-tile {
+    flex-shrink: 0;
+  }
+  .edit-tile-text small {
+    display: none;
+  }
+  .edit-draw-main,
+  .edit-draw.compact .edit-draw-main {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .edit-draw-panel {
+    grid-column: 1 / -1;
+  }
+  .edit-account {
+    grid-template-columns: minmax(200px, 2fr) 1fr 1.2fr auto;
+  }
+  .edit-account > :nth-child(3),
+  .edit-account > :nth-child(4) {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .edit-toolbar {
+    border-radius: 20px;
+    top: 4px;
+  }
+  .edit-fiches {
+    padding-left: 12px;
+  }
+  .edit-folder-count {
+    display: none;
+  }
+  .edit-account {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .edit-account > :nth-child(2),
+  .edit-account > :nth-child(5) {
+    display: none;
+  }
+  .edit-account.head {
+    display: none;
+  }
+  .edit-draw-main,
+  .edit-draw.compact .edit-draw-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .edit-draw-tools {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

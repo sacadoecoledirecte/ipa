@@ -10,7 +10,7 @@ import { sync } from '../core/sync'
 import { log } from './debug'
 import { registerIpc } from './ipc'
 import { electronPlatform } from './platform'
-import { APP_ORIGIN, handleAppScheme, registerAppScheme, startSchoolLink } from './site'
+import { APP_ORIGIN, handleAppScheme, registerAppScheme, startApercu, startSchoolLink } from './site'
 
 // Une fois installée, l'icône est extraite de l'archive (les notifications Windows ont
 // besoin d'un vrai fichier sur le disque).
@@ -38,7 +38,7 @@ const PORTAL_PALETTE = {
   light: { bg: '#fff8ef', symbols: '#6e675d' },
   dark: { bg: '#15110d', symbols: '#c9bfb2' }
 }
-const PORTAL_URL = /^app:\/\/sacado\/(?:$|[?#]|fiches|reviser\/|ma-methode|connexion|inscription|mot-de-passe-oublie|compte|confidentialite)/
+const PORTAL_URL = /^app:\/\/sacado\/(?:$|[?#]|fiches|exercices|reviser\/|ma-methode|connexion|inscription|mot-de-passe-oublie|compte|confidentialite)/
 
 function overlay(url = win && !win.isDestroyed() ? win.webContents.getURL() : ''): Electron.TitleBarOverlay & { color: string } {
   const dark = nativeTheme.shouldUseDarkColors
@@ -310,6 +310,7 @@ if (!app.requestSingleInstanceLock()) {
     if (settings.get().mini.visible) createMini()
     // L'école reliée au compte Sacado (depuis un autre appareil) d'abord, puis la reconnexion automatique.
     await startSchoolLink()
+    startApercu()
     await session.restore()
     sync.start()
   })

@@ -8,7 +8,7 @@ import { BookOpenCheck, CalendarDays, Cloud, Globe, GraduationCap, Home, ListChe
 import { CacheKeys, type HomeworkSummary, type MessageSummary, type Page, type TeacherSiteData } from '../../../shared/types'
 import { useApp } from './context'
 import { ymd } from './format'
-import { api } from './hooks'
+import { api, isReadOnly } from './hooks'
 import { siteTodos, sitesTitle, useSiteDone, useTeacherSiteEnabled } from './teacherSite'
 
 export type Section = 'accueil' | 'devoirs' | 'edt' | 'notes' | 'messages' | 'cloud'
@@ -100,6 +100,8 @@ export function useCounts(): Counts {
 export function useSections(counts: Counts): SectionItem[] {
   const { hasModule } = useApp()
   const siteEnabled = useTeacherSiteEnabled()
+  // Aperçu en lecture seule : ni révisions, ni messages, ni Cloud (rien de tout ça n'est copié).
+  const ro = isReadOnly()
   const tab = (page: Page, label: string, icon: ReactNode, show = true, badge?: number, short?: string): SectionTab[] =>
     show ? [{ page, label, icon, badge, short }] : []
   const all: SectionItem[] = [
@@ -121,7 +123,7 @@ export function useSections(counts: Counts): SectionItem[] {
           undefined,
           counts.siteLabel?.split(' · ').pop()
         ),
-        ...tab('revisions', 'Réviser', <Sparkles size={15} />)
+        ...tab('revisions', 'Réviser', <Sparkles size={15} />, !ro)
       ]
     },
     {
@@ -148,9 +150,9 @@ export function useSections(counts: Counts): SectionItem[] {
       icon: <Mail size={19} />,
       badge: counts.unread,
       accent: true,
-      tabs: tab('messages', 'Messages', <Mail size={15} />, hasModule('MESSAGERIE'))
+      tabs: tab('messages', 'Messages', <Mail size={15} />, hasModule('MESSAGERIE') && !ro)
     },
-    { id: 'cloud', label: 'Cloud', short: 'Cloud', icon: <Cloud size={19} />, tabs: tab('cloud', 'Cloud', <Cloud size={15} />) }
+    { id: 'cloud', label: 'Cloud', short: 'Cloud', icon: <Cloud size={19} />, tabs: tab('cloud', 'Cloud', <Cloud size={15} />, !ro) }
   ]
   return all.filter((s) => s.tabs.length > 0)
 }

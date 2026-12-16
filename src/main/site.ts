@@ -3,12 +3,14 @@
 // - les fichiers de l'interface viennent de l'appli (out/renderer), toute autre adresse donne index.html ;
 // - /api/auth/… (compte Sacado) et /bibliotheque/… (fiches) sont demandés au site par le processus principal,
 //   avec le cookie de connexion gardé par l'appli (jamais transmis à la page).
-// Et la connexion EcoleDirecte / Pronote suit le compte Sacado, comme sur le site (core/schoolLink.ts).
+// Et la connexion EcoleDirecte / Pronote suit le compte Sacado, comme sur le site (core/schoolLink.ts), ainsi que
+// l'aperçu EcoleDirecte pour les autres appareils (core/apercu.ts), avec la même clé.
 
 import { net, protocol } from 'electron'
 import { existsSync, statSync } from 'node:fs'
 import { extname, join, normalize, sep } from 'node:path'
 import { pathToFileURL } from 'node:url'
+import { createApercuSender } from '../core/apercu'
 import type { LinkKey } from '../core/linkCrypto'
 import { platform } from '../core/platform'
 import { createSchoolLink, type SchoolLinkIO } from '../core/schoolLink'
@@ -129,3 +131,39 @@ export async function setSchoolLinkKey(v: LinkKey | null): Promise<boolean> {
   if (key?.k !== v.k) io.writeKey({ k: v.k, at: v.at })
   return link.pull()
 }
+
+// ------------------------------------------------------------ Aperçu EcoleDirecte (iPhone…)
+
+const apercu = createApercuSender({
+  readKey: () => key,
+  source: () => 'windows',
+  async status() {
+    try {
+      const r = await siteFetch('/api/auth/apercu?meta=1', { timeoutMs: 8000 })
+      if (r.status === 401) return 'out'
+      return r.ok ? ((await r.json()) as { enabled: boolean; updatedAt: number }) : null
+    } catch {
+      return null
+    }
+  },
+  async send(body, source) {
+    try {
+      const r = await siteFetch('/api/auth/apercu', { method: 'POST', body: JSON.stringify({ body, source }) })
+      if (r.status === 409) return 'off'
+      return r.ok ? ((await r.json()) as { updatedAt: number }).updatedAt : null
+    } catch {
+      return null
+    }
+  },
+  async erase() {
+    await siteFetch('/api/auth/apercu', { method: 'POST', body: JSON.stringify({ enabled: false }) })
+  }
+})
+
+/** Au démarrage : après chaque synchro, la copie part vers le compte si l'élève l'a activé. */
+export function startApercu(): void {
+  apercu.start()
+}
+
+/** L'élève vient d'activer l'aperçu dans la page : on envoie sans attendre. */
+export const pushApercu = (): ReturnType<typeof apercu.push> => apercu.push(true)

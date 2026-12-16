@@ -43,3 +43,35 @@ export async function unseal<T>(k: string, text: string): Promise<T | null> {
     return null
   }
 }
+
+/** gzip (CompressionStream : navigateurs récents, Safari 16.4+, Node 18+). */
+async function gzip(bytes: Uint8Array<ArrayBuffer>, way: 'pack' | 'unpack'): Promise<Uint8Array<ArrayBuffer>> {
+  const stream = new Blob([bytes]).stream().pipeThrough(way === 'pack' ? new CompressionStream('gzip') : new DecompressionStream('gzip'))
+  return new Uint8Array(await new Response(stream).arrayBuffer())
+}
+
+/** Le navigateur sait-il décompresser (unsealPacked) ? */
+export function canUnpack(): boolean {
+  return typeof DecompressionStream === 'function'
+}
+
+/** Comme seal, mais compressé avant d'être chiffré (gros contenus : aperçu EcoleDirecte). Même format « iv.données ». */
+export async function sealPacked(k: string, value: unknown): Promise<string> {
+  const iv = crypto.getRandomValues(new Uint8Array(12))
+  const packed = await gzip(new TextEncoder().encode(JSON.stringify(value)), 'pack')
+  const data = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await aes(k), packed)
+  return `${b64(iv)}.${b64(new Uint8Array(data))}`
+}
+
+/** Déchiffre un texte de sealPacked ; null si la clé n'est pas la bonne ou le texte abîmé. */
+export async function unsealPacked<T>(k: string, text: string): Promise<T | null> {
+  try {
+    const [iv, data] = text.split('.')
+    if (!iv || !data) return null
+    const packed = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(iv) }, await aes(k), unb64(data))
+    const plain = await gzip(new Uint8Array(packed), 'unpack')
+    return JSON.parse(new TextDecoder().decode(plain)) as T
+  } catch {
+    return null
+  }
+}

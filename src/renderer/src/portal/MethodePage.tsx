@@ -30,10 +30,10 @@ const QUESTIONS: Question[] = [
   { q: 'D’habitude, tu révises…', hint: 'Une seule réponse.', choix: ['La veille du contrôle', '2 ou 3 jours avant', 'Un peu chaque semaine'] }
 ]
 
-const ACTIVITES = ['tu écoutes la fiche lue à voix haute', 'tu la réécris en version courte', 'tu en fais un schéma', 'tu récites sans regarder']
+const ACTIVITES = ['tu regardes la vidéo du chapitre, puis tu lis la fiche', 'tu la réécris en version courte', 'tu en fais un schéma', 'tu récites sans regarder']
 const CONSEILS = [
   'Chaque séance commence par 2 minutes faciles, pour se lancer sans se forcer.',
-  'Un minuteur bien visible, le téléphone en mode avion, et de vraies pauses.',
+  'Mode plein écran, téléphone en mode avion, vraies pauses.',
   'Un mini-test au début et un quiz à la fin : tu vois ce que tu sais vraiment.',
   'Sacado te refait passer chaque chapitre 1 jour, 3 jours puis 7 jours après.'
 ]
@@ -94,7 +94,7 @@ export function MethodePage(): ReactNode {
       <section className="pt-narrow">
         <span className="pt-kicker">Ta façon de réviser</span>
         <h1>Voilà ta méthode</h1>
-        <p className="pt-sub">Elle reste sur cet appareil. Le temps de chaque chapitre s’ajuste aussi quand tu dis « trop court » ou « trop long » après une séance.</p>
+        <p className="pt-sub">Elle s’ajuste quand tu dis « trop court » ou « trop long ».</p>
         {m && <MethodSummary m={m} />}
         <div className="pt-row">
           <Link to={paths.catalog()} className="pt-btn pt-btn-primary pt-btn-big">

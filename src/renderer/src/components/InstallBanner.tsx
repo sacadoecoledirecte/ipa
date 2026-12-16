@@ -1,5 +1,5 @@
 // Site web : propose l'appli qui correspond à l'appareil (Windows, Android) ou, sur iPhone, l'ajout à
-// l'écran d'accueil. Fermé avec la croix, il revient à la prochaine ouverture du site.
+// l'écran d'accueil (pas d'appli iPhone proposée : sans l'App Store, l'installer est trop long). Fermé avec la croix, il revient à la prochaine ouverture du site.
 
 import { useState, type ReactNode } from 'react'
 import { Download, Monitor, PlusSquare, Share, Smartphone, X } from 'lucide-react'
@@ -10,11 +10,6 @@ export const DOWNLOADS = {
     'https://www.dropbox.com/scl/fi/wko4460fqbjympkzxhq7m/Sacado-Setup-0.10.0.exe?rlkey=vdjvgle9g631iyw3o0ae2a2dq&st=4xs3kn3u&dl=1',
   android:
     'https://www.dropbox.com/scl/fi/nvzfludqnnkse9axp0mlh/Sacado-0.10.0.apk?rlkey=tmp3jxpbtswqwnsflx559hsou&st=cam351r0&dl=1',
-  /**
-   * Appli iPhone (.ipa non signé, à installer avec AltStore ou SideStore) : dernière Release du dépôt GitHub,
-   * publiée par .github/workflows/ios.yml. Lien fixe, toujours la dernière version.
-   */
-  ios: 'https://github.com/sacadoecoledirecte/ipa/releases/latest/download/Sacado.ipa',
   /** Extension pour Chrome et Edge, sur le Chrome Web Store (installation en un clic). */
   extension: 'https://chromewebstore.google.com/detail/sacado-%E2%80%93-connexion-ecoled/eccjgphjbomnpemimkfbccmicmngigae',
   /** La même extension en fichier (Firefox, ou installation à la main), copiée dans le site par « npm run extension ». */
@@ -85,15 +80,13 @@ export function InstallBanner({ aboveTabs = false, inline = false }: { aboveTabs
             <p className="install-note">Ouvre le fichier téléchargé et autorise « Installer des applis inconnues ».</p>
           </>
         )}
+        {/* iPhone : pas d'appli à installer (trop long sans l'App Store) ; Sacado s'utilise dans Safari. */}
         {device === 'ios' && (
           <>
-            <strong>L’appli Sacado pour iPhone</strong>
-            <p>Gratuite, avec AltStore ou SideStore. Elle ouvre ton EcoleDirecte directement depuis ton téléphone.</p>
-            <a className="btn btn-primary btn-small" href={`${INSTALL_PAGE}#iphone`}>
-              <Smartphone size={14} /> Comment l’installer
-            </a>
+            <strong>Sacado sur ton iPhone</strong>
+            <p>Garde Sacado sur ton écran d’accueil, comme une appli : tes fiches, ton compte et Pronote en un geste.</p>
             <p className="install-note">
-              Pour Pronote seulement, tu peux aussi toucher <Share size={12} /> Partager → <PlusSquare size={12} /> Sur l’écran d’accueil.
+              Dans Safari, touche <Share size={12} /> Partager → <PlusSquare size={12} /> Sur l’écran d’accueil.
             </p>
           </>
         )}

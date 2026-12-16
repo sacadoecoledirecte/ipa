@@ -30,6 +30,19 @@ export interface LibQuizQuestion {
   explication: string
 }
 
+/** Un quiz de plus (une fiche peut en avoir plusieurs : l'élève n'a pas toujours les mêmes questions). */
+export interface LibQuiz {
+  titre: string
+  questions: LibQuizQuestion[]
+}
+
+/** Icône d'une matière : un pictogramme de la liste (lucide), un emoji, ou une image (data:…, ~30 Ko). */
+export type LibIcone = { lucide: string } | { emoji: string } | { image: string }
+
+/** Couleurs des matières (pastel en clair, teinte sombre en sombre). */
+export const COULEURS_MATIERE = ['mint', 'sky', 'pink', 'lemon', 'lilac', 'peach'] as const
+export type CouleurMatiere = (typeof COULEURS_MATIERE)[number]
+
 /** Un fichier de fiche (web-public/bibliotheque/<niveau>/<matiere>/<chapitre>.json). */
 export interface LibFiche {
   format: 1
@@ -42,6 +55,8 @@ export interface LibFiche {
   motsCles: string[]
   fiche: FicheContent
   quiz: LibQuizQuestion[]
+  /** Facultatif : d'autres quiz (ajoutés depuis la page /admin), proposés à tour de rôle. */
+  quizzes?: LibQuiz[]
   sources: LibSource[]
   /** Facultatif : 1 à 3 vidéos pour réviser autrement. */
   videos?: LibVideo[]
@@ -71,6 +86,12 @@ export interface LibMatiere {
   series: string[]
   programme: LibSource
   chapitres: LibChapitre[]
+  /** Ordre des catégories (thèmes) de la matière ; absent : l'ordre des chapitres. */
+  categories?: string[]
+  /** Choisis depuis la page /admin ; absents : ceux prévus pour cette matière (Illustrations.tsx). */
+  couleur?: CouleurMatiere
+  icone?: LibIcone
+  icone2?: LibIcone
 }
 
 /** Ce qui est prévu mais pas encore écrit (affiché « bientôt »). */
@@ -106,6 +127,20 @@ export const VOIES: Record<Voie, string> = {
   generale: 'Voie générale',
   technologique: 'Voie technologique',
   professionnelle: 'Voie professionnelle'
+}
+
+/** Les quiz d'une fiche : le premier (« quiz »), puis les autres. */
+export function quizSets(f: Pick<LibFiche, 'quiz' | 'quizzes'>): LibQuiz[] {
+  const sets: LibQuiz[] = []
+  if (f.quiz?.length) sets.push({ titre: 'Quiz 1', questions: f.quiz })
+  for (const q of f.quizzes ?? []) if (q.questions?.length) sets.push(q)
+  return sets
+}
+
+/** Les catégories d'une matière, dans l'ordre choisi, puis celles des chapitres qui n'y sont pas. */
+export function themesOf(m: Pick<LibMatiere, 'categories' | 'chapitres'>): string[] {
+  const fromChapters = m.chapitres.map((c) => c.theme).filter(Boolean)
+  return [...new Set([...(m.categories ?? []), ...fromChapters])]
 }
 
 // ------------------------------------------------------------ Recherche
@@ -213,27 +248,44 @@ export function formatMinutes(min: number): string {
 }
 
 export interface SessionStep {
-  id: 'facile' | 'pretest' | 'ecouter' | 'lire' | 'reecrire' | 'schema' | 'reciter' | 'quiz' | 'pause'
+  id: 'facile' | 'pretest' | 'video' | 'lire' | 'reecrire' | 'schema' | 'reciter' | 'quiz' | 'pause'
   titre: string
   detail: string
   minutes: number
+  /** Étape « video » : la vidéo du chapitre à regarder (sa place dans la liste). */
+  video?: number
 }
+
+/** Les vidéos d'un chapitre, pour la séance : leur durée en minutes, dans l'ordre. */
+export type SessionVideos = number[]
 
 /**
  * Les étapes d'une séance : découvrir, s'approprier, se tester (toujours). La façon de découvrir et de
  * s'approprier suit les préférences de l'élève ; on alterne quand il en a plusieurs.
+ * Élève qui retient en écoutant : s'il y a des vidéos du chapitre, il regarde une vidéo puis lit la fiche,
+ * une séance sur deux (pas de lecture à voix haute par l'appareil : retirée, la voix était mauvaise).
  */
-export function sessionSteps(minutes: number, m: Methode | null, seance: number, last: boolean): SessionStep[] {
+export function sessionSteps(minutes: number, m: Methode | null, seance: number, last: boolean, videos: SessionVideos = []): SessionStep[] {
   const prefs = m?.preferences?.length ? m.preferences : [1]
   const steps: SessionStep[] = []
   const share = (r: number): number => Math.max(2, Math.round(minutes * r))
   if (m?.difficulte === 0) steps.push({ id: 'facile', titre: 'Pour te lancer', detail: 'Lis juste les encadrés « À retenir ». Deux minutes, pas plus.', minutes: 2 })
   if (m?.difficulte === 2 && seance === 0) steps.push({ id: 'pretest', titre: 'Mini-test de départ', detail: 'Réponds à 2 questions sans regarder : tu sauras ce que tu sais déjà.', minutes: 2 })
-  steps.push(
-    prefs.includes(0) && seance % 2 === 0
-      ? { id: 'ecouter', titre: 'Écoute la fiche', detail: 'Sacado te la lit à voix haute. Suis en même temps sur la fiche.', minutes: share(0.3) }
-      : { id: 'lire', titre: 'Lis la fiche', detail: 'Une partie après l’autre. Arrête-toi sur chaque mot en gras : tu sais l’expliquer ?', minutes: share(0.3) }
-  )
+  const listen = prefs.includes(0) && seance % 2 === 0
+  if (listen && videos.length) {
+    // Une vidéo différente à chaque fois qu'il y en a plusieurs.
+    const v = Math.floor(seance / 2) % videos.length
+    steps.push(
+      {
+        id: 'video',
+        titre: 'Regarde la vidéo',
+        detail: 'Écoute quelqu’un t’expliquer le chapitre. Mets sur pause quand c’est important, comme en classe.',
+        minutes: Math.max(3, Math.min(Math.round(videos[v]!) || share(0.3), share(0.45))),
+        video: v
+      },
+      { id: 'lire', titre: 'Lis la fiche', detail: 'Retrouve sur la fiche ce que la vidéo a expliqué. Arrête-toi sur chaque mot en gras : tu sais l’expliquer ?', minutes: share(0.2) }
+    )
+  } else steps.push({ id: 'lire', titre: 'Lis la fiche', detail: 'Une partie après l’autre. Chaque mot en gras : tu sais l’expliquer ?', minutes: share(0.3) })
   const own = prefs.filter((p) => p !== 0)
   const pick = own.length ? own[seance % own.length] : 1
   steps.push(
@@ -246,7 +298,7 @@ export function sessionSteps(minutes: number, m: Methode | null, seance: number,
   steps.push({
     id: 'quiz',
     titre: last ? 'Je me teste' : 'Je me teste (rapide)',
-    detail: 'Le quiz de la fiche, puis les exercices si tu as le temps. C’est l’étape qui fait le plus retenir.',
+    detail: 'Le quiz du chapitre : c’est l’étape qui fait le plus retenir.',
     minutes: share(0.35)
   })
   if (!last) steps.push({ id: 'pause', titre: 'Pause', detail: 'Lève-toi, bois de l’eau, pas d’écran. La prochaine séance peut être plus tard.', minutes: sessionLength(m).pause })
@@ -308,6 +360,16 @@ export const LANGUES: Choix[] = [
   { id: 'autre', nom: 'Autre langue' }
 ]
 
+/** Classes avec une voie (générale, techno, pro) et des spécialités : la 1re et la terminale. */
+export function hasVoie(niveau: string): boolean {
+  return niveau === '1re' || niveau === 'tle'
+}
+
+/** Collège (6e à 3e) : ni voie, ni spécialité, ni série. */
+export function isCollege(niveau: string): boolean {
+  return ['6e', '5e', '4e', '3e'].includes(niveau)
+}
+
 /** Nombre de spécialités à choisir pour une classe de la voie générale (0 : pas de spécialité). */
 export function specialitesCount(niveau: string, voie: string): number {
   if (voie !== 'generale') return 0
@@ -319,22 +381,31 @@ const LANGUE_IDS = new Set(LANGUES.map((l) => l.id))
 
 /**
  * La matière concerne-t-elle cet élève ? Tronc commun de sa voie, ses langues, ses spécialités ou sa série.
- * Sans profil (ou profil vide), tout est affiché.
+ * Avant la 1re (pas de voie) : toutes les matières de la classe, sauf les langues qu'il n'a pas.
+ * Sans profil, tout est affiché.
  */
 export function matiereVisible(m: LibMatiere, p: ProfilScolaire | null): boolean {
-  if (!p || !p.voie) return true
-  if (!m.voies.includes(p.voie)) return false
+  if (!p) return true
   if (LANGUE_IDS.has(m.id)) return !p.langues.length || p.langues.includes(m.id)
+  if (!hasVoie(m.niveau) || !p.voie) return true
+  if (!m.voies.includes(p.voie)) return false
   if (m.categorie === 'tronc-commun') return true
   if (m.series.length) return !!p.serie && m.series.includes(p.serie)
   return p.specialites.includes(m.id)
 }
 
-/** La bibliothèque réduite aux matières de l'élève (sa classe d'abord : les autres classes restent si rien n'existe pour elle). */
-export function filterIndex(index: LibraryIndex, p: ProfilScolaire | null): LibraryIndex {
-  if (!p || !p.voie) return index
+/**
+ * La bibliothèque réduite à UNE classe (celle de l'élève, ou `niveau` choisie dans le sélecteur de classe).
+ * Dans la classe de l'élève : seulement ses matières ; dans une autre classe : toutes ses matières.
+ */
+export function filterIndex(index: LibraryIndex, p: ProfilScolaire | null, niveau?: string | null): LibraryIndex {
+  const target = niveau || p?.niveau
+  if (!target) return index
+  const own = !!p && target === p.niveau
   return {
     ...index,
-    niveaux: index.niveaux.map((n) => ({ ...n, matieres: n.matieres.filter((m) => matiereVisible(m, p)) })).filter((n) => n.matieres.length)
+    niveaux: index.niveaux
+      .filter((n) => n.id === target)
+      .map((n) => ({ ...n, matieres: own ? n.matieres.filter((m) => matiereVisible(m, p)) : n.matieres }))
   }
 }

@@ -8,22 +8,27 @@
 //   /notes                   Notes                    /notes/vie-scolaire     Vie scolaire
 //   /messages                Messages                 /parametres[/rubrique]  Paramètres
 //   /cloud(?folder=…|?doc=…|?item=…)                  Cloud (dossier, révision, révision d'un dossier)
+//
+// Aperçu EcoleDirecte en lecture seule (site) : /apercu, /apercu/devoirs, /apercu/notes…
 
 import type { Page } from '../../../shared/types'
 import { portalEnabled } from '../portal/site'
 
+/** Aperçu EcoleDirecte en lecture seule (site) : les mêmes pages, sous /apercu (/apercu/notes…). */
+const BASE = typeof __WEB__ !== 'undefined' && __WEB__ && /^\/apercu(?:\/|$)/.test(location.pathname) ? '/apercu' : ''
+
 const PATHS: Record<Page, string> = {
   // Sur le site, « / » est le portail de révision : l'accueil de l'appli EcoleDirecte / Pronote est à /ecole.
-  accueil: portalEnabled() ? '/ecole' : '/',
-  devoirs: '/devoirs',
-  site: '/devoirs/site-du-prof',
-  revisions: '/revisions',
-  edt: '/emploi-du-temps',
-  notes: '/notes',
-  viescolaire: '/notes/vie-scolaire',
-  messages: '/messages',
-  cloud: '/cloud',
-  parametres: '/parametres'
+  accueil: BASE || (portalEnabled() ? '/ecole' : '/'),
+  devoirs: `${BASE}/devoirs`,
+  site: `${BASE}/devoirs/site-du-prof`,
+  revisions: `${BASE}/revisions`,
+  edt: `${BASE}/emploi-du-temps`,
+  notes: `${BASE}/notes`,
+  viescolaire: `${BASE}/notes/vie-scolaire`,
+  messages: `${BASE}/messages`,
+  cloud: `${BASE}/cloud`,
+  parametres: `${BASE}/parametres`
 }
 
 /** Paramètre écrit dans le chemin plutôt qu'après le « ? » (/parametres/alertes). */

@@ -9,6 +9,7 @@ import { useSyncExternalStore } from 'react'
 import type { ChapterProgress, Methode, ProfilScolaire, Voie } from '../../../shared/library'
 import { siteRequest, type SiteResponse } from '../../../web/siteHttp'
 import { deriveLinkKey, fetchLinked, readLinkKey, seal, sendLinked, unseal, writeLinkKey } from '../../../web/schoolLinkKey'
+import { forgetApercu, reencryptApercu, refreshApercu } from './apercu'
 import { reconnectSchool, schoolLogout } from './school'
 import { clearLocal, exportLocal, importLocal, onLocalChange, type LocalState } from './store'
 
@@ -23,6 +24,8 @@ export interface Account {
   langues: string[]
   verifie: boolean
   creeLe: number
+  /** Administrateur : peut modifier la bibliothèque de fiches (page /admin). */
+  admin?: boolean
 }
 
 export type AuthState = { status: 'loading' } | { status: 'out' } | { status: 'offline' } | { status: 'in'; user: Account }
@@ -63,6 +66,8 @@ export function useAccount(): AuthState {
 function signedIn(user: Account): void {
   setState({ status: 'in', user })
   void pullState()
+  // Aperçu EcoleDirecte envoyé par un autre appareil ? (pour le sélecteur « EcoleDirecte » de l'iPhone)
+  void refreshApercu()
 }
 
 // ------------------------------------------------------------ Appels
@@ -159,6 +164,7 @@ export async function logout(): Promise<void> {
   // Rien ne reste sur l'appareil : la connexion EcoleDirecte / Pronote, reliée au compte, part avec lui.
   // La clé d'abord : l'école reste reliée au compte (pour les autres appareils), seul cet appareil l'oublie.
   writeLinkKey(null)
+  forgetApercu()
   await schoolLogout().catch(() => undefined)
   clearLocal()
   setState({ status: 'out' })
@@ -193,16 +199,18 @@ export async function updateProfile(p: ProfilScolaire & { prenom: string }): Pro
 export async function changePassword(email: string, current: string, next: string): Promise<void> {
   const [key, newKey, oldLink, newLink] = await Promise.all([deriveKey(email, current), deriveKey(email, next), deriveLinkKey(email, current), deriveLinkKey(email, next)])
   await call('password', { key, newKey })
-  // La connexion à l'école gardée avec le compte est rechiffrée avec le nouveau mot de passe.
+  // La connexion à l'école gardée avec le compte est rechiffrée avec le nouveau mot de passe, l'aperçu EcoleDirecte aussi.
   const linked = await fetchLinked()
   const school = linked && linked !== 'out' && linked.body ? await unseal(oldLink, linked.body) : null
   const at = school ? await sendLinked(await seal(newLink, school)) : null
+  await reencryptApercu(oldLink, newLink)
   writeLinkKey({ k: newLink, at: at ?? 0 })
 }
 
 export async function deleteAccount(email: string, password: string): Promise<void> {
   await call('delete', { key: await deriveKey(email, password) })
   writeLinkKey(null)
+  forgetApercu()
   await schoolLogout().catch(() => undefined)
   clearLocal()
   setState({ status: 'out' })
@@ -268,7 +276,13 @@ export function mergeState(local: LocalState, remote: Partial<LocalState>): Loca
   const progres: Record<string, ChapterProgress> = { ...local.progres }
   for (const [k, p] of Object.entries(remote.progres ?? {})) if (p && typeof p === 'object') progres[k] = mergeProgress(progres[k], p)
   const recent = [...new Set([...local.recent, ...(Array.isArray(remote.recent) ? remote.recent : [])])].slice(0, 8)
-  return { methode, progres, recent }
+  const exos = { ...(local.exos ?? {}) }
+  for (const [k, r] of Object.entries(remote.exos ?? {}))
+    if (r && typeof r.score === 'number') {
+      const l = exos[k]
+      exos[k] = l ? { score: Math.max(l.score, r.score), at: Math.max(l.at, r.at || 0) } : r
+    }
+  return { methode, progres, recent, exos }
 }
 
 /** Le profil scolaire de l'élève connecté (null : pas connecté, tout est affiché). */

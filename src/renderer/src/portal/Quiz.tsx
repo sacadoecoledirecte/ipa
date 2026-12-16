@@ -3,7 +3,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Check, RotateCcw, X } from 'lucide-react'
-import type { LibQuizQuestion } from '../../../shared/library'
+import { quizSets, type LibFiche, type LibQuizQuestion } from '../../../shared/library'
 
 export function Quiz({ questions, onDone, title = 'Je me teste' }: { questions: LibQuizQuestion[]; onDone?: (ok: number, total: number) => void; title?: string }): ReactNode {
   const [i, setI] = useState(0)
@@ -34,10 +34,10 @@ export function Quiz({ questions, onDone, title = 'Je me teste' }: { questions: 
           </span>
           <span>
             {ratio >= 0.8
-              ? 'Bravo, ce chapitre est bien en place. Sacado te le reproposera dans quelques jours pour ne pas l’oublier.'
+              ? 'Bravo, c’est en place ! On le revoit dans quelques jours.'
               : ratio >= 0.5
                 ? 'Pas mal ! Relis les parties où tu t’es trompé, puis refais le quiz.'
-                : 'Ce chapitre n’est pas encore en place : relis la fiche, puis refais le quiz. C’est normal, c’est comme ça qu’on apprend.'}
+                : 'Pas encore en place : relis la fiche, puis refais le quiz.'}
           </span>
         </div>
         <button
@@ -108,5 +108,70 @@ export function Quiz({ questions, onDone, title = 'Je me teste' }: { questions: 
         </button>
       )}
     </section>
+  )
+}
+
+// ------------------------------------------------- Plusieurs quiz
+
+const TOUR = 'sacado:quiz-tour'
+
+function tours(): Record<string, number> {
+  try {
+    return (JSON.parse(localStorage.getItem(TOUR) ?? '{}') as Record<string, number>) ?? {}
+  } catch {
+    return {}
+  }
+}
+
+/** Le quiz à proposer cette fois-ci pour ce chapitre (à tour de rôle : pas toujours les mêmes questions). */
+export function nextQuizIndex(key: string, count: number): number {
+  return count ? (tours()[key] ?? 0) % count : 0
+}
+
+/** Ce quiz a été fait : la prochaine fois, ce sera le suivant. */
+function advance(key: string, done: number, count: number): void {
+  try {
+    localStorage.setItem(TOUR, JSON.stringify({ ...tours(), [key]: (done + 1) % count }))
+  } catch {
+    /* stockage indisponible : toujours le premier */
+  }
+}
+
+/**
+ * Les quiz d'une fiche : un seul, ou plusieurs au choix (le suivant est proposé d'office, à tour de rôle).
+ * `key` : « niveau/matiere/chapitre ».
+ */
+export function QuizSets({
+  f,
+  chapterKey,
+  onDone,
+  title
+}: {
+  f: Pick<LibFiche, 'quiz' | 'quizzes'>
+  chapterKey: string
+  onDone?: (ok: number, total: number) => void
+  title?: string
+}): ReactNode {
+  const sets = quizSets(f)
+  const [pick, setPick] = useState(() => nextQuizIndex(chapterKey, sets.length))
+  if (!sets.length) return null
+  const cur = Math.min(pick, sets.length - 1)
+  const done = (ok: number, total: number): void => {
+    if (sets.length > 1) advance(chapterKey, cur, sets.length)
+    onDone?.(ok, total)
+  }
+  return (
+    <>
+      {sets.length > 1 && (
+        <div className="pt-chips pt-quiz-sets" role="group" aria-label="Choisir un quiz">
+          {sets.map((q, i) => (
+            <button key={i} type="button" className={`pt-chip ${i === cur ? 'active' : ''}`} aria-pressed={i === cur} onClick={() => setPick(i)}>
+              {q.titre}
+            </button>
+          ))}
+        </div>
+      )}
+      <Quiz key={cur} questions={sets[cur]!.questions} onDone={done} title={title} />
+    </>
   )
 }

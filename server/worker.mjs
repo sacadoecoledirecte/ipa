@@ -6,6 +6,7 @@
 import { sessionUser } from './accounts.mjs'
 import { handleApi, purge } from './api.mjs'
 import { json } from './common.mjs'
+import { serveLibrary } from './contenu.mjs'
 import { handleProxy } from './proxy.mjs'
 
 /** Une fiche : /bibliotheque/<niveau>/<matiere>/<chapitre>.json (le catalogue index.json et les _matiere.json restent publics). */
@@ -31,10 +32,18 @@ export default {
     if (FICHE_PATH.test(url.pathname)) {
       const user = env.DB ? await sessionUser(/** @type {any} */ (env.DB), request, Date.now()) : null
       if (!user) return json(401, { error: 'Connecte-toi à ton compte Sacado pour lire cette fiche.', reason: 'login' })
+      // Fiche modifiée (ou ajoutée, supprimée) en ligne par un administrateur : server/contenu.mjs.
+      const edited = await serveLibrary(request, env, url)
+      if (edited) return edited
       const res = await env.ASSETS.fetch(request)
       const out = new Response(res.body, res)
       out.headers.set('cache-control', 'private, no-cache')
       return out
+    }
+    // Index de la bibliothèque et fiches de matière, avec les modifications faites en ligne.
+    if (url.pathname.startsWith('/bibliotheque/')) {
+      const edited = await serveLibrary(request, env, url)
+      if (edited) return edited
     }
     return env.ASSETS.fetch(request)
   },

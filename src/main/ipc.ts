@@ -29,7 +29,7 @@ import { platform, type PickedFile } from '../core/platform'
 import { checkInstance, nearbySchools, searchSchools } from '../core/pronote/search'
 import { session } from '../core/session'
 import { cache, settings, tasks } from '../core/store'
-import { setSchoolLinkKey } from './site'
+import { pushApercu, setSchoolLinkKey } from './site'
 import { sync } from '../core/sync'
 
 const MIME: Record<string, string> = {
@@ -192,6 +192,9 @@ export function registerIpc(hooks: IpcHooks): void {
     if (pulled) await session.restore()
     return session.status()
   })
+
+  // Aperçu EcoleDirecte (iPhone…) : l'élève vient de l'activer dans « Mon compte ».
+  handle('apercu:push', () => pushApercu())
 
   handle('pronote:search', (_e, q) => searchSchools(str(q, 'recherche', 200)))
   handle('pronote:nearby', (_e, lat, lon) => {

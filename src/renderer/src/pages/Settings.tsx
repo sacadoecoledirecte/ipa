@@ -12,6 +12,7 @@ import {
   Gem,
   Globe,
   KeyRound,
+  Lock,
   LogOut,
   Monitor,
   Moon,
@@ -291,6 +292,7 @@ export function Settings(): ReactNode {
   const subjects = useSubjects()
   const [library, setLibrary] = useLibrary()
   const [detection] = useSiteDetection()
+  const readOnly = api().readOnly
 
   useEffect(() => {
     void api().settings.get().then(setS)
@@ -620,7 +622,7 @@ export function Settings(): ReactNode {
       title: 'Compte',
       icon: <User size={19} />,
       hue: 45,
-      summary: `${account.prenom} ${account.nom} · se déconnecter`,
+      summary: `${account.prenom} ${account.nom} · ${readOnly ? 'aperçu en lecture seule' : 'se déconnecter'}`,
       content: (
         <>
           <Card>
@@ -632,7 +634,9 @@ export function Settings(): ReactNode {
                 </div>
                 <div className="account-sub">{[account.classe, account.etablissement].filter(Boolean).join(' · ')}</div>
                 <div className="account-sub">
-                  {account.demo ? (
+                  {readOnly ? (
+                    <>Aperçu EcoleDirecte en lecture seule · copie envoyée par {readOnly.from}</>
+                  ) : account.demo ? (
                     <>Compte de démonstration Pronote · données fictives, rien n’est envoyé</>
                   ) : (
                     <>
@@ -642,16 +646,24 @@ export function Settings(): ReactNode {
                 </div>
               </div>
             </div>
-            <button className="btn btn-danger" onClick={() => void api().auth.logout()}>
-              <LogOut size={15} /> Se déconnecter
-            </button>
+            {readOnly ? (
+              // Aperçu : rien à déconnecter ici ; l'aperçu se règle dans le compte Sacado.
+              <a className="btn" href="/compte/ecole">
+                <Lock size={15} /> Réglages de l’aperçu
+              </a>
+            ) : (
+              <button className="btn btn-danger" onClick={() => void api().auth.logout()}>
+                <LogOut size={15} /> Se déconnecter
+              </button>
+            )}
           </Card>
         </>
       )
     }
   ]
 
-  const visible = sections.filter((x) => !x.hidden)
+  // Aperçu en lecture seule : seulement l'apparence de cet appareil et le compte.
+  const visible = sections.filter((x) => !x.hidden && (!readOnly || x.id === 'apparence' || x.id === 'compte'))
   const current = visible.find((x) => x.id === params.section)
   const about = (
     <p className="about">

@@ -16,7 +16,7 @@ export function Videos({ videos }: { videos: LibVideo[] }): ReactNode {
         <Spot name="video" />
         <div>
           <h2 id="pt-videos-title">En vidéo</h2>
-          <p className="pt-sub">Pour comprendre autrement, ou revoir le chapitre en écoutant quelqu’un l’expliquer. Ensuite, teste-toi avec le quiz.</p>
+          <p className="pt-sub">Pour comprendre autrement.</p>
         </div>
       </div>
       <div className="pt-video-list">
@@ -58,7 +58,7 @@ export function Videos({ videos }: { videos: LibVideo[] }): ReactNode {
         )}
       </div>
       <p className="pt-fineprint">
-        Vidéos de chaînes YouTube choisies pour ce chapitre, lues avec le lecteur sans cookies de YouTube. Rien n’est chargé avant ton clic.
+        Lecteur YouTube sans cookies, chargé seulement au clic.
       </p>
     </section>
   )

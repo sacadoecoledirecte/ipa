@@ -44,7 +44,12 @@ export function Sidebar(): ReactNode {
       </div>
 
       {/* Site : retour aux fiches de révision (portail) d'un clic, au même endroit que de l'autre côté. */}
-      {portalEnabled() && <AppSwitch side="ecole" school={account.provider === 'pronote' ? 'pronote' : 'ed'} onSame={() => navigate('accueil')} />}
+      {portalEnabled() && <AppSwitch
+            side="ecole"
+            school={account.provider === 'pronote' ? 'pronote' : 'ed'}
+            ecoleHref={api().readOnly ? '/apercu' : undefined}
+            onSame={() => navigate('accueil')}
+          />}
 
       <button className="search-trigger" onClick={openPalette}>
         <Search size={15} />
